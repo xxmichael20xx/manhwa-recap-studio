@@ -236,24 +236,81 @@
     <!-- TAB 1: EPISODIC PRODUCTION PIPELINE -->
     <div v-if="activeTab === 'episodes'" class="space-y-6">
       <div class="flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <h2 class="text-lg font-bold text-slate-900 dark:text-white flex items-center space-x-2">
-            <Layers class="w-5 h-5 text-purple-600 dark:text-purple-400" />
-            <span>Episodic Production Pipeline</span>
-          </h2>
-          <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-            Individual episode workflows for script drafting, prompt matrix generation, voiceover sync, and 1080p video stitching.
-          </p>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white flex items-center space-x-2">
+              <Layers class="w-5 h-5 text-purple-600 dark:text-purple-400" />
+              <span>Episodic Production Pipeline</span>
+            </h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+              Individual episode workflows for script drafting, prompt matrix generation, voiceover sync, and 1080p video stitching.
+            </p>
+          </div>
+          <button
+            v-if="loggedPrunedEpisodesCount > 0"
+            type="button"
+            @click="hideLoggedPipeline = !hideLoggedPipeline"
+            class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 text-xs font-mono text-slate-600 dark:text-slate-300 transition cursor-pointer"
+          >
+            {{ hideLoggedPipeline ? `Show Logged/Pruned (${loggedPrunedEpisodesCount})` : `Hide Logged/Pruned (${loggedPrunedEpisodesCount})` }}
+          </button>
         </div>
 
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div 
-          v-for="ep in availableEpisodes" 
-          :key="ep.id"
-          class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 space-y-6 hover:border-purple-500/50 dark:hover:border-purple-500/40 transition-all duration-200 shadow-sm hover:shadow-lg"
+      <div class="space-y-4">
+        <div
+          v-for="act in pipelineActs"
+          :key="act.actNumber"
+          class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm"
         >
+          <button
+            type="button"
+            @click="toggleActAccordion(act.actNumber)"
+            class="w-full px-6 py-4 flex flex-wrap items-center justify-between gap-3 text-left bg-slate-50/70 dark:bg-slate-900/80 hover:bg-slate-100/80 dark:hover:bg-slate-800/60 transition cursor-pointer"
+          >
+            <div class="flex items-center space-x-3 min-w-0">
+              <ChevronDown
+                class="w-4 h-4 text-purple-600 dark:text-purple-400 transition-transform duration-200 shrink-0"
+                :class="expandedActs.includes(act.actNumber) ? 'rotate-0' : '-rotate-90'"
+              />
+              <div class="min-w-0">
+                <div class="flex items-center space-x-2">
+                  <span class="text-sm font-bold text-slate-900 dark:text-white">
+                    Act {{ act.actNumber }}
+                  </span>
+                  <span class="text-xs font-mono text-purple-600 dark:text-purple-400 font-semibold">
+                    ({{ act.rangeLabel }})
+                  </span>
+                </div>
+                <p v-if="act.title && act.title !== `Act ${act.actNumber}`" class="text-xs text-slate-500 dark:text-slate-400 truncate">
+                  {{ act.title }}
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-center space-x-2 shrink-0">
+              <span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-lg bg-purple-50 dark:bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-500/20">
+                {{ act.episodes.length }} {{ act.episodes.length === 1 ? 'Episode' : 'Episodes' }}
+              </span>
+              <span
+                class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-lg border"
+                :class="act.episodes.filter(e => e.hasCompiledVideo || e.isLoggedCompiled).length === act.episodes.length
+                  ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-700/50'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'"
+              >
+                {{ act.episodes.filter(e => e.hasCompiledVideo || e.isLoggedCompiled).length }}/{{ act.episodes.length }} Compiled
+              </span>
+            </div>
+          </button>
+
+          <div v-if="expandedActs.includes(act.actNumber)" class="p-6 border-t border-slate-100 dark:border-slate-800">
+            <div class="grid grid-cols-1 min-[1025px]:grid-cols-2 gap-6">
+              <div 
+                v-for="ep in act.episodes" 
+                :key="ep.id"
+                class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 space-y-6 hover:border-purple-500/50 dark:hover:border-purple-500/40 transition-all duration-200 shadow-sm hover:shadow-lg"
+              >
           <div class="flex items-start justify-between gap-4">
             <div>
               <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-purple-50 dark:bg-purple-950/60 text-purple-700 dark:text-purple-300 font-bold uppercase">Tier 1: Episode (~20–45 Mins)</span>
@@ -286,6 +343,15 @@
               <Download class="w-3.5 h-3.5" />
               <span>Download Video</span>
             </a>
+          </div>
+          <div v-else-if="ep.isPrunedVideo" class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/70 flex items-center justify-between gap-3">
+            <div class="flex items-center space-x-2 text-xs font-mono text-slate-700 dark:text-slate-300 font-bold min-w-0 truncate">
+              <Check class="w-4 h-4 text-emerald-500 shrink-0" />
+              <span class="truncate">Compiled &amp; Logged ({{ ep.loggedCompiledAt || 'RELEASE_LOG' }}{{ ep.loggedRuntime ? ` • ${ep.loggedRuntime}` : '' }})</span>
+            </div>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-200/70 dark:bg-slate-700/70 text-slate-600 dark:text-slate-300 shrink-0">
+              Local MP4 Pruned
+            </span>
           </div>
 
           <!-- Pipeline Step Cards (4 Focused Tools) -->
@@ -327,6 +393,9 @@
             </router-link>
           </div>
 
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -448,6 +517,7 @@
                     : 'border-slate-200 dark:border-slate-800'
                 ]"
                 class="w-full rounded-lg overflow-hidden bg-slate-100 dark:bg-slate-950 border relative group transition-all duration-200"
+                @dragover.prevent="dragOverModelId = model.id"
                 @dragleave.prevent="dragOverModelId === model.id ? dragOverModelId = null : null"
                 @drop.prevent="handleDropPlate($event, model)"
               >
@@ -622,13 +692,38 @@
         <div class="space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <label class="text-xs font-mono uppercase text-slate-400 font-bold">Select Act / Episodes to Concatenate</label>
-            <code v-if="detectedSelectedAct" class="text-[11px] font-mono bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-emerald-700 dark:text-emerald-300 px-2.5 py-1 rounded-lg select-all">
-              CLI: node studio/scripts/fast-compile.mjs {{ route.params.id }} --act {{ detectedSelectedAct.actNumber }}
-            </code>
+            <div class="flex flex-wrap items-center gap-2">
+              <button
+                v-if="hiddenCompilerCount > 0 || showIncompleteCompiler"
+                type="button"
+                @click="showIncompleteCompiler = !showIncompleteCompiler"
+                class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 text-[11px] font-mono text-slate-600 dark:text-slate-300 transition cursor-pointer"
+              >
+                {{ showIncompleteCompiler ? 'Hide Missing & Pruned' : `Show Missing & Pruned (${hiddenCompilerCount})` }}
+              </button>
+              <code v-if="detectedSelectedAct" class="text-[11px] font-mono bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-emerald-700 dark:text-emerald-300 px-2.5 py-1 rounded-lg select-all">
+                CLI: node studio/scripts/fast-compile.mjs {{ route.params.id }} --act {{ detectedSelectedAct.actNumber }}
+              </code>
+            </div>
           </div>
 
           <div
-            v-for="act in groupedActs"
+            v-if="compilerActs.length === 0"
+            class="p-4 rounded-xl bg-slate-50 dark:bg-slate-950/50 border border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400"
+          >
+            <span>No local episode MP4s currently on disk ({{ loggedPrunedEpisodesCount }} logged as compiled/pruned in RELEASE_LOG.md).</span>
+            <button
+              v-if="hiddenCompilerCount > 0"
+              type="button"
+              @click="showIncompleteCompiler = true"
+              class="px-3 py-1 rounded-lg bg-purple-600/10 text-purple-600 dark:text-purple-400 border border-purple-500/20 font-mono font-bold cursor-pointer"
+            >
+              Show All ({{ availableEpisodes.length }})
+            </button>
+          </div>
+
+          <div
+            v-for="act in compilerActs"
             :key="act.actNumber"
             class="p-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-950/40 space-y-3"
           >
@@ -675,7 +770,10 @@
                   <label :for="ep.id" :class="ep.hasCompiledVideo ? 'cursor-pointer' : 'cursor-not-allowed'">
                     <div class="text-xs font-bold text-slate-900 dark:text-white flex items-center space-x-2">
                       <span>{{ ep.name }}</span>
-                      <span v-if="!ep.hasCompiledVideo" class="text-[9px] font-mono uppercase px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 font-bold">
+                      <span v-if="!ep.hasCompiledVideo && ep.isPrunedVideo" class="text-[9px] font-mono uppercase px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-300 dark:border-slate-700 font-bold">
+                        Compiled &amp; Pruned
+                      </span>
+                      <span v-else-if="!ep.hasCompiledVideo" class="text-[9px] font-mono uppercase px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 font-bold">
                         No Master Video
                       </span>
                     </div>
@@ -698,6 +796,10 @@
                     <Download class="w-3 h-3" />
                     <span>Download</span>
                   </a>
+                  <span v-else-if="ep.isPrunedVideo" class="text-xs font-mono px-2.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 font-bold flex items-center space-x-1">
+                    <Check class="w-3.5 h-3.5 text-emerald-500" />
+                    <span>Logged ({{ ep.loggedCompiledAt || 'Done' }})</span>
+                  </span>
                   <span v-else class="text-xs font-mono px-2.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800/80 text-slate-500 dark:text-slate-400 border border-slate-200 dark:border-slate-700 font-bold flex items-center space-x-1">
                     <span>⏳ Compilation Pending</span>
                   </span>
@@ -1833,6 +1935,31 @@ const compiledEpisodes = computed(() => {
   return availableEpisodes.value.filter(ep => ep.hasCompiledVideo)
 })
 
+const hideLoggedPipeline = ref(false)
+const showIncompleteCompiler = ref(false)
+
+const loggedPrunedEpisodesCount = computed(() => {
+  return availableEpisodes.value.filter(ep => ep.isPrunedVideo).length
+})
+
+const hiddenCompilerCount = computed(() => {
+  return availableEpisodes.value.filter(ep => !ep.hasCompiledVideo).length
+})
+
+const pipelineActs = computed(() => {
+  if (!hideLoggedPipeline.value) return groupedActs.value
+  return groupedActs.value
+    .map(a => ({ ...a, episodes: a.episodes.filter(e => !e.isPrunedVideo) }))
+    .filter(a => a.episodes.length > 0)
+})
+
+const compilerActs = computed(() => {
+  if (showIncompleteCompiler.value) return groupedActs.value
+  return groupedActs.value
+    .map(a => ({ ...a, episodes: a.episodes.filter(e => e.hasCompiledVideo) }))
+    .filter(a => a.episodes.length > 0)
+})
+
 const episode1 = computed(() => {
   return availableEpisodes.value.find(ep => /EP0*1/i.test(ep.id)) || availableEpisodes.value[0] || null
 })
@@ -1868,6 +1995,16 @@ const detectedSelectedAct = computed(() => {
   return groupedActs.value.find(a => a.episodes.some(e => selSet.has(e.id))) || null
 })
 
+const expandedActs = ref([1])
+
+const toggleActAccordion = (actNumber) => {
+  if (expandedActs.value.includes(actNumber)) {
+    expandedActs.value = expandedActs.value.filter(n => n !== actNumber)
+  } else {
+    expandedActs.value = [...expandedActs.value, actNumber]
+  }
+}
+
 const selectActEpisodes = (act) => {
   selectedEpisodes.value = act.episodes.filter(e => e.hasCompiledVideo).map(e => e.id)
 }
@@ -1878,6 +2015,7 @@ const currentSelectedEpisode = computed(() => {
 })
 
 const currentSelectedEpisodeVideoDownloadUrl = computed(() => {
+  if (selectedCompiledRelease.value && selectedCompiledRelease.value.hasVideoOnDisk === false) return null
   const fId = franchise.value?.folder || route.params.id
   const filename = pkgData.value?.compiledFilename || selectedCompiledRelease.value?.filename
   if (filename) {
@@ -2012,7 +2150,18 @@ const copyVaultPrompt = async (model) => {
     const rawDna = model.fullDna || model.dnaAnchor || model.description || model.name
     const cleanDna = rawDna.replace(/^@\{[^}]+\},\s*/, '')
     const isVert = isVerticalFormat.value
-    promptText = `${isVert ? '9:16 vertical manhwa composition' : '16:9 horizontal widescreen cinematic composition'}. ${cleanDna}. Dark fantasy modern urban cultivation manhwa art style, sharp ink linework, high contrast cel shading, cinematic dramatic lighting, ${isVert ? 'vertical 9:16' : 'horizontal 16:9'}, completely textless artwork, no words, no speech bubbles, no banners.`
+    const aspectLabel = isVert ? 'vertical 9:16' : 'horizontal 16:9 widescreen'
+    const franchiseId = franchise.value?.folder || route.params.id
+    const styleDirective = getFranchiseDefaultVaultDna(franchiseId, model.name)
+    const cat = (model.category || model.type || model.kind || '').toLowerCase()
+
+    if (cat.includes('location') || cat.includes('zone')) {
+      promptText = `${aspectLabel} environment establishing reference plate, completely unpopulated, zero humans, zero characters. ${cleanDna}. ${styleDirective}, completely textless artwork, no speech bubbles, no watermarks.`
+    } else if (model.isItem || cat.includes('weapon') || cat.includes('item') || cat.includes('artifact') || cat.includes('relic') || cat.includes('system ui') || cat.includes('interface') || cat.includes('apparatus') || cat.includes('accessory')) {
+      promptText = `${aspectLabel} prop still-life reference plate on a clean neutral studio background, completely unpopulated, zero humans, zero hands. ${cleanDna}. ${styleDirective}, completely textless artwork, no labels, no borders.`
+    } else {
+      promptText = `${aspectLabel} character reference plate on a clean neutral light-gray studio background, upright standing pose with arms relaxed at sides, empty hands, zero weapons, zero combat poses. ${cleanDna}. ${styleDirective}, completely textless artwork, no speech bubbles, no borders.`
+    }
   }
   try {
     await navigator.clipboard.writeText(promptText)
@@ -2081,11 +2230,74 @@ const handleFileChange = (e, model) => {
   e.target.value = ''
 }
 
-const handleDropPlate = (e, model) => {
+const extractDraggedImageUrl = (dt) => {
+  if (!dt) return null
+  const html = dt.getData('text/html')
+  if (html) {
+    const match = html.match(/<img[^>]+src=["']([^"']+)["']/i)
+    if (match?.[1]) return match[1].replace(/&amp;/g, '&')
+  }
+  const uriList = dt.getData('text/uri-list')
+  if (uriList) {
+    const first = uriList.split(/\r?\n/).find(line => line && !line.startsWith('#'))
+    if (first) return first.trim()
+  }
+  const text = dt.getData('text/plain')?.trim()
+  if (text && /^(https?:\/\/|data:image\/|blob:)/i.test(text)) return text
+  return null
+}
+
+const sendPlatePayload = async (model, payload) => {
+  uploadingModelId.value = model.id
+  try {
+    const franchiseId = franchise.value?.folder || route.params.id
+    const res = await fetch(`/api/franchises/${franchiseId}/character-models/${model.id}/upload-plate`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...payload, filename: model.filename })
+    })
+    if (!res.ok) {
+      const errData = await res.json().catch(() => ({}))
+      throw new Error(errData.error || `HTTP ${res.status}`)
+    }
+    const result = await res.json()
+    model.hasPlate = true
+    model.filename = result.filename
+    model.url = result.url
+    triggerToast('Plate Updated', `Reference plate for ${model.name} was successfully updated.`)
+  } catch (err) {
+    console.error('Failed to upload character plate:', err)
+    triggerToast('Upload Failed', err.message)
+  } finally {
+    uploadingModelId.value = null
+  }
+}
+
+const handleDropPlate = async (e, model) => {
   dragOverModelId.value = null
   const file = e.dataTransfer?.files?.[0]
   if (file) {
     uploadPlateImageFile(file, model)
+    return
+  }
+
+  const draggedUrl = extractDraggedImageUrl(e.dataTransfer)
+  if (!draggedUrl) {
+    triggerToast('Drop Error', 'No image file or URL detected. Drag directly from Google Flow or drop a file.')
+    return
+  }
+
+  if (draggedUrl.startsWith('data:image/')) {
+    await sendPlatePayload(model, { base64Data: draggedUrl })
+  } else if (draggedUrl.startsWith('blob:')) {
+    try {
+      const blob = await fetch(draggedUrl).then(r => r.blob())
+      uploadPlateImageFile(new File([blob], 'flow_plate.png', { type: blob.type || 'image/png' }), model)
+    } catch (err) {
+      triggerToast('Drop Error', 'Could not read blob image from browser drag. Save & drop file instead.')
+    }
+  } else {
+    await sendPlatePayload(model, { imageUrl: draggedUrl })
   }
 }
 
@@ -2098,35 +2310,7 @@ const uploadPlateImageFile = (file, model) => {
   uploadingModelId.value = model.id
   const reader = new FileReader()
   reader.onload = async (event) => {
-    try {
-      const base64Data = event.target.result
-      const franchiseId = franchise.value?.folder || route.params.id
-      const res = await fetch(`/api/franchises/${franchiseId}/character-models/${model.id}/upload-plate`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          base64Data,
-          filename: model.filename
-        })
-      })
-
-      if (!res.ok) {
-        const errData = await res.json().catch(() => ({}))
-        throw new Error(errData.error || `HTTP ${res.status}`)
-      }
-
-      const result = await res.json()
-      model.hasPlate = true
-      model.filename = result.filename
-      model.url = result.url
-
-      triggerToast('Plate Updated', `Reference plate for ${model.name} was successfully updated.`)
-    } catch (err) {
-      console.error('Failed to upload character plate:', err)
-      triggerToast('Upload Failed', err.message)
-    } finally {
-      uploadingModelId.value = null
-    }
+    await sendPlatePayload(model, { base64Data: event.target.result })
   }
   reader.onerror = () => {
     uploadingModelId.value = null

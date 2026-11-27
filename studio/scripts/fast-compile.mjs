@@ -23,6 +23,7 @@ import sharp from 'sharp'
 import { VideoService } from '../server/services/videoService.js'
 import { ImageService } from '../server/services/imageService.js'
 import { TtsService } from '../server/services/ttsService.js'
+import { ReleaseLogService } from '../server/services/releaseLogService.js'
 import { MotionEngine } from '../server/services/motionEngine.js'
 import { ActivityLogService } from '../server/services/activityLogService.js'
 import { PackagingService } from '../server/services/packagingService.js'
@@ -126,6 +127,8 @@ const parseCliArgs = (argv) => {
     actNumber: null,
     skipExisting: false,
     fresh: false,
+    showAll: false,
+    withAudio: false,
     cpuMux: false,
     stitch: true,
     dryRun: false,
@@ -150,6 +153,10 @@ const parseCliArgs = (argv) => {
       opts.skipExisting = true
     } else if (a === '--fresh') {
       opts.fresh = true
+    } else if (a === '--all') {
+      opts.showAll = true
+    } else if (a === '--with-audio' || a === '--sync-audio') {
+      opts.withAudio = true
     } else if (a === '--cpu-mux') {
       opts.cpuMux = true
     } else if (a === '--no-stitch') {
@@ -572,21 +579,33 @@ const getEpisodeReadiness = async (franchiseId, episodeId) => {
     }
   }
 
+  const scriptPath = path.join(epDir, '01_Episode_Script.md')
+  const hasScript = fsSync.existsSync(scriptPath)
+  const hasAudioFile = fsSync.existsSync(audioPath)
+  const hasSrtFile = fsSync.existsSync(srtPath)
+  let audioStale = false
+  if (hasScript && (hasAudioFile || hasSrtFile)) {
+    const scriptMtime = fsSync.statSync(scriptPath).mtimeMs
+    if (hasAudioFile && fsSync.statSync(audioPath).mtimeMs < scriptMtime) audioStale = true
+    if (hasSrtFile && fsSync.statSync(srtPath).mtimeMs < scriptMtime) audioStale = true
+  }
+
   return {
-    hasScript: fsSync.existsSync(path.join(epDir, '01_Episode_Script.md')),
+    hasScript,
     hasMatrix: fsSync.existsSync(path.join(epDir, '02_Prompt_Matrix.md')),
     expectedCount,
     imageCount: imgFiles.length,
     missingTags,
-    hasAudio: fsSync.existsSync(audioPath),
-    hasSrt: fsSync.existsSync(srtPath),
+    hasAudio: hasAudioFile && !audioStale,
+    hasSrt: hasSrtFile && !audioStale,
+    audioStale,
     hasMaster: fsSync.existsSync(masterPath)
   }
 }
 
-const generateAudioAndTelemetry = async (franchiseId, episodeId, voice) => {
+const generateAudioAndTelemetry = async (franchiseId, episodeId, voice, force = false) => {
   console.log(`\n▶ Synthesizing EdgeTTS audio + SRT for ${franchiseId}/${episodeId} (voice: ${voice})...`)
-  const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, { force: false })
+  const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, { force })
   const epDir = path.join(franchisesDir, franchiseId, episodeId)
   const sceneDurations = {}
   for (const f of result.files || []) {
@@ -660,6 +679,7 @@ const runInteractiveWizard = async (opts) => {
     if (franchiseDirs.length === 0) throw new Error(`No Series_* folders found in ${franchisesDir}`)
 
     const retiredSeriesPrefixes = ['Series_01_', 'Series_02_', 'Series_03_']
+    const releaseLog = await ReleaseLogService.loadLog()
 
     console.log('\nSelect Series:')
     for (let i = 0; i < franchiseDirs.length; i++) {
@@ -674,7 +694,8 @@ const runInteractiveWizard = async (opts) => {
             ? (await fs.readdir(path.join(franchisesDir, fId, ep.name, 'images'))).filter(f => /\.(jpg|jpeg|png)$/i.test(f)).length
             : 0
           const hasMaster = fsSync.existsSync(VideoService.getMasterVideoPath(fId, ep.name))
-          if (imgs > 0 && !hasMaster) pendingCount++
+          const epLog = ReleaseLogService.getEpisodeEntry(releaseLog, fId, ep.name)
+          if (imgs > 0 && !hasMaster && !epLog?.isLoggedCompiled) pendingCount++
         }
       }
       const badge = pendingCount > 0 ? ` [⏳ ${pendingCount} pending]` : ''
@@ -688,24 +709,45 @@ const runInteractiveWizard = async (opts) => {
     }
     const franchiseId = franchiseDirs[sIdx]
 
-    const epDirs = (await fs.readdir(path.join(franchisesDir, franchiseId), { withFileTypes: true }))
+    const allEpDirs = (await fs.readdir(path.join(franchisesDir, franchiseId), { withFileTypes: true }))
       .filter(d => d.isDirectory() && /^EP\d+/i.test(d.name))
       .map(d => d.name)
       .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
 
-    if (epDirs.length === 0) throw new Error(`No EP* folders found in ${franchiseId}`)
+    if (allEpDirs.length === 0) throw new Error(`No EP* folders found in ${franchiseId}`)
+
+    const allStatuses = []
+    for (const epId of allEpDirs) {
+      const st = await getEpisodeReadiness(franchiseId, epId)
+      const epLog = ReleaseLogService.getEpisodeEntry(releaseLog, franchiseId, epId)
+      allStatuses.push({ epId, st, epLog })
+    }
+
+    let visibleEntries = (!opts.showAll && !opts.fresh)
+      ? allStatuses.filter(item => item.st.hasMaster || !item.epLog?.isLoggedCompiled)
+      : allStatuses
+    const hiddenLoggedCount = allStatuses.length - visibleEntries.length
+    if (visibleEntries.length === 0) visibleEntries = allStatuses
+
+    const epDirs = visibleEntries.map(item => item.epId)
+    const epStatuses = visibleEntries.map(item => item.st)
 
     console.log(`\nEpisodes in ${franchiseId}:`)
+    if (hiddenLoggedCount > 0 && visibleEntries !== allStatuses) {
+      console.log(`  (${hiddenLoggedCount} compiled & pruned episode(s) hidden via RELEASE_LOG.md; pass --all to view)`)
+    }
     let defaultEpIdx = epDirs.length - 1
-    const epStatuses = []
-    for (let i = 0; i < epDirs.length; i++) {
-      const st = await getEpisodeReadiness(franchiseId, epDirs[i])
-      epStatuses.push(st)
+    for (let i = 0; i < visibleEntries.length; i++) {
+      const { epId, st, epLog } = visibleEntries[i]
       const imgLabel = st.expectedCount > 0 ? `${st.imageCount}/${st.expectedCount}` : `${st.imageCount}`
       const audLabel = st.hasAudio && st.hasSrt ? 'audio=OK' : 'audio=MISSING'
-      const masterLabel = st.hasMaster ? 'master=OK' : (st.imageCount > 0 ? '⏳ PENDING' : 'empty')
-      if (st.imageCount > 0 && !st.hasMaster) defaultEpIdx = i
-      console.log(`  [${i + 1}] ${epDirs[i]}  (imgs=${imgLabel}, ${audLabel}, ${masterLabel})`)
+      const masterLabel = st.hasMaster
+        ? 'master=OK'
+        : epLog?.isLoggedCompiled
+          ? `✓ LOGGED (${epLog.compiledAt || 'compiled'}, pruned)`
+          : (st.imageCount > 0 ? '⏳ PENDING' : 'empty')
+      if (st.imageCount > 0 && !st.hasMaster && !epLog?.isLoggedCompiled) defaultEpIdx = i
+      console.log(`  [${i + 1}] ${epId}  (imgs=${imgLabel}, ${audLabel}, ${masterLabel})`)
     }
 
     const eAns = (await prompt.ask(`\nEnter Episode # [default ${defaultEpIdx + 1}]: `)).trim()
@@ -737,11 +779,12 @@ const runInteractiveWizard = async (opts) => {
       }
     }
 
+    let pendingAudioVoice = null
     if (!status.hasAudio || !status.hasSrt) {
       const voice = await resolveBibleVoice(franchiseId)
-      const genAns = (await prompt.ask(`\nAudio/SRT missing. Generate EdgeTTS audio + SRT now (voice: ${voice})? [Y/n]: `)).trim().toLowerCase()
+      const genAns = (await prompt.ask(`\nAudio/SRT missing. Generate EdgeTTS audio + SRT now and auto-compile video after (voice: ${voice})? [Y/n]: `)).trim().toLowerCase()
       if (genAns === '' || genAns === 'y' || genAns === 'yes') {
-        await generateAudioAndTelemetry(franchiseId, episodeId, voice)
+        pendingAudioVoice = voice
       } else {
         throw new Error('Halted: cannot compile video without 01_Episode_Master.mp3 and SRT.')
       }
@@ -779,6 +822,11 @@ const runInteractiveWizard = async (opts) => {
       throw new Error(`Invalid compile mode selection: "${modeAns}"`)
     }
 
+    if (pendingAudioVoice) {
+      console.log('\n▶ All prompts complete — running Edge-TTS audio + auto-compiling video unattended...')
+      await generateAudioAndTelemetry(franchiseId, episodeId, pendingAudioVoice, Boolean(status.audioStale))
+    }
+
     return { franchiseId, episodeId }
   } finally {
     prompt.close()
@@ -806,6 +854,7 @@ Options:
   --batch SPEC      1-based batch index/range/list (e.g. 1, 1-4, 2,5,8)
   --skip-existing   Skip batches whose Preview MP4 is newer than all source images
   --fresh           Purge clip_cache and existing Batch Preview MP4s before compiling
+  --with-audio      Auto-generate Edge-TTS audio & SRT if missing (or with --fresh), then compile
   --cpu-mux         Use CPU libx264 for final batch mux instead of GPU h264_nvenc
   --no-stitch       Compile batch previews only; skip lossless Master stitch
   --no-subtitles    Skip burning SRT subtitles
@@ -839,8 +888,19 @@ if (isMainThread) {
     const masterAudioPath = path.join(audioDir, '01_Episode_Master.mp3')
     const srtPath = path.join(subtitlesDir, '01_Episode_Subtitles.srt')
 
+    if (opts.withAudio) {
+      const st = await getEpisodeReadiness(franchiseId, episodeId)
+      if (!st.hasAudio || !st.hasSrt || opts.fresh) {
+        const voice = await resolveBibleVoice(franchiseId)
+        console.log(`\n🎙️ [--with-audio] Generating Edge-TTS audio + SRT (voice: ${voice})...`)
+        await generateAudioAndTelemetry(franchiseId, episodeId, voice, Boolean(st.audioStale || opts.fresh))
+      } else {
+        console.log('\n🎙️ [--with-audio] Master audio & SRT already up to date -> proceeding to compilation.')
+      }
+    }
+
     if (!fsSync.existsSync(masterAudioPath)) {
-      throw new Error(`Missing master audio: ${masterAudioPath}. Generate Stage 2 Voiceover first.`)
+      throw new Error(`Missing master audio: ${masterAudioPath}. Generate Stage 2 Voiceover first (or pass --with-audio).`)
     }
 
     const existingImages = fsSync.existsSync(imagesDir) ? await fs.readdir(imagesDir) : []

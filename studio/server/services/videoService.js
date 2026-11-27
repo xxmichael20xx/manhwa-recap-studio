@@ -9,6 +9,7 @@ import { ImageService } from './imageService.js'
 import { TtsService } from './ttsService.js'
 import { ActivityLogService } from './activityLogService.js'
 import { MotionEngine } from './motionEngine.js'
+import { ReleaseLogService } from './releaseLogService.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -1246,6 +1247,18 @@ export class VideoService {
             })
           }
 
+          if (!isBatchCompile) {
+            try {
+              await ReleaseLogService.recordEpisodeCompile({
+                franchiseId,
+                episodeId,
+                videoPath: finalOutputPath
+              })
+            } catch (logErr) {
+              console.warn('[VideoService] Failed to update RELEASE_LOG.md:', logErr.message)
+            }
+          }
+
           ActivityLogService.success(
             'video', 
             isBatchCompile ? `Batch ${batchCode} Preview Compiled` : 'Master 1080p Video Compiled', 
@@ -1440,6 +1453,18 @@ export class VideoService {
               `⚡ Master assembly complete: ${effectiveFilename} losslessly joined from ${batchFiles.length} batches.`
             ]
           })
+          if (isFullEpisodeStitch) {
+            try {
+              await ReleaseLogService.recordEpisodeCompile({
+                franchiseId,
+                episodeId,
+                videoPath: standardMasterPath
+              })
+            } catch (logErr) {
+              console.warn('[VideoService] Failed to update RELEASE_LOG.md:', logErr.message)
+            }
+          }
+
           ActivityLogService.success(
             'video',
             'Master Video Stitched',
@@ -1907,6 +1932,16 @@ export class VideoService {
             await PackagingService.syncOmnibusMetadataToPackages(franchiseId, metadata)
           } catch (syncErr) {
             console.error('[VideoService] Auto-sync to YouTube packages failed:', syncErr.message)
+          }
+
+          try {
+            await ReleaseLogService.recordOmnibusCompile({
+              franchiseId,
+              masterFile: outName,
+              metadata
+            })
+          } catch (logErr) {
+            console.warn('[VideoService] Failed to update RELEASE_LOG.md for omnibus:', logErr.message)
           }
 
           ActivityLogService.success(

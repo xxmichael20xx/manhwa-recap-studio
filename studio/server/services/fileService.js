@@ -1,7 +1,8 @@
-import fs from 'fs/promises'
+﻿import fs from 'fs/promises'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { AntiSlopValidator } from './antiSlopValidator.js'
+import { ReleaseLogService } from './releaseLogService.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -61,6 +62,7 @@ export class FileService {
 
   static async getFranchises() {
     try {
+      const releaseLog = await ReleaseLogService.loadLog()
       const entries = await fs.readdir(franchisesDir, { withFileTypes: true })
       const franchises = []
 
@@ -96,7 +98,7 @@ export class FileService {
           }
 
           if (seriesBibleContent) {
-            const titleMatch = seriesBibleContent.match(/Official Title:\*{0,2}\s*\*?([^\r\n*]+)\*?/) || seriesBibleContent.match(/^#\s+[🏹🎬⚔️🔥⚡]?\s*Series\s+\d+:\s*([^\r\n]+)/m)
+            const titleMatch = seriesBibleContent.match(/Official Title:\*{0,2}\s*\*?([^\r\n*]+)\*?/) || seriesBibleContent.match(/^#\s+[ðŸ¹ðŸŽ¬âš”ï¸ðŸ”¥âš¡]?\s*Series\s+\d+:\s*([^\r\n]+)/m)
             if (titleMatch) {
               franchiseDisplayName = titleMatch[1].trim()
             }
@@ -159,7 +161,7 @@ export class FileService {
               let episodeDisplayName = sub.name.replace(/_/g, ' ')
               if (scriptContent) {
                 // 1. Prioritise explicit Episode / EP title line anywhere in the header (e.g. "# Episode 04: ...", "## Episode 05: ...", "# EP01: ...")
-                const explicitEpMatch = scriptContent.match(/^#{1,3}\s*(?:Episode\s+\d+|EP\d+)[:\s–—-]+[^\r\n]+/im)
+                const explicitEpMatch = scriptContent.match(/^#{1,3}\s*(?:Episode\s+\d+|EP\d+)[:\sâ€“â€”-]+[^\r\n]+/im)
                 if (explicitEpMatch) {
                   episodeDisplayName = explicitEpMatch[0].replace(/^#{1,3}\s*/, '').trim()
                 } else {
@@ -172,10 +174,10 @@ export class FileService {
 
                 // 3. Defensive sanitisation: strip any surrogate emojis, orphaned surrogates, or replacement chars
                 episodeDisplayName = episodeDisplayName
-                  .replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, '') // Remove 4-byte surrogate emojis (like 🎬)
+                  .replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, '') // Remove 4-byte surrogate emojis (like ðŸŽ¬)
                   .replace(/[\uD800-\uDFFF]/g, '')                // Remove orphaned low/high surrogates
                   .replace(/\uFFFD/g, '')                         // Remove replacement characters
-                  .replace(/^[\s\-_:•—–]+/, '')                   // Remove leading punctuation
+                  .replace(/^[\s\-_:â€¢â€”â€“]+/, '')                   // Remove leading punctuation
                   .trim()
               }
 
@@ -196,12 +198,24 @@ export class FileService {
               const scriptScenesMatch = scriptContent ? scriptContent.match(/\[IMG_\d+\]/g) : null
               const scenesCount = scenesMatch ? scenesMatch.length : (scriptScenesMatch ? scriptScenesMatch.length : 0)
 
+              const epLog = ReleaseLogService.getEpisodeEntry(releaseLog, entry.name, sub.name)
+              const isLoggedCompiled = Boolean(epLog?.isLoggedCompiled)
+              const isLoggedDone = Boolean(epLog?.isLoggedDone)
+              const isPrunedVideo = !hasCompiledVideo && isLoggedCompiled
+
               episodes.push({
                 id: sub.name,
                 name: episodeDisplayName,
                 hasScript: !!scriptContent,
                 hasPrompts: !!promptMatrixContent,
                 hasCompiledVideo,
+                isLoggedCompiled,
+                isLoggedDone,
+                isPrunedVideo,
+                loggedStatus: epLog?.status || null,
+                loggedCompiledAt: epLog?.compiledAt && epLog.compiledAt !== '—' ? epLog.compiledAt : null,
+                loggedFinishedAt: epLog?.finishedAt && epLog.finishedAt !== '—' ? epLog.finishedAt : null,
+                loggedRuntime: epLog?.runtime && epLog.runtime !== '—' ? epLog.runtime : null,
                 videoSizeFormatted,
                 audioCount,
                 audioDurationFormatted,
@@ -307,6 +321,11 @@ export class FileService {
       audioTelemetry = JSON.parse(await fs.readFile(path.join(epPath, 'audio', 'audio_telemetry.json'), 'utf-8'))
     } catch (e) {}
 
+    const releaseLog = await ReleaseLogService.loadLog()
+    const epLog = ReleaseLogService.getEpisodeEntry(releaseLog, franchiseId, episodeId)
+    const isLoggedCompiled = Boolean(epLog?.isLoggedCompiled)
+    const isPrunedVideo = !hasCompiledVideo && isLoggedCompiled
+
     return {
       audioTelemetry,
       franchiseId,
@@ -315,6 +334,11 @@ export class FileService {
       promptMatrix,
       audioFiles,
       hasCompiledVideo,
+      isLoggedCompiled,
+      isPrunedVideo,
+      loggedStatus: epLog?.status || null,
+      loggedCompiledAt: epLog?.compiledAt && epLog.compiledAt !== '—' ? epLog.compiledAt : null,
+      loggedRuntime: epLog?.runtime && epLog.runtime !== '—' ? epLog.runtime : null,
       videoStats,
       audit,
       format
@@ -482,12 +506,12 @@ export class FileService {
     if (!epData.script) throw new Error('Episode script not found.')
 
     // Extract scenes and prompts from script
-    const sceneRegex = /### Scene \d+: ([^\n]+) \(([^\)]+)\)[\s\S]*?(?:Prompt Tag:\s*([^\n]+)|Visual Prompt \[([^\]]+)\]:\s*([^\n]+))[\s\S]*?Voiceover:\s*([\s\S]*?)(?=(?:### Scene|\Z|## 🎙️ Act))/g
+    const sceneRegex = /### Scene \d+: ([^\n]+) \(([^\)]+)\)[\s\S]*?(?:Prompt Tag:\s*([^\n]+)|Visual Prompt \[([^\]]+)\]:\s*([^\n]+))[\s\S]*?Voiceover:\s*([\s\S]*?)(?=(?:### Scene|\Z|## ðŸŽ™ï¸ Act))/g
     
     // Fallback simple line-by-line extractor for prompt tags
     const promptMatches = [...epData.script.matchAll(/Visual Prompt \[([^\]]+)\]:\s*\`?([^\`\n]+)\`?/g)]
     
-    let markdownTable = `# 🖼️ Episode Visual Prompt Matrix\n## Franchise: ${franchiseId.replace(/_/g, ' ')} | Episode: ${episodeId}\n\n`
+    let markdownTable = `# ðŸ–¼ï¸ Episode Visual Prompt Matrix\n## Franchise: ${franchiseId.replace(/_/g, ' ')} | Episode: ${episodeId}\n\n`
     markdownTable += `> **Character Anchor:** \`${characterAnchor || 'Ethan Drake --cref [CHARACTER_URL] --cw 80'}\`\n\n`
     markdownTable += `| Tag | Midjourney / Fooocus Prompt String |\n| :--- | :--- |\n`
 

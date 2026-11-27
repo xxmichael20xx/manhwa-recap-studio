@@ -1,6 +1,7 @@
 # 📊 Manhwa Recap Studio — Master Production & Release Tracker
 
-> **Last Auto-Synced:** `2026-11-20 08:11` via `node studio/scripts/tracker.js`  
+> **Last Auto-Synced:** `2026-11-27 21:19` via `node studio/scripts/tracker.js`  
+> **Persistent Ledger:** [RELEASE_LOG.md](file:///C:/Users/MIchaelangelo/Documents/My%20Brand/02_Ventures%20&%20Digital%20Products/Manhwa%20Recap%20Studio/01_Franchises/RELEASE_LOG.md) (survives local MP4/image deletion)  
 > **Trigger Skill:** `/tracker` (`.agents/skills/manhwa-tracker/SKILL.md`)
 
 ---
@@ -9,30 +10,35 @@
 
 | Priority | Series | Format | Completed on Disk | Total Scenes | Latest Omnibus Runtime | Last Compiled / Published | Time Since Upload | Next Up |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 🔥 **#1 (Overdue)** | **Series 04:** *The Billion Year Sovereign* | `9:16` | `EP01 – EP15` | 3,144 | `04:30:29` | **2026-11-12 08:18** | **8 days ago** | **`EP16`** |
-| ⚡ **#2 (Due Soon)** | **Series 05:** *The Fourth Magius* | `9:16` | `EP01 – EP07` | 1,680 | `03:35:55` | **2026-11-13 12:29** | **6.8 days ago** | **`EP08`** |
-| 🟢 **#3** | **Series 06:** *The Archmage Engineer* | `9:16` | `EP01 – EP05` | 1,392 | `03:57:22` | **2026-11-15 01:21** | **5.3 days ago** | **`EP06`** |
-| 🟢 **#4** | **Series 07:** *The Obsidian Spellsword* | `16:9` | `EP01 – EP07` | 1,344 | `01:38:39` | **2026-11-17 12:29** | **2.8 days ago** | **`EP08`** |
+| 🔥 **#1 (Overdue)** | **Series 12:** *Chrono Harvest Origin Assassin* | `16:9` | `None` | 0 | — | Never | N/A | **`EP01`** |
+| ⚡ **#2 (Due Soon)** | **Series 05:** *The Fourth Magius* | `16:9` | `EP01 – EP10` | 2,256 | `01:24:54` | **2026-11-20** | **7.4 days ago** | **`EP11`** |
+| 🟢 **#3** | **Series 11:** *Proficiency Multiplier Archmage* | `16:9` | `EP01 – EP04` | 576 | `01:16:37` | **2026-11-22 23:17** | **4.9 days ago** | **`EP05`** |
+| 🟢 **#4** | **Series 10:** *Consecutive Hit Resonance* | `16:9` | `EP01 – EP04` | 576 | `01:15:22` | **2026-11-25 22:54** | **1.9 days ago** | **`EP05`** |
+| 🟢 **#5** | **Series 04:** *The Billion Year Sovereign* | `9:16` | `EP01 – EP20` | 3,834 | `01:40:23` | **2026-11-27 19:43** | **0.1 days ago** | **`EP21`** |
 
 ---
 
 ## 🧠 Active Brainstorming & Story Pivot Notes
 
-### 🎬 Series 04: *The Billion Year Sovereign* (Next: `EP16`)
-- **Latest Master File:** `Series_04_The_Billion_Year_Sovereign_tier2_Master_20261112_0813_1080p.mp4` (04:30:29)
-- **Current Direction / Notes:** Arc 4 Pivot Locked in Series_Bible.md: Phase 3 Planetary Crust Lock finished at EP09 end; EP10 starts with Planetary Dampening & Identity Cloak OFF, zero grocery/noodle gags, and Project Samsara 10-year Defense Council + Starfall spectrometer conspiracy reveal.
+### 🎬 Series 12: *Chrono Harvest Origin Assassin* (Next: `EP01`)
+- **Latest Master File:** `None` (N/A)
+- **Current Direction / Notes:** Standard progression per Series_Bible.md.
 
-### 🎬 Series 05: *The Fourth Magius* (Next: `EP08`)
-- **Latest Master File:** `Series_05_The_Fourth_Magius_tier2_Master_20261113_1223_1080p.mp4` (03:35:55)
-- **Current Direction / Notes:** EP01-EP07 compiled (03:35:55). Next up: EP08.
+### 🎬 Series 05: *The Fourth Magius* (Next: `EP11`)
+- **Latest Master File:** `Series_05_The_Fourth_Magius_Act3_Master_20261120_2204_1080p.mp4` (01:24:54)
+- **Current Direction / Notes:** Act 3 (EP08–EP10, 01:24:54) compiled & published Nov 20. Next up: EP11 (Act 4 Start).
 
-### 🎬 Series 06: *The Archmage Engineer* (Next: `EP06`)
-- **Latest Master File:** `Series_06_The_Archmage_Engineer_tier2_Master_20261115_0117_1080p.mp4` (03:57:22)
-- **Current Direction / Notes:** EP01-EP02 compiled (02:54:55). Next up: EP03 (Clean up empty duplicate EP01 scaffold folders when starting EP03).
+### 🎬 Series 11: *Proficiency Multiplier Archmage* (Next: `EP05`)
+- **Latest Master File:** `Series_11_Proficiency_Multiplier_Archmage_Act1_Master_20261122_2317_1080p.mp4` (01:16:37)
+- **Current Direction / Notes:** Act 1 (EP01–EP04, 01:16:37) compiled Nov 22. Next up: EP05 (Act 2 — C-Rank Imperial Spire & 50x Quota).
 
-### 🎬 Series 07: *The Obsidian Spellsword* (Next: `EP08`)
-- **Latest Master File:** `Series_07_The_Obsidian_Spellsword_Act2_Master_20261117_1226_1080p.mp4` (01:38:39)
-- **Current Direction / Notes:** Act 1 (EP01-EP03, 01:57:17) compiled in 16:9 Full-Bleed Landscape. Next up: EP04 (Act 2 Start).
+### 🎬 Series 10: *Consecutive Hit Resonance* (Next: `EP05`)
+- **Latest Master File:** `Series_10_Act_1_Part_1_EP01-EP04_1080p.mp4` (01:15:22)
+- **Current Direction / Notes:** Act 1 (Part 1, EP01–EP04, 01:15:22, Concept C PART 1 thumb locked) compiled & packaged Nov 25. Next up: EP05 (Act 2 — 72h Academy Ranked Duels vs Freya Ashworth & Lord Julian Mercer; Tier 2 1,500% Crit).
+
+### 🎬 Series 04: *The Billion Year Sovereign* (Next: `EP21`)
+- **Latest Master File:** `Series_04_The_Billion_Year_Sovereign_Act5_Master_20261127_1943_1080p.mp4` (01:40:23)
+- **Current Direction / Notes:** Act 5 / Season 1 Finale (EP16–EP20, 01:40:23) compiled & published Nov 27. Next up: EP21 (Act 6 — Higher-Dimension Ascension Trial).
 
 ---
 
@@ -43,7 +49,7 @@
 | **Series 01** | *The Singularity Protocol* | 🔴 **DROPPED** | `EP01` | Archived / Dropped after EP01. |
 | **Series 02** | *The Omniscient Dungeon Sovereign* | 🔴 **DROPPED** | `EP01` | Archived / Dropped after EP01. |
 | **Series 03** | *Transmigrated Game Architect* | ✅ **COMPLETED** | `EP01 – EP05` | Full Series Completed (EP01 - EP05 Master). |
-| **Series 08** | *Cursed Iron Sword 999 Regressions* | 📝 **PLANNING** | `None` | Blueprint #3 planning dossier ready for review (zero episodes/images). |
-| **Series 09** | *Cash VR Root Admin Merge* | 📝 **PLANNING** | `None` | Blueprint #15 planning dossier ready for review (zero episodes/images). |
-| **Series 10** | *Consecutive Hit Resonance* | 📝 **PLANNING** | `None` | Blueprint #24 planning dossier ready for review (zero episodes/images). |
-| **Series 11** | *Proficiency Multiplier Archmage* | 📝 **PLANNING** | `None` | Blueprint #29 planning dossier ready for review (zero episodes/images). |
+| **Series 06** | *The Archmage Engineer* | 🔴 **DROPPED** | `EP01 – EP05` | Paused / Dropped after EP05 (40 views on EP1-5 after 5d on @RecapRunic). Replaced by Series 08. |
+| **Series 07** | *The Obsidian Spellsword* | 🔴 **DROPPED** | `None` | Part 2 (Act 2 EP04–EP07, 01:38:39) published Nov 17. Active 16:9 ongoing series: EP08 (Act 3 Start). |
+| **Series 08** | *Cursed Iron Sword 999 Regressions* | 🔴 **DROPPED** | `None` | Initializing (World Setting Visual Selection Gate in progress before Stage 1 Vault & EP01). |
+| **Series 09** | *Cash VR Root Admin Merge* | 🔴 **DROPPED** | `None` | Blueprint #15 planning dossier ready for review (zero episodes/images). |

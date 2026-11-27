@@ -74,8 +74,8 @@ static formatTimestamp(seconds) {
       try {
         const content = fsSync.readFileSync(lockedPkgPath, 'utf-8')
 
-        // Pattern A: > **Canonical Series Title:** *Title* or Title
-        const canonMatch = content.match(/>\s*\*\*Canonical Series Title:\*\*\s*\*?([^\r\n*]+)\*?/i)
+        // Pattern A: > **Canonical Series Title:** *Title* or > **Base Locked Title:** `Title`
+        const canonMatch = content.match(/>\s*\*\*(?:Canonical Series Title|Base Locked Title[^*]*):\*\*\s*[*`]?([^\r\n*`]+)[*`]?/i)
         if (canonMatch && canonMatch[1].trim()) {
           return canonMatch[1].trim()
         }
@@ -1533,13 +1533,13 @@ static formatTimestamp(seconds) {
 
     const entries = await fs.readdir(omnibusDir).catch(() => [])
     const mp4Files = entries.filter(f => /\.mp4$/i.test(f))
-    if (mp4Files.length === 0) return []
-
     const mp4Set = new Set(mp4Files)
     const jsonFiles = entries.filter(f => /_metadata\.json$/i.test(f))
+    if (mp4Files.length === 0 && jsonFiles.length === 0) return []
 
-    // Map each existing .mp4 filename -> merged metadata (preferring <basename>_metadata.json > act_*_metadata.json > omnibus_metadata.json)
+    // Map each .mp4 filename (present or pruned) -> merged metadata (preferring <basename>_metadata.json > act_*_metadata.json > omnibus_metadata.json)
     const metaByMp4 = new Map()
+    const jsonMtimeByMp4 = new Map()
     const priorityOf = (jsonName) => {
       if (jsonName === 'omnibus_metadata.json') return 1
       if (/^act_\d+_metadata\.json$/i.test(jsonName)) return 2
@@ -1550,15 +1550,21 @@ static formatTimestamp(seconds) {
     for (const jf of sortedJsons) {
       const fullPath = path.join(omnibusDir, jf)
       let parsed = null
+      let jStat = null
       try {
         parsed = JSON.parse(await fs.readFile(fullPath, 'utf-8'))
+        jStat = await fs.stat(fullPath)
       } catch (_) {
         continue
       }
-      if (!parsed || !parsed.filename || !mp4Set.has(parsed.filename)) continue
+      if (!parsed || !parsed.filename) continue
       const existing = metaByMp4.get(parsed.filename) || {}
       metaByMp4.set(parsed.filename, { ...existing, ...parsed })
+      if (jStat) jsonMtimeByMp4.set(parsed.filename, jStat.mtimeMs)
     }
+
+    const targetFilenames = [...new Set([...mp4Files, ...metaByMp4.keys()])]
+    if (targetFilenames.length === 0) return []
 
     const lockedPkgPath = path.join(franchiseDir, '00_Series_Bible_and_Character_DNA', 'YouTube_Locked_Package.md')
     const lockedPkgText = fsSync.existsSync(lockedPkgPath)
@@ -1566,15 +1572,16 @@ static formatTimestamp(seconds) {
       : ''
 
     const pad2 = n => String(n).padStart(2, '0')
-    const releases = []
+    const rawReleases = []
 
-    for (const mp4Name of mp4Files) {
+    for (const mp4Name of targetFilenames) {
       const fullMp4Path = path.join(omnibusDir, mp4Name)
-      let stat
-      try {
-        stat = await fs.stat(fullMp4Path)
-      } catch (_) {
-        continue
+      let stat = null
+      const hasVideoOnDisk = mp4Set.has(mp4Name)
+      if (hasVideoOnDisk) {
+        try {
+          stat = await fs.stat(fullMp4Path)
+        } catch (_) {}
       }
 
       const meta = metaByMp4.get(mp4Name) || {}
@@ -1593,13 +1600,15 @@ static formatTimestamp(seconds) {
       const endEp = actInfo.endEp || meta.endEp || startEp
       const rangeLabel = `EP${pad2(startEp)}–EP${pad2(endEp)}`
       const cadence = this.detectReleaseCadence(franchiseId, startEp, endEp, actInfo.actNumber, lockedPkgText)
+      const fallbackMtime = meta.generatedAt ? new Date(meta.generatedAt).getTime() : (jsonMtimeByMp4.get(mp4Name) || 0)
 
-      releases.push({
+      rawReleases.push({
         id: `mp4:${mp4Name}`,
         filename: mp4Name,
-        fileSize: stat.size,
-        fileSizeFormatted: this.formatFileSize(stat.size),
-        mtime: stat.mtimeMs,
+        hasVideoOnDisk: Boolean(stat),
+        fileSize: stat ? stat.size : 0,
+        fileSizeFormatted: stat ? this.formatFileSize(stat.size) : 'Pruned',
+        mtime: stat ? stat.mtimeMs : fallbackMtime,
         actNumber: actInfo.actNumber || 1,
         actTitle: actInfo.title || `Act ${actInfo.actNumber || 1}`,
         startEp,
@@ -1613,12 +1622,19 @@ static formatTimestamp(seconds) {
         totalDurationFormatted: meta.totalDurationFormatted || 'Unknown',
         finalTimestampFormatted: meta.finalTimestampFormatted || this.formatTimestamp(meta.totalDurationSeconds || 0),
         chapters,
-        downloadUrl: `/api/franchises/${franchiseId}/omnibus-stream?file=${encodeURIComponent(mp4Name)}`,
+        downloadUrl: stat ? `/api/franchises/${franchiseId}/omnibus-stream?file=${encodeURIComponent(mp4Name)}` : null,
         metadata: meta
       })
     }
 
-    return releases.sort((a, b) => (b.endEp - a.endEp) || (b.mtime - a.mtime))
+    // Keep newest release per rangeLabel (preferring on-disk MP4s if present) to avoid duplicate pruned test builds
+    const deduped = new Map()
+    for (const rel of rawReleases.sort((a, b) => (Number(b.hasVideoOnDisk) - Number(a.hasVideoOnDisk)) || (b.mtime - a.mtime))) {
+      const k = `${rel.actNumber}:${rel.rangeLabel}`
+      if (!deduped.has(k)) deduped.set(k, rel)
+    }
+
+    return [...deduped.values()].sort((a, b) => (b.endEp - a.endEp) || (b.mtime - a.mtime))
   }
 
   /**
