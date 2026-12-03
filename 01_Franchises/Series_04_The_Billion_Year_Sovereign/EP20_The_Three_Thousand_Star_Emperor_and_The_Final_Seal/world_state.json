@@ -1,0 +1,187 @@
+{
+  "episodeId": "EP20_The_Three_Thousand_Star_Emperor_and_The_Final_Seal",
+  "franchiseId": "Series_04_The_Billion_Year_Sovereign",
+  "generatedAt": "2026-11-27T05:07:29.931Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "daylight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "arbiter_tai_cang": "clean signature standard attire",
+    "lu_chen": "clean signature standard attire",
+    "three_thousand_star_emperor": "50-year-old supreme outer-realm celestial monarch, tall regal muscular build, cascading waist-length silver-gold hair crowned by a jagged floating star-halo crest, piercing twin-ring radiant gold eyes, imperious cold expression, ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves",
+    "marshal_lei_gang": "clean signature standard attire",
+    "jiang_qingxue": "clean signature standard attire",
+    "ye_xingchen": "clean signature standard attire",
+    "wang_bao": "clean signature standard attire",
+    "grandmaster_shen": "clean signature standard attire"
+  },
+  "held_props": {
+    "heavenly_dao_simulator_hud": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes.",
+      "notes": "Locked across all episode scenes: Heavenly Dao Simulator Interface."
+    },
+    "heaven_earth_golden_stele": {
+      "canonical_name": "Heaven-Earth Golden Stele",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "celestial_star_astrolabe": {
+      "canonical_name": "Celestial Star Astrolabe",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_hover_tank": {
+      "canonical_name": "Aegis Tactical Hover-Tank",
+      "container": null,
+      "visual_form": "Unmanned futuristic Defense Council matte dark-titanium anti-gravity hover-tank armed with twin cyan electromagnetic railguns.",
+      "notes": "Locked across all episode scenes: Aegis Tactical Hover-Tank."
+    },
+    "starfall_telemetry_relay_core": {
+      "canonical_name": "Starfall Telemetry Relay Core",
+      "container": null,
+      "visual_form": "tall octagonal matte obsidian-black titanium telemetry monolith plinth with recessed panel bevels and brushed brass base conduits, crowned by circular spoked brass mount and three concentric brushed-gold gimbal rings suspending a faceted glowing violet starlight crystal prism inside pale-cyan concentric holographic geometric radar circuit arcs",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "primordial_sovereign_decree_seal": {
+      "canonical_name": "Primordial Sovereign Decree Seal",
+      "container": null,
+      "visual_form": "octagonal matte black-obsidian and brushed-gold imperial decree seal bordered by sculpted brushed-gold dragons coiled around eight edges and gold trigram bars along dark bevels, centered on a dark obsidian glass mirror enclosing a radiant faceted eight-pointed golden starlight core crystal with golden motes inside three concentric pale-gold geometric compass halo rings",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "star_court_imperial_scepter": {
+      "canonical_name": "Star-Court Imperial Scepter",
+      "container": null,
+      "visual_form": "single straight tall brushed-gold and midnight-obsidian imperial ceremonial scepter crowned by three interlocking golden armillary rings cradling a glowing white-gold star core",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_tactical_hover_tank": {
+      "canonical_name": "Aegis Tactical Hover-Tank",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "heavenly_dao_simulator_interface": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_006",
+      "to_scene": "IMG_008",
+      "holder_id": "three_thousand_star_emperor",
+      "prop_token": "@{Star-Court Imperial Scepter}"
+    },
+    {
+      "from_scene": "IMG_011",
+      "to_scene": "IMG_012",
+      "holder_id": "jiang_qingxue",
+      "prop_token": "@{Celestial Star Astrolabe}"
+    },
+    {
+      "from_scene": "IMG_013",
+      "to_scene": "IMG_029",
+      "holder_id": "three_thousand_star_emperor",
+      "prop_token": "@{Star-Court Imperial Scepter}"
+    },
+    {
+      "from_scene": "IMG_031",
+      "to_scene": "IMG_036",
+      "holder_id": "three_thousand_star_emperor",
+      "prop_token": "@{Star-Court Imperial Scepter}"
+    },
+    {
+      "from_scene": "IMG_042",
+      "to_scene": "IMG_052",
+      "holder_id": "three_thousand_star_emperor",
+      "prop_token": "@{Star-Court Imperial Scepter}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "arbiter_tai_cang",
+        "from_scene": 1,
+        "to_scene": 18,
+        "state": "broken_celestial_robes",
+        "dna_append": "broken celestial robes",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "arbiter_tai_cang",
+        "from_scene": 19,
+        "to_scene": 114,
+        "state": "broken_celestial_robes",
+        "dna_append": "broken celestial robes",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "three_thousand_star_emperor",
+        "from_scene": 53,
+        "to_scene": 74,
+        "state": "cracked_regalia",
+        "dna_append": "broken floating star-halo crest, cracked right golden phoenix pauldron, torn deep-indigo hem, bruised cheek",
+        "strip_patterns": [
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 63,
+        "to_scene": 114,
+        "state": "singed_cuffs",
+        "dna_append": "oversized charcoal-black streetwear pullover hoodie with frayed singed cuffs covering wrists, dark casual utility trousers, minimalist white sneakers",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with loose sleeves covering wrists, dark casual utility trousers, minimalist white sneakers"
+        ]
+      },
+      {
+        "entity_id": "three_thousand_star_emperor",
+        "from_scene": 75,
+        "to_scene": 114,
+        "state": "shattered_pauldrons_extinguished",
+        "dna_append": "ornate deep-indigo celestial emperor battle robes with extinguished blackened starlight glyphs, broken left and right golden phoenix shoulder pauldrons, torn crimson silk inner sash, dark armored greaves, broken floating star-halo crest, bruised cheek",
+        "strip_patterns": [
+          "ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "star_court_imperial_scepter",
+        "from_scene": 52,
+        "to_scene": 114,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "glowing white-gold star core"
+        ],
+        "dna_append": "fractured brushed-gold shaft with extinguished dark star core and bent armillary rings lying broken on marble",
+        "forbidden_terms": [
+          "glowing white-gold star core"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

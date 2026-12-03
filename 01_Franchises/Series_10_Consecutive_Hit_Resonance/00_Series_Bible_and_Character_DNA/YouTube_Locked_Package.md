@@ -1,69 +1,72 @@
+> **Canonical Series Title:** My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks  
 # 🔒 Locked YouTube Master Package: Series 10 (Consecutive Hit Resonance)
 
 > **Source of Truth Invariant:** This file is the single locked ground-truth template for all YouTube titles, descriptions, and thumbnails across Series 10.
 > **Zero Regeneration Law:** Agents and Studio services MUST NEVER rewrite the synopsis, community question, music attribution, disclaimer, or canonical title.
 > **Discrete Act / Part Release Model (Series 07+):**
-> - **Part 1 (Act 1 Feature):** Title prefix `(Part 1)` | Badge `PART 1` | Covers Episodes 01 - 03.
-> - **Part 2 (Act 2 Feature):** Title prefix `(Part 2)` | Badge `PART 2` | Covers Episodes 04 - 07.
-> - **Part 3 (Act 3 Feature):** Title prefix `(Part 3)` | Badge `PART 3` | Covers Episodes 08 - 11.
-> - **Part 4 (Act 4 Feature):** Title prefix `(Part 4)` | Badge `PART 4` | Covers Episodes 12 - 14.
-> - **Part 5 (Act 5 Feature):** Title prefix `(Part 5)` | Badge `PART 5` | Covers Episodes 15 - 18.
+> - **Part 1 (Act 1 Feature):** Title prefix `(Part 1)` | Badge `PART 1` | Covers Episodes 01 - 04 (Pure RPG Gate Grind).
+> - **Part 2 (Act 2 Feature):** Title prefix `(Part 2)` | Badge `PART 2` | Covers Episodes 05 - 08 (Academy Duels & Counter-Combo Tactics).
+> - **Part 3 (Act 3 Feature):** Title prefix `(Part 3)` | Badge `PART 3` | Covers Episodes 09 - 12.
+> - **Part 4 (Act 4 Feature):** Title prefix `(Part 4)` | Badge `PART 4` | Covers Episodes 13 - 15.
+> - **Part 5 (Act 5 Feature):** Title prefix `(Part 5)` | Badge `PART 5` | Covers Episodes 16 - 18.
 > - **Complete (Full Series Marathon):** Title prefix `(Complete)` | Badge `COMPLETE`.
 
 ---
 
 ## 🏷️ 1. Locked Canonical Master Title
 
-**Base Locked Title (75 chars):**
+**Base Locked Title (74 chars):**
 ```text
-My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks
+My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks
 ```
 
-- **Part 1 (`Act 1`):** `(Part 1) My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks` *(84 chars)*
-- **Part 2 (`Act 2`):** `(Part 2) My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks` *(84 chars)*
-- **Part 3 (`Act 3`):** `(Part 3) My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks` *(84 chars)*
-- **Part 4 (`Act 4`):** `(Part 4) My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks` *(84 chars)*
-- **Part 5 (`Act 5`):** `(Part 5) My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks` *(84 chars)*
-- **Complete (`Marathon`):** `(Complete) My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks` *(86 chars)*
+- **Part 1 (`Act 1`):** `(Part 1) My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks` *(83 chars)*
+- **Part 2 (`Act 2`):** `(Part 2) My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks` *(83 chars)*
+- **Part 3 (`Act 3`):** `(Part 3) My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks` *(83 chars)*
+- **Part 4 (`Act 4`):** `(Part 4) My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks` *(83 chars)*
+- **Part 5 (`Act 5`):** `(Part 5) My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks` *(83 chars)*
+- **Complete (`Marathon`):** `(Complete) My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks` *(85 chars)*
 
 ---
 
-## 🖼️ 2. Locked Master Thumbnail (Concept A: The Split Resonance Shatter)
+## 🖼️ 2. Locked Master Thumbnail (Concept C: Volcanic Boss Shatter — HIT 5/5! 1,500% CRIT!)
 
-- **Locked Canonical Master Thumbnail:** **Concept A** (`01_Thumbnail_Concept_A.jpg`)
-- **Variant ID:** `concept_a`
-- **Name:** `Concept A: The Split Resonance Shatter (F-Rank Placement vs 20-Stack Barrier Break)`
-- **Filename:** `01_Thumbnail_Concept_A.jpg`
+- **Locked Canonical Master Thumbnail:** **Concept C** (`01_Thumbnail_Concept_C.jpg`)
+- **Variant ID:** `concept_c`
+- **Name:** `Concept C: Volcanic Boss Shatter (HIT 5/5! & 1,500% CRIT! Boss Core Rupture)`
+- **Filename:** `01_Thumbnail_Concept_C.jpg`
 - **Master Filename:** `01_Thumbnail_Master.jpg`
-- **Textless Plate:** `01_Thumbnail_Master_Textless.jpg`
-- **Visual Staging:** Left 40%: Kaelen Cross examining the towering Null-Basalt Obsidian Placement Golem whose chestplate crystal glows dim ash-grey after wiping single-strike telemetry. Right 60%: Kaelen Cross in his fitted midnight-blue Astoria Academy combat uniform, leaning dynamically forward with sharp focused eyes, strictly two clean arms/hands gripping twin `Arcane Fang` short spell-daggers trailing bright crimson-gold resonance rings and `1-MP Arcane Needles` as an emerald hexagonal tortoise mana shield cracks apart under impact. Top-left: `#FFD700` badge `PART 1`.
+- **Act 1 Badged Export:** `omnibus/thumbnails/01_Thumbnail_Act1.jpg`
+- **Visual Staging:** Heroic volcanic cavern clash featuring Ronan Hale mid-air with twin dark-steel short spell-daggers unleashing a blinding crimson-gold X-slash straight through the Obsidian Gate Behemoth's cracked magma chest core as bold glowing impact numbers `HIT 5/5!` and `1,500% CRIT!` erupt across the right frame. Top-left: `#FFD700` badge `PART 1` (`EP 01 - 04`).
 
 ---
 
 ## 📋 3. Locked Master Description (Part 1 / Act 1 Feature)
 
 ```text
-During Royal Astoria Academy's Freshman Placement, scholarship cadet Kaelen Cross is graded F-Rank because the Academy's Null-Basalt Obsidian Golem only reads peak impact inside a single 1.0-second window—wiping its crystal clean before a second blow can ever register.
+During Royal Astoria Academy's Freshman Placement, scholarship cadet Ronan Hale is graded F-Rank because the Academy's Null-Basalt Obsidian Golem only reads peak impact inside a single 1.0-second window—wiping its crystal clean before a second blow can ever register.
 
-Kaelen refuses to hide what his talent actually does: Relentless Resonance stacks +35% additive damage on every consecutive strike against the same target, up to 20 stacks at Tier 1—but resets instantly to zero if he misses, gets cleanly parried, switches targets, or stalls past 2.5 seconds.
+Ronan refuses to hide what his talent actually does: Relentless Resonance deals normal damage on Hits 1–4 before unleashing a guaranteed 1,000% (10x) Critical Strike on every 5th hit—upgradable in both multiplier and hit count, completely party-safe and target-switch safe, resetting only if he misses, gets cleanly parried, or stalls past 3.0 seconds.
 
-Thrown into a live spar against Level-12 noble vanguard Viktor Thorne and his 3,500-HP Aegis Tortoise shell, Kaelen's opening blows bounce off for zero net damage—until his rapid 1-mana Arcane Needles and twin spell-daggers turn three seconds of relentless footwork into a barrier-shattering finisher, sparking a high-stakes solo climb through the Academy's trial rifts.
+After clashing with Level-5 noble vanguard Gideon Sterling, Ronan takes his rapid 1-mana Arcane Needles and twin spell-daggers straight into Astoria's solo RPG Trial Gates—climbing from Level 1 to crushing an E-Rank Alpha Boss, grinding Level 3 to Level 8, tearing through a D-Rank Swarm Gate, and surviving a sabotaged C-Rank Obsidian Gate Behemoth.
 
-🔥 Series: My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks
-🎬 Release: Part 1 — Act 1 Feature (Covers Episodes 01 - 03)
+🔥 Series: My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks
+🎬 Release: Part 1 — Act 1 Feature (Covers Episodes 01 - 04)
 ⏱️ FULL EPISODE RUNTIME & TIMELINE:
-• Full Runtime: TBD (Target >= 60 Minutes)
-• Episode Bounds: 00:00 - TBD
+• Full Runtime: 75.4 Minutes (1:15:21)
+• Episode Bounds: 00:00 - 1:15:21
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ⏱️ CHAPTER TIMESTAMPS:
-00:00 - Episode 01: The One-Second Golem and The 3,500-HP Tortoise Shell
-TBD - Episode 02: Telemetry Audit and Solo Gate 04
-TBD - Episode 03: The Buckler Counter and The Parry Reset
+00:00 - Episode 01: The F Rank Obelisk and The First E Rank Gate (19m 37s)
+19:37 - Episode 02: Deep E Rank Gate Grind Lv3 to Lv8 (18m 24s)
+38:01 - Episode 03: The D Rank Swarm Gate (18m 53s)
+56:54 - Episode 04: Sabotaged C Rank Gate and Obsidian Behemoth (18m 27s)
+1:15:21 - Act 1 Climax & Cliffhanger
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 💬 COMMUNITY QUESTION:
-If your talent only scaled on unbroken consecutive hits—and reset completely on a single parry or missed swing—how would you fight enemies who bring decoy summons and parry shields to break your rhythm? Drop your strategy below! 👇
+If your talent turned every 5th hit into an upgradable 1,000% Critical Strike—and let you bank hits 1–4 on weak mobs before dropping Hit #5 straight onto a Boss—which upgrade would you rush first: higher Crit % or fewer hits per Crit? Drop your strategy below! 👇
 
 🔔 Subscribe and hit the bell so you don't miss Part 2!
 

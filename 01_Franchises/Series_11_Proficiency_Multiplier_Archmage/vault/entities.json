@@ -1,0 +1,750 @@
+{
+  "evan_mercer": {
+    "id": "evan_mercer",
+    "name": "Evan Mercer",
+    "token": "@{Evan Mercer}",
+    "flowName": "Evan Mercer",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 17,
+    "aliases": [
+      "Evan",
+      "Evan Mercer"
+    ],
+    "dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm neutral expression, upright standing posture with arms relaxed at sides",
+    "dna_prompt_anchor": "@{Evan Mercer}",
+    "visual_dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm neutral expression, upright standing pose with arms relaxed at sides, sleek tailored charcoal-black Academy blazer with subtle silver lapel trim, open-collar crisp white dress shirt, dark slacks, polished black boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, 2D RPG manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "sleek tailored charcoal-black Academy blazer with subtle silver lapel trim, open-collar crisp white dress shirt, dark slacks, polished black boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Scholarship mage researcher from a minor provincial apothecary line whose Awakening Stone reads Null / Locked (0 Sockets) due to his passive, non-upgradable 8x Fixed Sovereign Comprehension constant.",
+    "plate": "character_vault/01_Protagonist_Evan_Mercer.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ]
+  },
+  "gareth_holt": {
+    "id": "gareth_holt",
+    "name": "Instructor Gareth Holt",
+    "token": "@{Instructor Gareth Holt}",
+    "flowName": "Instructor Gareth Holt",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 36,
+    "aliases": [
+      "Gareth Holt",
+      "Instructor Holt",
+      "Holt"
+    ],
+    "dna": "disciplined former frontier battle-mage examiner, athletic upright build, short swept ash-brown hair, sharp steely hazel eyes, faint jawline scar",
+    "dna_prompt_anchor": "@{Instructor Gareth Holt}",
+    "visual_dna": "disciplined 4th-Circle battle-mage examiner, athletic upright build, short swept ash-brown hair, sharp steely hazel eyes, faint jawline scar, tailored charcoal-and-silver Academy instructor long coat over dark tunic, silver shoulder trim, dark leather belt, polished dark boots, sharp black ink linework, 2D arcane manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "tailored charcoal-and-silver Academy instructor long coat over dark tunic, silver shoulder trim, dark leather belt, polished dark boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "4th-Circle Combat Theory Examiner in Magic Theory Class 1-F who runs the timed 1-Circle Illumination Orb calibration test under a Dark-Mana Suppression Ward.",
+    "plate": "character_vault/02_Instructor_Gareth_Holt.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ]
+  },
+  "illumination_calibration_orb": {
+    "id": "illumination_calibration_orb",
+    "name": "Illumination Calibration Orb",
+    "token": "@{Illumination Calibration Orb}",
+    "flowName": "Illumination Calibration Orb",
+    "kind": "item",
+    "isAnimate": false,
+    "aliases": [
+      "Illumination Calibration Orb",
+      "calibration orb"
+    ],
+    "dna": "faceted fist-sized clear crystal sphere mounted on a precision brass ring stand with a dark oak base, emitting a warm golden internal glow",
+    "dna_prompt_anchor": "@{Illumination Calibration Orb}",
+    "visual_dna": "faceted fist-sized clear crystal sphere mounted on a precision brass ring stand with a dark oak base, emitting a warm golden internal glow, textless artwork",
+    "description": "Standard Academy assessment orb used in Classroom 1-F to measure 1-Circle Illumination Orb luminosity and circuit stability.",
+    "plate": "character_vault/05_Item_Illumination_Calibration_Orb.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ],
+    "placement": "stationary",
+    "scene_anchor": "faceted crystal sphere on a brass ring stand with dark oak base"
+  },
+  "evan_mercer_combat_plate": {
+    "id": "evan_mercer_combat_plate",
+    "name": "Evan Mercer (Combat Plate)",
+    "token": "@{Evan Mercer (Combat Plate)}",
+    "flowName": "Evan Mercer (Combat Plate)",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 17,
+    "aliases": [
+      "Evan Mercer (Combat Plate)",
+      "Evan"
+    ],
+    "dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm composed expression, upright standing posture with arms relaxed at sides",
+    "dna_prompt_anchor": "@{Evan Mercer (Combat Plate)}",
+    "visual_dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm composed expression, upright standing pose with arms relaxed at sides, sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, 2D RPG manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots"
+    },
+    "default_state": {},
+    "state_lexicon": {
+      "attire_damage": {
+        "torn_left_sleeve": "intact right sleeve, torn jagged left jacket sleeve"
+      }
+    },
+    "description": "Evan Mercer equipped in starter Black Iron Battle Armor purchased at the Hunter Gear Emporium for solo Dungeon Gate hunting.",
+    "plate": "character_vault/01b_Evan_Mercer_Combat_Plate.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ]
+  },
+  "selena_hart": {
+    "id": "selena_hart",
+    "name": "Lady Selena Hart",
+    "token": "@{Lady Selena Hart}",
+    "flowName": "Lady Selena Hart",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 18,
+    "aliases": [
+      "Lady Selena Hart",
+      "Selena Hart",
+      "Selena"
+    ],
+    "dna": "18-year-old S-Rank academy prodigy, long flowing silver-white hair tied at the side with a black silk ribbon, sharp violet eyes, poised noble expression",
+    "dna_prompt_anchor": "@{Lady Selena Hart}",
+    "visual_dna": "18-year-old S-Rank academy prodigy, long flowing silver-white hair tied at the side with a black silk ribbon, sharp violet eyes, poised noble expression, tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings, sharp black ink linework, 2D RPG manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "S-Rank top academy prodigy who invites Evan to team up at the Gate and later discovers the 50-crater aftermath of his solo hunt.",
+    "plate": "character_vault/08_Selena_Hart.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ]
+  },
+  "ash_dire_wolf": {
+    "id": "ash_dire_wolf",
+    "name": "Ash Dire Wolf",
+    "token": "@{Ash Dire Wolf}",
+    "flowName": "Ash Dire Wolf",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Ash Dire Wolf",
+      "dire wolf",
+      "beast"
+    ],
+    "dna": "athletic slate-gray woodland wolf guardian with glowing amber eyes, sleek dark-ash fur ridge along its spine, and luminous shadow-mist aura",
+    "dna_prompt_anchor": "@{Ash Dire Wolf}",
+    "visual_dna": "athletic slate-gray woodland wolf guardian with glowing amber eyes, sleek dark-ash fur ridge along its spine, and luminous shadow-mist aura, sharp black ink linework, 2D RPG manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "slate-gray hide, glowing amber eyes, bristling dark fur spine ridge"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Iron-Rank Lv.1 dungeon monster inhabiting the Novice Rift Forest Gate.",
+    "plate": "character_vault/09_Monster_Ash_Horned_Beast.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ]
+  },
+  "black_iron_mage_staff": {
+    "id": "black_iron_mage_staff",
+    "name": "Black Iron Mage Staff",
+    "token": "@{Black Iron Mage Staff}",
+    "flowName": "Black Iron Mage Staff",
+    "kind": "item",
+    "isAnimate": false,
+    "aliases": [
+      "Black Iron Mage Staff",
+      "iron staff"
+    ],
+    "dna": "sleek dark forged-iron mage staff with silver grip wrapping and a faceted glowing cyan mana crystal seated in three dark-iron prongs at the tip",
+    "dna_prompt_anchor": "@{Black Iron Mage Staff}",
+    "visual_dna": "sleek dark forged-iron mage staff with silver grip wrapping and a faceted glowing cyan mana crystal seated in three dark-iron prongs at the tip, textless artwork",
+    "description": "Starter Iron-Rank mage staff bought at the Hunter Gear Emporium (+10 Spirit, +20% Spell Damage).",
+    "plate": "character_vault/10_Item_Black_Iron_Mage_Staff.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ],
+    "placement": "handheld",
+    "owner": "evan_mercer_combat_plate"
+  },
+  "ash_fang_core_staff": {
+    "id": "ash_fang_core_staff",
+    "name": "Ash-Fang Core Staff",
+    "token": "@{Ash-Fang Core Staff}",
+    "flowName": "Ash-Fang Core Staff",
+    "kind": "item",
+    "isAnimate": false,
+    "aliases": [
+      "Ash-Fang Core Staff",
+      "wolf fang staff"
+    ],
+    "dna": "twisted dark-iron mage staff with black leather grip wrapping, recessed dark crystal inlays, and a broad oversized six-pronged curved slate-gray obsidian-talon crown cradling a large glowing fiery-orange ember orb",
+    "dna_prompt_anchor": "@{Ash-Fang Core Staff}, twisted dark-iron mage staff with black leather grip wrapping, recessed dark crystal inlays, and a broad oversized six-pronged curved slate-gray obsidian-talon crown cradling a large glowing fiery-orange ember orb",
+    "visual_dna": "twisted dark-iron mage staff with black leather grip wrapping, recessed dark crystal inlays, and a broad oversized six-pronged curved slate-gray obsidian-talon crown cradling a large glowing fiery-orange ember orb, textless artwork",
+    "description": "Monster-matched Rare weapon forged from Ash Dire Wolf cores and obsidian fangs via Evan's 2.5x harvest multiplier.",
+    "plate": "character_vault/11_Item_Ash_Fang_Core_Staff.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ],
+    "placement": "handheld",
+    "owner": "evan_mercer_combat_plate"
+  },
+  "grand_awakening_colosseum": {
+    "id": "grand_awakening_colosseum",
+    "name": "Grand Awakening Colosseum",
+    "token": "@{Grand Awakening Colosseum}",
+    "flowName": "Grand Awakening Colosseum",
+    "kind": "location",
+    "isAnimate": false,
+    "aliases": [
+      "Grand Awakening Colosseum",
+      "colosseum"
+    ],
+    "dna": "vast open-air white-marble circular colosseum stadium, towering tiered stone seating beneath a clear cobalt-blue daylight sky, gilded triumphal arches, raised central granite Awakening Dais",
+    "dna_prompt_anchor": "@{Grand Awakening Colosseum}, vast open-air white-marble circular colosseum stadium, towering tiered stone seating beneath a clear cobalt-blue daylight sky, gilded triumphal arches, raised central granite Awakening Dais",
+    "visual_dna": "vast open-air white-marble circular colosseum stadium, towering tiered stone seating beneath a clear cobalt-blue daylight sky, gilded triumphal arches, raised central granite Awakening Dais, textless artwork",
+    "description": "Open-air marble stadium where Academy cadets perform public Awakening tests before entering Dungeon Gates.",
+    "plate": "vault/grand_awakening_colosseum.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ]
+  },
+  "hunter_gear_emporium": {
+    "id": "hunter_gear_emporium",
+    "name": "Hunter Gear Emporium",
+    "token": "@{Hunter Gear Emporium}",
+    "flowName": "Hunter Gear Emporium",
+    "kind": "location",
+    "isAnimate": false,
+    "aliases": [
+      "Hunter Gear Emporium",
+      "gear shop"
+    ],
+    "dna": "warm lantern-lit fantasy adventurer equipment shop interior, polished dark oak counters, glass potion shelves, forged-steel chestplate stands on stone pedestals, glowing enchanted weapon racks",
+    "dna_prompt_anchor": "@{Hunter Gear Emporium}",
+    "visual_dna": "warm lantern-lit fantasy adventurer equipment shop interior, polished dark oak counters, glass potion shelves, forged-steel chestplate stands on stone pedestals, glowing enchanted weapon racks, textless artwork",
+    "description": "Adventurer equipment shop where Evan buys his starter Black Iron Battle Armor and Black Iron Mage Staff.",
+    "plate": "vault/hunter_gear_emporium.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ]
+  },
+  "novice_beast_forest_gate": {
+    "id": "novice_beast_forest_gate",
+    "name": "Novice Rift Forest Gate",
+    "token": "@{Novice Rift Forest Gate}",
+    "flowName": "Novice Rift Forest Gate",
+    "kind": "location",
+    "isAnimate": false,
+    "aliases": [
+      "Novice Rift Forest Gate",
+      "forest gate"
+    ],
+    "dna": "sunlit ancient woodland dungeon clearing, towering gnarled trees, mossy granite ruins, glowing blue mana-mist near a stone rift archway, shafts of golden daylight",
+    "dna_prompt_anchor": "@{Novice Rift Forest Gate}",
+    "visual_dna": "sunlit ancient woodland dungeon clearing, towering gnarled trees, mossy granite ruins, glowing blue mana-mist near a stone rift archway, shafts of golden daylight, textless artwork",
+    "description": "Starter Dungeon Gate where Evan hunts Ash Dire Wolves, climbs Lv.1 to Lv.5, and fuses the Rare Ash-Fang Core Staff.",
+    "plate": "vault/novice_beast_forest_gate.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ]
+  },
+  "academy_hunter_archive": {
+    "id": "academy_hunter_archive",
+    "name": "Academy Hunter Archive",
+    "token": "@{Academy Hunter Archive}",
+    "flowName": "Academy Hunter Archive",
+    "kind": "location",
+    "isAnimate": false,
+    "aliases": [
+      "Academy Hunter Archive",
+      "archive library",
+      "library"
+    ],
+    "dna": "quiet sunlit two-story stone and mahogany archive library lined with monster-core ledgers, illuminated reading tables, tall arched daylight windows",
+    "dna_prompt_anchor": "@{Academy Hunter Archive}, quiet sunlit two-story stone and mahogany archive library lined with monster-core ledgers, illuminated reading tables, tall arched daylight windows",
+    "visual_dna": "quiet sunlit two-story stone and mahogany archive library lined with monster-core ledgers, illuminated reading tables, tall arched daylight windows, textless artwork",
+    "description": "Academy archive library where Evan researches monster-matched Mana-Cost and Cooldown-Reduction drops.",
+    "plate": "vault/academy_hunter_archive.jpg",
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ]
+  },
+  "system_hud_panel": {
+    "id": "system_hud_panel",
+    "name": "System HUD Panel",
+    "token": "@{System HUD Panel}",
+    "flowName": "System HUD Panel",
+    "kind": "item",
+    "isAnimate": false,
+    "aliases": [
+      "System HUD Panel"
+    ],
+    "dna": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots",
+    "dna_prompt_anchor": "@{System HUD Panel}, translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots",
+    "visual_dna": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+    "description": "Evan Mercer's private obsidian-and-amber holographic RPG system interface frame (Status, Skills, 64-Slot Inventory, Item Inspection Card, and 2.5x Multiplier).",
+    "plate": "character_vault/12_Item_System_HUD_Panel.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP01_The_Socketless_Constant_and_Classroom_1F"
+    ],
+    "placement": "stationary",
+    "scene_anchor": "flat front-facing translucent obsidian-black holographic window with amber-gold circuit borders"
+  },
+  "archmagister_cedric_thorne": {
+    "id": "archmagister_cedric_thorne",
+    "name": "Archmagister Cedric Thorne",
+    "token": "@{Archmagister Cedric Thorne}",
+    "flowName": "Archmagister Cedric Thorne",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Archmagister Cedric Thorne",
+      "Cedric Thorne",
+      "Tower Master Cedric"
+    ],
+    "dna": "tall 58-year-old 9th-Circle Tower Master with silver-streaked neatly trimmed beard, sharp amber eyes, and composed scholarly authority, wearing layered midnight-blue and gold astral vestments with a meridian astrolabe brooch and high gold-embroidered collar",
+    "dna_prompt_anchor": "@{Archmagister Cedric Thorne}, tall 58-year-old 9th-Circle Tower Master with silver-streaked beard, sharp amber eyes, layered midnight-blue and gold astral vestments, meridian astrolabe brooch",
+    "visual_dna": "tall 58-year-old 9th-Circle Tower Master with silver-streaked neatly trimmed beard, sharp amber eyes, wearing layered midnight-blue and gold astral vestments with a meridian astrolabe brooch, textless artwork",
+    "outfits": {
+      "default": "layered midnight-blue and gold astral vestments with high gold-embroidered collar, meridian astrolabe brooch, and dark tailored trousers"
+    },
+    "description": "9th-Circle Sovereign of the High Spire Magic Tower who sponsors Evan Mercer's open solo research against Ministry interference.",
+    "plate": "character_vault/03_Archmagister_Cedric_Thorne.jpg",
+    "episodes": [
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+    ]
+  },
+  "magister_victor_krell": {
+    "id": "magister_victor_krell",
+    "name": "Magister Victor Krell",
+    "token": "@{Magister Victor Krell}",
+    "flowName": "Magister Victor Krell",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Magister Victor Krell",
+      "Victor Krell",
+      "Auditor Krell"
+    ],
+    "dna": "tall lean 44-year-old 6th-Circle Ministry Auditor with slicked-back charcoal hair, cold steel-gray eyes behind thin gold-rimmed spectacles, wearing immaculate obsidian-and-ash bureaucratic robes with silver-trimmed shoulder lapels and dark leather gloves",
+    "dna_prompt_anchor": "@{Magister Victor Krell}, 44-year-old 6th-Circle Ministry Auditor, slicked-back charcoal hair, gold-rimmed spectacles, immaculate obsidian-and-ash bureaucratic robes with silver lapels",
+    "visual_dna": "tall lean 44-year-old 6th-Circle Ministry Auditor with slicked-back charcoal hair, thin gold-rimmed spectacles, wearing immaculate obsidian-and-ash bureaucratic robes with silver-trimmed lapels and dark leather gloves, textless artwork",
+    "outfits": {
+      "default": "immaculate obsidian-and-ash bureaucratic robes with silver-trimmed shoulder lapels, gold-rimmed spectacles, dark leather gloves, and black leather boots"
+    },
+    "description": "Senior investigator for the Imperial Ministry of Arcane Regulation who audits Evan's C-Rank Spire entry and Origin-tier casting.",
+    "plate": "character_vault/04_Magister_Victor_Krell.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+    ]
+  },
+  "obsidian_spire_sentinel": {
+    "id": "obsidian_spire_sentinel",
+    "name": "Obsidian Spire Sentinel",
+    "token": "@{Obsidian Spire Sentinel}",
+    "flowName": "Obsidian Spire Sentinel",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Obsidian Spire Sentinel",
+      "Spire Sentinel",
+      "Obsidian Golem"
+    ],
+    "dna": "towering nine-foot articulated obsidian-stone and bronze-runed spire golem with broad angular stone pauldrons, a glowing amber crystal core recessed in its heavy chest plate, and two massive bare stone fists with zero handheld weapons",
+    "dna_prompt_anchor": "@{Obsidian Spire Sentinel}, towering nine-foot obsidian-stone and bronze-runed golem, glowing amber chest core, massive bare stone fists, zero handheld weapons",
+    "visual_dna": "towering nine-foot articulated obsidian-stone and bronze-runed spire golem with broad angular pauldrons, glowing amber crystal chest core, and two massive bare stone fists with zero handheld weapons, textless artwork",
+    "outfits": {
+      "default": "natural articulated obsidian-stone plating inlaid with bronze meridian runes"
+    },
+    "negative_guard": "zero swords, zero halberds, zero shields, zero handheld weapons",
+    "description": "C-Rank Imperial Spire guardian construct (Lv.24-28) guarding the upper obsidian chamber.",
+    "plate": "character_vault/13_Monster_Obsidian_Spire_Sentinel.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+    ]
+  },
+  "cinder_core_gargoyle": {
+    "id": "cinder_core_gargoyle",
+    "name": "Cinder-Core Gargoyle",
+    "token": "@{Cinder-Core Gargoyle}",
+    "flowName": "Cinder-Core Gargoyle",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Cinder-Core Gargoyle",
+      "Spire Gargoyle"
+    ],
+    "dna": "crouching six-foot jagged basalt winged spire-predator with swept slate-stone wings, swept obsidian cranial crests, glowing ember-orange eyes, a glowing molten fissure across its chest, and two bare obsidian-clawed forelimbs with zero weapons",
+    "dna_prompt_anchor": "@{Cinder-Core Gargoyle}, jagged basalt winged spire-predator, swept slate-stone wings, obsidian cranial crests, glowing ember eyes, molten chest fissure, bare obsidian claws",
+    "visual_dna": "crouching six-foot jagged basalt winged spire-predator with swept slate-stone wings, swept obsidian cranial crests, glowing ember-orange eyes, molten chest fissure, bare obsidian claws, textless artwork",
+    "outfits": {
+      "default": "natural jagged basalt hide and swept slate-stone wings"
+    },
+    "negative_guard": "zero weapons, zero armor plates, zero architectural statues, zero wall carvings",
+    "description": "C-Rank Spire aerial monster (Lv.22-25) that ambushes solo mages from the obsidian pillars.",
+    "plate": "character_vault/14_Monster_Cinder_Core_Gargoyle.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+    ]
+  },
+  "c_rank_solo_gate_permit": {
+    "id": "c_rank_solo_gate_permit",
+    "name": "C-Rank Solo Gate Permit",
+    "token": "@{C-Rank Solo Gate Permit}",
+    "flowName": "C-Rank Solo Gate Permit",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "evan_mercer_combat_plate",
+    "aliases": [
+      "C-Rank Solo Gate Permit",
+      "Solo Gate Permit",
+      "C-Rank Permit"
+    ],
+    "dna": "rectangular gilded bronze-and-ivory Imperial metal pass plate engraved with a glowing amber meridian crest and a crimson wax seal",
+    "dna_prompt_anchor": "@{C-Rank Solo Gate Permit}, gilded bronze-and-ivory Imperial metal pass plate with glowing amber meridian crest",
+    "visual_dna": "single rectangular gilded bronze-and-ivory Imperial metal pass plate engraved with a glowing amber meridian crest, centered on neutral studio background, textless artwork",
+    "description": "Official C-Rank Solo Gate Permit awarded to Evan Mercer after winning 1st Place Solo in the Day 30 College Trial.",
+    "plate": "character_vault/15_Item_C_Rank_Solo_Gate_Permit.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+    ]
+  },
+  "ministry_counter_ward_seal": {
+    "id": "ministry_counter_ward_seal",
+    "name": "Ministry Counter-Ward Seal",
+    "token": "@{Ministry Counter-Ward Seal}",
+    "flowName": "Ministry Counter-Ward Seal",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "magister_victor_krell",
+    "aliases": [
+      "Ministry Counter-Ward Seal",
+      "Counter-Ward Seal"
+    ],
+    "dna": "palm-sized octagonal silver-and-obsidian Ministry damping medallion engraved with glowing violet anti-magic runes",
+    "dna_prompt_anchor": "@{Ministry Counter-Ward Seal}, octagonal silver-and-obsidian medallion with glowing violet anti-magic runes",
+    "visual_dna": "single palm-sized octagonal silver-and-obsidian Ministry damping medallion engraved with glowing violet anti-magic runes, centered on neutral studio background, textless artwork",
+    "description": "Imperial Ministry damping relic carried by Magister Victor Krell to throttle unauthorized high-output spellcasting.",
+    "plate": "character_vault/16_Item_Ministry_Counter_Ward_Seal.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+    ]
+  },
+  "imperial_rift_spire_plaza": {
+    "id": "imperial_rift_spire_plaza",
+    "name": "Imperial Rift Spire Plaza",
+    "token": "@{Imperial Rift Spire Plaza}",
+    "flowName": "Imperial Rift Spire Plaza",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Imperial Rift Spire Plaza",
+      "Spire Plaza"
+    ],
+    "dna": "grand sunlit white-limestone concourse outside Solaria's walls dominated by a towering obsidian-and-sun-quartz arcane spire with a glowing amber-and-violet C-Rank portal archway at its base",
+    "scene_anchor": "sunlit limestone plaza before a towering obsidian-and-quartz spire with an amber-violet C-Rank portal",
+    "dna_prompt_anchor": "@{Imperial Rift Spire Plaza}",
+    "visual_dna": "grand sunlit white-limestone concourse dominated by a towering obsidian-and-sun-quartz arcane spire with a glowing amber-and-violet C-Rank portal archway, textless artwork",
+    "description": "Exterior plaza and portal entrance of the C-Rank Imperial Rift Spire.",
+    "plate": "character_vault/imperial_rift_spire_plaza.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+    ]
+  },
+  "c_rank_spire_obsidian_hall": {
+    "id": "c_rank_spire_obsidian_hall",
+    "name": "C-Rank Spire Obsidian Hall",
+    "token": "@{C-Rank Spire Obsidian Hall}",
+    "flowName": "C-Rank Spire Obsidian Hall",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "C-Rank Spire Obsidian Hall",
+      "Spire Obsidian Hall"
+    ],
+    "dna": "vast interior obsidian stone combat chamber inside the Imperial Spire lined with carved golden meridian pillars, glowing amber mana-vein fractures along the walls, and cracked basalt floor tiles",
+    "scene_anchor": "vast obsidian stone spire chamber with golden meridian pillars and amber mana-vein walls",
+    "dna_prompt_anchor": "@{C-Rank Spire Obsidian Hall}",
+    "visual_dna": "vast interior obsidian stone combat chamber lined with carved golden meridian pillars, glowing amber mana-vein fractures along the walls, and cracked basalt floor tiles, textless artwork",
+    "description": "Primary C-Rank combat chamber inside the Imperial Rift Spire.",
+    "plate": "character_vault/c_rank_spire_obsidian_hall.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+    ]
+  },
+  "b_rank_spire_breach_sanctum": {
+    "id": "b_rank_spire_breach_sanctum",
+    "name": "B-Rank Spire Breach Sanctum",
+    "token": "@{B-Rank Spire Breach Sanctum}",
+    "flowName": "B-Rank Spire Breach Sanctum",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "B-Rank Spire Breach Sanctum",
+      "Floor Three Breach Sanctum",
+      "Breach Sanctum"
+    ],
+    "dna": "deep interior B-Rank third-floor breach chamber inside the Imperial Rift Spire with shattered obsidian bridge walkways over a glowing crimson-violet rift chasm, towering fractured basalt pillars, and pulsing amber-and-crimson meridian veins",
+    "scene_anchor": "interior obsidian breach chamber with crimson-violet rift fissures and fractured basalt pillars",
+    "dna_prompt_anchor": "@{B-Rank Spire Breach Sanctum}",
+    "visual_dna": "deep interior B-Rank third-floor breach chamber inside the Imperial Rift Spire with shattered obsidian bridge walkways over a glowing crimson-violet rift chasm, towering fractured basalt pillars, and pulsing amber-and-crimson meridian veins, textless artwork",
+    "description": "Floor 3 B-Rank breach combat chamber inside the Imperial Rift Spire.",
+    "plate": "character_vault/b_rank_spire_breach_sanctum.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP06_Floor_Three_Spire_Breach_and_Obsidian_Core_Upgrade"
+    ]
+  },
+  "crimson_rift_stalker": {
+    "id": "crimson_rift_stalker",
+    "name": "Crimson Rift Stalker",
+    "token": "@{Crimson Rift Stalker}",
+    "flowName": "Crimson Rift Stalker",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Crimson Rift Stalker",
+      "Rift Stalker"
+    ],
+    "dna": "agile seven-foot obsidian-scaled quadruped rift-panther with swept twin crimson crystal horns, glowing violet eyes, a pulsing crimson mana fissure along its spine, and four bare obsidian-clawed limbs with zero weapons",
+    "dna_prompt_anchor": "@{Crimson Rift Stalker}, agile seven-foot obsidian-scaled rift-panther, swept crimson crystal horns, glowing violet eyes, crimson spine fissure, bare obsidian claws",
+    "visual_dna": "agile seven-foot obsidian-scaled quadruped rift-panther with swept twin crimson crystal horns, glowing violet eyes, a pulsing crimson mana fissure along its spine, and four bare obsidian-clawed limbs with zero weapons, textless artwork",
+    "outfits": {
+      "default": "natural obsidian-scaled hide with swept crimson crystal horns and pulsing crimson spine fissure"
+    },
+    "negative_guard": "zero weapons, zero armor plates, zero riders, zero saddles",
+    "description": "B-Rank Floor 3 Spire ambush predator (Lv.32-35) hunting across shattered obsidian walkways.",
+    "plate": "character_vault/17_Monster_Crimson_Rift_Stalker.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP06_Floor_Three_Spire_Breach_and_Obsidian_Core_Upgrade"
+    ]
+  },
+  "abyssal_spire_warden": {
+    "id": "abyssal_spire_warden",
+    "name": "Abyssal Spire Warden",
+    "token": "@{Abyssal Spire Warden}",
+    "flowName": "Abyssal Spire Warden",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Abyssal Spire Warden",
+      "Breach Warden"
+    ],
+    "dna": "massive twelve-foot armored obsidian-and-basalt spire colossus with jagged crimson-veined shoulder spires, a glowing crimson-violet breach core embedded in its chest cavity, and two colossal bare stone-and-obsidian fists with zero handheld weapons",
+    "dna_prompt_anchor": "@{Abyssal Spire Warden}, massive twelve-foot obsidian-and-basalt colossus, crimson-veined shoulder spires, glowing crimson-violet chest breach core, colossal bare stone fists",
+    "visual_dna": "massive twelve-foot armored obsidian-and-basalt spire colossus with jagged crimson-veined shoulder spires, a glowing crimson-violet breach core embedded in its chest cavity, and two colossal bare stone-and-obsidian fists with zero handheld weapons, textless artwork",
+    "outfits": {
+      "default": "natural armored obsidian-and-basalt plating with crimson-veined shoulder spires"
+    },
+    "negative_guard": "zero swords, zero halberds, zero shields, zero handheld weapons",
+    "description": "B-Rank Floor 3 Breach Core Guardian Boss (Lv.38) anchoring the Crimson Breach Gate.",
+    "plate": "character_vault/18_Monster_Abyssal_Spire_Warden.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP06_Floor_Three_Spire_Breach_and_Obsidian_Core_Upgrade"
+    ]
+  },
+  "obsidian_core_archstaff": {
+    "id": "obsidian_core_archstaff",
+    "name": "Obsidian Core Archstaff",
+    "token": "@{Obsidian Core Archstaff}",
+    "flowName": "Obsidian Core Archstaff",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "evan_mercer_combat_plate",
+    "aliases": [
+      "Obsidian Core Archstaff",
+      "Obsidian Archstaff"
+    ],
+    "dna": "sleek forged black-obsidian archstaff with gilded bronze meridian inlays along the shaft and a twin-pronged obsidian-crescent crown cradling a faceted glowing crimson-amber core",
+    "dna_prompt_anchor": "@{Obsidian Core Archstaff}, sleek black-obsidian archstaff with gilded bronze inlays and twin-pronged crescent crown cradling a glowing crimson-amber core",
+    "visual_dna": "single sleek forged black-obsidian archstaff with gilded bronze meridian inlays along the shaft and a twin-pronged obsidian-crescent crown cradling a faceted glowing crimson-amber core, centered vertically on clean neutral light-gray studio background, textless artwork",
+    "description": "Epic-tier Floor 3 Archstaff forged from 100 Obsidian Cores and the Abyssal Spire Warden's B-Rank Breach Core.",
+    "plate": "character_vault/19_Item_Obsidian_Core_Archstaff.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP06_Floor_Three_Spire_Breach_and_Obsidian_Core_Upgrade"
+    ]
+  },
+  "spire_floor_four_lower_strata": {
+    "id": "spire_floor_four_lower_strata",
+    "name": "Floor Four Lower Strata",
+    "token": "@{Floor Four Lower Strata}",
+    "flowName": "Floor Four Lower Strata",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Floor Four Lower Strata",
+      "Lower Strata",
+      "Floor Four Descent"
+    ],
+    "dna": "deep interior fourth-floor descent of the Imperial Rift Spire with cracked obsidian spiral ramps winding down a hollow basalt shaft, black basalt walls crusted with jagged amber meridian crystal growths, and erratically flickering amber-gold meridian veins",
+    "scene_anchor": "interior obsidian spiral descent shaft with flickering amber meridian veins and crystal growths",
+    "description": "Floor 4 lower-strata descent where siphon-fed mutations surge (Lv.33-37 zone).",
+    "plate": "character_vault/spire_floor_four_lower_strata.jpg",
+    "dna_prompt_anchor": "@{Floor Four Lower Strata}",
+    "visual_dna": "deep interior fourth-floor descent of the Imperial Rift Spire with cracked obsidian spiral ramps winding down a hollow basalt shaft, black basalt walls crusted with jagged amber meridian crystal growths, and erratically flickering amber-gold meridian veins, textless artwork",
+    "hasPlate": false,
+    "episodes": [
+      "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly"
+    ]
+  },
+  "meridian_siphon_chamber": {
+    "id": "meridian_siphon_chamber",
+    "name": "Meridian Siphon Chamber",
+    "token": "@{Meridian Siphon Chamber}",
+    "flowName": "Meridian Siphon Chamber",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Meridian Siphon Chamber",
+      "Siphon Chamber",
+      "Siphon Vault"
+    ],
+    "dna": "vast circular subterranean basalt vault beneath the Spire's fourth floor with cracked floor-inlaid golden meridian lines converging into a sunken central pit, collapsed basalt columns around the rim, and a low domed ceiling of black stone",
+    "scene_anchor": "subterranean circular basalt vault with converging golden meridian lines and sunken central pit",
+    "description": "Hidden chamber beneath Floor 4 housing the illegal Meridian Siphon Array.",
+    "plate": "character_vault/meridian_siphon_chamber.jpg",
+    "dna_prompt_anchor": "@{Meridian Siphon Chamber}",
+    "visual_dna": "vast circular subterranean basalt vault beneath the Spire's fourth floor with cracked floor-inlaid golden meridian lines converging into a sunken central pit, collapsed basalt columns around the rim, and a low domed ceiling of black stone, textless artwork",
+    "hasPlate": false,
+    "episodes": [
+      "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly"
+    ]
+  },
+  "siphon_vein_crawler": {
+    "id": "siphon_vein_crawler",
+    "name": "Siphon Vein Crawler",
+    "token": "@{Siphon Vein Crawler}",
+    "flowName": "Siphon Vein Crawler",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Siphon Vein Crawler",
+      "Vein Crawler"
+    ],
+    "dna": "long eight-foot segmented basalt-armored rift centipede with jagged amber meridian crystal spines erupting along its back, glowing amber mana veins between its plates, twin serrated obsidian mandibles, and many bare obsidian-clawed legs with zero weapons",
+    "dna_prompt_anchor": "@{Siphon Vein Crawler}, eight-foot segmented basalt-armored rift centipede, amber crystal back spines, glowing amber veins, twin serrated obsidian mandibles, bare clawed legs",
+    "outfits": {
+      "default": "natural segmented basalt armor plates with amber crystal back spines"
+    },
+    "negative_guard": "zero weapons, zero riders, zero wings, zero humanoid torso",
+    "description": "Siphon-mutated B-Rank Floor 4 swarm monster (Lv.34-36).",
+    "plate": "character_vault/20_Monster_Siphon_Vein_Crawler.jpg",
+    "visual_dna": "long eight-foot segmented basalt-armored rift centipede with jagged amber meridian crystal spines erupting along its back, glowing amber mana veins between its plates, twin serrated obsidian mandibles, and many bare obsidian-clawed legs with zero weapons, textless artwork",
+    "hasPlate": false,
+    "episodes": [
+      "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly"
+    ]
+  },
+  "meridian_siphon_array": {
+    "id": "meridian_siphon_array",
+    "name": "Meridian Siphon Array",
+    "token": "@{Meridian Siphon Array}",
+    "flowName": "Meridian Siphon Array",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Meridian Siphon Array",
+      "Siphon Array",
+      "the siphon"
+    ],
+    "dna": "ring of six tall black-iron pylons etched with faint angular black-iron Syndicate glyph carvings, linked by taut black-iron chains to a cracked central sun-quartz conduit crystal mounted on a squat basalt plinth",
+    "scene_anchor": "ring of six black-iron glyph pylons chained to a cracked central sun-quartz conduit",
+    "description": "Illegal meridian siphon draining solar mana and mutating Spire monsters; faint Syndicate glyphs foreshadow EP10.",
+    "plate": "character_vault/21_Item_Meridian_Siphon_Array.jpg",
+    "dna_prompt_anchor": "@{Meridian Siphon Array}",
+    "visual_dna": "ring of six tall black-iron pylons etched with faint angular black-iron Syndicate glyph carvings, linked by taut black-iron chains to a cracked central sun-quartz conduit crystal mounted on a squat basalt plinth, textless artwork",
+    "hasPlate": false,
+    "episodes": [
+      "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly"
+    ]
+  },
+  "meridian_warped_gargoyle": {
+    "id": "meridian_warped_gargoyle",
+    "name": "Meridian-Warped Gargoyle",
+    "token": "@{Meridian-Warped Gargoyle}",
+    "flowName": "Meridian-Warped Gargoyle",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Meridian-Warped Gargoyle",
+      "Warped Gargoyle"
+    ],
+    "dna": "hulking eight-foot mutated basalt winged spire-predator with torn asymmetric slate-stone wings, jagged amber meridian crystal growths erupting from both shoulders, swept obsidian cranial crests, glowing amber eyes, a cracked glowing amber fissure across its chest, and two bare obsidian-clawed forelimbs with zero weapons",
+    "dna_prompt_anchor": "@{Meridian-Warped Gargoyle}, hulking mutated basalt winged spire-predator, torn slate-stone wings, amber crystal shoulder growths, obsidian crests, amber chest fissure, bare obsidian claws",
+    "outfits": {
+      "default": "natural jagged basalt hide with amber meridian crystal growths and torn slate-stone wings"
+    },
+    "negative_guard": "zero weapons, zero armor plates, zero architectural statues, zero wall carvings",
+    "description": "Siphon-mutated variant of the Cinder-Core Gargoyle surging up from the C-Rank floors (Lv.33-35).",
+    "plate": "character_vault/22_Monster_Meridian_Warped_Gargoyle.jpg",
+    "visual_dna": "hulking eight-foot mutated basalt winged spire-predator with torn asymmetric slate-stone wings, jagged amber meridian crystal growths erupting from both shoulders, swept obsidian cranial crests, glowing amber eyes, a cracked glowing amber fissure across its chest, and two bare obsidian-clawed forelimbs with zero weapons, textless artwork",
+    "hasPlate": false,
+    "episodes": [
+      "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly"
+    ]
+  },
+  "meridian_siphon_custodian": {
+    "id": "meridian_siphon_custodian",
+    "name": "Meridian Siphon Custodian",
+    "token": "@{Meridian Siphon Custodian}",
+    "flowName": "Meridian Siphon Custodian",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Meridian Siphon Custodian",
+      "Siphon Custodian",
+      "Custodian"
+    ],
+    "dna": "gaunt ten-foot black-iron construct sentinel with a riveted skeletal iron frame, a cracked glowing sun-quartz core inside its open iron ribcage, a faceless iron helm with a single amber visor slit, two long black-iron arms ending in bare three-fingered iron claws with zero handheld weapons, and two digitigrade iron legs",
+    "dna_prompt_anchor": "@{Meridian Siphon Custodian}, gaunt ten-foot black-iron construct, open iron ribcage with cracked sun-quartz core, faceless helm with amber visor slit, bare three-fingered iron claws",
+    "outfits": {
+      "default": "riveted skeletal black-iron frame with faceless amber-slit helm"
+    },
+    "negative_guard": "zero swords, zero spears, zero shields, zero handheld weapons, zero cloaks",
+    "description": "Lv.39 anomaly construct guarding the Meridian Siphon Array (EP07 mini-boss; distinct from EP08 Floor 4 Guardian).",
+    "plate": "character_vault/23_Monster_Meridian_Siphon_Custodian.jpg",
+    "visual_dna": "gaunt ten-foot black-iron construct sentinel with a riveted skeletal iron frame, a cracked glowing sun-quartz core inside its open iron ribcage, a faceless iron helm with a single amber visor slit, two long black-iron arms ending in bare three-fingered iron claws with zero handheld weapons, and two digitigrade iron legs, textless artwork",
+    "hasPlate": false,
+    "episodes": [
+      "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly"
+    ]
+  }
+}

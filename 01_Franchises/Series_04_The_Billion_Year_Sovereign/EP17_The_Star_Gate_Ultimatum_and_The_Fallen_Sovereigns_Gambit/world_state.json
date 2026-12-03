@@ -1,0 +1,147 @@
+{
+  "episodeId": "EP17_The_Star_Gate_Ultimatum_and_The_Fallen_Sovereigns_Gambit",
+  "franchiseId": "Series_04_The_Billion_Year_Sovereign",
+  "generatedAt": "2026-11-26T02:13:00.623Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "daylight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "lu_chen": "clean signature standard attire",
+    "marshal_lei_gang": "clean signature standard attire",
+    "han_feng": "clean signature standard attire",
+    "jiang_qingxue": "clean signature standard attire",
+    "grandmaster_shen": "clean signature standard attire",
+    "ye_xingchen": "clean signature standard attire"
+  },
+  "held_props": {
+    "tactical_spirit_spectrometer": {
+      "canonical_name": "Tactical Spirit Spectrometer",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "heavenly_dao_simulator_hud": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes.",
+      "notes": "Locked across all episode scenes: Heavenly Dao Simulator Interface."
+    },
+    "heaven_earth_golden_stele": {
+      "canonical_name": "Heaven-Earth Golden Stele",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "celestial_star_astrolabe": {
+      "canonical_name": "Celestial Star Astrolabe",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_hover_tank": {
+      "canonical_name": "Aegis Tactical Hover-Tank",
+      "container": null,
+      "visual_form": "Unmanned futuristic Defense Council matte dark-titanium anti-gravity hover-tank armed with twin cyan electromagnetic railguns.",
+      "notes": "Locked across all episode scenes: Aegis Tactical Hover-Tank."
+    },
+    "bureau_recon_drone": {
+      "canonical_name": "Bureau Recon Drone",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "starfall_telemetry_relay_core": {
+      "canonical_name": "Starfall Telemetry Relay Core",
+      "container": null,
+      "visual_form": "tall octagonal matte obsidian-black titanium telemetry monolith plinth with recessed panel bevels and brushed brass base conduits, crowned by circular spoked brass mount and three concentric brushed-gold gimbal rings suspending a faceted glowing violet starlight crystal prism inside pale-cyan concentric holographic geometric radar circuit arcs",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "celestial_constellation_siege_pylon": {
+      "canonical_name": "Celestial Constellation Siege Pylon",
+      "container": null,
+      "visual_form": "split double-tapered hexagonal matte obsidian-black war-obelisk etched with glowing purple geometric constellation charts, levitating around a central exposed faceted violet starlight core crystal crackling with bright white-purple lightning arcs, encircled diagonally by a brushed-gold and violet enameled orbital star-ring studded with four-pointed gold stars and flanked by curved brushed-gold compass brackets",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "primordial_sovereign_decree_seal": {
+      "canonical_name": "Primordial Sovereign Decree Seal",
+      "container": null,
+      "visual_form": "octagonal matte black-obsidian and brushed-gold imperial decree seal bordered by sculpted brushed-gold dragons coiled around eight edges and gold trigram bars along dark bevels, centered on a dark obsidian glass mirror enclosing a radiant faceted eight-pointed golden starlight core crystal with golden motes inside three concentric pale-gold geometric compass halo rings",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "heavenly_dao_simulator_interface": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_tactical_hover_tank": {
+      "canonical_name": "Aegis Tactical Hover-Tank",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_010",
+      "to_scene": "IMG_011",
+      "holder_id": "jiang_qingxue",
+      "prop_token": "@{Celestial Star Astrolabe}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_031",
+      "holder_id": "jiang_qingxue",
+      "prop_token": "@{Celestial Star Astrolabe}"
+    },
+    {
+      "from_scene": "IMG_038",
+      "to_scene": "IMG_039",
+      "holder_id": "han_feng",
+      "prop_token": "@{Tactical Spirit Spectrometer}"
+    },
+    {
+      "from_scene": "IMG_041",
+      "to_scene": "IMG_042",
+      "holder_id": "jiang_qingxue",
+      "prop_token": "@{Celestial Star Astrolabe}"
+    },
+    {
+      "from_scene": "IMG_077",
+      "to_scene": "IMG_078",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Heaven-Earth Golden Stele}"
+    },
+    {
+      "from_scene": "IMG_081",
+      "to_scene": "IMG_082",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Heaven-Earth Golden Stele}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "ye_xingchen",
+        "from_scene": 102,
+        "to_scene": 144,
+        "state": "scorched_suit_cuff",
+        "dna_append": "scorched right charcoal suit cuff and frayed right shoulder seam, intact left sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

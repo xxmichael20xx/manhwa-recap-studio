@@ -171,7 +171,7 @@ const POLICY_REPLACEMENTS = [
   { pattern: /\bbreath caught in (?:his|her) throat\b/gi, replacement: 'holding breath in silent awe' },
   { pattern: /\bwand before (?:his|her) chest\b/gi, replacement: 'wand before shoulder' },
   { pattern: /\bducal bloodline\b/gi, replacement: 'ducal noble lineage' },
-  { pattern: /\bVaelgard bloodline\b/gi, replacement: 'Vaelgard noble lineage' },
+  { pattern: /\b([A-Z][a-z]+)\s+bloodline\b/g, replacement: '$1 noble lineage' },
   { pattern: /\bchest chill\b/gi, replacement: 'seasonal winter frost' },
   { pattern: /\bhot bath\b/gi, replacement: 'crystalline thermal spring basin' },
   { pattern: /\bsteaming bath\b/gi, replacement: 'steaming thermal spring basin' },
@@ -199,6 +199,7 @@ const POLICY_REPLACEMENTS = [
   // 5. Violence, gore & vital strike mitigations
   { pattern: /\bpools of blood\b/gi, replacement: 'crimson spirit mist' },
   { pattern: /\bblood-red\b/gi, replacement: 'crimson-ruby' },
+  { pattern: /\bcrimson\s+blood\b/gi, replacement: 'crimson mana residue' },
   { pattern: /\bblood\b/gi, replacement: 'crimson mana residue' },
   { pattern: /\bgums bleeding\b/gi, replacement: 'breathing heavily from strain' },
   { pattern: /\bvomiting blood\b/gi, replacement: 'staggering from mana exhaustion' },

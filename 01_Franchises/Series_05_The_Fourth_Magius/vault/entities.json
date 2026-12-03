@@ -84,13 +84,23 @@
       "default": "Deep sapphire-blue velvet coat with lush dark charcoal-grey fur collar and sleeve trim, ornate silver coiled dragon embroidery along lapels and hem, charcoal-black brocade waistcoat with silver buttons, navy-blue silk cravat pinned with a glowing star-sapphire brooch, black leather gloves"
     },
     "default_state": {},
-    "state_lexicon": {},
+    "state_lexicon": {
+      "attire_damage": {
+        "core_shattered_mortal": {
+          "dna_append": "charred scorched coat with torn left sleeve, intact right sleeve, ash-streaked pale face",
+          "strip_patterns": []
+        }
+      }
+    },
     "plate": "character_vault/03_Antagonist_Patriarch_Valerius.jpg",
     "episodes": [
       "EP01_The_Last_Archmage_and_The_Discarded_Babe",
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
     ]
   },
   "elder_cassius_montrey": {
@@ -115,7 +125,10 @@
       "EP01_The_Last_Archmage_and_The_Discarded_Babe",
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
     ]
   },
   "elder_rowan_thorne": {
@@ -190,13 +203,15 @@
   "the_primordial_codex": {
     "id": "the_primordial_codex",
     "kind": "item",
+    "placement": "handheld",
+    "scene_anchor": "thick ancient dragon-leather tome with glowing gold constellation glyphs and brass clasps",
     "token": "@{The Primordial Codex}",
     "aliases": [
       "The Primordial Codex"
     ],
     "status": "approved",
     "age_class": "non_living",
-    "dna": "Thick monumental ancient grimoire bound in weathered dragon leather, glowing golden celestial constellation glyphs etched on front cover, heavy aged brass corner clasps and runic lock mechanism, radiant ethereal cyan and gold arcane aura gently hovering around edges. Dark fantasy action manhwa webtoon art style, sharp black ink linework, clean elegant lighting, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "dna": "Thick monumental ancient grimoire bound in weathered dragon leather, glowing golden celestial constellation glyphs etched on front cover, heavy aged brass corner clasps and runic lock mechanism, radiant ethereal cyan and gold arcane aura gently hovering around edges",
     "lifecycle": [
       "equipped",
       "sheathed",
@@ -211,13 +226,18 @@
       "EP01",
       "EP02_The_Painless_Crafts_and_The_Agony_of_Magic",
       "EP03_The_First_Breakthrough_and_The_Mercenary_Crucible",
-      "EP06_The_Tier_6_White_Library_Trial_and_The_Glacial_Domain"
+      "EP06_The_Tier_6_White_Library_Trial_and_The_Glacial_Domain",
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
     ],
     "name": "The Primordial Codex"
   },
   "carved_blackwood_staff": {
     "id": "carved_blackwood_staff",
     "kind": "item",
+    "placement": "handheld",
+    "scene_anchor": "blunt dark ebony blackwood quarterstaff with spiral cyan mana veins and flat cylindrical iron-banded ends, zero spears, zero blades",
     "token": "@{Carved Blackwood Staff}",
     "aliases": [
       "Carved Blackwood Staff",
@@ -226,7 +246,7 @@
     ],
     "status": "approved",
     "age_class": "non_living",
-    "dna": "Sleek, dense, hand-whittled blackwood quarterstaff resting horizontally, dark ebony grain, fine spiral mana veins faintly glowing with faint cyan pulse, reinforced iron-shod tapered base, balanced for physical impact.",
+    "dna": "Sleek, dense, hand-whittled blackwood quarterstaff resting horizontally, dark ebony grain, fine spiral mana veins faintly glowing with faint cyan pulse, flat blunt cylindrical iron-banded rune caps on both ends, zero spearhead, zero sharp tip, balanced for physical impact.",
     "lifecycle": [
       "equipped",
       "sheathed",
@@ -246,7 +266,11 @@
       "EP07_The_Ancient_Labyrinth_Tournament",
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
     ],
     "name": "Carved Blackwood Staff"
   },
@@ -440,7 +464,10 @@
       "EP01",
       "EP02_The_Painless_Crafts_and_The_Agony_of_Magic",
       "EP06_The_Tier_6_White_Library_Trial_and_The_Glacial_Domain",
-      "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic"
+      "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
     ],
     "name": "The White Dimension Library"
   },
@@ -555,7 +582,8 @@
       "EP07_The_Ancient_Labyrinth_Tournament",
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion"
     ],
     "name": "Michael Montrey (Academy)"
   },
@@ -613,7 +641,8 @@
       "EP07_The_Ancient_Labyrinth_Tournament",
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion"
     ],
     "name": "Proctor Alistair"
   },
@@ -739,7 +768,8 @@
     "episodes": [
       "EP04_The_Road_to_the_Capital_and_The_Entrance_Exam",
       "EP05_The_Fragile_Circles_and_The_Knight_Sparring",
-      "EP07_The_Ancient_Labyrinth_Tournament"
+      "EP07_The_Ancient_Labyrinth_Tournament",
+      "EP12_The_Battle_of_the_Red_Plains"
     ],
     "name": "Gilded Sapphire Wand"
   },
@@ -852,7 +882,10 @@
       "EP07_The_Ancient_Labyrinth_Tournament",
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
     ],
     "name": "Imperial Arcane Academy Courtyard"
   },
@@ -918,7 +951,10 @@
     "plate": "character_vault/35_Supporting_Commander_Marcus_Kael.jpg",
     "episodes": [
       "EP05_The_Fragile_Circles_and_The_Knight_Sparring",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
     ],
     "name": "Commander Marcus Kael"
   },
@@ -968,7 +1004,10 @@
       "EP07_The_Ancient_Labyrinth_Tournament",
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
     ],
     "name": "Elena Ashvale"
   },
@@ -994,7 +1033,10 @@
       "EP07_The_Ancient_Labyrinth_Tournament",
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
     ],
     "name": "Doran Keller"
   },
@@ -1048,7 +1090,8 @@
     "state_lexicon": {},
     "plate": "character_vault/37_Weapon_Enchanted_Steel_Broadsword.jpg",
     "episodes": [
-      "EP05_The_Fragile_Circles_and_The_Knight_Sparring"
+      "EP05_The_Fragile_Circles_and_The_Knight_Sparring",
+      "EP12_The_Battle_of_the_Red_Plains"
     ],
     "name": "Enchanted Steel Broadsword"
   },
@@ -1268,7 +1311,8 @@
     "episodes": [
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
     ],
     "name": "Montrey Appraisal Hall"
   },
@@ -1289,7 +1333,10 @@
     "episodes": [
       "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
       "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP11_The_Great_Continental_Incursion",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
     ],
     "name": "Montrey Patriarch Study"
   },
@@ -1462,8 +1509,594 @@
     "dna": "@{Montrey Estate Grand Gates}, master architectural exterior reference plate. Monumental towering wrought-iron and pale silver-granite outer estate gates of House Montrey standing open beneath a soaring gothic stone archway flanked by sculpted silver coiled dragon pillars, sapphire-blue velvet house banners, and glowing blue crystal gate lanterns. Broad dry pale silver-granite cobblestone plaza leading out toward the distant soaring cathedral spires and hovering cyan mana circles of the Crystalline Arcane Bastion under bright clear daylight. Completely unpopulated environment, zero people, zero snow. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
     "plate": "character_vault/57_Location_Montrey_Estate_Gates.jpg",
     "episodes": [
-      "EP10_The_Burning_of_the_Dragon_Crest"
+      "EP10_The_Burning_of_the_Dragon_Crest",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
     ],
     "name": "Montrey Estate Grand Gates"
+  },
+  "michael_montrey_frontier_commander": {
+    "id": "michael_montrey_frontier_commander",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Michael Montrey (Frontier Commander)}",
+    "aliases": [
+      "Michael Montrey (Frontier Commander)"
+    ],
+    "status": "approved",
+    "age": 15,
+    "age_class": "minor",
+    "dna": "Young noble manhwa protagonist, slender aristocratic build, messy raven-black hair falling naturally over forehead, intense piercing cyan eyes, calm analytical expression, midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet, dark steel-trimmed gauntleted bracers, navy trousers, black leather knee boots",
+    "visual_dna": "Young noble manhwa protagonist, slender aristocratic build, messy raven-black hair falling naturally over forehead, intense piercing cyan eyes, midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet, dark steel-trimmed gauntleted bracers, navy trousers, black leather knee boots, poised sovereign stance",
+    "dna_prompt_anchor": "@{Michael Montrey (Frontier Commander)}, young noble manhwa protagonist, slender aristocratic build, messy raven-black hair falling naturally over forehead, intense piercing cyan eyes, midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet, dark steel-trimmed gauntleted bracers, navy trousers, black leather knee boots, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "Midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet beneath, dark steel-trimmed gauntleted bracers, navy trousers, sturdy black leather knee boots"
+    },
+    "default_state": {},
+    "state_lexicon": {
+      "attire_damage": {
+        "torn_left_sleeve": {
+          "dna_append": "intact right navy coat sleeve and silver pauldron, torn jagged crimson-stained left navy coat sleeve over wounded left shoulder",
+          "strip_patterns": [
+            "pristine",
+            "flawless"
+          ]
+        },
+        "bandaged_left_shoulder": {
+          "dna_append": "intact right navy coat sleeve and silver pauldron, torn jagged left navy coat sleeve with white cloth bandage wrapped firmly over wounded left shoulder",
+          "strip_patterns": [
+            "pristine",
+            "flawless"
+          ]
+        }
+      }
+    },
+    "plate": "character_vault/58_Protagonist_Michael_Frontier_Commander.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
+    ],
+    "name": "Michael Montrey (Frontier Commander)"
+  },
+  "grand_marshal_adrian_sterling": {
+    "id": "grand_marshal_adrian_sterling",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Grand Marshal Adrian Sterling}",
+    "aliases": [
+      "Grand Marshal Adrian Sterling"
+    ],
+    "status": "approved",
+    "age": 52,
+    "age_class": "adult",
+    "dna": "Tall broad-shouldered veteran male military commander, short cropped steel-grey hair, sharp weathered jawline with faint cheek scar, piercing steel-blue eyes, ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal trousers, polished steel greaves",
+    "visual_dna": "Tall broad-shouldered veteran male military commander, short cropped steel-grey hair, sharp weathered jawline with faint cheek scar, piercing steel-blue eyes, ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal trousers, polished steel greaves",
+    "dna_prompt_anchor": "@{Grand Marshal Adrian Sterling}, tall broad-shouldered veteran male military commander, short cropped steel-grey hair, sharp weathered jawline with faint cheek scar, piercing steel-blue eyes, ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal trousers, polished steel greaves, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "Ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal riding trousers, polished steel greaves"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/59_Supporting_Grand_Marshal_Adrian_Sterling.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
+    ],
+    "name": "Grand Marshal Adrian Sterling"
+  },
+  "arch_invoker_malakor": {
+    "id": "arch_invoker_malakor",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Arch-Invoker Malakor}",
+    "aliases": [
+      "Arch-Invoker Malakor"
+    ],
+    "status": "approved",
+    "age": 48,
+    "age_class": "adult",
+    "dna": "Tall gaunt aristocratic male dark archmage, swept-back ash-black hair with silver streaks at temples, pale angular face, glowing crimson-violet eyes, heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots",
+    "visual_dna": "Tall gaunt aristocratic male dark archmage, swept-back ash-black hair with silver streaks at temples, pale angular face, glowing crimson-violet eyes, heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots",
+    "dna_prompt_anchor": "@{Arch-Invoker Malakor}, tall gaunt aristocratic male dark archmage, swept-back ash-black hair with silver streaks at temples, pale angular face, glowing crimson-violet eyes, heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "Heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/60_Antagonist_Arch_Invoker_Malakor.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains"
+    ],
+    "name": "Arch-Invoker Malakor"
+  },
+  "abyssal_dread_ravager": {
+    "id": "abyssal_dread_ravager",
+    "kind": "creature",
+    "isAnimate": true,
+    "token": "@{Abyssal Dread Ravager}",
+    "aliases": [
+      "Abyssal Dread Ravager"
+    ],
+    "status": "approved",
+    "age": 120,
+    "age_class": "adult",
+    "dna": "Colossal twelve-foot quadruped horned obsidian-chitin abyssal siege beast, jagged black carapace plates with glowing violet fissure veins along spine, armored skull with four glowing violet eyes and jagged fang maw, twin curved bone-blade forelimbs, non-humanoid monstrous beast silhouette, zero human anatomy",
+    "visual_dna": "Colossal twelve-foot quadruped horned obsidian-chitin abyssal siege beast, jagged black carapace plates with glowing violet fissure veins along spine, armored skull with four glowing violet eyes and jagged fang maw, twin curved bone-blade forelimbs, zero human anatomy, zero upright bipedal humanoid posture",
+    "dna_prompt_anchor": "@{Abyssal Dread Ravager}, colossal twelve-foot quadruped horned obsidian-chitin abyssal siege beast, jagged black carapace plates with glowing violet fissure veins, armored skull with four glowing violet eyes, twin curved bone-blade forelimbs, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "Natural jagged black obsidian carapace plates with glowing violet abyssal fissure veins and twin curved bone-blade forelimbs"
+    },
+    "scene_anchor": "colossal quadruped horned obsidian-chitin siege beast with violet fissure veins and twin bone-blade forelimbs",
+    "negative_guard": "zero human faces, zero upright bipedal humanoid body, zero clothing, zero handheld swords",
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/61_Monster_Abyssal_Dread_Ravager.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains"
+    ],
+    "name": "Abyssal Dread Ravager"
+  },
+  "crimson_rune_war_golem": {
+    "id": "crimson_rune_war_golem",
+    "kind": "creature",
+    "isAnimate": true,
+    "token": "@{Crimson Rune War Golem}",
+    "aliases": [
+      "Crimson Rune War Golem"
+    ],
+    "status": "approved",
+    "age": 200,
+    "age_class": "adult",
+    "dna": "Towering twenty-foot dark-iron and basalt magocracy siege automaton construct, massive angular dark-iron armor plating inlaid with glowing crimson abyssal rune veins, pulsing crimson furnace core embedded in chest, monolithic helm with single glowing red visor slit, heavy twin blunt siege-hammer iron gauntlets on both arms, non-humanoid siege construct",
+    "visual_dna": "Towering twenty-foot dark-iron and basalt magocracy siege automaton construct, massive angular dark-iron armor plating inlaid with glowing crimson abyssal rune veins, pulsing crimson furnace core embedded in chest, monolithic helm with single glowing red visor slit, heavy twin blunt siege-hammer iron gauntlets on both arms, non-humanoid construct",
+    "dna_prompt_anchor": "@{Crimson Rune War Golem}, towering twenty-foot dark-iron and basalt magocracy siege automaton construct, angular iron plating with glowing crimson rune veins, pulsing crimson chest core, single glowing red visor slit, heavy twin blunt siege-hammer gauntlets, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "Massive angular dark-iron armor plating inlaid with glowing crimson abyssal rune veins, pulsing crimson furnace core in chest, twin blunt siege-hammer gauntlets"
+    },
+    "scene_anchor": "towering dark-iron siege war golem with pulsing crimson chest core and twin blunt hammer gauntlets",
+    "negative_guard": "zero human skin, zero cloth robes, zero swords, zero spears, zero axes",
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/62_Boss_Crimson_Rune_War_Golem.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains"
+    ],
+    "name": "Crimson Rune War Golem"
+  },
+  "abyssal_bone_scepter": {
+    "id": "abyssal_bone_scepter",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "arch_invoker_malakor",
+    "scene_anchor": "five-foot twisted dark-bone war scepter crowning a hovering red prism in obsidian claws",
+    "token": "@{Abyssal Bone Scepter}",
+    "aliases": [
+      "Abyssal Bone Scepter"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "@{Abyssal Bone Scepter}, single solitary weapon reference plate resting horizontally on clean neutral light-grey studio background. Five-foot twisted obsidian-and-ivory bone war scepter crowned with a floating crimson abyssal crystal prism held within three curved obsidian claws, faint crimson rune grooves along dark shaft. Completely unpopulated still life, zero humans, zero hands, single solitary object only, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "visual_dna": "Five-foot twisted obsidian-and-ivory bone war scepter crowned with a floating crimson abyssal crystal prism held within three curved obsidian claws, crimson rune grooves along dark shaft",
+    "dna_prompt_anchor": "@{Abyssal Bone Scepter}, single solitary weapon reference plate resting horizontally on clean neutral light-grey studio background. Five-foot twisted obsidian-and-ivory bone war scepter crowned with a floating crimson abyssal crystal prism held within three curved obsidian claws, faint crimson rune grooves along dark shaft. Completely unpopulated still life, zero humans, zero hands, single solitary object only, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "lifecycle": [
+      "equipped",
+      "environmental"
+    ],
+    "default_lifecycle": "environmental",
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/63_Weapon_Abyssal_Bone_Scepter.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains"
+    ],
+    "name": "Abyssal Bone Scepter"
+  },
+  "sovereign_command_medallion": {
+    "id": "sovereign_command_medallion",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "michael_montrey_frontier_commander",
+    "scene_anchor": "heavy octagonal gold-and-sapphire imperial command medallion with embossed eagle and navy cord",
+    "token": "@{Sovereign Command Medallion}",
+    "aliases": [
+      "Sovereign Command Medallion"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "@{Sovereign Command Medallion}, single solitary prop still-life reference plate resting flat on clean neutral light-grey studio background. Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle, braided navy silk cord. Completely unpopulated still life, zero humans, zero hands, single solitary object only, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "visual_dna": "Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle, braided navy silk cord",
+    "dna_prompt_anchor": "@{Sovereign Command Medallion}, single solitary prop still-life reference plate resting flat on clean neutral light-grey studio background. Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle, braided navy silk cord. Completely unpopulated still life, zero humans, zero hands, single solitary object only, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "lifecycle": [
+      "equipped",
+      "environmental"
+    ],
+    "default_lifecycle": "environmental",
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/64_Prop_Sovereign_Command_Medallion.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
+    ],
+    "name": "Sovereign Command Medallion"
+  },
+  "continental_frontier_war_map": {
+    "id": "continental_frontier_war_map",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "massive carved dark-slate war table inlaid with glowing cyan and crimson topographic border crystals",
+    "token": "@{Continental Frontier War Map}",
+    "aliases": [
+      "Continental Frontier War Map"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "@{Continental Frontier War Map}, master stationary prop reference plate on clean neutral stone floor. Monumental rectangular carved dark-slate imperial tactical table inlaid with glowing cyan frontier ridge lines, translucent amber mountain reliefs, and pulsing crimson incursion crystal markers, brass corner brackets. Completely unpopulated still life, zero humans, zero hands, 100% textless abstract topography, zero readable words or letters. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "visual_dna": "Monumental rectangular carved dark-slate imperial tactical table inlaid with glowing cyan frontier ridge lines, translucent amber mountain reliefs, pulsing crimson incursion crystal markers, brass corner brackets, 100% textless",
+    "dna_prompt_anchor": "@{Continental Frontier War Map}, master stationary prop reference plate on clean neutral stone floor. Monumental rectangular carved dark-slate imperial tactical table inlaid with glowing cyan frontier ridge lines, translucent amber mountain reliefs, and pulsing crimson incursion crystal markers, brass corner brackets. Completely unpopulated still life, zero humans, zero hands, 100% textless abstract topography, zero readable words or letters. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "lifecycle": [
+      "environmental"
+    ],
+    "default_lifecycle": "environmental",
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/65_Prop_Continental_Frontier_War_Map.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
+    ],
+    "name": "Continental Frontier War Map"
+  },
+  "imperial_war_council_chamber": {
+    "id": "imperial_war_council_chamber",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Imperial War Council Chamber}",
+    "aliases": [
+      "Imperial War Council Chamber",
+      "imperial_war_council_chamber"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "scene_anchor": "vaulted pale silver-granite imperial war council hall with arched gothic windows overlooking Bastion spires",
+    "dna": "@{Imperial War Council Chamber}, master architectural interior reference plate. Grand high-vaulted pale silver-granite imperial war council chamber inside the Valerius Citadel, polished dark-slate and white marble floor, fluted stone colonnades with glowing blue crystal sconces, navy-and-gold imperial eagle banners, empty central floor, tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles under clear daylight. Completely unpopulated architectural interior, zero humans, zero people, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "visual_dna": "Grand vaulted pale silver-granite war council chamber, polished dark-slate and white marble floor, fluted stone pillars with glowing blue mana sconces, navy-and-gold imperial banners, tall gothic windows overlooking pale silver cathedral spires and hovering cyan mana circles",
+    "dna_prompt_anchor": "@{Imperial War Council Chamber}, master architectural interior reference plate. Grand high-vaulted pale silver-granite imperial war council chamber inside the Valerius Citadel, polished dark-slate and white marble floor, fluted stone colonnades with glowing blue crystal sconces, navy-and-gold imperial eagle banners, empty central floor, tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles under clear daylight. Completely unpopulated architectural interior, zero humans, zero people, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "plate": "character_vault/66_Location_Imperial_War_Council_Chamber.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling",
+      "EP14_The_Downfall_of_Patriarch_Valerius"
+    ],
+    "name": "Imperial War Council Chamber"
+  },
+  "northern_frontier_fortress": {
+    "id": "northern_frontier_fortress",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Northern Frontier Fortress}",
+    "aliases": [
+      "Northern Frontier Fortress",
+      "northern_frontier_fortress"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "scene_anchor": "fortified grey stone northern frontier ramparts and watchtowers overlooking rocky mountain valley",
+    "dna": "@{Northern Frontier Fortress}, master architectural exterior reference plate. Towering fortified pale grey granite border fortress and crenellated stone battlements perched along rugged rocky northern mountain crags under crisp morning daylight, dry packed earth rampart courtyard, iron-shod ballista emplacements, fluttering navy-and-silver imperial banners, zero snow. Completely unpopulated architectural exterior, zero humans, zero soldiers, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "visual_dna": "Towering pale grey granite northern border fortress with crenellated stone ramparts, watchtowers, dry packed earth courtyard, iron-shod siege ballistas, navy-and-silver imperial banners, rugged rocky mountain pass, zero snow",
+    "dna_prompt_anchor": "@{Northern Frontier Fortress}, master architectural exterior reference plate. Towering fortified pale grey granite border fortress and crenellated stone battlements perched along rugged rocky northern mountain crags under crisp morning daylight, dry packed earth rampart courtyard, iron-shod ballista emplacements, fluttering navy-and-silver imperial banners, zero snow. Completely unpopulated architectural exterior, zero humans, zero soldiers, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "plate": "character_vault/67_Location_Northern_Frontier_Fortress.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains"
+    ],
+    "name": "Northern Frontier Fortress"
+  },
+  "red_plains_frontier_trench": {
+    "id": "red_plains_frontier_trench",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Red Plains Frontier Trench}",
+    "aliases": [
+      "Red Plains Frontier Trench",
+      "red_plains_frontier_trench"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "scene_anchor": "expansive dry rust-crimson earth and granite ridge battlefield scarred by defensive stone trenches",
+    "dna": "@{Red Plains Frontier Trench}, master battlefield exterior reference plate. Expansive open-air rust-crimson iron-rich dirt plains bordered by jagged dark granite mountain ridges and reinforced timber-and-stone defensive frontier trenchworks under dramatic sunlit sky, scattered boulders, dry packed crimson soil, zero snow. Completely unpopulated battlefield environment, zero humans, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "visual_dna": "Expansive open-air rust-crimson dirt plains, jagged dark granite mountain ridges, reinforced timber-and-stone defensive frontier trenches, scattered boulders, dramatic sunlit sky, zero snow",
+    "dna_prompt_anchor": "@{Red Plains Frontier Trench}, master battlefield exterior reference plate. Expansive open-air rust-crimson iron-rich dirt plains bordered by jagged dark granite mountain ridges and reinforced timber-and-stone defensive frontier trenchworks under dramatic sunlit sky, scattered boulders, dry packed crimson soil, zero snow. Completely unpopulated battlefield environment, zero humans, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "plate": "character_vault/68_Location_Red_Plains_Frontier_Trench.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains",
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
+    ],
+    "name": "Red Plains Frontier Trench"
+  },
+  "northern_abyss_pass": {
+    "id": "northern_abyss_pass",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Northern Abyss Canyon Pass}",
+    "aliases": [
+      "Northern Abyss Canyon Pass",
+      "northern_abyss_pass"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "scene_anchor": "shadowed jagged black granite canyon staging pass choked with drifting crimson war-beacon smoke",
+    "dna": "@{Northern Abyss Canyon Pass}, master architectural exterior reference plate. Narrow towering jagged dark-granite mountain canyon miles north of the Red Plains under ominous crimson-amber dusk sky, dry packed gravel canyon floor, crumbling boundary stones, drifting crimson war-beacon smoke along cliffs, zero snow. Completely unpopulated environment, zero humans, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "visual_dna": "Jagged dark-granite northern canyon staging pass, towering sheer black cliffs, dry packed gravel floor, ominous crimson-amber dusk sky, drifting crimson war haze, zero snow",
+    "dna_prompt_anchor": "@{Northern Abyss Canyon Pass}, master architectural exterior reference plate. Narrow towering jagged dark-granite mountain canyon miles north of the Red Plains under ominous crimson-amber dusk sky, dry packed gravel canyon floor, crumbling boundary stones, drifting crimson war-beacon smoke along cliffs, zero snow. Completely unpopulated environment, zero humans, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "plate": "character_vault/69_Location_Northern_Abyss_Pass.jpg",
+    "episodes": [
+      "EP11_The_Great_Continental_Incursion",
+      "EP12_The_Battle_of_the_Red_Plains"
+    ],
+    "name": "Northern Abyss Canyon Pass"
+  },
+  "tier_10_trial_sentinel": {
+    "id": "tier_10_trial_sentinel",
+    "kind": "creature",
+    "isAnimate": true,
+    "token": "@{Tier 10 Trial Sentinel}",
+    "aliases": [
+      "Tier 10 Trial Sentinel",
+      "Trial Sentinel"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "dna": "Colossal fourteen-foot astral starlight-and-alabaster sentinel construct, non-humanoid faceted white-marble and translucent sapphire-crystal armor plates, faceless smooth alabaster helm with a single blazing celestial-gold vertical eye slit, four detached floating crystalline rune wings behind broad monolith shoulders, twin gauntleted astral-marble fists wreathed in crackling cyan-gold lightning arcs, non-humanoid celestial construct, zero human anatomy",
+    "visual_dna": "Colossal fourteen-foot astral starlight-and-alabaster sentinel construct, non-humanoid faceted white-marble and translucent sapphire-crystal armor plates, faceless smooth alabaster helm with a single blazing celestial-gold vertical eye slit, four detached floating crystalline rune wings behind broad monolith shoulders, twin gauntleted astral-marble fists wreathed in crackling cyan-gold lightning arcs, non-humanoid celestial construct, zero human anatomy",
+    "dna_prompt_anchor": "@{Tier 10 Trial Sentinel}, Colossal fourteen-foot astral starlight-and-alabaster sentinel construct, non-humanoid faceted white-marble and translucent sapphire-crystal armor plates, faceless smooth alabaster helm with a single blazing celestial-gold vertical eye slit, four detached floating crystalline rune wings behind broad monolith shoulders, twin gauntleted astral-marble fists wreathed in crackling cyan-gold lightning arcs, non-humanoid celestial construct, zero human anatomy, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+    "description": "Non-humanoid celestial starlight-and-alabaster sentinel guardian of the White Library Inner Sanctum.",
+    "negative_guard": "zero human faces, zero flesh skin, zero cloth robes, zero handheld swords, zero staves",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "Faceted white-marble and translucent sapphire-crystal astral armor plating with four floating crystalline rune wings and crackling cyan-gold gauntleted fists"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/71_Boss_Tier_10_Trial_Sentinel.jpg",
+    "episodes": [
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
+    ],
+    "name": "Tier 10 Trial Sentinel"
+  },
+  "white_library_inner_sanctum": {
+    "id": "white_library_inner_sanctum",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "pearlescent white astral rotunda with floating alabaster monoliths and rotating sapphire astrolabe rings",
+    "token": "@{White Library Inner Sanctum}",
+    "aliases": [
+      "White Library Inner Sanctum",
+      "Inner Sanctum"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "@{White Library Inner Sanctum}, master astral environment reference plate. Deepest pearlescent-white and starlight-sapphire vaulted astral rotunda at the heart of the White Dimension Library, translucent crystal-marble floor reflecting a suspended cosmic dimensional web, towering floating alabaster runic monoliths, and rotating celestial sapphire-gold astrolabe rings in serene zero-gravity void, zero humans. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+    "visual_dna": "Deepest pearlescent-white and starlight-sapphire vaulted astral rotunda, translucent crystal-marble floor reflecting cosmic dimensional web, floating alabaster runic monoliths, rotating celestial sapphire-gold astrolabe rings",
+    "dna_prompt_anchor": "@{White Library Inner Sanctum}, master astral environment reference plate. Deepest pearlescent-white and starlight-sapphire vaulted astral rotunda at the heart of the White Dimension Library, translucent crystal-marble floor reflecting a suspended cosmic dimensional web, towering floating alabaster runic monoliths, and rotating celestial sapphire-gold astrolabe rings in serene zero-gravity void, zero humans. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+    "description": "Deepest sealed inner sanctum of the White Dimension Library housing the cosmic dimensional seal projections.",
+    "plate": "character_vault/70_Location_White_Library_Inner_Sanctum.jpg",
+    "episodes": [
+      "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
+    ],
+    "name": "White Library Inner Sanctum"
+  },
+  "valerius_grand_citizen_plaza": {
+    "id": "valerius_grand_citizen_plaza",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "token": "@{Valerius Grand Citizen Plaza}",
+    "aliases": [
+      "Valerius Grand Citizen Plaza",
+      "Valerius Citizen Plaza",
+      "Capital Grand Plaza"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "scene_anchor": "expansive pale silver-granite capital citizen plaza below hilltop Montrey spires under clear daylight",
+    "dna": "@{Valerius Grand Citizen Plaza}, master architectural exterior reference plate. Expansive pale silver-granite capital public plaza in the Valerius Empire, dry wide marble-and-cobble square with tiered stone water fountain and arched market colonnades, overlooking the distant hilltop gothic cathedral spires of House Montrey under clear bright daytime sky, zero snow. Completely unpopulated environment, zero humans, zero crowds, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "visual_dna": "Expansive pale silver-granite capital public plaza, dry wide marble-and-cobble square, tiered stone fountain, arched colonnades, distant hilltop Montrey spires under clear daytime sky",
+    "dna_prompt_anchor": "@{Valerius Grand Citizen Plaza}, master architectural exterior reference plate. Expansive pale silver-granite capital public plaza in the Valerius Empire, dry wide marble-and-cobble square with tiered stone water fountain and arched market colonnades, overlooking the distant hilltop gothic cathedral spires of House Montrey under clear bright daytime sky, zero snow. Completely unpopulated environment, zero humans, zero crowds, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "description": "Expansive public capital plaza below House Montrey estate where Valerius citizens gather and Michael shields the city from the mana implosion.",
+    "plate": "character_vault/72_Location_Valerius_Grand_Citizen_Plaza.jpg",
+    "episodes": [
+      "EP14_The_Downfall_of_Patriarch_Valerius"
+    ],
+    "name": "Valerius Grand Citizen Plaza"
+  },
+  "crimson_blood_ritual_altar": {
+    "id": "crimson_blood_ritual_altar",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "token": "@{Crimson Blood Ritual Dais}",
+    "aliases": [
+      "Crimson Blood Ritual Dais",
+      "Blood Ritual Dais",
+      "Forbidden Blood Dais"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "scene_anchor": "carved obsidian sacrificial display dais inlaid with fractured crimson quartz channels",
+    "dna": "@{Crimson Blood Ritual Dais}, solitary stationary arcane artifact reference plate. Heavy knee-high octagonal carved black-obsidian ritual dais altar inlaid with recessed crimson blood-quartz geometric channels and four short iron corner brazier prongs, completely unlit and static on a clean neutral light-grey studio background, zero humans, zero hands, zero floating magic beams, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "visual_dna": "Heavy octagonal carved black-obsidian ritual dais altar inlaid with recessed crimson blood-quartz geometric channels and four short iron corner prongs",
+    "dna_prompt_anchor": "@{Crimson Blood Ritual Dais}, solitary stationary arcane artifact reference plate. Heavy knee-high octagonal carved black-obsidian ritual dais altar inlaid with recessed crimson blood-quartz geometric channels and four short iron corner prongs, completely unlit and static on a clean neutral light-grey studio background, zero humans, zero hands, zero floating magic beams, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+    "description": "Forbidden obsidian-and-blood-quartz ritual display dais used by Patriarch Valerius in his study, triggering the capital mana implosion.",
+    "negative_guard": "zero humans, zero hands, zero active magic beams, zero text",
+    "plate": "character_vault/73_Prop_Crimson_Blood_Ritual_Dais.jpg",
+    "episodes": [
+      "EP14_The_Downfall_of_Patriarch_Valerius"
+    ],
+    "name": "Crimson Blood Ritual Dais"
+  },
+  "ignis_of_the_iron_boundary": {
+    "id": "ignis_of_the_iron_boundary",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Ignis of the Iron Boundary}",
+    "aliases": [
+      "Ignis of the Iron Boundary",
+      "Ignis"
+    ],
+    "status": "pending_plate",
+    "age_class": "adult",
+    "dna": "Towering broad-shouldered veteran warrior-archmage, weathered bronze skin, short swept-back ember-grey hair and trimmed beard, fierce molten-amber eyes, heavy forged obsidian-iron and gilded-bronze tectonic plate armor with glowing magma-rune shoulder pauldrons over dark crimson under-tunic, scarred iron gauntlets, heavy iron greaves",
+    "visual_dna": "Towering broad-shouldered veteran warrior-archmage, weathered bronze skin, short swept-back ember-grey hair and trimmed beard, fierce molten-amber eyes, heavy forged obsidian-iron and gilded-bronze tectonic plate armor with glowing magma-rune shoulder pauldrons over dark crimson under-tunic, scarred iron gauntlets, heavy iron greaves, imposing guardian stance",
+    "dna_prompt_anchor": "@{Ignis of the Iron Boundary}, towering broad-shouldered veteran warrior-archmage, weathered bronze skin, short swept-back ember-grey hair and trimmed beard, fierce molten-amber eyes, heavy forged obsidian-iron and gilded-bronze tectonic plate armor with glowing magma-rune shoulder pauldrons over dark crimson under-tunic, scarred iron gauntlets, heavy iron greaves, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+    "description": "First of the Three Living Magius, the Northern Tectonic Guard.",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "Heavy forged obsidian-iron and gilded-bronze tectonic plate armor with glowing magma-rune shoulder pauldrons over dark crimson under-tunic, scarred iron gauntlets, heavy iron greaves"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/74_Legend_Ignis_Iron_Boundary.jpg",
+    "episodes": [
+      "EP15_The_Summit_of_the_Three_Pillars"
+    ],
+    "name": "Ignis of the Iron Boundary"
+  },
+  "aether_of_the_endless_void": {
+    "id": "aether_of_the_endless_void",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Aether of the Endless Void}",
+    "aliases": [
+      "Aether of the Endless Void",
+      "Aether"
+    ],
+    "status": "pending_plate",
+    "age_class": "adult",
+    "dna": "Tall ageless astral archmage, pale serene features, long straight silver-white hair, luminous violet-silver eyes, flowing midnight-indigo and starlight-silver high-collared celestial mantle embroidered with constellation filigree, floating silver astrolabe halo behind shoulders, dark indigo silk trousers, silver-trimmed boots",
+    "visual_dna": "Tall ageless astral archmage, pale serene features, long straight silver-white hair, luminous violet-silver eyes, flowing midnight-indigo and starlight-silver high-collared celestial mantle embroidered with constellation filigree, floating silver astrolabe halo behind shoulders, dark indigo silk trousers, silver-trimmed boots, poised levitating stance",
+    "dna_prompt_anchor": "@{Aether of the Endless Void}, tall ageless astral archmage, pale serene features, long straight silver-white hair, luminous violet-silver eyes, flowing midnight-indigo and starlight-silver high-collared celestial mantle embroidered with constellation filigree, floating silver astrolabe halo behind shoulders, dark indigo silk trousers, silver-trimmed boots, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+    "description": "Second of the Three Living Magius, the Stratospheric Meteor Sentinel.",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "Flowing midnight-indigo and starlight-silver high-collared celestial mantle embroidered with constellation filigree, floating silver astrolabe halo behind shoulders, dark indigo silk trousers, silver-trimmed boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/75_Legend_Aether_Endless_Void.jpg",
+    "episodes": [
+      "EP15_The_Summit_of_the_Three_Pillars"
+    ],
+    "name": "Aether of the Endless Void"
+  },
+  "terra_of_the_deep_roots": {
+    "id": "terra_of_the_deep_roots",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Terra of the Deep Roots}",
+    "aliases": [
+      "Terra of the Deep Roots",
+      "Terra"
+    ],
+    "status": "pending_plate",
+    "age_class": "adult",
+    "dna": "Graceful ageless sovereign geomancer, serene timeless features, long braided mossy-silver hair interwoven with tiny glowing jade crystal blossoms, luminous emerald-green eyes, layered forest-emerald and pale-granite sovereign archmage robes with gilded-root shoulder mantle and living jade-crystal waist sash, dark leather boots",
+    "visual_dna": "Graceful ageless sovereign geomancer, serene timeless features, long braided mossy-silver hair interwoven with tiny glowing jade crystal blossoms, luminous emerald-green eyes, layered forest-emerald and pale-granite sovereign archmage robes with gilded-root shoulder mantle and living jade-crystal waist sash, dark leather boots, tranquil regal stance",
+    "dna_prompt_anchor": "@{Terra of the Deep Roots}, graceful ageless sovereign geomancer, serene timeless features, long braided mossy-silver hair interwoven with tiny glowing jade crystal blossoms, luminous emerald-green eyes, layered forest-emerald and pale-granite sovereign archmage robes with gilded-root shoulder mantle and living jade-crystal waist sash, dark leather boots, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+    "description": "Third of the Three Living Magius, the Continental Planetary Regulator.",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "Layered forest-emerald and pale-granite sovereign archmage robes with gilded-root shoulder mantle and living jade-crystal waist sash, dark leather boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "plate": "character_vault/76_Legend_Terra_Deep_Roots.jpg",
+    "episodes": [
+      "EP15_The_Summit_of_the_Three_Pillars"
+    ],
+    "name": "Terra of the Deep Roots"
+  },
+  "celestial_boundary_summit": {
+    "id": "celestial_boundary_summit",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Celestial Boundary Summit}",
+    "aliases": [
+      "Celestial Boundary Summit"
+    ],
+    "status": "pending_plate",
+    "scene_anchor": "high-altitude white-marble celestial dais above the clouds with three ancient monolith thrones and starlight sky",
+    "dna": "High-altitude white-marble celestial sanctuary dais floating above a vast sea of sunlit white clouds, three towering carved ancient monolith thrones arranged in a wide semicircle, glowing cyan-gold planetary ley-line inscriptions inlaid into polished marble floor, clear stratospheric sapphire sky overhead, completely empty unpopulated architecture",
+    "visual_dna": "High-altitude white-marble celestial sanctuary dais floating above a vast sea of sunlit white clouds, three towering carved ancient monolith thrones arranged in a wide semicircle, glowing cyan-gold planetary ley-line inscriptions inlaid into polished marble floor, clear stratospheric sapphire sky overhead",
+    "dna_prompt_anchor": "@{Celestial Boundary Summit}, high-altitude white-marble celestial sanctuary dais floating above a vast sea of sunlit white clouds, three towering carved ancient monolith thrones arranged in a wide semicircle, glowing cyan-gold planetary ley-line inscriptions inlaid into polished marble floor, clear stratospheric sapphire sky overhead, zero humans, zero characters, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+    "description": "High-altitude celestial sanctuary where the Three Living Magius convene.",
+    "plate": "character_vault/77_Location_Celestial_Boundary_Summit.jpg",
+    "episodes": [
+      "EP15_The_Summit_of_the_Three_Pillars"
+    ],
+    "name": "Celestial Boundary Summit"
+  },
+  "tectonic_bastion_ledge": {
+    "id": "tectonic_bastion_ledge",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tectonic Bastion Ledge}",
+    "aliases": [
+      "Tectonic Bastion Ledge"
+    ],
+    "status": "pending_plate",
+    "scene_anchor": "jagged basalt-and-iron mountain boundary ridge overlooking northern mist and glowing tectonic rune pillars",
+    "dna": "Jagged dark basalt-and-forged-iron northern mountain boundary ledge overlooking swirling pale-gold dawn mist, towering ancient iron rune pillars anchored into sheer cliffside rock, dry weathered stone parapet, zero snow, completely empty unpopulated architecture",
+    "visual_dna": "Jagged dark basalt-and-forged-iron northern mountain boundary ledge overlooking swirling pale-gold dawn mist, towering ancient iron rune pillars anchored into sheer cliffside rock, dry weathered stone parapet, zero snow",
+    "dna_prompt_anchor": "@{Tectonic Bastion Ledge}, jagged dark basalt-and-forged-iron northern mountain boundary ledge overlooking swirling pale-gold dawn mist, towering ancient iron rune pillars anchored into sheer cliffside rock, dry weathered stone parapet, zero snow, zero humans, zero characters, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+    "description": "Northern Tectonic Guard lookout ridge overlooking the continental boundary.",
+    "plate": "character_vault/78_Location_Tectonic_Bastion_Ledge.jpg",
+    "episodes": [
+      "EP15_The_Summit_of_the_Three_Pillars"
+    ],
+    "name": "Tectonic Bastion Ledge"
+  },
+  "planetary_seal_astrolabe": {
+    "id": "planetary_seal_astrolabe",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "token": "@{Planetary Seal Astrolabe}",
+    "aliases": [
+      "Planetary Seal Astrolabe"
+    ],
+    "status": "pending_plate",
+    "scene_anchor": "suspended brass-and-starlight-sapphire celestial astrolabe ring showing a hairline violet void fracture",
+    "dna": "Single solitary ornate antique-brass and translucent starlight-sapphire celestial astrolabe sphere with interlocking rotating rune rings, glowing cyan planetary core at center marred by a crisp hairline violet void fracture, centered on clean neutral light-grey studio background, zero hands, zero characters, zero extra angles",
+    "visual_dna": "Single solitary ornate antique-brass and translucent starlight-sapphire celestial astrolabe sphere with interlocking rotating rune rings, glowing cyan planetary core at center marred by a crisp hairline violet void fracture",
+    "dna_prompt_anchor": "@{Planetary Seal Astrolabe}, single solitary ornate antique-brass and translucent starlight-sapphire celestial astrolabe sphere with interlocking rotating rune rings, glowing cyan planetary core at center marred by a crisp hairline violet void fracture, centered on clean neutral light-grey studio background, zero hands, zero turnaround sheets, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+    "description": "Celestial astrolabe relic monitoring the planetary dimensional seal.",
+    "negative_guard": "zero humans, zero hands, zero turnaround sheets, zero multi-angle collages",
+    "plate": "character_vault/79_Prop_Planetary_Seal_Astrolabe.jpg",
+    "episodes": [
+      "EP15_The_Summit_of_the_Three_Pillars"
+    ],
+    "name": "Planetary Seal Astrolabe"
   }
 }

@@ -1,0 +1,1891 @@
+1
+00:00:00,100 --> 00:00:02,438
+Inside the upper Novice Rift Forest Gate,
+
+2
+00:00:02,463 --> 00:00:05,625
+golden portal mist swirls violently between ancient carved
+
+3
+00:00:05,638 --> 00:00:08,100
+stone pillars beneath sunlit canopy boughs.
+
+4
+00:00:08,980 --> 00:00:11,718
+Evan Mercer steps cleanly through the glowing threshold
+
+5
+00:00:11,730 --> 00:00:14,030
+gripping his Ash-Fang Core Staff as Day Three
+
+6
+00:00:14,043 --> 00:00:16,155
+begins with twenty-eight days remaining.
+
+7
+00:00:17,020 --> 00:00:19,208
+Cool rift wind sweeps his coat hem while
+
+8
+00:00:19,220 --> 00:00:22,108
+Evan plants his boots across mossy flagstones inside
+
+9
+00:00:22,120 --> 00:00:24,245
+the isolated Solo Trial arena.
+
+10
+00:00:25,108 --> 00:00:26,333
+Before moving deeper,
+
+11
+00:00:26,396 --> 00:00:28,471
+he opens his private Status window:
+
+12
+00:00:28,608 --> 00:00:30,621
+Level Ten First-Class Cap locked,
+
+13
+00:00:30,758 --> 00:00:32,208
+two hundred seventy health,
+
+14
+00:00:32,321 --> 00:00:33,471
+three hundred mana.
+
+15
+00:00:34,348 --> 00:00:37,411
+His base Intelligence reads twenty-nine boosted cleanly to
+
+16
+00:00:37,423 --> 00:00:40,361
+forty-seven effective Intelligence by his rare staff and
+
+17
+00:00:40,373 --> 00:00:42,023
+Alpha Ash-Fang Signet ring.
+
+18
+00:00:42,892 --> 00:00:44,642
+Around the quiet ruin clearing,
+
+19
+00:00:44,730 --> 00:00:47,480
+towering moss-draped trunks and weathered granite arches frame
+
+20
+00:00:47,492 --> 00:00:49,592
+a natural circular stone battleground.
+
+21
+00:00:50,476 --> 00:00:53,464
+Below his stats glows his active Three-Point-Five Times
+
+22
+00:00:53,476 --> 00:00:56,814
+Multiplier window, displaying eight thousand one hundred sixty
+
+23
+00:00:56,826 --> 00:00:59,264
+experience and two hundred fifty casts.
+
+24
+00:01:00,124 --> 00:01:01,737
+Swiping to his Skills tab,
+
+25
+00:01:01,849 --> 00:01:04,299
+Evan confirms two of four active slots filled:
+
+26
+00:01:04,399 --> 00:01:06,699
+Solar Fang Bolt Level One and Cinder Fang
+
+27
+00:01:06,712 --> 00:01:07,124
+Volley.
+
+28
+00:01:07,996 --> 00:01:10,521
+Cinder Fang Volley sits ready at Level Five,
+
+29
+00:01:10,559 --> 00:01:12,921
+while his rare staff cuts twenty percent mana
+
+30
+00:01:12,934 --> 00:01:15,109
+cost and fifteen percent cooldown.
+
+31
+00:01:15,988 --> 00:01:17,426
+Next he checks Inventory:
+
+32
+00:01:17,513 --> 00:01:19,376
+six of sixty-four slots used,
+
+33
+00:01:19,538 --> 00:01:22,201
+holding two thousand two hundred seventy-eight silver and
+
+34
+00:01:22,213 --> 00:01:23,813
+eight lesser mana potions.
+
+35
+00:01:24,676 --> 00:01:26,789
+At the center of the empty trial ruins,
+
+36
+00:01:26,876 --> 00:01:29,239
+a tall mossy stone pillar pulses with shifting
+
+37
+00:01:29,251 --> 00:01:30,864
+golden advancement runes.
+
+38
+00:01:31,732 --> 00:01:34,257
+Tucked safely inside his spatial grid rest his
+
+39
+00:01:34,270 --> 00:01:36,682
+stowed Black Iron Mage Staff and one glowing
+
+40
+00:01:36,695 --> 00:01:38,157
+E-Rank Alpha Wolf Core.
+
+41
+00:01:39,028 --> 00:01:41,691
+Suddenly a golden Trial Quest panel snaps open
+
+42
+00:01:41,703 --> 00:01:44,153
+mid-air directly above the humming ruin pillar in
+
+43
+00:01:44,166 --> 00:01:45,478
+crisp glowing script.
+
+44
+00:01:46,348 --> 00:01:47,498
+The mandate is blunt:
+
+45
+00:01:47,673 --> 00:01:49,961
+clear three solo monster waves and the Trial
+
+46
+00:01:49,973 --> 00:01:52,386
+Alpha guardian to shatter the Level Ten cap.
+
+47
+00:01:53,260 --> 00:01:55,535
+Zero outside party aid is permitted,
+
+48
+00:01:55,673 --> 00:01:58,610
+yet clearing it unlocks Second-Class advancement choices and
+
+49
+00:01:58,623 --> 00:02:00,223
+a major hidden limiter break.
+
+50
+00:02:01,084 --> 00:02:03,559
+Blue rift mist thickens sharply around the broken
+
+51
+00:02:03,572 --> 00:02:05,922
+stone walls as the trial boundary seals off
+
+52
+00:02:05,934 --> 00:02:07,747
+every retreat path behind Evan.
+
+53
+00:02:08,620 --> 00:02:11,058
+Evan taps Accept on the glowing Trial prompt,
+
+54
+00:02:11,208 --> 00:02:13,620
+rotating his grip cleanly around the Ash-Fang Core
+
+55
+00:02:13,633 --> 00:02:15,633
+Staff as mana answers smoothly.
+
+56
+00:02:16,516 --> 00:02:18,529
+A resonant chime announces Wave One,
+
+57
+00:02:18,641 --> 00:02:21,129
+warning that every wave scales faster and smarter
+
+58
+00:02:21,141 --> 00:02:22,941
+than outer forest packs ever did.
+
+59
+00:02:23,812 --> 00:02:26,250
+Four fierce Level Eleven Ash Dire Wolves burst
+
+60
+00:02:26,262 --> 00:02:28,050
+through the drifting blue mist ahead,
+
+61
+00:02:28,187 --> 00:02:30,287
+amber eyes flaring across the ruins.
+
+62
+00:02:31,156 --> 00:02:33,619
+Overhead bars flash two hundred forty health per
+
+63
+00:02:33,631 --> 00:02:35,619
+wolf as the pack splits left and right
+
+64
+00:02:35,631 --> 00:02:37,456
+to encircle Evan's stone footing.
+
+65
+00:02:38,332 --> 00:02:40,845
+Evan pivots rapidly toward a fallen granite arch
+
+66
+00:02:40,857 --> 00:02:41,682
+on his flank,
+
+67
+00:02:41,820 --> 00:02:44,557
+denying the wolves any clean blind-side lane behind
+
+68
+00:02:44,570 --> 00:02:44,932
+him.
+
+69
+00:02:45,796 --> 00:02:47,984
+Two hundred fifty casts sit on his ledger
+
+70
+00:02:47,996 --> 00:02:50,459
+as golden heat gathers rapidly along his staff's
+
+71
+00:02:50,471 --> 00:02:51,871
+amber wolf-fang crest.
+
+72
+00:02:52,732 --> 00:02:54,557
+The lead wolf springs off a mossy plinth
+
+73
+00:02:54,570 --> 00:02:56,832
+straight for his throat while three packmates sprint
+
+74
+00:02:56,845 --> 00:02:58,495
+hard along the lower grass.
+
+75
+00:02:59,356 --> 00:03:01,844
+Standing steady inside the ruined bottleneck,
+
+76
+00:03:01,944 --> 00:03:04,269
+Evan snaps his Ash-Fang Core Staff forward to
+
+77
+00:03:04,281 --> 00:03:06,406
+unleash his opening Wave One strike.
+
+78
+00:03:07,276 --> 00:03:09,376
+Solar Fang Bolt Level One erupts from the
+
+79
+00:03:09,389 --> 00:03:11,926
+staff tip as a blinding golden-white solar flame
+
+80
+00:03:11,939 --> 00:03:14,076
+spear trailed by radiant sparks.
+
+81
+00:03:14,956 --> 00:03:17,344
+Backed by forty-seven effective Intelligence,
+
+82
+00:03:17,469 --> 00:03:20,044
+the blazing spear punches cleanly through the leaping
+
+83
+00:03:20,056 --> 00:03:22,369
+wolf for minus two hundred sixty damage.
+
+84
+00:03:23,236 --> 00:03:25,524
+Its crimson health bar drops straight to zero
+
+85
+00:03:25,536 --> 00:03:28,411
+mid-air bursting into drifting golden ash before its
+
+86
+00:03:28,424 --> 00:03:29,811
+paws ever touch moss.
+
+87
+00:03:30,676 --> 00:03:33,351
+Evan sweeps his staff sideways without pausing,
+
+88
+00:03:33,501 --> 00:03:36,026
+firing Cinder Fang Volley Level Five straight into
+
+89
+00:03:36,039 --> 00:03:37,826
+the three charging wolves below.
+
+90
+00:03:38,692 --> 00:03:41,192
+A sweeping fan of three blazing scarlet flame
+
+91
+00:03:41,205 --> 00:03:42,905
+arcs tears across the ruins,
+
+92
+00:03:43,017 --> 00:03:45,867
+slamming all three wolves backward into cracked pillars.
+
+93
+00:03:46,732 --> 00:03:50,020
+Crimson critical popups flare minus two hundred forty-five
+
+94
+00:03:50,032 --> 00:03:51,232
+across every target,
+
+95
+00:03:51,345 --> 00:03:54,070
+dissolving the entire front pack into bright light.
+
+96
+00:03:54,940 --> 00:03:58,515
+His private Auto-Loot feed chimes rapidly under Three-Point-Five
+
+97
+00:03:58,528 --> 00:03:59,115
+Times:
+
+98
+00:03:59,240 --> 00:04:00,715
+plus fifty-three silver,
+
+99
+00:04:00,840 --> 00:04:01,678
+four ash pelts,
+
+100
+00:04:01,790 --> 00:04:03,528
+and four curved tusks per kill.
+
+101
+00:04:04,396 --> 00:04:06,696
+Four clean kills add two hundred twelve silver
+
+102
+00:04:06,709 --> 00:04:08,046
+straight into his pouch,
+
+103
+00:04:08,059 --> 00:04:10,446
+lifting his total to two thousand four hundred
+
+104
+00:04:10,459 --> 00:04:11,009
+ninety.
+
+105
+00:04:11,884 --> 00:04:13,772
+Evan checks his Multiplier tracker:
+
+106
+00:04:13,872 --> 00:04:16,247
+casts tick upward to two hundred fifty-eight while
+
+107
+00:04:16,259 --> 00:04:19,159
+banked experience climbs cleanly to nine thousand two
+
+108
+00:04:19,172 --> 00:04:19,947
+hundred eighty.
+
+109
+00:04:20,812 --> 00:04:23,050
+Because Level Ten remains locked by the trial
+
+110
+00:04:23,062 --> 00:04:25,950
+seal, every excess experience point banks safely in
+
+111
+00:04:25,962 --> 00:04:27,475
+reserve until completion.
+
+112
+00:04:28,348 --> 00:04:30,623
+Across the far side of the ruined clearing,
+
+113
+00:04:30,748 --> 00:04:33,711
+swirling blue mist parts violently as heavier pawbeats
+
+114
+00:04:33,723 --> 00:04:34,948
+shake loose stones.
+
+115
+00:04:35,812 --> 00:04:38,112
+A second Wave One reinforcement pack of four
+
+116
+00:04:38,125 --> 00:04:40,487
+Level Twelve Ash Dire Wolves charges out,
+
+117
+00:04:40,587 --> 00:04:43,050
+jaws snapping low over broken tiles.
+
+118
+00:04:43,924 --> 00:04:46,274
+Evan ducks beneath a leaping shadow lunge,
+
+119
+00:04:46,387 --> 00:04:48,749
+rolling smoothly behind a mossy column to break
+
+120
+00:04:48,762 --> 00:04:50,324
+two wolves' line of sight.
+
+121
+00:04:51,196 --> 00:04:53,321
+Popping upright beside the stone shaft,
+
+122
+00:04:53,446 --> 00:04:55,571
+he launches Solar Fang Bolt straight into the
+
+123
+00:04:55,584 --> 00:04:57,834
+nearest flanker at point-blank range.
+
+124
+00:04:58,708 --> 00:05:01,558
+The blinding golden-white solar flame spear rips through
+
+125
+00:05:01,571 --> 00:05:04,471
+its guard, dropping its two-hundred-seventy health bar in
+
+126
+00:05:04,483 --> 00:05:05,733
+one crisp flash.
+
+127
+00:05:06,604 --> 00:05:09,754
+Two wolves vault across the broken arch simultaneously,
+
+128
+00:05:09,867 --> 00:05:12,367
+forcing Evan to sidestep fast as heavy claws
+
+129
+00:05:12,379 --> 00:05:14,329
+scrape sparks off his chestplate.
+
+130
+00:05:15,196 --> 00:05:17,396
+Ignoring the brief shock along his ribs,
+
+131
+00:05:17,521 --> 00:05:19,846
+Evan channels mana fast and whips Cinder Fang
+
+132
+00:05:19,859 --> 00:05:21,934
+Volley across both wolves mid-turn
+
+133
+00:05:22,804 --> 00:05:25,567
+Sweeping crimson flame arcs catch the pair squarely,
+
+134
+00:05:25,679 --> 00:05:28,492
+blasting both wolves backward across the mossy stones
+
+135
+00:05:28,504 --> 00:05:29,454
+in bright ash.
+
+136
+00:05:30,316 --> 00:05:32,941
+Only one wounded Level Twelve wolf remains,
+
+137
+00:05:33,066 --> 00:05:35,566
+snapping wildly as Evan steps forward and fires
+
+138
+00:05:35,579 --> 00:05:37,179
+a clean Solar Fang Bolt.
+
+139
+00:05:38,044 --> 00:05:40,769
+Radiant sparks trail the golden spear straight through
+
+140
+00:05:40,782 --> 00:05:43,244
+its chest, finishing Wave One cleanly as the
+
+141
+00:05:43,257 --> 00:05:44,607
+last beast dissolves.
+
+142
+00:05:45,484 --> 00:05:48,597
+Auto-Loot logs four more Three-Point-Five Times drops:
+
+143
+00:05:48,684 --> 00:05:50,147
+plus fifty-three silver,
+
+144
+00:05:50,284 --> 00:05:51,122
+four ash pelts,
+
+145
+00:05:51,247 --> 00:05:53,097
+and four curved tusks each kill.
+
+146
+00:05:53,980 --> 00:05:56,505
+Silver reaches two thousand seven hundred two,
+
+147
+00:05:56,668 --> 00:05:58,730
+while total casts lock in at two hundred
+
+148
+00:05:58,743 --> 00:06:00,905
+sixty-five across his private ledger.
+
+149
+00:06:01,780 --> 00:06:04,505
+His banked experience hits ten thousand five hundred
+
+150
+00:06:04,518 --> 00:06:06,868
+while Evan checks his mana bar holding steady
+
+151
+00:06:06,880 --> 00:06:08,093
+at two hundred ten.
+
+152
+00:06:08,956 --> 00:06:11,581
+Wave One Clear flashes across his visor just
+
+153
+00:06:11,594 --> 00:06:13,956
+as deep, rumbling growls echo from the misty
+
+154
+00:06:13,969 --> 00:06:15,119
+forest rim ahead.
+
+155
+00:06:15,988 --> 00:06:18,663
+Six lean Level Thirteen Ash Dire Wolves burst
+
+156
+00:06:18,676 --> 00:06:20,163
+through the mist for Wave Two,
+
+157
+00:06:20,276 --> 00:06:22,726
+fanning out in coordinated flanking pairs.
+
+158
+00:06:23,596 --> 00:06:26,421
+Evan sprints immediately between twin granite columns,
+
+159
+00:06:26,534 --> 00:06:28,884
+narrowing the battle lane so no two flanking
+
+160
+00:06:28,896 --> 00:06:30,321
+pairs can strike together.
+
+161
+00:06:31,204 --> 00:06:33,579
+Cinder Fang Volley roars down the stone gap,
+
+162
+00:06:33,704 --> 00:06:36,654
+sending three blazing crimson flame arcs slicing straight
+
+163
+00:06:36,667 --> 00:06:37,779
+through the front pair.
+
+164
+00:06:38,644 --> 00:06:40,694
+Warm heat surges up his casting arm as
+
+165
+00:06:40,707 --> 00:06:43,007
+Cinder Fang Volley chimes upward from Level Five
+
+166
+00:06:43,019 --> 00:06:44,569
+straight into Level Six.
+
+167
+00:06:45,436 --> 00:06:47,749
+Two trailing wolves leap onto the fallen lintel
+
+168
+00:06:47,761 --> 00:06:50,499
+overhead, forcing Evan to fire rapid Solar Fang
+
+169
+00:06:50,511 --> 00:06:51,699
+Bolts straight upward.
+
+170
+00:06:52,564 --> 00:06:55,877
+Blinding golden-white solar flame spears pierce both silhouettes
+
+171
+00:06:55,889 --> 00:06:58,502
+in sequence, knocking them tumbling down in showers
+
+172
+00:06:58,514 --> 00:06:59,564
+of fading embers.
+
+173
+00:07:00,436 --> 00:07:02,086
+Under rapid casting pressure,
+
+174
+00:07:02,174 --> 00:07:04,636
+Solar Fang Bolt chimes brightly from Level One
+
+175
+00:07:04,649 --> 00:07:05,536
+to Level Two,
+
+176
+00:07:05,686 --> 00:07:07,324
+sharpening its speed and heat.
+
+177
+00:07:08,188 --> 00:07:09,663
+Spinning cleanly on his heel,
+
+178
+00:07:09,788 --> 00:07:12,063
+Evan meets the final two Wave Two wolves
+
+179
+00:07:12,076 --> 00:07:14,363
+with one tight Cinder Fang Volley sweep.
+
+180
+00:07:15,244 --> 00:07:17,857
+Three fiery crimson arcs clear their remaining health
+
+181
+00:07:17,869 --> 00:07:20,519
+cleanly, leaving only drifting golden ash across the
+
+182
+00:07:20,532 --> 00:07:21,694
+scarred moss floor.
+
+183
+00:07:22,564 --> 00:07:25,202
+Auto-Loot sweeps six Wave Two hauls inside at
+
+184
+00:07:25,214 --> 00:07:27,339
+fifty-three silver, four ash pelts,
+
+185
+00:07:27,477 --> 00:07:29,252
+and four curved tusks per beast.
+
+186
+00:07:30,124 --> 00:07:32,787
+His pouch crosses three thousand twenty silver while
+
+187
+00:07:32,799 --> 00:07:35,787
+casts hit two hundred seventy-four and banked experience
+
+188
+00:07:35,799 --> 00:07:37,687
+climbs past twelve thousand.
+
+189
+00:07:38,548 --> 00:07:40,886
+Suddenly a massive scarred elite Ash Dire Wolf
+
+190
+00:07:40,898 --> 00:07:42,223
+crashes into the clearing,
+
+191
+00:07:42,361 --> 00:07:45,023
+towering above the ruins as the Trial Guardian.
+
+192
+00:07:45,892 --> 00:07:47,867
+Crimson boss text locks overhead:
+
+193
+00:07:47,992 --> 00:07:49,792
+Level Sixteen Trial Guardian,
+
+194
+00:07:49,942 --> 00:07:51,680
+two thousand one hundred health,
+
+195
+00:07:51,767 --> 00:07:54,030
+with dark mist curling across scars.
+
+196
+00:07:54,892 --> 00:07:57,192
+Moving far faster than the regular Alpha,
+
+197
+00:07:57,242 --> 00:07:59,817
+the scarred Guardian blurs sideways and slams a
+
+198
+00:07:59,830 --> 00:08:02,042
+heavy paw into Evan's raised staff.
+
+199
+00:08:02,908 --> 00:08:05,771
+Evan skids back three meters across broken granite,
+
+200
+00:08:05,896 --> 00:08:09,083
+taking fifty-five armor-mitigated damage while firing Cinder
+
+201
+00:08:09,096 --> 00:08:10,521
+Fang Volley point-blank
+
+202
+00:08:11,404 --> 00:08:14,242
+Three blazing flame arcs detonate across the Guardian's
+
+203
+00:08:14,254 --> 00:08:16,979
+scarred muzzle, forcing it back while shredding five
+
+204
+00:08:16,992 --> 00:08:18,217
+hundred twenty health.
+
+205
+00:08:19,084 --> 00:08:21,197
+Refusing to let the boss recover rhythm,
+
+206
+00:08:21,272 --> 00:08:23,784
+Evan unleashes rapid Solar Fang Bolts across the
+
+207
+00:08:23,797 --> 00:08:26,159
+clearing while dodging heavy claw swipes.
+
+208
+00:08:27,028 --> 00:08:29,216
+A sharp warning flashes red on his mana
+
+209
+00:08:29,228 --> 00:08:29,678
+strip:
+
+210
+00:08:29,766 --> 00:08:32,603
+twenty-six mana left out of three hundred dropping
+
+211
+00:08:32,616 --> 00:08:34,003
+below the danger floor.
+
+212
+00:08:34,876 --> 00:08:37,189
+Feeling dizzy heat spike behind his eyes,
+
+213
+00:08:37,276 --> 00:08:39,664
+Evan vaults cleanly behind a thick granite pillar
+
+214
+00:08:39,676 --> 00:08:41,751
+as the Guardian's lunge shatters stone.
+
+215
+00:08:42,628 --> 00:08:44,266
+Using two seconds of cover,
+
+216
+00:08:44,378 --> 00:08:47,178
+Evan consumes one lesser mana potion from Inventory,
+
+217
+00:08:47,266 --> 00:08:49,366
+dropping from eight bottles down to seven.
+
+218
+00:08:50,236 --> 00:08:52,724
+Cool cyan clarity floods back to one hundred
+
+219
+00:08:52,736 --> 00:08:55,699
+forty-six mana while Solar Fang Bolt surges cleanly
+
+220
+00:08:55,711 --> 00:08:56,699
+to Level Three.
+
+221
+00:08:57,580 --> 00:08:59,905
+Rounding the cracked pillar as the Guardian charges
+
+222
+00:08:59,918 --> 00:09:00,430
+blind,
+
+223
+00:09:00,593 --> 00:09:02,880
+Evan plants both boots and drives his staff
+
+224
+00:09:02,893 --> 00:09:03,755
+straight ahead.
+
+225
+00:09:04,636 --> 00:09:07,086
+Solar Fang Bolt Level Three fires a blinding
+
+226
+00:09:07,099 --> 00:09:10,224
+golden-white solar flame spear trailed by radiant sparks
+
+227
+00:09:10,236 --> 00:09:11,549
+straight through its chest.
+
+228
+00:09:12,412 --> 00:09:15,287
+Minus six hundred forty critical damage obliterates its
+
+229
+00:09:15,300 --> 00:09:16,425
+final health bar,
+
+230
+00:09:16,562 --> 00:09:19,187
+crashing the scarred Trial Guardian down into golden
+
+231
+00:09:19,200 --> 00:09:19,700
+ash.
+
+232
+00:09:20,572 --> 00:09:23,060
+Auto-Loot sweeps the Guardian's haul cleanly:
+
+233
+00:09:23,172 --> 00:09:24,822
+plus two hundred ten silver,
+
+234
+00:09:24,972 --> 00:09:25,810
+four ash pelts,
+
+235
+00:09:25,935 --> 00:09:28,110
+and four curved tusks stacked inside.
+
+236
+00:09:28,972 --> 00:09:31,310
+His pouch climbs to three thousand two hundred
+
+237
+00:09:31,322 --> 00:09:34,747
+thirty silver, total casts reach two hundred eighty-five
+
+238
+00:09:34,847 --> 00:09:37,422
+and banked experience hits fourteen thousand.
+
+239
+00:09:38,284 --> 00:09:40,897
+Radiant golden chimes flood the quiet arena as
+
+240
+00:09:40,909 --> 00:09:42,434
+a sweeping banner declares:
+
+241
+00:09:42,534 --> 00:09:44,334
+Solo Advancement Trial Cleared,
+
+242
+00:09:44,484 --> 00:09:45,934
+Level Ten Cap Broken.
+
+243
+00:09:46,804 --> 00:09:47,779
+Seconds later,
+
+244
+00:09:47,954 --> 00:09:50,829
+a sweeping golden Title notification locks onto Evan's
+
+245
+00:09:50,842 --> 00:09:51,367
+record:
+
+246
+00:09:51,429 --> 00:09:52,879
+First Solo Gate Clear,
+
+247
+00:09:52,929 --> 00:09:55,417
+granting five percent mana regeneration.
+
+248
+00:09:56,284 --> 00:09:58,697
+The earned title adds three percent faster cast
+
+249
+00:09:58,709 --> 00:09:59,734
+speed permanently,
+
+250
+00:09:59,884 --> 00:10:02,322
+stacking smoothly with his rare signet and staff
+
+251
+00:10:02,334 --> 00:10:03,097
+bonuses.
+
+252
+00:10:03,964 --> 00:10:05,927
+Across the peaceful sunlit ruins,
+
+253
+00:10:05,977 --> 00:10:08,689
+drifting blue rift mist clears smoothly into crisp
+
+254
+00:10:08,702 --> 00:10:11,277
+morning light over ancient mossy granite stones.
+
+255
+00:10:12,148 --> 00:10:15,061
+Three tall holographic cards materialize in front of
+
+256
+00:10:15,073 --> 00:10:18,123
+Evan, presenting his mandatory Second-Class Branching Choice
+
+257
+00:10:18,136 --> 00:10:20,236
+inside his private system window.
+
+258
+00:10:21,100 --> 00:10:23,313
+Path A offers Arcane Circuit Weaver,
+
+259
+00:10:23,450 --> 00:10:24,975
+focused on rune compression,
+
+260
+00:10:25,050 --> 00:10:26,188
+lower mana cost,
+
+261
+00:10:26,300 --> 00:10:29,638
+and multi-trajectory spellcasting across open ranges.
+
+262
+00:10:30,508 --> 00:10:33,096
+Path B displays Solar Battlemage for close melee
+
+263
+00:10:33,108 --> 00:10:36,133
+strikes, while Path C offers Barrier Tactician for
+
+264
+00:10:36,146 --> 00:10:37,696
+defensive squad shielding.
+
+265
+00:10:38,572 --> 00:10:41,672
+Evan analyzes all three cards coolly his Multiplier
+
+266
+00:10:41,685 --> 00:10:44,510
+rewards high cast counts and solo range control,
+
+267
+00:10:44,672 --> 00:10:46,510
+never sluggish shield-wall waiting.
+
+268
+00:10:47,380 --> 00:10:48,568
+Without hesitation,
+
+269
+00:10:48,718 --> 00:10:50,718
+Evan reaches out and taps Path A:
+
+270
+00:10:50,855 --> 00:10:52,168
+Arcane Circuit Weaver,
+
+271
+00:10:52,318 --> 00:10:54,805
+locking his Second-Class trajectory permanently.
+
+272
+00:10:55,684 --> 00:10:58,772
+Bright golden runes spiral swiftly through his chestplate
+
+273
+00:10:58,784 --> 00:11:01,634
+as Arcane Circuit Weaver activates a permanent fifteen
+
+274
+00:11:01,647 --> 00:11:03,384
+percent mana cost reduction.
+
+275
+00:11:04,252 --> 00:11:06,377
+Combined with his Ash-Fang Core Staff,
+
+276
+00:11:06,440 --> 00:11:08,990
+his spells now run thirty-five percent cheaper on
+
+277
+00:11:09,002 --> 00:11:10,840
+mana across every future battle.
+
+278
+00:11:11,716 --> 00:11:14,441
+A heavy padlock shatters inside his Skills tab,
+
+279
+00:11:14,466 --> 00:11:16,879
+unlocking Skill Slot Three of Four and imprinting
+
+280
+00:11:16,891 --> 00:11:18,554
+Twin Arcane Arc Level One.
+
+281
+00:11:19,420 --> 00:11:21,395
+Evan inspects the new skill card:
+
+282
+00:11:21,470 --> 00:11:24,233
+Twin Arcane Arc Level One fires dual intersecting
+
+283
+00:11:24,245 --> 00:11:26,645
+crescents that pierce multiple enemies cleanly.
+
+284
+00:11:27,508 --> 00:11:28,858
+Before the glow fades,
+
+285
+00:11:28,958 --> 00:11:31,746
+a deafening system crack echoes inside Evan's mind
+
+286
+00:11:31,758 --> 00:11:33,971
+as his hidden Limiter Break triggers violently.
+
+287
+00:11:34,852 --> 00:11:37,790
+His private Multiplier frame flares blazing gold as
+
+288
+00:11:37,802 --> 00:11:39,415
+Tier Three shatters its seal,
+
+289
+00:11:39,552 --> 00:11:42,477
+leaping from Three-Point-Five Times to Twenty Times.
+
+290
+00:11:43,348 --> 00:11:44,823
+Every point of experience,
+
+291
+00:11:44,911 --> 00:11:46,061
+every spell cast,
+
+292
+00:11:46,173 --> 00:11:48,998
+and every monster drop now multiplies twenty-fold across
+
+293
+00:11:49,011 --> 00:11:50,711
+his entire hunting record.
+
+294
+00:11:51,580 --> 00:11:53,893
+Evan stares steadily at the glowing Twenty Times
+
+295
+00:11:53,905 --> 00:11:56,930
+badge, breathing carefully as expanded mana channels hum
+
+296
+00:11:56,943 --> 00:11:57,930
+through his ribs.
+
+297
+00:11:58,804 --> 00:12:00,534
+Behind the shattered Guardian stone,
+
+298
+00:12:00,554 --> 00:12:02,967
+a wide mossy archway opens onto a sunlit
+
+299
+00:12:02,979 --> 00:12:05,729
+bonus clearing where deeper forest beasts prowl.
+
+300
+00:12:06,604 --> 00:12:08,854
+At the exact moment the cap seal breaks,
+
+301
+00:12:08,979 --> 00:12:12,029
+his banked fourteen thousand experience floods straight into
+
+302
+00:12:12,042 --> 00:12:13,304
+his active level bar.
+
+303
+00:12:14,188 --> 00:12:16,338
+Gold sparks swirl around his boots as the
+
+304
+00:12:16,351 --> 00:12:18,551
+deep clearing ahead beckons for a live test
+
+305
+00:12:18,563 --> 00:12:20,113
+of his Twenty Times power.
+
+306
+00:12:20,980 --> 00:12:23,155
+Gripping his Ash-Fang Core Staff tightly,
+
+307
+00:12:23,305 --> 00:12:25,605
+Evan strides smoothly through the stone arch into
+
+308
+00:12:25,618 --> 00:12:27,505
+the sunlit deeper trial clearing.
+
+309
+00:12:28,372 --> 00:12:31,397
+Twin blue-gold runes flicker eagerly along his knuckles,
+
+310
+00:12:31,460 --> 00:12:33,747
+ready to test Twin Arcane Arc against live
+
+311
+00:12:33,760 --> 00:12:34,472
+targets.
+
+312
+00:12:35,356 --> 00:12:37,919
+A towering pillar of golden light erupts cleanly
+
+313
+00:12:37,931 --> 00:12:39,144
+around Evan's boots,
+
+314
+00:12:39,219 --> 00:12:41,519
+shattering his cap and announcing Level Eleven.
+
+315
+00:12:42,388 --> 00:12:43,638
+Before the dust settles,
+
+316
+00:12:43,726 --> 00:12:45,926
+a second and third golden pillar thunder upward
+
+317
+00:12:45,938 --> 00:12:48,938
+consecutively, surging him cleanly through Level Twelve to
+
+318
+00:12:48,951 --> 00:12:49,751
+Thirteen.
+
+319
+00:12:50,620 --> 00:12:53,645
+Three consecutive Second-Class level jumps fill his Status
+
+320
+00:12:53,658 --> 00:12:55,608
+bar with nine fresh stat points,
+
+321
+00:12:55,708 --> 00:12:57,108
+three hundred thirty health,
+
+322
+00:12:57,245 --> 00:12:58,583
+and three ninety mana.
+
+323
+00:12:59,452 --> 00:13:01,040
+Opening his Status screen,
+
+324
+00:13:01,165 --> 00:13:03,527
+Evan taps all nine free points straight into
+
+325
+00:13:03,540 --> 00:13:06,490
+Intelligence, raising his base score from twenty-nine to
+
+326
+00:13:06,502 --> 00:13:07,327
+thirty-eight
+
+327
+00:13:08,188 --> 00:13:10,863
+With his rare staff and signet bonuses stacked,
+
+328
+00:13:10,976 --> 00:13:14,263
+fifty-six effective Intelligence hums cleanly through every nerve
+
+329
+00:13:14,276 --> 00:13:15,438
+across his hands.
+
+330
+00:13:16,300 --> 00:13:18,025
+Drawn by the triple level flare,
+
+331
+00:13:18,138 --> 00:13:20,663
+four fierce Level Fourteen Ash Dire Wolves burst
+
+332
+00:13:20,675 --> 00:13:22,713
+through ferns across the deeper clearing.
+
+333
+00:13:23,596 --> 00:13:24,759
+Instead of retreating,
+
+334
+00:13:24,934 --> 00:13:27,271
+Evan plants his boots firmly and channels Twin
+
+335
+00:13:27,284 --> 00:13:29,521
+Arcane Arc Level One straight through his core
+
+336
+00:13:29,534 --> 00:13:30,221
+staff.
+
+337
+00:13:31,084 --> 00:13:34,197
+Dual intersecting sapphire-gold arcane energy crescents scream
+
+338
+00:13:34,209 --> 00:13:35,259
+across the grass,
+
+339
+00:13:35,359 --> 00:13:37,984
+slicing cleanly through two charging wolves in one
+
+340
+00:13:37,997 --> 00:13:38,534
+sweep.
+
+341
+00:13:39,412 --> 00:13:42,200
+Minus five hundred twenty damage flashes above both
+
+342
+00:13:42,212 --> 00:13:44,850
+beasts, dropping them straight to zero in swirling
+
+343
+00:13:44,862 --> 00:13:45,850
+golden motes.
+
+344
+00:13:46,732 --> 00:13:49,745
+Twenty times proficiency surges instantly from that single
+
+345
+00:13:49,757 --> 00:13:52,795
+cast, snapping Twin Arcane Arc cleanly upward into
+
+346
+00:13:52,807 --> 00:13:53,607
+Level Two.
+
+347
+00:13:54,484 --> 00:13:56,684
+The third Level Fourteen wolf springs off a
+
+348
+00:13:56,697 --> 00:13:58,897
+mossy boulder toward Evan's left shoulder,
+
+349
+00:13:58,922 --> 00:14:00,597
+jaws wide with dark mist.
+
+350
+00:14:01,468 --> 00:14:04,631
+Rotating smoothly with three percent faster cast speed,
+
+351
+00:14:04,731 --> 00:14:07,243
+Evan unleashes Solar Fang Bolt straight into its
+
+352
+00:14:07,256 --> 00:14:08,206
+chest mid-leap
+
+353
+00:14:09,076 --> 00:14:11,864
+The blinding golden-white solar flame spear trailed by
+
+354
+00:14:11,876 --> 00:14:14,339
+radiant sparks blasts the wolf backward into a
+
+355
+00:14:14,351 --> 00:14:15,651
+shattered granite plinth.
+
+356
+00:14:16,516 --> 00:14:18,416
+Powered by Twenty Times mastery,
+
+357
+00:14:18,491 --> 00:14:21,066
+Solar Fang Bolt chimes directly into Level Four
+
+358
+00:14:21,079 --> 00:14:23,191
+while the third wolf dissolves completely.
+
+359
+00:14:24,052 --> 00:14:26,527
+The lone surviving Level Fourteen wolf spins to
+
+360
+00:14:26,540 --> 00:14:27,890
+flee toward the ferns,
+
+361
+00:14:28,015 --> 00:14:30,552
+yet Evan raises his staff calmly in pursuit.
+
+362
+00:14:31,420 --> 00:14:33,733
+He fires Cinder Fang Volley Level Six,
+
+363
+00:14:33,833 --> 00:14:36,195
+sending a sweeping fan of three blazing crimson
+
+364
+00:14:36,208 --> 00:14:37,970
+flame arcs across the grass.
+
+365
+00:14:38,836 --> 00:14:41,086
+All three flame arcs converge cleanly on the
+
+366
+00:14:41,099 --> 00:14:43,774
+fleeing wolf, clearing its final health bar in
+
+367
+00:14:43,786 --> 00:14:44,999
+one crisp burst.
+
+368
+00:14:45,868 --> 00:14:48,968
+His Auto-Loot window erupts with Twenty Times rewards:
+
+369
+00:14:49,106 --> 00:14:50,556
+plus three hundred silver,
+
+370
+00:14:50,656 --> 00:14:51,643
+twenty ash pelts,
+
+371
+00:14:51,768 --> 00:14:53,693
+and twenty curved tusks per kill.
+
+372
+00:14:54,556 --> 00:14:57,169
+Twelve hundred silver floods straight into his pouch
+
+373
+00:14:57,181 --> 00:14:58,131
+from four kills,
+
+374
+00:14:58,156 --> 00:15:00,619
+boosting his total wealth to four thousand four
+
+375
+00:15:00,631 --> 00:15:01,569
+hundred thirty.
+
+376
+00:15:02,452 --> 00:15:05,415
+Experience detonates upward under Twenty Times scaling,
+
+377
+00:15:05,577 --> 00:15:08,990
+jumping rapidly from fourteen thousand straight past thirty-eight
+
+378
+00:15:09,002 --> 00:15:10,502
+thousand across his bar.
+
+379
+00:15:11,380 --> 00:15:14,255
+Total casts lock smoothly at three hundred five,
+
+380
+00:15:14,293 --> 00:15:16,443
+while Solar Fang Bolt Level Four and Twin
+
+381
+00:15:16,455 --> 00:15:18,530
+Arcane Arc Level Two gleam brightly.
+
+382
+00:15:19,396 --> 00:15:21,671
+Still holding over three hundred mana thanks to
+
+383
+00:15:21,684 --> 00:15:23,959
+thirty-five percent lower spell costs,
+
+384
+00:15:24,071 --> 00:15:26,734
+Evan watches the final Trial clear bonus settle.
+
+385
+00:15:27,604 --> 00:15:31,004
+Forty-one thousand total experience chimes across his ledger,
+
+386
+00:15:31,117 --> 00:15:33,692
+igniting one final golden pillar that lifts Evan
+
+387
+00:15:33,704 --> 00:15:35,392
+cleanly to Level Fourteen.
+
+388
+00:15:36,268 --> 00:15:38,568
+Standing victorious inside the clearing,
+
+389
+00:15:38,768 --> 00:15:41,006
+Evan watches the shimmering exit gate open ahead
+
+390
+00:15:41,018 --> 00:15:42,718
+to carry him back to Solaria.
+
+391
+00:15:43,588 --> 00:15:45,851
+Stepping out of the fading portal into sunlit
+
+392
+00:15:45,863 --> 00:15:48,601
+woodland air, Evan stows his Ash-Fang Core Staff
+
+393
+00:15:48,613 --> 00:15:50,151
+cleanly into his Inventory.
+
+394
+00:15:51,028 --> 00:15:53,478
+He taps his three Level Fourteen points into
+
+395
+00:15:53,491 --> 00:15:56,628
+Intelligence, climbing to forty-one base and fifty-nine
+
+396
+00:15:56,641 --> 00:15:58,866
+effective Intelligence with calm focus.
+
+397
+00:15:59,740 --> 00:16:01,553
+Back inside Academy grounds,
+
+398
+00:16:01,640 --> 00:16:04,540
+morning sunlight gleams across tall mahogany windows and
+
+399
+00:16:04,553 --> 00:16:07,853
+quiet stone walkways framing the Academy Hunter Archive.
+
+400
+00:16:08,716 --> 00:16:11,004
+Walking steadily past the archive steps,
+
+401
+00:16:11,154 --> 00:16:13,466
+Evan feels three hundred fifty health and four
+
+402
+00:16:13,479 --> 00:16:15,879
+hundred twenty mana thrumming smoothly within.
+
+403
+00:16:16,756 --> 00:16:19,356
+Ahead opens the sunlit white-marble courtyard of the
+
+404
+00:16:19,369 --> 00:16:20,931
+Grand Awakening Colosseum,
+
+405
+00:16:21,106 --> 00:16:23,756
+where gilded arches frame the central granite Awakening
+
+406
+00:16:23,769 --> 00:16:24,356
+Dais.
+
+407
+00:16:25,228 --> 00:16:27,778
+Evan crosses onto the sunlit marble flagstones in
+
+408
+00:16:27,791 --> 00:16:28,816
+full battle plate,
+
+409
+00:16:28,928 --> 00:16:31,816
+an unmistakable Arcane Circuit Weaver crest glowing on
+
+410
+00:16:31,828 --> 00:16:32,503
+his collar.
+
+411
+00:16:33,364 --> 00:16:35,227
+Near the gilded colosseum arch,
+
+412
+00:16:35,239 --> 00:16:37,577
+Lady Selena Hart freezes dead in her tracks
+
+413
+00:16:37,589 --> 00:16:40,002
+as her public scanner chimes at Evan's aura.
+
+414
+00:16:40,876 --> 00:16:43,601
+Selena strides swiftly across the stone plaza,
+
+415
+00:16:43,676 --> 00:16:46,201
+staring wide-eyed at his Level Fourteen reading and
+
+416
+00:16:46,214 --> 00:16:48,339
+gleaming Second-Class Weaver insignia.
+
+417
+00:16:49,204 --> 00:16:51,817
+You cleared the Solo Advancement Trial overnight?"
+
+418
+00:16:52,579 --> 00:16:54,092
+Selena asks sharply,
+
+419
+00:16:54,204 --> 00:16:56,154
+reading his compressed mana density.
+
+420
+00:16:56,917 --> 00:16:58,929
+Not one cadet passed this term."
+
+421
+00:16:59,812 --> 00:17:02,637
+Three waves and one scarred Alpha," Evan answers
+
+422
+00:17:02,650 --> 00:17:05,387
+evenly, meeting her gaze without hiding his newly
+
+423
+00:17:05,400 --> 00:17:07,137
+unlocked Second-Class badge.
+
+424
+00:17:08,020 --> 00:17:09,595
+Selena lowers her voice,
+
+425
+00:17:09,620 --> 00:17:11,683
+pulling a sealed guild parchment forward.
+
+426
+00:17:12,445 --> 00:17:14,533
+My house is drafting an elite vanguard for
+
+427
+00:17:14,545 --> 00:17:16,220
+the Day Thirty Rift Breach."
+
+428
+00:17:17,092 --> 00:17:19,792
+Sign our Guild Contract as lead caster," she
+
+429
+00:17:19,805 --> 00:17:21,005
+urges seriously.
+
+430
+00:17:21,767 --> 00:17:23,017
+Full royal funding,
+
+431
+00:17:23,167 --> 00:17:26,230
+priority potions, and shared core distribution."
+
+432
+00:17:27,100 --> 00:17:29,575
+Evan shakes his head politely without wavering.
+
+433
+00:17:30,338 --> 00:17:31,800
+Thank you, Lady Hart,
+
+434
+00:17:31,863 --> 00:17:33,875
+but I fight solo and keep every core
+
+435
+00:17:33,888 --> 00:17:34,613
+unshared."
+
+436
+00:17:35,476 --> 00:17:37,164
+Even an E-Rank Rift Breach?"
+
+437
+00:17:37,926 --> 00:17:39,401
+Selena warns calmly.
+
+438
+00:17:40,164 --> 00:17:42,439
+Party splits beat dying alone when dozens of
+
+439
+00:17:42,451 --> 00:17:44,401
+monsters pour out simultaneously."
+
+440
+00:17:45,268 --> 00:17:47,606
+Splitting kills cuts my growth in half,"
+
+441
+00:17:47,781 --> 00:17:48,956
+Evan replies steadily.
+
+442
+00:17:49,718 --> 00:17:51,743
+Keep your squad sharp for Day Thirty;
+
+443
+00:17:51,881 --> 00:17:53,156
+I will hold my lane."
+
+444
+00:17:54,028 --> 00:17:55,578
+Along the stone merchant lane,
+
+445
+00:17:55,641 --> 00:17:57,978
+warm lantern light gleams softly through the open
+
+446
+00:17:57,991 --> 00:17:59,941
+doorway of the Hunter Gear Emporium.
+
+447
+00:18:00,820 --> 00:18:03,208
+Leaving the gilded colosseum arch behind,
+
+448
+00:18:03,333 --> 00:18:05,720
+Evan steps briskly across the merchant threshold to
+
+449
+00:18:05,733 --> 00:18:07,320
+tally his final gains.
+
+450
+00:18:08,188 --> 00:18:10,538
+Stepping inside beside the potion racks,
+
+451
+00:18:10,651 --> 00:18:13,251
+Evan glances back once toward the sunlit stadium
+
+452
+00:18:13,263 --> 00:18:15,163
+spires before checking his ledger.
+
+453
+00:18:16,036 --> 00:18:18,311
+Inside the quiet Hunter Gear Emporium,
+
+454
+00:18:18,424 --> 00:18:21,386
+warm lantern light illuminates polished dark oak counters,
+
+455
+00:18:21,449 --> 00:18:22,811
+glass potion shelves,
+
+456
+00:18:22,949 --> 00:18:24,024
+and weapon racks.
+
+457
+00:18:24,892 --> 00:18:26,692
+Standing beside the oak counter,
+
+458
+00:18:26,817 --> 00:18:28,780
+Evan opens his full Status panel:
+
+459
+00:18:28,917 --> 00:18:31,055
+Level Fourteen Arcane Circuit Weaver,
+
+460
+00:18:31,192 --> 00:18:32,930
+forty-one base Intelligence.
+
+461
+00:18:33,796 --> 00:18:36,584
+With fifty-nine effective Intelligence and his Twenty Times
+
+462
+00:18:36,596 --> 00:18:38,509
+Multiplier gleaming bright gold,
+
+463
+00:18:38,671 --> 00:18:41,509
+every cast climbs twenty-fold toward Tier Four.
+
+464
+00:18:42,388 --> 00:18:45,163
+Four thousand four hundred thirty silver jingles cleanly
+
+465
+00:18:45,176 --> 00:18:47,588
+in his Inventory beside two hundred ten pelts
+
+466
+00:18:47,601 --> 00:18:49,663
+and two hundred ten curved tusks.
+
+467
+00:18:50,524 --> 00:18:53,712
+Fifty thousand experience and fifteen hundred casts remain
+
+468
+00:18:53,724 --> 00:18:55,487
+before his Fifty Times jump,
+
+469
+00:18:55,574 --> 00:18:57,599
+with twenty-eight days left on the clock.
+
+470
+00:18:58,468 --> 00:19:00,918
+When the Day Thirty E-Rank Rift Breach tears
+
+471
+00:19:00,931 --> 00:19:02,256
+open above Solaria,
+
+472
+00:19:02,406 --> 00:19:05,018
+Evan Mercer will step inside completely solo
+
+473
+00:19:05,181 --> 00:19:06,143
+and unstoppable.

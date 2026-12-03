@@ -1080,9 +1080,10 @@ static formatTimestamp(seconds) {
     }
 
     const parsedActs = []
+    const assignedEps = new Set()
     if (fsSync.existsSync(biblePath)) {
       const bibleText = await fs.readFile(biblePath, 'utf-8').catch(() => '')
-      const actRe = /^#{2,4}\s*(?:[^\w\sA-Za-z0-9#]*\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\s*[:–—-]\s*([^(\r\n]+?)\s*\((?:EP|Episodes?)\s*0*(\d+)\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+)[^)\r\n]*\)/gim
+      const actRe = /^#{2,4}\s*(?:[^\w\sA-Za-z0-9#]*\s*)?(?:Part\s+(?:[IVXLCDM]+|\d+)\s*[/|–—:-]\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\s*[:–—-]\s*([^(\r\n]+?)\s*\(`?(?:EP|Episodes?)\s*0*(\d+)\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+)`?[^)\r\n]*\)/gim
       let m
       while ((m = actRe.exec(bibleText)) !== null) {
         const actNumber = this.parseRomanOrInt(m[1])
@@ -1092,7 +1093,10 @@ static formatTimestamp(seconds) {
         if (!parsedActs.some(a => a.actNumber === actNumber)) {
           const episodeIds = []
           for (let n = startEp; n <= endEp; n++) {
-            if (epNumMap.has(n)) episodeIds.push(epNumMap.get(n))
+            if (epNumMap.has(n) && !assignedEps.has(n)) {
+              assignedEps.add(n)
+              episodeIds.push(epNumMap.get(n))
+            }
           }
           parsedActs.push({
             actNumber,

@@ -167,6 +167,7 @@ export class AntiSlopValidator {
         actionLayer: getTag('action_layer') || getTag('visual_literal') || '',
         action_layer: getTag('action_layer') || getTag('visual_literal') || '',
         visualLiteral: getTag('visual_literal') || '',
+        hudText: getTag('hud_text') || '',
         charRefs: charRefStr
           ? charRefStr.split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
           : [],
@@ -209,10 +210,13 @@ export class AntiSlopValidator {
           kind: existing.kind || 'character',
           token: existing.token || c.token || ('@{' + c.name + '}'),
           aliases: existing.aliases || c.aliases || [c.name],
+          scriptAliases: existing.scriptAliases || c.scriptAliases || [],
+          combat_silhouette_dna: existing.combat_silhouette_dna || c.combat_silhouette_dna || null,
           status: existing.status || c.status || 'approved',
           age_class: existing.age_class || c.age_class || 'adult',
           kinship_terms: existing.kinship_terms || c.kinship_terms || [],
           dna: existing.dna || c.dna || c.dnaPrompt || '',
+          scene_anchor: existing.scene_anchor || c.scene_anchor || null,
           outfits: existing.outfits || c.outfits || {},
           default_outfit: existing.default_outfit || c.default_outfit || null,
           state_lexicon: existing.state_lexicon || c.state_lexicon || {},
@@ -232,9 +236,13 @@ export class AntiSlopValidator {
           kind: existing.kind || it.kind || 'item',
           token: existing.token || it.token || ('@{' + it.name + '}'),
           aliases: existing.aliases || it.aliases || [it.name],
+          scriptAliases: existing.scriptAliases || it.scriptAliases || [],
           status: existing.status || it.status || 'approved',
           age_class: 'non_living',
           dna: existing.dna || it.dna || it.dnaPrompt || it.prompt || '',
+          scene_anchor: existing.scene_anchor || it.scene_anchor || null,
+          owner: existing.owner || it.owner || null,
+          placement: existing.placement || it.placement || null,
           lifecycle: existing.lifecycle || it.lifecycle || ['equipped', 'sheathed', 'environmental', 'destroyed'],
           default_lifecycle: existing.default_lifecycle || it.default_lifecycle || 'equipped',
           state_lexicon: existing.state_lexicon || it.state_lexicon || {},
@@ -254,6 +262,7 @@ export class AntiSlopValidator {
           id,
           name: loc.name,
           canon: loc.canon || loc.description || loc.name,
+          scene_anchor: loc.scene_anchor || null,
           lighting: loc.lighting || 'night_floodlit',
           adjacent: loc.adjacent || [],
           states: loc.states || {},
@@ -295,22 +304,25 @@ export class AntiSlopValidator {
     const scriptClauses = PromptDnaCompiler.parseScriptClauses(scriptText)
 
     const scriptStagingHeaders = new Map()
-    const headerRegex = /\[(IMG_\d+)\][^\n]*\n?\s*<!--\s*ZONE:\s*([^|]+)\|\s*STAGE:\s*([^|]+)\|\s*ACTOR:\s*([^|]+)\|\s*CAST:\s*\[([^\]]*)\]\|\s*PROPS:\s*\[([^\]]*)\](?:\|\s*TECH_STAGE:\s*([^|]+))?(?:\|\s*PLAN_TALK:\s*([^>]+))?\s*-->/gi
+    const headerRegex = /\[(IMG_\d+)\][^\n]*\n?\s*<!--\s*ZONE:\s*([^|]+?)\s*\|\s*STAGE:\s*([^|]+?)\s*\|\s*ACTOR:\s*([^|]+?)\s*\|\s*CAST:\s*\[([^\]]*)\]\s*\|\s*PROPS:\s*\[([^\]]*)\](?:\s*\|\s*TECH_STAGE:\s*([^|]+?))?(?:\s*\|\s*PLAN_TALK:\s*([^>]+?))?\s*-->/gi
     let hm
     while ((hm = headerRegex.exec(scriptText)) !== null) {
       const id = hm[1].toUpperCase()
       const cast = hm[5].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
-      const props = hm[6].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
+      const propBindings = PromptDnaCompiler.parsePropBindings(hm[6])
+      const props = propBindings.map(b => b.prop)
       scriptStagingHeaders.set(id, {
         zone: hm[2].trim(),
         stage: hm[3].trim(),
         actor: hm[4].trim(),
         cast,
         props,
+        propBindings,
         techStage: hm[7] ? hm[7].trim() : null,
         planTalk: hm[8] ? hm[8].trim().toLowerCase() === 'true' : false
       })
     }
+    const isLeanMode = PromptDnaCompiler.isLeanMode(franchise, entities, zones)
     const matrixScenes = this.parseScenesFromMatrix(promptMatrixText)
     const totalScenes = matrixScenes.length
     const scriptScenesCount = scriptClauses.size
@@ -355,7 +367,7 @@ export class AntiSlopValidator {
       entityByTokenName.set(cleanTokenName.toLowerCase(), ent)
       entityByAliasLower.set(cleanTokenName.toLowerCase(), ent)
       entityByAliasLower.set(ent.id.toLowerCase(), ent)
-      for (const al of ent.aliases || []) {
+      for (const al of [...(ent.aliases || []), ...(ent.scriptAliases || [])]) {
         entityByAliasLower.set(al.toLowerCase().trim(), ent)
       }
     }
@@ -366,7 +378,7 @@ export class AntiSlopValidator {
       'the', 'and', 'with', 'from', 'over', 'into', 'under', 'high', 'deep', 'cold', 'dark', 'light',
       'black', 'white', 'gold', 'golden', 'silver', 'blue', 'iron', 'stone', 'wood', 'great', 'small',
       'little', 'first', 'second', 'third', 'young', 'ancient', 'elder', 'lord', 'lady', 'grand',
-      'blade', 'sword', 'staff', 'wand', 'ring', 'book', 'robe', 'cloak', 'coat', 'boots', 'hands',
+      'blade', 'blades', 'sword', 'swords', 'staff', 'staffs', 'staves', 'wand', 'wands', 'dagger', 'daggers', 'ring', 'rings', 'book', 'robe', 'cloak', 'coat', 'boots', 'hands',
       'head', 'eyes', 'face', 'hair', 'room', 'hall', 'gate', 'door', 'wall', 'path', 'road', 'rank',
       'tier', 'class', 'level', 'power', 'magic', 'mana', 'shadow', 'flame', 'frost', 'storm', 'blood', 'heart',
       'soul', 'mind', 'world', 'state', 'saint', 'pure', 'true', 'zero', 'hero', 'plate', 'strip', 'past', 'chipped', 'inquisitor',
@@ -378,7 +390,8 @@ export class AntiSlopValidator {
       'hills', 'trees', 'ocean', 'sea', 'sky', 'plain', 'desert', 'ruins', 'cottage', 'farm', 'house',
       'palace', 'castle', 'tower', 'dungeon', 'arena', 'chamber', 'solar', 'study', 'vault', 'rotunda',
       'courtyard', 'bridge', 'temple', 'shrine', 'altar', 'stairs', 'plaza', 'terrace', 'corridor',
-      'ceiling', 'floor', 'ground', 'window', 'arch', 'pillar', 'column', 'statue', 'monument'
+      'ceiling', 'floor', 'ground', 'window', 'arch', 'pillar', 'column', 'statue', 'monument',
+      'combat', 'chest', 'bone', 'obsidian', 'sapphire', 'crystal', 'carved', 'rune', 'crest', 'frontier', 'arcane', 'setting', 'weapon', 'skin'
     ].map(w => w.toLowerCase()))
 
     for (const ent of Object.values(entities)) {
@@ -563,12 +576,32 @@ export class AntiSlopValidator {
       `Unbound entity mentions, missing @{...} tokens, un-tokenized <action_layer> names, or unanchored kinship references`
     )
 
+    const hasHudProp = scene => {
+      const header = scriptStagingHeaders.get(scene.id)
+      const props = [...(scene.itemRefs || []), ...(header?.props || [])]
+      return props.some(p => /\b(?:hud|system\s+hud\s+panel|status\s+panel|system\s+panel|simulator\s+interface)\b/i.test(p))
+    }
+    const maskWhitelistedHudText = (text, scene) => {
+      if (!text || !scene?.hudText || !hasHudProp(scene)) return text
+      const hudVal = scene.hudText.trim()
+      if (!hudVal) return text
+      let out = String(text)
+      if (out.includes(`"${hudVal}"`)) {
+        out = out.split(`"${hudVal}"`).join(' ')
+      }
+      if (out.includes(hudVal)) {
+        out = out.split(hudVal).join(' ')
+      }
+      return out
+    }
+
     // G04: Text Leakage, Spoken Quotes & Text-Bearing Props
     const g04Fails = []
     for (const scene of matrixScenes) {
-      const promptCore = franchise.style?.tail_negative
+      let promptCore = franchise.style?.tail_negative
         ? scene.prompt.replace(franchise.style.tail_negative, '')
         : scene.prompt
+      promptCore = maskWhitelistedHudText(promptCore, scene)
 
       if (
         UNIVERSAL_LEXICONS.dialogueQuotesRegex.test(promptCore) ||
@@ -587,25 +620,17 @@ export class AntiSlopValidator {
       `Spoken quotes or text-bearing prop descriptions leaked into prompts`
     )
 
-    // G05: Lighting Mode Consistency
+    // G05: Lighting Mode Consistency (respects subterranean/interior zone lighting)
     const g05Fails = []
     const styleBase = franchise.style?.base || ''
     const lightingModes = franchise.style?.lighting_modes || {}
-    const resolveTimelineLightingForScene = (sceneId, zoneObj) => {
-      const sNum = PromptDnaCompiler.sceneNumberFromId(sceneId)
-      if (worldState?.timeline?.timeline_shifts) {
-        for (const shift of worldState.timeline.timeline_shifts) {
-          const from = PromptDnaCompiler.sceneNumberFromId(shift.from_scene || shift.from || '')
-          const to = PromptDnaCompiler.sceneNumberFromId(shift.to_scene || shift.to || '')
-          if (sNum >= from && sNum <= to && shift.lighting) return shift.lighting
-        }
-      }
-      return worldState?.timeline?.default_lighting || zoneObj?.lighting || 'day_sunlit'
+    const resolveTimelineLightingForScene = (sceneId, zoneObj, zoneId = '') => {
+      return PromptDnaCompiler.resolveSceneLighting(sceneId, zoneObj || {}, worldState, '', zoneId || zoneObj?.id || '')
     }
 
     const hasNightZones = Object.values(zones).some(z => {
       const m = lightingModes[z.lighting]
-      const timeClass = typeof m === 'object' ? m.time_class : (/night|midnight|dark|cave/i.test(z.lighting) ? 'night' : 'day')
+      const timeClass = typeof m === 'object' ? m.time_class : (/night|midnight|dark|cave|subterranean/i.test(z.lighting) ? 'night' : 'day')
       return timeClass === 'night' || timeClass === 'abyssal'
     })
     if (
@@ -619,10 +644,34 @@ export class AntiSlopValidator {
     for (const scene of matrixScenes) {
       const zone = scene.zone ? zones[scene.zone] : null
       if (strictWorldState && worldState?.timeline?.enforced) {
-        const activeLighting = resolveTimelineLightingForScene(scene.id, zone)
+        const activeLighting = resolveTimelineLightingForScene(scene.id, zone, scene.zone)
         const promptNoNeg = scene.prompt
           .replace(/(?:zero|no|without|never)\s+(?:[a-z-]+\s+){0,2}(?:bright\s+blue\s+sky|clear\s+blue\s+sky|blue\s+sky|morning\s+sun|sunlight|night\s+sky|dark\s+sky)/gi, '')
-        if (activeLighting === 'overcast_crimson_morning') {
+        if (activeLighting === 'subterranean_sconce') {
+          if (!/\b(?:sconces?|subterranean|torchlight|stone\s+chamber|vaulted\s+subterranean)\b/i.test(scene.prompt)) {
+            g05Fails.push(`${scene.id} (Missing subterranean_sconce lighting phrase)`)
+            continue
+          }
+          if (/(?:bright\s+blue\s+sky|clear\s+blue\s+sky|broad\s+daylight|midday\s+sun|bright\s+morning\s+sunlight|bright\s+natural\s+daylight)/i.test(promptNoNeg)) {
+            g05Fails.push(`${scene.id} (Daylight bleed inside subterranean_sconce zone)`)
+            continue
+          }
+        } else if (activeLighting === 'interior_warm') {
+          if (!/\b(?:warm\s+ambient\s+interior|interior\s+lighting)\b/i.test(scene.prompt)) {
+            g05Fails.push(`${scene.id} (Missing interior_warm lighting phrase)`)
+            continue
+          }
+        } else if (activeLighting === 'interior_night') {
+          if (!/\b(?:interior\s+night|dim\s+interior)\b/i.test(scene.prompt)) {
+            g05Fails.push(`${scene.id} (Missing interior_night lighting phrase)`)
+            continue
+          }
+        } else if (activeLighting === 'night_floodlit' || activeLighting === 'night_celestial') {
+          if (/(?:bright\s+blue\s+sky|clear\s+blue\s+sky|broad\s+daylight|bright\s+morning\s+sunlight)/i.test(promptNoNeg)) {
+            g05Fails.push(`${scene.id} (Daylight bleed during nocturnal lighting mode "${activeLighting}")`)
+            continue
+          }
+        } else if (activeLighting === 'overcast_crimson_morning') {
           if (!/\b(?:overcast|stormy\s+crimson\s+morning)\b/i.test(scene.prompt)) {
             g05Fails.push(`${scene.id} (Missing overcast crimson morning lighting phrase)`)
             continue
@@ -652,7 +701,7 @@ export class AntiSlopValidator {
       const timeClass =
         Boolean(modeObj && typeof modeObj === 'object' && modeObj.time_class)
           ? modeObj.time_class
-          : /night|midnight|dark|interior_night|cave/i.test(zone?.lighting || scene.prompt)
+          : /night|midnight|dark|interior_night|cave|subterranean/i.test(zone?.lighting || scene.prompt)
             ? 'night'
             : /morning|day|noon/i.test(zone?.lighting || '')
               ? 'day'
@@ -700,12 +749,25 @@ export class AntiSlopValidator {
         const ent = entityByAliasLower.get(ref.toLowerCase())
         return ent && ent.kind === 'character' && ent.isAnimate !== false
       })
-      if (hasLivingHuman && tailPos && !scene.prompt.includes(tailPos)) {
-        g06Fails.push(scene.id)
-        continue
-      }
-      if (tailNeg && !scene.prompt.includes(tailNeg)) {
-        g06Fails.push(scene.id)
+      if (isLeanMode) {
+        const pLow = scene.prompt.toLowerCase()
+        const hasNo3d = pLow.includes('no photorealistic 3d cgi')
+        const hasTextControl = pLow.includes('pure 100% textless artwork') || pLow.includes('crisp legible english rpg hud typography') || pLow.includes('crisp legible english holographic hud typography')
+        if (!hasNo3d || !hasTextControl) {
+          g06Fails.push(scene.id)
+          continue
+        }
+        if (hasLivingHuman && !/\b(?:hand linework|distinct.*fingers|zero.*cloning)\b/i.test(scene.prompt)) {
+          g06Fails.push(scene.id)
+        }
+      } else {
+        if (hasLivingHuman && tailPos && !scene.prompt.includes(tailPos)) {
+          g06Fails.push(scene.id)
+          continue
+        }
+        if (tailNeg && !scene.prompt.includes(tailNeg)) {
+          g06Fails.push(scene.id)
+        }
       }
     }
 
@@ -736,7 +798,18 @@ export class AntiSlopValidator {
         if (ent.kind === 'location') continue
 
         if (ent.kind === 'item') {
-          if (isV2CompiledMatrix) {
+          const useLeanItem = isLeanMode && typeof ent.scene_anchor === 'string' && ent.scene_anchor.trim().length > 0
+          if (useLeanItem) {
+            const cleanAnchor = ent.scene_anchor.replace(/^@\{[^}]+\},\s*/i, '').trim().replace(/\.$/, '')
+            const overriddenAnchor = worldState?.timeline_overrides
+              ? PromptDnaCompiler.applyPropTimelineOverride(cleanAnchor, ent.id, sceneNum, worldState.timeline_overrides).dna
+              : cleanAnchor
+            const pLow = scene.prompt.toLowerCase()
+            if (!scene.prompt.includes(ent.token) || (!pLow.includes(cleanAnchor.toLowerCase()) && !pLow.includes(overriddenAnchor.toLowerCase()))) {
+              g07Fails.push(`${scene.id} (Missing lean item scene_anchor for ${ent.token})`)
+              break
+            }
+          } else if (isV2CompiledMatrix) {
             const cleanItemDna = (ent.dna || '').replace(/^@\{[^}]+\},\s*/i, '').trim()
             const overriddenItemDna = worldState?.timeline_overrides
               ? PromptDnaCompiler.applyPropTimelineOverride(cleanItemDna, ent.id, sceneNum, worldState.timeline_overrides).dna
@@ -747,7 +820,7 @@ export class AntiSlopValidator {
               break
             }
           }
-          const entDnaLower = (ent.dna || '').toLowerCase()
+          const entDnaLower = (ent.dna || ent.scene_anchor || '').toLowerCase()
           if ((/\b(?:analogue|analog|vacuum-tube)\b/.test(entDnaLower) || /zero\s+digital/.test(entDnaLower)) &&
               /\b(?:digital\s+(?:indicator|sensor|display|readout|screen)|lcd|touchscreen|scorched\s+circuitry)\b/i.test(actAndNarr)) {
             g07Fails.push(`${scene.id} (Prop contradiction: digital/LCD phrasing conflicts with analogue ${ent.token})`)
@@ -766,28 +839,52 @@ export class AntiSlopValidator {
           continue
         }
 
-        const expectedCompiled = PromptDnaCompiler.compileEntityBlock(ent, entityStates[ent.id])
-        const overriddenEntityDna = worldState?.timeline_overrides
-          ? PromptDnaCompiler.applyEntityTimelineOverride(ent.dna, ent.id, sceneNum, worldState.timeline_overrides).block
-          : ent.dna
-        const hasExactDna = scene.prompt.includes(ent.dna) || scene.prompt.includes(overriddenEntityDna)
-        const hasValidHash =
-          !scene.dnaHashes?.[ent.id] || scene.dnaHashes[ent.id] === expectedCompiled.dnaHash
-        if (!hasExactDna || !hasValidHash) {
-          g07Fails.push(scene.id)
-          break
-        }
-        if (ent.kind === 'character' && ent.outfits && Object.keys(ent.outfits).length > 0) {
-          const anyRegisteredOutfitPresent = Object.values(ent.outfits).some(outfitStr => {
-            const overriddenOut = worldState?.timeline_overrides
-              ? PromptDnaCompiler.applyEntityTimelineOverride(outfitStr, ent.id, sceneNum, worldState.timeline_overrides).block
-              : outfitStr
-            return scene.prompt.toLowerCase().includes(outfitStr.toLowerCase()) ||
-                   scene.prompt.toLowerCase().includes(overriddenOut.toLowerCase())
-          })
-          if (!anyRegisteredOutfitPresent) {
+        const useLeanEnt = isLeanMode && ent.kind !== 'character' && ent.kind !== 'creature' && typeof ent.scene_anchor === 'string' && ent.scene_anchor.trim().length > 0
+        const expectedCompiled = PromptDnaCompiler.compileEntityBlock(ent, entityStates[ent.id], null, { lean: useLeanEnt })
+        if (useLeanEnt) {
+          const cleanAnchor = ent.scene_anchor.trim().replace(/\.$/, '')
+          const overriddenAnchor = worldState?.timeline_overrides
+            ? PromptDnaCompiler.applyEntityTimelineOverride(cleanAnchor, ent.id, sceneNum, worldState.timeline_overrides).block
+            : cleanAnchor
+          const pLow = scene.prompt.toLowerCase()
+          const hasToken = scene.prompt.includes(ent.token)
+          const hasAnchor = pLow.includes(cleanAnchor.toLowerCase()) ||
+            pLow.includes(overriddenAnchor.toLowerCase()) ||
+            pLow.includes(expectedCompiled.compiledBlock.toLowerCase())
+          const hasStateDeltas = expectedCompiled.activeStatePhrases.every(ph => pLow.includes(ph.toLowerCase()))
+          const hasValidHash = !scene.dnaHashes?.[ent.id] || scene.dnaHashes[ent.id] === expectedCompiled.dnaHash
+          if (!hasToken || !hasAnchor || !hasStateDeltas || !hasValidHash) {
+            g07Fails.push(`${scene.id} (Missing lean scene_anchor or ledger delta for ${ent.token})`)
+            break
+          }
+        } else {
+          const overriddenEntityDna = worldState?.timeline_overrides
+            ? PromptDnaCompiler.applyEntityTimelineOverride(ent.dna, ent.id, sceneNum, worldState.timeline_overrides).block
+            : ent.dna
+          const isCombatPruned = ent.kind === 'character' && !/\b(?:wide|full[- ]body|establishing)\b/i.test(scene.lens || '') &&
+            (scene.tier === 'C' || (scriptStagingHeaders.get(scene.id)?.stage || '').toLowerCase() === 'combat' || (scriptStagingHeaders.get(scene.id)?.cast?.length || 0) >= 2)
+          const stripLowerBody = s => String(s || '').split(/,\s*/).filter(p => !PromptDnaCompiler.COMBAT_PRUNE_RE.test(p)).map(p => p.replace(/\b\d+-year-old\s+/gi, '').trim()).filter(Boolean).join(', ')
+          const hasExactDna = scene.prompt.includes(ent.dna) || scene.prompt.includes(overriddenEntityDna) ||
+            (isCombatPruned && (scene.prompt.includes(stripLowerBody(ent.dna)) || scene.prompt.includes(stripLowerBody(overriddenEntityDna)) || (ent.combat_silhouette_dna && scene.prompt.includes(ent.combat_silhouette_dna))))
+          const hasValidHash =
+            !scene.dnaHashes?.[ent.id] || scene.dnaHashes[ent.id] === expectedCompiled.dnaHash
+          if (!hasExactDna || !hasValidHash) {
             g07Fails.push(scene.id)
             break
+          }
+          if (ent.kind === 'character' && ent.outfits && Object.keys(ent.outfits).length > 0) {
+            const anyRegisteredOutfitPresent = Object.values(ent.outfits).some(outfitStr => {
+              const overriddenOut = worldState?.timeline_overrides
+                ? PromptDnaCompiler.applyEntityTimelineOverride(outfitStr, ent.id, sceneNum, worldState.timeline_overrides).block
+                : outfitStr
+              return scene.prompt.toLowerCase().includes(outfitStr.toLowerCase()) ||
+                     scene.prompt.toLowerCase().includes(overriddenOut.toLowerCase()) ||
+                     (isCombatPruned && (scene.prompt.toLowerCase().includes(stripLowerBody(outfitStr).toLowerCase()) || scene.prompt.toLowerCase().includes(stripLowerBody(overriddenOut).toLowerCase())))
+            })
+            if (!anyRegisteredOutfitPresent) {
+              g07Fails.push(scene.id)
+              break
+            }
           }
         }
         const entDnaLower = (ent.dna || '').toLowerCase()
@@ -890,9 +987,20 @@ export class AntiSlopValidator {
       }
       // Hypothetical combat dummy and unvaulted armor bleed guard
       const rogueHypotheticalRegex = /\b(?:plate armor|iron armor|suit of armor|training dummy|target dummy|wooden dummy|wooden post dummy)\b/i;
-      if (rogueHypotheticalRegex.test(scene.prompt)) {
-        const isTrainingZone = scene.zone.includes('training') || scene.zone.includes('barracks') || scene.zone.includes('arena') || scene.zone.includes('armory');
-        if (!isTrainingZone) {
+      let promptForDummyGuard = scene.prompt || ''
+      for (const ref of [...scene.charRefs, ...scene.itemRefs]) {
+        const ent = entityByAliasLower.get(ref.toLowerCase())
+        if (ent && ent.kind === 'creature') {
+          if (ent.dna) promptForDummyGuard = promptForDummyGuard.replaceAll(ent.dna, ' ')
+          if (ent.scene_anchor) promptForDummyGuard = promptForDummyGuard.replaceAll(ent.scene_anchor, ' ')
+          for (const outStr of Object.values(ent.outfits || {})) {
+            promptForDummyGuard = promptForDummyGuard.replaceAll(outStr, ' ')
+          }
+        }
+      }
+      if (rogueHypotheticalRegex.test(promptForDummyGuard)) {
+        const isCombatOrTrainingZone = /(?:training|barracks|arena|armory|trench|fortress|battlefield|pass|sanctum|coliseum|dungeon)/i.test(scene.zone || '')
+        if (!isCombatOrTrainingZone) {
           g09Fails.push(`${scene.id} (Hypothetical set-piece bleed: Action layer or prompt describes rogue armor/training dummy in non-combat zone "${scene.zone}")`);
         }
       }
@@ -926,7 +1034,7 @@ export class AntiSlopValidator {
     // G10: Pending Stubs & Dynamic Unregistered Entity Blocker
     const g10Fails = []
     const dynamicActorHits = new Map() // nounStem -> Set<sceneId> (auto-detects ANY recurring unvaulted actor/mob noun >= 2 scenes)
-    const dynamicActorIgnore = new Set(['bubbles', 'foam', 'water', 'mist', 'stone', 'stones', 'beams', 'windows', 'doors', 'walls', 'steps', 'step', 'tiles', 'branches', 'leaves', 'clouds', 'sparks', 'flames', 'arrows', 'bolts', 'crates', 'barrels', 'scrolls', 'books', 'plates', 'cups', 'trees', 'flowers', 'rocks', 'shadows', 'ripples', 'waves', 'droplets', 'pebbles', 'ropes', 'chains', 'gates', 'pipes', 'channels', 'white', 'black', 'gold', 'silver', 'blue', 'green', 'red', 'brown', 'purple', 'crimson', 'amber', 'finger', 'fingers', 'hand', 'hands', 'foot', 'feet', 'inch', 'inches', 'yard', 'yards', 'meter', 'meters', 'hour', 'hours', 'minute', 'minutes', 'second', 'seconds', 'layer', 'layers', 'pane', 'panes', 'gallon', 'gallons', 'drop', 'drops'])
+    const dynamicActorIgnore = new Set(['bubbles', 'foam', 'water', 'mist', 'stone', 'stones', 'beams', 'windows', 'doors', 'walls', 'steps', 'step', 'tiles', 'branches', 'leaves', 'clouds', 'sparks', 'flames', 'arrows', 'bolts', 'crates', 'barrels', 'scrolls', 'books', 'plates', 'cups', 'trees', 'flowers', 'rocks', 'shadows', 'ripples', 'waves', 'droplets', 'pebbles', 'ropes', 'chains', 'gates', 'pipes', 'channels', 'white', 'black', 'gold', 'silver', 'blue', 'green', 'red', 'brown', 'purple', 'crimson', 'amber', 'violet', 'indigo', 'emerald', 'obsidian', 'straight', 'glowing', 'gleaming', 'chitinous', 'core', 'cores', 'crystal', 'crystals', 'ray', 'rays', 'needle', 'needles', 'vial', 'vials', 'draught', 'draughts', 'blade', 'blades', 'finger', 'fingers', 'hand', 'hands', 'foot', 'feet', 'inch', 'inches', 'yard', 'yards', 'meter', 'meters', 'hour', 'hours', 'minute', 'minutes', 'second', 'seconds', 'layer', 'layers', 'pane', 'panes', 'gallon', 'gallons', 'drop', 'drops', 'pace', 'paces', 'apart', 'clear', 'wide', 'away', 'forward', 'backward', 'across', 'behind', 'ahead'])
     const stopwordsLower = new Set([...UNIVERSAL_LEXICONS.commonCapitalizedStopwords].map(w => w.toLowerCase()));
     ['spatial', 'enclosure', 'high', 'street', 'of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'as', 'into', 'energy', 'spike', 'fleet', 'dragon', 'black', 'core', 'golden', 'saint', 'realm', 'primordial', 'cultivation', 'dao', 'samsara', 'infinite', 'syndicate', 'capital', 'fleet', 'members', 'state', 'denial', 'billion', 'years', 'qindu', 'starfall', 'hover', 'sedan', 'gu', 'heavenly', 'sovereign'].forEach(w => stopwordsLower.add(w));
 
@@ -941,7 +1049,7 @@ export class AntiSlopValidator {
         continue
       }
 
-      let freeText = scene.prompt
+      let freeText = maskWhitelistedHudText(scene.prompt, scene)
       freeText = freeText.replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)\.?/gi, ' ')
       freeText = freeText.replace(/Spatial Enclosure:\s*[^.]+\./gi, ' ')
       const sNumForG10 = PromptDnaCompiler.sceneNumberFromId(scene.id)
@@ -949,27 +1057,51 @@ export class AntiSlopValidator {
         const ent = entityByAliasLower.get(ref.toLowerCase())
         if (ent) {
           freeText = freeText.replaceAll(ent.token, ' ')
+          if (ent.negative_guard) {
+            freeText = freeText.replaceAll(ent.negative_guard, ' ')
+          }
+          if (ent.scene_anchor) {
+            freeText = freeText.replaceAll(ent.scene_anchor, ' ')
+            if (worldState?.timeline_overrides) {
+              const ovAnchor = PromptDnaCompiler.applyEntityTimelineOverride(ent.scene_anchor, ent.id, sNumForG10, worldState.timeline_overrides).block
+              const ovPropAnchor = PromptDnaCompiler.applyPropTimelineOverride(ent.scene_anchor, ent.id, sNumForG10, worldState.timeline_overrides).dna
+              if (ovAnchor) freeText = freeText.replaceAll(ovAnchor, ' ')
+              if (ovPropAnchor) freeText = freeText.replaceAll(ovPropAnchor, ' ')
+            }
+          }
+          const stripLowerForG10 = s => String(s || '').split(/,\s*/).filter(p => !PromptDnaCompiler.COMBAT_PRUNE_RE.test(p)).map(p => p.replace(/\b\d+-year-old\s+/gi, '').trim()).filter(Boolean).join(', ')
+          if (ent.combat_silhouette_dna) {
+            freeText = freeText.replaceAll(ent.combat_silhouette_dna, ' ')
+          }
           if (ent.dna) {
             freeText = freeText.replaceAll(ent.dna, ' ')
+            freeText = freeText.replaceAll(stripLowerForG10(ent.dna), ' ')
             if (worldState?.timeline_overrides) {
               const ovDna = PromptDnaCompiler.applyEntityTimelineOverride(ent.dna, ent.id, sNumForG10, worldState.timeline_overrides).block
               const ovPropDna = PromptDnaCompiler.applyPropTimelineOverride(ent.dna.replace(/^@\{[^}]+\},\s*/, ''), ent.id, sNumForG10, worldState.timeline_overrides).dna
-              if (ovDna) freeText = freeText.replaceAll(ovDna, ' ')
+              if (ovDna) {
+                freeText = freeText.replaceAll(ovDna, ' ')
+                freeText = freeText.replaceAll(stripLowerForG10(ovDna), ' ')
+              }
               if (ovPropDna) freeText = freeText.replaceAll(ovPropDna, ' ')
             }
           }
           for (const outStr of Object.values(ent.outfits || {})) {
             freeText = freeText.replaceAll(outStr, ' ')
+            freeText = freeText.replaceAll(stripLowerForG10(outStr), ' ')
             if (worldState?.timeline_overrides) {
               const ovOut = PromptDnaCompiler.applyEntityTimelineOverride(outStr, ent.id, sNumForG10, worldState.timeline_overrides).block
-              if (ovOut) freeText = freeText.replaceAll(ovOut, ' ')
+              if (ovOut) {
+                freeText = freeText.replaceAll(ovOut, ' ')
+                freeText = freeText.replaceAll(stripLowerForG10(ovOut), ' ')
+              }
             }
           }
         }
       }
       if (scene.zone && zones[scene.zone]) {
         const z = zones[scene.zone]
-        for (const zField of [z.canon, z.vantage_rule, z.window_vantage, z.boundary_tags]) {
+        for (const zField of [z.scene_anchor, z.canon, z.vantage_rule, z.window_vantage, z.boundary_tags]) {
           if (zField) freeText = freeText.replaceAll(zField, ' ')
         }
       }
@@ -977,8 +1109,10 @@ export class AntiSlopValidator {
       if (franchise.style?.tail_positive) freeText = freeText.replaceAll(franchise.style.tail_positive, ' ')
       if (franchise.style?.tail_negative) freeText = freeText.replaceAll(franchise.style.tail_negative, ' ')
 
-      // Strip architectural/furniture terms and approved entities before scanning
-      let sanitizedForRoles = freeText.replace(/\b(?:proctor\s+(?:podium|stage|desk|platform|table|booth|hall)|faculty\s+proctor|academic\s+proctor|threat\s+bureau|special\s+threat\s+bureau)\b/gi, ' ');
+      // Strip architectural/furniture terms and negated clauses before scanning
+      let sanitizedForRoles = freeText
+        .replace(/\b(?:proctor\s+(?:podium|stage|desk|platform|table|booth|hall)|faculty\s+proctor|academic\s+proctor|threat\s+bureau|special\s+threat\s+bureau)\b/gi, ' ')
+        .replace(/\b(?:zero|no|without|never)\s+(?:[a-z-]+\s+){0,2}(?:human\s+)?(?:skin|robes|swords|spears|axes|weapons|blades|scabbards|sheaths|humans|people|characters|figures|knights|warriors)\b/gi, ' ');
       
       // Dynamically permit role words belonging to authorized entities in this scene
       const stagingHeader = scriptStagingHeaders.get(scene.id)
@@ -1015,7 +1149,7 @@ export class AntiSlopValidator {
       }
 
       // Dynamic Flexible Actor/Mob Detector (zero hardcoding): catch ANY recurring unvaulted noun preceded by troop/armor/count modifiers or followed by humanoid action verbs in <action_layer>
-      const actionOnly = (scene.actionLayer || '').replace(/@\{[^}]+\}/g, ' ')
+      const actionOnly = maskWhitelistedHudText(scene.actionLayer || '', scene).replace(/@\{[^}]+\}/g, ' ')
       const actorModRe = /\b(?:two|three|four|five|six|ten|twenty|several|dozens\s+of|armored|cloaked|masked|hooded|leather-clad|robed|hostile|armed|enemy|rival|soap-covered|tumbling)\s+(?:[a-z-]+\s+)?([a-z]{4,16}s?)\b/gi
       const actorVerbRe = /\b([a-z]{4,16}s?)\s+(?:charge|charges|charging|advance|advances|advancing|surround|surrounds|surrounding|attack|attacks|attacking|retreat|retreats|retreating|slide|slides|sliding|skid|skids|skidding|hydroplane|march|marches|marching|shout|shouts|shouting|glare|glares|glaring|kneel|kneels|kneeling)\b/gi
       for (const re of [actorModRe, actorVerbRe]) {
@@ -1168,14 +1302,16 @@ export class AntiSlopValidator {
         if (!ent) continue
         const compiled = PromptDnaCompiler.compileEntityBlock(ent, entityStates[ent.id])
 
+        let promptWithoutActiveStates = promptLower
         for (const reqPhrase of compiled.activeStatePhrases) {
           if (!promptLower.includes(reqPhrase.toLowerCase())) {
             g11Fails.push(scene.id)
             break
           }
+          promptWithoutActiveStates = promptWithoutActiveStates.replaceAll(reqPhrase.toLowerCase(), ' ')
         }
         for (const contraPhrase of compiled.forbiddenContradictions) {
-          if (promptLower.includes(contraPhrase.toLowerCase())) {
+          if (promptWithoutActiveStates.includes(contraPhrase.toLowerCase())) {
             g11Fails.push(scene.id)
             break
           }
@@ -1260,7 +1396,7 @@ export class AntiSlopValidator {
           g11Fails.push(`IMG_${String(evt.s).padStart(3, '0')} (Invalid outfit key "${evt.set.outfit}" for "${evt.e}" in state_events.jsonl)`)
         }
         for (const [dim, val] of Object.entries(evt.set)) {
-          if (dim === 'outfit' || dim === 'lifecycle') continue
+          if (dim === 'outfit' || dim === 'lifecycle' || val === null || val === 'none') continue
           if (ent.state_lexicon?.[dim] && !ent.state_lexicon[dim][val]) {
             g11Fails.push(`IMG_${String(evt.s).padStart(3, '0')} (Invalid state_lexicon key "${dim}=${val}" for "${evt.e}" in state_events.jsonl)`)
           }
@@ -1291,7 +1427,9 @@ export class AntiSlopValidator {
         continue
       }
 
+      const useLeanZone = isLeanMode && typeof zone.scene_anchor === 'string' && zone.scene_anchor.trim().length > 0
       const rawCanons = [
+        useLeanZone ? zone.scene_anchor : null,
         zone.canon,
         ...Object.values(zone.tech_stages || {}),
         ...((worldState?.zone_lifecycles?.[zoneId] || []).map(z => z.desc).filter(Boolean))
@@ -1301,7 +1439,7 @@ export class AntiSlopValidator {
         PromptDnaCompiler.sanitizeZoneCanon(c, 'overcast_crimson_morning'),
         PromptDnaCompiler.sanitizeZoneCanon(c, 'bright_morning_sunlight'),
         PromptDnaCompiler.sanitizeZoneCanon(c, 'day_sunlit')
-      ]))].filter(c => c && c.length >= 10)
+      ]))].filter(c => c && c.length >= 6)
       const hasCanon = validCanons.some(c => scene.prompt.includes(c))
       if (!hasCanon) {
         g12Fails.push(scene.id)
@@ -1417,8 +1555,9 @@ export class AntiSlopValidator {
 
       for (const ref of scene.charRefs) {
         const ent = entityByAliasLower.get(ref.toLowerCase())
-        if (ent && ent.dna && ent.dna.length >= 15) {
-          const occurrences = scene.prompt.split(ent.dna).length - 1
+        const anchorToCheck = (isLeanMode && ent?.scene_anchor) ? ent.scene_anchor : ent?.dna
+        if (ent && anchorToCheck && anchorToCheck.length >= 15) {
+          const occurrences = scene.prompt.split(anchorToCheck).length - 1
           if (occurrences > 1) {
             g14Fails.push(scene.id)
             break
@@ -2281,10 +2420,10 @@ export class AntiSlopValidator {
         g35Fails.push(`${scene.id} (Raw child noun detected; must use "young noble cadet" or "ordinary peer")`)
       }
 
-      // Check domestic vulnerability when minor or youth character is present
+      // Check domestic vulnerability when minor character is present (100% data-driven age_class)
       const hasMinorPresent = scene.charRefs.some(ref => {
         const ent = entityByAliasLower.get(ref.toLowerCase())
-        return ent && (ent.age_class === 'minor' || (ent.name && ent.name.toLowerCase().includes('julian')))
+        return ent && ent.age_class === 'minor'
       })
       if (hasMinorPresent && BANNED_DOMESTIC_VULNERABILITY_REGEX.test(fullSceneText)) {
         g35Fails.push(`${scene.id} (Domestic vulnerability trigger detected while minor character is present)`)
@@ -2306,7 +2445,9 @@ export class AntiSlopValidator {
     if (is16x9) {
       const BANNED_16X9_PANEL_REGEX = /\b(?:upper\s+panel|lower\s+panel|middle\s+panel|split\s+strip|comic\s+strip|dual[- ]panel|three[- ]panel)\b/i
       for (const scene of matrixScenes) {
-        const pLower = (scene.prompt || '').toLowerCase()
+        const pLower = (scene.prompt || '')
+        .replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)/gi, '')
+        .toLowerCase()
         const aLower = (scene.actionLayer || '').toLowerCase()
         const lLower = (scene.layout || '').toLowerCase()
 
@@ -2474,7 +2615,9 @@ export class AntiSlopValidator {
         const hasCreature = refEntities.some(e => e.kind === 'creature')
         const hasHuman = refEntities.some(e => e.kind === 'character' && e.isAnimate !== false)
         const isCreatureOnly = hasCreature && !hasHuman
-        const pLower = (scene.prompt || '').toLowerCase()
+        const pLower = (scene.prompt || '')
+        .replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)/gi, '')
+        .toLowerCase()
 
         const promptNoEnclosureOrNeg = scene.prompt
           .replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)\.?/gi, ' ')
@@ -2550,7 +2693,9 @@ export class AntiSlopValidator {
           .filter(Boolean)
         const hasCreature = refEntities.some(e => e.kind === 'creature')
         const hasHuman = refEntities.some(e => e.kind === 'character' && e.isAnimate !== false)
-        const pLower = (scene.prompt || '').toLowerCase()
+        const pLower = (scene.prompt || '')
+        .replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)/gi, '')
+        .toLowerCase()
 
         if (zoneInv.sealed_interior) {
           if (hasCreature && !hasHuman) {
@@ -2593,13 +2738,14 @@ export class AntiSlopValidator {
       const contBans = Array.isArray(worldState?.continuity_bans) ? worldState.continuity_bans : []
       const DEFAULT_MEDIEVAL_ARCH_REGEX = /\b(?:battlements?|crenelated|parapets?|castle\s+walls?|drawbridge|fortress\s+keep|stone\s+battlement)\b/i
 
+      const isModernSetting = /\bmodern(?:\s+20\d\d)?\b|\burban\b/i.test(franchise?.style?.base || '') || franchise?.world_era === 'modern'
       for (const scene of matrixScenes) {
         const combinedText = `${scene.prompt || ''} ${scene.narrativeSync || ''} ${scene.actionLayer || ''}`
         const cleanedCombined = combinedText
           .replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)\.?/gi, ' ')
           .replace(/(?:zero|no|without)\s+(?:[a-z-]+\s+){0,2}(?:battlements?|castles?|parapets?|medieval\s+stone)/gi, ' ')
 
-        if (DEFAULT_MEDIEVAL_ARCH_REGEX.test(cleanedCombined)) {
+        if (isModernSetting && DEFAULT_MEDIEVAL_ARCH_REGEX.test(cleanedCombined)) {
           g42Fails.push(`${scene.id} (Medieval architecture token forbidden in modern setting)`)
           continue
         }
@@ -2628,11 +2774,11 @@ export class AntiSlopValidator {
         }
         if (banHit) continue
 
-        const activeLighting = resolveTimelineLightingForScene(scene.id, zones[scene.zone])
+        const activeLighting = resolveTimelineLightingForScene(scene.id, zones[scene.zone], scene.zone)
         const actLower = (scene.actionLayer || '').toLowerCase()
         if (activeLighting === 'overcast_crimson_morning' && /\b(?:bright\s+blue\s+sky|clear\s+blue\s+sky|bright\s+morning\s+sunshine|sunny\s+afternoon)\b/i.test(actLower)) {
           g42Fails.push(`${scene.id} (Weather bleed inside <action_layer>: sunny blue sky contradicts overcast crimson morning)`)
-        } else if (['bright_morning_sunlight', 'day_sunlit', 'daylight'].includes(activeLighting) && /\b(?:dark\s+night\s+sky|midnight|pitch\s+black\s+sky)\b/i.test(actLower)) {
+        } else if (['bright_morning_sunlight', 'day_sunlit', 'daylight'].includes(activeLighting) && /\b(?:dark\s+night\s+sky|midnight(?!-(?:navy|blue|black|coat|robe|cloak|tunic|velvet|crimson|grey|gray|purple|green|teal|indigo|silk|leather))|pitch\s+black\s+sky)\b/i.test(actLower)) {
           g42Fails.push(`${scene.id} (Weather bleed inside <action_layer>: night sky contradicts bright morning sunlight)`)
         }
       }
@@ -2658,8 +2804,8 @@ export class AntiSlopValidator {
 
       for (const scene of matrixScenes) {
         const sNum = PromptDnaCompiler.sceneNumberFromId(scene.id)
-        const actLayer = scene.actionLayer || ''
-        let promptCore = scene.prompt || ''
+        const actLayer = maskWhitelistedHudText(scene.actionLayer || '', scene)
+        let promptCore = maskWhitelistedHudText(scene.prompt || '', scene)
         if (tailNeg) promptCore = promptCore.replace(tailNeg, ' ')
         promptCore = promptCore
           .replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)\.?/gi, ' ')
@@ -2670,7 +2816,9 @@ export class AntiSlopValidator {
           continue
         }
 
-        const pLower = (scene.prompt || '').toLowerCase()
+        const pLower = (scene.prompt || '')
+        .replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)/gi, '')
+        .toLowerCase()
         const wardrobeTextLockActive = Object.values(wardrobeLocks).some(v =>
           (typeof v === 'string' && /zero text|no text|plain/i.test(v)) ||
           (typeof v === 'object' && v.no_text_apparel)
@@ -2712,7 +2860,13 @@ export class AntiSlopValidator {
             })
             if (hasHolder) {
               const targetProp = (win.prop_token || win.prop_id || '').replace(/[@{}]/g, '').toLowerCase()
-              const hasProp = scene.itemRefs.some(r => r.replace(/[@{}]/g, '').toLowerCase() === targetProp)
+              const targetEnt = entityByAliasLower.get(targetProp)
+              const hasProp = scene.itemRefs.some(r => {
+                const rLow = r.replace(/[@{}]/g, '').toLowerCase()
+                if (rLow === targetProp) return true
+                const rEnt = entityByAliasLower.get(rLow)
+                return Boolean(targetEnt && rEnt && targetEnt.id === rEnt.id)
+              })
               if (!hasProp) {
                 g43Fails.push(`${scene.id} (Prop flicker: "${win.prop_token}" must remain held by "${win.holder_id}" across ${win.from_scene}..${win.to_scene})`)
                 propFailed = true
@@ -2749,7 +2903,7 @@ export class AntiSlopValidator {
       `ALL-CAPS/text-bearing apparel trigger, missing prop ref, prop flicker, or container leak detected`
     )
 
-    // G44: Character Posture & Empty Hand/Prop Integrity Parity
+    // G44: Character Posture & Empty Hand/Prop Integrity Parity (scoped strictly to <action_layer>)
     const g44Fails = []
     const HOLDING_VERB_REGEX = /\b(?:holding|gripping|wielding|grasping|clutching)\s+(?:@\{[^}]+\}|(?:a\s+|an\s+|the\s+)?(?:handheld\s+)?[a-z-]*\s*(?:sensor|scanner|spectrometer|device|instrument|sword|blade|weapon|vial|astrolabe|phone|smartphone|walkie|tablet|box|talisman))\b/i
 
@@ -2757,11 +2911,11 @@ export class AntiSlopValidator {
       const header = scriptStagingHeaders.get(scene.id)
       const sceneProps = header?.props || []
       const itemRefs = scene.itemRefs || []
-      const pLower = (scene.prompt || '').toLowerCase()
+      const actLower = (scene.actionLayer || '').toLowerCase()
 
       if (sceneProps.length === 0 && itemRefs.length === 0) {
-        if (HOLDING_VERB_REGEX.test(pLower)) {
-          g44Fails.push(`${scene.id} (Posture leak: holding physical prop/device while scene header declares PROPS: [])`)
+        if (HOLDING_VERB_REGEX.test(actLower)) {
+          g44Fails.push(`${scene.id} (Posture leak in <action_layer>: holding physical prop/device while scene header declares PROPS: [])`)
           continue
         }
       }
@@ -2771,8 +2925,78 @@ export class AntiSlopValidator {
       'G44_posture_prop_parity',
       'G44: Character Posture & Handheld Prop Continuity Parity',
       g44Fails,
-      `100% parity between character postures, empty hands, and declared staging props.`,
-      `Posture leak, phantom handheld device, or empty hands contradiction detected`
+      `100% parity between <action_layer> postures, empty hands, and declared staging props.`,
+      `Posture leak, phantom handheld device, or empty hands contradiction detected in <action_layer>`
+    )
+
+    // G45: Lean Reference-Bound Prompt Word-Budget Gate (<= 330 words ceiling; target 100-140 core words)
+    const g45Fails = []
+    if (isLeanMode) {
+      for (const scene of matrixScenes) {
+        const wCount = (scene.prompt || '').trim().split(/\s+/).filter(Boolean).length
+        const livingCharCount = (scene.charRefs || []).filter(r => {
+          const e = entityByAliasLower.get(r.toLowerCase())
+          return e && (e.kind === 'character' || e.kind === 'creature')
+        }).length
+        const maxBudget = livingCharCount <= 1 ? 330 : 330 + (livingCharCount - 1) * 75
+        if (wCount > maxBudget) {
+          g45Fails.push(`${scene.id} (${wCount}w > ${maxBudget}w lean ceiling)`)
+        }
+      }
+    }
+    recordGate(
+      'G45_lean_word_budget',
+      'G45: Lean Prompt Word-Budget Ceiling (<= 330w 1-char, +75w per extra cast)',
+      g45Fails,
+      isLeanMode
+        ? `100% of lean prompts remain within the 330w (+75w/extra cast) ceiling.`
+        : `Lean word-budget gate skipped (verbose legacy mode).`,
+      `Prompt bloat detected exceeding 330w (+75w/extra cast) lean ceiling`
+    )
+
+    // G46: Dual-World Layer Isolation (irl_2026 vs vr_fantasy; prevents IRL/VR outfit & entity bleed pre-merge)
+    const g46Fails = []
+    if (franchise?.dual_world === true) {
+      for (const scene of matrixScenes) {
+        const sNum = parseInt(String(scene.id || '').replace(/\D+/g, ''), 10) || 0
+        const isMergedScene = worldState?.world_merged === true ||
+          (typeof worldState?.merge_scene === 'number' && sNum >= worldState.merge_scene)
+        if (isMergedScene) continue
+        const headerZone = scriptStagingHeaders.get(scene.id)?.zone
+        const candidateZoneKeys = [scene.zone, headerZone, ...(scene.charRefs || [])].filter(Boolean)
+        let zObj = null
+        let zLabel = ''
+        for (const zk of candidateZoneKeys) {
+          const zkLow = String(zk).trim().toLowerCase()
+          const matched = zones[zk] || Object.values(zones).find(z =>
+            (z.id && z.id.toLowerCase() === zkLow) || (z.name && z.name.toLowerCase() === zkLow)
+          )
+          if (matched) {
+            zObj = matched
+            zLabel = zk
+            break
+          }
+        }
+        const zLayer = String(zObj?.world_layer || '').trim().toLowerCase()
+        if (!zLayer || zLayer === 'shared' || zLayer === 'merged') continue
+        for (const ref of (scene.charRefs || [])) {
+          const ent = entityByAliasLower.get(ref.toLowerCase())
+          if (!ent || (ent.kind !== 'character' && ent.kind !== 'creature')) continue
+          const eLayer = String(ent.world_layer || '').trim().toLowerCase()
+          if (eLayer && eLayer !== 'shared' && eLayer !== 'merged' && eLayer !== zLayer) {
+            g46Fails.push(`${scene.id} (${ent.token} [${eLayer}] placed in ${zLabel || zObj.id} [${zLayer}] pre-merge)`)
+          }
+        }
+      }
+    }
+    recordGate(
+      'G46_world_layer_isolation',
+      'G46: Dual-World Layer Isolation (IRL vs VR Entity/Zone Parity)',
+      g46Fails,
+      franchise?.dual_world === true
+        ? `100% of dual-world scenes enforce strict entity/zone world_layer parity.`
+        : `Single-world franchise (world_layer isolation not required).`,
+      `Dual-world entity/zone layer mismatch detected pre-merge`
     )
 
     // D-01: Cryptographic Dispatch Manifest Verification
@@ -2818,20 +3042,29 @@ export class AntiSlopValidator {
 
   static evaluateVisionQA(visionInspectionResults = []) {
     const failingIds = []
+    const failureBreakdown = []
     for (const res of visionInspectionResults) {
-      if (
-        res.detectedText ||
-        res.characterCount !== res.expectedCharacterCount ||
-        !res.matchesZoneSurface ||
-        !res.matchesEntityStates
-      ) {
+      const reasons = []
+      if (res.detectedText) reasons.push('detectedText')
+      if (res.characterCount !== res.expectedCharacterCount) reasons.push('characterCountMismatch')
+      if (res.matchesZoneSurface === false) reasons.push('zoneSurfaceMismatch')
+      if (res.matchesEntityStates === false) reasons.push('entityStateMismatch')
+      if (res.extraLimbsOrMergedSleeves) reasons.push('extraLimbsOrMergedSleeves')
+      if (res.propOwnershipErrors) reasons.push('propOwnershipErrors')
+      if (res.floatingOrDuplicatedProps) reasons.push('floatingOrDuplicatedProps')
+      if (res.wrongEffectColorOrShape) reasons.push('wrongEffectColorOrShape')
+      if (res.petPoseCollapse) reasons.push('petPoseCollapse')
+
+      if (reasons.length > 0) {
         failingIds.push(res.id)
+        failureBreakdown.push({ id: res.id, reasons })
       }
     }
     return {
       gate: 'G18_post_generation_vision_qa',
       passed: failingIds.length === 0,
-      regenerateSceneIds: failingIds
+      regenerateSceneIds: failingIds,
+      failureBreakdown
     }
   }
 

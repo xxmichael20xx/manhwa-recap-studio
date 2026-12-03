@@ -9,6 +9,157 @@
 import crypto from 'crypto'
 
 export class PromptDnaCompiler {
+  static COMBAT_PRUNE_RE = /\b(?:boots?|footwear|shoes?|greaves|sabatons|trousers|pants|legwear|leggings|pleated\s+dark\s+skirt|belt\s+pouches?|lower-body\s+trim|ankle|shin|knee-high|alert\s+focused\s+expression|calm\s+pragmatic\s+expression|calm\s+calculating\s+expression|upright\s+ready\s+posture|lean\s+athletic\s+build|broad\s+sturdy\s+build|agile\s+poised\s+fencer\s+build|tall\s+slender\s+build|dark\s+leather\s+waist\s+belt|brass-buckled\s+utility\s+belt|dark\s+work\s+trousers|dark\s+tactical\s+trousers)\b/i
+
+  static pruneToCombatSilhouetteDna(block, ent = null) {
+    if (ent && typeof ent.combat_silhouette_dna === 'string' && ent.combat_silhouette_dna.trim()) {
+      return `${ent.token}, ${ent.combat_silhouette_dna.trim().replace(/\.$/, '')}`
+    }
+    const parts = String(block || '').split(/,\s*/)
+    const kept = parts
+      .filter(p => !this.COMBAT_PRUNE_RE.test(p))
+      .map(p => p.replace(/\b\d+-year-old\s+/gi, '').trim())
+      .filter(Boolean)
+    return kept.length > 0 ? kept.join(', ') : block
+  }
+
+  static enforcePostHealWordCeiling(promptText, maxWords = 250) {
+    const countWords = s => String(s || '').trim().split(/\s+/).filter(Boolean).length
+    let out = String(promptText || '').trim()
+    if (countWords(out) <= maxWords) return out
+
+    // 1. Compact Layer 1 boilerplate
+    out = out
+      .replace(/\bvibrant\s+cel\s+shading,\s*/gi, '')
+      .replace(/\bfull-bleed\s+borderless\s+edge-to-edge\b/gi, 'full-bleed')
+    if (countWords(out) <= maxWords) return out
+
+    // 3. Compact verbose tail clauses while preserving required gate tokens
+    out = out
+      .replace(/,?\s*single\s+borderless\s+full-bleed\s+edge-to-edge\s+scene\s+filling\s+entire\s+16:9\s+canvas/gi, '')
+      .replace(/,?\s*natural\s+two-armed\s+human\s+anatomy\s+with\s+connected\s+wrists\s+and\s+shoulders/gi, ', two-armed anatomy')
+      .replace(/,?\s*plain\s+leather\s+waist\s+belt\s+with\s+unencumbered\s+hips/gi, '')
+      .replace(/,?\s*no\s+white\s+borders\s+or\s+letterbox\s+margins/gi, '')
+      .replace(/,?\s*no\s+black\s+sidebars\s+or\s+text\s+lists/gi, '')
+      .replace(/\s{2,}/g, ' ')
+      .trim()
+    if (countWords(out) <= maxWords) return out
+
+    // 4. Trim secondary trailing atmospheric phrases in Layer 4 without touching DNA/state clauses
+    out = out
+      .replace(/,\s*(?:clean\s+staging|studio\s+lighting|sharp\s+focus\s+on|dramatic\s+[^,.]*perspective)[^.]*\./gi, '.')
+      .replace(/\s{2,}/g, ' ')
+      .trim()
+    return out
+  }
+
+  static INTERIOR_OR_SUBTERRANEAN_LIGHTING = new Set([
+    'interior_warm',
+    'interior_night',
+    'interior_forge_daylight',
+    'subterranean_sconce',
+    'subterranean_crystal_cavern',
+    'subterranean_amber_hive',
+    'subterranean_magma_rift',
+    'night_floodlit',
+    'night_celestial'
+  ])
+
+  /**
+   * Parses PROPS: [...] header contents supporting both `@{Prop}` and explicit
+   * inline ownership `@{Owner}:@{Prop}` (as well as `Owner:@{Prop}` / `@{Owner}:Prop`).
+   */
+  static parsePropBindings(rawPropsStr = '') {
+    if (!rawPropsStr || !String(rawPropsStr).trim()) return []
+    return String(rawPropsStr)
+      .split(',')
+      .map(s => s.trim())
+      .filter(Boolean)
+      .map(entry => {
+        const explicitMatch =
+          entry.match(/^@\{([^}]+)\}\s*:\s*@\{([^}]+)\}$/) ||
+          entry.match(/^([^:@{}]+?)\s*:\s*@\{([^}]+)\}$/) ||
+          entry.match(/^@\{([^}]+)\}\s*:\s*([^:@{}]+?)$/)
+        if (explicitMatch) {
+          return {
+            owner: explicitMatch[1].trim(),
+            prop: explicitMatch[2].trim(),
+            raw: entry
+          }
+        }
+        return {
+          owner: null,
+          prop: entry.replace(/^@\{?|\}?$/g, '').trim(),
+          raw: entry
+        }
+      })
+      .filter(b => b.prop.length > 0)
+  }
+
+  /**
+   * Determines whether Lean Reference-Bound Prompt Compilation (100-140 words) is active.
+   */
+  static isLeanMode(franchise = {}, entities = {}, zones = {}) {
+    if (franchise?.prompt_mode === 'lean') return true
+    if (franchise?.prompt_mode === 'verbose' || franchise?.prompt_mode === 'legacy') return false
+    const hasEntityAnchor = Object.values(entities || {}).some(
+      e => e && typeof e.scene_anchor === 'string' && e.scene_anchor.trim().length > 0
+    )
+    const hasZoneAnchor = Object.values(zones || {}).some(
+      z => z && typeof z.scene_anchor === 'string' && z.scene_anchor.trim().length > 0
+    )
+    if (hasEntityAnchor || hasZoneAnchor) return true
+    return /^Series_(?:1\d|[2-9]\d)_/i.test(String(franchise?.id || ''))
+  }
+
+  /**
+   * Resolves scene lighting while respecting zone-level interior/subterranean lighting
+   * unless an explicit timeline_shift targets that specific zone.
+   */
+  static resolveSceneLighting(sceneId = '', zone = {}, worldState = null, clause = '', zoneIdOverride = '') {
+    const sceneNum = this.sceneNumberFromId(sceneId)
+    const zoneId = zoneIdOverride || zone?.id || ''
+    const zoneLighting = zone?.lighting || ''
+    const isZoneLockedLighting = this.INTERIOR_OR_SUBTERRANEAN_LIGHTING.has(zoneLighting) || zoneLighting === 'dusk' || (zoneLighting && zoneLighting.startsWith('night'))
+
+    if (Array.isArray(worldState?.timeline?.timeline_shifts)) {
+      for (const shift of worldState.timeline.timeline_shifts) {
+        const from = this.sceneNumberFromId(shift.from_scene || shift.from || '')
+        const to = this.sceneNumberFromId(shift.to_scene || shift.to || '')
+        if (sceneNum >= from && sceneNum <= to && shift.lighting) {
+          const targetsZone = Boolean(
+            (shift.zone && zoneId && shift.zone === zoneId) ||
+            (Array.isArray(shift.zones) && zoneId && shift.zones.includes(zoneId))
+          )
+          if (!isZoneLockedLighting || targetsZone) {
+            return shift.lighting
+          }
+        }
+      }
+    }
+
+    if (isZoneLockedLighting) {
+      return zoneLighting
+    }
+
+    if (worldState?.timeline?.default_lighting) {
+      return worldState.timeline.default_lighting
+    }
+
+    const cLower = String(clause || '').toLowerCase()
+    if (/\b(?:morning\s+sunlight|early\s+morning|sunrise|dawn|breakfast|waking\s+up)\b/i.test(cLower)) {
+      return 'bright_morning_sunlight'
+    }
+    if (/\b(?:night|midnight(?!\s*-(?:navy|blue))|evening\s+sky|dark\s+night|under\s+the\s+stars)\b/i.test(cLower)) {
+      return zoneLighting && zoneLighting.startsWith('night') ? zoneLighting : 'night_floodlit'
+    }
+    if (/\b(?:sunset|dusk|twilight)\b/i.test(cLower)) {
+      return 'dusk'
+    }
+
+    return zoneLighting || 'day_sunlit'
+  }
+
   static sha256(input = '', length = 16) {
     return crypto
       .createHash('sha256')
@@ -120,15 +271,21 @@ export class PromptDnaCompiler {
     return { entityStates, zoneStates }
   }
 
-  static compileEntityBlock(entity, replayedState = {}, outfitOverride = null) {
+  static compileEntityBlock(entity, replayedState = {}, outfitOverride = null, options = {}) {
     if (!entity || !entity.token) {
       throw new Error(`Invalid entity passed to compileEntityBlock`)
     }
 
-    const parts = [entity.token, entity.dna]
-    const outfitKey = outfitOverride || replayedState.outfit || entity.default_outfit
-    if (outfitKey && entity.outfits && entity.outfits[outfitKey]) {
-      parts.push(`wearing ${entity.outfits[outfitKey]}`)
+    const useLean = Boolean(options?.lean && typeof entity.scene_anchor === 'string' && entity.scene_anchor.trim().length > 0)
+    const parts = useLean
+      ? [entity.token, entity.scene_anchor.trim().replace(/\.$/, '')]
+      : [entity.token, entity.dna]
+
+    if (!useLean) {
+      const outfitKey = outfitOverride || replayedState.outfit || entity.default_outfit
+      if (outfitKey && entity.outfits && entity.outfits[outfitKey]) {
+        parts.push(`wearing ${entity.outfits[outfitKey]}`)
+      }
     }
 
     const activeStatePhrases = []
@@ -139,12 +296,11 @@ export class PromptDnaCompiler {
         const activeVal = replayedState[dimension]
         if (activeVal && lexiconMap[activeVal]) {
           const entry = lexiconMap[activeVal]
-          const phrase = typeof entry === 'string' ? entry : entry.phrase
+          const phrase = typeof entry === 'string' ? entry : (entry.phrase || entry.dna_append || '')
           const contradicts = (typeof entry === 'object' && Array.isArray(entry.contradicts))
             ? entry.contradicts
-            : []
+            : (typeof entry === 'object' && Array.isArray(entry.strip_patterns) ? entry.strip_patterns : [])
           if (phrase && phrase.trim().length > 0) {
-            parts.push(phrase.trim())
             activeStatePhrases.push(phrase.trim())
           }
           forbiddenContradictions.push(...contradicts)
@@ -152,7 +308,28 @@ export class PromptDnaCompiler {
       }
     }
 
-    const compiledBlock = parts.filter(Boolean).join(', ')
+    const baseParts = parts.filter(Boolean)
+    if (forbiddenContradictions.length > 0 && baseParts.length > 1) {
+      let baseText = baseParts.slice(1).join(', ')
+      for (const pat of forbiddenContradictions) {
+        if (!pat) continue
+        const reg = new RegExp(`(?:,\\s*)?${String(pat).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'gi')
+        baseText = baseText.replace(reg, '')
+      }
+      baseText = baseText
+        .replace(/\b(?:with|and|of|in|on)\s*(?=[,.;]|$)/gi, '')
+        .replace(/,\s*,+/g, ',')
+        .replace(/\s+([,.;])/g, '$1')
+        .replace(/^\s*,\s*/, '')
+        .replace(/\s{2,}/g, ' ')
+        .trim()
+      parts.splice(1, parts.length - 1, baseText)
+    }
+
+    const compiledBlock = [
+      ...parts.filter(Boolean),
+      ...activeStatePhrases
+    ].filter(Boolean).join(', ')
     const dnaHash = this.sha256(compiledBlock, 12)
 
     return {
@@ -160,16 +337,19 @@ export class PromptDnaCompiler {
       compiledBlock,
       dnaHash,
       activeStatePhrases,
-      forbiddenContradictions
+      forbiddenContradictions,
+      isLean: useLean
     }
   }
 
-  static compileZoneEnclosure(zone, replayedZoneState = {}) {
-    if (!zone || !zone.canon) {
+  static compileZoneEnclosure(zone, replayedZoneState = {}, options = {}) {
+    if (!zone || (!zone.canon && !zone.scene_anchor)) {
       throw new Error(`Invalid zone passed to compileZoneEnclosure`)
     }
-    const parts = [zone.canon.trim().replace(/\.$/, '')]
-    if (zone.window_vantage && typeof zone.window_vantage === 'string' && zone.window_vantage.trim().length > 0) {
+    const useLean = Boolean(options?.lean && typeof zone.scene_anchor === 'string' && zone.scene_anchor.trim().length > 0)
+    const baseText = (useLean ? zone.scene_anchor : zone.canon).trim().replace(/\.$/, '')
+    const parts = [baseText]
+    if (!useLean && zone.window_vantage && typeof zone.window_vantage === 'string' && zone.window_vantage.trim().length > 0) {
       parts.push(zone.window_vantage.trim().replace(/\.$/, ''))
     }
     if (zone.states && typeof zone.states === 'object') {
@@ -182,7 +362,7 @@ export class PromptDnaCompiler {
     }
     const enclosureText = `Spatial Enclosure: ${parts.join(', ')}.`
     const zoneHash = this.sha256(enclosureText, 12)
-    return { enclosureText, zoneHash }
+    return { enclosureText, zoneHash, isLean: useLean }
   }
 
   static sanitizeZoneCanon(canon = '', lightingMode = '') {
@@ -578,6 +758,34 @@ export class PromptDnaCompiler {
         })
       }
 
+      // Pillar 1B: Ledger weapon_state overrides (e.g. disarmed)
+      if (setObj.weapon_state && setObj.weapon_state !== 'none') {
+        const ws = String(setObj.weapon_state).trim()
+        const lexEntry = ent?.state_lexicon?.weapon_state?.[ws]
+        if (lexEntry) {
+          const nextChange = sortedLedger.slice(idx + 1).find(n =>
+            n.e === evt.e && n.set && Object.prototype.hasOwnProperty.call(n.set, 'weapon_state')
+          )
+          const endScene = nextChange ? Math.max(sNum, Number(nextChange.s) - 1) : maxSceneNum
+          const dnaAppend = typeof lexEntry === 'string'
+            ? lexEntry.trim()
+            : String(lexEntry.dna_append || lexEntry.phrase || '').trim()
+          const stripPatterns = (typeof lexEntry === 'object' && Array.isArray(lexEntry.strip_patterns))
+            ? lexEntry.strip_patterns
+            : (typeof lexEntry === 'object' && Array.isArray(lexEntry.contradicts) ? lexEntry.contradicts : [])
+          if (dnaAppend) {
+            overrides.character_conditions.push({
+              entity_id: entId,
+              from_scene: sNum,
+              to_scene: endScene,
+              state: ws,
+              dna_append: dnaAppend,
+              strip_patterns: stripPatterns
+            })
+          }
+        }
+      }
+
       // Pillar 2: Ledger posture locks (collapsed_ground, prostrate, kneeling, cowering)
       if (/^(?:collapsed_ground|prostrate|kneeling|cowering_floor|cowering_prostrated)$/i.test(String(setObj.posture || ''))) {
         const nextRecovery = sortedLedger.slice(idx + 1).find(n =>
@@ -607,54 +815,61 @@ export class PromptDnaCompiler {
         })
       }
 
-      // Pillar 3: Creature/Dummy barrier & cleavage states
+      // Pillar 3: Creature/Dummy barrier & cleavage states (data-driven from state_lexicon first)
       if (setObj.barrier === 'dissolved') {
+        const lexBarrier = ent?.state_lexicon?.barrier_dissolved
         overrides.creature_anatomy.push({
           entity_id: entId,
           from_scene: sNum,
           to_scene: maxSceneNum,
           state: 'barrier_dissolved',
-          replace_map: {},
-          dna_append: 'defensive bronze barrier completely dissolved, zero glowing shield dome',
-          forbidden_terms: ['crackling protective shield']
+          replace_map: (typeof lexBarrier === 'object' && lexBarrier?.replace_map) ? lexBarrier.replace_map : {},
+          dna_append: (typeof lexBarrier === 'string' ? lexBarrier : lexBarrier?.dna_append) || 'protective barrier completely dissolved, zero glowing shield dome',
+          forbidden_terms: (typeof lexBarrier === 'object' && Array.isArray(lexBarrier?.forbidden_terms)) ? lexBarrier.forbidden_terms : ['crackling protective shield']
         })
       }
       if (setObj.lifecycle === 'cleaved' || setObj.state === 'cleaved_two_halves') {
         const nextIntact = sortedLedger.slice(idx + 1).find(n => n.e === evt.e && n.set?.lifecycle === 'intact')
+        const lexCleaved = ent?.state_lexicon?.cleaved_two_halves || ent?.state_lexicon?.cleaved
         overrides.creature_anatomy.push({
           entity_id: entId,
           from_scene: sNum,
           to_scene: nextIntact ? Math.max(sNum, Number(nextIntact.s) - 1) : maxSceneNum,
           state: 'cleaved_two_halves',
-          replace_map: {
+          replace_map: (typeof lexCleaved === 'object' && lexCleaved?.replace_map) ? lexCleaved.replace_map : {
             'standing upright': 'cleaved cleanly into two fallen halves on the floor'
           },
-          dna_append: 'split cleanly down its vertical axis into two fallen wooden halves on the floor',
-          forbidden_terms: []
+          dna_append: (typeof lexCleaved === 'string' ? lexCleaved : lexCleaved?.dna_append) || 'split cleanly down its vertical axis into two fallen halves on the floor',
+          forbidden_terms: (typeof lexCleaved === 'object' && Array.isArray(lexCleaved?.forbidden_terms)) ? lexCleaved.forbidden_terms : []
         })
       }
 
       // Pillar 4: Prop states (damaged/fried/destroyed vs sheathed vs stowed/disarmed)
       const lc = String(setObj.lifecycle || '').toLowerCase()
       if (['damaged', 'destroyed', 'fried', 'overloaded', 'shattered'].includes(lc) && (!ent || ent.kind === 'item')) {
+        const lexDmg = ent?.state_lexicon?.damaged || ent?.state_lexicon?.[lc]
+        const entDnaBlob = `${ent?.dna || ''} ${ent?.visual_dna || ''}`
+        const isStarSapphireStaff = /star-sapphire|octagonal-cut/i.test(entDnaBlob)
+        const baseStrips = ['flawless', 'intact', 'pristine', 'radiant']
+        if (isStarSapphireStaff) {
+          baseStrips.unshift(
+            'a large flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks',
+            'flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks',
+            'faintly crackles with azure sparks',
+            'crackles with azure sparks'
+          )
+        }
         overrides.prop_states.push({
           entity_id: entId,
           from_scene: sNum,
           to_scene: maxSceneNum,
           state: 'damaged_or_destroyed',
           forbid_holding: true,
-          strip_patterns: [
-            'a large flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks',
-            'flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks',
-            'faintly crackles with azure sparks',
-            'crackles with azure sparks',
-            'flawless',
-            'intact',
-            'pristine',
-            'radiant'
-          ],
-          dna_append: 'cracked damaged shaft with shattered dark crystal completely devoid of mana, lying broken on the ground, zero sparks, zero glow',
-          forbidden_terms: ['flawless octagonal-cut', 'crackles with azure sparks']
+          strip_patterns: (typeof lexDmg === 'object' && Array.isArray(lexDmg?.strip_patterns)) ? lexDmg.strip_patterns : baseStrips,
+          dna_append: (typeof lexDmg === 'string' ? lexDmg : lexDmg?.dna_append) || 'cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks',
+          forbidden_terms: (typeof lexDmg === 'object' && Array.isArray(lexDmg?.forbidden_terms))
+            ? lexDmg.forbidden_terms
+            : (isStarSapphireStaff ? ['flawless octagonal-cut', 'crackles with azure sparks'] : ['pristine', 'flawless'])
         })
       } else if (lc === 'sheathed' || (setObj.hip_weapon && setObj.hip_weapon !== 'none' && setObj.held_weapon !== setObj.hip_weapon)) {
         const targetPropEnt = lc === 'sheathed' ? ent : findEntity(setObj.hip_weapon)
@@ -809,24 +1024,29 @@ export class PromptDnaCompiler {
             p => p.entity_id === pId && p.state === 'damaged_or_destroyed'
           )
           if (!alreadyBroken) {
+            const lexDmg = pEnt?.state_lexicon?.damaged || pEnt?.state_lexicon?.destroyed
+            const pDnaBlob = `${pEnt?.dna || ''} ${pEnt?.visual_dna || ''}`
+            const isStarSapphireStaff = /star-sapphire|octagonal-cut/i.test(pDnaBlob)
+            const baseStrips = ['flawless', 'intact', 'pristine', 'radiant']
+            if (isStarSapphireStaff) {
+              baseStrips.unshift(
+                'a large flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks',
+                'flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks',
+                'faintly crackles with azure sparks',
+                'crackles with azure sparks'
+              )
+            }
             overrides.prop_states.push({
               entity_id: pId,
               from_scene: sNum,
               to_scene: maxSceneNum,
               state: 'damaged_or_destroyed',
               forbid_holding: true,
-              strip_patterns: [
-                'a large flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks',
-                'flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks',
-                'faintly crackles with azure sparks',
-                'crackles with azure sparks',
-                'flawless',
-                'intact',
-                'pristine',
-                'radiant'
-              ],
-              dna_append: 'cracked damaged shaft with shattered dark crystal completely devoid of mana, lying broken on the ground, zero sparks, zero glow',
-              forbidden_terms: ['flawless octagonal-cut', 'crackles with azure sparks']
+              strip_patterns: (typeof lexDmg === 'object' && Array.isArray(lexDmg?.strip_patterns)) ? lexDmg.strip_patterns : baseStrips,
+              dna_append: (typeof lexDmg === 'string' ? lexDmg : lexDmg?.dna_append) || 'cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks',
+              forbidden_terms: (typeof lexDmg === 'object' && Array.isArray(lexDmg?.forbidden_terms))
+                ? lexDmg.forbidden_terms
+                : (isStarSapphireStaff ? ['flawless octagonal-cut', 'crackles with azure sparks'] : ['pristine', 'flawless'])
             })
           }
         }
@@ -848,12 +1068,16 @@ export class PromptDnaCompiler {
     // 1. Character conditions (injuries, bandages/slings, berserk transformations)
     for (const cond of timelineOverrides.character_conditions || []) {
       if (cond.entity_id?.toLowerCase() === idLower && sceneNum >= cond.from_scene && sceneNum <= cond.to_scene) {
-        for (const pat of cond.strip_patterns || []) {
-          const reg = new RegExp(`(?:,\\s*)?\\b${pat.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'gi')
-          out = out.replace(reg, '')
-        }
-        if (cond.dna_append && !out.toLowerCase().includes(cond.dna_append.toLowerCase())) {
-          out = `${out.replace(/,\s*$/, '')}, ${cond.dna_append}`
+        const alreadyApplied = Boolean(cond.dna_append && out.toLowerCase().includes(cond.dna_append.toLowerCase()))
+        if (!alreadyApplied) {
+          for (const pat of cond.strip_patterns || []) {
+            const reg = new RegExp(`(?:,\\s*)?\\b${pat.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'gi')
+            out = out.replace(reg, '')
+          }
+          out = out.replace(/\b(?:with|and|of|in|on)\s*(?=[,.;]|$)/gi, '')
+          if (cond.dna_append) {
+            out = `${out.replace(/,\s*$/, '')}, ${cond.dna_append}`
+          }
         }
       }
     }
@@ -861,12 +1085,16 @@ export class PromptDnaCompiler {
     // 2. Posture locks (collapsed_ground, prostrate, kneeling)
     for (const pos of timelineOverrides.posture_locks || []) {
       if (pos.entity_id?.toLowerCase() === idLower && sceneNum >= pos.from_scene && sceneNum <= pos.to_scene) {
-        for (const pat of pos.strip_patterns || []) {
-          const reg = new RegExp(`(?:,\\s*)?\\b${pat.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'gi')
-          out = out.replace(reg, '')
-        }
-        if (pos.dna_append && !out.toLowerCase().includes(pos.dna_append.toLowerCase())) {
-          out = `${out.replace(/,\s*$/, '')}, ${pos.dna_append}`
+        const alreadyApplied = Boolean(pos.dna_append && out.toLowerCase().includes(pos.dna_append.toLowerCase()))
+        if (!alreadyApplied) {
+          for (const pat of pos.strip_patterns || []) {
+            const reg = new RegExp(`(?:,\\s*)?\\b${pat.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'gi')
+            out = out.replace(reg, '')
+          }
+          out = out.replace(/\b(?:with|and|of|in|on)\s*(?=[,.;]|$)/gi, '')
+          if (pos.dna_append) {
+            out = `${out.replace(/,\s*$/, '')}, ${pos.dna_append}`
+          }
         }
         if (pos.force_grounded_camera) forceGrounded = true
       }
@@ -894,7 +1122,13 @@ export class PromptDnaCompiler {
       }
     }
 
-    out = out.replace(/,\s*,+/g, ',').replace(/\s{2,}/g, ' ').trim()
+    out = out
+      .replace(/\b(?:with|and|of|in|on)\s*(?=[,.;]|$)/gi, '')
+      .replace(/,\s*,+/g, ',')
+      .replace(/\s+([,.;])/g, '$1')
+      .replace(/^\s*,\s*/, '')
+      .replace(/\s{2,}/g, ' ')
+      .trim()
     return { block: out, forceGrounded }
   }
 
@@ -920,6 +1154,7 @@ export class PromptDnaCompiler {
           const reg = new RegExp(`(?:,\\s*)?${pat.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'gi')
           out = out.replace(reg, '')
         }
+        out = out.replace(/\b(?:with|and|of|in|on)\s*(?=[,.;]|$)/gi, '')
         if (pSt.dna_append && !out.toLowerCase().includes(pSt.dna_append.toLowerCase())) {
           out = `${out.replace(/,\s*$/, '')}, ${pSt.dna_append}`
         }
@@ -934,7 +1169,13 @@ export class PromptDnaCompiler {
       }
     }
 
-    out = out.replace(/,\s*,+/g, ',').replace(/\s{2,}/g, ' ').trim()
+    out = out
+      .replace(/\b(?:with|and|of|in|on)\s*(?=[,.;]|$)/gi, '')
+      .replace(/,\s*,+/g, ',')
+      .replace(/\s+([,.;])/g, '$1')
+      .replace(/^\s*,\s*/, '')
+      .replace(/\s{2,}/g, ' ')
+      .trim()
     return { dna: out, forbidHolding, layer4Append, isDamaged }
   }
 }

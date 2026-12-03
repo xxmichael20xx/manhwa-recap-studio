@@ -1,6 +1,6 @@
 # 📜 Manhwa Recap Studio — Persistent Release & Episode Ledger
 
-> **Last Synced:** `2026-11-27 21:19` via `node studio/scripts/tracker.js`  
+> **Last Synced:** `2026-12-03 03:30` via Studio / `node studio/scripts/tracker.js`  
 > **Source of Truth:** Permanent Markdown history. Deleting local `.mp4` or `images/` files will **never** remove rows logged here.
 
 ---
@@ -9,6 +9,8 @@
 
 | Series | Release / Act | Episodes | Compiled At | Published Date | Runtime | Master File | Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| `Series_11_Proficiency_Multiplier_Archmage` | Act 2 | `EP05–EP08` | 2026-11-29 21:48 | — | `02:00:44` | `Series_11_Proficiency_Multiplier_Archmage_Act2_Master_20261129_2147_1080p.mp4` | — |
+| `Series_05_The_Fourth_Magius` | Act 4 | `EP11–EP14` | 2026-11-28 15:09 | — | `01:30:20` | `Series_05_The_Fourth_Magius_Act4_Master_20261128_1509_1080p.mp4` | — |
 | `Series_04_The_Billion_Year_Sovereign` | Act 5 | `EP16–EP20` | 2026-11-27 19:43 | — | `01:40:23` | `Series_04_The_Billion_Year_Sovereign_Act5_Master_20261127_1943_1080p.mp4` | — |
 | `Series_10_Consecutive_Hit_Resonance` | Act 1 Part 1 | `EP01–EP04` | 2026-11-25 22:54 | — | `01:15:22` | `Series_10_Act_1_Part_1_EP01-EP04_1080p.mp4` | — |
 | `Series_11_Proficiency_Multiplier_Archmage` | Act 1 | `EP01–EP04` | 2026-11-22 23:17 | — | `01:16:37` | `Series_11_Proficiency_Multiplier_Archmage_Act1_Master_20261122_2317_1080p.mp4` | — |
@@ -36,8 +38,8 @@
 
 | Series | Episode | Scenes | Finished Date | Compiled Date | Runtime | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `Series_01_The_Singularity_Protocol` | `EP01` | 216 | 2026-10-04 20:38 | — | `—` | **Finished** |
-| `Series_02_The_Omniscient_Dungeon_Sovereign` | `EP01` | 312 | 2026-10-11 17:23 | — | `—` | **Finished** |
+| `Series_01_The_Singularity_Protocol` | `EP01` | 216 | 2026-10-04 20:38 | — | `00:32:22` | **Finished** |
+| `Series_02_The_Omniscient_Dungeon_Sovereign` | `EP01` | 312 | 2026-10-11 17:23 | — | `00:44:35` | **Finished** |
 | `Series_03_Transmigrated_Game_Architect` | `EP01` | 216 | 2026-10-13 10:25 | 2026-10-15 20:39 | `00:38:10` | **Compiled** |
 | `Series_03_Transmigrated_Game_Architect` | `EP02` | 216 | 2026-10-13 21:02 | 2026-10-15 20:39 | `00:36:17` | **Compiled** |
 | `Series_03_Transmigrated_Game_Architect` | `EP03` | 216 | 2026-10-14 13:39 | 2026-10-15 20:39 | `00:36:01` | **Compiled** |
@@ -73,6 +75,10 @@
 | `Series_05_The_Fourth_Magius` | `EP08` | 192 | 2026-11-20 11:50 | 2026-11-20 12:38 | `00:27:02` | **Compiled** |
 | `Series_05_The_Fourth_Magius` | `EP09` | 192 | 2026-11-20 17:46 | 2026-11-20 18:18 | `00:28:55` | **Compiled** |
 | `Series_05_The_Fourth_Magius` | `EP10` | 192 | 2026-11-20 21:11 | 2026-11-20 21:47 | `00:28:57` | **Compiled** |
+| `Series_05_The_Fourth_Magius` | `EP11` | 216 | 2026-11-28 01:51 | 2026-11-28 02:17 | `00:29:27` | **Compiled** |
+| `Series_05_The_Fourth_Magius` | `EP12` | 192 | 2026-11-28 09:58 | 2026-11-28 10:25 | `00:28:00` | **Compiled** |
+| `Series_05_The_Fourth_Magius` | `EP13` | 144 | 2026-11-28 12:41 | 2026-11-28 12:48 | `00:20:04` | **Compiled** |
+| `Series_05_The_Fourth_Magius` | `EP14` | 96 | 2026-11-28 13:36 | 2026-11-28 13:48 | `00:12:49` | **Compiled** |
 | `Series_06_The_Archmage_Engineer` | `EP01` | 480 | 2026-10-22 22:32 | 2026-11-02 07:37 | `01:43:00` | **Compiled** |
 | `Series_06_The_Archmage_Engineer` | `EP02` | 480 | 2026-11-01 22:49 | 2026-11-02 07:37 | `01:11:55` | **Compiled** |
 | `Series_06_The_Archmage_Engineer` | `EP03` | 144 | 2026-11-14 12:34 | 2026-11-15 01:21 | `00:20:26` | **Compiled** |
@@ -82,7 +88,12 @@
 | `Series_10_Consecutive_Hit_Resonance` | `EP02` | 144 | 2026-11-25 01:05 | 2026-11-25 01:28 | `00:18:24` | **Compiled** |
 | `Series_10_Consecutive_Hit_Resonance` | `EP03` | 144 | 2026-11-25 12:45 | 2026-11-25 13:04 | `00:18:53` | **Compiled** |
 | `Series_10_Consecutive_Hit_Resonance` | `EP04` | 144 | 2026-11-25 21:24 | 2026-11-25 21:48 | `00:18:27` | **Compiled** |
+| `Series_10_Consecutive_Hit_Resonance` | `EP05` | 120 | 2026-12-03 03:09 | 2026-12-03 03:30 | `00:30:02` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP01` | 144 | 2026-11-22 14:18 | 2026-11-22 14:25 | `00:19:32` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP02` | 144 | 2026-11-22 18:21 | 2026-11-22 18:38 | `00:19:15` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP03` | 144 | 2026-11-22 19:45 | 2026-11-22 20:05 | `00:19:07` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP04` | 144 | 2026-11-22 22:59 | 2026-11-22 23:06 | `00:18:43` | **Compiled** |
+| `Series_11_Proficiency_Multiplier_Archmage` | `EP05` | 216 | 2026-11-29 13:25 | 2026-11-29 13:50 | `00:30:16` | **Compiled** |
+| `Series_11_Proficiency_Multiplier_Archmage` | `EP06` | 144 | 2026-11-29 16:40 | 2026-11-29 17:06 | `00:30:40` | **Compiled** |
+| `Series_11_Proficiency_Multiplier_Archmage` | `EP07` | 181 | 2026-11-29 18:52 | 2026-11-29 19:02 | `00:29:35` | **Compiled** |
+| `Series_11_Proficiency_Multiplier_Archmage` | `EP08` | 152 | 2026-11-29 21:15 | 2026-11-29 21:25 | `00:30:14` | **Compiled** |

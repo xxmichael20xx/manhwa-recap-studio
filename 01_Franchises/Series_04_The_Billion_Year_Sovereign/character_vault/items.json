@@ -444,6 +444,124 @@
       "episodes": [
         "EP15"
       ]
+    },
+    {
+      "id": "astral_harvester_ark",
+      "name": "Astral Harvester Ark",
+      "token": "@{Astral Harvester Ark}",
+      "type": "Construct",
+      "description": "500-metre outer-realm obsidian-and-gold celestial warship descending through the spatial breach.",
+      "dna": "colossal 500-metre angular matte obsidian-black and brushed-gold outer-realm celestial warship, split cathedral prow with glowing pale-violet astral core slit, twin swept-back star-steel wing pylons etched with golden constellation runes",
+      "dna_prompt_anchor": "@{Astral Harvester Ark}, colossal 500-metre angular matte obsidian-black and brushed-gold outer-realm celestial warship, split cathedral prow with glowing pale-violet astral core slit, twin swept-back star-steel wing pylons etched with golden constellation runes, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "colossal 500-metre angular matte obsidian-black and brushed-gold outer-realm celestial warship, split cathedral prow with glowing pale-violet astral core slit, twin swept-back star-steel wing pylons etched with golden constellation runes",
+      "reference_plate": "59_Prop_Astral_Harvester_Ark.jpg",
+      "flowName": "Astral Harvester Ark",
+      "episodes": [
+        "EP16"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "astral_gravity_seal",
+      "name": "Astral Gravity Seal",
+      "token": "@{Astral Gravity Seal}",
+      "type": "Relic",
+      "description": "Hexagonal white-jade and brushed-gold celestial command seal projecting 520M-year gravity rings.",
+      "dna": "single hexagonal white-jade and brushed-gold celestial command seal with carved star-serpent top handle and glowing pale-violet constellation runes engraved on its base",
+      "dna_prompt_anchor": "@{Astral Gravity Seal}, single hexagonal white-jade and brushed-gold celestial command seal with carved star-serpent top handle and glowing pale-violet constellation runes engraved on its base, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "single hexagonal white-jade and brushed-gold celestial command seal with carved star-serpent top handle and glowing pale-violet constellation runes engraved on its base",
+      "reference_plate": "60_Prop_Astral_Gravity_Seal.jpg",
+      "flowName": "Astral Gravity Seal",
+      "episodes": [
+        "EP16"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "astral_soul_beacon",
+      "name": "Astral Soul Beacon",
+      "token": "@{Astral Soul Beacon}",
+      "type": "Relic",
+      "description": "Crimson-and-gold celestial jade crystal transmitting Blue Star coordinates upon Xuan Ming defeat.",
+      "dna": "single elongated diamond-faceted crimson-and-gold celestial jade core crystal with hair-thin golden constellation filigree and glowing scarlet inner starlight pulse",
+      "dna_prompt_anchor": "@{Astral Soul Beacon}, single elongated diamond-faceted crimson-and-gold celestial jade core crystal with hair-thin golden constellation filigree and glowing scarlet inner starlight pulse, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "single elongated diamond-faceted crimson-and-gold celestial jade core crystal with hair-thin golden constellation filigree and glowing scarlet inner starlight pulse",
+      "reference_plate": "61_Prop_Astral_Soul_Beacon.jpg",
+      "flowName": "Astral Soul Beacon",
+      "episodes": [
+        "EP16"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_astral_breach",
+      "name": "Astral Sky Breach",
+      "token": "@{Astral Sky Breach}",
+      "type": "Location",
+      "description": "High sunlit upper troposphere split by a jagged violet-and-gold cosmic spatial rift.",
+      "dna": "high sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline",
+      "dna_prompt_anchor": "@{Astral Sky Breach}, high sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "high sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline",
+      "reference_plate": "62_Location_Sky_Astral_Breach.jpg",
+      "flowName": "Astral Sky Breach",
+      "episodes": [
+        "EP16"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "star_court_imperial_scepter",
+      "name": "Star-Court Imperial Scepter",
+      "token": "@{Star-Court Imperial Scepter}",
+      "flowName": "Star-Court Imperial Scepter",
+      "type": "Weapon",
+      "description": "Brushed-gold and midnight-obsidian imperial ceremonial scepter of the Three-Thousand-Star Emperor.",
+      "dna": "single straight tall brushed-gold and midnight-obsidian imperial ceremonial scepter crowned by three interlocking golden armillary rings cradling a glowing white-gold star core",
+      "dna_prompt_anchor": "@{Star-Court Imperial Scepter}, single straight tall brushed-gold and midnight-obsidian imperial ceremonial scepter crowned by three interlocking golden armillary rings cradling a glowing white-gold star core, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "visual_dna": "single straight tall brushed-gold and midnight-obsidian imperial ceremonial scepter crowned by three interlocking golden armillary rings cradling a glowing white-gold star core",
+      "reference_plate": "66_Prop_Star_Court_Imperial_Scepter.jpg",
+      "episodes": [
+        "EP20"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "astral_throne_citadel",
+      "name": "Astral Throne Citadel",
+      "token": "@{Astral Throne Citadel}",
+      "flowName": "Astral Throne Citadel",
+      "type": "Location",
+      "description": "Floating white-marble and gold celestial throne citadel emerging from the Main Three-Thousand-Star Throne Gate.",
+      "dna": "colossal floating white-marble and gilded-gold celestial throne citadel emerging straight through the blazing Main Three-Thousand-Star Throne Gate above sunlit morning clouds, terraced star-carved obelisk colonnades and a towering empty central dais overlooking distant modern metropolis skyline",
+      "dna_prompt_anchor": "@{Astral Throne Citadel}, colossal floating white-marble and gilded-gold celestial throne citadel emerging straight through the blazing Main Three-Thousand-Star Throne Gate above sunlit morning clouds, terraced star-carved obelisk colonnades and a towering empty central dais overlooking distant modern metropolis skyline, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "visual_dna": "colossal floating white-marble and gilded-gold celestial throne citadel emerging straight through the blazing Main Three-Thousand-Star Throne Gate above sunlit morning clouds, terraced star-carved obelisk colonnades and a towering empty central dais overlooking distant modern metropolis skyline",
+      "reference_plate": "67_Location_Astral_Throne_Citadel.jpg",
+      "episodes": [
+        "EP20"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "dormitory_room_402_daylight",
+      "name": "Dormitory Room 402 Daylight",
+      "kind": "location",
+      "token": "@{Dormitory Room 402 Daylight}",
+      "aliases": [
+        "dorm.402_daylight",
+        "Dormitory Room 402 Daylight",
+        "Dorm Room 402 Daylight"
+      ],
+      "status": "approved",
+      "dna": "Clean modern Qindu University male dormitory Room 402 bathed in clear daytime sunlight, single brushed-steel lofted bunk bed with neat grey bedding, minimalist study desk below with stainless steel electric kettle, matte white walls, spotless clean white tiled floor, window overlooking sunlit green campus trees",
+      "plate": "68_Location_Dormitory_Room_402_Daylight.jpg",
+      "episodes": [
+        "EP20"
+      ],
+      "dna_prompt_anchor": "Clean modern Qindu University male dormitory Room 402 bathed in clear daytime sunlight, single brushed-steel lofted bunk bed with neat grey bedding, minimalist study desk below with stainless steel electric kettle, matte white walls, spotless clean white tiled floor, window overlooking sunlit green campus trees",
+      "visual_dna": "Clean modern Qindu University male dormitory Room 402 bathed in clear daytime sunlight, single brushed-steel lofted bunk bed with neat grey bedding, minimalist study desk below with stainless steel electric kettle, matte white walls, spotless clean white tiled floor, window overlooking sunlit green campus trees",
+      "description": "Clean modern Qindu University male dormitory Room 402 bathed in clear daytime sunlight, single brushed-steel lofted bunk bed with neat grey bedding, minimalist study desk below with stainless steel electric kettle, matte white walls, spotless clean white tiled floor, window overlooking sunlit green campus trees",
+      "reference_plate": "68_Location_Dormitory_Room_402_Daylight.jpg",
+      "hasPlate": true
     }
   ]
 }

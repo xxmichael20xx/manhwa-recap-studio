@@ -1,0 +1,136 @@
+{
+  "episodeId": "EP06_Floor_Three_Spire_Breach_and_Obsidian_Core_Upgrade",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-11-29T07:03:19.180Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots",
+    "crimson_rift_stalker": "natural obsidian-scaled hide with swept crimson crystal horns and pulsing crimson spine fissure",
+    "abyssal_spire_warden": "natural armored obsidian-and-basalt plating with crimson-veined shoulder spires",
+    "selena_hart": "tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings",
+    "archmagister_cedric_thorne": "layered midnight-blue and gold astral vestments with high gold-embroidered collar, meridian astrolabe brooch, and dark tailored trousers",
+    "magister_victor_krell": "immaculate obsidian-and-ash bureaucratic robes with silver-trimmed shoulder lapels, gold-rimmed spectacles, dark leather gloves, and black leather boots",
+    "cinder_core_gargoyle": "natural jagged basalt hide and swept slate-stone wings"
+  },
+  "held_props": {
+    "ash_fang_core_staff": {
+      "canonical_name": "Ash-Fang Core Staff",
+      "container": null,
+      "visual_form": "twisted dark-iron mage staff with black leather grip wrapping, recessed dark crystal inlays, and a broad oversized six-pronged curved slate-gray obsidian-talon crown cradling a large glowing fiery-orange ember orb, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ministry_counter_ward_seal": {
+      "canonical_name": "Ministry Counter-Ward Seal",
+      "container": null,
+      "visual_form": "single palm-sized octagonal silver-and-obsidian Ministry damping medallion engraved with glowing violet anti-magic runes, centered on neutral studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "c_rank_solo_gate_permit": {
+      "canonical_name": "C-Rank Solo Gate Permit",
+      "container": null,
+      "visual_form": "single rectangular gilded bronze-and-ivory Imperial metal pass plate engraved with a glowing amber meridian crest, centered on neutral studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "obsidian_core_archstaff": {
+      "canonical_name": "Obsidian Core Archstaff",
+      "container": null,
+      "visual_form": "single sleek forged black-obsidian archstaff with gilded bronze meridian inlays along the shaft and a twin-pronged obsidian-crescent crown cradling a faceted glowing crimson-amber core, centered vertically on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_025",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_027",
+      "to_scene": "IMG_035",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_037",
+      "to_scene": "IMG_061",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_063",
+      "to_scene": "IMG_066",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_076",
+      "holder_id": "magister_victor_krell",
+      "prop_token": "@{Ministry Counter-Ward Seal}"
+    },
+    {
+      "from_scene": "IMG_074",
+      "to_scene": "IMG_077",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{C-Rank Solo Gate Permit}"
+    },
+    {
+      "from_scene": "IMG_085",
+      "to_scene": "IMG_086",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_090",
+      "to_scene": "IMG_132",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_134",
+      "to_scene": "IMG_139",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_141",
+      "to_scene": "IMG_144",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 30,
+        "to_scene": 84,
+        "state": "torn_left_sleeve",
+        "dna_append": "intact right sleeve, torn jagged left jacket sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

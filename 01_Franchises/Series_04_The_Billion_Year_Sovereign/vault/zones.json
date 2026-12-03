@@ -282,7 +282,8 @@
       "troposphere.stele_daylight",
       "campus.perimeter_gate_daylight",
       "starfall.penthouse_daylight",
-      "jiangnan.transit_plaza_daylight"
+      "jiangnan.transit_plaza_daylight",
+      "dorm.402_daylight"
     ]
   },
   "campus.pathway": {
@@ -599,8 +600,10 @@
       "troposphere.stele_daylight",
       "campus.perimeter_gate_daylight",
       "starfall.penthouse_daylight",
-      "jiangnan.transit_plaza_daylight"
-    ]
+      "jiangnan.transit_plaza_daylight",
+      "dorm.402_daylight"
+    ],
+    "scene_anchor": "subterranean charcoal steel war room with curved obsidian glass console and cyan holographic rings"
   },
   "street.convenience_store": {
     "id": "street.convenience_store",
@@ -640,7 +643,7 @@
   "troposphere.stele_daylight": {
     "id": "troposphere.stele_daylight",
     "name": "Troposphere Morning Sky Horizon",
-    "canon": "High troposphere morning sky horizon in bright clear daylight, sunlit soft white cumulus clouds drifting far above a distant modern metropolis skyline with zero obelisks, zero steles, and zero floating pillars.",
+    "canon": "High troposphere morning sky horizon in bright clear daylight, sunlit soft white cumulus clouds drifting far above a distant modern metropolis skyline.",
     "lighting": "daylight",
     "forbidden_tokens": [
       "night",
@@ -671,8 +674,10 @@
       "street.convenience_store",
       "campus.perimeter_gate_daylight",
       "starfall.penthouse_daylight",
-      "jiangnan.transit_plaza_daylight"
-    ]
+      "jiangnan.transit_plaza_daylight",
+      "dorm.402_daylight"
+    ],
+    "scene_anchor": "sunlit morning troposphere horizon above white cumulus clouds and distant city skyline"
   },
   "campus.perimeter_gate_daylight": {
     "id": "campus.perimeter_gate_daylight",
@@ -710,7 +715,8 @@
       "street.convenience_store",
       "troposphere.stele_daylight",
       "starfall.penthouse_daylight",
-      "jiangnan.transit_plaza_daylight"
+      "jiangnan.transit_plaza_daylight",
+      "dorm.402_daylight"
     ]
   },
   "starfall.penthouse_daylight": {
@@ -788,7 +794,78 @@
       "street.convenience_store",
       "troposphere.stele_daylight",
       "campus.perimeter_gate_daylight",
-      "starfall.penthouse_daylight"
+      "starfall.penthouse_daylight",
+      "dorm.402_daylight"
+    ],
+    "scene_anchor": "sunlit modern city transit plaza beneath steel overpasses and flat-topped glass towers"
+  },
+  "sky.astral_breach": {
+    "id": "sky.astral_breach",
+    "name": "Astral Sky Breach",
+    "canon": "High sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline, crisp high-key daylight contrast with crackling astral energy fissures.",
+    "scene_anchor": "sunlit upper troposphere split by jagged violet-gold cosmic spatial rift above white clouds",
+    "lighting": "daylight",
+    "forbidden_tokens": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "starry night",
+      "muddy ground",
+      "dirt yard"
+    ],
+    "adjacent": [
+      "troposphere.stele_daylight",
+      "jiangnan.transit_plaza_daylight",
+      "campus.perimeter_gate_daylight",
+      "starfall.penthouse_daylight",
+      "dorm.402_daylight"
+    ]
+  },
+  "sky.astral_throne_citadel": {
+    "id": "sky.astral_throne_citadel",
+    "name": "Astral Throne Citadel",
+    "canon": "Colossal floating white-marble and gilded-gold celestial throne citadel emerging straight through the blazing Main Three-Thousand-Star Throne Gate above sunlit morning clouds, terraced star-carved obelisk colonnades and a towering empty central dais overlooking distant modern Blue Star skyline.",
+    "scene_anchor": "floating white-marble and gold celestial throne citadel inside sunlit star gate",
+    "lighting": "daylight",
+    "elevation": "aerial",
+    "forbidden_tokens": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "muddy ground",
+      "dirt yard",
+      "interior bedroom"
+    ],
+    "adjacent": [
+      "sky.astral_breach",
+      "troposphere.stele_daylight"
+    ]
+  },
+  "dorm.402_daylight": {
+    "id": "dorm.402_daylight",
+    "name": "Qindu University Dormitory Room 402 Daylight",
+    "canon": "Clean modern Qindu University male dormitory Room 402 bathed in clear daytime sunlight, single brushed-steel lofted bunk bed with neat grey bedding, minimalist study desk below with stainless steel electric kettle, matte white walls, spotless clean white tiled floor, window overlooking sunlit green campus trees.",
+    "scene_anchor": "sunlit modern male dormitory Room 402 with brushed-steel loft bunk, minimalist study desk, daylight campus tree window",
+    "lighting": "daylight",
+    "elevation": "ground",
+    "forbidden_tokens": [
+      "Room 404",
+      "Room 403",
+      "wooden bunk beds",
+      "two bunk beds",
+      "multiple bunk beds",
+      "extra shoes",
+      "duplicate sneakers",
+      "night lamps",
+      "dark night sky"
+    ],
+    "adjacent": [
+      "dorm.402",
+      "campus.perimeter_gate_daylight",
+      "jiangnan.transit_plaza_daylight",
+      "troposphere.stele_daylight",
+      "bureau.command_room",
+      "sky.astral_breach"
     ]
   }
 }

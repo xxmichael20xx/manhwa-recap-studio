@@ -18,6 +18,8 @@
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
+import { PromptDnaCompiler } from '../server/services/promptDnaCompiler.js'
+import { parseEnglishNumber, resolveLedgerEpKey } from './lib/rpgLedgerCore.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -144,6 +146,7 @@ const issues = {
   missingProps: [],
   synonymDrift: [],
   continuityLeaks: [],
+  rpgLedgerDrift: [],
   pacingWarnings: [],
   batches: []
 }
@@ -162,8 +165,8 @@ lines.forEach((line, idx) => {
 })
 if (atMatches.length > 0) issues.atTokens = atMatches;
 
-// 1b. Check for Banned Clinical Technobabble & Physics Jargon in Spoken Narration
-const BANNED_JARGON_REGEX = /\b(kinetic\s+force|kinetic\s+momentum|kinetic\s+energy|kinetic\s+shockwave|kinetic\s+pressure|kinetic\s+fury|kinetic|telemetry|vector|vectors|thirty-gravity|cellular\s+lattice|calibration|calibrated|calibrating)\b/i;
+// 1b. Check for Banned Clinical Technobabble, Physics Jargon & Visual Prompt-DNA Bleed in Spoken Narration
+const BANNED_JARGON_REGEX = /\b(kinetic\s+force|kinetic\s+momentum|kinetic\s+energy|kinetic\s+shockwave|kinetic\s+pressure|kinetic\s+fury|kinetic|telemetry|vector|vectors|thirty-gravity|cellular\s+lattice|calibration|calibrated|calibrating|obsidian-black|amber-gold|frost-silver|obsidian-gold|trimmed\s+with\s+glowing|crimson-orange|sapphire-blue|charcoal-black)\b/i;
 const jargonMatches = [];
 lines.forEach((line, idx) => {
   const trimmed = line.trim();
@@ -194,26 +197,21 @@ lines.forEach((line, idx) => {
 })
 if (unanchoredMatches.length > 0) issues.unanchoredNouns = unanchoredMatches
 
-// 1d. Check for Missing Prop Declarations in Staging Headers (Strict Semantic Prop Parity)
+// 1d. Check for Missing Prop Declarations in Staging Headers (Data-Driven Semantic Prop Parity)
 const missingPropMatches = []
-const LEGACY_PROP_CONTRACTS = [
-  { term: /\b(dummy|iron-wood|sparring mannequin|runic target)\b/i, requiredToken: '@{Enchanted Iron-Wood Practice Dummy}' },
-  { term: /\b(wooden rod|practice stick|wooden stick|sparring baton)\b/i, requiredToken: '@{Wooden Practice Rod}' },
-  { term: /\b(silver rapier|training rapier|practice rapier)\b/i, requiredToken: '@{Vaelgard Silver Training Rapier}' }
-]
 const activePropContracts = (Array.isArray(worldState?.prop_contracts) && worldState.prop_contracts.length > 0)
   ? worldState.prop_contracts.map(c => ({
       term: new RegExp(c.pattern, 'i'),
       requiredToken: c.requiredToken,
       outsideQuotesOnly: c.outsideQuotesOnly !== false
     }))
-  : LEGACY_PROP_CONTRACTS
+  : []
 
 lines.forEach((line, idx) => {
   if (line.includes('<!--') && line.includes('PROPS:')) {
     const propsMatch = line.match(/PROPS:\s*\[([^\]]*)\]/i)
     const activePropsStr = propsMatch ? propsMatch[1] : ''
-    const activePropsLower = activePropsStr.toLowerCase()
+    const parsedProps = PromptDnaCompiler.parsePropBindings(activePropsStr).map(b => b.prop.toLowerCase())
     
     // Check next narrative lines until next tag or empty line
     let narrative = ''
@@ -231,7 +229,7 @@ lines.forEach((line, idx) => {
     activePropContracts.forEach(contract => {
       const scanText = contract.outsideQuotesOnly ? narrativeOutsideQuotes : narrative
       const reqClean = contract.requiredToken.replace(/[@{}]/g, '').toLowerCase()
-      if (contract.term.test(scanText) && !activePropsStr.includes(contract.requiredToken) && !activePropsLower.includes(reqClean)) {
+      if (contract.term.test(scanText) && !parsedProps.includes(reqClean) && !activePropsStr.includes(contract.requiredToken)) {
         missingPropMatches.push({
           line: idx + 1,
           prop: contract.requiredToken,
@@ -592,11 +590,11 @@ if (strictWorldState) {
       }
     }
 
-    // Check PROPS vs state_events.jsonl held_weapon (block dissolved/sheathed weapon resurrection)
+    // Check PROPS vs state_events.jsonl held_weapon (supports @{Prop} and @{Owner}:@{Prop})
     const sceneNum = parseInt(cl.id.replace(/\D/g, ''), 10)
     const ledgerSnapshot = getActiveLedgerWeapons(sceneNum)
     if (ledgerSnapshot && ledgerSnapshot.hadWeaponBefore.size > 0) {
-      const propsList = m[5].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
+      const propsList = PromptDnaCompiler.parsePropBindings(m[5]).map(b => b.prop)
       for (const pName of propsList) {
         const pSlug = pName.toLowerCase().replace(/[^a-z0-9]+/g, '_')
         if (ledgerSnapshot.hadWeaponBefore.has(pSlug) && !ledgerSnapshot.activeValues.has(pSlug)) {
@@ -676,7 +674,9 @@ if (isHeal) {
       ? existingHeaderMatch[4].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean).map(c => `@{${c}}`)
       : []
     const existingPropsList = existingHeaderMatch
-      ? existingHeaderMatch[5].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean).map(p => `@{${p}}`)
+      ? PromptDnaCompiler.parsePropBindings(existingHeaderMatch[5]).map(b =>
+          b.owner ? `@{${b.owner}}:@{${b.prop}}` : `@{${b.prop}}`
+        )
       : []
 
     const narrativeClean = cl.rawText
@@ -735,12 +735,19 @@ if (isHeal) {
       activeCast = [...finalCast]
     }
 
-    // Sort minors (<18) to Index 0
+    // Sort minors (age_class === 'minor') to Index 0 (100% data-driven)
+    const isMinorToken = tok => {
+      const clean = String(tok || '').replace(/^@\{?|\}?$/g, '').trim().toLowerCase()
+      const ent = Object.values(entities).find(e =>
+        (e.id && e.id.toLowerCase() === clean) ||
+        (e.name && e.name.toLowerCase() === clean) ||
+        (e.token && e.token.replace(/^@\{|\}$/g, '').toLowerCase() === clean)
+      )
+      return ent?.age_class === 'minor'
+    }
     finalCast.sort((a, b) => {
-      const aLower = a.toLowerCase()
-      const bLower = b.toLowerCase()
-      const aIsMinor = aLower.includes('ace') || aLower.includes('maya') || aLower.includes('minor')
-      const bIsMinor = bLower.includes('ace') || bLower.includes('maya') || bLower.includes('minor')
+      const aIsMinor = isMinorToken(a)
+      const bIsMinor = isMinorToken(b)
       if (aIsMinor && !bIsMinor) return -1
       if (!aIsMinor && bIsMinor) return 1
       return 0
@@ -757,7 +764,10 @@ if (isHeal) {
       }
     }
 
-    // Sticky Prop Lifecycle Inference
+    // Preserve explicit @{Owner}:@{Prop} entries and avoid duplicating bare @{Prop} when already owned
+    const existingPropNamesLower = new Set(
+      PromptDnaCompiler.parsePropBindings(existingPropsList.join(', ')).map(b => b.prop.toLowerCase())
+    )
     const scenePropsSet = new Set(existingPropsList)
     for (const item of allItems) {
       const terms = [item.name, ...(item.aliases || [])].filter(Boolean)
@@ -766,7 +776,9 @@ if (isHeal) {
         return new RegExp(`\\b${escaped}\\b`, 'i').test(narrativeOutsideQuotes)
       })
       if (mentioned) {
-        scenePropsSet.add(item.token)
+        if (!existingPropNamesLower.has(item.name.toLowerCase())) {
+          scenePropsSet.add(item.token)
+        }
         if (!item.isStationary && finalCast.length > 0) {
           if (PROP_RELEASE_VERB_REGEX.test(narrativeOutsideQuotes)) {
             carriedHandheldProps.delete(item.token)
@@ -793,7 +805,9 @@ if (isHeal) {
 
     const finalProps = [...scenePropsSet].filter(pTok => {
       if (!ledgerSnapshot || ledgerSnapshot.hadWeaponBefore.size === 0) return true
-      const pSlug = pTok.replace(/^@\{?|\}?$/g, '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '_')
+      const parsed = PromptDnaCompiler.parsePropBindings(pTok)[0]
+      const propNameOnly = parsed ? parsed.prop : pTok.replace(/^@\{?|\}?$/g, '').trim()
+      const pSlug = propNameOnly.toLowerCase().replace(/[^a-z0-9]+/g, '_')
       return !(ledgerSnapshot.hadWeaponBefore.has(pSlug) && !ledgerSnapshot.activeValues.has(pSlug))
     })
 
@@ -833,7 +847,86 @@ const expectedBatches = Math.ceil(sceneTags.length / 24)
 const wordCount = scriptText.trim().split(/\s+/).length
 const estimatedMinutes = Math.round(wordCount / 155)
 
-const totalIssues = issues.atTokens.length + issues.sceneTags.length + issues.stagingHeaders.length + issues.bannedJargon.length + issues.unanchoredNouns.length + issues.missingProps.length + issues.synonymDrift.length + issues.continuityLeaks.length
+// Cross-Episode RPG State Ledger Continuity Gate (prefix-safe EPXX keys, all stats & pools)
+const rpgLedgerPath = path.join(path.dirname(path.dirname(scriptPath)), 'rpg_state_ledger.json')
+if (fs.existsSync(rpgLedgerPath)) {
+  try {
+    const ledger = JSON.parse(fs.readFileSync(rpgLedgerPath, 'utf-8'))
+    const { key: curKey, keys: epKeys, index: curIdx } = resolveLedgerEpKey(ledger.episodes || {}, episodeId)
+    if (curIdx > 0 && curKey) {
+      const prevKey = epKeys[curIdx - 1]
+      const prevEnd = ledger.episodes[prevKey]?.end_state
+      const curStart = ledger.episodes[curKey]?.start_state
+      if (prevEnd && curStart) {
+        if ((curStart.level || 0) < (prevEnd.level || 0)) {
+          issues.rpgLedgerDrift.push(`Ledger start_state.level (${curStart.level}) < ${prevKey} end_state.level (${prevEnd.level})`)
+        }
+        if ((curStart.multiplier?.total_exp_earned || 0) < (prevEnd.multiplier?.total_exp_earned || 0)) {
+          issues.rpgLedgerDrift.push(`Ledger start_state total_exp (${curStart.multiplier?.total_exp_earned}) < ${prevKey} end_state (${prevEnd.multiplier?.total_exp_earned})`)
+        }
+        if ((curStart.multiplier?.total_casts || 0) < (prevEnd.multiplier?.total_casts || 0)) {
+          issues.rpgLedgerDrift.push(`Ledger start_state total_casts (${curStart.multiplier?.total_casts}) < ${prevKey} end_state (${prevEnd.multiplier?.total_casts})`)
+        }
+        for (const sk of ['STR', 'AGI', 'INT', 'VIT', 'DEX']) {
+          if (curStart.stats?.[sk] !== undefined && prevEnd.stats?.[sk] !== undefined && Number(curStart.stats[sk]) < Number(prevEnd.stats[sk])) {
+            issues.rpgLedgerDrift.push(`Ledger start_state ${sk} (${curStart.stats[sk]}) < ${prevKey} end_state ${sk} (${prevEnd.stats[sk]})`)
+          }
+        }
+        for (const [poolKey, prevPoolVal] of Object.entries(prevEnd.pools || {})) {
+          if (ledger.strict_continuity === true && curStart.pools?.[poolKey] !== undefined && Number(curStart.pools[poolKey]) !== Number(prevPoolVal)) {
+            issues.rpgLedgerDrift.push(`Ledger strict_continuity mismatch: ${curKey}.start_state.pools.${poolKey} (${curStart.pools[poolKey]}) !== ${prevKey}.end_state (${prevPoolVal})`)
+          }
+        }
+        const batch1End = scriptText.indexOf('BATCH 02') > -1 ? scriptText.indexOf('BATCH 02') : Math.min(scriptText.length, 6000)
+        const batch1Text = scriptText.slice(0, batch1End)
+        for (const sk of (prevEnd.skills?.equipped || [])) {
+          const re = new RegExp(`\\b${sk.name.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&')}\\s+Level\\s+([A-Za-z0-9-]+)`, 'i')
+          const m = batch1Text.match(re)
+          if (m) {
+            const val = parseEnglishNumber(m[1])
+            if (val !== null && val < sk.level) {
+              issues.rpgLedgerDrift.push(`Batch 1 states "${sk.name} Level ${m[1]}" (${val}), regressing below ${prevKey} end_state (${sk.level})`)
+            }
+          }
+        }
+        for (const [statLabel, statKey] of [['intelligence', 'INT'], ['strength', 'STR'], ['agility', 'AGI'], ['vitality', 'VIT'], ['dexterity', 'DEX']]) {
+          const statMatch = batch1Text.match(new RegExp(`\\b([A-Za-z0-9-]+)\\s+base\\s+${statLabel}\\b`, 'i'))
+          if (statMatch && prevEnd.stats?.[statKey] !== undefined) {
+            const val = parseEnglishNumber(statMatch[1])
+            if (val !== null && val < Number(prevEnd.stats[statKey])) {
+              issues.rpgLedgerDrift.push(`Batch 1 states "${statMatch[1]} base ${statLabel}" (${val}), regressing below ${prevKey} end_state ${statKey} (${prevEnd.stats[statKey]})`)
+            }
+          }
+        }
+      }
+    }
+    // Loot-Multiplier Enforcement (Data-Driven)
+    const curMult = (curKey && ledger.episodes?.[curKey]?.start_state?.multiplier?.value) || 1
+    const configuredLootItems = Array.isArray(ledger.loot_items) ? ledger.loot_items.filter(Boolean) : []
+    const matrixPathCheck = path.join(path.dirname(scriptPath), '02_Prompt_Matrix.md')
+    if (curMult > 1 && configuredLootItems.length > 0 && fs.existsSync(matrixPathCheck)) {
+      const mText = fs.readFileSync(matrixPathCheck, 'utf-8')
+      const toastRe = /<scene\s+id="(IMG_\d{3})"[\s\S]*?<action_layer>([^<]*auto-loot:[^<]*)<\/action_layer>/gi
+      const lootPattern = configuredLootItems.map(item => String(item).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')
+      const lootRe = new RegExp(`\\b(?:${lootPattern})\\b(?!\\s*x\\d+)`, 'i')
+      let tm
+      while ((tm = toastRe.exec(mText)) !== null) {
+        const scId = tm[1]
+        const body = tm[2]
+        if (lootRe.test(body)) {
+          issues.rpgLedgerDrift.push(`${scId} auto-loot drop missing multiplier count (e.g. "x${curMult}" for ${curMult}x multiplier): "${body.trim()}"`)
+        }
+      }
+    }
+  } catch (e) {
+    issues.rpgLedgerDrift.push(`Failed to parse rpg_state_ledger.json: ${e.message}`)
+  }
+}
+
+const totalIssues = issues.atTokens.length + issues.sceneTags.length + issues.stagingHeaders.length + issues.bannedJargon.length + issues.unanchoredNouns.length + issues.missingProps.length + issues.synonymDrift.length + issues.continuityLeaks.length + issues.rpgLedgerDrift.length
+
+const avgWordsPerScene = sceneTags.length > 0 ? Math.round((wordCount / sceneTags.length) * 10) / 10 : 0
+const avgSecPerScene = sceneTags.length > 0 ? Math.round(((estimatedMinutes * 60) / sceneTags.length) * 10) / 10 : 0
 
 if (jsonOnly) {
   console.log(JSON.stringify({
@@ -845,6 +938,8 @@ if (jsonOnly) {
     expectedBatches,
     wordCount,
     estimatedMinutes,
+    avgWordsPerScene,
+    avgSecPerScene,
     issues
   }, null, 2))
   process.exit(totalIssues === 0 ? 0 : 1)
@@ -857,7 +952,7 @@ console.log(`Franchise    : ${franchiseId}`)
 console.log(`Episode      : ${episodeId}`)
 console.log(`Scenes Found : ${sceneTags.length} line-anchored [IMG_XXX] tags`)
 console.log(`Batches      : ${batchCount} modular batches (Expected: ~${expectedBatches} at 24 scenes/batch)`)
-console.log(`Words / Est. : ${wordCount} words (~${estimatedMinutes} mins @ 155 WPM)`)
+console.log(`Words / Est. : ${wordCount} words (~${estimatedMinutes} mins @ 155 WPM | avg ${avgWordsPerScene}w / ${avgSecPerScene}s per scene)`)
 console.log('-'.repeat(78))
 
 if (issues.unanchoredNouns.length > 0) {
@@ -892,6 +987,10 @@ if (issues.bannedJargon.length > 0) {
   issues.bannedJargon.slice(0, 10).forEach(j => {
     console.log(`  Line ${j.line}: Found "${j.matched}" -> ${j.text}...`);
   });
+}
+if (issues.rpgLedgerDrift.length > 0) {
+  console.log('\x1b[31m[FAIL]\x1b[0m Cross-Episode RPG State Ledger Continuity Violations:');
+  issues.rpgLedgerDrift.forEach(msg => console.log(`  - ${msg}`));
 }
 if (issues.pacingWarnings.length > 0) {
   console.log('\x1b[33m[WARN]\x1b[0m Pacing Stagnation Alert (>12 consecutive static interaction scenes):');

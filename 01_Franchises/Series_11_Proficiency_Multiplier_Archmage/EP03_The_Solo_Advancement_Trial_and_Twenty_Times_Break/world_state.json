@@ -1,0 +1,112 @@
+{
+  "episodeId": "EP03_The_Solo_Advancement_Trial_and_Twenty_Times_Break",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-11-22T10:53:13.262Z",
+  "timeline": {
+    "enforced": true,
+    "default_lighting": "bright_morning_sunlight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "clean signature standard attire",
+    "ash_dire_wolf": "clean signature standard attire",
+    "selena_hart": "clean signature standard attire"
+  },
+  "held_props": {
+    "ash_fang_core_staff": {
+      "canonical_name": "Ash-Fang Core Staff",
+      "container": null,
+      "visual_form": "forged dark-iron and obsidian mage staff crowned with curved slate-gray obsidian-stone crests cradling a glowing ash-amber mana core, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_005",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_007",
+      "to_scene": "IMG_010",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_012",
+      "to_scene": "IMG_015",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_017",
+      "to_scene": "IMG_018",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_020",
+      "to_scene": "IMG_034",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_037",
+      "to_scene": "IMG_048",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_050",
+      "to_scene": "IMG_059",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_061",
+      "to_scene": "IMG_077",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_091",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_093",
+      "to_scene": "IMG_101",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_103",
+      "to_scene": "IMG_120",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "ash_fang_core_staff",
+        "from_scene": 121,
+        "to_scene": 144,
+        "state": "stowed",
+        "forbid_holding": true,
+        "strip_patterns": [],
+        "dna_append": "resting unheld",
+        "forbidden_terms": []
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

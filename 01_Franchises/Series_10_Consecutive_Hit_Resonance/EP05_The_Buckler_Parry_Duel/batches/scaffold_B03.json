@@ -1,0 +1,514 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Refusing to stay penned against the shimmering barrier wall while her rapier closes in across the open granite floor, Ronan drops low into a fierce sprint crouch and explodes straight back toward center ring to seize the fighting pace!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_050",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Holding one dark dagger right-handed, Ronan sweeps his bare left palm wide and fires thirty-one rapid one-mana Arcane Needles in a broad crescent—dropping his mana pool to one hundred forty-two to watch how she spaces lateral ground!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_051",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Powered by thirty-one agility, Freya dashes diagonally across the outer arc—letting two stray bolts graze her buckler rim and coat sleeve for Hit Two of Five while slipping inside the wide crescent cleanly with room to counter!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_052",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Sweeping twenty-four more one-mana needles toward her right step to drain his mana down to one hundred eighteen, Ronan tags the flat of her silver rapier for Hit Three of Five and sprints straight behind the sparks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_053",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Instead of retreating before Hit Four can land against her guard, Freya snaps boldly inside his advancing lunge with pure level-eighteen fencer speed—beating his twenty-nine agility straight into the tight close pocket before his left blade clears!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_054",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Twisting her slender silver rapier blade cleanly upward along Ronan's right wrist guard with sharp aristocratic fencer leverage, Freya pries his dagger line completely open and wrenches his fighting balance straight backward onto his heels!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_055",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Exploiting that wide-open stumble mercilessly before Ronan can plant his back boot squarely on granite, Freya drops her left shoulder behind the raised steel boss of her rune-buckler and drives forward into a full-weight shield bash!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_056",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "The heavy charcoal steel buckler crashes squarely into Ronan's upper chest with jarring impact, lifting both combat boots clean off the scuffed granite slabs inside a blinding burst of ice-blue deflection sparks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_057",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Ronan rockets four paces backward and slams spine-first against a glowing brass-and-quartz barrier pylon, cracking the granite plinth rim as bruised ribs wrench every breath from his lungs and drop his health down to one hundred fourteen!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_058",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "STACKS: 0/5 | TIMER: 0.0s (EXPIRED)",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Gasping hard through bruised ribs before his legs can push him clear off the cracked stone plinth, his three-second resonance timer ticks cleanly down to zero—erasing three out of five solely from elapsed battle time!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_059",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Lord Julian Mercer",
+      "Gideon Sterling",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in astoria dueling amphitheater.",
+    "narrative_sync": "Propped low against the cracked pylon base in the foreground with torn sleeve and bruised ribs, Ronan spits blood onto stone while loud gasps sweep the crowded stands and Julian Mercer nods beside a gloating Gideon Sterling.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_060",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Pressing her clear advantage ruthlessly while Ronan sits pinned near the shimmering dome wall, Freya sprints straight down the open granite lane with her slender silver rapier leveled directly at his upper chest to end the duel!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_061",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Driving one sturdy combat boot violently straight off the cracked granite plinth wall, Ronan vaults sideways low along the curved amphitheater rim a split second before her razor silver rapier point pierces cleanly straight through his torn uniform collar!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_062",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Gripping one dark dagger right-handed in mid-roll, Ronan sweeps his open left palm across the lane and fires thirty-four defensive one-mana Arcane Needles—draining his mana down to eighty-four to force her shield high and buy three paces of space!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_063",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "HP: 114/220 | MP: 84/176 | STACKS: 0/5",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Panting through bruised ribs, Ronan reads his flashing status window: one hundred fourteen of two hundred twenty health left, his mana reserve hollowed to eighty-four out of one hundred seventy-six, and zero stacks after trading against thirty-one agility.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_064",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Keeping one dark dagger pointed forward to check another rush, Ronan snatches two corked blue vials off his belt and drains both Minor Mana Draughts down—restoring his mana reserve cleanly to one hundred twenty-four with six vials remaining!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_065",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Before his bruised ribs even stop throbbing from that heavy barrier pylon slam, Freya closes the scorched gap effortlessly with thirty-one agility and whips a razor-sharp horizontal silver rapier sweep straight across his wounded left shoulder!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_066",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Ducking smoothly low beneath the whistling silver blade, Ronan snaps a tight rising dagger cut straight toward her ribs—forcing Freya to trigger Slip-Step Reflex sideways across the granite slabs just to clear the steel edge cleanly!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_067",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Completing her crisp three-tenths-of-a-second sideways burst across two clean yards of scuffed granite floor, Freya plants both dark leather boots firmly into the gray stone dust and locks Slip-Step Reflex straight back into its strict one-and-a-half-second cooldown window across the ring!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_068",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Watching those straight heel-scrape tracks etched cleanly across the sunlit granite dust beneath her boots, Ronan locks onto the exact hidden flaw buried inside her noble evasion talent: Slip-Step Reflex ALWAYS fires laterally left or right—never straight backward into open space!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_069",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "EVASION COOLDOWN: 1.5s | MP: 124/176",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Timing her exact recovery breath against his floating status clock confirms the second vital piece: once she spends that evasion burst, one and a half full seconds pass before she can dodge sideways again—leaving only her C-Rank buckler to block!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_070",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Under the true contact rule of his talent, blocking a fifth hit still unleashes full one-thousand-five-hundred-percent critical resonance—and one-hundred-durability C-Rank steel shatters completely on impact. Seal both lateral exit angles with needles, and she has nowhere left to dodge!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_071",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Across the scuffed granite slabs, her brief cooldown finishes cleanly as Freya draws her silver rapier and rune-buckler back into tight center guard—confident her thirty-one agility and B-Rank evasion talent still dominate every open lane across the bright arena!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_072",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Gripping one dark spell-dagger steady in his right hand with his bare left palm poised cleanly beside his bruised ribs, Ronan locks sharp dark-grey eyes onto both exposed lateral flanks beside her boots—ready to cage every last exit!",
+    "locked_state_clauses": []
+  }
+]

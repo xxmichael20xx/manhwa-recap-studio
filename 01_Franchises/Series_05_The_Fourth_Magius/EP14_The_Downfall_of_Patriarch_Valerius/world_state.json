@@ -1,0 +1,238 @@
+{
+  "episodeId": "EP14_The_Downfall_of_Patriarch_Valerius",
+  "franchiseId": "Series_05_The_Fourth_Magius",
+  "generatedAt": "2026-11-28T05:00:16.324Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "michael_montrey_frontier_commander": "Midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet beneath, dark steel-trimmed gauntleted bracers, navy trousers, sturdy black leather knee boots",
+    "elena_ashvale": "Practical navy-and-grey apprentice scholar tunic with bronze buckle clasps, dark woollen trousers, sturdy brown leather walking boots, holding a slender polished yew wand",
+    "doran_keller": "Reinforced steel-plated dark leather cuirass over durable brown arming doublet, studded bracers, rugged dark-grey trousers, heavy iron-capped leather combat boots, carrying a rectangular steel-reinforced tower shield on left arm",
+    "proctor_alistair": "Dark navy-blue high-collared imperial proctor robes with silver embroidered hemlines and runic cuff bands, gleaming silver insignia brooch pinned at neckline, durable black leather scholar boots",
+    "grand_marshal_adrian_sterling": "Ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal riding trousers, polished steel greaves",
+    "patriarch_valerius_montrey": "Deep sapphire-blue velvet coat with lush dark charcoal-grey fur collar and sleeve trim, ornate silver coiled dragon embroidery along lapels and hem, charcoal-black brocade waistcoat with silver buttons, navy-blue silk cravat pinned with a glowing star-sapphire brooch, black leather gloves",
+    "elder_cassius_montrey": "Heavy dark-navy ceremonial robes with silver lightning runes along sleeves, wearing obsidian diagnostic rings on fingers",
+    "elder_rowan_thorne": "Durable brown leather hunter doublet over woollen tunic, canvas work trousers tucked into muddy frontier boots, leather tool belt carrying dried herb satchels"
+  },
+  "held_props": {
+    "the_primordial_codex": {
+      "canonical_name": "The Primordial Codex",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "carved_blackwood_staff": {
+      "canonical_name": "Carved Blackwood Staff",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "sovereign_command_medallion": {
+      "canonical_name": "Sovereign Command Medallion",
+      "container": null,
+      "visual_form": "Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle, braided navy silk cord",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "valerius_grand_citizen_plaza": {
+      "canonical_name": "Valerius Grand Citizen Plaza",
+      "container": null,
+      "visual_form": "Expansive pale silver-granite capital public plaza, dry wide marble-and-cobble square, tiered stone fountain, arched colonnades, distant hilltop Montrey spires under clear daytime sky",
+      "notes": "Locked across all episode scenes: Valerius Grand Citizen Plaza."
+    },
+    "crimson_blood_ritual_altar": {
+      "canonical_name": "Crimson Blood Ritual Dais",
+      "container": null,
+      "visual_form": "Heavy octagonal carved black-obsidian ritual dais altar inlaid with recessed crimson blood-quartz geometric channels and four short iron corner prongs",
+      "notes": "Locked across all episode scenes: Crimson Blood Ritual Dais."
+    },
+    "crimson_blood_ritual_dais": {
+      "canonical_name": "Crimson Blood Ritual Dais",
+      "container": null,
+      "visual_form": "Heavy octagonal carved black-obsidian ritual dais altar inlaid with recessed crimson blood-quartz geometric channels and four short iron corner prongs",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_001",
+      "to_scene": "IMG_004",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_006",
+      "to_scene": "IMG_010",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_012",
+      "to_scene": "IMG_015",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_017",
+      "to_scene": "IMG_020",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_022",
+      "to_scene": "IMG_027",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_032",
+      "to_scene": "IMG_034",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_041",
+      "to_scene": "IMG_043",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_047",
+      "to_scene": "IMG_048",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_050",
+      "to_scene": "IMG_053",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_055",
+      "to_scene": "IMG_056",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_059",
+      "to_scene": "IMG_062",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_067",
+      "to_scene": "IMG_068",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_070",
+      "to_scene": "IMG_074",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_076",
+      "to_scene": "IMG_077",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_082",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_082",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{The Primordial Codex}"
+    },
+    {
+      "from_scene": "IMG_084",
+      "to_scene": "IMG_086",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_089",
+      "to_scene": "IMG_090",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{The Primordial Codex}"
+    },
+    {
+      "from_scene": "IMG_089",
+      "to_scene": "IMG_093",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "michael_montrey_frontier_commander",
+        "from_scene": 1,
+        "to_scene": 96,
+        "state": "torn_left_sleeve",
+        "dna_append": "intact right navy coat sleeve and silver pauldron, torn jagged crimson-stained left navy coat sleeve over wounded left shoulder",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "patriarch_valerius_montrey",
+        "from_scene": 57,
+        "to_scene": 62,
+        "state": "core_shattered_mortal",
+        "dna_append": "charred scorched coat with torn left sleeve, intact right sleeve, ash-streaked pale face",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "patriarch_valerius_montrey",
+        "from_scene": 63,
+        "to_scene": 96,
+        "state": "core_shattered_mortal",
+        "dna_append": "charred scorched coat with torn left sleeve, intact right sleeve, ash-streaked pale face",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "crimson_blood_ritual_altar",
+        "from_scene": 54,
+        "to_scene": 96,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

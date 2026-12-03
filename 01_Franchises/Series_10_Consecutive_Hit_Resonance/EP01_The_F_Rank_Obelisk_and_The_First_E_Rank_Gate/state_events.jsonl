@@ -1,0 +1,18 @@
+{"s":0,"e":"ronan_hale","set":{"outfit":"default","level":1,"exp":0,"exp_to_next":500,"hp":100,"max_hp":100,"mp":60,"max_mp":60,"str":10,"agi":12,"silver":50},"reason":"EP01 start in Astoria Placement Courtyard"}
+{"s":0,"e":"gideon_sterling","set":{"outfit":"default"},"reason":"EP01 rival present at Astoria Academy"}
+{"s":0,"e":"bramwell_cole","set":{"outfit":"default"},"reason":"EP01 Chief Examiner overseeing placement"}
+{"s":0,"e":"e_rank_alpha_dire_kobold","set":{"outfit":"default"},"reason":"EP01 Gate 04 Alpha Boss"}
+{"s":10,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_twin_daggers"},"reason":"Ronan draws Arcane Fang Twin Daggers for placement strike"}
+{"s":16,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan sheaths daggers after F-Rank grading"}
+{"s":33,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_twin_daggers"},"reason":"Ronan draws Arcane Fang Twin Daggers for Gideon clash"}
+{"s":52,"e":"ronan_hale","set":{"mp":38},"reason":"Arcane Needle sustained barrage consumes MP down to 38/60"}
+{"s":65,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Examiner Cole halts bout; Ronan sheaths daggers"}
+{"s":68,"e":"ronan_hale","set":{"hp":100,"mp":60},"reason":"Post-duel recovery restores HP 100/100 and MP 60/60 before Trial Gate 04"}
+{"s":77,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_twin_daggers"},"reason":"Ronan draws Arcane Fang Twin Daggers inside Sub-Basement Trial Gate 04"}
+{"s":93,"e":"ronan_hale","set":{"mp":52},"reason":"Arcane Needle combo bridge inside Gate 04 lowers MP to 52/60"}
+{"s":104,"e":"ronan_hale","set":{"hp":74,"attire_damage":"torn_left_sleeve"},"reason":"Ronan takes heavy shoulder slam from Alpha Dire Kobold (COST_PAID: PHYSICAL_SETBACK)"}
+{"s":112,"e":"ronan_hale","set":{"mp":39},"reason":"Mid-fight Arcane Needle cast lowers MP to 39/60"}
+{"s":122,"e":"e_rank_alpha_dire_kobold","set":{"attire_damage":"shattered_pauldrons"},"reason":"Fifth-hit 1,000% critical finisher shatters Alpha Dire Kobold armor"}
+{"s":123,"e":"e_rank_alpha_dire_kobold","set":{"weapon_state":"disarmed"},"reason":"Alpha Dire Kobold disarmed of cleaver during final collapse"}
+{"s":128,"e":"ronan_hale","set":{"level":3,"exp":150,"exp_to_next":800,"mp":72,"max_mp":72},"reason":"Alpha Dire Kobold defeated; Ronan levels from Lv 1 to Lv 3"}
+{"s":134,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan sheaths daggers after clearing Gate 04"}

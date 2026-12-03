@@ -1,0 +1,206 @@
+{
+  "episodeId": "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-11-29T10:00:40.840Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": [
+      {
+        "from_scene": "IMG_001",
+        "to_scene": "IMG_172",
+        "lighting": "day_sunlit"
+      },
+      {
+        "from_scene": "IMG_173",
+        "to_scene": "IMG_181",
+        "lighting": "bright_morning_sunlight"
+      }
+    ]
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots",
+    "meridian_warped_gargoyle": "natural jagged basalt hide with amber meridian crystal growths and torn slate-stone wings",
+    "siphon_vein_crawler": "natural segmented basalt armor plates with amber crystal back spines",
+    "meridian_siphon_custodian": "riveted skeletal black-iron frame with faceless amber-slit helm",
+    "archmagister_cedric_thorne": "layered midnight-blue and gold astral vestments with high gold-embroidered collar, meridian astrolabe brooch, and dark tailored trousers",
+    "selena_hart": "tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings"
+  },
+  "held_props": {
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "meridian_siphon_chamber": {
+      "canonical_name": "Meridian Siphon Chamber",
+      "container": null,
+      "visual_form": "vast circular subterranean basalt vault beneath the Spire's fourth floor with cracked floor-inlaid golden meridian lines converging into a sunken central pit, collapsed basalt columns around the rim, and a low domed ceiling of black stone, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "meridian_siphon_array": {
+      "canonical_name": "Meridian Siphon Array",
+      "container": null,
+      "visual_form": "ring of six tall black-iron pylons etched with faint angular black-iron Syndicate glyph carvings, linked by taut black-iron chains to a cracked central sun-quartz conduit crystal mounted on a squat basalt plinth, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "obsidian_core_archstaff": {
+      "canonical_name": "Obsidian Core Archstaff",
+      "container": null,
+      "visual_form": "single sleek forged black-obsidian archstaff with gilded bronze meridian inlays along the shaft and a twin-pronged obsidian-crescent crown cradling a faceted glowing crimson-amber core, centered vertically on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "floor_four_lower_strata": {
+      "canonical_name": "Floor Four Lower Strata",
+      "container": null,
+      "visual_form": "deep interior fourth-floor descent of the Imperial Rift Spire with cracked obsidian spiral ramps winding down a hollow basalt shaft, black basalt walls crusted with jagged amber meridian crystal growths, and erratically flickering amber-gold meridian veins, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "imperial_rift_spire_plaza": {
+      "canonical_name": "Imperial Rift Spire Plaza",
+      "container": null,
+      "visual_form": "grand sunlit white-limestone concourse dominated by a towering obsidian-and-sun-quartz arcane spire with a glowing amber-and-violet C-Rank portal archway, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_003",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_005",
+      "to_scene": "IMG_006",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_008",
+      "to_scene": "IMG_015",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_017",
+      "to_scene": "IMG_021",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_023",
+      "to_scene": "IMG_024",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_026",
+      "to_scene": "IMG_036",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_038",
+      "to_scene": "IMG_042",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_044",
+      "to_scene": "IMG_048",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_050",
+      "to_scene": "IMG_052",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_054",
+      "to_scene": "IMG_061",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_063",
+      "to_scene": "IMG_070",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_074",
+      "to_scene": "IMG_076",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_090",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_092",
+      "to_scene": "IMG_096",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_099",
+      "to_scene": "IMG_109",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_113",
+      "to_scene": "IMG_121",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_126",
+      "to_scene": "IMG_132",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_134",
+      "to_scene": "IMG_142",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_144",
+      "to_scene": "IMG_154",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_156",
+      "to_scene": "IMG_163",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_176",
+      "to_scene": "IMG_181",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

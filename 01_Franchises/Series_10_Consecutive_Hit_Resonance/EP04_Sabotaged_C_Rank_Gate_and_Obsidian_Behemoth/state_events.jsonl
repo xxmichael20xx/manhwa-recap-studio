@@ -1,0 +1,37 @@
+{"s":0,"e":"ronan_hale","set":{"outfit":"repaired","level":12,"exp":400,"exp_to_next":3000,"hp":175,"max_hp":175,"mp":138,"max_mp":144,"str":17,"agi":25,"int":24,"silver":350,"tier":1,"crit_every_n_hits":5,"crit_multiplier":10.0,"crit_percent":1000,"decay_window_seconds":3.0},"reason":"EP04 start carrying over EP03 Lv 12 stats, 350 silver, repaired uniform, 5x D-Rank Swarm Cores, and 2x Minor Mana Draughts"}
+{"s":0,"e":"isolde_mercer","set":{"outfit":"default"},"reason":"EP04 Dean Isolde Mercer exposing forged Gate 07 clerk seal"}
+{"s":0,"e":"bramwell_cole","set":{"outfit":"default"},"reason":"EP04 Chief Examiner Bramwell Cole auditing Gate 07 collar lock and bounty ledger"}
+{"s":0,"e":"gideon_sterling","set":{"outfit":"default"},"reason":"EP04 rival witnessing House Sterling gate-trap backfire in placement courtyard"}
+{"s":0,"e":"obsidian_gate_behemoth","set":{"outfit":"default"},"reason":"EP04 Lv 24 C-Rank Anomaly Boss inside sabotaged Gate 07 chamber"}
+{"s":0,"e":"julian_mercer","set":{"outfit":"default"},"reason":"EP04 Student Council Commander Lord Julian Mercer analyzing Gate 07 battle-record prism"}
+{"s":0,"e":"freya_ashworth","set":{"outfit":"default"},"reason":"EP04 Duelist Prodigy Freya Ashworth serving 72-hour Ranked Dueling Bracket Challenge"}
+{"s":9,"e":"ronan_hale","set":{"silver":2150},"reason":"Ronan cashes 5 D-Rank Swarm Cores at vault ledger (+1,800 sp -> 2,150 sp)"}
+{"s":10,"e":"ronan_hale","set":{"mp":144},"reason":"Pre-gate rest restores Ronan MP 138 -> 144/144 before entering Trial Gate 07"}
+{"s":14,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_twin_daggers"},"reason":"Ronan draws freshly honed Arcane Fang Twin Daggers inside C-Rank Magma Anomaly Chamber"}
+{"s":27,"e":"ronan_hale","set":{"mp":142},"reason":"Two 1-MP Arcane Needles prime Hit 4/5 against Behemoth left foreleg"}
+{"s":38,"e":"ronan_hale","set":{"mp":138},"reason":"Four 1-MP Arcane Needles prime Hit 4/5 against Behemoth brow plate"}
+{"s":50,"e":"ronan_hale","set":{"mp":134},"reason":"Four 1-MP Arcane Needles strike charging Behemoth flank"}
+{"s":52,"e":"ronan_hale","set":{"mp":110},"reason":"Twenty-four 1-MP Arcane Needles disrupt Behemoth magma-breath charge"}
+{"s":55,"e":"ronan_hale","set":{"mp":82},"reason":"Twenty-eight 1-MP Arcane Needles preserve 3.0s resonance timer across basalt ridges"}
+{"s":57,"e":"ronan_hale","set":{"mp":54},"reason":"Twenty-eight emergency 1-MP Arcane Needles fired into incoming seismic shockwave"}
+{"s":58,"e":"ronan_hale","set":{"hp":98},"reason":"COST_PAID: PHYSICAL_SETBACK as volcanic shockwave hurls Ronan into jagged runestone pillar (HP 175 -> 98/175, scuffed bleeding shoulder and ribs)"}
+{"s":60,"e":"ronan_hale","set":{"mp":94},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drinks 1st of 2 remaining Minor Mana Draughts restoring MP 54 -> 94/144 (1 vial remaining)"}
+{"s":69,"e":"ronan_hale","set":{"mp":93},"reason":"Mid-air inverted 1-MP Arcane Needle bridges Hit 3/5 during shockwave tumble"}
+{"s":70,"e":"ronan_hale","set":{"mp":92},"reason":"Fourth 1-MP Arcane Needle locks Hit 4/5 upon landing"}
+{"s":77,"e":"ronan_hale","set":{"mp":91},"reason":"Mid-air inverted 1-MP Arcane Needle bridges Hit 4/5 across shockwave"}
+{"s":82,"e":"ronan_hale","set":{"mp":75},"reason":"Sixteen 1-MP Arcane Needles shatter falling cinder rocks and bridge 3.0s timer"}
+{"s":84,"e":"ronan_hale","set":{"mp":57},"reason":"Eighteen 1-MP Arcane Needles hold combo clock through lava fissure eruption"}
+{"s":86,"e":"ronan_hale","set":{"hp":82,"mp":42},"reason":"COST_PAID: PHYSICAL_SETBACK as colliding magma shockwaves drop HP 98 -> 82/175 while 15 emergency Arcane Needles drain MP 57 -> 42/144"}
+{"s":88,"e":"ronan_hale","set":{"mp":82},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drains FINAL Minor Mana Draught restoring MP 42 -> 82/144 (0 vials remaining)"}
+{"s":91,"e":"ronan_hale","set":{"mp":78},"reason":"Four 1-MP Arcane Needles strike Behemoth lower jaw"}
+{"s":95,"e":"ronan_hale","set":{"mp":74},"reason":"Four 1-MP Arcane Needles tag central chest armor"}
+{"s":98,"e":"ronan_hale","set":{"mp":70},"reason":"Four 1-MP Arcane Needles re-prime Hit 4/5 while skidding across basalt"}
+{"s":101,"e":"ronan_hale","set":{"tier":2,"crit_every_n_hits":5,"crit_multiplier":15.0,"crit_percent":1500,"decay_window_seconds":3.0},"reason":"Relentless Resonance evolves to Tier 2: 1,000% (10x) -> 1,500% (15x) Critical Multiplier | Every 5th Hit | 3.0s decay"}
+{"s":104,"e":"obsidian_gate_behemoth","set":{"attire_damage":"cracked_magma_core"},"reason":"First 1,500% critical slash splits Behemoth central chest armor into cracked_magma_core"}
+{"s":107,"e":"ronan_hale","set":{"mp":66},"reason":"Four mid-air 1-MP Arcane Needles bridge Hit 4/5 into exposed cracked magma core"}
+{"s":111,"e":"ronan_hale","set":{"mp":62},"reason":"Four rapid 1-MP Arcane Needles prime final Hit 4/5 into cracked magma core"}
+{"s":114,"e":"obsidian_gate_behemoth","set":{"attire_damage":null},"reason":"Final 1,500% X-slash shatters Obsidian Gate Behemoth into drifting magma ember motes"}
+{"s":116,"e":"ronan_hale","set":{"level":16,"exp":600,"exp_to_next":4500,"hp":220,"max_hp":220,"mp":176,"max_mp":176},"reason":"Lv 24 C-Rank Anomaly Boss clear surges Ronan Lv 12 -> Lv 16 (HP 220/220, MP 176/176, heals shoulder/ribs)"}
+{"s":117,"e":"ronan_hale","set":{"str":21,"agi":29,"int":28},"reason":"Allocates +12 stat points (+4 STR, +4 AGI, +4 INT) across Lv 13-16"}
+{"s":123,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan sheaths freshly honed Arcane Fang Twin Daggers cleanly before exiting Gate 07"}
+{"s":128,"e":"ronan_hale","set":{"silver":6150},"reason":"Chief Examiner Bramwell Cole credits 40 gp (4,000 sp) C-Rank Anomaly Core bounty -> 6,150 sp"}

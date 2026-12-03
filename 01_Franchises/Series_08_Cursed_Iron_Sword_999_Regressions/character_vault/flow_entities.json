@@ -1,0 +1,18 @@
+{
+  "rawText": "Active Google Flow Native @{Entity Name} Entities for Series 08: Cursed Iron Sword 999 Regressions (13 Verified Plates Locked):\n\n01. @{Damon Cross}\n02. @{Lady Seraphina Ashveil}\n03. @{Grand Archmage Vaelen Thorne}\n04. @{Headmaster Alaric Vance}\n05. @{Senior Examiner Garrett Holt}\n06. @{Lord Cassian Thorne}\n07. @{Epitaph Cursed Iron Broadsword}\n08. @{Crimson Meteor Signet Ring}\n09. @{Resonance Appraisal Obelisk}\n10. @{Academy Grand Amphitheater}\n11. @{Appraisal Stone Hall}\n12. @{Ashen Border Rift Cavern}\n13. @{Astral Spire Council Chamber}",
+  "entities": {
+    "Damon Cross": "@{Damon Cross}",
+    "Lady Seraphina Ashveil": "@{Lady Seraphina Ashveil}",
+    "Grand Archmage Vaelen Thorne": "@{Grand Archmage Vaelen Thorne}",
+    "Headmaster Alaric Vance": "@{Headmaster Alaric Vance}",
+    "Senior Examiner Garrett Holt": "@{Senior Examiner Garrett Holt}",
+    "Lord Cassian Thorne": "@{Lord Cassian Thorne}",
+    "Epitaph Cursed Iron Broadsword": "@{Epitaph Cursed Iron Broadsword}",
+    "Crimson Meteor Signet Ring": "@{Crimson Meteor Signet Ring}",
+    "Resonance Appraisal Obelisk": "@{Resonance Appraisal Obelisk}",
+    "Academy Grand Amphitheater": "@{Academy Grand Amphitheater}",
+    "Appraisal Stone Hall": "@{Appraisal Stone Hall}",
+    "Ashen Border Rift Cavern": "@{Ashen Border Rift Cavern}",
+    "Astral Spire Council Chamber": "@{Astral Spire Council Chamber}"
+  }
+}

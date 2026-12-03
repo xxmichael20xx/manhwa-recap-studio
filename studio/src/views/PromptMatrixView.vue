@@ -818,11 +818,27 @@
 
             <!-- Drawer Body: Dynamic Batch List -->
             <div class="p-6 space-y-4 overflow-y-auto flex-1">
-              <!-- Standalone Directive Badge -->
-              <div class="p-3.5 rounded-xl bg-purple-50/60 dark:bg-purple-950/20 border border-purple-200/60 dark:border-purple-500/20 flex items-start space-x-2.5">
-                <ShieldCheck class="w-4.5 h-4.5 text-purple-600 dark:text-purple-400 shrink-0 mt-0.5" />
-                <div class="text-xs text-purple-900 dark:text-purple-300 leading-relaxed font-mono">
-                  <span class="font-bold">Anti-Grid & Auto-Retry Directive:</span> Forces Google Flow to generate <strong>1 standalone image per &lt;scene&gt;</strong> and mandates automatic retry on failed calls.
+              <!-- Flow Wave Mode Toggle (12 Gen+Rename vs 6 Full) -->
+              <div class="p-3 rounded-xl bg-purple-50/60 dark:bg-purple-950/20 border border-purple-200/60 dark:border-purple-500/20 flex items-center justify-between gap-2">
+                <div class="text-[11px] text-purple-900 dark:text-purple-300 font-mono leading-tight">
+                  <span class="font-bold">Flow 24-Op Cap:</span>
+                  {{ microChunkSize === 12 ? '12 scenes = Gen + Rename only (24 ops)' : '6 scenes = Gen + Rename + Collection (18 ops)' }}
+                </div>
+                <div class="flex items-center bg-white dark:bg-slate-900 rounded-lg p-0.5 border border-purple-200 dark:border-purple-500/30 shrink-0">
+                  <button
+                    @click="setMicroChunkSize(12)"
+                    class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer"
+                    :class="microChunkSize === 12 ? 'bg-purple-600 text-white shadow-xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
+                  >
+                    12 (Gen+Rename)
+                  </button>
+                  <button
+                    @click="setMicroChunkSize(6)"
+                    class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer"
+                    :class="microChunkSize === 6 ? 'bg-purple-600 text-white shadow-xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
+                  >
+                    6 (Full)
+                  </button>
                 </div>
               </div>
 
@@ -853,28 +869,86 @@
                       <div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">
                         {{ batch.startTag }} → {{ batch.endTag }} ({{ batch.items.length }} scenes)
                       </div>
+                      <div class="mt-1 flex items-center space-x-1.5 flex-wrap">
+                        <button
+                          @click.stop="copyCollectionName(batch, bIdx)"
+                          class="inline-flex items-center space-x-1 px-2 py-0.5 rounded-md text-[10px] font-mono transition-all border cursor-pointer max-w-full"
+                          :class="activeCopiedKey === `COL_${bIdx}`
+                            ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-600 dark:text-emerald-400 font-bold'
+                            : 'bg-slate-100 dark:bg-slate-800/80 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-purple-500/40 hover:text-purple-500'"
+                          :title="`Copy collection name: ${batch.collectionTitle}`"
+                        >
+                          <Check v-if="activeCopiedKey === `COL_${bIdx}`" class="w-2.5 h-2.5 shrink-0" />
+                          <Copy v-else class="w-2.5 h-2.5 shrink-0" />
+                          <span class="truncate">{{ activeCopiedKey === `COL_${bIdx}` ? 'Copied Collection!' : batch.collectionTitle }}</span>
+                        </button>
+                        <button
+                          @click.stop="copyMoveBatchToCollection(batch, bIdx)"
+                          class="inline-flex items-center space-x-1 px-2 py-0.5 rounded-md text-[10px] font-mono transition-all border cursor-pointer"
+                          :class="activeCopiedKey === `MOVE_${bIdx}`
+                            ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-600 dark:text-emerald-400 font-bold'
+                            : 'bg-indigo-50 dark:bg-indigo-950/40 border-indigo-200 dark:border-indigo-500/30 text-indigo-600 dark:text-indigo-300 hover:border-indigo-400'"
+                          :title="`Copy 1-turn Flow command to move ${batch.startTag}–${batch.endTag} into ${batch.collectionTitle} (<=24 ops)`"
+                        >
+                          <Check v-if="activeCopiedKey === `MOVE_${bIdx}`" class="w-2.5 h-2.5 shrink-0" />
+                          <Copy v-else class="w-2.5 h-2.5 shrink-0" />
+                          <span>{{ activeCopiedKey === `MOVE_${bIdx}` ? 'Copied Move!' : `Move ${batch.items.length} → Col` }}</span>
+                        </button>
+                      </div>
                     </div>
                   </div>
 
-                  <!-- 1-Click Copy Batch XML Button -->
-                  <div class="flex items-center space-x-2 shrink-0 ml-3">
-                    <button
-                      @click="copyBatchFullXml(batch, bIdx)"
-                      :disabled="isCopyDisabledDueToAudit"
-                      class="px-3.5 py-2 rounded-xl text-xs font-mono font-bold flex items-center space-x-1.5 transition-all shadow-xs"
-                      :class="[
-                        (isCopyDisabledDueToAudit)
-                          ? 'opacity-40 cursor-not-allowed bg-slate-400 text-white'
-                          : (batch.isFullyCopied || activeCopiedKey === `FULL_${bIdx}`
-                              ? 'bg-emerald-600 hover:bg-emerald-500 text-white cursor-pointer shadow-emerald-950/20'
-                              : 'bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white cursor-pointer active:scale-95')
-                      ]"
-                      :title="`Copy full ${batch.name} XML (${batch.items.length} scenes)`"
-                    >
-                      <Check v-if="batch.isFullyCopied || activeCopiedKey === `FULL_${bIdx}`" class="w-3.5 h-3.5 text-white" />
-                      <Copy v-else class="w-3.5 h-3.5 text-purple-200" />
-                      <span>{{ (batch.isFullyCopied || activeCopiedKey === `FULL_${bIdx}`) ? 'Copied' : 'Copy XML' }}</span>
-                    </button>
+                  <!-- 1-Click Auto-Advancing Wave-of-6 Copy + Wave Pills -->
+                  <div class="flex flex-col items-end space-y-1.5 shrink-0 ml-3">
+                    <div class="flex items-center space-x-1.5">
+                      <button
+                        @click="copyNextBatchChunk(batch, bIdx)"
+                        :disabled="isCopyDisabledDueToAudit"
+                        class="px-3.5 py-2 rounded-xl text-xs font-mono font-bold flex items-center space-x-1.5 transition-all shadow-xs"
+                        :class="[
+                          (isCopyDisabledDueToAudit)
+                            ? 'opacity-40 cursor-not-allowed bg-slate-400 text-white'
+                            : (batch.isFullyCopied
+                                ? 'bg-emerald-600 hover:bg-emerald-500 text-white cursor-pointer shadow-emerald-950/20'
+                                : 'bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white cursor-pointer active:scale-95')
+                        ]"
+                        :title="`Copy next 6-scene wave for Google Flow (${batch.nextChunkLabel})`"
+                      >
+                        <Check v-if="batch.isFullyCopied" class="w-3.5 h-3.5 text-white" />
+                        <Copy v-else class="w-3.5 h-3.5 text-purple-200" />
+                        <span v-if="batch.isFullyCopied">All {{ batch.chunks.length }} Waves Done</span>
+                        <span v-else>Copy W{{ batch.nextUncopiedChunk ? batch.nextUncopiedChunk.chunkNumber : 1 }} ({{ batch.nextUncopiedChunk ? `${batch.nextUncopiedChunk.startScene}–${batch.nextUncopiedChunk.endScene}` : '1–6' }})</span>
+                      </button>
+
+                      <button
+                        @click="copyBatchFullXml(batch, bIdx)"
+                        :disabled="isCopyDisabledDueToAudit"
+                        class="px-2 py-2 rounded-xl text-[11px] font-mono font-bold border transition-all"
+                        :class="(isCopyDisabledDueToAudit) ? 'opacity-40 cursor-not-allowed border-slate-300 text-slate-400' : 'border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:border-purple-500/40 cursor-pointer'"
+                        :title="`Copy all ${batch.items.length} scenes at once (may hit Flow 24-op cap)`"
+                      >
+                        {{ batch.items.length }}
+                      </button>
+                    </div>
+
+                    <div v-if="batch.chunks.length > 1" class="flex items-center space-x-1">
+                      <button
+                        v-for="(chunk, cIdx) in batch.chunks"
+                        :key="cIdx"
+                        @click="copyChunk(batch, bIdx, chunk, cIdx)"
+                        :disabled="isCopyDisabledDueToAudit"
+                        class="px-2 py-0.5 rounded-md text-[10px] font-mono font-bold transition-all border"
+                        :class="[
+                          copiedChunksState[`${bIdx}_${cIdx}`] || activeCopiedKey === `${bIdx}_${cIdx}`
+                            ? 'bg-emerald-500/15 border-emerald-500/50 text-emerald-600 dark:text-emerald-400'
+                            : 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 hover:border-purple-500/50 hover:text-purple-500',
+                          isCopyDisabledDueToAudit ? 'opacity-40 cursor-not-allowed' : 'cursor-pointer'
+                        ]"
+                        :title="`Copy Wave ${chunk.chunkNumber}: ${chunk.startTag}–${chunk.endTag} (${chunk.items.length} scenes)`"
+                      >
+                        W{{ chunk.chunkNumber }}
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -2129,7 +2203,7 @@ const openBatchDrawer = (batchIdx) => {
     }
   })
 }
-const microChunkSize = ref(24) // Default 24 scenes (Full Batch)
+const microChunkSize = ref(12) // Default 12 scenes (Gen + Rename = 24 ops/turn)
 const copiedChunksState = ref({}) // key: `${bIdx}_${cIdx}` -> boolean
 const activeCopiedKey = ref(null) // e.g. `${bIdx}_${cIdx}`, `FULL_${bIdx}`, 'MISSING', 'SELECTED', 'ALL'
 const copiedToastMessage = ref('')
@@ -2423,8 +2497,8 @@ const analyzeFlowContext = (itemsList = null) => {
   let tierBCount = 0
   let tierCCount = 0
 
-  // Positive diegetic environmental text detectors (ignoring negative tail mentions)
-  const systemUiRegex = /\b(system\s+(?:panel|window|screen|hud|interface|notification|alert|message|status)|holographic\s+(?:screen|panel|window|hud|display|interface|console)|status\s+(?:window|screen|panel|board)|floating\s+(?:hud|status|system|interface|window|panel)|diagnostic\s+(?:screen|window|panel|hud)|radar\s+console|ui\s+(?:panel|window|screen))\b/i
+  // Positive diegetic environmental & RPG HUD detectors (ignoring negative tail mentions)
+  const systemUiRegex = /\b(system\s+(?:panel|window|screen|hud|interface|notification|alert|message|status|menu)|holographic\s+(?:screen|panel|window|hud|display|interface|console|card)|(?:glass|obsidian-black|frost-silver|amber-gold)\s+hud\s+(?:panel|window|display|banner|toasts?)|status\s+(?:window|screen|panel|board|tab|readout)|inventory\s+(?:grid|tab|panel|window)|item\s+inspection\s+(?:card|panel)|multiplier\s+(?:window|panel|tab|bar)|(?:mana|cooldown)\s+strip|floating\s+(?:hud|status|system|interface|window|panel|damage|hp\s+bar|nameplate)|damage\s+(?:number|popup|numbers)|hp\s+bar|mp\s+bar|level\s+up\s+(?:banner|notification)|auto-loot\s+(?:toast|feed|notification|rows?)|diagnostic\s+(?:screen|window|panel|hud)|radar\s+console|ui\s+(?:panel|window|screen))\b|\[(?:status|inventory|skills|level up|added to inventory|auto-loot)/i
   const scrollBookRegex = /\b(cultivation\s+scroll|ancient\s+scroll|unrolled\s+scroll|parchment\s+scroll|open\s+book|ancient\s+tome|grimoire|jade\s+slip|talisman\s+paper|written\s+ledger|blueprint)\b/i
   const steleInscriptionRegex = /\b(stone\s+stele|stele\s+inscription|carved\s+tablet|monolith\s+inscription|engraved\s+pillar|runic\s+stele|leaderboard\s+stele|sect\s+monolith)\b/i
   const signageRegex = /\b(shop\s+sign|storefront\s+sign|signboard|wooden\s+sign|sect\s+plaque|gate\s+plaque|tavern\s+sign|apothecar(?:y|ies)\s+sign|neon\s+sign|store\s+banner)\b/i
@@ -2609,22 +2683,28 @@ const getFlowDirectiveHeader = (collectionTitle, format = '16:9', batchItems = n
     : (styleDirective.exampleEntities?.length ? styleDirective.exampleEntities.join(', ') : '@{Main Protagonist}')
 
   const batchTextRule = intel.diegeticSceneTags.length > 0
-    ? `Strictly ZERO speech bubbles, dialogue balloons, thought bubbles, SFX, Hangul (한글), or comic caption boxes. In-world environmental text (${intel.diegeticTypes.join(', ')}) is permitted ONLY in [${intel.diegeticSceneTags.join(', ')}]; all other scenes in "${collectionTitle}" MUST be 100% pure textless artwork.`
+    ? `Strictly ZERO speech bubbles, dialogue balloons, thought bubbles, comic SFX, Hangul (한글), or comic caption boxes. Diegetic RPG UI & environmental text (${intel.diegeticTypes.join(', ')} — including legible English stat panels, HP/MP bars, floating damage numbers, inventory grids, item cards, and loot/silver notifications) MUST be rendered clearly in [${intel.diegeticSceneTags.join(', ')}]; all other scenes in "${collectionTitle}" MUST be 100% pure textless artwork.`
     : `Zero environmental text objects exist in this batch — enforce 100% PURE TEXTLESS ILLUSTRATION across all ${intel.totalScenes} scenes in "${collectionTitle}" (zero speech bubbles, zero dialogue, zero SFX, zero Hangul, zero caption boxes, zero letters/numbers).`
 
   const batchAntiMorphRule = intel.bossOrConstructList.length > 0
     ? `Keep ${intel.protagonistLabel}'s human anatomy 100% separate from ${intel.bossOrConstructList.join(', ')} (never fuse boss wings, claws, or mechanical puppet hands onto ${intel.protagonistLabel}).`
     : `Strictly one instance of ${intel.protagonistLabel} per scene; never clone the protagonist or merge features across characters.`
 
-  return `[COMMAND: GENERATE BY 8 -> RENAME -> ORGANIZE INTO COLLECTION]
-MANDATE: Process ALL scenes in this prompt automatically in consecutive waves of at most 8 scenes at a time: (1) Generate up to 8 scenes concurrently -> (2) Rename each generated image to its exact filename="..." attribute -> (3) Assign those renamed images into target collection "${collectionTitle}". Continue wave-by-wave automatically until all scenes are finished. Do NOT fire all 24 in one burst, do NOT ask for confirmation between waves, and do NOT output per-scene status text (such as "I am currently generating scene IMG_XXX...").
+  const isGenRenameOnly = microChunkSize.value === 12 && (!batchItems || batchItems.length <= 12)
+  const commandBanner = isGenRenameOnly
+    ? `[COMMAND: GENERATE & RENAME ONLY (MAX 12 SCENES = 24 OPS) -> SKIP COLLECTION MOVES]
+MANDATE: Generate and rename ALL ${intel.totalScenes} scenes in this single turn (12 generations + 12 renames = 24 actions max). Do NOT create or move into collections (the user manages collections manually). Rename each generated image to its exact filename="..." attribute immediately after generation.`
+    : `[COMMAND: GENERATE BY 6 -> RENAME -> ORGANIZE INTO COLLECTION]
+MANDATE: Process ALL scenes in this prompt in waves of at most 6 scenes: (1) Generate up to 6 scenes -> (2) Rename each generated image to its exact filename="..." attribute -> (3) Assign renamed images into target collection "${collectionTitle}".`
 
-[SYSTEM DIRECTIVE: TARGET COLLECTION "${collectionTitle}" | WAVE SIZE: MAX 8 SCENES | GENERATE BY 8 -> RENAME -> COLLECTION]
+  return `${commandBanner}
+
+[SYSTEM DIRECTIVE: TARGET COLLECTION "${collectionTitle}" | ${isGenRenameOnly ? 'GEN + RENAME ONLY (MAX 12)' : 'WAVE SIZE: MAX 6 SCENES | GEN + RENAME + COLLECTION'}]
 
 STRICT OPERATIONAL DIRECTIVES FOR "${collectionTitle}" (EXECUTE IN THIS ORDER):
-1. STEP 1 - GENERATE BY 8 (MAX 8 SCENES PER WAVE): Split the <scene> nodes below into consecutive waves of at most 8 scenes (e.g., Wave 1: 1-8, Wave 2: 9-16, Wave 3: 17-24; if 8 or fewer scenes are provided, run them together). Generate at most 8 scenes concurrently per wave - never launch all 24 generations simultaneously.
-2. STEP 2 - RENAME GENERATED FILES: Immediately after each wave of 8 completes, rename every generated asset to match the exact filename="..." attribute of its <scene> node (e.g. IMG_001.jpg, IMG_002.jpg) without waiting for a "sync" command.
-3. STEP 3 - ORGANIZE INTO TARGET COLLECTION: After renaming that wave, create (if not present) and assign 100% of those renamed images into collection "${collectionTitle}". Never mix with prior batches, then immediately start the next wave of 8 until 100% of scenes are complete.
+1. STEP 1 - GENERATE (${isGenRenameOnly ? 'UP TO 12 SCENES = 24 OPS' : 'MAX 6 SCENES PER WAVE'}): Generate 1 standalone ${is16x9 ? '16:9' : '9:16'} image per <scene> node below.
+2. STEP 2 - RENAME GENERATED FILES: Immediately rename every generated asset to match the exact filename="..." attribute of its <scene> node (e.g. IMG_001.jpg, IMG_002.jpg) without waiting for a "sync" command.
+3. STEP 3 - ${isGenRenameOnly ? 'SKIP COLLECTION MOVES: Do NOT assign or move files into collections this turn (keeps total actions <= 24).' : `ORGANIZE INTO TARGET COLLECTION: Create (if not present) and assign 100% of those renamed images into collection "${collectionTitle}". Never mix with prior batches.`}
 4. SMART TEXT CONTROL (SCENE-LOCKED):
    - ${batchTextRule}
    - Never render structural prompt words ("Top block", "Middle", "Bottom", "Environment") as visible caption boxes.
@@ -2968,6 +3048,41 @@ const copyChunk = async (batch, bIdx, chunk, cIdx) => {
     }, 2500)
   } catch (err) {
     console.error('Failed to copy chunk:', err)
+  }
+}
+
+const copyCollectionName = async (batch, bIdx) => {
+  const collectionTitle = batch.collectionTitle || getCollectionName(batch.name)
+  try {
+    await writeToClipboardSafe(collectionTitle)
+    const key = `COL_${bIdx}`
+    activeCopiedKey.value = key
+    showToast(`Copied Collection Name: "${collectionTitle}"`)
+    setTimeout(() => {
+      if (activeCopiedKey.value === key) activeCopiedKey.value = null
+    }, 2000)
+  } catch (err) {
+    console.error('Failed to copy collection name:', err)
+  }
+}
+
+const copyMoveBatchToCollection = async (batch, bIdx) => {
+  const collectionTitle = batch.collectionTitle || getCollectionName(batch.name)
+  const files = batch.items.map(p => {
+    const num = p.tag.replace(/[^A-Za-z0-9]/g, '').replace(/IMG/i, '').padStart(3, '0')
+    return `IMG_${num}.jpg`
+  })
+  const cmd = `[COMMAND: MOVE TO COLLECTION ONLY (${files.length} FILES = ${files.length} OPS)]\nCreate collection "${collectionTitle}" (if not already created) and move these ${files.length} renamed images into "${collectionTitle}":\n${files.join(', ')}`
+  try {
+    await writeToClipboardSafe(cmd)
+    const key = `MOVE_${bIdx}`
+    activeCopiedKey.value = key
+    showToast(`Copied 1-turn Move Command (${files.length} files → "${collectionTitle}")!`)
+    setTimeout(() => {
+      if (activeCopiedKey.value === key) activeCopiedKey.value = null
+    }, 2000)
+  } catch (err) {
+    console.error('Failed to copy move command:', err)
   }
 }
 

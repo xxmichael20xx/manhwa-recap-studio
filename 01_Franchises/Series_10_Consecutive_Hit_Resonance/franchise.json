@@ -1,7 +1,8 @@
 {
   "id": "series_10",
   "code": "FRAN-CHR-010",
-  "title": "My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks",
+  "rpg_mechanics": true,
+  "title": "My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks",
   "format": "16:9",
   "aspect_token": "horizontal 16:9 (1920x1080)",
   "forbidden_aspect_tokens": [
@@ -18,7 +19,7 @@
     "id": "en-GB-RyanNeural"
   },
   "pacing": {
-    "max_scene_seconds": 8,
+    "max_scene_seconds": 20,
     "tts_wpm_measured": 155
   },
   "tier_distribution": {
@@ -48,6 +49,55 @@
           "bright blue sky",
           "clear blue sky",
           "blazing noon sun"
+        ]
+      },
+      "subterranean_sconce": {
+        "text": "",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun",
+          "sunlit sky"
+        ]
+      },
+      "subterranean_crystal_cavern": {
+        "text": "",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun",
+          "sunlit sky"
+        ]
+      },
+      "subterranean_amber_hive": {
+        "text": "",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun",
+          "sunlit sky"
+        ]
+      },
+      "subterranean_magma_rift": {
+        "text": "",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun",
+          "sunlit sky"
+        ]
+      },
+      "interior_forge_daylight": {
+        "text": "",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "pitch black midnight",
+          "midnight darkness",
+          "starry night sky"
         ]
       }
     },

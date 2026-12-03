@@ -1,0 +1,202 @@
+{
+  "franchise": "Series_08_Cursed_Iron_Sword_999_Regressions",
+  "characters": [
+    {
+      "id": "damon_cross",
+      "name": "Damon Cross",
+      "token": "@{Damon Cross}",
+      "tier": 1,
+      "role": "Protagonist (999-Regression Tactical Swordsman)",
+      "age": 17,
+      "age_class": "adolescent",
+      "status": "approved",
+      "stats_baseline": {
+        "level": 8,
+        "class": "Squire-Class Soul-Eater Swordsman (Regression #1000)",
+        "talent": "Epitaph Soul-Eater Arsenal (999/999 Echoes Unlocked)"
+      },
+      "appearance": {
+        "hair": "Windblown messy dark-ash hair",
+        "eyes": "Sharp reactive amber-steel eyes",
+        "physique": "Young adolescent manhwa swordsman, lean athletic squire build with reactive martial poise",
+        "attire": "dark charcoal layered leather shoulder pauldrons and crossed chest harness over dark slate long-sleeve linen tunic, buckled leather waist belt, dark trousers, scorched dark-brown leather forearm dueling gauntlets, tall laced brown leather squire boots",
+        "weapons": "Epitaph Cursed Iron Broadsword (bound via item PROPS when drawn)",
+        "footwear": "Tall laced brown leather squire boots"
+      },
+      "dna": "young adolescent manhwa swordsman, lean athletic squire build, windblown messy dark-ash hair, pale horizontal scar above left eyebrow, sharp reactive amber-steel eyes, dark charcoal layered leather shoulder pauldrons and crossed chest harness over dark slate long-sleeve linen tunic, buckled leather waist belt, dark trousers, scorched dark-brown leather forearm dueling gauntlets, tall laced brown leather squire boots",
+      "dna_prompt_anchor": "young adolescent manhwa swordsman, lean athletic squire build, windblown messy dark-ash hair, pale horizontal scar above left eyebrow, sharp reactive amber-steel eyes, dark charcoal layered leather shoulder pauldrons and crossed chest harness over dark slate long-sleeve linen tunic, buckled leather waist belt, dark trousers, scorched dark-brown leather forearm dueling gauntlets, tall laced brown leather squire boots",
+      "visual_dna": "young adolescent manhwa swordsman, lean athletic squire build, windblown messy dark-ash hair, pale horizontal scar above left eyebrow, sharp reactive amber-steel eyes, dark charcoal layered leather shoulder pauldrons and crossed chest harness over dark slate long-sleeve linen tunic, buckled leather waist belt, dark trousers, scorched dark-brown leather forearm dueling gauntlets, tall laced brown leather squire boots",
+      "reference_plate": "01_Protagonist_Damon_Cross.jpg",
+      "flowName": "Damon Cross",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true,
+      "outfits": {
+        "default": "dark charcoal layered leather shoulder pauldrons and crossed chest harness over dark slate long-sleeve linen tunic, buckled leather waist belt, dark trousers, scorched dark-brown leather forearm dueling gauntlets, tall laced brown leather squire boots"
+      },
+      "default_outfit": "default",
+      "description": "Orphan Royal Academy squire entering Regression #1000 at Lv 8 with 999 lethal echoes compiled inside Epitaph. Sharp, reactive, and relentless under fire."
+    },
+    {
+      "id": "lady_seraphina_ashveil",
+      "name": "Lady Seraphina Ashveil",
+      "token": "@{Lady Seraphina Ashveil}",
+      "tier": 2,
+      "role": "Timeline-1 Betrayer & House Ashveil Heiress",
+      "age": 17,
+      "age_class": "adolescent",
+      "status": "approved",
+      "appearance": {
+        "hair": "Sleek auburn half-up long wavy hair",
+        "eyes": "Sharp emerald eyes",
+        "physique": "Young noblewoman manhwa mage, slender aristocratic build",
+        "attire": "tailored deep-crimson high-collar noble mage tunic with ornate gold filigree shoulder capelet and gold-embroidered cuffs, pleated charcoal riding skirt, tall brown laced riding boots, crimson-and-gold signet ring on left ring finger",
+        "weapons": "Tier-6 Crimson Meteor Signet Ring on left ring finger",
+        "footwear": "Tall brown laced riding boots"
+      },
+      "dna": "young noblewoman manhwa mage, slender aristocratic build, sleek auburn half-up long wavy hair, sharp emerald eyes, tailored deep-crimson high-collar noble mage tunic with ornate gold filigree shoulder capelet and gold-embroidered cuffs, pleated charcoal riding skirt, tall brown laced riding boots, crimson-and-gold signet ring on left ring finger",
+      "dna_prompt_anchor": "young noblewoman manhwa mage, slender aristocratic build, sleek auburn half-up long wavy hair, sharp emerald eyes, tailored deep-crimson high-collar noble mage tunic with ornate gold filigree shoulder capelet and gold-embroidered cuffs, pleated charcoal riding skirt, tall brown laced riding boots, crimson-and-gold signet ring on left ring finger",
+      "visual_dna": "young noblewoman manhwa mage, slender aristocratic build, sleek auburn half-up long wavy hair, sharp emerald eyes, tailored deep-crimson high-collar noble mage tunic with ornate gold filigree shoulder capelet and gold-embroidered cuffs, pleated charcoal riding skirt, tall brown laced riding boots, crimson-and-gold signet ring on left ring finger",
+      "reference_plate": "02_Rival_Lady_Seraphina_Ashveil.jpg",
+      "flowName": "Lady Seraphina Ashveil",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true,
+      "outfits": {
+        "default": "tailored deep-crimson high-collar noble mage tunic with ornate gold filigree shoulder capelet and gold-embroidered cuffs, pleated charcoal riding skirt, tall brown laced riding boots, crimson-and-gold signet ring on left ring finger"
+      },
+      "default_outfit": "default",
+      "description": "Heiress of western frontier House Ashveil and Damon's former Timeline-1 fiancée, gifted a Spire-bound Tier-6 Crimson Meteor signet ring on her left ring finger as a political dowry."
+    },
+    {
+      "id": "grand_archmage_vaelen_thorne",
+      "name": "Grand Archmage Vaelen Thorne",
+      "token": "@{Grand Archmage Vaelen Thorne}",
+      "tier": 2,
+      "role": "Sovereign of the Imperial Spire & Main Antagonist",
+      "age": 52,
+      "age_class": "adult",
+      "status": "approved",
+      "appearance": {
+        "hair": "Silver-streaked swept-back dark hair",
+        "eyes": "Cold slate eyes",
+        "physique": "Imposing 52-year-old imperial archmage with commanding regal posture",
+        "attire": "towering high-collared obsidian-and-silver Spire Archmage robes embossed with gold brass astral constellation patterns and twin golden chest clasps, layered dark mantle, silver bracers, dark boots",
+        "weapons": "Carved wooden astrolabe staff",
+        "footwear": "Dark leather court boots"
+      },
+      "dna": "52-year-old imposing imperial archmage, silver-streaked swept-back dark hair, neatly trimmed white beard and mustache, cold slate eyes, towering high-collared obsidian-and-silver Spire Archmage robes embossed with gold brass astral constellation patterns and twin golden chest clasps, layered dark mantle, silver bracers, dark boots, gripping a carved wooden astrolabe staff",
+      "dna_prompt_anchor": "52-year-old imposing imperial archmage, silver-streaked swept-back dark hair, neatly trimmed white beard and mustache, cold slate eyes, towering high-collared obsidian-and-silver Spire Archmage robes embossed with gold brass astral constellation patterns and twin golden chest clasps, layered dark mantle, silver bracers, dark boots, gripping a carved wooden astrolabe staff",
+      "visual_dna": "52-year-old imposing imperial archmage, silver-streaked swept-back dark hair, neatly trimmed white beard and mustache, cold slate eyes, towering high-collared obsidian-and-silver Spire Archmage robes embossed with gold brass astral constellation patterns and twin golden chest clasps, layered dark mantle, silver bracers, dark boots, gripping a carved wooden astrolabe staff",
+      "reference_plate": "03_Antagonist_Grand_Archmage_Vaelen_Thorne.jpg",
+      "flowName": "Grand Archmage Vaelen Thorne",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true,
+      "outfits": {
+        "default": "towering high-collared obsidian-and-silver Spire Archmage robes embossed with gold brass astral constellation patterns and twin golden chest clasps, layered dark mantle, silver bracers, dark boots, gripping a carved wooden astrolabe staff"
+      },
+      "default_outfit": "default",
+      "description": "Sovereign of the Imperial Archmage Spire whose Mithril-Mana monopoly under the Astral Concordat funds private relay towers and his Tier-8 forbidden spell Astral Judgment."
+    },
+    {
+      "id": "headmaster_alaric_vance",
+      "name": "Headmaster Alaric Vance",
+      "token": "@{Headmaster Alaric Vance}",
+      "tier": 2,
+      "role": "Royal Academy Regent & Veteran Swordmaster",
+      "age": 58,
+      "age_class": "adult",
+      "status": "approved",
+      "appearance": {
+        "hair": "Steel-gray swept hair",
+        "eyes": "Sharp weathered eyes",
+        "physique": "Broad-shouldered 58-year-old veteran swordmaster with weathered square jaw and scar across right cheek and temple",
+        "attire": "heavy navy-and-gold-trimmed Royal Academy Regent greatcoat with brass shoulder clasps worn over gleaming silver steel gorget and chainmail hauberk, twin leather sword belts with brass buckles, sheathed straight sword at left hip, dark trousers and brown leather boots",
+        "weapons": "Sheathed straight sword at left hip",
+        "footwear": "Brown leather boots"
+      },
+      "dna": "58-year-old veteran swordmaster regent, weathered square jaw, steel-gray swept hair, trimmed gray-white beard, scar across right cheek and temple, heavy navy-and-gold-trimmed Royal Academy Regent greatcoat with brass shoulder clasps worn over gleaming silver steel gorget and chainmail hauberk, twin leather sword belts with brass buckles, sheathed straight sword at left hip, dark trousers and brown leather boots",
+      "dna_prompt_anchor": "58-year-old veteran swordmaster regent, weathered square jaw, steel-gray swept hair, trimmed gray-white beard, scar across right cheek and temple, heavy navy-and-gold-trimmed Royal Academy Regent greatcoat with brass shoulder clasps worn over gleaming silver steel gorget and chainmail hauberk, twin leather sword belts with brass buckles, sheathed straight sword at left hip, dark trousers and brown leather boots",
+      "visual_dna": "58-year-old veteran swordmaster regent, weathered square jaw, steel-gray swept hair, trimmed gray-white beard, scar across right cheek and temple, heavy navy-and-gold-trimmed Royal Academy Regent greatcoat with brass shoulder clasps worn over gleaming silver steel gorget and chainmail hauberk, twin leather sword belts with brass buckles, sheathed straight sword at left hip, dark trousers and brown leather boots",
+      "reference_plate": "04_Ally_Headmaster_Alaric_Vance.jpg",
+      "flowName": "Headmaster Alaric Vance",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true,
+      "outfits": {
+        "default": "heavy navy-and-gold-trimmed Royal Academy Regent greatcoat with brass shoulder clasps worn over gleaming silver steel gorget and chainmail hauberk, twin leather sword belts with brass buckles, sheathed straight sword at left hip, dark trousers and brown leather boots"
+      },
+      "default_outfit": "default",
+      "description": "Regent of the Royal Sword & Magic Academy and veteran swordmaster who audits barrier damage objectively and defends Academy charter law against Spire interference."
+    },
+    {
+      "id": "senior_examiner_garrett_holt",
+      "name": "Senior Examiner Garrett Holt",
+      "token": "@{Senior Examiner Garrett Holt}",
+      "tier": 2,
+      "role": "Chief Assessment Officer of the Royal Academy",
+      "age": 41,
+      "age_class": "adult",
+      "status": "approved",
+      "appearance": {
+        "hair": "Dark slicked-back hair",
+        "eyes": "Analytical dark eyes behind rectangular wire-framed spectacles",
+        "physique": "Lean sharp-featured 41-year-old academic officer",
+        "attire": "fitted slate-gray standing-collar academic doublet with five copper front buttons over dark inner shirt, diagonal brown leather satchel strap across torso, dark trousers, holding wooden brass-cornered telemetry clipboard",
+        "weapons": "None (telemetry assessor)",
+        "footwear": "Dark leather academic boots"
+      },
+      "dna": "41-year-old analytical academy examiner, dark slicked-back hair, rectangular wire-framed spectacles, analytical dark eyes, fitted slate-gray standing-collar academic doublet with five copper front buttons over dark inner shirt, diagonal brown leather satchel strap across torso, dark trousers, holding wooden brass-cornered telemetry clipboard",
+      "dna_prompt_anchor": "41-year-old analytical academy examiner, dark slicked-back hair, rectangular wire-framed spectacles, analytical dark eyes, fitted slate-gray standing-collar academic doublet with five copper front buttons over dark inner shirt, diagonal brown leather satchel strap across torso, dark trousers, holding wooden brass-cornered telemetry clipboard",
+      "visual_dna": "41-year-old analytical academy examiner, dark slicked-back hair, rectangular wire-framed spectacles, analytical dark eyes, fitted slate-gray standing-collar academic doublet with five copper front buttons over dark inner shirt, diagonal brown leather satchel strap across torso, dark trousers, holding wooden brass-cornered telemetry clipboard",
+      "reference_plate": "05_Examiner_Garrett_Holt.jpg",
+      "flowName": "Senior Examiner Garrett Holt",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true,
+      "outfits": {
+        "default": "fitted slate-gray standing-collar academic doublet with five copper front buttons over dark inner shirt, diagonal brown leather satchel strap across torso, dark trousers, holding wooden brass-cornered telemetry clipboard"
+      },
+      "default_outfit": "default",
+      "description": "Chief Assessment Officer who operates the Resonance Appraisal Obelisk and meticulously logs mana wavelengths, duel telemetry, and hardware anomalies."
+    },
+    {
+      "id": "lord_cassian_thorne",
+      "name": "Lord Cassian Thorne",
+      "token": "@{Lord Cassian Thorne}",
+      "tier": 2,
+      "role": "Vaelen Thorne's Nephew & Tactical Vanguard Duelist",
+      "age": 18,
+      "age_class": "adolescent",
+      "status": "approved",
+      "appearance": {
+        "hair": "Immaculate platinum-blonde undercut hair",
+        "eyes": "Steel-blue eyes",
+        "physique": "Young noble manhwa duelist, athletic aristocratic build",
+        "attire": "silver-trimmed pristine white Vanguard steel breastplate and layered shoulder pauldrons over a quilted deep cobalt-blue padded gambeson, dark cobalt half-cape fastened by buckled chest strap, steel-cuffed dark gauntlets, double leather waist belts with pouch and sheathed steel longsword at left hip, dark trousers, tall black leather boots",
+        "weapons": "Sheathed steel longsword at left hip",
+        "footwear": "Tall black leather boots"
+      },
+      "dna": "young noble manhwa duelist, athletic aristocratic build, immaculate platinum-blonde undercut hair, steel-blue eyes, silver-trimmed pristine white Vanguard steel breastplate and layered shoulder pauldrons over a quilted deep cobalt-blue padded gambeson, dark cobalt half-cape fastened by buckled chest strap, steel-cuffed dark gauntlets, double leather waist belts with pouch and sheathed steel longsword at left hip, dark trousers, tall black leather boots",
+      "dna_prompt_anchor": "young noble manhwa duelist, athletic aristocratic build, immaculate platinum-blonde undercut hair, steel-blue eyes, silver-trimmed pristine white Vanguard steel breastplate and layered shoulder pauldrons over a quilted deep cobalt-blue padded gambeson, dark cobalt half-cape fastened by buckled chest strap, steel-cuffed dark gauntlets, double leather waist belts with pouch and sheathed steel longsword at left hip, dark trousers, tall black leather boots",
+      "visual_dna": "young noble manhwa duelist, athletic aristocratic build, immaculate platinum-blonde undercut hair, steel-blue eyes, silver-trimmed pristine white Vanguard steel breastplate and layered shoulder pauldrons over a quilted deep cobalt-blue padded gambeson, dark cobalt half-cape fastened by buckled chest strap, steel-cuffed dark gauntlets, double leather waist belts with pouch and sheathed steel longsword at left hip, dark trousers, tall black leather boots",
+      "reference_plate": "06_Rival_Lord_Cassian_Thorne.jpg",
+      "flowName": "Lord Cassian Thorne",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true,
+      "outfits": {
+        "default": "silver-trimmed pristine white Vanguard steel breastplate and layered shoulder pauldrons over a quilted deep cobalt-blue padded gambeson, dark cobalt half-cape fastened by buckled chest strap, steel-cuffed dark gauntlets, double leather waist belts with pouch and sheathed steel longsword at left hip, dark trousers, tall black leather boots"
+      },
+      "default_outfit": "default",
+      "description": "Grand Archmage Vaelen's tactical nephew and disciplined Vanguard duelist who relies on layered ward-stones, anti-projectile screens, and flanking footwork."
+    }
+  ]
+}

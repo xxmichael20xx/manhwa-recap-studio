@@ -63,20 +63,39 @@ if (!fs.existsSync(scriptPath)) {
 const scriptText = fs.readFileSync(scriptPath, 'utf-8')
 const scriptClauses = PromptDnaCompiler.parseScriptClauses(scriptText)
 
-// Parse V2.0 Staging Headers (tolerate optional whitespace around pipe delimiters)
+const COMBAT_BEATS = new Set(['PROBE', 'ESCALATION', 'DECISIVE_STRIKE'])
+const WEAPON_NAME_REGEX = /\b(?:rapier|sword|greatsword|greatblade|greataxe|blade|staff|wand|dagger|spear|bow|longbow|axe|halberd|polearm|scythe|lance|hammer)s?\b/i
+
+// Parse BEAT tags across all HTML comments inside each [IMG_XXX] plate block
+const plateBeatMap = new Map()
+const plateChunkRegex = /(?:^|\n)\s*\[(IMG_\d+)\]\s*([\s\S]*?)(?=(?:\n\s*\[IMG_\d+\]|$))/gi
+let pm
+while ((pm = plateChunkRegex.exec(scriptText)) !== null) {
+  const pId = pm[1].toUpperCase()
+  const comments = (pm[2].match(/<!--[\s\S]*?-->/g) || []).join(' ')
+  const beatM = comments.match(/\bBEAT:\s*([a-zA-Z_]+)/i)
+  if (beatM) {
+    plateBeatMap.set(pId, beatM[1].trim().toUpperCase())
+  }
+}
+
+// Parse V2.0 Staging Headers (supports both @{Prop} and explicit inline @{Owner}:@{Prop})
 const headerRegex = /\[(IMG_\d+)\][^\n]*\n?\s*<!--\s*ZONE:\s*([^|]+?)\s*\|\s*STAGE:\s*([^|]+?)\s*\|\s*ACTOR:\s*([^|]+?)\s*\|\s*CAST:\s*\[([^\]]*)\]\s*\|\s*PROPS:\s*\[([^\]]*)\](?:\s*\|\s*TECH_STAGE:\s*([^|]+?))?(?:\s*\|\s*PLAN_TALK:\s*([^>]+?))?\s*-->/gi
 const scriptHeaders = new Map()
 let hm
 while ((hm = headerRegex.exec(scriptText)) !== null) {
   const id = hm[1].toUpperCase()
   const cast = hm[5].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
-  const props = hm[6].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
+  const propBindings = PromptDnaCompiler.parsePropBindings(hm[6])
+  const props = propBindings.map(b => b.prop)
   scriptHeaders.set(id, {
     zone: hm[2].trim(),
     stage: hm[3].trim(),
+    beat: plateBeatMap.get(id) || '',
     actor: hm[4].trim(),
     cast,
     props,
+    propBindings,
     techStage: hm[7] ? hm[7].trim() : 'ep01_stage1',
     planTalk: hm[8] ? hm[8].trim().toLowerCase() === 'true' : false
   })
@@ -93,40 +112,19 @@ const LIGHTING_PHRASES = {
   daylight: 'illuminated by bright natural daylight',
   interior_warm: 'illuminated by warm ambient interior lighting',
   interior_night: 'illuminated by soft dim interior night lighting and dark exterior windows',
+  interior_forge_daylight: 'illuminated by warm rune-forge hearth glow and tall arched daylight windows',
+  subterranean_sconce: 'illuminated by warm flickering iron mana sconces in a vaulted subterranean stone chamber',
+  subterranean_crystal_cavern: 'illuminated by cool pale-violet bioluminescent crystal clusters inside a deep subterranean cavern',
+  subterranean_amber_hive: 'illuminated by warm amber bioluminescent resin glow inside a dark chitinous subterranean hive',
+  subterranean_magma_rift: 'illuminated by glowing crimson magma fissures inside a dark obsidian subterranean chamber',
   night_floodlit: 'illuminated by high-intensity nocturnal security floodlights under dark night sky',
   night_celestial: 'illuminated by ethereal cosmic starlight and glowing celestial auroras under deep night sky',
   dusk: 'illuminated by dramatic crimson and amber sunset dusk lighting',
   dawn: 'illuminated by pale cool early morning dawn light'
 }
 
-const resolveSceneLighting = (sId, clause = '', zone = {}, state = null) => {
-  const sceneNum = PromptDnaCompiler.sceneNumberFromId(sId)
-  if (state?.timeline?.timeline_shifts) {
-    for (const shift of state.timeline.timeline_shifts) {
-      const from = PromptDnaCompiler.sceneNumberFromId(shift.from_scene || shift.from || '')
-      const to = PromptDnaCompiler.sceneNumberFromId(shift.to_scene || shift.to || '')
-      if (sceneNum >= from && sceneNum <= to && shift.lighting) {
-        return shift.lighting
-      }
-    }
-  }
-
-  if (state?.timeline?.default_lighting) {
-    return state.timeline.default_lighting
-  }
-
-  const cLower = clause.toLowerCase()
-  if (/\b(?:morning\s+sunlight|early\s+morning|sunrise|dawn|breakfast|waking\s+up)\b/i.test(cLower)) {
-    return 'bright_morning_sunlight'
-  }
-  if (/\b(?:night|midnight|evening\s+sky|dark\s+night|under\s+the\s+stars)\b/i.test(cLower)) {
-    return zone.lighting && zone.lighting.startsWith('night') ? zone.lighting : 'night_floodlit'
-  }
-  if (/\b(?:sunset|dusk|twilight)\b/i.test(cLower)) {
-    return 'dusk'
-  }
-
-  return zone.lighting || 'day_sunlit'
+const resolveSceneLighting = (sId, clause = '', zone = {}, state = null, zoneId = '') => {
+  return PromptDnaCompiler.resolveSceneLighting(sId, zone, state, clause, zoneId)
 }
 
 const sanitizeZoneCanon = (canon = '', lightingMode = '') => {
@@ -155,9 +153,10 @@ const resolveZoneCanon = (sId, zoneId, zone = {}, header = {}, state = null) => 
 
 const getToneDrivenTierAndLayout = (header, clause = '', castCount = 1) => {
   const stage = (header?.stage || '').toLowerCase()
+  const beat = String(header?.beat || '').toUpperCase()
   const c = (clause || '').toLowerCase()
   const isProp = stage === 'prop' || (castCount === 0 && (header?.props && header.props.length > 0))
-  const isCombat = stage === 'combat' || /\b(?:slash|punched|punches|punching|strikes|striking|shatters|shattering|blasts|blasting|erupts|erupting|explodes|exploding|smashes|smashing|cleaves|cleaving|dodges|dodging|counters|countering|swings|swinging|crushes|crushing|battles|battling|ignites|igniting|vaporizes|vaporizing|spews|spewing|slams|slamming|tears|tearing|dissolves|dissolving|freezes|freezing|flicks|flicking|shears|shearing|sweeps|sweeping|dives|diving)\b/i.test(c)
+  const isCombat = stage === 'combat' || COMBAT_BEATS.has(beat) || /\b(?:slash|punched|punches|punching|strikes|striking|shatters|shattering|blasts|blasting|erupts|erupting|explodes|exploding|smashes|smashing|cleaves|cleaving|dodges|dodging|counters|countering|swings|swinging|crushes|crushing|battles|battling|ignites|igniting|vaporizes|vaporizing|spews|spewing|slams|slamming|tears|tearing|dissolves|dissolving|freezes|freezing|flicks|flicking|shears|shearing|sweeps|sweeping|dives|diving)\b/i.test(c)
   const isEstablishing = stage === 'establishing' || castCount === 0 || (header?.cast && header.cast.length === 0) || /\b(?:panoramic|wide view|landscape|skyline|exterior of|loomed above)\b/i.test(c)
   const isHeroPlate = /\b(?:stepped forward|revealed|unleashed|towered|eyes flared|supreme|sovereign)\b/i.test(c)
 
@@ -213,6 +212,7 @@ if (isScaffold) {
     const header = scriptHeaders.get(sId) || {
       zone: Object.keys(zones)[0] || 'default_zone',
       stage: 'interaction',
+      beat: plateBeatMap.get(sId) || '',
       actor: defaultActor,
       cast: [defaultActor],
       props: [],
@@ -227,6 +227,7 @@ if (isScaffold) {
 
     const charRefs = header.cast.map(c => `@\{${c}\}`).join(', ')
     const itemRefs = header.props.map(p => `@\{${p}\}`).join(', ')
+    const hasHudProp = header.props.some(p => /\b(?:hud|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(p))
 
     if (i > 0 && i % 24 === 0) currentBatch++
 
@@ -238,7 +239,7 @@ if (isScaffold) {
   <visual_literal>${header.actor} in the ${header.zone.replace(/_/g, ' ')}.</visual_literal>
   <narrative_sync>${clause}</narrative_sync>
   <action_layer>In the center foreground, ${header.actor} standing with focused posture matching the spoken narrative.</action_layer>
-  <prompt>
+${hasHudProp ? `  <hud_text></hud_text>\n` : ''}  <prompt>
     [Auto-generated on compile-matrix]
   </prompt>
 </scene>`)
@@ -273,11 +274,41 @@ console.log('-'.repeat(78))
 // Safe anatomy tails
 const SAFE_TAIL_CHARACTER = 'cleanly rendered hand linework, distinct individual fingers, crisp pupil reflections, zero character cloning, complete limbs, pure 100% textless artwork, no speech bubbles, no comic sound effects, no watermarks, no photorealistic 3D CGI.'
 const SAFE_TAIL_LANDSCAPE = '100% environment landscape illustration, completely unpopulated, zero humans, zero people, zero characters, zero figures in the sky, pristine landscape, pure 100% textless artwork, no speech bubbles, no comic SFX, no watermarks, no signatures, no photorealistic 3D CGI.'
-
 const SAFE_TAIL_PROP_FOCUSED = '100% prop showcase illustration, solitary still life, completely unpopulated, zero humans, zero people, zero warriors, zero knights, zero armor, zero characters, zero hands touching the prop, zero figures in the sky, pure 100% textless artwork, no speech bubbles, no comic sound effects, no watermarks, no photorealistic 3D CGI.'
-const UNARMED_JULIAN_TAIL = 'unarmed noble attire, clean waist belt, zero weapons at hip, empty hands, zero swords, zero scabbards'
 
+const isLeanMode = PromptDnaCompiler.isLeanMode(franchise, entities, zones)
+console.log(`Mode      : ${isLeanMode ? 'Lean Reference-Bound (100-140 words target)' : 'Verbose Legacy'}`)
 
+const findVaultEntity = (rawKey = '') => {
+  const clean = String(rawKey || '').replace(/^@\{?|\}?$/g, '').trim().toLowerCase()
+  if (!clean) return null
+  const slug = clean.replace(/[^a-z0-9]+/g, '_')
+  if (entities[clean]) return entities[clean]
+  if (entities[slug]) return entities[slug]
+  return Object.values(entities).find(e =>
+    (e.id && (e.id.toLowerCase() === clean || e.id.toLowerCase() === slug)) ||
+    (e.name && e.name.toLowerCase() === clean) ||
+    (e.token && e.token.replace(/^@\{|\}$/g, '').toLowerCase() === clean) ||
+    (e.aliases || []).some(a => a.toLowerCase() === clean) ||
+    (e.scriptAliases || []).some(a => a.toLowerCase() === clean || a.toLowerCase().replace(/[^a-z0-9]+/g, '_') === slug)
+  ) || null
+}
+
+function pruneToCombatSilhouetteDna(block, ent) {
+  return PromptDnaCompiler.pruneToCombatSilhouetteDna(block, ent)
+}
+
+function enforceCombatWordCeiling(sId, l1, l2, l3, l4, l5, maxWords = 250) {
+  const countWords = s => String(s || '').trim().split(/\s+/).filter(Boolean).length
+  const joinAll = (a, b, c, d, e) => `${[a, b, c, d].map(x => String(x || '').trim().replace(/\.+$/, '')).filter(Boolean).join('. ')}. ${String(e || '').trim()}`
+  const raw = joinAll(l1, l2, l3, l4, l5)
+  const trimmed = PromptDnaCompiler.enforcePostHealWordCeiling(raw, maxWords)
+  const finalWords = countWords(trimmed)
+  if (finalWords > maxWords) {
+    console.warn(`\x1b[33m[WARN]\x1b[0m Scene ${sId} combat prompt is ${finalWords}w (ceiling ${maxWords}w) even after pruning.`)
+  }
+  return { fullPrompt: trimmed, overBudget: finalWords > maxWords }
+}
 
 function flattenToSinglePanel(act) {
   if (!act) return act
@@ -322,107 +353,10 @@ function flattenToSinglePanel(act) {
   return text
 }
 
-function sanitizeActionLayer(act, sId) {
-  let res = act
-  if (episodeId.includes('EP01')) {
-    if (sId === 'IMG_061') {
-      return 'In the center foreground, @{Julian Vaelgard} turning respectfully to greet @{Duke Gerald Vaelgard} and @{Duchess Eleanor Vaelgard} as they walk onto the colonnade terrace together.'
-    }
-    if (sId === 'IMG_132') {
-      return 'In the center foreground, @{Master Swordsman Kael} shaking his head to dispel his bewilderment and rubbing his scarred chin, convincing himself that such peerless martial instinct was inherited from the Vaelgard noble bloodline.'
-    }
-    if (sId === 'IMG_176') {
-      return 'In the center foreground, @{Duchess Eleanor Vaelgard} standing before the dissolved bronze barrier in stunned realization, understanding that the mana threads had been unraveled with surgical, impossible perfection.'
-    }
-    if (sId === 'IMG_075') {
-      return 'In the center foreground, @{Julian Vaelgard} settling cross-legged onto the wide white marble bench, resting his palms lightly on his knees as he prepares to focus on his spiritual core.'
-    }
-    if (sId === 'IMG_076') {
-      return 'In the center foreground, @{Julian Vaelgard} seated in tranquil meditation on the garden stone seat with closed eyes, surrounded by the palace colonnade as he reflects on his centuries of blade mastery.'
-    }
-    if (sId === 'IMG_077') {
-      return 'In the center foreground, @{Julian Vaelgard} maintaining his meditative posture upon the polished bench, surrounded by gentle azure light motes as harmonious sapphire energy flows through his radiant meridians.'
-    }
-    if (sId === 'IMG_078') {
-      return 'In the center foreground, @{Julian Vaelgard} resting calmly atop the marble seating, a radiant spark of sapphire light igniting within his chest as arcane vitality radiates outward through his aura.'
-    }
-    if (sId === 'IMG_079') {
-      return 'In the center foreground, @{Julian Vaelgard} sitting poised upon the courtyard bench, spiritual perception revealing a magnificent primordial mana root glowing with brilliant azure crystalline light within his core.'
-    }
-    if (sId === 'IMG_080') {
-      return 'In the center foreground, @{Julian Vaelgard} positioned quietly on the white bench, his silver eyes snapping open in profound astonishment glowing with faint sapphire light as he senses the supreme arcane inheritance of his noble body.'
-    }
-    if (sId === 'IMG_081') {
-      return 'In the center foreground, @{Julian Vaelgard} drawing in a slow breath while seated on the marble bench, ambient azure mana currents flowing effortlessly from the garden into his lungs and core with zero resistance.'
-    }
-    if (sId === 'IMG_082') {
-      return 'In the center foreground, @{Julian Vaelgard} opening his palms from his seated position on the bench, miniature shimmering azure mana motes swirling like glowing fireflies in gentle orbit above his hands.'
-    }
-    if (sId === 'IMG_083') {
-      return 'In the center foreground, @{Julian Vaelgard} standing by the marble colonnade balustrade, letting out a quiet dry laugh of utter wonder at the universe\'s irony as a single miniature azure mana swirl floats above his palm.'
-    }
-    if (sId === 'IMG_084') {
-      return 'In the center foreground, @{Julian Vaelgard} standing at the balustrade, a sharp arcane resonance awakening within his silver pupils as supreme mana-sight activates in response to the celestial mana flow.'
-    }
-    if (sId === 'IMG_145') {
-      return 'In the center foreground, @{Master Swordsman Kael} presenting the full-bodied humanoid @{Enchanted Iron-Wood Practice Dummy} automaton golem standing upright on its octagonal stone dais, whilst @{Julian Vaelgard} watches with calm interest holding @{Vaelgard Silver Training Rapier}.'
-    }
-    if (sId === 'IMG_148') {
-      return 'A glowing translucent spherical dome of bronze defensive mana erupts outward from the octagonal stone pedestal, completely enclosing the full-bodied humanoid @{Enchanted Iron-Wood Practice Dummy} automaton golem in a crackling protective shield.'
-    }
-    if (sId === 'IMG_167') {
-      return 'With a thunderous resounding crack echoing across the arena, the full-bodied humanoid @{Enchanted Iron-Wood Practice Dummy} automaton golem splits cleanly in two halves down its vertical axis.'
-    }
-    if (sId === 'IMG_168') {
-      return 'The two cleaved halves of the enchanted iron-wood humanoid golem tumble outward onto the dark obsidian flagstones, raising a pale cloud of sawdust into the air.'
-    }
-    if (sId === 'IMG_172') {
-      return 'In the center foreground, @{Julian Vaelgard} standing composed holding @{Wooden Practice Rod}, while in the background the bundle of practice bokken slips from @{Master Swordsman Kael}\'s numb arm, tumbling onto the obsidian stones as Kael stares in complete shock.'
-    }
-  }
-  res = res.replace(/\bwheeling out a heavy practice dummy\b/gi, 'presenting the full-bodied humanoid @{Enchanted Iron-Wood Practice Dummy} automaton golem')
-  res = res.replace(/\bthe heavy iron-wood practice dummy\b/gi, 'the full-bodied humanoid @{Enchanted Iron-Wood Practice Dummy} automaton golem')
-  res = res.replace(/\bthe solid iron-wood practice dummy\b/gi, 'the full-bodied humanoid @{Enchanted Iron-Wood Practice Dummy} automaton golem')
-  res = res.replace(/\bthe iron-wood practice dummy\b/gi, 'the full-bodied humanoid @{Enchanted Iron-Wood Practice Dummy} automaton golem')
-  res = res.replace(/\bthe iron-wood dummy\b/gi, 'the full-bodied humanoid @{Enchanted Iron-Wood Practice Dummy} automaton golem')
-  res = res.replace(/\bthe practice dummy\b/gi, 'the full-bodied humanoid @{Enchanted Iron-Wood Practice Dummy} automaton golem')
-  res = res.replace(/\bhis noble parents\b/gi, '@{Duke Gerald Vaelgard} and @{Duchess Eleanor Vaelgard}')
-  res = res.replace(/\bhis parents\b/gi, '@{Duke Gerald Vaelgard} and @{Duchess Eleanor Vaelgard}')
-  res = res.replace(/\bthanking his parents\b/gi, 'thanking @{Duke Gerald Vaelgard} and @{Duchess Eleanor Vaelgard}')
-  res = res.replace(/\backnowledging his parents\b/gi, 'acknowledging @{Duke Gerald Vaelgard} and @{Duchess Eleanor Vaelgard}')
-  res = res.replace(/\bwatching his parents\b/gi, 'watching @{Duke Gerald Vaelgard} and @{Duchess Eleanor Vaelgard}')
-  res = res.replace(/\bthe ancient sword saint who once lacked magic\b/gi, '@{Julian Vaelgard}')
-  res = res.replace(/\bthe seven-year-old boy's\b/gi, "@{Julian Vaelgard}'s")
-  res = res.replace(/\ba grandmaster who had fought a thousand wars\b/gi, 'an undefeated supreme master')
-  res = res.replace(/\bthe veteran swordsman's\b/gi, "@{Master Swordsman Kael}'s")
-  res = res.replace(/\bthe veteran swordsman\b/gi, '@{Master Swordsman Kael}')
-  res = res.replace(/\bveteran swordsman\b/gi, '@{Master Swordsman Kael}')
-  res = res.replace(/\bthe young heir's\b/gi, "@{Julian Vaelgard}'s")
-  res = res.replace(/\bthe young heir\b/gi, '@{Julian Vaelgard}')
-  res = res.replace(/\byoung heir\b/gi, '@{Julian Vaelgard}')
-  res = res.replace(/\bthe young boy's\b/gi, "@{Julian Vaelgard}'s")
-  res = res.replace(/\bthe young boy\b/gi, '@{Julian Vaelgard}')
-  res = res.replace(/\byoung boy\b/gi, '@{Julian Vaelgard}')
-  res = res.replace(/\bthe boy's\b/gi, "@{Julian Vaelgard}'s")
-  res = res.replace(/\bthe boy\b/gi, '@{Julian Vaelgard}')
-  res = res.replace(/\bhis son's\b/gi, "@{Julian Vaelgard}'s")
-  res = res.replace(/\bhis son\b/gi, '@{Julian Vaelgard}')
-  res = res.replace(/\bbeyond any ordinary child\b/gi, 'beyond any ordinary peer')
-  res = res.replace(/\bordinary child\b/gi, 'ordinary peer')
-  res = res.replace(/\bin a boy so young\b/gi, 'in @{Julian Vaelgard}')
-  res = res.replace(/\bthe archmage's\b/gi, "@{Duchess Eleanor Vaelgard}'s")
-  res = res.replace(/\bthe archmage\b/gi, '@{Duchess Eleanor Vaelgard}')
-  res = res.replace(/\bhis small head held high\b/gi, 'holding his posture high')
-  res = res.replace(/\bhis small head\b/gi, 'holding his posture high')
-  res = res.replace(/\bsmall head\b/gi, 'poised posture')
-  res = res.replace(/\bsmall hands\b/gi, 'hands')
-  res = res.replace(/\bsmall frame\b/gi, 'slender frame')
-  res = res.replace(/\btightening the silver clasp at his collar\b/gi, 'fastening the silver clasp of his doublet')
-  res = res.replace(/\bclasp at his collar\b/gi, 'clasp of his doublet')
-  res = res.replace(/\bat his collar\b/gi, 'at his neckline')
+function sanitizeActionLayer(act) {
+  let res = String(act || '').trim()
   if (franchise.format === '16:9') {
     res = flattenToSinglePanel(res)
-    res = res.replace(/(In the center foreground,[^.]*?)(?:,\s*@\{Julian Vaelgard\}|\s+whilst\s+@\{Julian Vaelgard\})/i, '$1, whilst he')
   }
   return res
 }
@@ -502,6 +436,8 @@ let prevLens2 = ''
 let currentBatchLenses = new Set()
 
 const compiledSceneNodes = []
+const compiledPromptWordCounts = []
+let prevCompiledZoneId = null
 
 for (let i = 0; i < sceneIds.length; i++) {
   if (i % 24 === 0) {
@@ -513,9 +449,11 @@ for (let i = 0; i < sceneIds.length; i++) {
   const header = scriptHeaders.get(sId) || {
     zone: parsedScene.zone || Object.keys(zones)[0],
     stage: 'interaction',
+    beat: plateBeatMap.get(sId) || '',
     actor: defaultActor,
     cast: parsedScene.charRefs || [defaultActor],
     props: parsedScene.itemRefs || [],
+    propBindings: (parsedScene.itemRefs || []).map(p => ({ owner: null, prop: p, raw: p })),
     techStage: 'ep01_stage1',
     planTalk: false
   }
@@ -526,21 +464,16 @@ for (let i = 0; i < sceneIds.length; i++) {
   const activeCast = (header.stage === 'establishing' || (header.cast && header.cast.length === 0))
     ? []
     : (header.cast && header.cast.length > 0 ? header.cast : (parsedScene.charRefs || []).filter(r => {
-        const cleanR = r.replace(/[@{}]/g, '').trim().toLowerCase()
-        const ent = Object.values(entities).find(e =>
-          (e.name || '').toLowerCase() === cleanR ||
-          (e.token || '').replace(/^@\{|\}$/g, '').trim().toLowerCase() === cleanR ||
-          e.id.toLowerCase() === cleanR
-        )
+        const ent = findVaultEntity(r)
         return !ent || (ent.kind !== 'location' && ent.kind !== 'item')
       }))
 
-  // Ensure minor index 0
+  // Ensure minor (age_class === 'minor') sorts to Index 0 (100% data-driven)
   activeCast.sort((a, b) => {
-    const aLower = a.toLowerCase()
-    const bLower = b.toLowerCase()
-    const aIsMinor = aLower.includes('ace') || aLower.includes('maya') || aLower.includes('minor')
-    const bIsMinor = bLower.includes('ace') || bLower.includes('maya') || bLower.includes('minor')
+    const entA = findVaultEntity(a)
+    const entB = findVaultEntity(b)
+    const aIsMinor = entA?.age_class === 'minor'
+    const bIsMinor = entB?.age_class === 'minor'
     if (aIsMinor && !bIsMinor) return -1
     if (!aIsMinor && bIsMinor) return 1
     return 0
@@ -548,14 +481,16 @@ for (let i = 0; i < sceneIds.length; i++) {
 
   const toneConfig = getToneDrivenTierAndLayout(header, scriptClauses.get(sId) || '', activeCast.length)
   let tier = parsedScene.tier || toneConfig.tier
+  const hasCombatBeat = COMBAT_BEATS.has(String(header.beat || '').toUpperCase())
   // Safety override: if scene was tagged Tier C but stage is dialogue/interaction with zero combat, downgrade to Tier B
   if (tier === 'C' && (header.stage === 'dialogue' || header.stage === 'interaction' || header.stage === 'establishing')) {
     const clauseText = (scriptClauses.get(sId) || '').toLowerCase()
-    const hasCombat = /\b(?:slash|punched|punches|punching|striking|shatters|shattering|blasts|blasting|erupts|erupting|explodes|exploding|smashes|smashing|cleaves|cleaving|dodges|dodging|counters|countering|swings|swinging|crushes|crushing|battles|battling|ignites|igniting|vaporizes|vaporizing|spews|spewing|slams|slamming|tears|tearing|dissolves|dissolving|freezes|freezing|flicks|flicking|shears|shearing|sweeps|sweeping|dives|diving)\b/i.test(clauseText)
-    if (!hasCombat || sId === 'IMG_063') {
+    const hasCombat = hasCombatBeat || /\b(?:slash|punched|punches|punching|striking|shatters|shattering|blasts|blasting|erupts|erupting|explodes|exploding|smashes|smashing|cleaves|cleaving|dodges|dodging|counters|countering|swings|swinging|crushes|crushing|battles|battling|ignites|igniting|vaporizes|vaporizing|spews|spewing|slams|slamming|tears|tearing|dissolves|dissolving|freezes|freezing|flicks|flicking|shears|shearing|sweeps|sweeping|dives|diving)\b/i.test(clauseText)
+    if (!hasCombat) {
       tier = 'B'
     }
   }
+  const isCombatBeat = (header.stage || '').toLowerCase() === 'combat' || hasCombatBeat || tier === 'C'
   let layout = parsedScene.layout
   if (franchise.format === '16:9') {
     if (!layout || layout.includes('Dual-panel') || layout.includes('split strip') || layout.includes('Three-panel') || layout.includes('strip')) {
@@ -618,13 +553,19 @@ for (let i = 0; i < sceneIds.length; i++) {
       ? 'establishing'
       : isActorGrounded
         ? 'grounded'
-        : tier === 'C'
+        : isCombatBeat
           ? 'combat'
           : activeCast.length >= 2
             ? 'interaction'
             : 'solo'
   const palette = LENS_PALETTES[paletteKey] || LENS_PALETTES.solo
   const normLens = l => String(l || '').trim().toLowerCase()
+  if (isCombatBeat && /\bdialogue\b/i.test(lens)) {
+    const combatPalette = LENS_PALETTES.combat
+    const unusedCombat = combatPalette.find(p => !currentBatchLenses.has(normLens(p)) && normLens(p) !== normLens(prevLens1))
+    const fallbackCombat = combatPalette[(i + currentBatchLenses.size) % combatPalette.length]
+    lens = unusedCombat || (normLens(fallbackCombat) !== normLens(prevLens1) ? fallbackCombat : combatPalette.find(p => normLens(p) !== normLens(prevLens1)) || combatPalette[0])
+  }
   if (
     (normLens(lens) === normLens(prevLens1) && normLens(lens) === normLens(prevLens2)) ||
     (normLens(lens) === normLens(prevLens1) && currentBatchLenses.size < 8)
@@ -649,12 +590,21 @@ for (let i = 0; i < sceneIds.length; i++) {
   }
 
   // 1. Layer 1: Framing & Style
-  const baseStyle = franchise.style?.base || 'Bright high-fantasy Korean manhwa webtoon art style, sharp clean black ink linework, vibrant cel shading'
+  const rawBaseStyle = franchise.style?.base || 'Bright high-fantasy Korean manhwa webtoon art style, sharp clean black ink linework, vibrant cel shading'
+  const leanStyleBase = franchise.style?.lean_base || (
+    rawBaseStyle.split(/\s+/).length <= 14 && /manhwa webtoon art style/i.test(rawBaseStyle)
+      ? rawBaseStyle
+      : '2D Korean manhwa webtoon art style, sharp ink linework, vibrant cel shading'
+  )
   const aspectToken = franchise.aspect_token || 'horizontal 16:9'
-  const layer1 = `${baseStyle}, ${aspectToken}, ${lens}`
+  const aspectFullBleed = (franchise.format === '16:9' || /16:9/i.test(aspectToken))
+    ? `${aspectToken} full-bleed borderless edge-to-edge`
+    : aspectToken
+  const safeLens = String(lens || '').replace(/\b(?:ultra-wide\s+panoramic|ultra-wide|panoramic)\b/gi, 'wide full-bleed').replace(/\s{2,}/g, ' ').trim()
+  const layer1 = `${isLeanMode ? leanStyleBase : rawBaseStyle}, ${aspectFullBleed}, ${safeLens}`
 
-  // 1. Sanitize action layer from parsedScene or script
-  actionLayer = sanitizeActionLayer(actionLayer || (scriptClauses.get(sId) || ''), sId)
+  // Sanitize action layer from parsedScene or script
+  actionLayer = sanitizeActionLayer(actionLayer || (scriptClauses.get(sId) || ''))
 
   // 2. Layer 2: Characters & Props (Resolve stationary/handheld props BEFORE building character DNA so wielder holds weapon directly)
   const charDnaBlocks = []
@@ -662,202 +612,344 @@ for (let i = 0; i < sceneIds.length; i++) {
   const sceneDnaHashes = {}
   const { entityStates } = PromptDnaCompiler.replayLedgerState(entities, zones, parsedLedgerEvents, sceneNum)
 
+  const livingCast = activeCast.filter(cTok => {
+    const ent = findVaultEntity(cTok)
+    return !ent || (ent.kind !== 'location' && ent.kind !== 'item')
+  })
+
   const stationaryProps = []
   const handheldProps = []
   const sheathedLayer4Appends = []
-  if (header.props?.length > 0) {
-    for (const pToken of header.props) {
-      const cleanProp = pToken.replace(/[@{}]/g, '').trim()
+  const headerPropBindings = Array.isArray(header.propBindings) && header.propBindings.length > 0
+    ? header.propBindings
+    : (header.props || []).map(p => ({ owner: null, prop: String(p).replace(/^@\{?|\}?$/g, '').trim(), raw: p }))
+
+  if (headerPropBindings.length > 0) {
+    for (const binding of headerPropBindings) {
+      const cleanProp = binding.prop.replace(/[@{}]/g, '').trim()
       const cleanPropLower = cleanProp.toLowerCase()
       const cleanPropSlug = cleanPropLower.replace(/[^a-z0-9]+/g, '_')
-      const propEnt = Object.values(entities).find(e =>
-        (e.name && e.name.toLowerCase() === cleanPropLower) ||
-        (e.token && e.token.replace(/^@\{|\}$/g, '').toLowerCase() === cleanPropLower) ||
-        (e.aliases || []).some(a => a.toLowerCase() === cleanPropLower) ||
-        (e.id && e.id.toLowerCase() === cleanPropSlug)
-      ) || Object.values(entities).find(e =>
-        (e.token && e.token.toLowerCase().includes(cleanPropLower))
-      ) || legacyItems.find(it =>
+      const propEnt = findVaultEntity(cleanProp) || legacyItems.find(it =>
         (it.name && it.name.toLowerCase() === cleanPropLower) ||
         (it.aliases || []).some(a => a.toLowerCase() === cleanPropLower) ||
         it.id === cleanPropSlug
       )
 
+      const canonicalName = propEnt?.name || cleanProp
+      const canonicalToken = propEnt?.token || `@{${canonicalName}}`
       const propIdKey = propEnt?.id || cleanPropSlug
-      const rawPropDna = (propEnt?.dna || propEnt?.visual_dna || propEnt?.description || cleanProp).replace(/^@\{[^}]+\},\s*/, '')
+      const useLeanProp = isLeanMode && typeof propEnt?.scene_anchor === 'string' && propEnt.scene_anchor.trim().length > 0
+      const rawPropDna = (useLeanProp
+        ? propEnt.scene_anchor
+        : (propEnt?.dna || propEnt?.visual_dna || propEnt?.description || canonicalName)
+      ).replace(/^@\{[^}]+\},\s*/, '').trim().replace(/\.$/, '')
       const propOverride = PromptDnaCompiler.applyPropTimelineOverride(rawPropDna, propIdKey, sceneNum, activeTimelineOverrides)
       if (propOverride.layer4Append) {
-        sheathedLayer4Appends.push({ token: `@{${cleanProp}}`, append: propOverride.layer4Append })
+        sheathedLayer4Appends.push({ token: canonicalToken, append: propOverride.layer4Append })
       }
 
-      const isStationary = activeCast.length === 0 ||
+      const isStationary = livingCast.length === 0 ||
         (header.stage && header.stage.toLowerCase() === 'prop') ||
         (propEnt?.placement === 'stationary') ||
+        (propEnt?.kind === 'location') ||
         propOverride.forbidHolding ||
-        /\b(?:dummy|target|pedestal|monolith|bench|monument|stele|hud|interface|formation|sedan)\b/i.test(cleanProp)
+        /\b(?:dummy|target|pedestal|monolith|bench|monument|stele|hud|interface|formation|sedan|statue|altar|pillar)\b/i.test(canonicalName)
+
+      if (propEnt?.id && (propEnt?.scene_anchor || propEnt?.dna)) {
+        const hashSource = useLeanProp ? `${propEnt.token}, ${propEnt.scene_anchor}` : `${propEnt.token}, ${propEnt.dna}`
+        sceneDnaHashes[propEnt.id] = PromptDnaCompiler.sha256(hashSource, 12)
+      }
 
       if (isStationary) {
-        if (propEnt?.id && propEnt?.dna) {
-          sceneDnaHashes[propEnt.id] = PromptDnaCompiler.sha256(`${propEnt.token}, ${propEnt.dna}`, 12)
-        }
-        stationaryProps.push({ token: `@{${cleanProp}}`, name: cleanProp, ent: propEnt, overriddenDna: propOverride.dna, isDamaged: propOverride.isDamaged, forbidHolding: propOverride.forbidHolding })
+        stationaryProps.push({
+          token: canonicalToken,
+          name: canonicalName,
+          propIdKey,
+          ent: propEnt,
+          overriddenDna: propOverride.dna,
+          isDamaged: propOverride.isDamaged,
+          forbidHolding: propOverride.forbidHolding
+        })
       } else {
-        if (propEnt?.id && propEnt?.dna) {
-          sceneDnaHashes[propEnt.id] = PromptDnaCompiler.sha256(`${propEnt.token}, ${propEnt.dna}`, 12)
-        }
-        handheldProps.push({ token: `@{${cleanProp}}`, name: cleanProp, ent: propEnt, overriddenDna: propOverride.dna })
+        handheldProps.push({
+          token: canonicalToken,
+          name: canonicalName,
+          propIdKey,
+          inlineOwner: binding.owner || null,
+          ent: propEnt,
+          overriddenDna: propOverride.dna
+        })
       }
     }
   }
 
   const heldWeaponProps = handheldProps
-    .filter(hp => /\b(?:rapier|sword|greatsword|greatblade|greataxe|blade|staff|wand|dagger|spear|bow|longbow|axe|halberd|polearm|scythe|lance|hammer)\b/i.test(hp.name))
-  const heldWeaponTokens = heldWeaponProps.map(hp => hp.token)
+    .filter(hp => WEAPON_NAME_REGEX.test(hp.name))
 
-  /**
-   * Common-sense weapon grip phrasing based on prop scale/DNA and scene posture.
-   */
-  const buildWeaponGripClause = (weaponProps, actText = '') => {
-    const tokens = weaponProps.map(hp => hp.token).join(' and ')
-    const isResting = /\b(?:resting|planted|sheathed|at (?:his|her) side|tip (?:against|on)|lowered)\b/i.test(actText)
+  const buildWeaponGripClause = (weaponProps, actText = '', includeAnchor = false, lensStr = '') => {
+    const formatProp = hp => includeAnchor && hp.overriddenDna
+      ? `${hp.token} (${hp.overriddenDna})`
+      : hp.token
+    const tokens = weaponProps.map(formatProp).join(' and ')
+    const weaponWords = weaponProps.map(hp => hp.name.split(/\s+/).filter(w => w.length >= 4)).flat()
+    const weaponClauseCheck = clause => weaponProps.some(hp =>
+      clause.includes(hp.token) ||
+      new RegExp(`\\b${hp.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(clause)
+    ) || /\b(?:staff|blade|sword|spear|dagger|scepter)\b/i.test(clause)
+    const rawClauses = String(actText || '')
+      .split(/[.;]|,\s*|\b(?:while|as\s+(?:he|she|they)|keeping)\b/i)
+      .map(s => s.trim())
+      .filter(Boolean)
+    const weaponClauses = rawClauses.filter(weaponClauseCheck)
+    const localAct = (weaponClauses.length > 0 ? weaponClauses.join(' ; ') : String(actText || ''))
+      .replace(/\b(?:bruised|injured|wounded)\s+(?:torn-sleeved\s+)?left\s+arm\s+(?:pressed|tucked|held\s+braced|hanging)\b/gi, ' ')
+    const isResting = /\b(?:resting\s+@\{|resting\s+(?:the\s+)?[a-z]+\s+at\s+(?:his|her)\s+side|at\s+(?:his|her)\s+side|sheathed|tip\s+lowered|leans\s+@\{)\b/i.test(localAct)
     if (isResting) {
-      return `resting ${tokens} steadily at side`
+      return `resting ${tokens} at side`
     }
     const isTwoHanded = weaponProps.some(hp => {
       const dnaBlob = `${hp.name} ${hp.ent?.grip_style || ''} ${hp.ent?.dna || ''} ${hp.ent?.visual_dna || ''}`
       return /\b(?:two-handed|two handed|greatsword|greatblade|greataxe|halberd|polearm|scythe|longbow|colossal|massive)\b/i.test(dnaBlob)
-    })
+    }) || /\b(?:with|in)\s+both\s+(?:[a-z-]+\s+)?hands?\b|\bboth\s+(?:gloved\s+)?(?:hands|palms)\b[^.?!]{0,45}(?:@\{Carved|staff|blade|sword)/i.test(localAct)
     if (isTwoHanded) {
-      return `wielding ${tokens} steadily with both hands`
+      return `wielding ${tokens} with both hands`
     }
-    const isDual = weaponProps.length >= 2 || weaponProps.some(hp => /\b(?:twin|dual|pair)\b/i.test(`${hp.name} ${hp.ent?.dna || ''}`))
+    const isDual = weaponProps.length >= 2 || weaponProps.some(hp => hp.ent?.dual_wield === true || /\b(?:twin|dual|pair)\b/i.test(`${hp.name} ${hp.ent?.dna || ''} ${hp.ent?.scene_anchor || ''}`))
     if (isDual) {
-      return `wielding ${tokens} in both hands`
+      const isFingertipCast = /\b(?:arcane\s+needles?|laser-needles?|magic\s+darts?|fingertip|outstretched|flicks|flicking)\b/i.test(actText) ||
+        /\b(?:fires?|firing|casts?|casting|shoots?|shooting|launches?|launching|condenses?|condensing)\b[^.?!]*\b(?:needles?|darts?)\b/i.test(actText)
+      if (isFingertipCast) {
+        return weaponProps.length >= 2
+          ? `gripping ${formatProp(weaponProps[0])} in right hand (${weaponProps.slice(1).map(formatProp).join(', ')} stowed), bare left palm raised to cast`
+          : `gripping one ${tokens} in right hand, bare left palm raised to cast`
+      }
+      const isClosePortrait = /\b(?:85mm|65mm|50mm)\b/i.test(lensStr) && /\b(?:portrait|shallow-depth|close-up)\b/i.test(lensStr) && !/\b(?:weapon-clash|action)\b/i.test(lensStr)
+      const waistSeparation = isClosePortrait ? ', hands spaced forward beside waist' : ''
+      return weaponProps.length >= 2
+        ? `gripping ${formatProp(weaponProps[0])} in right hand and ${weaponProps.slice(1).map(formatProp).join(' and ')} in left hand${waistSeparation}`
+        : `gripping one ${formatProp(weaponProps[0])} in right hand and one ${weaponProps[0].token} in left hand${waistSeparation}`
     }
-    return `holding ${tokens} steadily in right hand`
+    if (/\b(?:right\s+(?:hand|arm|palm|fingers|grip)|intact\s+right\s+(?:hand|arm)|in\s+(?:his|her)\s+(?:[a-z-]+\s+){0,2}right\s+(?:hand|arm|palm|fingers))\b/i.test(localAct)) {
+      return `holding ${tokens} in right hand`
+    }
+    if (/\b(?:in|under|with|gripping\s+with)\s+(?:his|her)?\s*(?:[a-z-]+\s+){0,3}left\s+(?:hand|arm|forearm|palm|grip)\b/i.test(localAct)) {
+      return `holding ${tokens} in left hand`
+    }
+    return `holding ${tokens} in right hand`
   }
 
+  const matchCastMember = (rawOwner = '') => {
+    if (!rawOwner) return null
+    const ownerClean = String(rawOwner).replace(/^@\{?|\}?$/g, '').trim().toLowerCase()
+    const ownerEnt = findVaultEntity(ownerClean)
+    const matchedCast = livingCast.find(cTok => {
+      const cClean = cTok.replace(/^@\{?|\}?$/g, '').trim().toLowerCase()
+      const cEnt = findVaultEntity(cClean)
+      return cClean === ownerClean ||
+        (ownerEnt && cEnt && ownerEnt.id === cEnt.id) ||
+        (ownerEnt && ownerEnt.id.toLowerCase() === cClean) ||
+        (cEnt && cEnt.id.toLowerCase() === ownerClean)
+    })
+    if (!matchedCast) return null
+    const cleanCast = matchedCast.replace(/^@\{?|\}?$/g, '').trim()
+    return `@{${cleanCast}}`
+  }
+
+  /**
+   * Strict 4-Tier Explicit Prop Ownership Contract (zero verbPat regex guessing):
+   *   1. Inline @{Owner}:@{Prop} header binding
+   *   2. ent.owner in vault/entities.json
+   *   3. state_events.jsonl held_weapon
+   *   4. Sole living actor when livingCast.length === 1
+   * Fatal compile error if a handheld prop has NO resolved owner in a multi-character scene.
+   */
   const findExplicitPropHolder = (hp) => {
-    const escProp = (hp.name || hp.token.replace(/[@{}]/g, '').trim()).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-    const propPat = `(?:@\\{${escProp}\\}|\\b${escProp}\\b)`
-    const verbPat = `(?:hold(?:s|ing)?|grip(?:s|ping)?|stead(?:y|ies|ying)|rais(?:e|es|ing)|scan(?:s|ning)?|tap(?:s|ping)?|clutch(?:es|ing)?|carr(?:y|ies|ying)|inspect(?:s|ing)?|lift(?:s|ing)?|channel(?:s|ing)?)`
-    for (const cTok of activeCast) {
-      const cName = cTok.replace(/[@{}]/g, '').trim()
-      const escChar = cName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-      const re = new RegExp(`(?:@\\{${escChar}\\}|\\b${escChar}\\b)[^.@!?]{0,80}?\\b${verbPat}\\b[^.!?]{0,60}?${propPat}`, 'i')
-      if (re.test(actionText || '')) {
-        return cTok.startsWith('@{') ? cTok : `@{${cName}}`
+    // 1. Explicit inline @{Owner}:@{Prop} binding from script header
+    if (hp.inlineOwner) {
+      const matched = matchCastMember(hp.inlineOwner)
+      if (matched) return matched
+    }
+
+    // 2. Explicit Vault `owner` binding in vault/entities.json
+    if (hp.ent?.owner) {
+      const matched = matchCastMember(hp.ent.owner)
+      if (matched) return matched
+    }
+
+    // 3. Explicit state_events.jsonl `held_weapon` binding
+    const propSlug = hp.name.toLowerCase().replace(/[^a-z0-9]+/g, '_')
+    for (const [entId, st] of Object.entries(entityStates)) {
+      if (st?.held_weapon && (st.held_weapon === hp.propIdKey || st.held_weapon === propSlug)) {
+        const matched = matchCastMember(entId)
+        if (matched) return matched
       }
     }
+
+    // 4. Sole living actor fallback
+    if (livingCast.length === 1) {
+      const cleanCast = livingCast[0].replace(/^@\{?|\}?$/g, '').trim()
+      return `@{${cleanCast}}`
+    }
+
     return null
   }
 
   const propHolderMap = new Map()
   for (const hp of handheldProps) {
-    propHolderMap.set(hp.token, findExplicitPropHolder(hp))
+    const resolvedOwner = findExplicitPropHolder(hp)
+    if (!resolvedOwner && livingCast.length >= 2) {
+      console.error(
+        `\x1b[31m[FATAL PROP OWNERSHIP]\x1b[0m Scene ${sId}: Handheld prop ${hp.token} has NO resolved owner in multi-character scene [${livingCast.join(', ')}]. Set "owner" in vault/entities.json, use inline "@{Owner}:${hp.token}" in PROPS, or declare held_weapon in state_events.jsonl.`
+      )
+      process.exit(1)
+    }
+    propHolderMap.set(hp.token, resolvedOwner)
   }
+
+  const boundHandheldTokens = new Set()
+  const isRingOrWearable = name => /\b(?:ring|signet|amulet|pendant|bracelet|necklace|circlet|crown|medallion|brooch|pin|badge|crest|insignia)\b/i.test(name)
 
   for (const cToken of activeCast) {
     const cleanName = cToken.replace(/[@{}]/g, '').trim()
-    const ent = Object.values(entities).find(e =>
-      (e.token && e.token.toLowerCase().includes(cleanName.toLowerCase())) ||
-      (e.name && e.name.toLowerCase() === cleanName.toLowerCase()) ||
-      (e.id && e.id.toLowerCase() === cleanName.toLowerCase())
-    )
+    const ent = findVaultEntity(cleanName)
 
     if (ent) {
       castEntities.push(ent)
       if (ent.kind === 'character' || ent.kind === 'creature') {
-        const comp = PromptDnaCompiler.compileEntityBlock(ent, entityStates[ent.id] || {})
+        const comp = PromptDnaCompiler.compileEntityBlock(ent, entityStates[ent.id] || {}, null, { lean: false })
         sceneDnaHashes[ent.id] = comp.dnaHash
         let block = PromptDnaCompiler.applyEntityTimelineOverride(comp.compiledBlock, ent.id, sceneNum, activeTimelineOverrides).block
-        const entHeld = entityStates[ent.id]?.held_weapon
-        const activePropWindows = (worldState?.prop_continuity_windows || []).filter(w => {
-          const fromN = PromptDnaCompiler.sceneNumberFromId(w.from_scene || '')
-          const toN = PromptDnaCompiler.sceneNumberFromId(w.to_scene || '')
-          return sceneNum >= fromN && sceneNum <= toN
-        })
-        const isDesignatedHolder = activePropWindows.some(w => w.holder_id === ent.id) || (entHeld && entHeld !== 'none')
-        const sceneHasWeaponProp = (header.props || []).some(p => /\b(?:rapier|sword|greatsword|blade|staff|wand|dagger|spear|bow|axe)\b/i.test(p))
-
-        // Legacy EP01 unarmed check, plus universal entity-bound unarmed or wielder-grip lock
-        if (cleanName.toLowerCase().includes('julian') && ((episodeId.toUpperCase().startsWith('EP01') && sceneNum < 140) || (!sceneHasWeaponProp && (!entHeld || entHeld === 'none')))) {
-          if (!block.toLowerCase().includes('unarmed noble attire')) {
-            block += `, ${UNARMED_JULIAN_TAIL}`
-          }
-        } else if (ent.kind === 'character' && sceneHasWeaponProp && isDesignatedHolder && heldWeaponProps.length > 0) {
-          if (!/\bgripping\b|\bholding\b|\bwielding\b|\bresting\b/i.test(block)) {
-            block += `, ${buildWeaponGripClause(heldWeaponProps, actionText)}`
-          }
-        } else if (ent.kind === 'character' && sceneHasWeaponProp && !isDesignatedHolder && (!entHeld || entHeld === 'none')) {
-          if (!block.toLowerCase().includes('zero swords')) {
-            block += ', unarmed with empty bare hands, zero swords, zero held weapons'
-          }
-        } else if (ent.kind === 'character' && !sceneHasWeaponProp && (!entHeld || entHeld === 'none')) {
-          if (handheldProps.length > 0) {
-            const heldByThisChar = handheldProps.filter(hp => {
-              const holderTok = propHolderMap.get(hp.token)
-              return holderTok && holderTok.replace(/[@{}]/g, '').trim().toLowerCase() === cleanName.toLowerCase()
-            })
-            if (heldByThisChar.length > 0) {
-              block += `, holding ${heldByThisChar.map(hp => hp.token).join(' and ')}`
-            } else if (!block.toLowerCase().includes('empty hands')) {
-              block += ', empty hands with zero held props or weapons'
-            }
-          } else if (!block.toLowerCase().includes('empty hands')) {
-            block += ', empty hands with zero held weapons'
+        const isCombatPruning = (livingCast.length >= 2 || (header.stage || '').toLowerCase() === 'combat') && !/\b(?:wide|full[- ]body|establishing)\b/i.test(lens)
+        if (ent.kind === 'character' && isCombatPruning) {
+          block = pruneToCombatSilhouetteDna(block, ent)
+        }
+        if (ent.kind === 'creature' && typeof ent.silhouette === 'string' && ent.silhouette.trim()) {
+          const sil = ent.silhouette.trim()
+          if (!block.toLowerCase().includes(sil.toLowerCase())) {
+            block = `${sil}, ${block}`
           }
         }
-        // Prevent glove attribute bleeding across multi-character scenes
-        if (ent.kind === 'character' && activeCast.length >= 2 && !/\bgloves?\b/i.test(block)) {
-          block += /\bungloved\b/i.test(block) ? ', zero gloves' : ', bare ungloved hands, zero gloves'
+        const entHeld = entityStates[ent.id]?.held_weapon
+        const ownedProps = handheldProps.filter(hp => {
+          const holderTok = propHolderMap.get(hp.token)
+          if (!holderTok) return false
+          const holderClean = holderTok.replace(/^@\{?|\}?$/g, '').trim().toLowerCase()
+          const holderEnt = findVaultEntity(holderClean)
+          return holderClean === cleanName.toLowerCase() || (holderEnt && holderEnt.id === ent.id)
+        })
+        const ownedWeapons = ownedProps.filter(hp => heldWeaponProps.includes(hp))
+        const ownedNonWeapons = ownedProps.filter(hp => !heldWeaponProps.includes(hp))
+        const sceneHasWeaponProp = heldWeaponProps.length > 0
+
+        if (isLeanMode) {
+          if (ent.kind === 'character') {
+            if (ownedWeapons.length > 0) {
+              block += `, ${buildWeaponGripClause(ownedWeapons, actionText, true, lens)}`
+              ownedWeapons.forEach(hp => boundHandheldTokens.add(hp.token))
+            }
+            if (ownedNonWeapons.length > 0) {
+              const clauses = ownedNonWeapons.map(hp => {
+                boundHandheldTokens.add(hp.token)
+                const hpEsc = hp.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+                const isExplicitWear = new RegExp(`\\b(?:wear|wears|wearing|pinned)\\b[^.?!]{0,40}(?:@\\{${hpEsc}\\}|${hpEsc})`, 'i').test(actionText)
+                const isWearableHold = isRingOrWearable(hp.name) && !isExplicitWear && (
+                  new RegExp(`\\b(?:unclasp|unclasping|detaching|holding\\s+out|extends?|extending|holds?|holding|raises?|raising|lifts?|lifting|clutch|clutching)\\b[^.?!]{0,40}(?:@\\{${hpEsc}\\}|${hpEsc})`, 'i').test(actionText) ||
+                  new RegExp(`(?:@\\{${hpEsc}\\}|${hpEsc})[^.?!]{0,30}\\b(?:in\\s+(?:his|her)\\s+(?:right|left|raised)?\\s*(?:hand|palm))\\b`, 'i').test(actionText)
+                )
+                const verb = isRingOrWearable(hp.name) && !isWearableHold ? 'wearing' : 'holding'
+                return hp.overriddenDna ? `${verb} ${hp.token} (${hp.overriddenDna})` : `${verb} ${hp.token}`
+              })
+              block += `, ${clauses.join(', ')}`
+            }
+            if (ownedWeapons.length === 0 && sceneHasWeaponProp && (!entHeld || entHeld === 'none')) {
+              const hasOutfitHandItem = /\b(?:holding|carrying)\b[^,;]*\b(?:wand|shield)\b/i.test(block)
+              if (hasOutfitHandItem) {
+                if (!/\bzero swords\b/i.test(block)) block += ', zero swords'
+              } else if (!/\bunarmed\b|\bzero swords\b/i.test(block)) {
+                block += ', unarmed empty hands, zero swords'
+              }
+            }
+          }
+        } else {
+          // Legacy verbose mode
+          const activePropWindows = (worldState?.prop_continuity_windows || []).filter(w => {
+            const fromN = PromptDnaCompiler.sceneNumberFromId(w.from_scene || '')
+            const toN = PromptDnaCompiler.sceneNumberFromId(w.to_scene || '')
+            return sceneNum >= fromN && sceneNum <= toN
+          })
+          const isDesignatedHolder = ownedWeapons.length > 0 || activePropWindows.some(w => w.holder_id === ent.id) || (entHeld && entHeld !== 'none')
+
+          if (ent.kind === 'character' && sceneHasWeaponProp && isDesignatedHolder && ownedWeapons.length > 0) {
+            if (!/\bgripping\b|\bholding\b|\bwielding\b|\bresting\b/i.test(block)) {
+              block += `, ${buildWeaponGripClause(ownedWeapons, actionText, false, lens)}`
+            }
+          } else if (ent.kind === 'character' && sceneHasWeaponProp && !isDesignatedHolder && (!entHeld || entHeld === 'none')) {
+            if (!block.toLowerCase().includes('zero swords')) {
+              block += ', unarmed with empty bare hands, zero swords, zero held weapons'
+            }
+          } else if (ent.kind === 'character' && !sceneHasWeaponProp && (!entHeld || entHeld === 'none')) {
+            if (ownedNonWeapons.length > 0) {
+              block += `, holding ${ownedNonWeapons.map(hp => hp.token).join(' and ')}`
+            } else if (!block.toLowerCase().includes('empty hands')) {
+              block += ', empty hands with zero held weapons'
+            }
+          }
+          if (ent.kind === 'character' && activeCast.length >= 2 && !/\bgloves?\b/i.test(block)) {
+            block += /\bungloved\b/i.test(block) ? ', zero gloves' : ', bare ungloved hands, zero gloves'
+          }
         }
         charDnaBlocks.push(block)
       } else {
-        let dna = ent.dna || ent.dna_prompt_anchor || ent.token
-        const overriddenProp = PromptDnaCompiler.applyPropTimelineOverride(dna.replace(/^@\{[^}]+\},\s*/, ''), ent.id, sceneNum, activeTimelineOverrides)
-        sceneDnaHashes[ent.id] = PromptDnaCompiler.sha256(`${ent.token}, ${dna}`, 12)
-        charDnaBlocks.push(`Featuring @{${cleanName}} (${overriddenProp.dna})`)
+        const rawDna = (isLeanMode && ent.scene_anchor) ? ent.scene_anchor : (ent.dna || ent.dna_prompt_anchor || ent.token)
+        const overriddenProp = PromptDnaCompiler.applyPropTimelineOverride(rawDna.replace(/^@\{[^}]+\},\s*/, ''), ent.id, sceneNum, activeTimelineOverrides)
+        sceneDnaHashes[ent.id] = PromptDnaCompiler.sha256(`${ent.token}, ${rawDna}`, 12)
+        charDnaBlocks.push(isLeanMode ? `@{${cleanName}} (${overriddenProp.dna})` : `Featuring @{${cleanName}} (${overriddenProp.dna})`)
       }
     } else {
       castEntities.push(null)
-      charDnaBlocks.push(`Featuring @{${cleanName}}`)
+      charDnaBlocks.push(isLeanMode ? `@{${cleanName}}` : `Featuring @{${cleanName}}`)
     }
   }
 
   let layer2 = ''
   if (charDnaBlocks.length > 0) {
-    layer2 = charDnaBlocks.join(', ')
+    layer2 = charDnaBlocks.join('; ')
     if (stationaryProps.length > 0) {
       for (const sp of stationaryProps) {
-        const cleanPropDna = sp.overriddenDna || (sp.ent?.dna || sp.ent?.description || sp.ent?.visual_dna || `Unheld ${sp.name}`).replace(/^@\{[^}]+\},\s*/, '')
-        layer2 += `, Featuring ${sp.token} (${cleanPropDna})`
+        const cleanPropDna = sp.overriddenDna || (sp.ent?.scene_anchor || sp.ent?.dna || sp.ent?.description || sp.ent?.visual_dna || `Unheld ${sp.name}`).replace(/^@\{[^}]+\},\s*/, '')
+        layer2 += isLeanMode ? `; ${sp.token} (${cleanPropDna})` : `, Featuring ${sp.token} (${cleanPropDna})`
       }
     }
-    if (handheldProps.length > 0) {
-      for (const hp of handheldProps) {
-        const cleanPropDna = hp.overriddenDna || (hp.ent?.dna || hp.ent?.visual_dna || hp.ent?.description || hp.name).replace(/^@\{[^}]+\},\s*/, '')
+    const unboundHandheld = handheldProps.filter(hp => !boundHandheldTokens.has(hp.token))
+    if (unboundHandheld.length > 0) {
+      for (const hp of unboundHandheld) {
+        const cleanPropDna = hp.overriddenDna || (hp.ent?.scene_anchor || hp.ent?.dna || hp.ent?.visual_dna || hp.ent?.description || hp.name).replace(/^@\{[^}]+\},\s*/, '')
         const holderToken = propHolderMap.get(hp.token)
-        if (holderToken) {
-          layer2 += `, Featuring ${hp.token} (held exclusively by ${holderToken}, ${cleanPropDna}, identical unchanging prop geometry)`
+        if (isLeanMode) {
+          layer2 += holderToken
+            ? `; ${hp.token} (held exclusively by ${holderToken}, ${cleanPropDna})`
+            : `; ${hp.token} (${cleanPropDna})`
         } else {
-          layer2 += `, Featuring ${hp.token} (${cleanPropDna}, identical unchanging prop geometry)`
+          layer2 += holderToken
+            ? `, Featuring ${hp.token} (held exclusively by ${holderToken}, ${cleanPropDna}, identical unchanging prop geometry)`
+            : `, Featuring ${hp.token} (${cleanPropDna}, identical unchanging prop geometry)`
         }
       }
     }
   } else if (stationaryProps.length > 0) {
     const propBlocks = stationaryProps.map(sp => {
-      const cleanPropDna = sp.overriddenDna || (sp.ent?.dna || sp.ent?.description || sp.ent?.visual_dna || `Unheld ${sp.name}`).replace(/^@\{[^}]+\},\s*/, '')
-      return `Featuring ${sp.token} (${cleanPropDna})`
+      const cleanPropDna = sp.overriddenDna || (sp.ent?.scene_anchor || sp.ent?.dna || sp.ent?.description || sp.ent?.visual_dna || `Unheld ${sp.name}`).replace(/^@\{[^}]+\},\s*/, '')
+      return isLeanMode ? `${sp.token} (${cleanPropDna})` : `Featuring ${sp.token} (${cleanPropDna})`
     })
     layer2 = propBlocks.join(', ')
   } else {
     layer2 = 'Completely unpopulated environment'
   }
 
-  // 3. Layer 3: Spatial Enclosure & Lighting (Dynamic Temporal Decoupling + Zone Surface Overrides)
-  const baseZoneCanon = resolveZoneCanon(sId, zoneId, zone, header, worldState)
-  const activeLightingMode = resolveSceneLighting(sId, scriptClauses.get(sId) || '', zone, worldState)
+  // 3. Layer 3: Spatial Enclosure & Lighting (Respecting Zone Interior/Subterranean Lighting + Lean Anchor)
+  const activeLightingMode = resolveSceneLighting(sId, scriptClauses.get(sId) || '', zone, worldState, zoneId)
+  const useLeanZone = isLeanMode && typeof zone.scene_anchor === 'string' && zone.scene_anchor.trim().length > 0
+  const baseZoneCanon = useLeanZone ? zone.scene_anchor : resolveZoneCanon(sId, zoneId, zone, header, worldState)
   let sanitizedCanon = sanitizeZoneCanon(baseZoneCanon, activeLightingMode)
   for (const zSurf of activeTimelineOverrides?.zone_surfaces || []) {
     if (zSurf.zone_id && zoneId.toLowerCase().includes(zSurf.zone_id.toLowerCase()) && sceneNum >= zSurf.from_scene && sceneNum <= zSurf.to_scene) {
@@ -866,24 +958,29 @@ for (let i = 0; i < sceneIds.length; i++) {
       }
     }
   }
-  const lightingPhrase = LIGHTING_PHRASES[activeLightingMode] || 'illuminated by bright natural daylight'
+  const franchiseLightingText = franchise?.style?.lighting_modes?.[activeLightingMode]?.text?.trim()
+  const lightingPhrase = franchiseLightingText || LIGHTING_PHRASES[activeLightingMode] || 'illuminated by bright natural daylight'
   const vantage = zone.vantage_rule || ''
-  const boundary = zone.boundary_tags || ''
   const windowVantage = zone.window_vantage || ''
   const locEnt = Object.values(entities).find(e => e.kind === 'location' && (e.id === zoneId || (e.aliases || []).some(a => a.toLowerCase() === zoneId.toLowerCase())))
   const zoneTokenName = locEnt ? locEnt.token.replace(/^@\{|\}$/g, '') : (zone.name || zoneId.replace(/_/g, ' '))
-  const layer3 = `Spatial Enclosure: @{${zoneTokenName}} (${sanitizedCanon}). ${lightingPhrase}${vantage ? ', ' + vantage : ''}${windowVantage ? ', ' + windowVantage : ''}${boundary ? ', ' + boundary : ''}`
+  const layer3 = isLeanMode
+    ? `Spatial Enclosure: @{${zoneTokenName}} (${sanitizedCanon}), ${lightingPhrase}`
+    : `Spatial Enclosure: @{${zoneTokenName}} (${sanitizedCanon}). ${lightingPhrase}${vantage ? ', ' + vantage : ''}${windowVantage ? ', ' + windowVantage : ''}`
 
   // 4. Layer 4: Action Layer & Guards
   if (zoneId && zoneTokenName) {
     actionLayer = actionLayer.replace(new RegExp(`@\\{${zoneId}\\}`, 'gi'), `@{${zoneTokenName}}`)
   }
+  for (const ent of Object.values(entities)) {
+    for (const sa of ent?.scriptAliases || []) {
+      const saEsc = String(sa).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      actionLayer = actionLayer.replace(new RegExp(`@\\{${saEsc}\\}`, 'gi'), ent.token)
+    }
+  }
   let layer4 = actionLayer
   if (header.planTalk && activeCast.length > 0) {
     layer4 += ` ${activeCast.join(' and ')} reviewing hand-drawn blueprints and raw mineral samples, zero finished future building.`
-  }
-  if (activeCast.some(c => c.toLowerCase().includes('lumina'))) {
-    layer4 += ' Translucent cyan holographic interface floating freely in upper-right air quadrant with zero hands touching glass.'
   }
 
   // Architectural Metaphor & Landmark Horn Insulation Guard (Anti-Landmark Mutation Law)
@@ -891,10 +988,10 @@ for (let i = 0; i < sceneIds.length; i++) {
     zoneId.includes('stele') || zoneId.includes('tower') || zoneId.includes('boardroom') ||
     zoneId.includes('plaza') || zoneId.includes('stadium') || zoneId.includes('gate') ||
     zoneId.includes('dorm') || zoneId.includes('penthouse') || zoneId.includes('suite')
-  );
+  )
   if (isArchitecturalZone && /\b(?:horn|horns|demon|fangs)\b/i.test(layer4)) {
     if (!layer4.toLowerCase().includes('zero horns')) {
-      layer4 += ' Zero horns on buildings, zero organic horns, pure monolithic architectural structure, zero demon features on architecture.'
+      layer4 += ' Zero horns on buildings, pure monolithic architecture.'
     }
   }
 
@@ -904,12 +1001,7 @@ for (let i = 0; i < sceneIds.length; i++) {
       const cleanProp = pToken.replace(/[@{}]/g, '').trim()
       const cleanLower = cleanProp.toLowerCase()
       const cleanSlug = cleanLower.replace(/[^a-z0-9]+/g, '_')
-      const matchedPropEnt = Object.values(entities).find(e =>
-        (e.name && e.name.toLowerCase() === cleanLower) ||
-        (e.token && e.token.replace(/^@\{|\}$/g, '').toLowerCase() === cleanLower) ||
-        (e.aliases || []).some(a => a.toLowerCase() === cleanLower) ||
-        (e.id && e.id.toLowerCase() === cleanSlug)
-      )
+      const matchedPropEnt = findVaultEntity(cleanProp)
       const propLock = worldState.held_props[cleanSlug] || (matchedPropEnt && worldState.held_props[matchedPropEnt.id]) || worldState.held_props[cleanLower]
       const ignoredContainers = new Set(['none', 'null', 'handheld', 'active', 'free', 'uncontained'])
       if (propLock && propLock.container && !ignoredContainers.has(String(propLock.container).toLowerCase()) && !layer4.toLowerCase().includes(String(propLock.container).toLowerCase())) {
@@ -924,7 +1016,7 @@ for (let i = 0; i < sceneIds.length; i++) {
       if (!layer4.includes(sp.token) && !(activeCast.length > 0 && /\b(?:hud|interface|stele|formation)\b/i.test(sp.name))) {
         if (sp.isDamaged) {
           layer4 += ` ${sp.token} lying broken and inert on the ground.`
-        } else if (!sp.forbidHolding) {
+        } else if (!sp.forbidHolding && !isLeanMode) {
           layer4 += ` Centered upon ${sp.token}.`
         }
       }
@@ -936,23 +1028,11 @@ for (let i = 0; i < sceneIds.length; i++) {
     }
   }
 
-  // Handheld props handling in Layer 4
-  if (handheldProps.length > 0) {
-    const hasRod = handheldProps.some(hp => hp.name.toLowerCase().includes('rod') || hp.name.toLowerCase().includes('stick'))
-    const hasRapier = handheldProps.some(hp => hp.name.toLowerCase().includes('rapier'))
-
-    if (episodeId.toUpperCase().startsWith('EP01') && hasRod && hasRapier && sceneNum >= 149) {
-      if (!layer4.includes('@{Wooden Practice Rod}')) {
-        layer4 += ' Holding @{Wooden Practice Rod} lightly in hand.'
-      }
-      if (!layer4.includes('@{Vaelgard Silver Training Rapier}')) {
-        layer4 += ' @{Vaelgard Silver Training Rapier} sheathed at hip in polished silver scabbard.'
-      }
-    } else {
-      for (const hp of handheldProps) {
-        if (!layer4.includes(hp.token)) {
-          layer4 += ` Holding ${hp.token}.`
-        }
+  // Handheld props handling in Layer 4 (in lean mode, already explicitly bound to owner in Layer 2)
+  if (!isLeanMode && handheldProps.length > 0) {
+    for (const hp of handheldProps) {
+      if (!layer4.includes(hp.token)) {
+        layer4 += ` Holding ${hp.token}.`
       }
     }
   }
@@ -965,94 +1045,253 @@ for (let i = 0; i < sceneIds.length; i++) {
     }
   }
 
+  // Anti-sheath trap: strip "empty sheaths/scabbards" from layer4 when weapons are actively held
+  if (heldWeaponProps.length > 0) {
+    layer4 = layer4
+      .replace(/,?\s*\bempty\s+(?:hip\s+)?(?:dagger\s+)?(?:sheaths?|scabbards?)\b/gi, '')
+      .replace(/\b(?:with|and|of|in|on)\s*(?=[,.;]|$)/gi, '')
+      .replace(/\s+([,.;])/g, '$1')
+      .replace(/,\s*,+/g, ',')
+      .replace(/\s{2,}/g, ' ')
+      .trim()
+  }
+
+  // <hud_text> Contract: fail fast if HUD/System Panel prop declared without <hud_text>, else compile into Layer 4
+  const hudPropDeclared = [...(header.props || []), ...(parsedScene.itemRefs || [])].find(p =>
+    /\b(?:hud|simulator\s+interface|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(p)
+  )
+  const hudText = (parsedScene.hudText || '').trim()
+  if (hudPropDeclared && !hudText) {
+    console.error(`\x1b[31m[FATAL HUD TEXT]\x1b[0m Scene ${sId} declares HUD/System Panel prop "${hudPropDeclared}" without a non-empty <hud_text>...</hud_text> tag.`)
+    process.exit(1)
+  }
+  if (hudText) {
+    const hudEnt = hudPropDeclared ? findVaultEntity(hudPropDeclared.replace(/[@{}]/g, '').trim()) : null
+    const hudToken = hudEnt?.token || (hudPropDeclared ? (hudPropDeclared.startsWith('@{') ? hudPropDeclared : `@{${hudPropDeclared}}`) : '@{System HUD Panel}')
+    const customTemplate = typeof hudEnt?.hud_render_template === 'string' && hudEnt.hud_render_template.trim()
+      ? hudEnt.hud_render_template.trim()
+      : null
+    const hudDirective = customTemplate
+      ? (customTemplate.includes('{{HUD_TEXT}}')
+          ? customTemplate.replace(/\{\{HUD_TEXT\}\}/g, `"${hudText}"`)
+          : `Translucent side-floating ${hudToken} (${customTemplate}) clearly displays exact English text "${hudText}".`)
+      : `Translucent side-floating ${hudToken} clearly displays exact white-and-gold English text "${hudText}" on clean unobstructed dark glass.`
+    if (!layer4.includes(`"${hudText}"`)) {
+      layer4 = layer4 ? `${layer4.replace(/\.$/, '')}. ${hudDirective}` : hudDirective
+    }
+  }
+
   // 5. Layer 5: Dynamic Safe Tail
-  const hasHumanCast = castEntities.some(e => !e || e.kind === 'character')
   const hasCreatureOnly = castEntities.length > 0 && castEntities.every(e => e && e.kind === 'creature')
   const tailPos = (franchise.style?.tail_positive || '').trim()
   const tailNeg = (franchise.style?.tail_negative || '').trim()
 
-  const groundedTokens = activeCast.filter(cToken => {
-    const cleanName = cToken.replace(/[@{}]/g, '').trim().toLowerCase()
-    const ent = Object.values(entities).find(e =>
-      (e.token && e.token.toLowerCase().includes(cleanName)) ||
-      (e.name && e.name.toLowerCase() === cleanName) ||
-      (e.id && e.id.toLowerCase() === cleanName)
-    )
-    const idLower = (ent?.id || cleanName.replace(/[^a-z0-9]+/g, '_')).toLowerCase()
-    return (activeTimelineOverrides?.posture_locks || []).some(
-      pos => pos.entity_id?.toLowerCase() === idLower && pos.force_grounded_camera && sceneNum >= pos.from_scene && sceneNum <= pos.to_scene
-    )
-  })
-  const groundedCastSpec = groundedTokens.length > 0
-    ? `${groundedTokens.map(t => (t.startsWith('@{') ? t : `@{${t}}`)).join(', ')} kneeling directly on floor`
-    : 'grounded posture strictly on stone floor'
-  const groundedTail = `zero elevated seating, zero chairs, zero armchairs, zero sofas, zero beds, zero mattresses, grounded directly on floor, ${groundedCastSpec}.`
+  const hasDiegeticRpgUi = Boolean(hudText) ||
+    /\b(?:hud\s+(?:panel|window|display|banner|toasts?)|status\s+(?:panel|window|tab|readout|screen)|inventory\s+(?:grid|tab|panel)|item\s+inspection\s+card|multiplier\s+(?:panel|window|tab|bar)|(?:mana|cooldown)\s+strip|hp\s+bar|mp\s+bar|damage\s+(?:number|popup)|level\s+up\s+(?:banner|notification)|auto-loot\s+(?:toast|feed|rows?)|holographic\s+(?:panel|window|screen|card))\b|\[(?:status|inventory|skills|level up|added to inventory)/i.test(layer4) ||
+    (header.props || []).some(p => /\b(?:hud|simulator\s+interface|status\s+panel|system\s+panel)\b/i.test(p))
+  const hasCreatureActor = castEntities.some(e => e && e.kind === 'creature')
+  const hasHumanActor = castEntities.some(e => e && e.kind !== 'creature')
+  const propsJoined = (header.props || []).join(' ').toLowerCase()
+  const actionLower = String(actionLayer || '').toLowerCase()
+  const isNeedleCast = /\b(?:needles?|darts?|laser-needles?)\b/i.test(`${actionLower} ${propsJoined}`)
+  const hasRingProp = /\b(?:rings?|signets?)\b/i.test(propsJoined)
+  const hasBarrierContext = /\b(?:barrier|hexagonal\s+shield|mana\s+shield|energy\s+shield|protective\s+shield|dome)\b/i.test(`${actionLower} ${propsJoined}`)
+  const hasBarrierShatter = /\b(?:shatter(?:s|ed|ing)?|fragment(?:s|ed|ing)?|dissolv(?:e|es|ed|ing)|splinter(?:s|ed|ing)?|crack(?:s|ed|ing)?|burst(?:s|ing)?\s+into\s+(?:sparks|shards|fragments)|collaps(?:e|es|ed|ing)\s+into)\b/i.test(actionLower) ||
+    /\b(?:barrier|shield|dome|hologram)\s+(?:fragments?|shards?|splinters?)\b/i.test(actionLower)
+  const activeVaultEntities = [
+    ...castEntities,
+    ...handheldProps.map(hp => hp.ent),
+    ...stationaryProps.map(sp => sp.ent),
+    locEnt
+  ].filter(Boolean)
+  const entityNegativeGuards = [...new Set(
+    activeVaultEntities
+      .map(e => {
+        let ng = typeof e.negative_guard === 'string' ? e.negative_guard.trim().replace(/\.$/, '') : ''
+        if (!ng) return ''
+        if (entityStates[e.id]?.weapon_state === 'disarmed') {
+          ng = ng
+            .replace(/,?\s*\bsingle\s+(?:[a-z-]+\s+)*(?:cleaver|weapon|blade|sword|axe|dagger)s?\s+only\b/gi, '')
+            .replace(/,?\s*\bbare\s+(?:left|right)\s+claw\b/gi, '')
+            .replace(/,?\s*\bzero\s+second\s+(?:cleaver|weapon|blade|sword|axe|dagger)s?\b/gi, '')
+            .replace(/,\s*,+/g, ',')
+            .replace(/^,\s*|,\s*$/g, '')
+            .trim()
+          ng = ng ? `${ng}, zero cleavers` : 'zero cleavers'
+        }
+        return ng
+      })
+      .filter(Boolean)
+  )]
+  const hasRingNegativeGuard = /\brings?\b/i.test(entityNegativeGuards.join(' '))
 
-  let layer5 = SAFE_TAIL_CHARACTER
-  if (activeCast.length === 0) {
-    if (stationaryProps.length > 0 || (header.props && header.props.length > 0) || (header.stage && header.stage.toLowerCase() === 'prop')) {
-      layer5 = SAFE_TAIL_PROP_FOCUSED + (tailNeg ? `, ${tailNeg}` : '')
+  let layer5 = ''
+  if (isLeanMode) {
+    const negParts = []
+    if (activeCast.length === 0) {
+      if (stationaryProps.length > 0 || (header.props && header.props.length > 0) || (header.stage && header.stage.toLowerCase() === 'prop')) {
+        negParts.push('solitary prop still life', 'completely unpopulated', 'zero humans', 'zero warriors', 'zero characters', 'zero hands')
+      } else {
+        negParts.push('100% unpopulated environment', 'zero humans', 'zero people', 'zero characters')
+      }
+    } else if (hasCreatureOnly) {
+      negParts.push('non-human creature anatomy', 'zero humans', 'zero shadow figures', 'zero people')
     } else {
-      layer5 = '100% environment landscape illustration, completely unpopulated, zero humans, zero people, zero characters, zero pedestrians, zero figures in the sky, pristine landscape, pure 100% textless artwork, no speech bubbles, no comic SFX, no watermarks, no signatures, no photorealistic 3D CGI' + (tailNeg ? `, ${tailNeg}` : '.')
+      negParts.push('clean hand linework', 'distinct fingers', 'crisp pupils', 'uncloned characters')
+      if (franchise.format === '16:9') negParts.push('single borderless full-bleed edge-to-edge scene filling entire 16:9 canvas')
+      if (activeCast.length >= 2 || heldWeaponProps.length > 0) {
+        negParts.push('natural two-armed human anatomy with connected wrists and shoulders')
+      }
+      if (isActorGrounded) negParts.push('zero elevated seating, zero chairs, grounded directly on floor')
+      if (isCombatBeat && hasCreatureActor && hasHumanActor) {
+        negParts.push('opposing combat standoff across open space')
+      }
+      if (heldWeaponProps.length > 0) {
+        const hasBladedWeapon = heldWeaponProps.some(hp => /\b(?:sword|blade|dagger|knife|knives|saber|katana|halberd|spear|axe|lance)\b/i.test(`${hp.name} ${hp.ent?.dna || ''}`))
+        const hasCrownedStaff = heldWeaponProps.some(hp => /\b(?:orb|crystal|core|crown|prong|pronged|fang|crescent|gem|archstaff)\b/i.test(`${hp.name} ${hp.ent?.dna || ''}`))
+        if (hasBladedWeapon) {
+          negParts.push('plain leather waist belt with unencumbered hips, wielding only declared blades')
+        } else if (hasCrownedStaff) {
+          negParts.push('plain belt, crowned arcane staff matching reference plate, zero spearheads, zero blades')
+        } else {
+          negParts.push('plain belt, blunt flat-capped staff ends, zero spearheads, zero blades')
+        }
+      }
+      if (hasRingProp && !hasRingNegativeGuard) {
+        negParts.push('single slim ring on one finger only, bare knuckles, unarmored hands')
+      } else if (!hasRingProp && /\b(amulet|pendant|bracelet|necklace)\b/i.test(propsJoined)) {
+        negParts.push('snug worn jewelry')
+      }
+      const vfxNeedleGuard = activeVaultEntities.map(e => e.vfx_profile?.needle).find(Boolean) || franchise.style?.vfx_guards?.needle
+      const vfxBarrierShatterGuard = activeVaultEntities.map(e => e.vfx_profile?.barrier_shatter).find(Boolean) || franchise.style?.vfx_guards?.barrier_shatter
+      const vfxBarrierGuard = activeVaultEntities.map(e => e.vfx_profile?.barrier).find(Boolean) || franchise.style?.vfx_guards?.barrier
+      if (isNeedleCast) {
+        negParts.push(vfxNeedleGuard || 'slender glowing projectile ray only')
+      } else if (/\b(bolt|arrow|lance|beam)\b/i.test(actionLower)) {
+        negParts.push('slender projectile beam')
+      }
+      if (hasBarrierContext && hasBarrierShatter) {
+        negParts.push(vfxBarrierShatterGuard || 'translucent glowing energy barrier fragments dissolving into sparks')
+      } else if (hasBarrierContext) {
+        negParts.push(vfxBarrierGuard || 'translucent arcane energy barrier only')
+      }
     }
-  } else if (hasCreatureOnly) {
-    const creatureNegParts = [
-      'cleanly rendered obsidian chitin and wing linework',
-      'crisp inhuman beast eyes',
-      'completely non-human chitin creatures',
-      'zero humans',
-      'zero human silhouettes',
-      'zero shadow figures',
-      'zero people',
-      'zero soldiers',
-      'zero warriors',
-      'zero knights',
-      'zero feathered birds'
-    ]
-    if (castEntities.some(e => e && (e.id === 'nether_behemoth' || /nether\s+behemoth/i.test(e.name || e.token || '')))) {
-      creatureNegParts.push('zero horns on beast head, zero horns on buildings, smooth armoured obsidian skull')
+    for (const ng of entityNegativeGuards) {
+      negParts.push(ng)
     }
-    if (tailNeg) {
-      creatureNegParts.push(tailNeg)
-    } else {
-      creatureNegParts.push('pure 100% textless artwork, no speech bubbles, no comic sound effects, no watermarks, no photorealistic 3D CGI.')
+    negParts.push(
+      hasDiegeticRpgUi ? (franchise.rpg_mechanics === true ? 'crisp legible English RPG HUD typography' : 'crisp legible English holographic HUD typography') : 'pure 100% textless artwork',
+      'no white borders or letterbox margins',
+      'no black sidebars or text lists',
+      'no speech bubbles',
+      'no watermarks',
+      'no photorealistic 3D CGI'
+    )
+    layer5 = `${negParts.join(', ')}.`
+  } else {
+    const groundedTokens = activeCast.filter(cToken => {
+      const ent = findVaultEntity(cToken)
+      const idLower = (ent?.id || cToken.replace(/[@{}]/g, '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '_')).toLowerCase()
+      return (activeTimelineOverrides?.posture_locks || []).some(
+        pos => pos.entity_id?.toLowerCase() === idLower && pos.force_grounded_camera && sceneNum >= pos.from_scene && sceneNum <= pos.to_scene
+      )
+    })
+    const groundedCastSpec = groundedTokens.length > 0
+      ? `${groundedTokens.map(t => (t.startsWith('@{') ? t : `@{${t}}`)).join(', ')} kneeling directly on floor`
+      : 'grounded posture strictly on stone floor'
+    const groundedTail = `zero elevated seating, zero chairs, zero armchairs, zero sofas, zero beds, zero mattresses, grounded directly on floor, ${groundedCastSpec}.`
+
+    layer5 = SAFE_TAIL_CHARACTER
+    if (activeCast.length === 0) {
+      if (stationaryProps.length > 0 || (header.props && header.props.length > 0) || (header.stage && header.stage.toLowerCase() === 'prop')) {
+        layer5 = SAFE_TAIL_PROP_FOCUSED + (tailNeg ? `, ${tailNeg}` : '')
+      } else {
+        layer5 = '100% environment landscape illustration, completely unpopulated, zero humans, zero people, zero characters, zero pedestrians, zero figures in the sky, pristine landscape, pure 100% textless artwork, no speech bubbles, no comic SFX, no watermarks, no signatures, no photorealistic 3D CGI' + (tailNeg ? `, ${tailNeg}` : '.')
+      }
+    } else if (hasCreatureOnly) {
+      const creatureNegParts = [
+        'cleanly rendered creature anatomy linework',
+        'crisp inhuman beast eyes',
+        'completely non-human creatures',
+        'zero humans',
+        'zero human silhouettes',
+        'zero shadow figures',
+        'zero people',
+        'zero soldiers',
+        'zero warriors',
+        'zero knights'
+      ]
+      if (tailNeg) {
+        creatureNegParts.push(tailNeg)
+      } else {
+        creatureNegParts.push('pure 100% textless artwork, no speech bubbles, no comic sound effects, no watermarks, no photorealistic 3D CGI.')
+      }
+      layer5 = creatureNegParts.join(', ')
+    } else if (tailPos && tailNeg) {
+      layer5 = `${tailPos}, ${tailNeg}`
+      if (isActorGrounded) {
+        layer5 += `, ${groundedTail}`
+      }
+    } else if (franchise.format === '16:9') {
+      layer5 = activeCast.length === 1
+        ? 'cleanly rendered hand linework, distinct individual fingers, crisp pupil reflections, zero character cloning, solitary single-character focus, zero split panels, zero comic borders, complete limbs, pure 100% textless artwork, no speech bubbles, no comic sound effects, no watermarks, no photorealistic 3D CGI.'
+        : 'cleanly rendered hand linework, distinct individual fingers, crisp pupil reflections, zero character cloning, zero split panels, zero comic borders, complete limbs, pure 100% textless artwork, no speech bubbles, no comic sound effects, no watermarks, no photorealistic 3D CGI.'
+      if (isActorGrounded) {
+        layer5 = layer5.replace('no photorealistic 3D CGI.', `no photorealistic 3D CGI, ${groundedTail}`)
+      }
     }
-    layer5 = creatureNegParts.join(', ')
-  } else if (tailPos && tailNeg) {
-    layer5 = `${tailPos}, ${tailNeg}`
-    if (castEntities.some(e => e && (e.id === 'nether_behemoth' || /nether\s+behemoth/i.test(e.name || e.token || '')))) {
-      layer5 += ', zero horns on beast head, zero horns on buildings, smooth armoured obsidian skull'
+
+    if (hasDiegeticRpgUi) {
+      layer5 = layer5.replace(/pure\s+100%\s+textless\s+artwork/gi, franchise.rpg_mechanics === true ? 'crisp legible English RPG HUD typography and glowing UI panels' : 'crisp legible English holographic HUD typography and glowing UI panels')
     }
-    if (isActorGrounded) {
-      layer5 += `, ${groundedTail}`
+    if (isCombatBeat && hasCreatureActor && hasHumanActor) {
+      layer5 = layer5.replace(/\.$/, '') + ', opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.'
     }
-  } else if (franchise.format === '16:9') {
-    if (activeCast.length === 1) {
-      layer5 = 'cleanly rendered hand linework, distinct individual fingers, crisp pupil reflections, zero character cloning, solitary single-character focus, zero split panels, zero comic borders, complete limbs, pure 100% textless artwork, no speech bubbles, no comic sound effects, no watermarks, no photorealistic 3D CGI.'
-    } else {
-      layer5 = 'cleanly rendered hand linework, distinct individual fingers, crisp pupil reflections, zero character cloning, zero split panels, zero comic borders, complete limbs, pure 100% textless artwork, no speech bubbles, no comic sound effects, no watermarks, no photorealistic 3D CGI.'
+    if (heldWeaponProps.length > 0) {
+      layer5 += ' Bare leather waist belt with zero hip scabbards, zero waist blades, zero floating weapons, zero duplicate daggers.'
+    } else if (WEAPON_NAME_REGEX.test(propsJoined)) {
+      layer5 += ' Zero duplicate weapons.'
     }
-    if (isActorGrounded) {
-      layer5 = layer5.replace('no photorealistic 3D CGI.', `no photorealistic 3D CGI, ${groundedTail}`)
+    if (hasRingProp && !hasRingNegativeGuard) {
+      layer5 += ' Single slim ring on one finger only, bare knuckles, zero gauntlets, zero armored gloves, zero multiple rings, zero floating rings.'
+    } else if (!hasRingProp && /\b(amulet|pendant|bracelet|necklace)\b/i.test(propsJoined)) {
+      layer5 += ' Worn snugly on body, never floating, zero oversized floating jewelry.'
+    }
+    const vfxNeedleFullGuard = activeVaultEntities.map(e => e.vfx_profile?.needle_negative).find(Boolean) || franchise.style?.vfx_guards?.needle_negative
+    const vfxBarrierShatterFull = activeVaultEntities.map(e => e.vfx_profile?.barrier_shatter_negative).find(Boolean) || franchise.style?.vfx_guards?.barrier_shatter_negative
+    const vfxBarrierFull = activeVaultEntities.map(e => e.vfx_profile?.barrier_negative).find(Boolean) || franchise.style?.vfx_guards?.barrier_negative
+    if (isNeedleCast) {
+      layer5 += ` ${vfxNeedleFullGuard || 'Single slender glowing projectile ray, zero spheres, zero orbs, zero fireballs.'}`
+    } else if (/\b(bolt|arrow|lance|beam)\b/i.test(actionLower)) {
+      layer5 += ' Precise slender projectile form, zero unprompted fireballs.'
+    }
+    if (hasBarrierContext && hasBarrierShatter) {
+      layer5 += ` ${vfxBarrierShatterFull || 'Translucent glowing barrier fragments dissolving into sparks, zero solid gemstones, zero mineral crystals.'}`
+    } else if (hasBarrierContext) {
+      layer5 += ` ${vfxBarrierFull || 'Translucent glowing energy barrier only.'}`
+    }
+    if (!hasCreatureOnly && activeCast.length > 0 && (activeCast.length >= 2 || heldWeaponProps.length > 0)) {
+      layer5 += ' Strictly two arms and two hands per character, zero third hands, zero severed forearms, zero merged sleeves, zero extra limbs.'
+    }
+    if (entityNegativeGuards.length > 0) {
+      layer5 += ` ${entityNegativeGuards.join(', ')}.`
     }
   }
 
-  // Figurative lore negative shield
-  const clauseText = (scriptClauses.get(sId) || '').toLowerCase()
-  if (clauseText.includes('archmage') || clauseText.includes('archmages') || sId === 'IMG_080') {
-    const hasArchmageCast = activeCast.some(c => /eleanor|vance|lyra|archmage/i.test(c))
-    if (!hasArchmageCast) {
-      layer5 += ' Solitary cast framing only, zero armor dummies.'
-    }
-  }
-
-  // Complete uncompressed prompt assembly (Wave-of-8 generation has zero artificial token cap stripping)
   const stripTrailingDot = s => String(s || '').trim().replace(/\.+$/, '')
   let fullPrompt = `${[layer1, layer2, layer3, layer4].map(stripTrailingDot).filter(Boolean).join('. ')}. ${String(layer5 || '').trim()}`
+  if (activeCast.length >= 2) {
+    fullPrompt = enforceCombatWordCeiling(sId, layer1, layer2, layer3, layer4, layer5, 250).fullPrompt
+  }
+  const promptWordCount = fullPrompt.trim().split(/\s+/).filter(Boolean).length
+  compiledPromptWordCounts.push({ id: sId, words: promptWordCount })
 
   const cleanNarrativeClause = scriptClauses.get(sId) || parsedScene.narrativeSync || ''
   const cleanCast = activeCast.map(c => c.replace(/[@{}]/g, '').trim())
-  const cleanProps = (header.props || []).map(p => p.replace(/[@{}]/g, '').trim())
+  const cleanProps = (header.props || []).map(p => {
+    const rawP = p.replace(/[@{}]/g, '').trim()
+    return findVaultEntity(rawP)?.name || rawP
+  })
   const promptTokens = [...fullPrompt.matchAll(/@\{([^}]+)\}/g)].map(m => m[1].trim())
   const allSceneRefs = [...new Set([...cleanCast, zoneTokenName, ...cleanProps, ...promptTokens])].filter(Boolean)
   const charRefsStr = allSceneRefs.join(', ')
@@ -1061,7 +1300,11 @@ for (let i = 0; i < sceneIds.length; i++) {
     ? ` dna_hashes="${Object.entries(sceneDnaHashes).map(([k, v]) => `${k}:${v}`).join(',')}"`
     : ''
 
-  compiledSceneNodes.push(`<scene id="${sId}" zone="${zoneId}" tier="${tier}" transition="adjacent"${dnaHashesAttr}>
+  const isAdjacentOrSame = !prevCompiledZoneId || prevCompiledZoneId === zoneId || (zones[prevCompiledZoneId]?.adjacent || []).includes(zoneId)
+  const transitionAttr = isAdjacentOrSame ? 'adjacent' : 'cut'
+  prevCompiledZoneId = zoneId
+
+  compiledSceneNodes.push(`<scene id="${sId}" zone="${zoneId}" tier="${tier}" transition="${transitionAttr}"${dnaHashesAttr}>
   <character_refs>${charRefsStr}</character_refs>
   <item_refs>${itemRefsStr}</item_refs>
   <lens>${lens}</lens>
@@ -1069,7 +1312,7 @@ for (let i = 0; i < sceneIds.length; i++) {
   <visual_literal>${header.actor} in ${zoneId.replace(/_/g, ' ')}.</visual_literal>
   <narrative_sync>${cleanNarrativeClause}</narrative_sync>
   <action_layer>${actionLayer}</action_layer>
-  <prompt>
+${hudText ? `  <hud_text>${hudText}</hud_text>\n` : ''}  <prompt>
     ${fullPrompt}
   </prompt>
 </scene>`)
@@ -1109,7 +1352,19 @@ const manifestOutPath = path.join(epDir, 'dispatch_manifest.json')
 fs.writeFileSync(manifestOutPath, JSON.stringify(manifest, null, 2), 'utf-8')
 
 console.log(`\x1b[32m[COMPILED]\x1b[0m Wrote ${matrixOutPath}`)
-console.log(`\x1b[32m[MANIFEST]\x1b[0m Signature: ${manifest.signature}\n`)
+console.log(`\x1b[32m[MANIFEST]\x1b[0m Signature: ${manifest.signature}`)
+if (compiledPromptWordCounts.length > 0) {
+  const counts = compiledPromptWordCounts.map(x => x.words)
+  const avgWords = Math.round(counts.reduce((a, b) => a + b, 0) / counts.length)
+  const minEntry = compiledPromptWordCounts.reduce((a, b) => (b.words < a.words ? b : a))
+  const maxEntry = compiledPromptWordCounts.reduce((a, b) => (b.words > a.words ? b : a))
+  const over330 = compiledPromptWordCounts.filter(x => x.words > 330)
+  console.log(`\x1b[36m[WORDS]\x1b[0m    avg=${avgWords} | min=${minEntry.words} (${minEntry.id}) | max=${maxEntry.words} (${maxEntry.id}) [${isLeanMode ? 'lean target: 100-140 core, ceiling: 330' : 'verbose mode'}]`)
+  if (isLeanMode && over330.length > 0) {
+    console.log(`\x1b[33m[WARN]\x1b[0m     ${over330.length} scene(s) exceed 330-word lean ceiling: ${over330.slice(0, 8).map(x => `${x.id}(${x.words}w)`).join(', ')}`)
+  }
+}
+console.log('')
 
 // Execute pre-flight audit
 const audioTelemetry = readJsonSafe(path.join(epDir, 'audio_telemetry.json'), false)

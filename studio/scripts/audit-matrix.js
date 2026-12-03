@@ -10,6 +10,13 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { AntiSlopValidator } from '../server/services/antiSlopValidator.js'
+import {
+  applyRpgStateMutation,
+  cloneState,
+  extractHudValues,
+  parseEnglishNumber,
+  resolveLedgerEpKey
+} from './lib/rpgLedgerCore.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -102,6 +109,22 @@ const c09Fails = []
 const c10Fails = []
 const c11Fails = []
 const c12Fails = []
+const c13Fails = []
+const c14Fails = []
+const c15Fails = []
+const c16Fails = []
+const c17Fails = []
+const WEAPON_NAME_REGEX = /\b(?:rapier|sword|greatsword|greatblade|greataxe|blade|staff|wand|dagger|spear|bow|longbow|axe|halberd|polearm|scythe|lance|hammer)s?\b/i
+const scriptPropsByScene = new Map()
+for (const hm of scriptText.matchAll(/\[(IMG_\d+)\][^\n]*\n?\s*<!--[^>]*PROPS:\s*\[([^\]]*)\][^>]*-->/gi)) {
+  const sIdKey = hm[1].toUpperCase()
+  const propsList = hm[2].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
+  scriptPropsByScene.set(sIdKey, propsList)
+}
+const rpgStateLedger = loadJsonIfExists(path.join(franchiseDir, 'rpg_state_ledger.json'))
+const { key: resolvedRpgEpKey } = resolveLedgerEpKey(rpgStateLedger?.episodes || {}, episodeId)
+const epRpgStartState = (resolvedRpgEpKey && rpgStateLedger?.episodes?.[resolvedRpgEpKey]?.start_state) || null
+const parseRpgNum = (tok) => parseEnglishNumber(tok)
 let prevCalmWeaponElev = null
 let prevCalmZone = null
 let prevZoneForPingPong = null
@@ -123,6 +146,8 @@ for (const m of sceneBlocks) {
   const promptLower = promptText.toLowerCase()
   const actMatch = m[0].match(/<action_layer>([\s\S]*?)<\/action_layer>/i)
   const actLower = (actMatch ? actMatch[1] : '').toLowerCase()
+  const hudMatch = m[0].match(/<hud_text>([\s\S]*?)<\/hud_text>/i)
+  const hudText = hudMatch ? hudMatch[1].trim() : ''
 
   // C01: Block unattached/anonymous role nouns in action layers and character prompt tails
   if (/\bone actor kneeling\b|\bat the feet of the standing protagonist\b|\bno duplicate protagonist\b/i.test(promptText)) {
@@ -131,11 +156,13 @@ for (const m of sceneBlocks) {
   const charEntitiesInFrame = charRefs
     .map(r => Object.values(entities).find(e => e.kind === 'character' && e.name?.toLowerCase() === r.toLowerCase()))
     .filter(Boolean)
-  if (charEntitiesInFrame.length === 1 && /exactly one single protagonist\b/i.test(promptText) && !/julian|protagonist/i.test(charEntitiesInFrame[0].id)) {
+  if (charEntitiesInFrame.length === 1 && /exactly one single protagonist\b/i.test(promptText) && !charEntitiesInFrame[0].is_protagonist && !/protagonist/i.test(charEntitiesInFrame[0].role || '')) {
     c01Fails.push(`${sId} (wrong "protagonist" label on ${charEntitiesInFrame[0].id})`)
   }
   const rawAct = actMatch ? actMatch[1].trim() : ''
-  const actWithoutTokens = rawAct.replace(/@\{[^}]+\}/g, '')
+  const actWithoutTokens = rawAct
+    .replace(/@\{[^}]+\}/g, '')
+    .replace(/\b(?:zero|no|without|never)\s+(?:[a-z-]+\s+){0,2}(?:protagonists?|actors?|antagonists?|rivals?|villains?|strangers?|pedestrians?|warriors?|knights?|humans?|people|persons?|npcs?|characters?|figures?|crowds?|bystanders?|spectators?|initiates?|students?|scholars?|opponents?|duelists?|combatants?|observers?|extras?|somebody|someone|anyone|random npcs)\b/gi, ' ')
   const unattachedRoleRe = /\b(?:protagonists?|actors?|antagonists?|rivals?|villains?|strangers?|pedestrians?|warriors?|knights?|humans?|people|persons?|npcs?|crowds?|bystanders?|spectators?|initiates?|students?|scholars?|opponents?|duelists?|combatants?|observers?|extras?|somebody|someone|anyone|random npcs)\b/i
   const actRoleMatch = actWithoutTokens.match(unattachedRoleRe)
   if (actRoleMatch) {
@@ -143,7 +170,10 @@ for (const m of sceneBlocks) {
   }
   if (charEntitiesInFrame.length > 0 && rawAct) {
     const actIdx = promptText.lastIndexOf(rawAct)
-    const tailSlice = (actIdx >= 0 ? promptText.slice(actIdx + rawAct.length) : '').replace(/@\{[^}]+\}/g, '')
+    let tailSlice = (actIdx >= 0 ? promptText.slice(actIdx + rawAct.length) : '').replace(/@\{[^}]+\}/g, '')
+    if (hudText) {
+      tailSlice = tailSlice.split(`"${hudText}"`).join(' ').split(hudText).join(' ')
+    }
     const tailRoleMatch = tailSlice.match(/\b(?:protagonists?|actors?|strangers?|initiates?|spectators?|npcs?|extra humans|old men|archmages?|knights?)\b/i)
     if (tailRoleMatch) {
       c01Fails.push(`${sId} (unattached noun "${tailRoleMatch[0]}" in prompt tail)`)
@@ -174,14 +204,23 @@ for (const m of sceneBlocks) {
     const ent = entities[entId] || Object.values(entities).find(e => e.id === entId)
     const entName = (ent?.name || ent?.token?.replace(/^@\{|\}$/g, '') || '').toLowerCase()
     if (entName && charRefs.some(r => r.toLowerCase() === entName)) {
-      if (String(dmg).includes('tattered') && !/torn tattered/i.test(promptText)) {
+      const lexEntry = ent?.state_lexicon?.attire_damage?.[dmg]
+      const condEntry = (worldState?.timeline_overrides?.character_conditions || []).find(
+        c => c.entity_id === entId && c.state === dmg && sNum >= c.from_scene && sNum <= c.to_scene
+      )
+      const expectedPhrase = (
+        (typeof lexEntry === 'string' ? lexEntry : (lexEntry?.dna_append || lexEntry?.phrase)) ||
+        condEntry?.dna_append ||
+        String(dmg).replace(/[_-]+/g, ' ')
+      ).trim().toLowerCase()
+      if (expectedPhrase && !promptLower.includes(expectedPhrase)) {
         c02Fails.push(`${sId} (${entId}:${dmg})`)
       }
     }
   }
 
   // C03: When a weapon item is present, every non-holder character in frame must have unarmed lock
-  const hasWeaponItem = itemRefs.some(r => /\b(?:rapier|sword|greatsword|blade|staff|wand|dagger|spear|bow|axe)\b/i.test(r))
+  const hasWeaponItem = itemRefs.some(r => WEAPON_NAME_REGEX.test(r))
   if (hasWeaponItem && activeWeaponByEntity.size > 0) {
     const windowHolders = new Set(activeWeaponByEntity.keys())
     for (const w of worldState?.prop_continuity_windows || []) {
@@ -193,13 +232,13 @@ for (const m of sceneBlocks) {
       const ent = Object.values(entities).find(e => e.kind === 'character' && e.name?.toLowerCase() === ref.toLowerCase())
       if (!ent) continue
       const tokEsc = (ent.token || `@{${ent.name}}`).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').toLowerCase()
-      const blockMatch = promptLower.match(new RegExp(`${tokEsc},\\s*([\\s\\S]*?)(?=,\\s*@\\{|,\\s*featuring @\\{|\\.\\s*spatial enclosure:|$)`))
+      const blockMatch = promptLower.match(new RegExp(`${tokEsc},\\s*([\\s\\S]*?)(?=(?:,|;)\\s*@\\{|(?:,|;)\\s*featuring @\\{|\\.\\s*spatial enclosure:|$)`))
       if (!windowHolders.has(ent.id)) {
         if (blockMatch && !/\bunarmed\b|\bzero swords\b/i.test(blockMatch[1])) {
           c03Fails.push(`${sId} (${ent.id} missing unarmed lock)`)
         }
       } else {
-        if (blockMatch && !/\bgripping\b|\bholding\b|\bwielding\b|\bresting\b/i.test(blockMatch[1])) {
+        if (blockMatch && !/\bgripping\b|\bholding\b|\bwielding\b|\bresting\b|\bwearing\b/i.test(blockMatch[1])) {
           c03Fails.push(`${sId} (${ent.id} missing wielder hand-grip lock)`)
         }
       }
@@ -251,6 +290,34 @@ for (const m of sceneBlocks) {
   }
   prevCalmZone = sceneZone
 
+  // C13: Generic Data-Driven RPG Narrative-to-Visual Numeric Sync Gate (<narrative_sync> vs <action_layer> + <hud_text>)
+  const visualRpgSurface = `${rawAct} ${hudText}`.trim()
+  for (const statName of ['intelligence', 'strength', 'agility', 'vitality', 'dexterity', 'mana']) {
+    const narrStatM = narrText.match(new RegExp(`\\b([a-z]+(?:-[a-z]+)?|\\d+(?:\\.\\d+)?)\\s+(?:base|effective)?\\s*${statName}\\b`, 'i'))
+    const actStatM = visualRpgSurface.match(new RegExp(`\\b${statName}\\s*[:=]?\\s*(\\d+(?:\\.\\d+)?)\\b`, 'i'))
+    if (narrStatM && actStatM) {
+      const nVal = parseRpgNum(narrStatM[1])
+      const aVal = Number(actStatM[1])
+      if (nVal !== null && nVal !== aVal) {
+        c13Fails.push(`${sId} (narrative ${statName}=${nVal} vs visual ${statName}=${aVal})`)
+      }
+    }
+  }
+  const skillLevelRe = /\b([A-Z][A-Za-z0-9'-]+(?:\s+[A-Z][A-Za-z0-9'-]+){0,3})\s+Level\s+([a-z-]+|\d+)\b/g
+  const narrSkills = [...narrText.matchAll(skillLevelRe)]
+  const actSkills = [...visualRpgSurface.matchAll(/\b([A-Za-z][A-Za-z0-9'-]+(?:\s+[A-Za-z][A-Za-z0-9'-]+){0,3})\s+(?:level|lv\.?)\s*(\d+)\b/gi)]
+  for (const ns of narrSkills) {
+    const nName = ns[1].toLowerCase().trim()
+    const matchAct = actSkills.find(as => as[1].toLowerCase().trim() === nName)
+    if (matchAct) {
+      const nSk = parseRpgNum(ns[2])
+      const aSk = parseInt(matchAct[2], 10)
+      if (nSk !== null && nSk !== aSk) {
+        c13Fails.push(`${sId} (narrative ${ns[1]} Lv.${nSk} vs visual Lv.${aSk})`)
+      }
+    }
+  }
+
   // C09: Handheld Non-Weapon Prop Ownership & Mention Lock (Zero leaked/floating/swapped props)
   const handheldItemEnts = itemRefs
     .map(ref => Object.values(entities).find(e =>
@@ -258,7 +325,7 @@ for (const m of sceneBlocks) {
       ((e.name && e.name.toLowerCase() === ref.toLowerCase()) ||
        (e.token && e.token.replace(/^@\{|\}$/g, '').toLowerCase() === ref.toLowerCase()))
     ))
-    .filter(e => e && e.placement === 'handheld' && !/\b(?:rapier|sword|greatsword|greatblade|greataxe|blade|staff|wand|dagger|spear|bow|longbow|axe|halberd|polearm|scythe|lance|hammer)\b/i.test(e.name || e.token || ''))
+    .filter(e => e && e.placement === 'handheld' && !WEAPON_NAME_REGEX.test(e.name || e.token || ''))
   for (const hEnt of handheldItemEnts) {
     const cleanPropName = (hEnt.name || hEnt.token?.replace(/^@\{|\}$/g, '') || '').trim()
     const terms = [cleanPropName, ...(hEnt.aliases || []), 'meter', 'sensor', 'device', 'sphere', 'astrolabe', 'chip'].filter(Boolean)
@@ -270,8 +337,8 @@ for (const m of sceneBlocks) {
       c09Fails.push(`${sId} (leaked unmentioned handheld prop "${cleanPropName}")`)
       continue
     }
-    const propActiveInMultiChar = charRefs.length >= 2 && /\b(?:holding|gripping|clutching|carrying|raising|raised|lowering|lowered|steadying|lifting|extending|tapping|scanning|examining)\b/i.test(rawAct)
-    if (propActiveInMultiChar && !/held exclusively by @\{/i.test(promptText) && !/holding @\{/i.test(promptText)) {
+    const propActiveInMultiChar = charEntitiesInFrame.length >= 2 && /\b(?:holding|gripping|clutching|carrying|raising|raised|lowering|lowered|steadying|lifting|extending|tapping|scanning|examining|wearing)\b/i.test(rawAct)
+    if (propActiveInMultiChar && !/(?:held exclusively by|holding|wielding|wearing|resting)\s+@\{/i.test(promptText)) {
       c09Fails.push(`${sId} (multi-character scene lacks explicit owner lock for "${cleanPropName}")`)
     }
   }
@@ -294,14 +361,14 @@ for (const m of sceneBlocks) {
     }
   }
 
-  // C11: Outdoor Night-Plate vs. Daylight Conflict & Zone Ping-Pong Ceiling
+  // C11: Outdoor Night / Subterranean Zone vs. Daylight Conflict & Zone Ping-Pong Ceiling
   if (prevZoneForPingPong && prevZoneForPingPong !== sceneZone) {
     zoneTransitionCount++
   }
   prevZoneForPingPong = sceneZone
   const zoneObj = zones[sceneZone] || Object.values(zones).find(z => z.id?.toLowerCase() === sceneZone)
-  if (zoneObj && /^(?:night_floodlit|night_celestial)$/i.test(zoneObj.lighting || '') && /illuminated by bright morning sunlight/i.test(promptText)) {
-    c11Fails.push(`${sId} (outdoor night zone "${sceneZone}" conflicts with daylight prompt)`)
+  if (zoneObj && /^(?:night_floodlit|night_celestial|subterranean_sconce)$/i.test(zoneObj.lighting || '') && /illuminated by bright morning sunlight/i.test(promptText)) {
+    c11Fails.push(`${sId} (nocturnal/subterranean zone "${sceneZone}" conflicts with daylight prompt)`)
   }
 
   // C12: Unsolicited Combat Stance Guard (Ban battle stances during calm conversation/transit)
@@ -309,6 +376,129 @@ for (const m of sceneBlocks) {
   const hasBattleStanceInPrompt = /\b(?:martial stance|fighting stance|combat stance|fists raised|lunging forward|defensive guard posture|ready to strike)\b/i.test(promptText)
   if (!hasCombatOrAlert && hasBattleStanceInPrompt) {
     c12Fails.push(`${sId} (battle/martial stance injected during calm non-combat scene)`)
+  }
+
+  // C14: <hud_text> Contract & state_events.jsonl / rpg_state_ledger.json RPG Sync (LV / HP / MP / EXP / Stats / Pools)
+  const hasHudProp = itemRefs.some(r => /\b(?:hud|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(r)) ||
+    (scriptPropsByScene.get(sId) || []).some(p => /\b(?:hud|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(p))
+  const hasUntaggedHudAction = franchise?.rpg_mechanics === true && !hudText &&
+    /\b(?:system\s+hud\s+panel|status\s+panel|status\s+window|level\s+up\s+banner|auto-loot\s+toast|item\s+inspection\s+card)\b/i.test(rawAct)
+  if (hasHudProp && !hudText) {
+    c14Fails.push(`${sId} (HUD scene missing non-empty <hud_text>)`)
+  } else if (hasUntaggedHudAction) {
+    c14Fails.push(`${sId} (<action_layer> renders RPG HUD/UI without @{System HUD Panel} + <hud_text>)`)
+  } else if (hudText) {
+    if (franchise?.rpg_mechanics !== true && /\b(?:LV\s+\d+|HP\s+\d+|MP\s+\d+)\b/i.test(hudText)) {
+      c14Fails.push(`${sId} (RPG stats LV/HP/MP forbidden unless franchise.rpg_mechanics === true)`)
+    }
+    if (!promptText.includes(`"${hudText}"`)) {
+      c14Fails.push(`${sId} (<hud_text> does not match <prompt> verbatim)`)
+    }
+    const rpgStatsByEntity = new Map()
+    const protagonistEnt = Object.values(entities).find(e => e?.is_protagonist || /protagonist/i.test(e?.role || ''))
+    if (epRpgStartState && protagonistEnt?.id) {
+      rpgStatsByEntity.set(protagonistEnt.id, cloneState(epRpgStartState))
+    }
+    for (const [entId, ent] of Object.entries(entities)) {
+      if (ent?.default_state) {
+        const baseState = rpgStatsByEntity.get(entId) || {}
+        applyRpgStateMutation(baseState, ent.default_state, 'set')
+        rpgStatsByEntity.set(entId, baseState)
+      }
+    }
+    const sortedLedgerForRpg = [...ledgerEvents]
+      .filter(ev => typeof ev.s === 'number' && ev.s <= sNum && ev.e && (ev.set || ev.delta))
+      .sort((a, b) => a.s - b.s)
+    for (const ev of sortedLedgerForRpg) {
+      const targetState = rpgStatsByEntity.get(ev.e) || {}
+      if (ev.set) applyRpgStateMutation(targetState, ev.set, 'set')
+      if (ev.delta) applyRpgStateMutation(targetState, ev.delta, 'delta')
+      rpgStatsByEntity.set(ev.e, targetState)
+    }
+    const protagonistInFrame = charEntitiesInFrame.find(e => e.is_protagonist || /protagonist/i.test(e.role || ''))
+    const statsEntId = (protagonistInFrame && rpgStatsByEntity.has(protagonistInFrame.id) && protagonistInFrame.id) ||
+      charEntitiesInFrame.find(e => rpgStatsByEntity.has(e.id))?.id ||
+      [...rpgStatsByEntity.keys()][0]
+    const stats = statsEntId ? rpgStatsByEntity.get(statsEntId) : null
+    if (stats) {
+      const parsedHud = extractHudValues(hudText)
+      const ledgerLv = stats.level !== undefined ? stats.level : stats.lv
+      if (parsedHud.lv !== undefined && ledgerLv !== undefined && parsedHud.lv !== Number(ledgerLv)) {
+        c14Fails.push(`${sId} (HUD LV=${parsedHud.lv} vs ledger LV=${ledgerLv})`)
+      }
+      const curHp = typeof stats.hp === 'object' ? stats.hp?.current : stats.hp
+      const maxHp = typeof stats.hp === 'object' ? (stats.hp?.max ?? stats.max_hp) : stats.max_hp
+      if (parsedHud.hp !== undefined && curHp !== undefined && parsedHud.hp !== Number(curHp)) {
+        c14Fails.push(`${sId} (HUD HP=${parsedHud.hp} vs ledger HP=${curHp})`)
+      }
+      if (parsedHud.max_hp !== undefined && maxHp !== undefined && parsedHud.max_hp !== Number(maxHp)) {
+        c14Fails.push(`${sId} (HUD max_hp=${parsedHud.max_hp} vs ledger max_hp=${maxHp})`)
+      }
+      const curMp = typeof stats.mp === 'object' ? stats.mp?.current : stats.mp
+      const maxMp = typeof stats.mp === 'object' ? (stats.mp?.max ?? stats.max_mp) : stats.max_mp
+      if (parsedHud.mp !== undefined && curMp !== undefined && parsedHud.mp !== Number(curMp)) {
+        c14Fails.push(`${sId} (HUD MP=${parsedHud.mp} vs ledger MP=${curMp})`)
+      }
+      if (parsedHud.max_mp !== undefined && maxMp !== undefined && parsedHud.max_mp !== Number(maxMp)) {
+        c14Fails.push(`${sId} (HUD max_mp=${parsedHud.max_mp} vs ledger max_mp=${maxMp})`)
+      }
+      for (const [sk, hVal] of Object.entries(parsedHud.stats)) {
+        const lVal = stats.stats?.[sk]
+        if (lVal !== undefined && hVal !== Number(lVal)) {
+          c14Fails.push(`${sId} (HUD ${sk}=${hVal} vs ledger ${sk}=${lVal})`)
+        }
+      }
+      for (const [pk, hVal] of Object.entries(parsedHud.pools)) {
+        const lVal = stats.pools?.[pk]
+        if (lVal !== undefined && Math.abs(hVal - Number(lVal)) > 0.001) {
+          c14Fails.push(`${sId} (HUD ${pk}=${hVal} vs ledger ${pk}=${lVal})`)
+        }
+      }
+    }
+  }
+
+  // C15: Diffusion Slop Traps (empty sheaths while holding weapons, "in both hands" during needle casts, dangling "with ,")
+  const isHoldingWeapon = hasWeaponItem && (activeWeaponByEntity.size > 0 || /\b(?:gripping|holding|wielding)\b/i.test(promptText))
+  if (isHoldingWeapon && /\bempty\s+(?:hip\s+)?(?:dagger\s+)?(?:sheaths?|scabbards?)\b/i.test(promptText)) {
+    c15Fails.push(`${sId} ("empty sheaths" trap emitted while holding weapon)`)
+  }
+  const isNeedleContext = /\b(?:needles?|darts?|laser-needles?)\b/i.test(`${narrText} ${rawAct} ${promptText}`)
+  if (isNeedleContext && /\bin both hands\b/i.test(`${rawAct} ${promptText}`)) {
+    c15Fails.push(`${sId} ("in both hands" trap emitted during needle/dart cast)`)
+  }
+  if (/\bwith\s*,|\b(?:and|of|in|on)\s+,/i.test(`${rawAct} ${promptText}`)) {
+    c15Fails.push(`${sId} (dangling preposition before comma e.g. "with ,")`)
+  }
+
+  // C16: Foreground Subject & Limb Cap (max 2 active foreground subjects in simultaneous contact; no conflicting stacked body actions)
+  if (rawAct) {
+    const actTokens = [...new Set((rawAct.match(/@\{[^}]+\}/g) || []).map(t => t.trim()))]
+    const multiContactRe = /\b(?:grappling|wrestling|tackling|piling\s+onto|dogpiling|entangled|locking\s+(?:blades|weapons|arms)|clashing\s+together)\b/i
+    if (actTokens.length >= 3 && multiContactRe.test(rawAct)) {
+      c16Fails.push(`${sId} (>2 foreground subjects in simultaneous physical contact: ${actTokens.slice(0, 3).join(', ')})`)
+    }
+    const conflictingPostureRe = /\b(?:running\s+while\s+(?:kneeling|crouching|seated)|(?:kneeling|crouching|seated)\s+while\s+(?:running|leaping|sprinting)|leaping\s+while\s+(?:seated|kneeling))\b/i
+    if (conflictingPostureRe.test(rawAct)) {
+      c16Fails.push(`${sId} (conflicting stacked body actions in <action_layer>)`)
+    }
+  }
+
+  // C17: Mandatory Prop Grip Lock (active world_state.json prop/weapon must have explicit physical anchor phrase in prompt)
+  const c17SceneNum = parseInt(sId.replace(/\D/g, ''), 10)
+  const activeWindowsForScene = (worldState?.prop_continuity_windows || []).filter(w => {
+    const fromN = parseInt(String(w.from_scene || '').replace(/\D/g, ''), 10)
+    const toN = parseInt(String(w.to_scene || '').replace(/\D/g, ''), 10)
+    return !Number.isNaN(fromN) && !Number.isNaN(toN) && c17SceneNum >= fromN && c17SceneNum <= toN
+  })
+  const propAnchorRe = /\b(?:gripping|gripped\s+in|holding|held\s+in|wielding|resting|slung\s+across|sheathed\s+at|wearing|pinned|embedded\s+in|stowed|clutched\s+in|strapped\s+to)\b/i
+  for (const w of activeWindowsForScene) {
+    const propEnt = w.prop_id ? (entities[w.prop_id] || Object.values(entities).find(e => String(e.id || '').toLowerCase() === String(w.prop_id).toLowerCase())) : null
+    const propName = propEnt?.name || w.prop_name || w.prop_id || ''
+    if (!propName) continue
+    const propMentioned = new RegExp(`(?:@\\{${propName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\}|\\b${propName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b)`, 'i').test(promptText)
+    if (propMentioned && !propAnchorRe.test(promptText)) {
+      c17Fails.push(`${sId} (active prop "${propName}" mentioned without explicit physical grip/anchor phrase)`)
+    }
   }
 }
 
@@ -401,11 +591,46 @@ report.checks.push(
     passed: c12Fails.length === 0,
     failingScenes: c12Fails,
     details: c12Fails.length === 0 ? 'Zero unsolicited battle/martial stances in calm dialogue or transit scenes.' : `Unsolicited battle stance detected (${c12Fails.join(', ')})`
+  },
+  {
+    id: 'C13_rpg_numeric_sync_gate',
+    name: 'C13: RPG Narrative-to-Visual Numeric Sync Gate',
+    passed: c13Fails.length === 0,
+    failingScenes: c13Fails,
+    details: c13Fails.length === 0 ? '100% RPG numeric parity between <narrative_sync> and <action_layer>.' : `RPG number mismatch (${c13Fails.join(', ')})`
+  },
+  {
+    id: 'C14_hud_text_ledger_sync',
+    name: 'C14: <hud_text> Verbatim Prompt & State Ledger RPG Sync Gate',
+    passed: c14Fails.length === 0,
+    failingScenes: c14Fails,
+    details: c14Fails.length === 0 ? 'All HUD scenes preserve <hud_text> verbatim in <prompt> and sync LV/HP/MP/max_mp with state_events.jsonl.' : `HUD text/ledger mismatch (${c14Fails.join(', ')})`
+  },
+  {
+    id: 'C15_diffusion_slop_traps',
+    name: 'C15: Diffusion Slop Traps (Empty Sheaths / Two-Hand Needle / Dangling Preposition)',
+    passed: c15Fails.length === 0,
+    failingScenes: c15Fails,
+    details: c15Fails.length === 0 ? 'Zero empty-sheath, needle two-hand, or dangling-preposition traps detected.' : `Diffusion slop trap detected (${c15Fails.join(', ')})`
+  },
+  {
+    id: 'C16_foreground_limb_cap',
+    name: 'C16: Foreground Subject & Limb Cap (<=2 Contact Subjects / Single Verb)',
+    passed: c16Fails.length === 0,
+    failingScenes: c16Fails,
+    details: c16Fails.length === 0 ? 'All action layers respect <=2 simultaneous contact subjects and non-conflicting postures.' : `Foreground contact/limb cap exceeded (${c16Fails.join(', ')})`
+  },
+  {
+    id: 'C17_prop_grip_lock',
+    name: 'C17: Mandatory Prop Grip & Physical Anchor Lock',
+    passed: c17Fails.length === 0,
+    failingScenes: c17Fails,
+    details: c17Fails.length === 0 ? 'All active world_state props have explicit physical grip/anchor phrases.' : `Unanchored active prop (${c17Fails.join(', ')})`
   }
 )
 report.isProductionReady = report.checks.every(c => c.passed)
 report.overallScore = Math.round((report.checks.filter(c => c.passed).length / report.checks.length) * 100)
-for (const s of [...c01Fails, ...c02Fails, ...c03Fails, ...c04Fails, ...c05Fails, ...c06Fails, ...c07Fails, ...c08Fails, ...c09Fails, ...c10Fails, ...c11Fails, ...c12Fails].map(x => x.split(' ')[0])) {
+for (const s of [...c01Fails, ...c02Fails, ...c03Fails, ...c04Fails, ...c05Fails, ...c06Fails, ...c07Fails, ...c08Fails, ...c09Fails, ...c10Fails, ...c11Fails, ...c12Fails, ...c13Fails, ...c14Fails, ...c15Fails, ...c16Fails, ...c17Fails].map(x => x.split(' ')[0])) {
   if (!report.failingScenes.includes(s)) report.failingScenes.push(s)
 }
 

@@ -1,0 +1,131 @@
+{
+  "franchise": "Series_11_Proficiency_Multiplier_Archmage",
+  "characters": [
+    {
+      "id": "evan_mercer",
+      "name": "Evan Mercer",
+      "token": "@{Evan Mercer}",
+      "flowName": "Evan Mercer",
+      "tier": 1,
+      "role": "Protagonist (Scholarship Arcane Researcher)",
+      "age": 17,
+      "stats_baseline": {
+        "level": 3,
+        "class": "1-Circle Mage Researcher",
+        "talent": "Fixed Sovereign Comprehension (8x Flat EXP & Spell-Proficiency Multiplier)"
+      },
+      "appearance": {
+        "hair": "Messy jet-black hair",
+        "eyes": "Piercing sapphire-blue eyes",
+        "physique": "Slender athletic build with relaxed youthful posture",
+        "attire": "Sleek tailored charcoal-black Academy blazer with subtle silver lapel trim, open-collar crisp white dress shirt, dark slacks, polished black boots",
+        "weapons": "Empty hands",
+        "footwear": "Polished black boots"
+      },
+      "dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm neutral expression, upright standing posture with arms relaxed at sides, sleek tailored charcoal-black Academy blazer with subtle silver lapel trim, open-collar crisp white dress shirt, dark slacks, polished black boots",
+      "dna_prompt_anchor": "@{Evan Mercer}, young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm neutral expression, upright standing pose with arms relaxed at sides, sleek tailored charcoal-black Academy blazer with subtle silver lapel trim, open-collar crisp white dress shirt, dark slacks, polished black boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, 2D RPG manhwa cel-shading",
+      "visual_dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm neutral expression, upright standing pose with arms relaxed at sides, sleek tailored charcoal-black Academy blazer with subtle silver lapel trim, open-collar crisp white dress shirt, dark slacks, polished black boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, 2D RPG manhwa cel-shading",
+      "description": "Scholarship mage who awakens F-Rank Magic Apprentice before unlocking the 100x-10,000x Critical Multiplier System.",
+      "reference_plate": "01_Protagonist_Evan_Mercer.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Socketless_Constant_and_Classroom_1F"
+      ]
+    },
+    {
+      "id": "gareth_holt",
+      "name": "Instructor Gareth Holt",
+      "token": "@{Instructor Gareth Holt}",
+      "flowName": "Instructor Gareth Holt",
+      "tier": 1,
+      "role": "4th-Circle Combat Theory Examiner",
+      "age": 36,
+      "appearance": {
+        "hair": "Short swept ash-brown hair",
+        "eyes": "Sharp steely hazel eyes",
+        "physique": "Athletic upright battle-mage build",
+        "attire": "Tailored charcoal-and-silver Academy instructor long coat over dark tunic, silver shoulder trim, dark leather belt, polished dark boots"
+      },
+      "dna": "disciplined former frontier battle-mage examiner, athletic upright build, short swept ash-brown hair, sharp steely hazel eyes, faint jawline scar, tailored charcoal-and-silver Academy instructor long coat over dark tunic, silver shoulder trim, dark leather belt, polished dark boots",
+      "dna_prompt_anchor": "@{Instructor Gareth Holt}, disciplined 4th-Circle battle-mage examiner, athletic upright build, short swept ash-brown hair, sharp steely hazel eyes, faint jawline scar, tailored charcoal-and-silver Academy instructor long coat over dark tunic, silver shoulder trim, dark leather belt, polished dark boots, sharp black ink linework, 2D arcane manhwa cel-shading",
+      "visual_dna": "disciplined 4th-Circle battle-mage examiner, athletic upright build, short swept ash-brown hair, sharp steely hazel eyes, faint jawline scar, tailored charcoal-and-silver Academy instructor long coat over dark tunic, silver shoulder trim, dark leather belt, polished dark boots, sharp black ink linework, 2D arcane manhwa cel-shading",
+      "description": "4th-Circle Combat Theory Examiner in Magic Theory Class 1-F who runs the timed 1-Circle Illumination Orb calibration test under a Dark-Mana Suppression Ward.",
+      "reference_plate": "02_Instructor_Gareth_Holt.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Socketless_Constant_and_Classroom_1F"
+      ]
+    },
+    {
+      "id": "evan_mercer_combat_plate",
+      "name": "Evan Mercer (Combat Plate)",
+      "token": "@{Evan Mercer (Combat Plate)}",
+      "flowName": "Evan Mercer (Combat Plate)",
+      "tier": 1,
+      "role": "Protagonist (Dungeon Battle Armor Variant)",
+      "age": 17,
+      "appearance": {
+        "hair": "Messy jet-black hair",
+        "eyes": "Piercing sapphire-blue eyes",
+        "physique": "Slender athletic build",
+        "attire": "Sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots"
+      },
+      "dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm composed expression, upright standing posture with arms relaxed at sides, sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots",
+      "dna_prompt_anchor": "@{Evan Mercer (Combat Plate)}, young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm composed expression, upright standing pose with arms relaxed at sides, sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, 2D RPG manhwa cel-shading",
+      "visual_dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm composed expression, upright standing pose with arms relaxed at sides, sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, 2D RPG manhwa cel-shading",
+      "description": "Evan Mercer equipped in starter Combat Plate purchased at Hunter Gear Emporium for solo Dungeon Gate hunting.",
+      "reference_plate": "01b_Evan_Mercer_Combat_Plate.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Socketless_Constant_and_Classroom_1F"
+      ]
+    },
+    {
+      "id": "selena_hart",
+      "name": "Lady Selena Hart",
+      "token": "@{Lady Selena Hart}",
+      "flowName": "Lady Selena Hart",
+      "tier": 1,
+      "role": "S-Rank Academy Prodigy",
+      "age": 18,
+      "appearance": {
+        "hair": "Long flowing silver-white hair tied at the side with a black silk ribbon",
+        "eyes": "Sharp violet eyes",
+        "physique": "Poised noble build",
+        "attire": "Tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings"
+      },
+      "dna": "18-year-old S-Rank academy prodigy, long flowing silver-white hair tied at the side with a black silk ribbon, sharp violet eyes, poised noble expression, tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings",
+      "dna_prompt_anchor": "@{Lady Selena Hart}, 18-year-old S-Rank academy prodigy, long flowing silver-white hair tied at the side with a black silk ribbon, sharp violet eyes, poised noble expression, tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings, sharp black ink linework, 2D RPG manhwa cel-shading",
+      "visual_dna": "18-year-old S-Rank academy prodigy, long flowing silver-white hair tied at the side with a black silk ribbon, sharp violet eyes, poised noble expression, tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings, sharp black ink linework, 2D RPG manhwa cel-shading",
+      "description": "S-Rank top academy prodigy who invites Evan to team up at the Gate and later discovers the 50-crater aftermath of his solo hunt.",
+      "reference_plate": "08_Selena_Hart.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Socketless_Constant_and_Classroom_1F"
+      ]
+    },
+    {
+      "id": "ash_dire_wolf",
+      "name": "Ash Dire Wolf",
+      "token": "@{Ash Dire Wolf}",
+      "flowName": "Ash Dire Wolf",
+      "tier": 1,
+      "role": "Iron-Rank Lv.1 Dungeon Monster",
+      "appearance": {
+        "hair": "Bristling dark fur ridge along its spine",
+        "eyes": "Glowing amber eyes",
+        "physique": "athletic slate-gray woodland wolf guardian with glowing amber eyes and luminous shadow-mist",
+        "attire": "Slate-gray hide"
+      },
+      "dna": "athletic slate-gray woodland wolf guardian with glowing amber eyes, sleek dark-ash fur ridge along its spine, and luminous shadow-mist aura",
+      "dna_prompt_anchor": "@{Ash Dire Wolf}, athletic slate-gray woodland wolf guardian with glowing amber eyes, sleek dark-ash fur ridge along its spine, and luminous shadow-mist aura, sharp black ink linework, 2D RPG manhwa cel-shading",
+      "visual_dna": "athletic slate-gray woodland wolf guardian with glowing amber eyes, sleek dark-ash fur ridge along its spine, and luminous shadow-mist aura, sharp black ink linework, 2D RPG manhwa cel-shading",
+      "description": "Iron-Rank Lv.1 dungeon monster inhabiting the Novice Rift Forest Gate.",
+      "reference_plate": "09_Monster_Ash_Horned_Beast.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Socketless_Constant_and_Classroom_1F"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "franchise": "Series_10_Consecutive_Hit_Resonance",
+  "protagonist": "Ronan Hale",
+  "currency_unit": "Silver (sp) | 100 cp = 1 sp | 100 sp = 1 gp",
+  "inventory_max_slots": 64,
+  "talent": {
+    "name": "Relentless Resonance",
+    "formula": "every_nth_hit_crit_multiplier",
+    "crit_every_n_hits": 5,
+    "crit_multiplier": 15.0,
+    "crit_percent": 1500,
+    "upgradable_tiers": [
+      { "tier": 1, "act_scope": "Act I Start / EP01-03", "crit_every_n_hits": 5, "crit_multiplier": 10.0, "crit_percent": 1000, "decay_window_seconds": 3.0 },
+      { "tier": 2, "act_scope": "Act I Boss / EP04", "crit_every_n_hits": 5, "crit_multiplier": 15.0, "crit_percent": 1500, "decay_window_seconds": 3.0 },
+      { "tier": 3, "act_scope": "Act II / EP07-08", "crit_every_n_hits": 4, "crit_multiplier": 25.0, "crit_percent": 2500, "decay_window_seconds": 6.0 },
+      { "tier": 4, "act_scope": "Act III-IV / EP09-15", "crit_every_n_hits": 3, "crit_multiplier": 25.0, "crit_percent": 2500, "decay_window_seconds": 6.0 },
+      { "tier": 5, "act_scope": "Act V Zenith / EP16-18", "crit_every_n_hits": 2, "crit_multiplier": 50.0, "crit_percent": 5000, "decay_window_seconds": null, "decay_permanent": true }
+    ],
+    "party_safe": true,
+    "target_switch_safe": true,
+    "decay_window_seconds": 3.0
+  },
+  "episodes": {
+    "EP01": {
+      "title": "The F-Rank Obelisk, Lv 5 Clash & E-Rank Gate 04 Alpha Boss",
+      "start_state": {
+        "level": 1,
+        "exp": 0,
+        "exp_to_next": 500,
+        "rank": "F-Rank",
+        "hp": { "current": 100, "max": 100 },
+        "mp": { "current": 60, "max": 60 },
+        "stats": { "STR": 10, "AGI": 12, "INT": 11, "VIT": 10, "unspent_points": 0 },
+        "silver": 50
+      },
+      "target_end_state": {
+        "level": 3,
+        "rank": "F-Rank (Solo Gate Clear)"
+      }
+    },
+    "EP02": {
+      "title": "Deep E-Rank Gate Grind (Lv 3 -> Lv 8)",
+      "target_level_range": "Lv 3 -> Lv 8"
+    },
+    "EP03": {
+      "title": "The D-Rank Swarm Gate",
+      "focus": "Target-switch-safe 5th-hit 1,000% Critical Bursts across swarm waves"
+    },
+    "EP04": {
+      "title": "Sabotaged C-Rank Gate & The Obsidian Gate Behemoth",
+      "focus": "2.2s shockwave bridging via mid-air 1-MP Arcane Needles",
+      "end_state": {
+        "level": 16,
+        "exp": 600,
+        "exp_to_next": 4500,
+        "hp": { "current": 220, "max": 220 },
+        "mp": { "current": 176, "max": 176 },
+        "stats": { "STR": 21, "AGI": 29, "INT": 28, "unspent_points": 0 },
+        "silver": 6150,
+        "mana_draughts": 0,
+        "tier": 2
+      }
+    },
+    "EP05": {
+      "title": "The Buckler Parry Duel (72h Academy Ranked Bracket)",
+      "focus": "Quartermaster resupply & off-beat 1-MP Arcane Needle parry-baiting against Freya Ashworth's Rune-Buckler",
+      "start_state": {
+        "level": 16,
+        "exp": 600,
+        "exp_to_next": 4500,
+        "hp": { "current": 220, "max": 220 },
+        "mp": { "current": 176, "max": 176 },
+        "stats": { "STR": 21, "AGI": 29, "INT": 28, "unspent_points": 0 },
+        "silver": 6150,
+        "mana_draughts": 0,
+        "tier": 2,
+        "crit_every_n_hits": 5,
+        "crit_multiplier": 15.0,
+        "crit_percent": 1500,
+        "decay_window_seconds": 3.0
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+﻿{"s":1,"e":"michael_montrey_frontier_commander","set":{"location":"red_plains_frontier_trench","attire_damage":"torn_left_sleeve","condition":"wounded_left_shoulder"},"reason":"Continuing from EP12 IMG_192 with torn left navy sleeve over wounded left shoulder"}
+{"s":21,"e":"michael_montrey_frontier_commander","set":{"location":"white_dimension_library"},"reason":"Michael enters the White Dimension Library"}
+{"s":35,"e":"michael_montrey_frontier_commander","set":{"location":"white_library_inner_sanctum"},"reason":"Michael unseals and enters the White Library Inner Sanctum"}
+{"s":39,"e":"tier_10_trial_sentinel","set":{"location":"white_library_inner_sanctum","posture":"guardian_active"},"reason":"Tier 10 Trial Sentinel awakens inside the Inner Sanctum"}
+{"s":68,"e":"michael_montrey_frontier_commander","set":{"posture":"kneeling_strained","condition":"shattered_reserve_ward"},"reason":"Sentinel shockwave slams Michael wounded left shoulder, shattering his reserve mana ward"}
+{"s":84,"e":"tier_10_trial_sentinel","set":{"lifecycle":"destroyed","posture":"shattered_starlight_dust"},"reason":"Tier 10 unified elemental-kinetic lance shatters the Trial Sentinel into starlight dust"}
+{"s":85,"e":"michael_montrey_frontier_commander","set":{"posture":"sovereign_ascendant","condition":"tier_10_reclaimed"},"reason":"Michael reclaims Tier 10 apex ceiling"}
+{"s":109,"e":"michael_montrey_frontier_commander","set":{"location":"northern_frontier_fortress"},"reason":"Michael returns to Northern Frontier Fortress"}
+{"s":115,"e":"michael_montrey_frontier_commander","set":{"location":"imperial_war_council_chamber"},"reason":"Michael arrives at the Imperial War Council Chamber in Valerius"}
+{"s":140,"e":"patriarch_valerius_montrey","set":{"location":"montrey_patriarch_study","posture":"thrown_back"},"reason":"Forbidden blood-mana array implodes inside Montrey Patriarch Study"}

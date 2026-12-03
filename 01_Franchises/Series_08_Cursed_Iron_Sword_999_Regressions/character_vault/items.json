@@ -1,0 +1,152 @@
+{
+  "franchise": "Series_08_Cursed_Iron_Sword_999_Regressions",
+  "items": [
+    {
+      "id": "epitaph_cursed_iron_broadsword",
+      "name": "Epitaph Cursed Iron Broadsword",
+      "token": "@{Epitaph Cursed Iron Broadsword}",
+      "kind": "item",
+      "isAnimate": false,
+      "type": "Weapon",
+      "category": "Weapons",
+      "apparent_rank": "Scrap Iron (Unranked Hardware Fault)",
+      "true_rank": "Void-Quenched Soul-Eater Broadsword (999/999 Tally Grooves)",
+      "description": "Damon Cross's soul-bound Void-Quenched Abyssal Iron broadsword etched with 999 microscopic glowing gold tally marks along its fuller, storing pre-compiled spell circuits from every fatal strike across 999 timelines.",
+      "dna": "@{Epitaph Cursed Iron Broadsword}, matte rust-black notched Void-Quenched iron double-edged broadsword resting diagonally on raw dark basalt stone, straight blackened-iron crossguard, corded dark-leather grip with round iron disc pommel, rows of glowing microscopic golden tally marks etched down the central fuller, uninhabited still-life, textless artwork, horizontal 16:9 widescreen",
+      "dna_prompt_anchor": "@{Epitaph Cursed Iron Broadsword}, matte rust-black notched Void-Quenched iron double-edged broadsword resting diagonally on raw dark basalt stone, straight blackened-iron crossguard, corded dark-leather grip with round iron disc pommel, rows of glowing microscopic golden tally marks etched down the central fuller, uninhabited still-life, textless artwork, horizontal 16:9 widescreen",
+      "visual_dna": "matte rust-black notched Void-Quenched iron double-edged broadsword resting diagonally on raw dark basalt stone, straight blackened-iron crossguard, corded dark-leather grip with round iron disc pommel, rows of glowing microscopic golden tally marks etched down the central fuller, uninhabited still-life",
+      "reference_plate": "07_Weapon_Epitaph_Cursed_Iron_Broadsword.jpg",
+      "flowName": "Epitaph Cursed Iron Broadsword",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "crimson_meteor_signet_ring",
+      "name": "Crimson Meteor Signet Ring",
+      "token": "@{Crimson Meteor Signet Ring}",
+      "kind": "item",
+      "isAnimate": false,
+      "type": "Artifact",
+      "category": "Artifacts",
+      "apparent_rank": "Noble House Ashveil Betrothal Signet",
+      "true_rank": "Spire-Bound Tier-6 Crimson Meteor Spell Ring",
+      "description": "Heavy gold-and-ruby noble signet ring gifted by Grand Archmage Vaelen Thorne to Lady Seraphina Ashveil as a political dowry, housing a pulsing Tier-6 Crimson Meteor resonance seal.",
+      "dna": "@{Crimson Meteor Signet Ring}, heavy sculpted yellow-gold noble signet ring resting upright on creased dark-violet-black velvet cushion inside an open dark-wood brass-cornered ebony presentation chest, octagonal flat gold bezel set with a glowing deep-crimson ruby etched with concentric circular resonance ripple rings, ornate scrollwork filigree carved along both gold band shoulders, zero hands, zero humans, uninhabited still-life, textless artwork, horizontal 16:9 widescreen",
+      "dna_prompt_anchor": "@{Crimson Meteor Signet Ring}, heavy sculpted yellow-gold noble signet ring resting upright on creased dark-violet-black velvet cushion inside an open dark-wood brass-cornered ebony presentation chest, octagonal flat gold bezel set with a glowing deep-crimson ruby etched with concentric circular resonance ripple rings, ornate scrollwork filigree carved along both gold band shoulders, zero hands, zero humans, uninhabited still-life, textless artwork, horizontal 16:9 widescreen",
+      "visual_dna": "heavy sculpted yellow-gold noble signet ring resting upright on creased dark-violet-black velvet cushion inside an open dark-wood brass-cornered ebony presentation chest, octagonal flat gold bezel set with a glowing deep-crimson ruby etched with concentric circular resonance ripple rings, ornate scrollwork filigree carved along both gold band shoulders, zero hands, zero humans, uninhabited still-life",
+      "reference_plate": "08_Relic_Crimson_Meteor_Signet_Ring.jpg",
+      "flowName": "Crimson Meteor Signet Ring",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "resonance_appraisal_obelisk",
+      "name": "Resonance Appraisal Obelisk",
+      "token": "@{Resonance Appraisal Obelisk}",
+      "kind": "item",
+      "isAnimate": false,
+      "type": "Prop",
+      "category": "Props",
+      "apparent_rank": "Royal Academy Mana & Weapon Assessment Pillar",
+      "true_rank": "Outward-Reflection Calibrated Diagnostic Obelisk",
+      "description": "Eight-foot octagonal matte charcoal-black granite diagnostic obelisk standing on a three-stepped dark basalt plinth inside a dim vaulted gothic stone hall, calibrated to grade weapons and cores via outward mana reflection.",
+      "dna": "@{Resonance Appraisal Obelisk}, tall eight-foot octagonal matte charcoal-black granite pillar standing upright on a three-stepped dark basalt plinth inside a dim vaulted gothic stone hall, banded around its shaft by three heavy riveted tarnished-brass mana-gauge rings and an angled brass collar at the base, etched down the front face with luminous glowing cyan-azure geometric diamond-and-circle diagnostic circuitry, zero humans, uninhabited still-life, textless artwork, horizontal 16:9 widescreen",
+      "dna_prompt_anchor": "@{Resonance Appraisal Obelisk}, tall eight-foot octagonal matte charcoal-black granite pillar standing upright on a three-stepped dark basalt plinth inside a dim vaulted gothic stone hall, banded around its shaft by three heavy riveted tarnished-brass mana-gauge rings and an angled brass collar at the base, etched down the front face with luminous glowing cyan-azure geometric diamond-and-circle diagnostic circuitry, zero humans, uninhabited still-life, textless artwork, horizontal 16:9 widescreen",
+      "visual_dna": "tall eight-foot octagonal matte charcoal-black granite pillar standing upright on a three-stepped dark basalt plinth inside a dim vaulted gothic stone hall, banded around its shaft by three heavy riveted tarnished-brass mana-gauge rings and an angled brass collar at the base, etched down the front face with luminous glowing cyan-azure geometric diamond-and-circle diagnostic circuitry, zero humans, uninhabited still-life",
+      "reference_plate": "09_Prop_Resonance_Appraisal_Obelisk.jpg",
+      "flowName": "Resonance Appraisal Obelisk",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "academy_grand_amphitheater",
+      "name": "Academy Grand Amphitheater",
+      "token": "@{Academy Grand Amphitheater}",
+      "kind": "item",
+      "isAnimate": false,
+      "type": "Location",
+      "category": "Locations",
+      "apparent_rank": "Royal Academy Dueling Colosseum",
+      "true_rank": "Leyline-Grounded Grand Barrier Amphitheater",
+      "description": "Sunken circular rain-slicked dark basalt dueling arena encircled by black wrought-iron gothic railings, stepped limestone spectator galleries, tall obsidian-and-gold hexagram rune obelisks, a translucent hexagonal azure barrier dome, and soaring golden-ringed gothic spires.",
+      "dna": "@{Academy Grand Amphitheater}, sunken circular rain-slicked dark basalt dueling arena encircled by black wrought-iron gothic railings, three pointed gothic entry arches with stepped stone walkways, concentric stepped limestone spectator galleries, tall obsidian-and-gold obelisks glowing with golden hexagram runes around the rim, faint translucent hexagonal azure barrier dome arcing overhead, soaring dark gothic spires encircled by luminous golden concentric astrolabe rings under brooding storm clouds and warm amber-crimson horizon light, zero humans, textless artwork, horizontal 16:9 widescreen",
+      "dna_prompt_anchor": "@{Academy Grand Amphitheater}, sunken circular rain-slicked dark basalt dueling arena encircled by black wrought-iron gothic railings, three pointed gothic entry arches with stepped stone walkways, concentric stepped limestone spectator galleries, tall obsidian-and-gold obelisks glowing with golden hexagram runes around the rim, faint translucent hexagonal azure barrier dome arcing overhead, soaring dark gothic spires encircled by luminous golden concentric astrolabe rings under brooding storm clouds and warm amber-crimson horizon light, zero humans, textless artwork, horizontal 16:9 widescreen",
+      "visual_dna": "sunken circular rain-slicked dark basalt dueling arena encircled by black wrought-iron gothic railings, three pointed gothic entry arches with stepped stone walkways, concentric stepped limestone spectator galleries, tall obsidian-and-gold obelisks glowing with golden hexagram runes around the rim, faint translucent hexagonal azure barrier dome arcing overhead, soaring dark gothic spires encircled by luminous golden concentric astrolabe rings under brooding storm clouds and warm amber-crimson horizon light, zero humans",
+      "reference_plate": "10_Location_Academy_Grand_Amphitheater.jpg",
+      "flowName": "Academy Grand Amphitheater",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "appraisal_stone_hall",
+      "name": "Appraisal Stone Hall",
+      "token": "@{Appraisal Stone Hall}",
+      "kind": "item",
+      "isAnimate": false,
+      "type": "Location",
+      "category": "Locations",
+      "apparent_rank": "Royal Academy Assessment Chamber",
+      "true_rank": "Vaulted Limestone Telemetry & Testing Hall",
+      "description": "Vaulted dark gothic limestone testing chamber with ribbed stone arches, central stepped rectangular dark-basalt appraisal dais flanked by twin carved stone pedestals holding circular brass astrolabe dials and hanging stone-grey heraldic banners.",
+      "dna": "@{Appraisal Stone Hall}, vaulted dark gothic limestone testing chamber with ribbed stone arches, central stepped rectangular dark-basalt appraisal dais flanked by twin carved stone pedestals holding circular brass astrolabe dials and hanging stone-grey heraldic banners, damp reflective flagstone floor, warm orange wall torch sconces, and tall pointed triple lancet gothic windows overlooking indigo-amber dusk skies, zero humans, textless artwork, horizontal 16:9 widescreen",
+      "dna_prompt_anchor": "@{Appraisal Stone Hall}, vaulted dark gothic limestone testing chamber with ribbed stone arches, central stepped rectangular dark-basalt appraisal dais flanked by twin carved stone pedestals holding circular brass astrolabe dials and hanging stone-grey heraldic banners, damp reflective flagstone floor, warm orange wall torch sconces, and tall pointed triple lancet gothic windows overlooking indigo-amber dusk skies, zero humans, textless artwork, horizontal 16:9 widescreen",
+      "visual_dna": "vaulted dark gothic limestone testing chamber with ribbed stone arches, central stepped rectangular dark-basalt appraisal dais flanked by twin carved stone pedestals holding circular brass astrolabe dials and hanging stone-grey heraldic banners, damp reflective flagstone floor, warm orange wall torch sconces, and tall pointed triple lancet gothic windows overlooking indigo-amber dusk skies, zero humans",
+      "reference_plate": "11_Location_Appraisal_Stone_Hall.jpg",
+      "flowName": "Appraisal Stone Hall",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "ashen_border_rift_cavern",
+      "name": "Ashen Border Rift Cavern",
+      "token": "@{Ashen Border Rift Cavern}",
+      "kind": "item",
+      "isAnimate": false,
+      "type": "Location",
+      "category": "Locations",
+      "apparent_rank": "E/D-Rank Border Dimensional Rift",
+      "true_rank": "Leyline-Tapped Subterranean Basalt Chasm",
+      "description": "Subterranean fractured black-basalt rift cavern illuminated by glowing pale-violet mana-crystal seams and thin hairline amber-gold leyline cracks across jagged walls, with sharp overhead stalactites, a collapsed dwarven stone arch bridge, and warm ochre-gold sulfur mist.",
+      "dna": "@{Ashen Border Rift Cavern}, subterranean fractured black-basalt rift cavern illuminated by glowing pale-violet mana-crystal seams and thin hairline amber-gold leyline cracks across jagged walls, sharp overhead stalactites, collapsed ancient carved dwarven stone arch bridge broken over a shadowed abyss, drifting warm ochre-gold sulfur mist on rocky ledges, zero humans, zero monsters, textless artwork, horizontal 16:9 widescreen",
+      "dna_prompt_anchor": "@{Ashen Border Rift Cavern}, subterranean fractured black-basalt rift cavern illuminated by glowing pale-violet mana-crystal seams and thin hairline amber-gold leyline cracks across jagged walls, sharp overhead stalactites, collapsed ancient carved dwarven stone arch bridge broken over a shadowed abyss, drifting warm ochre-gold sulfur mist on rocky ledges, zero humans, zero monsters, textless artwork, horizontal 16:9 widescreen",
+      "visual_dna": "subterranean fractured black-basalt rift cavern illuminated by glowing pale-violet mana-crystal seams and thin hairline amber-gold leyline cracks across jagged walls, sharp overhead stalactites, collapsed ancient carved dwarven stone arch bridge broken over a shadowed abyss, drifting warm ochre-gold sulfur mist on rocky ledges, zero humans, zero monsters",
+      "reference_plate": "12_Location_Ashen_Border_Rift_Cavern.jpg",
+      "flowName": "Ashen Border Rift Cavern",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "astral_spire_council_chamber",
+      "name": "Astral Spire Council Chamber",
+      "token": "@{Astral Spire Council Chamber}",
+      "kind": "item",
+      "isAnimate": false,
+      "type": "Location",
+      "category": "Locations",
+      "apparent_rank": "Imperial Archmage Spire Observatory",
+      "true_rank": "Astral Judgment Relay & Council Sanctum",
+      "description": "High-altitude circular dark gothic observatory room with reflective black-obsidian marble floor inlaid with a central six-pointed geometric star inside glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres, and storm-framed gothic arched windows.",
+      "dna": "@{Astral Spire Council Chamber}, high-altitude circular dark gothic observatory room with reflective black-obsidian marble floor inlaid with a central six-pointed geometric star inside glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres beneath ribbed stone vaults, and tall pointed gothic arched windows framing indigo tempest storm clouds, crimson-gold lightning bolts, and glowing outer golden spire astrolabe rings, zero humans, textless artwork, horizontal 16:9 widescreen",
+      "dna_prompt_anchor": "@{Astral Spire Council Chamber}, high-altitude circular dark gothic observatory room with reflective black-obsidian marble floor inlaid with a central six-pointed geometric star inside glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres beneath ribbed stone vaults, and tall pointed gothic arched windows framing indigo tempest storm clouds, crimson-gold lightning bolts, and glowing outer golden spire astrolabe rings, zero humans, textless artwork, horizontal 16:9 widescreen",
+      "visual_dna": "high-altitude circular dark gothic observatory room with reflective black-obsidian marble floor inlaid with a central six-pointed geometric star inside glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres beneath ribbed stone vaults, and tall pointed gothic arched windows framing indigo tempest storm clouds, crimson-gold lightning bolts, and glowing outer golden spire astrolabe rings, zero humans",
+      "reference_plate": "13_Location_Astral_Spire_Council_Chamber.jpg",
+      "flowName": "Astral Spire Council Chamber",
+      "episodes": [
+        "EP01_The_999th_Death_and_The_Shattered_Barrier"
+      ],
+      "hasPlate": true
+    }
+  ]
+}

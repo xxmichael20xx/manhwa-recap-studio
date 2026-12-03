@@ -1,0 +1,43 @@
+{"s":0,"e":"ronan_hale","set":{"outfit":"repaired","level":8,"exp":150,"exp_to_next":1500,"hp":135,"max_hp":135,"mp":112,"max_mp":112,"str":13,"agi":21,"int":20,"silver":350},"reason":"EP03 start carrying over EP02 Lv 8 stats, 350 silver, intact repaired uniform, and 4x Minor Mana Draughts"}
+{"s":0,"e":"isolde_mercer","set":{"outfit":"default"},"reason":"EP03 Dean countersigning Gate 09 solo endorsement and auditing sabotage evidence"}
+{"s":0,"e":"bramwell_cole","set":{"outfit":"default"},"reason":"EP03 Chief Examiner overseeing Sub-Basement Trial Vault and Gate 09"}
+{"s":0,"e":"gideon_sterling","set":{"outfit":"default"},"reason":"EP03 rival scoffing at Ronan's Gate 09 solo deployment"}
+{"s":0,"e":"d_rank_amber_swarm_drone","set":{"outfit":"default"},"reason":"EP03 Lv 10-11 D-Rank swarm stalker"}
+{"s":0,"e":"d_rank_hive_sentinel","set":{"outfit":"default"},"reason":"EP03 Lv 14 D-Rank Hive Sentinel boss warden"}
+{"s":12,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_twin_daggers"},"reason":"Ronan draws freshly honed Arcane Fang Twin Daggers inside D-Rank Swarm Hive Chamber"}
+{"s":16,"e":"ronan_hale","set":{"mp":109},"reason":"Three 1-MP Arcane Needles prime Hit 4/5 against lead Amber Swarm Drone"}
+{"s":19,"e":"ronan_hale","set":{"mp":105},"reason":"Four 1-MP Arcane Needles prime counter across charging Swarm Drones"}
+{"s":23,"e":"ronan_hale","set":{"level":9,"exp":250,"exp_to_next":1800,"hp":145,"max_hp":145,"mp":120,"max_mp":120,"str":14,"agi":22,"int":21},"reason":"Opening swarm wave cleared; Ronan levels Lv 8 -> Lv 9 (+3 stats: +1 STR, +1 AGI, +1 INT)"}
+{"s":28,"e":"ronan_hale","set":{"mp":116},"reason":"Four 1-MP Arcane Needles open honeycomb gallery 8-Drone ambush"}
+{"s":31,"e":"ronan_hale","set":{"mp":112},"reason":"Four 1-MP Arcane Needles tag flanking Amber Swarm Drones"}
+{"s":33,"e":"ronan_hale","set":{"mp":88},"reason":"Twenty-four 1-MP Arcane Needles blast upper brood vents shut against reinforcements"}
+{"s":34,"e":"ronan_hale","set":{"mp":66},"reason":"Twenty-two 1-MP Arcane Needles pin six rushing Drones across gallery floor"}
+{"s":36,"e":"ronan_hale","set":{"hp":102,"mp":42},"reason":"COST_PAID: PHYSICAL_SETBACK as twenty-four emergency Arcane Needles drain MP 66 -> 42/120 while flanking Drones slash ribs (HP 145 -> 102/145)"}
+{"s":38,"e":"ronan_hale","set":{"mp":82},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drinks 1 of 4 Minor Mana Draughts restoring MP 42 -> 82/120 (3 vials remaining)"}
+{"s":39,"e":"ronan_hale","set":{"mp":81},"reason":"Pinpoint 1-MP Arcane Needle preserves 3.0s resonance timer"}
+{"s":43,"e":"ronan_hale","set":{"mp":77},"reason":"Four 1-MP Arcane Needles track circling Drones across target switches"}
+{"s":47,"e":"ronan_hale","set":{"mp":73},"reason":"Four 1-MP Arcane Needles finish remaining pair of 8-Drone ambush"}
+{"s":49,"e":"ronan_hale","set":{"exp":1450},"reason":"All 8 Drones cleared; Lv 9 EXP rises to 1450/1800"}
+{"s":51,"e":"ronan_hale","set":{"mp":69},"reason":"Four 1-MP Arcane Needles strike lower threshold Drones"}
+{"s":55,"e":"ronan_hale","set":{"mp":65},"reason":"Four 1-MP Arcane Needles prime final two ramp Drones"}
+{"s":57,"e":"ronan_hale","set":{"level":10,"exp":200,"exp_to_next":2500,"hp":155,"max_hp":155,"mp":128,"max_mp":128,"str":15,"agi":23,"int":22},"reason":"Threshold wave cleared; Ronan levels Lv 9 -> Lv 10 (+3 stats: +1 STR, +1 AGI, +1 INT), healing ribs"}
+{"s":67,"e":"ronan_hale","set":{"mp":124},"reason":"Four 1-MP Arcane Needles probe interlocked Hive Sentinel tower shields"}
+{"s":72,"e":"ronan_hale","set":{"mp":120},"reason":"Four 1-MP Arcane Needles engage circling Amber Swarm Drone flanker"}
+{"s":79,"e":"ronan_hale","set":{"mp":96},"reason":"Twenty-four 1-MP Arcane Needles shred diving Swarm Drone flankers' lane"}
+{"s":81,"e":"ronan_hale","set":{"mp":68},"reason":"Twenty-eight 1-MP Arcane Needles push back leaping flankers and maintain 3.0s resonance timer"}
+{"s":83,"e":"ronan_hale","set":{"hp":88,"mp":44},"reason":"COST_PAID: PHYSICAL_SETBACK as twenty-four close-range Arcane Needles drop MP 68 -> 44/128 while Sentinel shield slam crushes Ronan into pillar (HP 155 -> 88/155)"}
+{"s":85,"e":"ronan_hale","set":{"mp":84},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drinks 2nd Minor Mana Draught restoring MP 44 -> 84/128 (2 vials remaining)"}
+{"s":87,"e":"ronan_hale","set":{"mp":83},"reason":"Sharp 1-MP Arcane Needle locks Hit 1/5 onto advancing Drone"}
+{"s":89,"e":"ronan_hale","set":{"mp":82},"reason":"Quick 1-MP Arcane Needle locks Hit 4/5 across third Swarm Drone"}
+{"s":98,"e":"ronan_hale","set":{"mp":80},"reason":"Two 1-MP Arcane Needles build priming hits off flanking Drone"}
+{"s":102,"e":"d_rank_hive_sentinel","set":{"attire_damage":"cracked_shield_plating"},"reason":"Fifth-hit 1,000% critical strike splits first Hive Sentinel shield plating"}
+{"s":103,"e":"ronan_hale","set":{"mp":76},"reason":"Four 1-MP Arcane Needles prime next 5th-hit burst on fodder Swarm Drones"}
+{"s":106,"e":"d_rank_hive_sentinel","set":{"attire_damage":null},"reason":"Defeated first Hive Sentinel collapses and dissolves into amber rift motes before undamaged second Sentinel steps forward"}
+{"s":108,"e":"ronan_hale","set":{"mp":72},"reason":"Four 1-MP Arcane Needles prime Hit 4/5 across remaining Swarm Drones before striking second Sentinel"}
+{"s":110,"e":"d_rank_hive_sentinel","set":{"attire_damage":"cracked_shield_plating"},"reason":"Fifth-hit 1,000% critical strike fractures second Hive Sentinel shield plating"}
+{"s":114,"e":"d_rank_hive_sentinel","set":{"attire_damage":null},"reason":"Defeated second Hive Sentinel and Swarm Core dissolve completely into amber rift motes"}
+{"s":116,"e":"ronan_hale","set":{"level":12,"exp":400,"exp_to_next":3000,"hp":175,"max_hp":175,"mp":144,"max_mp":144},"reason":"Double Sentinel & Swarm Core clear lifts Ronan from Lv 10 to Lv 12 with full HP/MP restoration"}
+{"s":117,"e":"ronan_hale","set":{"str":17,"agi":25,"int":24},"reason":"Allocates +6 stat points (+2 STR, +2 AGI, +2 INT) across Lv 11-12"}
+{"s":124,"e":"ronan_hale","set":{"mp":142},"reason":"Two 1-MP Arcane Needles strike lure-frenzied lead Amber Swarm Drone"}
+{"s":127,"e":"ronan_hale","set":{"mp":138},"reason":"Four 1-MP Arcane Needles prime final pair of lure-frenzied Swarm Drones"}
+{"s":133,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan sheaths freshly honed Arcane Fang Twin Daggers before exiting Gate 09"}

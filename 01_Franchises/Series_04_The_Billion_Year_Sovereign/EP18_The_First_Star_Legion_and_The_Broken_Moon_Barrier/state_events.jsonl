@@ -1,0 +1,65 @@
+{"s":0,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","aura":"primordial_starlight","posture":"standing_calm","held_weapon":"none"},"reason":"EP18 seed: Lu Chen beside Golden Stele and Decree Seal monitoring lunar barrier"}
+{"s":0,"e":"star_general_xuan_hai","set":{"outfit":"star_legion_war_plate","posture":"standing_imperious","held_weapon":"none"},"reason":"EP18 seed: Star-General Xuan Hai leading First Star-Legion trident formation"}
+{"s":0,"e":"han_feng","set":{"outfit":"tactical_uniform","posture":"standing_command","held_weapon":"none"},"reason":"EP18 seed: Commander Han Feng deploying to North Campus Perimeter Gate Daylight"}
+{"s":0,"e":"grandmaster_shen","set":{"outfit":"martial_duster","posture":"standing_calm"},"reason":"EP18 seed: Grandmaster Shen deploying to North Campus Perimeter Gate Daylight"}
+{"s":0,"e":"ye_xingchen","set":{"outfit":"charcoal_bespoke_suit","posture":"standing_poised"},"reason":"EP18 seed: Ye Xingchen guarding Starfall Telemetry Relay Core in Jiangnan Transit Plaza Morning"}
+{"s":0,"e":"jiang_qingxue","set":{"outfit":"white_trench","posture":"standing_aloof"},"reason":"EP18 seed: Jiang Qingxue holding Jiangnan Transit Plaza Morning beside Ye Xingchen"}
+{"s":0,"e":"marshal_lei_gang","set":{"outfit":"marshal_coat","posture":"standing_command"},"reason":"EP18 seed: Marshal Lei Gang inside Defense Council War Room"}
+{"s":0,"e":"astral_harvester_ark","set":{"lifecycle":"intact"},"reason":"EP18 seed: Twin First Star-Legion Astral Harvester Ark hulls intact entering breach"}
+{"s":0,"e":"celestial_constellation_siege_pylon","set":{"lifecycle":"active"},"reason":"EP18 seed: First Star-Legion Celestial Constellation Siege Pylon array active in formation"}
+{"s":0,"e":"heaven_earth_golden_stele","set":{"lifecycle":"active"},"reason":"EP18 seed: Heaven-Earth Golden Stele active in morning troposphere"}
+{"s":0,"e":"primordial_sovereign_decree_seal","set":{"lifecycle":"radiant"},"reason":"EP18 seed: Primordial Sovereign Decree Seal active beside Golden Stele"}
+{"s":0,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"EP18 seed: Heavenly Dao Simulator Interface dormant until scene 2 lunar breach alert"}
+{"s":0,"e":"celestial_star_astrolabe","set":{"lifecycle":"active"},"reason":"EP18 seed: Celestial Star Astrolabe carried by Jiang Qingxue"}
+{"s":0,"e":"starfall_telemetry_relay_core","set":{"lifecycle":"active"},"reason":"EP18 seed: Starfall Telemetry Relay Core active in Jiangnan Transit Plaza Morning"}
+{"s":0,"e":"aegis_hover_tank","set":{"lifecycle":"active"},"reason":"EP18 seed: Aegis Tactical Hover-Tank line deployed at North Gate"}
+{"s":0,"e":"bureau_recon_drone","set":{"lifecycle":"active"},"reason":"EP18 seed: Bureau Recon Drone patrolling upper breach"}
+{"s":0,"e":"bureau_alloy_longsword","set":{"lifecycle":"sheathed"},"reason":"EP18 seed: Bureau Tactical Alloy Longsword sheathed at Commander Han Feng belt"}
+{"s":2,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes 00:00:00 lunar barrier collapse alert"}
+{"s":4,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Simulator Interface fades as view cuts to Defense Council War Room"}
+{"s":5,"e":"marshal_lei_gang","set":{"posture":"pointing_hologram"},"reason":"Marshal Lei Gang triggers shelter locks and tracks Star-Legion trident formation"}
+{"s":11,"e":"star_general_xuan_hai","set":{"posture":"standing_imperious"},"reason":"Star-General Xuan Hai hovers at center of Ark and Siege Pylon trident in sky.astral_breach"}
+{"s":13,"e":"star_general_xuan_hai","set":{"posture":"channeling_strike"},"reason":"Star-General Xuan Hai fires linked Ark and Siege Pylon volley toward Qindu and Jiangnan"}
+{"s":20,"e":"han_feng","set":{"posture":"reporting_urgent"},"reason":"Commander Han Feng reports orbital satellite blackout at North Gate"}
+{"s":22,"e":"grandmaster_shen","set":{"posture":"martial_aura_stance"},"reason":"Grandmaster Shen flares golden wind aura beside Aegis Tactical Hover-Tank"}
+{"s":24,"e":"han_feng","set":{"posture":"combat_guard","held_weapon":"bureau_alloy_longsword"},"reason":"Commander Han Feng draws Bureau Tactical Alloy Longsword to hold North Gate"}
+{"s":24,"e":"bureau_alloy_longsword","set":{"lifecycle":"equipped"},"reason":"Bureau Tactical Alloy Longsword drawn at North Gate"}
+{"s":27,"e":"grandmaster_shen","set":{"posture":"airborne_assault"},"reason":"Grandmaster Shen punches azure wind burst upward into falling violet spear"}
+{"s":28,"e":"grandmaster_shen","set":{"posture":"reeling_shocked","attire_damage":"frayed_duster_cuff"},"reason":"frayed gold-trimmed midnight-navy duster sleeve cuff"}
+{"s":31,"e":"grandmaster_shen","set":{"posture":"martial_aura_stance"},"reason":"Grandmaster Shen channels reserve wind energy into southern relay despite frayed cuff"}
+{"s":35,"e":"jiang_qingxue","set":{"posture":"lotus_channelling"},"reason":"Jiang Qingxue stows Celestial Star Astrolabe and raises cyan frost walls around Relay Core"}
+{"s":37,"e":"ye_xingchen","set":{"posture":"standing_poised"},"reason":"Ye Xingchen unleashes 480M-year purple starlight to shield Jiangnan Relay Core"}
+{"s":40,"e":"ye_xingchen","set":{"posture":"stunned_recoil","attire_damage":"scorched_suit_cuff"},"reason":"lightly scorched right charcoal suit cuff, intact left sleeve"}
+{"s":42,"e":"ye_xingchen","set":{"posture":"standing_poised"},"reason":"Ye Xingchen channels relay surge skyward despite scorched right suit cuff"}
+{"s":44,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang tracks Star-Legion trident diving out of orbit into upper clouds"}
+{"s":46,"e":"jiang_qingxue","set":{"posture":"observing_sky"},"reason":"Jiang Qingxue checks spinning Celestial Star Astrolabe as entire formation dives"}
+{"s":55,"e":"star_general_xuan_hai","set":{"posture":"channeling_strike"},"reason":"Star-General Xuan Hai charges linked Ark and Siege Pylon trident to shatter moon-rim relay"}
+{"s":62,"e":"ye_xingchen","set":{"posture":"stunned_recoil"},"reason":"Ye Xingchen driven to one knee beside sparking Starfall Telemetry Relay Core"}
+{"s":63,"e":"jiang_qingxue","set":{"posture":"lotus_channelling"},"reason":"Jiang Qingxue raises cyan frost canopy over radial plaza cracks"}
+{"s":67,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes lunar-rim relay loss alert"}
+{"s":69,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Simulator Interface fades as Lu Chen dives toward Jiangnan Plaza"}
+{"s":74,"e":"lu_chen","set":{"posture":"releasing_micro_aura","attire_damage":"scorched_hoodie_cuff"},"reason":"lightly scorched left charcoal hoodie cuff"}
+{"s":75,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen lowers arm after shielding Ye Xingchen and Jiang Qingxue"}
+{"s":76,"e":"jiang_qingxue","set":{"posture":"standing_aloof"},"reason":"Jiang Qingxue rises cleanly beside Ye Xingchen"}
+{"s":79,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"none"},"reason":"Commander Han Feng sheathes Bureau Tactical Alloy Longsword as gravity lifts"}
+{"s":79,"e":"bureau_alloy_longsword","set":{"lifecycle":"sheathed"},"reason":"Bureau Tactical Alloy Longsword returned to charcoal scabbard"}
+{"s":79,"e":"grandmaster_shen","set":{"posture":"standing_calm"},"reason":"Commander Han Feng helps Grandmaster Shen upright beside dented tanks"}
+{"s":83,"e":"lu_chen","set":{"posture":"releasing_micro_aura"},"reason":"Lu Chen links 5 percent of 1B-year core passing Golden Stele and Decree Seal"}
+{"s":84,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface locks onto Star-General Xuan Hai trident formation"}
+{"s":85,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Simulator Interface vanishes as Lu Chen enters sky.astral_breach"}
+{"s":86,"e":"star_general_xuan_hai","set":{"posture":"standing_imperious"},"reason":"Star-General Xuan Hai confronts Lu Chen before twin Arks and Siege Pylons"}
+{"s":91,"e":"star_general_xuan_hai","set":{"posture":"channeling_strike"},"reason":"Star-General Xuan Hai drives blazing right gauntlet toward Lu Chen"}
+{"s":94,"e":"star_general_xuan_hai","set":{"posture":"stunned_recoil"},"reason":"Star-General Xuan Hai blasts backward twenty yards off Lu Chen's palm"}
+{"s":100,"e":"star_general_xuan_hai","set":{"posture":"channeling_strike"},"reason":"Star-General Xuan Hai dives through violet smoke with twin gauntlets raised"}
+{"s":104,"e":"star_general_xuan_hai","set":{"posture":"stunned_recoil","attire_damage":"cracked_pauldron"},"reason":"cracked crimson-gold dragon shoulder pauldron and torn crimson battle cape"}
+{"s":109,"e":"lu_chen","set":{"posture":"releasing_micro_aura"},"reason":"Lu Chen summons octagonal Primordial Sovereign Decree Seal ahead of roaring trident"}
+{"s":111,"e":"star_general_xuan_hai","set":{"posture":"stunned_recoil"},"reason":"Star-General Xuan Hai freezes in primal terror before Decree Seal golden light"}
+{"s":115,"e":"star_general_xuan_hai","set":{"attire_damage":"shattered_war_plate"},"reason":"broken crimson-gold battle armor and torn dark crimson battle cape"}
+{"s":120,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen stands calm beside Golden Stele and Decree Seal with lightly scorched left cuff"}
+{"s":123,"e":"han_feng","set":{"posture":"reporting_urgent"},"reason":"Commander Han Feng freezes checking backup comm as golden-violet shadow crosses Qindu"}
+{"s":126,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang detects orbital satellite blackout and 900M-year Arbiter lock"}
+{"s":130,"e":"jiang_qingxue","set":{"posture":"observing_sky"},"reason":"Jiang Qingxue checks spinning Celestial Star Astrolabe pointing straight overhead"}
+{"s":133,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes 900M-year Arbiter deployment warning"}
+{"s":135,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Lu Chen dismisses Simulator Interface and touches Decree Seal"}
+{"s":143,"e":"han_feng","set":{"posture":"combat_guard"},"reason":"Commander Han Feng and Grandmaster Shen grip cordon rails under golden-violet Arbiter sky"}
+{"s":144,"e":"lu_chen","set":{"posture":"releasing_micro_aura"},"reason":"Lu Chen faces 900M-year Arbiter Star-Gate beside Golden Stele and Decree Seal"}

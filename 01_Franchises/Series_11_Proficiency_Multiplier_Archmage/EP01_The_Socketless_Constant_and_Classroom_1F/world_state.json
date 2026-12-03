@@ -1,0 +1,132 @@
+{
+  "episodeId": "EP01_The_Socketless_Constant_and_Classroom_1F",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-11-22T06:04:40.538Z",
+  "timeline": {
+    "enforced": true,
+    "default_lighting": "bright_morning_sunlight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "evan_mercer": "clean signature standard attire",
+    "gareth_holt": "clean signature standard attire",
+    "selena_hart": "clean signature standard attire",
+    "evan_mercer_combat_plate": "clean signature standard attire",
+    "ash_dire_wolf": "clean signature standard attire"
+  },
+  "held_props": {
+    "illumination_calibration_orb": {
+      "canonical_name": "Illumination Calibration Orb",
+      "container": null,
+      "visual_form": "faceted fist-sized clear crystal sphere mounted on a precision brass ring stand with a dark oak base, emitting a warm golden internal glow, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "black_iron_mage_staff": {
+      "canonical_name": "Black Iron Mage Staff",
+      "container": null,
+      "visual_form": "sleek dark forged-iron mage staff with silver grip wrapping and a faceted glowing cyan mana crystal seated in three dark-iron prongs at the tip, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ash_fang_core_staff": {
+      "canonical_name": "Ash-Fang Core Staff",
+      "container": null,
+      "visual_form": "forged dark-iron and obsidian mage staff crowned with curved slate-gray obsidian-stone crests cradling a glowing ash-amber mana core, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "notes": "Locked across all episode scenes: System HUD Panel."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_003",
+      "to_scene": "IMG_005",
+      "holder_id": "evan_mercer",
+      "prop_token": "@{Illumination Calibration Orb}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_034",
+      "holder_id": "",
+      "prop_token": "@{Black Iron Mage Staff}"
+    },
+    {
+      "from_scene": "IMG_036",
+      "to_scene": "IMG_040",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Black Iron Mage Staff}"
+    },
+    {
+      "from_scene": "IMG_042",
+      "to_scene": "IMG_058",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Black Iron Mage Staff}"
+    },
+    {
+      "from_scene": "IMG_076",
+      "to_scene": "IMG_095",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Black Iron Mage Staff}"
+    },
+    {
+      "from_scene": "IMG_098",
+      "to_scene": "IMG_106",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Black Iron Mage Staff}"
+    },
+    {
+      "from_scene": "IMG_107",
+      "to_scene": "IMG_112",
+      "holder_id": "",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_114",
+      "to_scene": "IMG_119",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_125",
+      "to_scene": "IMG_127",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_131",
+      "to_scene": "IMG_137",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_139",
+      "to_scene": "IMG_140",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "black_iron_mage_staff",
+        "from_scene": 107,
+        "to_scene": 144,
+        "state": "stowed",
+        "forbid_holding": true,
+        "strip_patterns": [],
+        "dna_append": "resting unheld",
+        "forbidden_terms": []
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

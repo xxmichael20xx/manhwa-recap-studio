@@ -1,0 +1,421 @@
+{
+  "episodeId": "EP11_The_Great_Continental_Incursion",
+  "franchiseId": "Series_05_The_Fourth_Magius",
+  "generatedAt": "2026-11-27T16:54:21.472Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": [
+      {
+        "from_scene": "IMG_001",
+        "to_scene": "IMG_199",
+        "lighting": "bright_morning_sunlight"
+      },
+      {
+        "from_scene": "IMG_200",
+        "to_scene": "IMG_216",
+        "lighting": "dusk"
+      }
+    ]
+  },
+  "wardrobe_locks": {
+    "michael_montrey_academy": "Crisp navy-blue academy applicant tunic with silver-stitched lapels and high structured collar, charcoal tailored trousers, burnished dark leather travel boots, dark travel cloak with discreet silver buckle clasp",
+    "commander_marcus_kael": "Heavy battle-tested charcoal-steel heavy knightly breastplate and pauldrons with midnight-blue velvet surcoat pinned with imperial sword-and-shield medallion, dark leather heavy gauntlets, reinforced greaves",
+    "proctor_alistair": "Dark navy-blue high-collared imperial proctor robes with silver embroidered hemlines and runic cuff bands, gleaming silver insignia brooch pinned at neckline, durable black leather scholar boots",
+    "elena_ashvale": "Practical navy-and-grey apprentice scholar tunic with bronze buckle clasps, dark woollen trousers, sturdy brown leather walking boots, holding a slender polished yew wand",
+    "doran_keller": "Reinforced steel-plated dark leather cuirass over durable brown arming doublet, studded bracers, rugged dark-grey trousers, heavy iron-capped leather combat boots, carrying a rectangular steel-reinforced tower shield on left arm",
+    "grand_marshal_adrian_sterling": "Ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal riding trousers, polished steel greaves",
+    "patriarch_valerius_montrey": "Deep sapphire-blue velvet coat with lush dark charcoal-grey fur collar and sleeve trim, ornate silver coiled dragon embroidery along lapels and hem, charcoal-black brocade waistcoat with silver buttons, navy-blue silk cravat pinned with a glowing star-sapphire brooch, black leather gloves",
+    "elder_cassius_montrey": "Heavy dark-navy ceremonial robes with silver lightning runes along sleeves, wearing obsidian diagnostic rings on fingers",
+    "michael_montrey_frontier_commander": "Midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet beneath, dark steel-trimmed gauntleted bracers, navy trousers, sturdy black leather knee boots",
+    "abyssal_dread_ravager": "Natural jagged black obsidian carapace plates with glowing violet abyssal fissure veins and twin curved bone-blade forelimbs",
+    "arch_invoker_malakor": "Heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots",
+    "crimson_rune_war_golem": "Massive angular dark-iron armor plating inlaid with glowing crimson abyssal rune veins, pulsing crimson furnace core in chest, twin blunt siege-hammer gauntlets"
+  },
+  "held_props": {
+    "the_primordial_codex": {
+      "canonical_name": "The Primordial Codex",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "carved_blackwood_staff": {
+      "canonical_name": "Carved Blackwood Staff",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "white_dimension_library": {
+      "canonical_name": "The White Dimension Library",
+      "container": null,
+      "visual_form": "Infinite pristine pearlescent white astral dimension left by the First Magicians, boundless polished white marble floor reflecting faint golden starlight mists, millions of colossal floating white-stone bookshelves and glowing ancient leather grimoires gently drifting in serene zero-gravity silence, absolute stillness, ethereal cyan arcane constellation rings rotating horizontally in distant white void.",
+      "notes": "Locked across all episode scenes: The White Dimension Library."
+    },
+    "academy_courtyard": {
+      "canonical_name": "Imperial Arcane Academy Courtyard",
+      "container": null,
+      "visual_form": "Expansive grand entrance courtyard of the Imperial Arcane Academy paved with reflective pale silver granite and polished white marble, multi-tiered gothic colonnades, crystal mana fountains emitting azure luminescence, colossal arched portals, hovering cyan magic circles above spires.",
+      "notes": "Locked across all episode scenes: Imperial Arcane Academy Courtyard."
+    },
+    "montrey_patriarch_study": {
+      "canonical_name": "Montrey Patriarch Study",
+      "container": null,
+      "visual_form": "High-vaulted dark cedar and pale silver-granite walls hung with sapphire-blue velvet banners embroidered with silver coiled dragon crests, massive polished dark mahogany council desk at center-left with glowing blue crystal lamp sconces, tall carved mahogany bookshelves lined with antique leather-bound grimoires, tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles.",
+      "notes": "Locked across all episode scenes: Montrey Patriarch Study."
+    },
+    "abyssal_bone_scepter": {
+      "canonical_name": "Abyssal Bone Scepter",
+      "container": null,
+      "visual_form": "Five-foot twisted obsidian-and-ivory bone war scepter crowned with a floating crimson abyssal crystal prism held within three curved obsidian claws, crimson rune grooves along dark shaft",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "sovereign_command_medallion": {
+      "canonical_name": "Sovereign Command Medallion",
+      "container": null,
+      "visual_form": "Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle, braided navy silk cord",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "continental_frontier_war_map": {
+      "canonical_name": "Continental Frontier War Map",
+      "container": null,
+      "visual_form": "Monumental rectangular carved dark-slate imperial tactical table inlaid with glowing cyan frontier ridge lines, translucent amber mountain reliefs, pulsing crimson incursion crystal markers, brass corner brackets, 100% textless",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "imperial_war_council_chamber": {
+      "canonical_name": "Imperial War Council Chamber",
+      "container": null,
+      "visual_form": "Grand vaulted pale silver-granite war council chamber, polished dark-slate and white marble floor, fluted stone pillars with glowing blue mana sconces, navy-and-gold imperial banners, tall gothic windows overlooking pale silver cathedral spires and hovering cyan mana circles",
+      "notes": "Locked across all episode scenes: Imperial War Council Chamber."
+    },
+    "northern_frontier_fortress": {
+      "canonical_name": "Northern Frontier Fortress",
+      "container": null,
+      "visual_form": "Towering pale grey granite northern border fortress with crenellated stone ramparts, watchtowers, dry packed earth courtyard, iron-shod siege ballistas, navy-and-silver imperial banners, rugged rocky mountain pass, zero snow",
+      "notes": "Locked across all episode scenes: Northern Frontier Fortress."
+    },
+    "red_plains_frontier_trench": {
+      "canonical_name": "Red Plains Frontier Trench",
+      "container": null,
+      "visual_form": "Expansive open-air rust-crimson dirt plains, jagged dark granite mountain ridges, reinforced timber-and-stone defensive frontier trenches, scattered boulders, dramatic sunlit sky, zero snow",
+      "notes": "Locked across all episode scenes: Red Plains Frontier Trench."
+    },
+    "northern_abyss_pass": {
+      "canonical_name": "Northern Abyss Canyon Pass",
+      "container": null,
+      "visual_form": "Jagged dark-granite northern canyon staging pass, towering sheer black cliffs, dry packed gravel floor, ominous crimson-amber dusk sky, drifting crimson war haze, zero snow",
+      "notes": "Locked across all episode scenes: Northern Abyss Canyon Pass."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_006",
+      "holder_id": "michael_montrey_academy",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_012",
+      "to_scene": "IMG_015",
+      "holder_id": "michael_montrey_academy",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_021",
+      "to_scene": "IMG_024",
+      "holder_id": "michael_montrey_academy",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_023",
+      "to_scene": "IMG_024",
+      "holder_id": "grand_marshal_adrian_sterling",
+      "prop_token": "@{Sovereign Command Medallion}"
+    },
+    {
+      "from_scene": "IMG_026",
+      "to_scene": "IMG_028",
+      "holder_id": "michael_montrey_academy",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_026",
+      "to_scene": "IMG_028",
+      "holder_id": "michael_montrey_academy",
+      "prop_token": "@{Sovereign Command Medallion}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_031",
+      "holder_id": "michael_montrey_academy",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_031",
+      "holder_id": "michael_montrey_academy",
+      "prop_token": "@{Sovereign Command Medallion}"
+    },
+    {
+      "from_scene": "IMG_035",
+      "to_scene": "IMG_036",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_035",
+      "to_scene": "IMG_036",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Sovereign Command Medallion}"
+    },
+    {
+      "from_scene": "IMG_051",
+      "to_scene": "IMG_052",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{The Primordial Codex}"
+    },
+    {
+      "from_scene": "IMG_049",
+      "to_scene": "IMG_061",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_049",
+      "to_scene": "IMG_061",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Sovereign Command Medallion}"
+    },
+    {
+      "from_scene": "IMG_063",
+      "to_scene": "IMG_065",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_063",
+      "to_scene": "IMG_065",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Sovereign Command Medallion}"
+    },
+    {
+      "from_scene": "IMG_067",
+      "to_scene": "IMG_069",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_067",
+      "to_scene": "IMG_069",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Sovereign Command Medallion}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_073",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Sovereign Command Medallion}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_075",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_081",
+      "to_scene": "IMG_082",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_088",
+      "to_scene": "IMG_089",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_092",
+      "to_scene": "IMG_093",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_102",
+      "to_scene": "IMG_103",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_107",
+      "to_scene": "IMG_109",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_111",
+      "to_scene": "IMG_112",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_122",
+      "to_scene": "IMG_126",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_127",
+      "to_scene": "IMG_129",
+      "holder_id": "arch_invoker_malakor",
+      "prop_token": "@{Abyssal Bone Scepter}"
+    },
+    {
+      "from_scene": "IMG_130",
+      "to_scene": "IMG_131",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_136",
+      "to_scene": "IMG_138",
+      "holder_id": "arch_invoker_malakor",
+      "prop_token": "@{Abyssal Bone Scepter}"
+    },
+    {
+      "from_scene": "IMG_137",
+      "to_scene": "IMG_139",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_140",
+      "to_scene": "IMG_141",
+      "holder_id": "arch_invoker_malakor",
+      "prop_token": "@{Abyssal Bone Scepter}"
+    },
+    {
+      "from_scene": "IMG_148",
+      "to_scene": "IMG_149",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_152",
+      "to_scene": "IMG_154",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_156",
+      "to_scene": "IMG_158",
+      "holder_id": "arch_invoker_malakor",
+      "prop_token": "@{Abyssal Bone Scepter}"
+    },
+    {
+      "from_scene": "IMG_158",
+      "to_scene": "IMG_159",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_162",
+      "to_scene": "IMG_164",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_167",
+      "to_scene": "IMG_169",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_177",
+      "to_scene": "IMG_179",
+      "holder_id": "arch_invoker_malakor",
+      "prop_token": "@{Abyssal Bone Scepter}"
+    },
+    {
+      "from_scene": "IMG_181",
+      "to_scene": "IMG_182",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_184",
+      "to_scene": "IMG_185",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_183",
+      "to_scene": "IMG_187",
+      "holder_id": "arch_invoker_malakor",
+      "prop_token": "@{Abyssal Bone Scepter}"
+    },
+    {
+      "from_scene": "IMG_191",
+      "to_scene": "IMG_195",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_201",
+      "to_scene": "IMG_202",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_208",
+      "to_scene": "IMG_209",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{The Primordial Codex}"
+    },
+    {
+      "from_scene": "IMG_205",
+      "to_scene": "IMG_211",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    },
+    {
+      "from_scene": "IMG_214",
+      "to_scene": "IMG_215",
+      "holder_id": "michael_montrey_frontier_commander",
+      "prop_token": "@{Carved Blackwood Staff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "michael_montrey_frontier_commander",
+        "from_scene": 163,
+        "to_scene": 192,
+        "state": "torn_left_sleeve",
+        "dna_append": "intact right navy coat sleeve and silver pauldron, torn jagged crimson-stained left navy coat sleeve over wounded left shoulder",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "michael_montrey_frontier_commander",
+        "from_scene": 193,
+        "to_scene": 216,
+        "state": "bandaged_left_shoulder",
+        "dna_append": "intact right navy coat sleeve and silver pauldron, torn jagged left navy coat sleeve with white cloth bandage wrapped firmly over wounded left shoulder",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

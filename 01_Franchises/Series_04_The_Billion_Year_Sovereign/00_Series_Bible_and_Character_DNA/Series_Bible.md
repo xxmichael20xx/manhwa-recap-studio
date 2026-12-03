@@ -177,6 +177,46 @@
     - `@{Shattered Constellation Crown}`: angular matte obsidian-black and brushed-gold spiked imperial circlet crown inlaid with faceted violet starlight gems, cleaved diagonally by a glowing white-violet lightning fracture seam trailing suspended shards and geometric constellation lines.
     - `@{Primordial Sovereign Decree Seal}`: octagonal matte black-obsidian and brushed-gold imperial decree seal bordered by sculpted brushed-gold dragons and trigram bevels enclosing an eight-pointed radiant gold starlight core inside three concentric pale-gold geometric halo rings.
 
+28. **Outer-Realm Vanguard Antagonist: Vanguard Envoy Xuan Ming (玄冥先锋使)**
+    - **Role:** Herald & Enforcer of the Outer-Realm Three-Thousand-Star Celestial Court; 520,000,000-year Astral Sovereign dispatched to subjugate newly unsealed Blue Star.
+    - **Cultivation Base:** 520,000,000 Years (Astral Sovereign Realm)
+    - **DNA Prompt:** `@{Vanguard Envoy Xuan Ming}, 30-year-old tall cold aristocratic outer-realm male cultivator, long waist-length silver-white hair with twin braided temples, piercing pale-violet astral eyes with vertical starlight pupils, haughty imperious expression, ornate silver-and-obsidian celestial battle armor with high upturned pauldrons, flowing white-and-gold outer-realm mantle cloak, black armored greaves, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16`
+
+29. **Outer-Realm Warship: Astral Harvester Ark (星海收割方舟)**
+    - **Role:** 500-metre outer-realm obsidian-and-gold celestial warship descending through the lunar-edge spatial breach above Blue Star.
+    - **DNA Prompt:** `@{Astral Harvester Ark}, colossal 500-metre angular matte obsidian-black and brushed-gold outer-realm celestial warship, split cathedral prow with glowing pale-violet astral core slit, twin swept-back star-steel wing pylons etched with golden constellation runes, hovering motionless above sunlit clouds, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16`
+
+30. **Outer-Realm Relic: Astral Gravity Seal (星辰镇界印)**
+    - **Role:** Handheld hexagonal white-jade and brushed-gold celestial command seal wielded by Xuan Ming to project crushing 520M-year planetary gravity rings.
+    - **DNA Prompt:** `@{Astral Gravity Seal}, single hexagonal white-jade and brushed-gold celestial command seal with carved star-serpent top handle and glowing pale-violet constellation runes engraved on its base, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16`
+
+33. **Outer-Realm Supreme Arbiter: Celestial Court Arbiter Tai Cang (太苍裁决使)**
+    - **Role:** Supreme Arbiter of the Three-Thousand-Star Celestial Court (900,000,000 Years); descends through the golden-violet Star-Gate in EP19–20 to purge Blue Star.
+    - **Cultivation Base:** 900,000,000 Years (Celestial Court Arbiter)
+    - **DNA Prompt:** `@{Celestial Court Arbiter Tai Cang}, 40-year-old imposing imperial outer-realm arbiter, long flowing pure-white hair with golden crown-pin, cold piercing golden-amber eyes, austere expression, ornate white-and-gold celestial imperial battle robes over obsidian inner tunic, twin golden-lotus shoulder pauldrons, flowing golden-trimmed white mantle cloak, black armored boots, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16`
+
+34. **Outer-Realm Supreme Monarch: Three-Thousand-Star Emperor (三千星帝)**
+    - **Role:** Supreme Sovereign of the Three-Thousand-Star Celestial Court (`999,999,999` Years); descends through the colossal Main Three-Thousand-Star Throne Gate in the **EP20 Grand Finale** to reclaim Blue Star, only to be shattered by Lu Chen's 1-Billion-Year authority.
+    - **Cultivation Base:** `999,999,999` Years (Apex Outer-Realm Emperor)
+    - **DNA Prompt:** `@{Three-Thousand-Star Emperor}, 50-year-old supreme outer-realm celestial monarch, tall regal muscular build, cascading waist-length silver-gold hair crowned by a jagged floating star-halo diadem, piercing twin-ring radiant gold eyes, imperious cold expression, ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16`
+
+35. **Emperor Signature Weapon: Star-Court Imperial Scepter (星廷帝杖)**
+    - **Role:** Ceremonial imperial scepter wielded by `@{Three-Thousand-Star Emperor}` (`placement: "handheld"`).
+    - **DNA Prompt:** `@{Star-Court Imperial Scepter}, single straight tall brushed-gold and midnight-obsidian imperial ceremonial scepter crowned by three interlocking golden armillary rings cradling a glowing white-gold star core, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16`
+
+36. **Grand Finale Zone: Astral Throne Citadel (星帝玉阙)**
+    - **Role:** Floating white-marble and gilded-gold celestial throne citadel emerging from the Main Three-Thousand-Star Throne Gate above sunlit morning clouds (`sky.astral_throne_citadel`).
+    - **DNA Prompt:** `@{Astral Throne Citadel}, colossal floating white-marble and gilded-gold celestial throne citadel emerging straight through the blazing Main Three-Thousand-Star Throne Gate above sunlit morning clouds, terraced star-carved obelisk colonnades and a towering empty central dais overlooking distant modern metropolis skyline, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16`
+
+32. **Outer-Realm Star-Legion Commander: Star-General Xuan Hai (玄海星将)**
+    - **Role:** Supreme Commander of the First Star-Legion (750,000,000 Years); leads the Three Star-Generals through the broken lunar barrier.
+    - **Cultivation Base:** 750,000,000 Years (Star-General Sovereign)
+    - **DNA Prompt:** `@{Star-General Xuan Hai}, 35-year-old towering muscular outer-realm general, long flowing crimson-black hair, piercing golden-violet eyes, scarred jaw, ornate crimson-and-gold celestial war-plate armor with twin dragon shoulder pauldrons, flowing dark crimson battle cape, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16`
+
+31. **Outer-Realm Trigger Relic: Astral Soul Beacon (星魂引路晶)**
+    - **Role:** Faceted crimson-and-gold celestial jade core crystal that shatters upon Xuan Ming's death to transmit Blue Star's exact spatial coordinates to the Three-Thousand-Star Celestial Court.
+    - **DNA Prompt:** `@{Astral Soul Beacon}, single elongated diamond-faceted crimson-and-gold celestial jade core crystal with hair-thin golden constellation filigree and glowing scarlet inner starlight pulse, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16`
+
 ---
 
 ## 🎭 The Identity Engine: The Double-Blind System
@@ -243,6 +283,34 @@
 * **Episode 15 (Season 1 Climax — The One-Billion-Year Coronation):**  
   * Lu Chen ascends openly into the troposphere beside the `@{Heaven-Earth Golden Stele}`, unleashes his unthrottled 1-Billion-Year Primordial Sovereign Domain on the newly tempered planet, shatters the Heavenly Constellation array with a single word (**"Kneel"**), and establishes absolute dominion over Blue Star before live global satellites.
 
+---
+
+## 🌌 Season 2 Narrative Arcs (Episodes 16–20)
+
+### 📦 Arc 5: The Astral Invasion & The Three-Thousand-Star Court (Episodes 16–20)
+* **Why the Outer Realm Invades Now:**  
+  With Blue Star's 5,000-year Planetary Crust Lock permanently unsealed in EP09 and Lu Chen's 1,000,000,000-Year `@{Primordial Sovereign Decree Seal}` igniting across the troposphere in EP15, the long-dormant *Heavenly Dao: Infinite Samsara* assimilation signal broadcasts Blue Star's awakening across deep space. The **Three-Thousand-Star Celestial Court** dispatches an advance harvest fleet to annex the newly ripened world.
+* **Episode 16 (Season 2 Premiere — 144 Scenes / ~16m):** *The Cosmic Beacon & The Astral Vanguard*
+  * Days after the Coronation, Defense Council orbital arrays detect a jagged violet-gold spatial tear above Blue Star. The `@{Astral Harvester Ark}` descends, carrying **Vanguard Envoy Xuan Ming (`520,000,000 Years`)**—surpassing even Ye Xingchen's 480M-Year peak. Xuan Ming activates the `@{Astral Gravity Seal}`, pinning Blue Star's coastal defenders (Jiang Qingxue, Commander Han Feng, Grandmaster Shen) and crushing an orbital defense relay, while Ye Xingchen watches in cold shock from exile. Lu Chen ascends into the sunlit upper troposphere, shatters the 520M-Year gravity seal with a 0.1% finger flick, and obliterates both Xuan Ming and the Harvester Ark—only for Xuan Ming's dying `@{Astral Soul Beacon}` to detonate and transmit Blue Star's coordinates to the Three-Thousand-Star Celestial Court.
+* **Episode 17:** *The Star-Gate Ultimatum & The Fallen Sovereign's Gambit*
+  * Blue Star has 72 hours before the Celestial Court's First Star-Legion arrives. Lu Chen upgrades Blue Star's planetary leyline array while Ye Xingchen requests a temporary pardon to fight in the vanguard.
+* **Episode 18:** *The First Star-Legion & The Broken Moon Barrier*
+  * Three Outer-Realm Star-Generals (`600M–750M Years`) breach the lunar perimeter. Blue Star's united cultivators hold the lower line while Lu Chen intercepts the flagship formation.
+* **Episode 19–20 (Arc 5 Climax):** *The Celestial Court Arbiter & The Billion-Year Reckoning*
+  * A 900-Million-Year Court Arbiter descends to purge Blue Star; Lu Chen unleashes 100% of his One-Billion-Year Primordial Authority across the void, turning the hunters into prey.
+
+---
+
+## 📜 ACT_NOVELTY_LEDGER
+
+| Arc / Episode | Primary Zone | Antagonist & Tier | Core Novelty / Hook | Unresolved Debts / Open Wounds |
+| :--- | :--- | :--- | :--- | :--- |
+| **Arc 1 (EP01–03)** | Qindu Stadium / Campus | Gu Tianyu (48k), Gu Biao (200k), Mo Yufeng (85k) | Blade shatters on skin; Spectrometer overflow; Stele #1 | Gu Syndicate retaliation; Jiang Qingxue hunting Xiao Yao |
+| **Arc 2 (EP04)** | Celestial Pavilion / Gu Obsidian Tower | Chairman Gu (5M), Elder Gu Yan (15M) | 6B pill auction; 1-step Nine-Serpent array shatter; 88F tower dust | Planetary leyline destabilisation |
+| **Arc 3 (EP05–09)** | Jiangnan Transit Plaza / Convenience Store | Nether Behemoths (5M), Asura Blood Sovereign (450M) | Convenience store grocery bag exorcism; Hooded Sovereign legend | Crust tempered; Project Samsara & Ye Xingchen |
+| **Arc 4 (EP10–15)** | Troposphere / Jiangnan Plaza Morning | Ye Xingchen (480M) & Starfall Fleet | Identity cloak dropped; single word "Kneel"; Global Coronation | Unsealed planetary beacon alerts Outer Realm |
+| **Arc 5 (EP16)** | `sky.astral_breach` / `troposphere.stele_daylight` | `@{Vanguard Envoy Xuan Ming}` (520M) | Outer-Realm Harvester Ark & 520M Gravity Seal shattered | Dying `@{Astral Soul Beacon}` transmits Earth's coordinates to Three-Thousand-Star Court |
+
 
 ---
 
@@ -293,7 +361,8 @@
     "troposphere.stele_daylight": "High troposphere morning sky horizon in bright clear daylight, sunlit soft white cumulus clouds drifting far above a distant modern metropolis skyline with zero obelisks, zero steles, and zero floating pillars.",
     "campus.perimeter_gate_daylight": "North campus perimeter security cordon of Qindu University in bright morning daylight, reinforced tungsten security barricades, Threat Bureau armored tactical command carriers, modern university brick-and-glass gatehouse under clear sunlit morning sky.",
     "starfall.penthouse_daylight": "Panoramic penthouse executive suite atop Starfall Tower in bright morning daylight, polished dark obsidian marble floors, floor-to-ceiling panoramic glass overlooking sunlit Jiangnan metropolis skyline, sleek executive furnishings and blank holographic radar terminals.",
-    "jiangnan.transit_plaza_daylight": "Wide modern 2025 Jiangnan Central Transit Plaza intersection in bright morning daylight, clean multi-lane asphalt highway beneath curving elevated steel overpasses and glass pedestrian skybridge framed by contemporary flat-topped glass skyscrapers under clear sunlit sky."
+    "jiangnan.transit_plaza_daylight": "Wide modern 2025 Jiangnan Central Transit Plaza intersection in bright morning daylight, clean multi-lane asphalt highway beneath curving elevated steel overpasses and glass pedestrian skybridge framed by contemporary flat-topped glass skyscrapers under clear sunlit sky.",
+    "sky.astral_breach": "High sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline, crisp high-key daylight contrast with crackling astral energy fissures."
   }
 }
 STUDIO_BIBLE_DIRECTIVES_END -->

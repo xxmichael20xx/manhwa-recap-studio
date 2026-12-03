@@ -1,0 +1,66 @@
+{
+  "academy_grand_amphitheater": {
+    "id": "academy_grand_amphitheater",
+    "name": "Academy Grand Amphitheater",
+    "canon": "Sunken circular rain-slicked dark basalt dueling arena encircled by black wrought-iron gothic railings, three pointed gothic entry arches with stepped stone walkways, concentric stepped limestone spectator galleries, tall obsidian-and-gold obelisks glowing with golden hexagram runes around the rim, faint translucent hexagonal azure barrier dome arcing overhead, and soaring dark gothic spires encircled by luminous golden concentric astrolabe rings under brooding storm clouds and warm amber-crimson horizon light.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, wide establishing shot of the @{Academy Grand Amphitheater}, sunken circular rain-slicked dark basalt dueling arena encircled by black wrought-iron gothic railings, three pointed gothic entry arches with stepped stone walkways, concentric stepped limestone spectator galleries, tall obsidian-and-gold obelisks glowing with golden hexagram runes around the rim, faint translucent hexagonal azure barrier dome arcing overhead, soaring dark gothic spires encircled by luminous golden concentric astrolabe rings under brooding storm clouds and warm amber-crimson horizon light, completely unpopulated, zero humans, zero characters, 100% textless artwork, sharp black ink linework, high-contrast chiaroscuro 2D dark gothic action manhwa cel-shading, no text, no speech bubbles, no watermarks, no 3D CGI",
+    "plate": "character_vault/10_Location_Academy_Grand_Amphitheater.jpg",
+    "elevation": "ground",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "appraisal_stone_hall",
+      "ashen_border_rift_cavern",
+      "astral_spire_council_chamber"
+    ],
+    "vantage_rule": "Arena-floor or tiered limestone gallery perspective framing the rain-slicked dark basalt dueling ring, black wrought-iron gothic railings, obsidian-and-gold hexagram rune obelisks, hexagonal azure barrier dome, and golden-ringed gothic spires.",
+    "window_vantage": "open-air sunken colosseum rim opening onto brooding storm clouds, warm amber-crimson horizon light, and soaring dark gothic spires encircled by luminous golden concentric astrolabe rings",
+    "boundary_tags": "sunken rain-slicked basalt dueling arena, black wrought-iron gothic railings, stepped limestone galleries, obsidian-and-gold hexagram obelisks, hexagonal azure barrier dome, golden-ringed gothic spires"
+  },
+  "appraisal_stone_hall": {
+    "id": "appraisal_stone_hall",
+    "name": "Appraisal Stone Hall",
+    "canon": "Vaulted dark gothic limestone testing chamber with ribbed stone arches, central stepped rectangular dark-basalt appraisal dais flanked by twin carved stone pedestals holding circular brass astrolabe dials and hanging stone-grey heraldic banners, damp reflective flagstone floor, warm orange wall torch sconces, and tall pointed triple lancet gothic windows overlooking indigo-amber dusk skies.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, wide interior shot inside the @{Appraisal Stone Hall}, vaulted dark gothic limestone testing chamber with ribbed stone arches, central stepped rectangular dark-basalt appraisal dais flanked by twin carved stone pedestals holding circular brass astrolabe dials and hanging stone-grey heraldic banners, damp reflective flagstone floor, warm orange wall torch sconces, and tall pointed triple lancet gothic windows overlooking indigo-amber dusk skies, completely unpopulated, zero humans, zero characters, 100% textless artwork, sharp black ink linework, high-contrast chiaroscuro 2D dark gothic action manhwa cel-shading, no text, no speech bubbles, no watermarks, no 3D CGI",
+    "plate": "character_vault/11_Location_Appraisal_Stone_Hall.jpg",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "academy_grand_amphitheater"
+    ],
+    "vantage_rule": "Vaulted dark gothic limestone hall perspective framing the central stepped rectangular dark-basalt appraisal dais, twin stone pedestals with circular brass astrolabe dials, stone-grey heraldic banners, and tall pointed triple lancet gothic windows.",
+    "window_vantage": "tall pointed triple lancet gothic windows overlooking indigo-amber dusk skies and rain-darkened academy spire silhouettes",
+    "boundary_tags": "vaulted dark gothic limestone testing chamber, stepped rectangular dark-basalt appraisal dais, circular brass astrolabe dials, stone-grey heraldic banners, warm orange torch sconces, triple lancet gothic windows"
+  },
+  "ashen_border_rift_cavern": {
+    "id": "ashen_border_rift_cavern",
+    "name": "Ashen Border Rift Cavern",
+    "canon": "Subterranean fractured black-basalt rift cavern illuminated by glowing pale-violet mana-crystal seams and thin hairline amber-gold leyline cracks across jagged walls, sharp overhead stalactites, collapsed ancient carved dwarven stone arch bridge broken over a shadowed abyss, and drifting warm ochre-gold sulfur mist on rocky ledges.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, wide establishing shot inside the @{Ashen Border Rift Cavern}, subterranean fractured black-basalt rift cavern illuminated by glowing pale-violet mana-crystal seams and thin hairline amber-gold leyline cracks across jagged walls, sharp overhead stalactites, collapsed ancient carved dwarven stone arch bridge broken over a shadowed abyss, drifting warm ochre-gold sulfur mist on rocky ledges, completely unpopulated, zero humans, zero monsters, zero characters, 100% textless artwork, sharp black ink linework, high-contrast chiaroscuro 2D dark gothic action manhwa cel-shading, no text, no speech bubbles, no watermarks, no 3D CGI",
+    "plate": "character_vault/12_Location_Ashen_Border_Rift_Cavern.jpg",
+    "elevation": "interior",
+    "lighting": "night_moonlit",
+    "adjacent": [
+      "academy_grand_amphitheater"
+    ],
+    "vantage_rule": "Subterranean rocky ledge perspective looking across the collapsed carved dwarven stone arch bridge broken over a shadowed abyss, glowing pale-violet mana-crystal seams, hairline amber-gold leyline cracks, and drifting warm ochre-gold sulfur mist.",
+    "window_vantage": "distant jagged subterranean fissure overhead bleeding faint indigo twilight into the fractured black-basalt chasm",
+    "boundary_tags": "subterranean fractured black-basalt rift cavern, pale-violet mana-crystal seams, hairline amber-gold leyline cracks, collapsed dwarven stone arch bridge, overhead stalactites, warm ochre-gold sulfur mist, zero academy buildings",
+    "is_private_sanctuary": true
+  },
+  "astral_spire_council_chamber": {
+    "id": "astral_spire_council_chamber",
+    "name": "Astral Spire Council Chamber",
+    "canon": "High-altitude circular dark gothic observatory room with reflective black-obsidian marble floor inlaid with a central six-pointed geometric star inside glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres beneath ribbed stone vaults, and tall pointed gothic arched windows framing indigo tempest storm clouds, crimson-gold lightning bolts, and glowing outer golden spire astrolabe rings.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, wide establishing shot inside the @{Astral Spire Council Chamber}, high-altitude circular dark gothic observatory room with reflective black-obsidian marble floor inlaid with a central six-pointed geometric star inside glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres beneath ribbed stone vaults, and tall pointed gothic arched windows framing indigo tempest storm clouds, crimson-gold lightning bolts, and glowing outer golden spire astrolabe rings, completely unpopulated, zero humans, zero characters, 100% textless artwork, sharp black ink linework, high-contrast chiaroscuro 2D dark gothic action manhwa cel-shading, no text, no speech bubbles, no watermarks, no 3D CGI",
+    "plate": "character_vault/13_Location_Astral_Spire_Council_Chamber.jpg",
+    "elevation": "high",
+    "lighting": "night_moonlit",
+    "adjacent": [
+      "academy_grand_amphitheater"
+    ],
+    "vantage_rule": "High-altitude circular dark gothic observatory perspective framing the reflective black-obsidian floor inlaid with a central six-pointed geometric star and glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres, and storm-lit gothic arched windows.",
+    "window_vantage": "tall pointed gothic arched windows framing indigo tempest storm clouds, crimson-gold lightning bolts, and glowing outer golden spire astrolabe rings",
+    "boundary_tags": "high-altitude circular dark gothic observatory, black-obsidian floor with six-pointed geometric star and golden-amber rune rings, three rotating brass celestial armillary spheres, storm-lit gothic arched windows",
+    "is_private_sanctuary": true
+  }
+}

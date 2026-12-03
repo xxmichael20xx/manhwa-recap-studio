@@ -890,10 +890,10 @@ if (isMainThread) {
 
     if (opts.withAudio) {
       const st = await getEpisodeReadiness(franchiseId, episodeId)
-      if (!st.hasAudio || !st.hasSrt || opts.fresh) {
+      if (!st.hasAudio || !st.hasSrt || st.audioStale) {
         const voice = await resolveBibleVoice(franchiseId)
         console.log(`\n🎙️ [--with-audio] Generating Edge-TTS audio + SRT (voice: ${voice})...`)
-        await generateAudioAndTelemetry(franchiseId, episodeId, voice, Boolean(st.audioStale || opts.fresh))
+        await generateAudioAndTelemetry(franchiseId, episodeId, voice, Boolean(st.audioStale))
       } else {
         console.log('\n🎙️ [--with-audio] Master audio & SRT already up to date -> proceeding to compilation.')
       }

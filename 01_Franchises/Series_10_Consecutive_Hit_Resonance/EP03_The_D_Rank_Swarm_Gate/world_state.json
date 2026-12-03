@@ -1,0 +1,184 @@
+{
+  "episodeId": "EP03_The_D_Rank_Swarm_Gate",
+  "franchiseId": "Series_10_Consecutive_Hit_Resonance",
+  "generatedAt": "2026-11-25T04:30:58.673Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "subterranean_sconce",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "ronan_hale": "clean signature standard attire",
+    "isolde_mercer": "clean signature standard attire",
+    "bramwell_cole": "clean signature standard attire",
+    "gideon_sterling": "clean signature standard attire",
+    "d_rank_amber_swarm_drone": "clean signature standard attire",
+    "d_rank_hive_sentinel": "clean signature standard attire"
+  },
+  "held_props": {
+    "arcane_fang_twin_daggers": {
+      "canonical_name": "Arcane Fang Twin Daggers",
+      "container": null,
+      "visual_form": "matched pair of slender dark-steel short spell-daggers with carved runic fullers, black leather-wrapped hilts, and subtle crimson-gold mana edges, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, sharp black ink linework, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_014",
+      "to_scene": "IMG_017",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_019",
+      "to_scene": "IMG_024",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_028",
+      "to_scene": "IMG_029",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_031",
+      "to_scene": "IMG_034",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_036",
+      "to_scene": "IMG_041",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_043",
+      "to_scene": "IMG_049",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_051",
+      "to_scene": "IMG_058",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_067",
+      "to_scene": "IMG_068",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_071",
+      "to_scene": "IMG_073",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_075",
+      "to_scene": "IMG_076",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_083",
+      "to_scene": "IMG_085",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_087",
+      "to_scene": "IMG_091",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_093",
+      "to_scene": "IMG_094",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_098",
+      "to_scene": "IMG_101",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_103",
+      "to_scene": "IMG_104",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_108",
+      "to_scene": "IMG_109",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_111",
+      "to_scene": "IMG_112",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_115",
+      "to_scene": "IMG_121",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_123",
+      "to_scene": "IMG_132",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "d_rank_hive_sentinel",
+        "from_scene": 102,
+        "to_scene": 105,
+        "state": "cracked_shield_plating",
+        "dna_append": "shattered deeply fractured bronze-and-obsidian chitin shield-forelimbs oozing glowing amber ichor while maintaining intact dorsal carapace",
+        "strip_patterns": [
+          "massive plated chitin shield-forelimbs",
+          "massive chitin shield-forelimbs",
+          "heavily plated"
+        ]
+      },
+      {
+        "entity_id": "d_rank_hive_sentinel",
+        "from_scene": 110,
+        "to_scene": 113,
+        "state": "cracked_shield_plating",
+        "dna_append": "shattered deeply fractured bronze-and-obsidian chitin shield-forelimbs oozing glowing amber ichor while maintaining intact dorsal carapace",
+        "strip_patterns": [
+          "massive plated chitin shield-forelimbs",
+          "massive chitin shield-forelimbs",
+          "heavily plated"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

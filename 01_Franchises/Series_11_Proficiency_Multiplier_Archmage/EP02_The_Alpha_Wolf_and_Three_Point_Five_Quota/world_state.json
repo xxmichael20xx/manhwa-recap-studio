@@ -1,0 +1,89 @@
+{
+  "episodeId": "EP02_The_Alpha_Wolf_and_Three_Point_Five_Quota",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-11-22T07:48:40.738Z",
+  "timeline": {
+    "enforced": true,
+    "default_lighting": "bright_morning_sunlight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "clean signature standard attire",
+    "selena_hart": "clean signature standard attire",
+    "ash_dire_wolf": "clean signature standard attire"
+  },
+  "held_props": {
+    "ash_fang_core_staff": {
+      "canonical_name": "Ash-Fang Core Staff",
+      "container": null,
+      "visual_form": "forged dark-iron and obsidian mage staff crowned with curved slate-gray obsidian-stone crests cradling a glowing ash-amber mana core, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_022",
+      "to_scene": "IMG_023",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_025",
+      "to_scene": "IMG_034",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_037",
+      "to_scene": "IMG_047",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_049",
+      "to_scene": "IMG_050",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_052",
+      "to_scene": "IMG_066",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_068",
+      "to_scene": "IMG_070",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_073",
+      "to_scene": "IMG_077",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_136",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_138",
+      "to_scene": "IMG_140",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

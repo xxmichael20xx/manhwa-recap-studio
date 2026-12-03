@@ -689,8 +689,12 @@
                     </div>
                   </div>
 
-                  <!-- Image Preview or Placeholder -->
-                  <div class="aspect-video w-full rounded-lg overflow-hidden bg-slate-900/80 border border-slate-200 dark:border-slate-800 relative flex items-center justify-center">
+                  <!-- Image Preview or Placeholder (Drag & Drop or Click to Replace) -->
+                  <div
+                    @dragover.prevent
+                    @drop.prevent="handleFileDrop($event, scene.tag)"
+                    class="aspect-video w-full rounded-lg overflow-hidden bg-slate-900/80 border border-slate-200 dark:border-slate-800 relative flex items-center justify-center"
+                  >
                     <img 
                       v-if="scene.hasImage" 
                       :src="`${scene.url}?t=${cacheBuster}`" 
@@ -704,9 +708,13 @@
                     </div>
 
                     <!-- Upload Overlay on Hover -->
-                    <label class="absolute inset-0 bg-slate-900/70 backdrop-blur-xs opacity-0 group-hover:opacity-100 flex flex-col items-center justify-center transition cursor-pointer">
+                    <label
+                      @dragover.prevent
+                      @drop.prevent="handleFileDrop($event, scene.tag)"
+                      class="absolute inset-0 bg-slate-900/70 backdrop-blur-xs opacity-0 group-hover:opacity-100 flex flex-col items-center justify-center transition cursor-pointer"
+                    >
                       <Upload class="w-6 h-6 text-white mb-1" />
-                      <span class="text-xs font-semibold text-white">Replace Image</span>
+                      <span class="text-xs font-semibold text-white">Drop or Click to Replace</span>
                       <input type="file" accept="image/*" class="hidden" @change="handleFileInput($event, scene.tag)" />
                     </label>
                   </div>
@@ -2582,15 +2590,15 @@ const getFlowDirectiveHeader = (collectionTitle) => {
     : '9:16 vertical manhwa aspect ratio (1080x1920 vertical format)'
   const styleDirective = getFranchiseArtStyleDirective(route.params.franchiseId, is16x9 ? '16:9' : '9:16')
 
-  return `[COMMAND: GENERATE BY 8 -> RENAME -> ORGANIZE INTO COLLECTION]
-MANDATE: Process ALL scenes in this prompt automatically in consecutive waves of at most 8 scenes at a time: (1) Generate up to 8 scenes concurrently -> (2) Rename each generated asset to its exact filename="..." attribute -> (3) Organize those renamed images into target collection "${collectionTitle}". Automatically continue wave-by-wave until 100% of scenes are complete. Never fire 24 generations in a single burst, never ask for confirmation between waves, and never output per-scene progress text (such as "I am currently generating scene IMG_XXX...").
+  return `[COMMAND: GENERATE BY 6 -> RENAME -> ORGANIZE INTO COLLECTION]
+MANDATE: Process ALL scenes in this prompt automatically in consecutive waves of at most 6 scenes at a time: (1) Generate up to 6 scenes concurrently -> (2) Rename each generated asset to its exact filename="..." attribute -> (3) Organize those renamed images into target collection "${collectionTitle}". Automatically continue wave-by-wave until 100% of scenes are complete. Never fire 24 generations in a single burst, never ask for confirmation between waves, and never output per-scene progress text (such as "I am currently generating scene IMG_XXX...").
 
-[SYSTEM DIRECTIVE: TARGET COLLECTION "${collectionTitle}" | WAVE SIZE: MAX 8 SCENES | GENERATE BY 8 -> RENAME -> COLLECTION]
+[SYSTEM DIRECTIVE: TARGET COLLECTION "${collectionTitle}" | WAVE SIZE: MAX 6 SCENES | GENERATE BY 6 -> RENAME -> COLLECTION]
 
 📁 MANDATORY PER-WAVE WORKFLOW (STRICTLY IN THIS ORDER):
-1. STEP 1 - GENERATE BY 8 (MAX 8 SCENES PER WAVE): Split the <scene> nodes below into consecutive waves of at most 8 scenes (e.g., Wave 1: 1-8, Wave 2: 9-16, Wave 3: 17-24; if 8 or fewer scenes are provided, run them together). Generate at most 8 scenes concurrently per wave - never launch all 24 scenes at once.
-2. STEP 2 - RENAME IMMEDIATELY: Right after each wave of 8 finishes generating, rename every generated asset to match its exact <scene filename="..."> attribute (e.g. IMG_001.jpg, IMG_002.jpg) without randomized filenames or waiting for a separate "sync" command.
-3. STEP 3 - ORGANIZE INTO TARGET COLLECTION: After renaming the assets from that wave, create (if not present) and assign 100% of those renamed images to collection "${collectionTitle}". Never mix with prior batches or older collections, then immediately advance to the next wave of 8 until all scenes are finished.
+1. STEP 1 - GENERATE BY 6 (MAX 6 SCENES PER WAVE): Split the <scene> nodes below into consecutive waves of at most 6 scenes (e.g., Wave 1: 1-6, Wave 2: 7-12, Wave 3: 13-18, Wave 4: 19-24; if 6 or fewer scenes are provided, run them together). Generate at most 6 scenes concurrently per wave - never launch all 24 scenes at once.
+2. STEP 2 - RENAME IMMEDIATELY: Right after each wave of 6 finishes generating, rename every generated asset to match its exact <scene filename="..."> attribute (e.g. IMG_001.jpg, IMG_002.jpg) without randomized filenames or waiting for a separate "sync" command.
+3. STEP 3 - ORGANIZE INTO TARGET COLLECTION: After renaming the assets from that wave, create (if not present) and assign 100% of those renamed images to collection "${collectionTitle}". Never mix with prior batches or older collections, then immediately advance to the next wave of 6 until all scenes are finished.
 
 🎨 GENERATION & COMPOSITION INVARIANTS:
 1. STANDALONE SCENES: Generate EXACTLY ONE separate, standalone full-frame ${aspectInstruction} manhwa image for each <scene> container below.
@@ -3925,7 +3933,38 @@ const handleFileDrop = async (event, tag) => {
   } catch (err) {
     files = Array.from(dt.files || [])
   }
-  if (files.length === 0) return
+  if (files.length === 0) {
+    // Browser-to-browser drag fallback (e.g. dragging directly from Google Flow)
+    const html = dt.getData('text/html') || ''
+    const uri = (dt.getData('text/uri-list') || dt.getData('text/plain') || '').trim()
+    const htmlSrc = (html.match(/<img[^>]+src=["']([^"']+)["']/i) || [])[1] || ''
+    const imgUrl = htmlSrc || (/^(https?:|data:image\/)/i.test(uri) ? uri : '')
+    if (imgUrl) {
+      uploadingCardTags.value = new Set(uploadingCardTags.value).add(tag)
+      triggerToast('Uploading Panel', `Importing image for [${tag}]...`, 'info', true)
+      try {
+        if (imgUrl.startsWith('data:image/')) {
+          await uploadBase64(tag, imgUrl)
+        } else {
+          const resp = await fetch(imgUrl)
+          const blob = await resp.blob()
+          const dataUrl = await new Promise((res, rej) => {
+            const r = new FileReader()
+            r.onload = () => res(r.result)
+            r.onerror = rej
+            r.readAsDataURL(blob)
+          })
+          await uploadBase64(tag, dataUrl)
+        }
+      } catch (err) {
+        triggerToast('Drop Failed', 'Could not import dragged browser image; drop a downloaded file instead.', 'warning')
+        const next = new Set(uploadingCardTags.value)
+        next.delete(tag)
+        uploadingCardTags.value = next
+      }
+    }
+    return
+  }
 
   // 1. If a .zip was dropped onto the card, infer batch from scene tag (e.g. IMG_025 is Batch 2)
   const zipFile = files.find(f => f.name.toLowerCase().endsWith('.zip'))

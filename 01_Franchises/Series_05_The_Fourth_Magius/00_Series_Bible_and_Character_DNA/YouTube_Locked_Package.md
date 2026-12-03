@@ -44,15 +44,16 @@ While arrogant nobles rely on stationary circle-chanting, Michael pioneers Mana-
 🔥 Series: The Fourth Magius: Rebirth of the Discarded Scion
 🎬 Episode: Episode 01: The Last Archmage and The Discarded Babe
 ⏱️ FULL COMPILATION RUNTIME & TIMELINE:
-• Full Runtime: 84.9 Minutes (1:24:53)
-• Episode Bounds: 00:00 - 1:24:53
+• Full Runtime: 90.3 Minutes (1:30:20)
+• Episode Bounds: 00:00 - 1:30:20
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ⏱️ CHAPTER TIMESTAMPS:
-00:00 - Episode 08: The Resonance Mirror and The Patriarchs Panic (27m 02s)
-27:02 - Episode 09: The Velvet Carriage and The False Reconciliation (28m 55s)
-55:57 - Episode 10: The Burning of the Dragon Crest (28m 57s)
-1:24:53 - Act 3 Climax & Cliffhanger
+00:00 - Episode 11: The Great Continental Incursion (29m 27s)
+29:26 - Episode 12: The Battle of the Red Plains (28m 00s)
+57:26 - Episode 13: Reclaiming Tier 10 The Apex Ceiling (20m 04s)
+1:17:31 - Episode 14: The Downfall of Patriarch Valerius (12m 49s)
+1:30:20 - Act 4 Climax & Cliffhanger
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 💬 COMMUNITY QUESTION:

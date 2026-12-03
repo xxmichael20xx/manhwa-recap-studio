@@ -137,7 +137,8 @@
         "EP01_The_Last_Archmage_and_The_Discarded_Babe",
         "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
         "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion"
       ],
       "hasPlate": true,
       "dna": "@{Patriarch Valerius Montrey}, 45-year-old arrogant aristocratic patriarch, slicked-back silver-streaked dark hair, sharp aristocratic cheekbones, clean-shaven jawline, sharp cold grey eyes, cruel proud expression, wearing deep sapphire-blue velvet coat with lush dark charcoal-grey fur collar and ornate silver coiled dragon embroidery, charcoal-black brocade waistcoat, navy-blue silk cravat with star-sapphire brooch, black leather gloves, dark fantasy manhwa art style, sharp ink linework, rich dramatic lighting, horizontal 16:9, widescreen, cinematic composition, edge-to-edge full bleed landscape"
@@ -173,7 +174,8 @@
         "EP01_The_Last_Archmage_and_The_Discarded_Babe",
         "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
         "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion"
       ],
       "hasPlate": true,
       "dna": "@{Head Elder Cassius}, 62-year-old gaunt ruthless noble elder, thin white hair, hooked nose, sneering contemptuous face, dark navy ceremonial robes with silver runes, holding an antique diagnostic brass bell, dark fantasy manhwa art style, sharp ink linework, stark cold shadows, horizontal 16:9, widescreen, cinematic composition, edge-to-edge full bleed landscape"
@@ -349,7 +351,8 @@
         "EP07_The_Ancient_Labyrinth_Tournament",
         "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
         "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion"
       ],
       "hasPlate": true
     },
@@ -427,7 +430,8 @@
         "EP07_The_Ancient_Labyrinth_Tournament",
         "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
         "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion"
       ],
       "hasPlate": true
     },
@@ -566,7 +570,9 @@
       "flowName": "Commander Marcus Kael",
       "episodes": [
         "EP05_The_Fragile_Circles_and_The_Knight_Sparring",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
       ],
       "hasPlate": true
     },
@@ -673,7 +679,9 @@
         "EP07_The_Ancient_Labyrinth_Tournament",
         "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
         "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
       ],
       "hasPlate": true
     },
@@ -711,7 +719,9 @@
         "EP07_The_Ancient_Labyrinth_Tournament",
         "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
         "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
       ],
       "hasPlate": true
     },
@@ -782,6 +792,283 @@
         "EP07_The_Ancient_Labyrinth_Tournament"
       ],
       "hasPlate": true
+    },
+    {
+      "id": "michael_montrey_frontier_commander",
+      "name": "Michael Montrey (Frontier Commander)",
+      "token": "@{Michael Montrey (Frontier Commander)}",
+      "kind": "character",
+      "tier": 3,
+      "role": "Protagonist (Sovereign Frontier Commander Phase, Act IV)",
+      "age": 15,
+      "age_class": "minor",
+      "stats_baseline": {
+        "level": 55,
+        "class": "Tier 7–10 Dual-Vessel Sovereign Commander",
+        "strength": 120,
+        "agility": 135,
+        "constitution": 180,
+        "perception": 165,
+        "talent": "Chantless Multi-Ring Arcana & Mana-Forged Flesh"
+      },
+      "appearance": {
+        "hair": "Messy raven-black hair falling naturally over forehead",
+        "eyes": "Intense piercing cyan eyes radiating ancient sovereign wisdom and calm resolve",
+        "physique": "Young noble manhwa protagonist, slender aristocratic build, poised battle-archmage stance",
+        "attire": "Midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet beneath, dark steel-trimmed gauntleted bracers, navy trousers, sturdy black leather knee boots",
+        "weapons": "None baked in base attire (binds Carved Blackwood Staff via PROPS)"
+      },
+      "outfits": {
+        "default": "Midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet beneath, dark steel-trimmed gauntleted bracers, navy trousers, sturdy black leather knee boots"
+      },
+      "visual_dna": "Young noble manhwa protagonist, slender aristocratic build, messy raven-black hair falling naturally over forehead, intense piercing cyan eyes, midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet, dark steel-trimmed gauntleted bracers, navy trousers, black leather knee boots, poised sovereign stance",
+      "dna": "Young noble manhwa protagonist, slender aristocratic build, messy raven-black hair falling naturally over forehead, intense piercing cyan eyes, calm analytical expression, midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet, dark steel-trimmed gauntleted bracers, navy trousers, black leather knee boots",
+      "dna_prompt_anchor": "@{Michael Montrey (Frontier Commander)}, young noble manhwa protagonist, slender aristocratic build, messy raven-black hair falling naturally over forehead, intense piercing cyan eyes, midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet, dark steel-trimmed gauntleted bracers, navy trousers, black leather knee boots, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+      "generation_prompt": "16:9 horizontal widescreen character reference sheet, solo full-body portrait on clean neutral light-grey studio background. Young noble manhwa protagonist, slender aristocratic build, messy raven-black hair falling naturally over forehead, intense piercing cyan eyes, calm analytical expression, wearing midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high structured collar, sleek silver shoulder pauldrons, dark leather combat doublet beneath, dark steel-trimmed gauntleted bracers, navy trousers, black leather knee boots. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero speech bubbles, zero banners.",
+      "reference_plate": "58_Protagonist_Michael_Frontier_Commander.jpg",
+      "flowName": "Michael Montrey (Frontier Commander)",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "grand_marshal_adrian_sterling",
+      "name": "Grand Marshal Adrian Sterling",
+      "token": "@{Grand Marshal Adrian Sterling}",
+      "kind": "character",
+      "tier": 2,
+      "role": "Ally Commander (Imperial Military Supreme Marshal)",
+      "age": 52,
+      "age_class": "adult",
+      "stats_baseline": {
+        "level": 48,
+        "class": "Tier 6 Imperial Knight Marshal",
+        "strength": 110,
+        "agility": 85,
+        "constitution": 140,
+        "perception": 95,
+        "talent": "Tactical Legion Command & Aura Bastion"
+      },
+      "appearance": {
+        "hair": "Short cropped steel-grey hair with silver temples",
+        "eyes": "Sharp piercing steel-blue eyes",
+        "physique": "Tall broad-shouldered veteran military commander with weathered jawline and faint cheek scar",
+        "attire": "Ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal riding trousers, polished steel greaves",
+        "weapons": "None baked in base attire"
+      },
+      "outfits": {
+        "default": "Ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal riding trousers, polished steel greaves"
+      },
+      "visual_dna": "Tall broad-shouldered veteran male military commander, short cropped steel-grey hair, sharp weathered jawline with faint cheek scar, piercing steel-blue eyes, ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal trousers, polished steel greaves",
+      "dna": "Tall broad-shouldered veteran male military commander, short cropped steel-grey hair, sharp weathered jawline with faint cheek scar, piercing steel-blue eyes, ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal trousers, polished steel greaves",
+      "dna_prompt_anchor": "@{Grand Marshal Adrian Sterling}, tall broad-shouldered veteran male military commander, short cropped steel-grey hair, sharp weathered jawline with faint cheek scar, piercing steel-blue eyes, ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal trousers, polished steel greaves, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+      "generation_prompt": "16:9 horizontal widescreen character reference sheet, solo full-body portrait on clean neutral light-grey studio background. Tall broad-shouldered veteran male military commander, short cropped steel-grey hair, sharp weathered jawline with faint cheek scar, piercing steel-blue eyes, wearing ornate polished silver-and-gold imperial plate breastplate over deep crimson arming doublet, flowing white-and-gold trimmed marshal cloak, dark steel gauntlets, charcoal trousers, polished steel greaves. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero speech bubbles, zero banners.",
+      "reference_plate": "59_Supporting_Grand_Marshal_Adrian_Sterling.jpg",
+      "flowName": "Grand Marshal Adrian Sterling",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "arch_invoker_malakor",
+      "name": "Arch-Invoker Malakor",
+      "token": "@{Arch-Invoker Malakor}",
+      "kind": "character",
+      "tier": 3,
+      "role": "Primary Antagonist (Dark Magocracy Vanguard Commander)",
+      "age": 48,
+      "age_class": "adult",
+      "stats_baseline": {
+        "level": 52,
+        "class": "Tier 8 Dark Abyssal Arch-Invoker",
+        "strength": 65,
+        "agility": 95,
+        "constitution": 90,
+        "perception": 130,
+        "talent": "Abyssal Blood Circles & Siege Golem Binding"
+      },
+      "appearance": {
+        "hair": "Swept-back ash-black hair with silver streaks at temples",
+        "eyes": "Glowing crimson-violet eyes narrowed with ruthless malice",
+        "physique": "Tall gaunt aristocratic dark mage build",
+        "attire": "Heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots",
+        "weapons": "None baked in base attire (binds Abyssal Bone Scepter via PROPS)"
+      },
+      "outfits": {
+        "default": "Heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots"
+      },
+      "visual_dna": "Tall gaunt aristocratic male dark archmage, swept-back ash-black hair with silver streaks at temples, pale angular face, glowing crimson-violet eyes, heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots",
+      "dna": "Tall gaunt aristocratic male dark archmage, swept-back ash-black hair with silver streaks at temples, pale angular face, glowing crimson-violet eyes, heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots",
+      "dna_prompt_anchor": "@{Arch-Invoker Malakor}, tall gaunt aristocratic male dark archmage, swept-back ash-black hair with silver streaks at temples, pale angular face, glowing crimson-violet eyes, heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+      "generation_prompt": "16:9 horizontal widescreen character reference sheet, solo full-body portrait on clean neutral light-grey studio background. Tall gaunt aristocratic male dark archmage, swept-back ash-black hair with silver streaks at temples, pale angular face, glowing crimson-violet eyes, wearing heavy charcoal-and-obsidian high-collared war archmage vestments with jagged obsidian shoulder spaulders, crimson abyssal rune trim, dark leather gloves, crimson silk sash, black leather boots. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero speech bubbles, zero banners.",
+      "reference_plate": "60_Antagonist_Arch_Invoker_Malakor.jpg",
+      "flowName": "Arch-Invoker Malakor",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "abyssal_dread_ravager",
+      "name": "Abyssal Dread Ravager",
+      "token": "@{Abyssal Dread Ravager}",
+      "kind": "creature",
+      "isAnimate": true,
+      "tier": 2,
+      "role": "Enemy Siege Beast (Abyssal Cult Shock Monster)",
+      "age": 120,
+      "age_class": "adult",
+      "stats_baseline": {
+        "level": 40,
+        "class": "Tier 6 Abyssal Siege Beast",
+        "strength": 115,
+        "agility": 90,
+        "constitution": 125,
+        "perception": 70,
+        "talent": "Void Chitin Carapace & Bone-Blade Charge"
+      },
+      "appearance": {
+        "hair": "None, jagged obsidian horn crown",
+        "eyes": "Four glowing violet predatory eyes along armored skull",
+        "physique": "Colossal twelve-foot quadruped horned obsidian-chitin abyssal siege beast, non-humanoid beast anatomy",
+        "attire": "Natural jagged black obsidian carapace plates with glowing violet abyssal fissure veins along spine and ribs",
+        "weapons": "Twin curved jagged bone-blade forelimbs integrated into armored front legs, zero handheld weapons"
+      },
+      "outfits": {
+        "default": "Natural jagged black obsidian carapace plates with glowing violet abyssal fissure veins and twin curved bone-blade forelimbs"
+      },
+      "visual_dna": "Colossal twelve-foot quadruped horned obsidian-chitin abyssal siege beast, jagged black carapace plates with glowing violet fissure veins along spine, armored skull with four glowing violet eyes and jagged fang maw, twin curved bone-blade forelimbs, zero human anatomy, zero upright bipedal humanoid posture",
+      "dna": "Colossal twelve-foot quadruped horned obsidian-chitin abyssal siege beast, jagged black carapace plates with glowing violet fissure veins along spine, armored skull with four glowing violet eyes and jagged fang maw, twin curved bone-blade forelimbs, non-humanoid monstrous beast silhouette, zero human anatomy",
+      "scene_anchor": "colossal quadruped horned obsidian-chitin siege beast with violet fissure veins and twin bone-blade forelimbs",
+      "negative_guard": "zero human faces, zero upright bipedal humanoid body, zero clothing, zero handheld swords",
+      "dna_prompt_anchor": "@{Abyssal Dread Ravager}, colossal twelve-foot quadruped horned obsidian-chitin abyssal siege beast, jagged black carapace plates with glowing violet fissure veins, armored skull with four glowing violet eyes, twin curved bone-blade forelimbs, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+      "generation_prompt": "16:9 horizontal widescreen creature reference plate on clean neutral light-grey studio background. Colossal twelve-foot quadruped horned obsidian-chitin abyssal siege beast, jagged black carapace plates with glowing violet fissure veins along spine, armored horned skull with four glowing violet eyes and fang maw, twin curved bone-blade forelimbs, non-humanoid monstrous beast anatomy, zero humans, zero clothing. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero banners.",
+      "reference_plate": "61_Monster_Abyssal_Dread_Ravager.jpg",
+      "flowName": "Abyssal Dread Ravager",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "crimson_rune_war_golem",
+      "name": "Crimson Rune War Golem",
+      "token": "@{Crimson Rune War Golem}",
+      "kind": "creature",
+      "isAnimate": true,
+      "tier": 3,
+      "role": "Enemy Siege Boss (Dark Magocracy Heavy Construct)",
+      "age": 200,
+      "age_class": "adult",
+      "stats_baseline": {
+        "level": 50,
+        "class": "Tier 7 Abyssal Siege Construct",
+        "strength": 160,
+        "agility": 45,
+        "constitution": 190,
+        "perception": 60,
+        "talent": "Crimson Core Furnace & Kinetic Hammer Crush"
+      },
+      "appearance": {
+        "hair": "None, monolithic dark-iron helm crest",
+        "eyes": "Single glowing crimson horizontal visor slit",
+        "physique": "Towering twenty-foot dark-iron and basalt magocracy siege automaton construct",
+        "attire": "Massive angular dark-iron armor plating inlaid with glowing crimson abyssal rune veins and pulsing crimson furnace core embedded in chest",
+        "weapons": "Heavy twin blunt siege-hammer iron gauntlets on both arms, zero swords or axes"
+      },
+      "outfits": {
+        "default": "Massive angular dark-iron armor plating inlaid with glowing crimson abyssal rune veins, pulsing crimson furnace core in chest, twin blunt siege-hammer gauntlets"
+      },
+      "visual_dna": "Towering twenty-foot dark-iron and basalt magocracy siege automaton construct, massive angular dark-iron armor plating inlaid with glowing crimson abyssal rune veins, pulsing crimson furnace core embedded in chest, monolithic helm with single glowing red visor slit, heavy twin blunt siege-hammer iron gauntlets on both arms, non-humanoid construct",
+      "dna": "Towering twenty-foot dark-iron and basalt magocracy siege automaton construct, massive angular dark-iron armor plating inlaid with glowing crimson abyssal rune veins, pulsing crimson furnace core embedded in chest, monolithic helm with single glowing red visor slit, heavy twin blunt siege-hammer iron gauntlets on both arms, non-humanoid siege construct",
+      "scene_anchor": "towering dark-iron siege war golem with pulsing crimson chest core and twin blunt hammer gauntlets",
+      "negative_guard": "zero human skin, zero cloth robes, zero swords, zero spears, zero axes",
+      "dna_prompt_anchor": "@{Crimson Rune War Golem}, towering twenty-foot dark-iron and basalt magocracy siege automaton construct, angular iron plating with glowing crimson rune veins, pulsing crimson chest core, single glowing red visor slit, heavy twin blunt siege-hammer gauntlets, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+      "generation_prompt": "16:9 horizontal widescreen construct boss reference plate on clean neutral light-grey studio background. Towering twenty-foot dark-iron and basalt magocracy siege automaton construct, massive angular dark-iron armor plating inlaid with glowing crimson abyssal rune veins, pulsing crimson furnace core embedded in chest, monolithic helm with single glowing red visor slit, heavy twin blunt siege-hammer iron gauntlets on both arms, non-humanoid siege construct. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero banners.",
+      "reference_plate": "62_Boss_Crimson_Rune_War_Golem.jpg",
+      "flowName": "Crimson Rune War Golem",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "tier_10_trial_sentinel",
+      "name": "Tier 10 Trial Sentinel",
+      "token": "@{Tier 10 Trial Sentinel}",
+      "kind": "creature",
+      "isAnimate": true,
+      "tier": 2,
+      "role": "Trial Boss (White Library Inner Sanctum Guardian)",
+      "age": 999,
+      "age_class": "adult",
+      "appearance": {
+        "hair": "None, faceless smooth alabaster helm",
+        "eyes": "Single blazing celestial-gold vertical eye slit",
+        "physique": "Colossal fourteen-foot astral starlight-and-alabaster sentinel construct, non-humanoid anatomy",
+        "attire": "Faceted white-marble and translucent sapphire-crystal armor plates with four detached floating crystalline rune wings",
+        "weapons": "Twin gauntleted astral-marble fists wreathed in crackling cyan-gold lightning arcs, zero handheld weapons"
+      },
+      "outfits": {
+        "default": "Faceted white-marble and translucent sapphire-crystal astral armor plating with four floating crystalline rune wings and crackling cyan-gold gauntleted fists"
+      },
+      "visual_dna": "Colossal fourteen-foot astral starlight-and-alabaster sentinel construct, non-humanoid faceted white-marble and translucent sapphire-crystal armor plates, faceless smooth alabaster helm with a single blazing celestial-gold vertical eye slit, four detached floating crystalline rune wings behind broad monolith shoulders, twin gauntleted astral-marble fists wreathed in crackling cyan-gold lightning arcs, non-humanoid celestial construct, zero human anatomy",
+      "dna": "Colossal fourteen-foot astral starlight-and-alabaster sentinel construct, non-humanoid faceted white-marble and translucent sapphire-crystal armor plates, faceless smooth alabaster helm with a single blazing celestial-gold vertical eye slit, four detached floating crystalline rune wings behind broad monolith shoulders, twin gauntleted astral-marble fists wreathed in crackling cyan-gold lightning arcs, non-humanoid celestial construct, zero human anatomy",
+      "scene_anchor": "colossal fourteen-foot alabaster-and-sapphire astral sentinel construct with four floating rune wings",
+      "negative_guard": "zero human faces, zero flesh skin, zero cloth robes, zero handheld swords, zero staves",
+      "dna_prompt_anchor": "@{Tier 10 Trial Sentinel}, Colossal fourteen-foot astral starlight-and-alabaster sentinel construct, non-humanoid faceted white-marble and translucent sapphire-crystal armor plates, faceless smooth alabaster helm with a single blazing celestial-gold vertical eye slit, four detached floating crystalline rune wings behind broad monolith shoulders, twin gauntleted astral-marble fists wreathed in crackling cyan-gold lightning arcs, non-humanoid celestial construct, zero human anatomy, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+      "generation_prompt": "16:9 horizontal widescreen creature reference plate on clean neutral light-grey studio background. Colossal fourteen-foot astral starlight-and-alabaster sentinel construct, non-humanoid faceted white-marble and translucent sapphire-crystal armor plates, faceless smooth alabaster helm with a single blazing celestial-gold vertical eye slit, four detached floating crystalline rune wings behind broad monolith shoulders, twin gauntleted astral-marble fists wreathed in crackling cyan-gold lightning arcs, non-humanoid celestial construct, zero human anatomy, zero humans, zero clothing, zero handheld weapons. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero banners.",
+      "reference_plate": "71_Boss_Tier_10_Trial_Sentinel.jpg",
+      "episodes": [
+        "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "ignis_of_the_iron_boundary",
+      "name": "Ignis of the Iron Boundary",
+      "token": "@{Ignis of the Iron Boundary}",
+      "dna": "Towering broad-shouldered veteran warrior-archmage, weathered bronze skin, short swept-back ember-grey hair and trimmed beard, fierce molten-amber eyes, heavy forged obsidian-iron and gilded-bronze tectonic plate armor with glowing magma-rune shoulder pauldrons over dark crimson under-tunic, scarred iron gauntlets, heavy iron greaves",
+      "visual_dna": "Towering broad-shouldered veteran warrior-archmage, weathered bronze skin, short swept-back ember-grey hair and trimmed beard, fierce molten-amber eyes, heavy forged obsidian-iron and gilded-bronze tectonic plate armor with glowing magma-rune shoulder pauldrons over dark crimson under-tunic, scarred iron gauntlets, heavy iron greaves, imposing guardian stance",
+      "dna_prompt_anchor": "@{Ignis of the Iron Boundary}, towering broad-shouldered veteran warrior-archmage, weathered bronze skin, short swept-back ember-grey hair and trimmed beard, fierce molten-amber eyes, heavy forged obsidian-iron and gilded-bronze tectonic plate armor with glowing magma-rune shoulder pauldrons over dark crimson under-tunic, scarred iron gauntlets, heavy iron greaves, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+      "description": "First of the Three Living Magius, the Northern Tectonic Guard.",
+      "plate": "character_vault/74_Legend_Ignis_Iron_Boundary.jpg",
+      "episodes": [
+        "EP15_The_Summit_of_the_Three_Pillars"
+      ]
+    },
+    {
+      "id": "aether_of_the_endless_void",
+      "name": "Aether of the Endless Void",
+      "token": "@{Aether of the Endless Void}",
+      "dna": "Tall ageless astral archmage, pale serene features, long straight silver-white hair, luminous violet-silver eyes, flowing midnight-indigo and starlight-silver high-collared celestial mantle embroidered with constellation filigree, floating silver astrolabe halo behind shoulders, dark indigo silk trousers, silver-trimmed boots",
+      "visual_dna": "Tall ageless astral archmage, pale serene features, long straight silver-white hair, luminous violet-silver eyes, flowing midnight-indigo and starlight-silver high-collared celestial mantle embroidered with constellation filigree, floating silver astrolabe halo behind shoulders, dark indigo silk trousers, silver-trimmed boots, poised levitating stance",
+      "dna_prompt_anchor": "@{Aether of the Endless Void}, tall ageless astral archmage, pale serene features, long straight silver-white hair, luminous violet-silver eyes, flowing midnight-indigo and starlight-silver high-collared celestial mantle embroidered with constellation filigree, floating silver astrolabe halo behind shoulders, dark indigo silk trousers, silver-trimmed boots, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+      "description": "Second of the Three Living Magius, the Stratospheric Meteor Sentinel.",
+      "plate": "character_vault/75_Legend_Aether_Endless_Void.jpg",
+      "episodes": [
+        "EP15_The_Summit_of_the_Three_Pillars"
+      ]
+    },
+    {
+      "id": "terra_of_the_deep_roots",
+      "name": "Terra of the Deep Roots",
+      "token": "@{Terra of the Deep Roots}",
+      "dna": "Graceful ageless sovereign geomancer, serene timeless features, long braided mossy-silver hair interwoven with tiny glowing jade crystal blossoms, luminous emerald-green eyes, layered forest-emerald and pale-granite sovereign archmage robes with gilded-root shoulder mantle and living jade-crystal waist sash, dark leather boots",
+      "visual_dna": "Graceful ageless sovereign geomancer, serene timeless features, long braided mossy-silver hair interwoven with tiny glowing jade crystal blossoms, luminous emerald-green eyes, layered forest-emerald and pale-granite sovereign archmage robes with gilded-root shoulder mantle and living jade-crystal waist sash, dark leather boots, tranquil regal stance",
+      "dna_prompt_anchor": "@{Terra of the Deep Roots}, graceful ageless sovereign geomancer, serene timeless features, long braided mossy-silver hair interwoven with tiny glowing jade crystal blossoms, luminous emerald-green eyes, layered forest-emerald and pale-granite sovereign archmage robes with gilded-root shoulder mantle and living jade-crystal waist sash, dark leather boots, clean neutral light-grey studio background, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+      "description": "Third of the Three Living Magius, the Continental Planetary Regulator.",
+      "plate": "character_vault/76_Legend_Terra_Deep_Roots.jpg",
+      "episodes": [
+        "EP15_The_Summit_of_the_Three_Pillars"
+      ]
     }
   ]
 }

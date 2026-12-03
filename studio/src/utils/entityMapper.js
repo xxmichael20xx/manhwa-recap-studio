@@ -1,4 +1,5 @@
 import { compilePromptDna } from './promptDnaCompiler.js'
+import { scrubFlowPrompt } from './flowSafetyHelper.js'
 
 export const COMMON_STOP_WORDS = new Set([
   'high', 'grand', 'chief', 'master', 'shadow', 'stone', 'lord', 'director',
@@ -407,6 +408,6 @@ export function buildSceneXmlNode(tag, filename, promptText, entityMap = {}, mod
     promptBody = compilePromptDna(promptBody, options.characters || options.models)
   }
   const cleanBody = promptBody.replace(/^#\s*Filename:[^\n]*\n?/im, '').trim()
-  const finalPrompt = transformTokens(cleanBody, entityMap, mode)
+  const finalPrompt = scrubFlowPrompt(transformTokens(cleanBody, entityMap, mode))
   return `${openTag}\n# Filename: ${filename}\n${finalPrompt}\n</scene>`
 }

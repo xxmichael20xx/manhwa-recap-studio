@@ -17,7 +17,9 @@
       "episodes": [
         "EP01_The_Last_Archmage_and_The_Discarded_Babe",
         "EP02_The_Painless_Crafts_and_The_Agony_of_Magic",
-        "EP06_The_Tier_6_White_Library_Trial_and_The_Glacial_Domain"
+        "EP06_The_Tier_6_White_Library_Trial_and_The_Glacial_Domain",
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
       ],
       "hasPlate": true,
       "dna": "@{The Primordial Codex}, master divine relic reference plate. Thick monumental ancient grimoire bound in weathered dragon leather, glowing golden celestial constellation glyphs etched on front cover, heavy aged brass corner clasps and runic lock mechanism, radiant ethereal cyan and gold arcane aura gently hovering around edges. Dark fantasy action manhwa webtoon art style, sharp black ink linework, clean elegant lighting, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
@@ -32,7 +34,7 @@
       "apparent_rank": "Common Hardwood Walking Stick",
       "true_rank": "Mana-Reinforced Kinetic Focus (+450 Impact Resistance)",
       "description": "A dense, smooth blackwood staff whittled by young Michael from lightning-struck ironwood. Balanced to channel rapid kinetic bursts and blunt physical strikes.",
-      "dna_prompt_anchor": "@{Carved Blackwood Staff}, master weapon reference plate. Sleek, dense, hand-whittled blackwood quarterstaff resting horizontally. Dark burnished dark ebony grain, fine spiral mana veins faintly glowing with faint cyan pulse, reinforced iron-shod tapered base, balanced for heavy physical impact. Dark fantasy action manhwa webtoon art style, sharp black ink linework, clean elegant lighting, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "dna_prompt_anchor": "@{Carved Blackwood Staff}, master weapon reference plate. Sleek, dense, hand-whittled blackwood quarterstaff resting horizontally. Dark burnished dark ebony grain, fine spiral mana veins faintly glowing with faint cyan pulse, flat blunt cylindrical iron-banded rune caps on both ends, zero spearhead, zero sharp point, balanced for heavy physical impact. Dark fantasy action manhwa webtoon art style, sharp black ink linework, clean elegant lighting, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
       "reference_plate": "08_Weapon_Blackwood_Staff.jpg",
       "flowUuid": "5c18a240-3b8e-4d1a-9f5e-11a2e4f00008",
       "flowName": "Carved Blackwood Staff",
@@ -45,7 +47,9 @@
         "EP07_The_Ancient_Labyrinth_Tournament",
         "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
         "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
       ],
       "hasPlate": true,
       "dna": "@{Carved Blackwood Staff}, master weapon reference plate. Sleek, dense, hand-whittled blackwood quarterstaff resting horizontally. Dark burnished dark ebony grain, fine spiral mana veins faintly glowing with faint cyan pulse, reinforced iron-shod tapered base, balanced for heavy physical impact. Dark fantasy action manhwa webtoon art style, sharp black ink linework, clean elegant lighting, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
@@ -214,7 +218,9 @@
         "EP01_The_Last_Archmage_and_The_Discarded_Babe",
         "EP02_The_Painless_Crafts_and_The_Agony_of_Magic",
         "EP06_The_Tier_6_White_Library_Trial_and_The_Glacial_Domain",
-        "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic"
+        "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
       ],
       "hasPlate": true,
       "dna": "@{The White Dimension Library}, master astral environment reference plate. Infinite pristine pearlescent white astral dimension left by the First Magicians, boundless polished white marble floor reflecting faint golden starlight mists, millions of colossal floating white-stone bookshelves and glowing ancient leather grimoires gently drifting in serene zero-gravity silence, ethereal cyan arcane constellation rings rotating horizontally in distant white void. Dark fantasy action manhwa webtoon art style, sharp black ink linework, clean elegant lighting, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
@@ -338,7 +344,8 @@
       "episodes": [
         "EP04_The_Road_to_the_Capital_and_The_Entrance_Exam",
         "EP05_The_Fragile_Circles_and_The_Knight_Sparring",
-        "EP07_The_Ancient_Labyrinth_Tournament"
+        "EP07_The_Ancient_Labyrinth_Tournament",
+        "EP12_The_Battle_of_the_Red_Plains"
       ],
       "hasPlate": true
     },
@@ -440,7 +447,8 @@
         "EP07_The_Ancient_Labyrinth_Tournament",
         "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
         "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion"
       ],
       "hasPlate": true,
       "generation_prompt": "Master architectural plaza reference plate. Expansive grand entrance courtyard of an aristocratic high-magic academy, paved with pristine reflective pale silver granite and polished white marble, flanked by multi-tiered gothic colonnades, ornate crystal mana fountains emitting faint azure luminescence, colossal arched cathedral entrance portals, glowing ethereal cyan magic circles faintly rotating above distant soaring sapphire-tipped gothic spires under clear cobalt daylight sky. Pure 100% architectural environment illustration, completely unpopulated, zero humans, zero people, zero characters. Dark fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, zero cloning, 100% completely textless artwork, zero words, zero letters, zero banners, zero watermarks."
@@ -506,7 +514,8 @@
       "reference_plate": "37_Weapon_Enchanted_Steel_Broadsword.jpg",
       "flowName": "Enchanted Steel Broadsword",
       "episodes": [
-        "EP05_The_Fragile_Circles_and_The_Knight_Sparring"
+        "EP05_The_Fragile_Circles_and_The_Knight_Sparring",
+        "EP12_The_Battle_of_the_Red_Plains"
       ],
       "hasPlate": true
     },
@@ -675,7 +684,8 @@
       "episodes": [
         "EP08_The_Resonance_Mirror_and_The_Patriarchs_Panic",
         "EP09_The_Velvet_Carriage_and_The_False_Reconciliation",
-        "EP10_The_Burning_of_the_Dragon_Crest"
+        "EP10_The_Burning_of_the_Dragon_Crest",
+        "EP11_The_Great_Continental_Incursion"
       ],
       "hasPlate": true
     },
@@ -823,6 +833,294 @@
         "EP10_The_Burning_of_the_Dragon_Crest"
       ],
       "hasPlate": true
+    },
+    {
+      "id": "abyssal_bone_scepter",
+      "name": "Abyssal Bone Scepter",
+      "token": "@{Abyssal Bone Scepter}",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "handheld",
+      "owner": "arch_invoker_malakor",
+      "type": "Weapon",
+      "category": "Weapons",
+      "apparent_rank": "Dark Magocracy War Scepter",
+      "true_rank": "Abyssal Siege Focus (+620 Dark Resonance)",
+      "description": "Five-foot twisted obsidian-and-ivory bone war scepter crowned with a floating crimson abyssal crystal prism held within three obsidian claws.",
+      "visual_dna": "Five-foot twisted obsidian-and-ivory bone war scepter crowned with a floating crimson abyssal crystal prism held within three curved obsidian claws, crimson rune grooves along dark shaft",
+      "dna": "@{Abyssal Bone Scepter}, single solitary weapon reference plate resting horizontally on clean neutral light-grey studio background. Five-foot twisted obsidian-and-ivory bone war scepter crowned with a floating crimson abyssal crystal prism held within three curved obsidian claws, faint crimson rune grooves along dark shaft. Completely unpopulated still life, zero humans, zero hands, single solitary object only, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "dna_prompt_anchor": "@{Abyssal Bone Scepter}, single solitary weapon reference plate resting horizontally on clean neutral light-grey studio background. Five-foot twisted obsidian-and-ivory bone war scepter crowned with a floating crimson abyssal crystal prism held within three curved obsidian claws, faint crimson rune grooves along dark shaft. Completely unpopulated still life, zero humans, zero hands, single solitary object only, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "generation_prompt": "16:9 horizontal widescreen single-object weapon reference plate on clean neutral light-grey studio background. Five-foot twisted obsidian-and-ivory bone war scepter resting horizontally, crowned with a floating crimson abyssal crystal prism held within three curved obsidian claws, faint crimson rune grooves along dark shaft. Single solitary object only, zero turnaround views, zero extra weapons, completely unpopulated, zero humans, zero hands, 100% textless artwork, zero words. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "reference_plate": "63_Weapon_Abyssal_Bone_Scepter.jpg",
+      "flowName": "Abyssal Bone Scepter",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sovereign_command_medallion",
+      "name": "Sovereign Command Medallion",
+      "token": "@{Sovereign Command Medallion}",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "handheld",
+      "owner": "michael_montrey_frontier_commander",
+      "type": "Prop",
+      "category": "Props",
+      "apparent_rank": "Imperial Military Command Warrant",
+      "true_rank": "Sovereign Frontier Legion Authority Seal",
+      "description": "Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle on a braided navy cord.",
+      "visual_dna": "Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle, braided navy silk cord",
+      "dna": "@{Sovereign Command Medallion}, single solitary prop still-life reference plate resting flat on clean neutral light-grey studio background. Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle, braided navy silk cord. Completely unpopulated still life, zero humans, zero hands, single solitary object only, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "dna_prompt_anchor": "@{Sovereign Command Medallion}, single solitary prop still-life reference plate resting flat on clean neutral light-grey studio background. Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle, braided navy silk cord. Completely unpopulated still life, zero humans, zero hands, single solitary object only, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "generation_prompt": "16:9 horizontal widescreen single-object prop still-life reference plate resting flat on clean neutral light-grey studio background. Heavy octagonal polished gold-and-sapphire imperial military command medallion embossed with a stylized eagle and glowing cyan geometric arcane circle, braided navy silk cord. Single solitary medallion only, zero turnaround sheets, zero extra rings or angles, zero humans, zero hands, 100% textless artwork, zero words. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "reference_plate": "64_Prop_Sovereign_Command_Medallion.jpg",
+      "flowName": "Sovereign Command Medallion",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "continental_frontier_war_map",
+      "name": "Continental Frontier War Map",
+      "token": "@{Continental Frontier War Map}",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "stationary",
+      "scene_anchor": "massive carved dark-slate war table inlaid with glowing cyan and crimson topographic border crystals",
+      "type": "Prop",
+      "category": "Props",
+      "apparent_rank": "Imperial Citadel Tactical Table",
+      "true_rank": "Arcane Geomorphic Frontier Telemetry Table",
+      "description": "Monumental rectangular carved dark-slate war table inlaid with glowing cyan frontier ridge lines, translucent amber mountain reliefs, and pulsing crimson incursion crystals.",
+      "visual_dna": "Monumental rectangular carved dark-slate imperial tactical table inlaid with glowing cyan frontier ridge lines, translucent amber mountain reliefs, pulsing crimson incursion crystal markers, brass corner brackets, 100% textless",
+      "dna": "@{Continental Frontier War Map}, master stationary prop reference plate on clean neutral stone floor. Monumental rectangular carved dark-slate imperial tactical table inlaid with glowing cyan frontier ridge lines, translucent amber mountain reliefs, and pulsing crimson incursion crystal markers, brass corner brackets. Completely unpopulated still life, zero humans, zero hands, 100% textless abstract topography, zero readable words or letters. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "dna_prompt_anchor": "@{Continental Frontier War Map}, master stationary prop reference plate on clean neutral stone floor. Monumental rectangular carved dark-slate imperial tactical table inlaid with glowing cyan frontier ridge lines, translucent amber mountain reliefs, and pulsing crimson incursion crystal markers, brass corner brackets. Completely unpopulated still life, zero humans, zero hands, 100% textless abstract topography, zero readable words or letters. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "generation_prompt": "16:9 horizontal widescreen stationary prop reference plate. Monumental rectangular carved dark-slate imperial tactical war table inlaid with glowing cyan frontier ridge lines, translucent amber 3D mountain reliefs, and pulsing crimson incursion crystal markers, brass corner brackets. Completely unpopulated still life, zero humans, zero hands, 100% textless abstract map topography, zero readable words, zero labels, zero letters. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "reference_plate": "65_Prop_Continental_Frontier_War_Map.jpg",
+      "flowName": "Continental Frontier War Map",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "imperial_war_council_chamber",
+      "name": "Imperial War Council Chamber",
+      "token": "@{Imperial War Council Chamber}",
+      "kind": "location",
+      "isAnimate": false,
+      "type": "Location",
+      "category": "Locations",
+      "lighting": "interior_warm",
+      "scene_anchor": "vaulted pale silver-granite imperial war council hall with arched gothic windows overlooking Bastion spires",
+      "window_vantage": "Tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles of the Crystalline Arcane Bastion under clear daylight.",
+      "canon": "Grand high-vaulted pale silver-granite imperial war council chamber inside the Valerius Citadel, polished dark-slate and white marble floor, fluted stone colonnades with glowing blue crystal sconces, navy-and-gold imperial eagle banners, and tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles under clear daylight.",
+      "forbidden_tokens": [
+        "snow",
+        "blizzard",
+        "mud",
+        "straw bed",
+        "modern screens"
+      ],
+      "adjacent": [
+        "academy_courtyard",
+        "northern_frontier_fortress"
+      ],
+      "description": "Grand vaulted pale silver-granite imperial war council hall inside the Valerius Citadel with tall gothic windows overlooking Bastion spires.",
+      "visual_dna": "Grand vaulted pale silver-granite war council chamber, polished dark-slate and white marble floor, fluted stone pillars with glowing blue mana sconces, navy-and-gold imperial banners, tall gothic windows overlooking pale silver cathedral spires and hovering cyan mana circles",
+      "dna": "@{Imperial War Council Chamber}, master architectural interior reference plate. Grand high-vaulted pale silver-granite imperial war council chamber inside the Valerius Citadel, polished dark-slate and white marble floor, fluted stone colonnades with glowing blue crystal sconces, navy-and-gold imperial eagle banners, empty central floor, tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles under clear daylight. Completely unpopulated architectural interior, zero humans, zero people, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "dna_prompt_anchor": "@{Imperial War Council Chamber}, master architectural interior reference plate. Grand high-vaulted pale silver-granite imperial war council chamber inside the Valerius Citadel, polished dark-slate and white marble floor, fluted stone colonnades with glowing blue crystal sconces, navy-and-gold imperial eagle banners, empty central floor, tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles under clear daylight. Completely unpopulated architectural interior, zero humans, zero people, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "generation_prompt": "16:9 horizontal widescreen master architectural interior reference plate. Grand high-vaulted pale silver-granite imperial war council chamber inside the Valerius Citadel, polished dark-slate and white marble floor, fluted stone colonnades with glowing blue crystal sconces, navy-and-gold imperial eagle banners, empty central floor, tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles under clear daylight. Completely unpopulated, zero humans, zero soldiers, zero snow, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "reference_plate": "66_Location_Imperial_War_Council_Chamber.jpg",
+      "flowName": "Imperial War Council Chamber",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "northern_frontier_fortress",
+      "name": "Northern Frontier Fortress",
+      "token": "@{Northern Frontier Fortress}",
+      "kind": "location",
+      "isAnimate": false,
+      "type": "Location",
+      "category": "Locations",
+      "lighting": "day_sunlit",
+      "scene_anchor": "fortified grey stone northern frontier ramparts and watchtowers overlooking rocky mountain valley",
+      "canon": "Towering fortified pale grey granite border fortress and crenellated stone battlements perched along rugged rocky northern mountain crags under crisp morning daylight, dry packed earth rampart courtyard, heavy iron-shod siege ballista emplacements along parapet, fluttering navy-and-silver imperial banners, overlooking deep rocky mountain pass with zero snow.",
+      "forbidden_tokens": [
+        "snow",
+        "blizzard",
+        "glacial ice",
+        "modern concrete",
+        "cars"
+      ],
+      "adjacent": [
+        "imperial_war_council_chamber",
+        "red_plains_frontier_trench"
+      ],
+      "description": "Towering fortified pale grey granite northern border fortress and crenellated battlements overlooking a rugged rocky mountain valley under clear daylight.",
+      "visual_dna": "Towering pale grey granite northern border fortress with crenellated stone ramparts, watchtowers, dry packed earth courtyard, iron-shod siege ballistas, navy-and-silver imperial banners, rugged rocky mountain pass, zero snow",
+      "dna": "@{Northern Frontier Fortress}, master architectural exterior reference plate. Towering fortified pale grey granite border fortress and crenellated stone battlements perched along rugged rocky northern mountain crags under crisp morning daylight, dry packed earth rampart courtyard, iron-shod ballista emplacements, fluttering navy-and-silver imperial banners, zero snow. Completely unpopulated architectural exterior, zero humans, zero soldiers, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "dna_prompt_anchor": "@{Northern Frontier Fortress}, master architectural exterior reference plate. Towering fortified pale grey granite border fortress and crenellated stone battlements perched along rugged rocky northern mountain crags under crisp morning daylight, dry packed earth rampart courtyard, iron-shod ballista emplacements, fluttering navy-and-silver imperial banners, zero snow. Completely unpopulated architectural exterior, zero humans, zero soldiers, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "generation_prompt": "16:9 horizontal widescreen master architectural exterior reference plate. Towering fortified pale grey granite border fortress and crenellated stone battlements perched along rugged rocky northern mountain crags under crisp morning daylight, dry packed earth rampart courtyard, iron-shod ballista emplacements, fluttering navy-and-silver imperial banners, zero snow. Completely unpopulated environment, zero humans, zero guards, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "reference_plate": "67_Location_Northern_Frontier_Fortress.jpg",
+      "flowName": "Northern Frontier Fortress",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "red_plains_frontier_trench",
+      "name": "Red Plains Frontier Trench",
+      "token": "@{Red Plains Frontier Trench}",
+      "kind": "location",
+      "isAnimate": false,
+      "type": "Location",
+      "category": "Locations",
+      "lighting": "day_sunlit",
+      "scene_anchor": "expansive dry rust-crimson earth and granite ridge battlefield scarred by defensive stone trenches",
+      "canon": "Expansive open-air rust-crimson iron-rich dirt plains bordered by jagged dark granite mountain ridges and reinforced timber-and-stone defensive frontier trenchworks under dramatic sunlit sky, scattered sharp boulders, dry packed crimson soil, distant ruined watchtower, zero snow.",
+      "forbidden_tokens": [
+        "snow",
+        "blizzard",
+        "ice",
+        "modern barbed wire",
+        "tanks"
+      ],
+      "adjacent": [
+        "northern_frontier_fortress"
+      ],
+      "description": "Expansive dry rust-crimson iron-rich dirt plains bordered by jagged granite ridges and defensive stone frontier trenchworks under sunlit sky.",
+      "visual_dna": "Expansive open-air rust-crimson dirt plains, jagged dark granite mountain ridges, reinforced timber-and-stone defensive frontier trenches, scattered boulders, dramatic sunlit sky, zero snow",
+      "dna": "@{Red Plains Frontier Trench}, master battlefield exterior reference plate. Expansive open-air rust-crimson iron-rich dirt plains bordered by jagged dark granite mountain ridges and reinforced timber-and-stone defensive frontier trenchworks under dramatic sunlit sky, scattered boulders, dry packed crimson soil, zero snow. Completely unpopulated battlefield environment, zero humans, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "dna_prompt_anchor": "@{Red Plains Frontier Trench}, master battlefield exterior reference plate. Expansive open-air rust-crimson iron-rich dirt plains bordered by jagged dark granite mountain ridges and reinforced timber-and-stone defensive frontier trenchworks under dramatic sunlit sky, scattered boulders, dry packed crimson soil, zero snow. Completely unpopulated battlefield environment, zero humans, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "generation_prompt": "16:9 horizontal widescreen master battlefield exterior reference plate. Expansive open-air rust-crimson iron-rich dirt plains bordered by jagged dark granite mountain ridges and reinforced timber-and-stone defensive frontier trenchworks under dramatic sunlit sky, scattered boulders, dry packed crimson soil, zero snow. Completely unpopulated environment, zero humans, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "reference_plate": "68_Location_Red_Plains_Frontier_Trench.jpg",
+      "flowName": "Red Plains Frontier Trench",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "northern_abyss_pass",
+      "name": "Northern Abyss Canyon Pass",
+      "token": "@{Northern Abyss Canyon Pass}",
+      "kind": "location",
+      "isAnimate": false,
+      "type": "Location",
+      "category": "Locations",
+      "lighting": "dusk",
+      "scene_anchor": "shadowed jagged black granite canyon staging pass choked with drifting crimson war-beacon smoke",
+      "canon": "Narrow towering jagged dark-granite mountain canyon miles north of the Red Plains under ominous crimson-amber dusk sky, dry packed gravel floor, crumbling ancient boundary stones, crimson abyssal war-beacon haze rising between sheer rock cliffs, zero snow.",
+      "forbidden_tokens": [
+        "snow",
+        "blizzard",
+        "glacial ice",
+        "academy",
+        "modern concrete"
+      ],
+      "adjacent": [
+        "red_plains_frontier_trench"
+      ],
+      "description": "Shadowed jagged dark-granite northern canyon staging pass choked with crimson war-beacon smoke under dusk sky.",
+      "visual_dna": "Jagged dark-granite northern canyon staging pass, towering sheer black cliffs, dry packed gravel floor, ominous crimson-amber dusk sky, drifting crimson war haze, zero snow",
+      "dna": "@{Northern Abyss Canyon Pass}, master architectural exterior reference plate. Narrow towering jagged dark-granite mountain canyon miles north of the Red Plains under ominous crimson-amber dusk sky, dry packed gravel canyon floor, crumbling boundary stones, drifting crimson war-beacon smoke along cliffs, zero snow. Completely unpopulated environment, zero humans, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "dna_prompt_anchor": "@{Northern Abyss Canyon Pass}, master architectural exterior reference plate. Narrow towering jagged dark-granite mountain canyon miles north of the Red Plains under ominous crimson-amber dusk sky, dry packed gravel canyon floor, crumbling boundary stones, drifting crimson war-beacon smoke along cliffs, zero snow. Completely unpopulated environment, zero humans, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "generation_prompt": "16:9 horizontal widescreen master canyon exterior reference plate. Narrow towering jagged dark-granite mountain canyon miles north of the Red Plains under ominous crimson-amber dusk sky, dry packed gravel canyon floor, crumbling boundary stones, drifting crimson war-beacon smoke along cliffs, zero snow. Completely unpopulated environment, zero humans, zero soldiers, zero monsters, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "reference_plate": "69_Location_Northern_Abyss_Pass.jpg",
+      "flowName": "Northern Abyss Canyon Pass",
+      "episodes": [
+        "EP11_The_Great_Continental_Incursion",
+        "EP12_The_Battle_of_the_Red_Plains"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "white_library_inner_sanctum",
+      "name": "White Library Inner Sanctum",
+      "token": "@{White Library Inner Sanctum}",
+      "kind": "location",
+      "isAnimate": false,
+      "placement": "stationary",
+      "description": "Deepest sealed inner sanctum of the White Dimension Library housing the cosmic dimensional seal projections.",
+      "visual_dna": "Deepest pearlescent-white and starlight-sapphire vaulted astral rotunda, translucent crystal-marble floor reflecting cosmic dimensional web, floating alabaster runic monoliths, rotating celestial sapphire-gold astrolabe rings",
+      "dna": "@{White Library Inner Sanctum}, master astral environment reference plate. Deepest pearlescent-white and starlight-sapphire vaulted astral rotunda at the heart of the White Dimension Library, translucent crystal-marble floor reflecting a suspended cosmic dimensional web, towering floating alabaster runic monoliths, and rotating celestial sapphire-gold astrolabe rings in serene zero-gravity void, zero humans. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+      "scene_anchor": "pearlescent white astral rotunda with floating alabaster monoliths and rotating sapphire astrolabe rings",
+      "dna_prompt_anchor": "@{White Library Inner Sanctum}, master astral environment reference plate. Deepest pearlescent-white and starlight-sapphire vaulted astral rotunda at the heart of the White Dimension Library, translucent crystal-marble floor reflecting a suspended cosmic dimensional web, towering floating alabaster runic monoliths, and rotating celestial sapphire-gold astrolabe rings in serene zero-gravity void, zero humans. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork",
+      "generation_prompt": "16:9 horizontal widescreen environment reference plate. Deepest pearlescent-white and starlight-sapphire vaulted astral rotunda, translucent crystal-marble floor reflecting cosmic dimensional web, floating alabaster runic monoliths, rotating celestial sapphire-gold astrolabe rings, zero humans, completely unpopulated, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero banners.",
+      "reference_plate": "70_Location_White_Library_Inner_Sanctum.jpg",
+      "episodes": [
+        "EP13_Reclaiming_Tier_10_The_Apex_Ceiling"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "valerius_grand_citizen_plaza",
+      "name": "Valerius Grand Citizen Plaza",
+      "token": "@{Valerius Grand Citizen Plaza}",
+      "kind": "location",
+      "isAnimate": false,
+      "placement": "stationary",
+      "description": "Expansive public capital plaza below House Montrey estate where Valerius citizens gather and Michael shields the city from the mana implosion.",
+      "visual_dna": "Expansive pale silver-granite capital public plaza, dry wide marble-and-cobble square, tiered stone fountain, arched colonnades, distant hilltop Montrey spires under clear daytime sky",
+      "dna": "@{Valerius Grand Citizen Plaza}, master architectural exterior reference plate. Expansive pale silver-granite capital public plaza in the Valerius Empire, dry wide marble-and-cobble square with tiered stone water fountain and arched market colonnades, overlooking the distant hilltop gothic cathedral spires of House Montrey under clear bright daytime sky, zero snow. Completely unpopulated environment, zero humans, zero crowds, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "scene_anchor": "expansive pale silver-granite capital citizen plaza below hilltop Montrey spires under clear daylight",
+      "dna_prompt_anchor": "@{Valerius Grand Citizen Plaza}, master architectural exterior reference plate. Expansive pale silver-granite capital public plaza in the Valerius Empire, dry wide marble-and-cobble square with tiered stone water fountain and arched market colonnades, overlooking the distant hilltop gothic cathedral spires of House Montrey under clear bright daytime sky, zero snow. Completely unpopulated environment, zero humans, zero crowds, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "generation_prompt": "16:9 horizontal widescreen environment reference plate. Expansive pale silver-granite capital public plaza in the Valerius Empire, dry wide marble-and-cobble square with tiered stone water fountain and arched market colonnades, overlooking distant hilltop gothic spires of House Montrey under clear bright daytime sky, zero snow, zero humans, completely unpopulated, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero banners.",
+      "reference_plate": "72_Location_Valerius_Grand_Citizen_Plaza.jpg",
+      "flowName": "Valerius Grand Citizen Plaza",
+      "episodes": [
+        "EP14_The_Downfall_of_Patriarch_Valerius"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "crimson_blood_ritual_altar",
+      "name": "Crimson Blood Ritual Dais",
+      "token": "@{Crimson Blood Ritual Dais}",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "stationary",
+      "description": "Forbidden obsidian-and-blood-quartz ritual display dais used by Patriarch Valerius in his study, triggering the capital mana implosion.",
+      "visual_dna": "Heavy octagonal carved black-obsidian ritual dais altar inlaid with recessed crimson blood-quartz geometric channels and four short iron corner prongs",
+      "dna": "@{Crimson Blood Ritual Dais}, solitary stationary arcane artifact reference plate. Heavy knee-high octagonal carved black-obsidian ritual dais altar inlaid with recessed crimson blood-quartz geometric channels and four short iron corner brazier prongs, completely unlit and static on a clean neutral light-grey studio background, zero humans, zero hands, zero floating magic beams, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "scene_anchor": "carved obsidian sacrificial display dais inlaid with fractured crimson quartz channels",
+      "dna_prompt_anchor": "@{Crimson Blood Ritual Dais}, solitary stationary arcane artifact reference plate. Heavy knee-high octagonal carved black-obsidian ritual dais altar inlaid with recessed crimson blood-quartz geometric channels and four short iron corner prongs, completely unlit and static on a clean neutral light-grey studio background, zero humans, zero hands, zero floating magic beams, 100% textless artwork. High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition",
+      "generation_prompt": "16:9 horizontal widescreen solitary prop reference plate. One solitary knee-high octagonal carved black-obsidian ritual dais altar inlaid with recessed crimson blood-quartz geometric channels and four short iron corner prongs, centered on a clean neutral light-grey studio background, zero humans, zero hands, zero active magic beams, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero banners.",
+      "reference_plate": "73_Prop_Crimson_Blood_Ritual_Dais.jpg",
+      "flowName": "Crimson Blood Ritual Dais",
+      "episodes": [
+        "EP14_The_Downfall_of_Patriarch_Valerius"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "planetary_seal_astrolabe",
+      "name": "Planetary Seal Astrolabe",
+      "token": "@{Planetary Seal Astrolabe}",
+      "placement": "stationary",
+      "scene_anchor": "suspended brass-and-starlight-sapphire celestial astrolabe ring showing a hairline violet void fracture",
+      "dna": "Single solitary ornate antique-brass and translucent starlight-sapphire celestial astrolabe sphere with interlocking rotating rune rings, glowing cyan planetary core at center marred by a crisp hairline violet void fracture, centered on clean neutral light-grey studio background, zero hands, zero characters, zero extra angles",
+      "visual_dna": "Single solitary ornate antique-brass and translucent starlight-sapphire celestial astrolabe sphere with interlocking rotating rune rings, glowing cyan planetary core at center marred by a crisp hairline violet void fracture",
+      "dna_prompt_anchor": "@{Planetary Seal Astrolabe}, single solitary ornate antique-brass and translucent starlight-sapphire celestial astrolabe sphere with interlocking rotating rune rings, glowing cyan planetary core at center marred by a crisp hairline violet void fracture, centered on clean neutral light-grey studio background, zero hands, zero turnaround sheets, High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, horizontal 16:9 (1920x1080) full bleed widescreen composition, completely textless artwork, zero words, zero letters",
+      "description": "Celestial astrolabe relic monitoring the planetary dimensional seal.",
+      "plate": "character_vault/79_Prop_Planetary_Seal_Astrolabe.jpg",
+      "episodes": [
+        "EP15_The_Summit_of_the_Three_Pillars"
+      ]
     }
   ]
 }

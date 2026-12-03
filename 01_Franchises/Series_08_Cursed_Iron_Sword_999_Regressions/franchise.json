@@ -30,10 +30,10 @@
     }
   },
   "style": {
-    "base": "Dark medieval fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp atmospheric illumination, vibrant high-contrast cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed)",
+    "base": "Dark gothic medieval fantasy action manhwa webtoon art style, sharp black ink linework, high-contrast chiaroscuro storm-lit illumination, rich cel shading, deep indigo-slate shadows with electric golden-amber and crimson rim highlights, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed)",
     "lighting_modes": {
       "day_sunlit": {
-        "text": "",
+        "text": "atmospheric storm-filtered cool daylight breaking through layered indigo-slate clouds, crisp directional silver-amber rim light and deep chiaroscuro shadow contrast",
         "time_class": "day",
         "forbidden_tokens": [
           "pitch black midnight",
@@ -41,13 +41,30 @@
           "starry night sky"
         ]
       },
+      "dusk_storm": {
+        "text": "brooding indigo tempest storm clouds pierced by electric golden-crimson dusk rim light, wet basalt reflections, and glowing bronze-gold leyline obelisk runes",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun"
+        ]
+      },
       "night_moonlit": {
-        "text": "",
+        "text": "deep midnight-indigo storm sky with cold silver moonlight, stark chiaroscuro shadows, and luminous amber-gold or pale-cyan arcane rune glow",
         "time_class": "night",
         "forbidden_tokens": [
           "bright blue sky",
           "clear blue sky",
           "blazing noon sun"
+        ]
+      },
+      "interior_warm": {
+        "text": "dramatic gothic interior chiaroscuro lit by iron-sconce torchlight, glowing amber-gold arcane braziers, and cool storm-filtered light through tall lancet windows",
+        "time_class": "interior",
+        "forbidden_tokens": [
+          "bright outdoor noon sun",
+          "clear blue sky"
         ]
       }
     },

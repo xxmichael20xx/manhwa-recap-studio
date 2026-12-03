@@ -1,0 +1,2823 @@
+1
+00:00:00,100 --> 00:00:03,138
+Warm forge hearths glow beside tall sunlit clerestory
+
+2
+00:00:03,150 --> 00:00:05,175
+windows inside the academy armory,
+
+3
+00:00:05,338 --> 00:00:07,700
+where steel dagger racks and blue alchemy shelves
+
+4
+00:00:07,713 --> 00:00:09,413
+line the vaulted stone walls.
+
+5
+00:00:10,175 --> 00:00:12,613
+With seventy-two hours ticking on his ranked duel
+
+6
+00:00:12,625 --> 00:00:15,350
+challenge, every silver coin from Gate Seven counts
+
+7
+00:00:15,363 --> 00:00:16,125
+right now.
+
+8
+00:00:16,996 --> 00:00:18,859
+Pushing open the heavy oak door into the
+
+9
+00:00:18,871 --> 00:00:21,059
+forge warmth, Ronan Hale steps up to the
+
+10
+00:00:21,071 --> 00:00:23,521
+broad timber counter and slides his freshly stamped
+
+11
+00:00:23,534 --> 00:00:26,684
+C-Rank bounty payout slip forward while Quartermaster Garrett
+
+12
+00:00:26,696 --> 00:00:29,034
+Vance sets down his brass calipers beside an
+
+13
+00:00:29,046 --> 00:00:29,909
+iron ledger.
+
+14
+00:00:30,772 --> 00:00:32,947
+Garrett checks the silver column twice and lets
+
+15
+00:00:32,960 --> 00:00:34,022
+out a low whistle.
+
+16
+00:00:34,785 --> 00:00:37,235
+Six thousand one hundred fifty silver sit under
+
+17
+00:00:37,247 --> 00:00:38,672
+Ronan's scholarship account,
+
+18
+00:00:38,760 --> 00:00:40,972
+yet the young duelist's waist loops hang completely
+
+19
+00:00:40,985 --> 00:00:43,597
+empty after burning every last mana vial against
+
+20
+00:00:43,610 --> 00:00:45,222
+the volcanic dungeon boss.
+
+21
+00:00:46,084 --> 00:00:48,134
+I burned through every drop just keeping my
+
+22
+00:00:48,147 --> 00:00:51,309
+three-second combo clock alive inside Gate Seven," Ronan
+
+23
+00:00:51,322 --> 00:00:52,847
+tells him across the counter.
+
+24
+00:00:53,609 --> 00:00:55,822
+I need eight minor mana draughts first,
+
+25
+00:00:55,934 --> 00:00:58,659
+plus dagger-balance tuning and thick leather wrist-wraps built
+
+26
+00:00:58,672 --> 00:01:00,972
+to hold up under close-range shield clashes."
+
+27
+00:01:01,852 --> 00:01:04,390
+Garrett turns briskly toward the tall oak shelves
+
+28
+00:01:04,402 --> 00:01:05,802
+without wasting a breath,
+
+29
+00:01:05,852 --> 00:01:07,940
+pulling eight corked blue mana draughts from the
+
+30
+00:01:07,952 --> 00:01:11,190
+alchemy rack alongside reinforced dark leather wrist-wraps
+
+31
+00:01:11,240 --> 00:01:12,290
+waxed linen cord,
+
+32
+00:01:12,377 --> 00:01:15,065
+and a brass sheath-balancing gauge built specifically for
+
+33
+00:01:15,077 --> 00:01:16,365
+high-speed duelists.
+
+34
+00:01:17,236 --> 00:01:19,986
+Eight minor mana draughts run two hundred silver,"
+
+35
+00:01:20,086 --> 00:01:22,711
+Garrett says, laying the thick leather braces beside
+
+36
+00:01:22,724 --> 00:01:24,224
+the blue glass vials.
+
+37
+00:01:24,986 --> 00:01:27,349
+Three hundred more covers the wrist-wrap refit and
+
+38
+00:01:27,361 --> 00:01:28,836
+twin-dagger balance service,
+
+39
+00:01:28,886 --> 00:01:31,374
+bringing your remaining academy credit cleanly down to
+
+40
+00:01:31,386 --> 00:01:33,324
+five thousand six hundred fifty."
+
+41
+00:01:34,204 --> 00:01:36,842
+Ronan stamps the purchase slate without hesitating,
+
+42
+00:01:36,979 --> 00:01:39,417
+secures all eight blue vials tight along his
+
+43
+00:01:39,429 --> 00:01:42,154
+waist loops, and cinches the leather wrist-wraps snug
+
+44
+00:01:42,167 --> 00:01:44,967
+while Garrett tests his twin sheath buckles warning
+
+45
+00:01:44,979 --> 00:01:47,867
+that House Ashworth's top first-year fencer punishes every
+
+46
+00:01:47,879 --> 00:01:48,817
+sloppy draw.
+
+47
+00:01:49,684 --> 00:01:51,447
+Stepping back from the oak counter,
+
+48
+00:01:51,559 --> 00:01:54,234
+Ronan checks his glowing status window before heading
+
+49
+00:01:54,247 --> 00:01:54,884
+outside:
+
+50
+00:01:55,009 --> 00:01:57,559
+level sixteen, two hundred twenty health,
+
+51
+00:01:57,659 --> 00:01:59,409
+one hundred seventy-six mana,
+
+52
+00:01:59,547 --> 00:02:02,034
+twenty-one strength, twenty-nine agility,
+
+53
+00:02:02,122 --> 00:02:05,472
+twenty-eight intelligence, and five thousand six hundred fifty
+
+54
+00:02:05,484 --> 00:02:06,522
+silver remaining.
+
+55
+00:02:07,396 --> 00:02:09,959
+Beneath his stats burns Tier Two of Relentless
+
+56
+00:02:09,971 --> 00:02:10,734
+Resonance.
+
+57
+00:02:11,496 --> 00:02:14,121
+Every fifth landed hit detonates at one thousand
+
+58
+00:02:14,134 --> 00:02:17,034
+five hundred percent critical power and even blocks
+
+59
+00:02:17,046 --> 00:02:18,646
+or parries count as contact,
+
+60
+00:02:18,746 --> 00:02:21,096
+meaning only three idle seconds or a complete
+
+61
+00:02:21,109 --> 00:02:23,159
+empty-air whiff resets him to zero.
+
+62
+00:02:24,028 --> 00:02:26,066
+Outside under bright midday light,
+
+63
+00:02:26,116 --> 00:02:29,178
+white-limestone flagstones stretch across the wide placement
+
+64
+00:02:29,191 --> 00:02:31,341
+courtyard past twin runic obelisks,
+
+65
+00:02:31,428 --> 00:02:33,078
+slate-roofed Gothic arcades,
+
+66
+00:02:33,191 --> 00:02:35,766
+and silent rows of black stone placement golems
+
+67
+00:02:35,778 --> 00:02:38,653
+as cadets murmur anxiously along the shaded walkways.
+
+68
+00:02:39,532 --> 00:02:42,020
+Emerging from the armory hall into crisp midday
+
+69
+00:02:42,032 --> 00:02:44,532
+sunlight with eight fresh mana draughts strapped tight
+
+70
+00:02:44,545 --> 00:02:45,420
+along his belt,
+
+71
+00:02:45,507 --> 00:02:47,932
+Ronan walks straight toward Dean Isolde Mercer and
+
+72
+00:02:47,945 --> 00:02:50,782
+Chief Examiner Bramwell Cole waiting beside the stone
+
+73
+00:02:50,795 --> 00:02:51,470
+arcade.
+
+74
+00:02:52,348 --> 00:02:55,173
+House Sterling's bribery clerk is locked in tribunal
+
+75
+00:02:55,186 --> 00:02:57,811
+custody under the forged Gate Seven tampering pin,"
+
+76
+00:02:57,898 --> 00:02:59,686
+Dean Mercer tells him quietly.
+
+77
+00:03:00,448 --> 00:03:03,423
+Your solo dungeon license stands completely cleared now,
+
+78
+00:03:03,548 --> 00:03:05,598
+though the noble council blocked every request to
+
+79
+00:03:05,611 --> 00:03:07,511
+postpone your ranked bracket opener."
+
+80
+00:03:08,380 --> 00:03:10,918
+Bramwell Cole holds out a freshly stamped duel
+
+81
+00:03:10,930 --> 00:03:12,755
+notice sealed in silver wax.
+
+82
+00:03:13,518 --> 00:03:16,468
+Student Council Commander Julian Mercer just pushed through
+
+83
+00:03:16,480 --> 00:03:18,343
+an emergency schedule override.
+
+84
+00:03:19,105 --> 00:03:20,830
+Instead of three days to recover,
+
+85
+00:03:20,905 --> 00:03:23,480
+your ranked match against Freya Ashworth begins right
+
+86
+00:03:23,493 --> 00:03:23,968
+now."
+
+87
+00:03:24,844 --> 00:03:27,807
+Ronan scans the accelerated bracket seal once without
+
+88
+00:03:27,819 --> 00:03:28,482
+flinching.
+
+89
+00:03:29,244 --> 00:03:31,707
+Julian clearly dragged the schedule forward hoping to
+
+90
+00:03:31,719 --> 00:03:34,369
+catch him bruised and unprepared after Gate Seven,
+
+91
+00:03:34,432 --> 00:03:36,719
+so he settles his new leather wrist-wraps snug
+
+92
+00:03:36,732 --> 00:03:39,144
+and asks which arena ring holds their match.
+
+93
+00:03:40,012 --> 00:03:41,862
+Center pit of the main amphitheater,
+
+94
+00:03:41,987 --> 00:03:44,200
+and the upper stone galleries are already packed
+
+95
+00:03:44,212 --> 00:03:46,175
+tight," Bramwell Cole says,
+
+96
+00:03:46,300 --> 00:03:49,112
+pointing briskly toward the sunlit arena archway.
+
+97
+00:03:49,875 --> 00:03:52,187
+Get inside the barrier ring before the council
+
+98
+00:03:52,200 --> 00:03:54,362
+calls a technical forfeit on your bracket."
+
+99
+00:03:55,228 --> 00:03:58,278
+Minutes later, the sunken circular granite arena opens
+
+100
+00:03:58,291 --> 00:03:59,578
+beneath bright daylight,
+
+101
+00:03:59,678 --> 00:04:02,791
+ringed by brass-and-quartz barrier pylons projecting a C-Rank
+
+102
+00:04:02,803 --> 00:04:05,341
+protective shell rated for four thousand health before
+
+103
+00:04:05,353 --> 00:04:08,166
+emergency drop while crowded student tiers pack every
+
+104
+00:04:08,178 --> 00:04:09,466
+stone row overhead.
+
+105
+00:04:10,348 --> 00:04:12,486
+Stepping out from the shaded stone tunnel onto
+
+106
+00:04:12,498 --> 00:04:14,761
+the granite floor as sharp murmurs ripple down
+
+107
+00:04:14,773 --> 00:04:15,898
+from the stands above,
+
+108
+00:04:15,998 --> 00:04:18,148
+Ronan plants his boots squarely on the center
+
+109
+00:04:18,161 --> 00:04:21,011
+line while keeping both spell-daggers sheathed smoothly along
+
+110
+00:04:21,023 --> 00:04:21,711
+his hips.
+
+111
+00:04:22,588 --> 00:04:25,288
+From the opposite archway steps level eighteen Noble
+
+112
+00:04:25,301 --> 00:04:28,763
+Aegis-Fencer Freya Ashworth boasting thirty-one agility,
+
+113
+00:04:28,851 --> 00:04:32,051
+eighteen strength, and twenty vitality gripping a slender
+
+114
+00:04:32,063 --> 00:04:33,963
+silver rapier in her right hand with a
+
+115
+00:04:33,976 --> 00:04:37,151
+compact C-Rank charcoal rune-buckler braced tightly along her
+
+116
+00:04:37,163 --> 00:04:37,988
+left arm.
+
+117
+00:04:38,860 --> 00:04:41,685
+Beneath her calm poise sits Slip-Step Reflex a
+
+118
+00:04:41,698 --> 00:04:45,060
+B-Rank evasion talent firing a three-tenths-of-a-second sideways
+
+119
+00:04:45,073 --> 00:04:47,723
+dodge burst at twenty-five percent extra speed on
+
+120
+00:04:47,735 --> 00:04:49,510
+a one-and-a-half-second cooldown
+
+121
+00:04:49,660 --> 00:04:52,698
+built specifically because her one-hundred-durability C-Rank
+
+122
+00:04:52,710 --> 00:04:55,698
+buckler cannot survive a single fifth-hit critical block.
+
+123
+00:04:56,572 --> 00:04:58,547
+Halting ten paces across the ring,
+
+124
+00:04:58,672 --> 00:05:01,060
+Freya salutes sharply with her silver tip.
+
+125
+00:05:01,822 --> 00:05:04,210
+I studied your Gate Seven battle crystal frame
+
+126
+00:05:04,222 --> 00:05:06,697
+by frame," she calls out across the stone.
+
+127
+00:05:07,460 --> 00:05:09,635
+Blocks still count toward your fifth strike
+
+128
+00:05:09,797 --> 00:05:11,585
+so I will simply make your fifth strike
+
+129
+00:05:11,597 --> 00:05:12,460
+hit empty air."
+
+130
+00:05:13,324 --> 00:05:15,912
+Ronan drops smoothly into a balanced stance,
+
+131
+00:05:16,087 --> 00:05:18,324
+reading every detail of her compact shield and
+
+132
+00:05:18,337 --> 00:05:19,349
+coiled heels.
+
+133
+00:05:20,112 --> 00:05:22,949
+She knows blocking Hit Five shatters C-Rank steel
+
+134
+00:05:23,049 --> 00:05:25,112
+so she plans to swallow his light priming
+
+135
+00:05:25,124 --> 00:05:27,649
+taps, then dodge Hit Five cleanly to wipe
+
+136
+00:05:27,662 --> 00:05:28,349
+his stack.
+
+137
+00:05:29,212 --> 00:05:31,812
+High inside the shaded VIP balcony above the
+
+138
+00:05:31,825 --> 00:05:35,012
+ring, while noble upperclassmen mutter over wagering slates
+
+139
+00:05:35,025 --> 00:05:35,637
+nearby,
+
+140
+00:05:35,787 --> 00:05:38,762
+Student Council Commander Julian Mercer leans evenly over
+
+141
+00:05:38,775 --> 00:05:41,237
+the stone railing to study Ronan's opening stance
+
+142
+00:05:41,250 --> 00:05:43,900
+as a tight-jawed Gideon Sterling glares down beside
+
+143
+00:05:43,912 --> 00:05:44,637
+his shoulder.
+
+144
+00:05:45,508 --> 00:05:48,583
+Watch closely, Gideon," Julian murmurs evenly,
+
+145
+00:05:48,721 --> 00:05:50,771
+never taking his eyes off the ring below.
+
+146
+00:05:51,533 --> 00:05:54,196
+Once Freya's evasion talent forces his fifth strike
+
+147
+00:05:54,208 --> 00:05:55,208
+into empty air,
+
+148
+00:05:55,358 --> 00:05:57,471
+everyone in these stands will see how quickly
+
+149
+00:05:57,483 --> 00:05:59,871
+an F-Rank streak collapses back to zero."
+
+150
+00:06:00,748 --> 00:06:02,148
+At the edge of the barrier ring as
+
+151
+00:06:02,161 --> 00:06:04,223
+hundreds of eyes lock onto the pit below,
+
+152
+00:06:04,323 --> 00:06:07,073
+Chief Examiner Bramwell Cole raises one hand while
+
+153
+00:06:07,086 --> 00:06:08,811
+the quartz pylons seal the dome
+
+154
+00:06:08,986 --> 00:06:11,048
+then drops his arm sharply for the opening
+
+155
+00:06:11,061 --> 00:06:11,611
+bell!
+
+156
+00:06:12,484 --> 00:06:14,797
+As Chief Examiner Cole's hand drops and the
+
+157
+00:06:14,809 --> 00:06:17,634
+opening bell rings violently across the sunken granite
+
+158
+00:06:17,647 --> 00:06:20,722
+pit, Ronan snaps both dark spell-daggers smoothly from
+
+159
+00:06:20,734 --> 00:06:22,672
+his hip sheaths into a low sprint guard
+
+160
+00:06:22,684 --> 00:06:24,797
+against his tightened leather wrist-wraps
+
+161
+00:06:25,660 --> 00:06:28,148
+Kicking violently off the sunlit flagstones,
+
+162
+00:06:28,210 --> 00:06:30,710
+Ronan explodes straight across the ten-pace gap in
+
+163
+00:06:30,723 --> 00:06:33,285
+two fierce strides closing at full speed to
+
+164
+00:06:33,298 --> 00:06:35,685
+pressure Freya's footwork before she can lock down
+
+165
+00:06:35,698 --> 00:06:37,210
+the center line of the arena.
+
+166
+00:06:38,092 --> 00:06:40,067
+Driving inside her reach first,
+
+167
+00:06:40,142 --> 00:06:42,780
+Ronan whips a crisp rising right-hand slash straight
+
+168
+00:06:42,792 --> 00:06:45,180
+onto the flat of Freya's raised silver rapier
+
+169
+00:06:45,305 --> 00:06:47,692
+throwing bright sparks across the stone and locking
+
+170
+00:06:47,705 --> 00:06:50,267
+Hit One of Five cleanly on steel contact!
+
+171
+00:06:51,148 --> 00:06:54,123
+Angling her charcoal rune-buckler squarely across her shoulder
+
+172
+00:06:54,136 --> 00:06:55,986
+without giving half an inch of ground,
+
+173
+00:06:56,073 --> 00:06:59,148
+Freya absorbs Ronan's follow-up left slash harmlessly off
+
+174
+00:06:59,161 --> 00:07:02,361
+the raised steel boss preserving full shield durability
+
+175
+00:07:02,373 --> 00:07:04,998
+while deliberately feeding him Hit Two of Five!
+
+176
+00:07:05,860 --> 00:07:07,873
+Refusing to let her drift out of range
+
+177
+00:07:07,885 --> 00:07:09,235
+as she shifts her stance,
+
+178
+00:07:09,323 --> 00:07:12,273
+Ronan grips one dark dagger right-handed raises his
+
+179
+00:07:12,285 --> 00:07:14,248
+bare left palm beside his shoulder,
+
+180
+00:07:14,423 --> 00:07:17,298
+and snaps two rapid one-mana Arcane Needles across
+
+181
+00:07:17,310 --> 00:07:18,448
+the tightening gap!
+
+182
+00:07:19,324 --> 00:07:21,899
+Freya tilts her steel rune-buckler slightly to clip
+
+183
+00:07:21,912 --> 00:07:24,112
+one speeding bolt and lets the second skim
+
+184
+00:07:24,124 --> 00:07:27,162
+harmlessly across her shoulder seam accepting Hits Three
+
+185
+00:07:27,174 --> 00:07:29,612
+and Four calmly while her ice-blue gaze reads
+
+186
+00:07:29,624 --> 00:07:32,374
+Ronan's advancing chest angle for Hit Five.
+
+187
+00:07:33,244 --> 00:07:35,757
+Four out of five flares bright crimson-gold across
+
+188
+00:07:35,769 --> 00:07:38,707
+Ronan's floating status window beside two hundred twenty
+
+189
+00:07:38,719 --> 00:07:41,419
+health and one hundred seventy-four mana his next
+
+190
+00:07:41,432 --> 00:07:44,244
+landed blow carries one thousand five hundred percent
+
+191
+00:07:44,257 --> 00:07:44,744
+power,
+
+192
+00:07:44,894 --> 00:07:47,219
+yet Freya surrendered those four touches far too
+
+193
+00:07:47,232 --> 00:07:47,819
+calmly.
+
+194
+00:07:48,700 --> 00:07:51,525
+Racing inside his ticking three-second window before the
+
+195
+00:07:51,538 --> 00:07:52,663
+charge fades away,
+
+196
+00:07:52,838 --> 00:07:54,875
+Ronan drives hard off his back boot in
+
+197
+00:07:54,888 --> 00:07:57,425
+a blazing crimson-gold blur and whips his primed
+
+198
+00:07:57,438 --> 00:08:00,238
+fifth-hit downward slash straight toward her open chest
+
+199
+00:08:00,250 --> 00:08:00,863
+guard!
+
+200
+00:08:01,732 --> 00:08:04,345
+Waiting patiently for that exact shoulder commitment,
+
+201
+00:08:04,445 --> 00:08:07,670
+Freya triggers Slip-Step Reflex vanishing sideways across
+
+202
+00:08:07,682 --> 00:08:10,807
+the granite in a razor-sharp three-tenths-of-a-second lateral burst
+
+203
+00:08:10,820 --> 00:08:13,657
+twenty-five percent faster than normal sprint speed while
+
+204
+00:08:13,670 --> 00:08:16,207
+her charcoal coat hem snaps through thin air!
+
+205
+00:08:17,068 --> 00:08:20,231
+Ronan's fifth-hit crimson-gold arc tears violently downward
+
+206
+00:08:20,243 --> 00:08:22,493
+through pure empty air two inches past her
+
+207
+00:08:22,506 --> 00:08:25,781
+fluttering charcoal sleeve scoring zero contact against
+
+208
+00:08:25,793 --> 00:08:27,431
+steel blade, buckler rim,
+
+209
+00:08:27,543 --> 00:08:30,106
+or dueling coat while granite dust scatters sharply
+
+210
+00:08:30,118 --> 00:08:31,593
+beneath his forward boot!
+
+211
+00:08:32,476 --> 00:08:34,439
+A cold dull chime cuts across the pit
+
+212
+00:08:34,451 --> 00:08:37,001
+as his crimson blade glow snuffs out instantly.
+
+213
+00:08:37,764 --> 00:08:39,839
+Across his floating status window,
+
+214
+00:08:39,939 --> 00:08:42,001
+four out of five collapses straight down to
+
+215
+00:08:42,014 --> 00:08:42,576
+zero
+
+216
+00:08:42,726 --> 00:08:45,351
+erasing his entire critical charge on a single
+
+217
+00:08:45,364 --> 00:08:46,239
+clean whiff!
+
+218
+00:08:47,116 --> 00:08:49,654
+Planting her outside boot effortlessly at the end
+
+219
+00:08:49,666 --> 00:08:52,054
+of her lateral burst while Ronan's missed lunge
+
+220
+00:08:52,066 --> 00:08:54,041
+leaves his side completely exposed,
+
+221
+00:08:54,116 --> 00:08:56,904
+Freya coils tightly behind her slender silver rapier
+
+222
+00:08:56,916 --> 00:08:59,666
+and fires a blistering counter-thrust straight inward!
+
+223
+00:09:00,532 --> 00:09:03,182
+Ronan twists his ribs sideways barely in time
+
+224
+00:09:03,195 --> 00:09:04,345
+to save his chest,
+
+225
+00:09:04,495 --> 00:09:06,707
+yet the razor silver blade rips straight through
+
+226
+00:09:06,720 --> 00:09:09,082
+his left uniform sleeve and slices a deep
+
+227
+00:09:09,095 --> 00:09:10,970
+bleeding gash across his forearm,
+
+228
+00:09:10,995 --> 00:09:13,407
+dropping him to one hundred seventy-eight health!
+
+229
+00:09:14,284 --> 00:09:16,559
+Both leather combat boots skidding hard across the
+
+230
+00:09:16,572 --> 00:09:17,909
+scuffed granite slabs,
+
+231
+00:09:18,034 --> 00:09:20,484
+Ronan vaults cleanly backward clear of her snapping
+
+232
+00:09:20,497 --> 00:09:23,059
+silver follow-up cut while hot bright crimson blood
+
+233
+00:09:23,072 --> 00:09:25,559
+soaks rapidly through the jagged torn cloth wrapped
+
+234
+00:09:25,572 --> 00:09:27,084
+around his left forearm.
+
+235
+00:09:27,964 --> 00:09:30,689
+Freya smoothly flicks a single bright crimson droplet
+
+236
+00:09:30,702 --> 00:09:33,052
+off her slender silver rapier tip and glides
+
+237
+00:09:33,064 --> 00:09:35,552
+aggressively forward behind her raised rune-buckler
+
+238
+00:09:35,714 --> 00:09:38,252
+refusing to give Ronan any open breathing space
+
+239
+00:09:38,264 --> 00:09:41,327
+while her strict one-and-a-half-second evasion cooldown ticks
+
+240
+00:09:41,339 --> 00:09:42,652
+rapidly back down.
+
+241
+00:09:43,516 --> 00:09:45,516
+High inside the VIP balcony,
+
+242
+00:09:45,641 --> 00:09:48,304
+Julian Mercer taps two fingers approvingly against the
+
+243
+00:09:48,316 --> 00:09:50,766
+stone rail while loud murmurs ripple across the
+
+244
+00:09:50,779 --> 00:09:53,291
+stands and a grinning Gideon Sterling leans eagerly
+
+245
+00:09:53,304 --> 00:09:55,954
+forward over Ronan's bleeding torn sleeve and forced
+
+246
+00:09:55,966 --> 00:09:56,604
+retreat.
+
+247
+00:09:57,484 --> 00:10:00,034
+Catching his breath behind twin dark blades,
+
+248
+00:10:00,159 --> 00:10:01,922
+Ronan checks his floating window:
+
+249
+00:10:02,109 --> 00:10:04,559
+one hundred seventy-eight of two hundred twenty health
+
+250
+00:10:04,572 --> 00:10:06,784
+left, one hundred seventy-four mana,
+
+251
+00:10:06,872 --> 00:10:08,072
+and zero stacks.
+
+252
+00:10:08,834 --> 00:10:11,947
+That whiff confirmed everything shield blocks cannot reset
+
+253
+00:10:11,959 --> 00:10:14,422
+him, only dodging into empty air can.
+
+254
+00:10:15,292 --> 00:10:17,930
+Freya's whole strategy sits crystal clear in front
+
+255
+00:10:17,942 --> 00:10:18,355
+of him:
+
+256
+00:10:18,455 --> 00:10:21,605
+absorb harmless priming taps behind twenty vitality and
+
+257
+00:10:21,617 --> 00:10:22,530
+C-Rank steel,
+
+258
+00:10:22,680 --> 00:10:25,205
+then spend Slip-Step Reflex strictly on Hit Five
+
+259
+00:10:25,217 --> 00:10:27,205
+to erase his combo stack and carve him
+
+260
+00:10:27,217 --> 00:10:28,155
+up on the recovery.
+
+261
+00:10:29,020 --> 00:10:31,458
+One and a half seconds clear her evasion
+
+262
+00:10:31,470 --> 00:10:33,208
+cooldown resets completely!
+
+263
+00:10:33,970 --> 00:10:36,020
+Ten paces across the scuffed granite,
+
+264
+00:10:36,095 --> 00:10:38,733
+Freya slides forward behind her rune-buckler with her
+
+265
+00:10:38,745 --> 00:10:41,383
+silver rapier poised cleanly down center line,
+
+266
+00:10:41,445 --> 00:10:43,570
+ready to punish any straight-line rush.
+
+267
+00:10:44,452 --> 00:10:46,827
+Refusing to charge straight back into another whiff
+
+268
+00:10:46,840 --> 00:10:49,477
+trap, Ronan drops his weight violently onto his
+
+269
+00:10:49,490 --> 00:10:51,740
+front boot and whips a sharp diagonal dagger
+
+270
+00:10:51,752 --> 00:10:54,090
+feint toward her unshielded right knee to test
+
+271
+00:10:54,102 --> 00:10:55,790
+whether she triggers her dodge early!
+
+272
+00:10:56,668 --> 00:10:59,206
+Freya refuses to waste Slip-Step Reflex on a
+
+273
+00:10:59,218 --> 00:11:01,868
+cheap probe holding her stance firm along center
+
+274
+00:11:01,881 --> 00:11:04,568
+stone while snapping her silver rapier straight forward
+
+275
+00:11:04,581 --> 00:11:06,656
+in a crisp stop-thrust that forces Ronan to
+
+276
+00:11:06,668 --> 00:11:08,456
+deflect her steel tip wide!
+
+277
+00:11:09,316 --> 00:11:11,379
+Pivoting off his rear heel with one dagger
+
+278
+00:11:11,391 --> 00:11:12,679
+gripped in his right hand,
+
+279
+00:11:12,741 --> 00:11:15,054
+Ronan raises his open left palm and snaps
+
+280
+00:11:15,066 --> 00:11:17,291
+one off-beat Arcane Needle straight at her hip
+
+281
+00:11:17,304 --> 00:11:19,379
+to test whether single ranged bolts trigger her
+
+282
+00:11:19,391 --> 00:11:20,454
+evasion burst.
+
+283
+00:11:21,316 --> 00:11:22,804
+With one tight wrist flick,
+
+284
+00:11:22,891 --> 00:11:24,829
+Freya bats the lone needle clean off her
+
+285
+00:11:24,841 --> 00:11:27,904
+rune-buckler boss without shifting either boot scattering
+
+286
+00:11:27,916 --> 00:11:30,354
+blue sparks across the scuffed granite and proving
+
+287
+00:11:30,366 --> 00:11:32,654
+single frontal bolts will never panic her into
+
+288
+00:11:32,666 --> 00:11:34,529
+blowing Slip-Step Reflex early!
+
+289
+00:11:35,404 --> 00:11:38,429
+Advancing steadily behind her steel buckler with thirty-one
+
+290
+00:11:38,442 --> 00:11:40,404
+agility coiled beneath her boots,
+
+291
+00:11:40,529 --> 00:11:43,154
+Freya herds Ronan mercilessly back toward the glowing
+
+292
+00:11:43,167 --> 00:11:45,367
+perimeter pylons while he hunts urgently for a
+
+293
+00:11:45,379 --> 00:11:47,692
+trap to seal off her sideways escape.
+
+294
+00:11:48,556 --> 00:11:50,894
+Refusing to stay penned against the shimmering barrier
+
+295
+00:11:50,906 --> 00:11:53,144
+wall while her rapier closes in across the
+
+296
+00:11:53,156 --> 00:11:54,269
+open granite floor,
+
+297
+00:11:54,456 --> 00:11:56,819
+Ronan drops low into a fierce sprint crouch
+
+298
+00:11:56,831 --> 00:11:59,031
+and explodes straight back toward center ring to
+
+299
+00:11:59,044 --> 00:12:00,481
+seize the fighting pace!
+
+300
+00:12:01,348 --> 00:12:04,436
+Holding one dark dagger right-handed Ronan sweeps his
+
+301
+00:12:04,448 --> 00:12:07,223
+bare left palm wide and fires thirty-one rapid
+
+302
+00:12:07,236 --> 00:12:10,148
+one-mana Arcane Needles in a broad crescent dropping
+
+303
+00:12:10,161 --> 00:12:12,336
+his mana pool to one hundred forty-two to
+
+304
+00:12:12,348 --> 00:12:14,548
+watch how she spaces lateral ground!
+
+305
+00:12:15,412 --> 00:12:17,200
+Powered by thirty-one agility,
+
+306
+00:12:17,300 --> 00:12:20,100
+Freya dashes diagonally across the outer arc letting
+
+307
+00:12:20,112 --> 00:12:22,200
+two stray bolts graze her buckler rim and
+
+308
+00:12:22,212 --> 00:12:24,237
+coat sleeve for Hit Two of Five while
+
+309
+00:12:24,250 --> 00:12:26,800
+slipping inside the wide crescent cleanly with room
+
+310
+00:12:26,812 --> 00:12:27,525
+to counter!
+
+311
+00:12:28,396 --> 00:12:31,446
+Sweeping twenty-four more one-mana needles toward her right
+
+312
+00:12:31,459 --> 00:12:33,321
+step to drain his mana down to one
+
+313
+00:12:33,334 --> 00:12:35,734
+hundred eighteen, Ronan tags the flat of her
+
+314
+00:12:35,746 --> 00:12:37,909
+silver rapier for Hit Three of Five and
+
+315
+00:12:37,921 --> 00:12:39,909
+sprints straight behind the sparks!
+
+316
+00:12:40,780 --> 00:12:42,855
+Instead of retreating before Hit Four can land
+
+317
+00:12:42,868 --> 00:12:43,880
+against her guard,
+
+318
+00:12:43,955 --> 00:12:46,643
+Freya snaps boldly inside his advancing lunge with
+
+319
+00:12:46,655 --> 00:12:49,793
+pure level-eighteen fencer speed beating his twenty-nine
+
+320
+00:12:49,805 --> 00:12:52,205
+agility straight into the tight close pocket before
+
+321
+00:12:52,218 --> 00:12:53,730
+his left blade clears!
+
+322
+00:12:54,604 --> 00:12:57,554
+Twisting her slender silver rapier blade cleanly upward
+
+323
+00:12:57,567 --> 00:13:00,317
+along Ronan's right wrist guard with sharp aristocratic
+
+324
+00:13:00,329 --> 00:13:03,254
+fencer leverage, Freya pries his dagger line completely
+
+325
+00:13:03,267 --> 00:13:05,792
+open and wrenches his fighting balance straight backward
+
+326
+00:13:05,804 --> 00:13:06,892
+onto his heels!
+
+327
+00:13:07,756 --> 00:13:10,831
+Exploiting that wide-open stumble mercilessly before Ronan
+
+328
+00:13:10,844 --> 00:13:13,181
+can plant his back boot squarely on granite,
+
+329
+00:13:13,294 --> 00:13:15,481
+Freya drops her left shoulder behind the raised
+
+330
+00:13:15,494 --> 00:13:17,956
+steel boss of her rune-buckler and drives forward
+
+331
+00:13:17,969 --> 00:13:19,769
+into a full-weight shield bash!
+
+332
+00:13:20,644 --> 00:13:23,407
+The heavy charcoal steel buckler crashes squarely into
+
+333
+00:13:23,419 --> 00:13:25,582
+Ronan's upper chest with jarring impact,
+
+334
+00:13:25,669 --> 00:13:28,069
+lifting both combat boots clean off the scuffed
+
+335
+00:13:28,082 --> 00:13:30,819
+granite slabs inside a blinding burst of ice-blue
+
+336
+00:13:30,832 --> 00:13:32,132
+deflection sparks!
+
+337
+00:13:33,004 --> 00:13:35,979
+Ronan rockets four paces backward and slams spine-first
+
+338
+00:13:35,992 --> 00:13:38,554
+against a glowing brass-and-quartz barrier pylon,
+
+339
+00:13:38,667 --> 00:13:40,829
+cracking the granite plinth rim as bruised ribs
+
+340
+00:13:40,842 --> 00:13:42,929
+wrench every breath from his lungs and drop
+
+341
+00:13:42,942 --> 00:13:45,142
+his health down to one hundred fourteen!
+
+342
+00:13:46,012 --> 00:13:48,587
+Gasping hard through bruised ribs before his legs
+
+343
+00:13:48,600 --> 00:13:50,537
+can push him clear off the cracked stone
+
+344
+00:13:50,550 --> 00:13:53,775
+plinth, his three-second resonance timer ticks cleanly down
+
+345
+00:13:53,787 --> 00:13:54,425
+to zero
+
+346
+00:13:54,575 --> 00:13:57,137
+erasing three out of five solely from elapsed
+
+347
+00:13:57,150 --> 00:13:58,075
+battle time!
+
+348
+00:13:58,948 --> 00:14:01,073
+Propped low against the cracked pylon base in
+
+349
+00:14:01,086 --> 00:14:03,536
+the foreground with torn sleeve and bruised ribs,
+
+350
+00:14:03,623 --> 00:14:06,086
+Ronan spits blood onto stone while loud gasps
+
+351
+00:14:06,098 --> 00:14:08,486
+sweep the crowded stands and Julian Mercer nods
+
+352
+00:14:08,498 --> 00:14:10,511
+beside a gloating Gideon Sterling.
+
+353
+00:14:11,380 --> 00:14:14,218
+Pressing her clear advantage ruthlessly while Ronan sits
+
+354
+00:14:14,230 --> 00:14:15,955
+pinned near the shimmering dome wall,
+
+355
+00:14:16,043 --> 00:14:18,330
+Freya sprints straight down the open granite lane
+
+356
+00:14:18,343 --> 00:14:20,780
+with her slender silver rapier leveled directly at
+
+357
+00:14:20,793 --> 00:14:22,505
+his upper chest to end the duel!
+
+358
+00:14:23,380 --> 00:14:26,355
+Driving one sturdy combat boot violently straight off
+
+359
+00:14:26,368 --> 00:14:27,843
+the cracked granite plinth wall,
+
+360
+00:14:27,980 --> 00:14:30,755
+Ronan vaults sideways low along the curved amphitheater
+
+361
+00:14:30,768 --> 00:14:32,968
+rim a split second before her razor silver
+
+362
+00:14:32,980 --> 00:14:35,643
+rapier point pierces cleanly straight through his torn
+
+363
+00:14:35,655 --> 00:14:36,655
+uniform collar!
+
+364
+00:14:37,516 --> 00:14:40,516
+Gripping one dark dagger right-handed in mid-roll Ronan
+
+365
+00:14:40,529 --> 00:14:42,754
+sweeps his open left palm across the lane
+
+366
+00:14:42,766 --> 00:14:46,016
+and fires thirty-four defensive one-mana Arcane Needles
+
+367
+00:14:46,166 --> 00:14:48,504
+draining his mana down to eighty-four to force
+
+368
+00:14:48,516 --> 00:14:50,366
+her shield high and buy three paces of
+
+369
+00:14:50,379 --> 00:14:51,066
+space!
+
+370
+00:14:51,940 --> 00:14:53,553
+Panting through bruised ribs,
+
+371
+00:14:53,603 --> 00:14:55,903
+Ronan reads his flashing status window:
+
+372
+00:14:56,115 --> 00:14:58,453
+one hundred fourteen of two hundred twenty health
+
+373
+00:14:58,465 --> 00:15:01,165
+left, his mana reserve hollowed to eighty-four out
+
+374
+00:15:01,178 --> 00:15:04,078
+of one hundred seventy-six and zero stacks after
+
+375
+00:15:04,090 --> 00:15:05,990
+trading against thirty-one agility.
+
+376
+00:15:06,868 --> 00:15:09,256
+Keeping one dark dagger pointed forward to check
+
+377
+00:15:09,268 --> 00:15:12,343
+another rush, Ronan snatches two corked blue vials
+
+378
+00:15:12,356 --> 00:15:14,581
+off his belt and drains both Minor Mana
+
+379
+00:15:14,593 --> 00:15:17,693
+Draughts down restoring his mana reserve cleanly to
+
+380
+00:15:17,706 --> 00:15:20,418
+one hundred twenty-four with six vials remaining!
+
+381
+00:15:21,292 --> 00:15:23,655
+Before his bruised ribs even stop throbbing from
+
+382
+00:15:23,667 --> 00:15:25,455
+that heavy barrier pylon slam,
+
+383
+00:15:25,580 --> 00:15:28,367
+Freya closes the scorched gap effortlessly with thirty-one
+
+384
+00:15:28,380 --> 00:15:31,417
+agility and whips a razor-sharp horizontal silver rapier
+
+385
+00:15:31,430 --> 00:15:33,930
+sweep straight across his wounded left shoulder!
+
+386
+00:15:34,804 --> 00:15:37,717
+Ducking smoothly low beneath the whistling silver blade,
+
+387
+00:15:37,804 --> 00:15:40,292
+Ronan snaps a tight rising dagger cut straight
+
+388
+00:15:40,304 --> 00:15:41,254
+toward her ribs
+
+389
+00:15:41,417 --> 00:15:44,479
+forcing Freya to trigger Slip-Step Reflex sideways across
+
+390
+00:15:44,492 --> 00:15:46,504
+the granite slabs just to clear the steel
+
+391
+00:15:46,517 --> 00:15:47,379
+edge cleanly!
+
+392
+00:15:48,244 --> 00:15:51,407
+Completing her crisp three-tenths-of-a-second sideways burst
+
+393
+00:15:51,419 --> 00:15:53,994
+across two clean yards of scuffed granite floor,
+
+394
+00:15:54,182 --> 00:15:56,669
+Freya plants both dark leather boots firmly into
+
+395
+00:15:56,682 --> 00:15:59,082
+the gray stone dust and locks Slip-Step Reflex
+
+396
+00:15:59,094 --> 00:16:02,419
+straight back into its strict one-and-a-half-second cooldown window
+
+397
+00:16:02,432 --> 00:16:03,432
+across the ring!
+
+398
+00:16:04,300 --> 00:16:07,288
+Watching those straight heel-scrape tracks etched cleanly across
+
+399
+00:16:07,300 --> 00:16:09,425
+the sunlit granite dust beneath her boots,
+
+400
+00:16:09,475 --> 00:16:11,713
+Ronan locks onto the exact hidden flaw buried
+
+401
+00:16:11,725 --> 00:16:13,625
+inside her noble evasion talent:
+
+402
+00:16:13,725 --> 00:16:16,988
+Slip-Step Reflex ALWAYS fires laterally left or right
+
+403
+00:16:17,088 --> 00:16:19,350
+never straight backward into open space!
+
+404
+00:16:20,212 --> 00:16:22,850
+Timing her exact recovery breath against his floating
+
+405
+00:16:22,862 --> 00:16:25,450
+status clock confirms the second vital piece:
+
+406
+00:16:25,537 --> 00:16:27,437
+once she spends that evasion burst,
+
+407
+00:16:27,500 --> 00:16:29,575
+one and a half full seconds pass before
+
+408
+00:16:29,587 --> 00:16:31,200
+she can dodge sideways again
+
+409
+00:16:31,362 --> 00:16:33,650
+leaving only her C-Rank buckler to block!
+
+410
+00:16:34,516 --> 00:16:36,729
+Under the true contact rule of his talent,
+
+411
+00:16:36,791 --> 00:16:40,391
+blocking a fifth hit still unleashes full one-thousand-five-hundred-percent
+
+412
+00:16:40,404 --> 00:16:43,691
+critical resonance and one-hundred-durability C-Rank steel
+
+413
+00:16:43,704 --> 00:16:45,416
+shatters completely on impact.
+
+414
+00:16:46,179 --> 00:16:48,741
+Seal both lateral exit angles with needles,
+
+415
+00:16:48,841 --> 00:16:50,616
+and she has nowhere left to dodge!
+
+416
+00:16:51,484 --> 00:16:53,359
+Across the scuffed granite slabs,
+
+417
+00:16:53,497 --> 00:16:56,159
+her brief cooldown finishes cleanly as Freya draws
+
+418
+00:16:56,172 --> 00:16:58,697
+her silver rapier and rune-buckler back into tight
+
+419
+00:16:58,709 --> 00:17:01,859
+center guard confident her thirty-one agility and B-Rank
+
+420
+00:17:01,872 --> 00:17:04,647
+evasion talent still dominate every open lane across
+
+421
+00:17:04,659 --> 00:17:05,634
+the bright arena!
+
+422
+00:17:06,508 --> 00:17:08,983
+Gripping one dark spell-dagger steady in his right
+
+423
+00:17:08,996 --> 00:17:11,196
+hand with his bare left palm poised cleanly
+
+424
+00:17:11,208 --> 00:17:12,671
+beside his bruised ribs,
+
+425
+00:17:12,721 --> 00:17:15,571
+Ronan locks sharp dark-grey eyes onto both exposed
+
+426
+00:17:15,583 --> 00:17:18,183
+lateral flanks beside her boots ready to cage
+
+427
+00:17:18,196 --> 00:17:19,321
+every last exit!
+
+428
+00:17:20,188 --> 00:17:22,651
+Driving cleanly past the sharp ache throbbing along
+
+429
+00:17:22,663 --> 00:17:23,738
+his bruised ribs,
+
+430
+00:17:23,826 --> 00:17:26,388
+Ronan explodes straight down the sunlit center granite
+
+431
+00:17:26,401 --> 00:17:29,063
+lane toward Freya's poised silver rapier guard with
+
+432
+00:17:29,076 --> 00:17:31,301
+his lateral cage ambush already set!
+
+433
+00:17:32,164 --> 00:17:34,514
+Snapping a tight low feint toward her forward
+
+434
+00:17:34,527 --> 00:17:34,902
+knee,
+
+435
+00:17:35,052 --> 00:17:37,214
+Ronan pulls her silver blade tip downward a
+
+436
+00:17:37,227 --> 00:17:38,964
+fraction of an inch and clips her swept
+
+437
+00:17:38,977 --> 00:17:41,864
+basket guard cleanly with bright crimson-gold sparks for
+
+438
+00:17:41,877 --> 00:17:43,077
+Hit One of Five!
+
+439
+00:17:43,948 --> 00:17:46,436
+Spinning past her forward shoulder with one dark
+
+440
+00:17:46,448 --> 00:17:49,648
+spell-dagger gripped right-handed Ronan snaps his bare left
+
+441
+00:17:49,661 --> 00:17:52,061
+palm outward across his bruised chest and fires
+
+442
+00:17:52,073 --> 00:17:54,773
+sixteen sharp angled one-mana Arcane Needles
+
+443
+00:17:54,923 --> 00:17:57,186
+dropping his remaining mana pool down to one
+
+444
+00:17:57,198 --> 00:17:57,986
+hundred eight!
+
+445
+00:17:58,852 --> 00:18:02,102
+Freya snaps her charcoal-and-silver rune-buckler squarely across
+
+446
+00:18:02,115 --> 00:18:04,765
+the lead glowing mana bolt registering Hit Two
+
+447
+00:18:04,777 --> 00:18:07,415
+of Five instantly on solid steel contact while
+
+448
+00:18:07,427 --> 00:18:10,152
+keeping all thirty-one points of swift agility coiled
+
+449
+00:18:10,165 --> 00:18:12,827
+tight behind center guard to counter-strike hard!
+
+450
+00:18:13,708 --> 00:18:16,846
+Knowing Ronan's deadly crimson resonance counter is climbing
+
+451
+00:18:16,858 --> 00:18:18,396
+dangerously fast again,
+
+452
+00:18:18,496 --> 00:18:20,683
+Freya refuses to yield another inch of granite
+
+453
+00:18:20,696 --> 00:18:23,558
+passively driving straight inside his follow-through in a
+
+454
+00:18:23,571 --> 00:18:26,858
+blistering, desperate silver rapier cross-lunge aimed sharply
+
+455
+00:18:26,871 --> 00:18:28,371
+right toward his chest!
+
+456
+00:18:29,236 --> 00:18:31,736
+Ronan whips his right dagger downward barely fast
+
+457
+00:18:31,749 --> 00:18:33,736
+enough to deflect the lethal point off his
+
+458
+00:18:33,749 --> 00:18:34,261
+chest,
+
+459
+00:18:34,411 --> 00:18:36,499
+yet the razor blade still slices a deep
+
+460
+00:18:36,511 --> 00:18:38,811
+burning crimson gash across his left flank and
+
+461
+00:18:38,824 --> 00:18:40,574
+drops him to eighty-six health!
+
+462
+00:18:41,452 --> 00:18:43,790
+Refusing to flinch away from the hot crimson
+
+463
+00:18:43,802 --> 00:18:46,665
+burn stinging freshly along his torn bleeding flank,
+
+464
+00:18:46,815 --> 00:18:49,527
+Ronan drives his left-hand dagger squarely across her
+
+465
+00:18:49,540 --> 00:18:52,790
+extended silver blade flat before springing cleanly backward
+
+466
+00:18:52,927 --> 00:18:55,602
+locking Hit Three of Five cleanly into place!
+
+467
+00:18:56,476 --> 00:18:59,389
+Gripping one dark dagger right-handed in mid-retreat across
+
+468
+00:18:59,401 --> 00:19:00,351
+the scuffed stone,
+
+469
+00:19:00,376 --> 00:19:02,701
+Ronan sweeps his bare left palm wide and
+
+470
+00:19:02,714 --> 00:19:06,101
+fires twenty-four fanning one-mana Arcane Needles dropping
+
+471
+00:19:06,114 --> 00:19:08,451
+his mana pool to eighty-four to blanket both
+
+472
+00:19:08,464 --> 00:19:09,926
+lateral exit lanes!
+
+473
+00:19:10,804 --> 00:19:13,654
+Expecting another sudden center rush straight behind that
+
+474
+00:19:13,667 --> 00:19:15,404
+bright crimson-gold spark glare,
+
+475
+00:19:15,529 --> 00:19:18,642
+Freya triggers Slip-Step Reflex sideways at full desperate
+
+476
+00:19:18,654 --> 00:19:21,692
+burst speed plunging directly into the pre-aimed lateral
+
+477
+00:19:21,704 --> 00:19:24,379
+needle wing waiting cleanly across her exact escape
+
+478
+00:19:24,392 --> 00:19:25,467
+lane on the granite!
+
+479
+00:19:26,332 --> 00:19:29,395
+One flanking crimson-gold needle clips squarely across her
+
+480
+00:19:29,407 --> 00:19:32,507
+raised rune-buckler rim mid-burst throwing bright sparks
+
+481
+00:19:32,520 --> 00:19:34,807
+across her sleeve and locking Ronan cleanly at
+
+482
+00:19:34,820 --> 00:19:37,207
+Hit Four of Five while Slip-Step Reflex snaps
+
+483
+00:19:37,220 --> 00:19:41,007
+straight back onto its unforgiving one-and-a-half-second cooldown timer!
+
+484
+00:19:41,884 --> 00:19:44,459
+Four out of five blazes bright crimson-gold across
+
+485
+00:19:44,472 --> 00:19:47,484
+Ronan's floating status window beside eighty-six health
+
+486
+00:19:47,497 --> 00:19:48,659
+and eighty-four mana.
+
+487
+00:19:49,422 --> 00:19:52,084
+Her evasion talent sits locked squarely on cooldown
+
+488
+00:19:52,097 --> 00:19:55,359
+inside his three-second clock this single instant decides
+
+489
+00:19:55,372 --> 00:19:56,797
+the entire ranked duel!
+
+490
+00:19:57,676 --> 00:20:00,176
+Holding one dark spell-dagger tight in his right
+
+491
+00:20:00,189 --> 00:20:03,326
+hand, Ronan fires sixteen rapid flanking one-mana
+
+492
+00:20:03,339 --> 00:20:05,876
+Arcane Needles from his bare open left palm
+
+493
+00:20:05,939 --> 00:20:08,176
+dropping his mana pool down to sixty-eight to
+
+494
+00:20:08,189 --> 00:20:10,651
+stitch hissing scarlet walls down both sides of
+
+495
+00:20:10,664 --> 00:20:12,601
+her boots and seal every escape!
+
+496
+00:20:13,468 --> 00:20:16,131
+Ice-blue eyes widening in sudden shock as crimson
+
+497
+00:20:16,143 --> 00:20:18,681
+sparks hiss fiercely down both exit angles while
+
+498
+00:20:18,693 --> 00:20:21,118
+the glowing barrier dome locks solidly behind her
+
+499
+00:20:21,131 --> 00:20:24,043
+planted heels, Freya realizes every single inch of
+
+500
+00:20:24,056 --> 00:20:26,106
+open lateral empty air just vanished!
+
+501
+00:20:26,980 --> 00:20:29,480
+Driving straight down the narrow center alley between
+
+502
+00:20:29,493 --> 00:20:31,905
+his own glowing needle walls at full speed,
+
+503
+00:20:31,980 --> 00:20:34,080
+Ronan vaults high above her line of sight
+
+504
+00:20:34,093 --> 00:20:37,255
+as blinding crimson-gold fury roars brightly across both
+
+505
+00:20:37,268 --> 00:20:38,780
+dark-steel spell-daggers
+
+506
+00:20:39,652 --> 00:20:42,427
+Trapped with Slip-Step Reflex still locked on cooldown
+
+507
+00:20:42,440 --> 00:20:44,802
+and both lateral flanks caged by needles,
+
+508
+00:20:44,915 --> 00:20:47,215
+Freya plants both combat boots hard across the
+
+509
+00:20:47,227 --> 00:20:50,127
+granite and snaps her C-Rank rune-buckler squarely across
+
+510
+00:20:50,140 --> 00:20:52,190
+her chest in a desperate flat block!
+
+511
+00:20:53,068 --> 00:20:54,993
+Plunging downward with full speed,
+
+512
+00:20:55,068 --> 00:20:57,656
+body weight, and cold razor focus inside the
+
+513
+00:20:57,668 --> 00:20:59,018
+closing split second,
+
+514
+00:20:59,068 --> 00:21:01,856
+Ronan slams his fifth-hit critical slash dead center
+
+515
+00:21:01,868 --> 00:21:04,356
+onto the raised steel boss of Freya's flat-held
+
+516
+00:21:04,368 --> 00:21:05,681
+charcoal rune-buckler
+
+517
+00:21:06,556 --> 00:21:09,869
+Flat blocking counts cleanly as landed contact igniting
+
+518
+00:21:09,881 --> 00:21:12,894
+Relentless Resonance at full one-thousand-five-hundred-percent
+
+519
+00:21:12,906 --> 00:21:15,431
+Tier Two critical force straight into her doomed
+
+520
+00:21:15,444 --> 00:21:18,506
+one-hundred-durability C-Rank shield as a thunderous blast
+
+521
+00:21:18,519 --> 00:21:20,194
+shakes the granite fighting pit!
+
+522
+00:21:21,076 --> 00:21:24,439
+Blinding crimson-gold resonance shockwaves rip violently straight
+
+523
+00:21:24,451 --> 00:21:27,526
+through the concentric ice-blue deflection runes shattering the
+
+524
+00:21:27,539 --> 00:21:30,401
+C-Rank Ashworth rune-buckler completely apart on the very
+
+525
+00:21:30,414 --> 00:21:33,776
+first critical hit into flying jagged charcoal-and-silver steel
+
+526
+00:21:33,789 --> 00:21:35,226
+fragments across the pit!
+
+527
+00:21:36,100 --> 00:21:38,763
+Blown skidding backward across three paces of scuffed
+
+528
+00:21:38,775 --> 00:21:41,325
+granite slabs by the fierce shockwave blast,
+
+529
+00:21:41,400 --> 00:21:42,538
+Freya drops her numb,
+
+530
+00:21:42,625 --> 00:21:45,263
+shieldless left arm wide open while broken steel
+
+531
+00:21:45,275 --> 00:21:48,200
+shield shards clatter loudly across the arena floor!
+
+532
+00:21:49,084 --> 00:21:52,147
+Bursting straight through the drifting crimson-gold spark cloud
+
+533
+00:21:52,159 --> 00:21:54,347
+before her footing stabilizes on stone,
+
+534
+00:21:54,359 --> 00:21:56,822
+Ronan closes the final stride across the scattered
+
+535
+00:21:56,834 --> 00:21:59,747
+steel buckler debris with relentless speed and razor-sharp
+
+536
+00:21:59,759 --> 00:22:00,484
+footwork!
+
+537
+00:22:01,348 --> 00:22:04,448
+Planting his combat boots squarely inside her unshielded
+
+538
+00:22:04,461 --> 00:22:07,048
+guard before her silver rapier can cross inward,
+
+539
+00:22:07,186 --> 00:22:09,961
+Ronan halts his right dark-steel dagger edge motionless
+
+540
+00:22:09,973 --> 00:22:13,273
+just one finger-width from Freya's completely unprotected collar!
+
+541
+00:22:14,140 --> 00:22:16,753
+Breathing hard above his bleeding left flank cut,
+
+542
+00:22:16,778 --> 00:22:19,503
+Ronan holds the dark spell-dagger completely motionless in
+
+543
+00:22:19,515 --> 00:22:22,553
+breathless amphitheater silence while jagged shattered fragments of
+
+544
+00:22:22,565 --> 00:22:25,578
+House Ashworth's C-Rank rune-buckler gleam coldly across the
+
+545
+00:22:25,590 --> 00:22:28,653
+sunlit scuffed granite slabs directly behind Freya!
+
+546
+00:22:29,524 --> 00:22:31,362
+High behind the VIP rail,
+
+547
+00:22:31,412 --> 00:22:34,687
+Julian Mercer's calm aristocratic mask freezes stone-cold
+
+548
+00:22:34,699 --> 00:22:37,599
+while Gideon Sterling grips the carved stone speechless
+
+549
+00:22:37,674 --> 00:22:40,062
+staring down in pure disbelief at a C-Rank
+
+550
+00:22:40,074 --> 00:22:42,574
+shield blown completely apart on the very first
+
+551
+00:22:42,587 --> 00:22:43,462
+critical hit!
+
+552
+00:22:44,332 --> 00:22:47,295
+Shocked murmurs sweep wildly across every single crowded
+
+553
+00:22:47,307 --> 00:22:50,357
+stone spectator gallery high overhead as Chief Examiner
+
+554
+00:22:50,370 --> 00:22:53,232
+Bramwell Cole steps briskly toward the scorched arena
+
+555
+00:22:53,245 --> 00:22:55,570
+border and shuts down the glowing quartz barrier
+
+556
+00:22:55,582 --> 00:22:57,395
+dome with one long resonant hum!
+
+557
+00:22:58,276 --> 00:23:01,114
+Stepping swiftly onto the scarred granite floor beside
+
+558
+00:23:01,126 --> 00:23:03,676
+both halted duelists as thunderous cheers shake the
+
+559
+00:23:03,689 --> 00:23:04,914
+upper stone benches,
+
+560
+00:23:05,039 --> 00:23:08,264
+Chief Examiner Bramwell Cole raises one authoritative hand
+
+561
+00:23:08,276 --> 00:23:10,376
+to end the bout and formally declares Ronan
+
+562
+00:23:10,389 --> 00:23:12,464
+Hale the official victor of the Ranked Bracket
+
+563
+00:23:12,476 --> 00:23:13,039
+opener!
+
+564
+00:23:13,900 --> 00:23:16,650
+Meeting Ronan's steady dark-grey gaze across the narrow
+
+565
+00:23:16,663 --> 00:23:18,550
+strip of open air separating them,
+
+566
+00:23:18,638 --> 00:23:21,363
+Freya Ashworth lowers her silver rapier point cleanly
+
+567
+00:23:21,375 --> 00:23:23,813
+toward the scuffed granite slabs in crisp formal
+
+568
+00:23:23,825 --> 00:23:24,500
+concession
+
+569
+00:23:24,663 --> 00:23:27,525
+acknowledging a decisive defeat earned strictly through sharp
+
+570
+00:23:27,538 --> 00:23:28,600
+tactical boxing.
+
+571
+00:23:29,476 --> 00:23:31,851
+Answering with a crisp nod of genuine respect,
+
+572
+00:23:31,989 --> 00:23:34,489
+Ronan steps back one measured pace and slides
+
+573
+00:23:34,501 --> 00:23:37,401
+both dark-steel spell-daggers smoothly back into his hip
+
+574
+00:23:37,414 --> 00:23:40,076
+sheaths while Freya returns her slender silver rapier
+
+575
+00:23:40,089 --> 00:23:41,789
+cleanly to its waist scabbard.
+
+576
+00:23:42,652 --> 00:23:45,965
+Glancing down briefly at the scattered charcoal-and-silver fragments
+
+577
+00:23:45,977 --> 00:23:48,415
+of her shattered rune-buckler gleaming across the granite
+
+578
+00:23:48,427 --> 00:23:48,927
+floor,
+
+579
+00:23:49,127 --> 00:23:51,027
+Freya takes in the harsh proof in plain
+
+580
+00:23:51,040 --> 00:23:51,652
+daylight
+
+581
+00:23:51,802 --> 00:23:55,127
+one single fifteen-times critical impact destroys C-Rank
+
+582
+00:23:55,140 --> 00:23:57,340
+family steel completely on contact!
+
+583
+00:23:58,204 --> 00:24:00,217
+Turning squarely back toward Ronan,
+
+584
+00:24:00,292 --> 00:24:02,367
+Freya speaks evenly across the stone.
+
+585
+00:24:03,129 --> 00:24:05,367
+I built my whole plan around forcing whiffs
+
+586
+00:24:05,379 --> 00:24:07,492
+with Slip-Step Reflex and never thought you would
+
+587
+00:24:07,504 --> 00:24:09,929
+cage both lateral lanes with needles to force
+
+588
+00:24:09,942 --> 00:24:12,054
+a fatal flat block," she admits.
+
+589
+00:24:12,916 --> 00:24:15,091
+Your thirty-one agility pushed me all the way
+
+590
+00:24:15,104 --> 00:24:17,479
+down to eighty-six health and forced every angle
+
+591
+00:24:17,491 --> 00:24:20,279
+I had," Ronan replies honestly despite his stinging
+
+592
+00:24:20,291 --> 00:24:21,091
+flank cut.
+
+593
+00:24:21,854 --> 00:24:24,479
+Freya gives one sharp nod and strides briskly
+
+594
+00:24:24,491 --> 00:24:26,479
+toward the shaded stone exit tunnel.
+
+595
+00:24:27,340 --> 00:24:29,728
+As excited chatter washes down from the crowded
+
+596
+00:24:29,740 --> 00:24:31,678
+stone spectator galleries overhead,
+
+597
+00:24:31,778 --> 00:24:34,103
+Dean Isolde Mercer crosses the scuffed granite ring
+
+598
+00:24:34,115 --> 00:24:36,303
+beside Chief Examiner Bramwell Cole,
+
+599
+00:24:36,428 --> 00:24:39,015
+holding an open academy payout ledger stamped firmly
+
+600
+00:24:39,028 --> 00:24:40,303
+in fresh silver ink.
+
+601
+00:24:41,164 --> 00:24:43,752
+Five hundred silver from your ranked bracket victory
+
+602
+00:24:43,764 --> 00:24:46,352
+purse has already cleared onto your academy credit,
+
+603
+00:24:46,477 --> 00:24:48,714
+lifting your coin reserve straight back to six
+
+604
+00:24:48,727 --> 00:24:51,914
+thousand one hundred fifty," Dean Mercer announces briskly
+
+605
+00:24:51,927 --> 00:24:54,202
+before closing the official match record.
+
+606
+00:24:55,084 --> 00:24:58,097
+Golden chimes flood Ronan's floating status window
+
+607
+00:24:58,109 --> 00:25:00,872
+as four thousand two hundred ranked combat experience
+
+608
+00:25:00,884 --> 00:25:02,922
+points push him across the threshold to level
+
+609
+00:25:02,934 --> 00:25:05,759
+seventeen sealing his bruised ribs and flank cut
+
+610
+00:25:05,772 --> 00:25:08,309
+shut instantly while his torn left sleeve stays
+
+611
+00:25:08,322 --> 00:25:08,897
+shredded!
+
+612
+00:25:09,772 --> 00:25:12,535
+Ronan reads every single updated line across the
+
+613
+00:25:12,547 --> 00:25:13,947
+glowing display carefully:
+
+614
+00:25:14,047 --> 00:25:17,010
+level seventeen with three hundred experience banked toward
+
+615
+00:25:17,022 --> 00:25:18,347
+four thousand eight hundred,
+
+616
+00:25:18,460 --> 00:25:20,622
+two hundred thirty-five maximum health,
+
+617
+00:25:20,747 --> 00:25:22,260
+one hundred eighty-eight mana,
+
+618
+00:25:22,397 --> 00:25:24,622
+twenty-two strength, thirty agility,
+
+619
+00:25:24,785 --> 00:25:26,385
+and twenty-nine intelligence.
+
+620
+00:25:27,268 --> 00:25:29,906
+Shattering a C-Rank House Ashworth buckler clean off
+
+621
+00:25:29,918 --> 00:25:31,918
+the wrist in one critical hit just tore
+
+622
+00:25:31,931 --> 00:25:34,468
+up every upper-bracket scouting sheet on campus,"
+
+623
+00:25:34,618 --> 00:25:37,293
+Bramwell Cole murmurs quietly beside Ronan.
+
+624
+00:25:38,056 --> 00:25:40,881
+Keep your guard up upstairs Julian Mercer walked
+
+625
+00:25:40,893 --> 00:25:42,831
+straight out of the balcony before the bell
+
+626
+00:25:42,843 --> 00:25:43,306
+rang."
+
+627
+00:25:44,188 --> 00:25:45,063
+Giving a sharp,
+
+628
+00:25:45,188 --> 00:25:47,976
+alert nod, Ronan falls straight into step beside
+
+629
+00:25:47,988 --> 00:25:50,751
+Dean Mercer and Bramwell Cole climbing steadily up
+
+630
+00:25:50,763 --> 00:25:52,751
+out of the sunken arena bowl past dimming
+
+631
+00:25:52,763 --> 00:25:56,176
+brass-and-quartz pylons toward Astoria's open white-limestone
+
+632
+00:25:56,188 --> 00:25:57,988
+placement courtyard outside.
+
+633
+00:25:58,852 --> 00:26:02,402
+Warm late-afternoon sunlight washes across the vast white-limestone
+
+634
+00:26:02,415 --> 00:26:04,152
+placement courtyard outside,
+
+635
+00:26:04,277 --> 00:26:07,015
+stretching crisp long afternoon shadows from the towering
+
+636
+00:26:07,027 --> 00:26:08,327
+twin runic obelisks,
+
+637
+00:26:08,415 --> 00:26:10,452
+silent rowed black placement golems,
+
+638
+00:26:10,552 --> 00:26:13,340
+and tall slate-roofed Gothic arcades surrounding the wide
+
+639
+00:26:13,352 --> 00:26:14,277
+open plaza.
+
+640
+00:26:15,148 --> 00:26:17,711
+Emerging from the shaded amphitheater archway onto the
+
+641
+00:26:17,723 --> 00:26:20,948
+sunlit limestone flagstones beside Dean Mercer and Bramwell
+
+642
+00:26:20,961 --> 00:26:23,148
+Cole as cool afternoon breeze tugs at his
+
+643
+00:26:23,161 --> 00:26:24,298
+torn left sleeve,
+
+644
+00:26:24,336 --> 00:26:27,311
+Ronan slows mid-stride when sudden icy tension freezes
+
+645
+00:26:27,323 --> 00:26:28,761
+the open plaza ahead.
+
+646
+00:26:29,644 --> 00:26:32,157
+Along the shaded Gothic arcade edge as tribunal
+
+647
+00:26:32,169 --> 00:26:34,819
+whispers about House Sterling murmur across the stone,
+
+648
+00:26:34,907 --> 00:26:37,394
+a bitter Gideon Sterling grips the carved limestone
+
+649
+00:26:37,407 --> 00:26:39,582
+pillar and glares fiercely toward Ronan,
+
+650
+00:26:39,682 --> 00:26:42,319
+waiting eagerly for Student Council authority to drop
+
+651
+00:26:42,332 --> 00:26:43,219
+a fresh hammer.
+
+652
+00:26:44,092 --> 00:26:47,180
+Striding smoothly down the broad limestone council steps
+
+653
+00:26:47,192 --> 00:26:49,542
+beside the towering twin runic obelisks,
+
+654
+00:26:49,655 --> 00:26:52,592
+Student Council Commander Lord Julian Mercer cuts straight
+
+655
+00:26:52,605 --> 00:26:53,655
+across their path,
+
+656
+00:26:53,792 --> 00:26:56,842
+holding aloft a crimson-ribboned Emergency Bracket Seeding Decree
+
+657
+00:26:56,855 --> 00:26:58,542
+sealed in heavy gold wax.
+
+658
+00:26:59,404 --> 00:27:02,804
+Academy tournament rules guarantee every winning freshman forty-eight
+
+659
+00:27:02,817 --> 00:27:05,392
+full hours of mandatory rest after ranked combat,
+
+660
+00:27:05,492 --> 00:27:07,667
+Julian," Dean Mercer warns coldly,
+
+661
+00:27:07,767 --> 00:27:09,492
+stepping half a pace forward.
+
+662
+00:27:10,254 --> 00:27:13,042
+You already spent your single emergency override just
+
+663
+00:27:13,054 --> 00:27:14,392
+to rush today's match."
+
+664
+00:27:15,268 --> 00:27:18,193
+Not when the Council invokes extraordinary seeding review
+
+665
+00:27:18,206 --> 00:27:21,381
+over an anomalous damage trait," Julian replies evenly,
+
+666
+00:27:21,493 --> 00:27:23,493
+snapping the heavy gold wax seal clean in
+
+667
+00:27:23,506 --> 00:27:26,431
+half without looking aside while noble upperclassmen gather
+
+668
+00:27:26,443 --> 00:27:27,806
+on the steps behind him.
+
+669
+00:27:28,684 --> 00:27:31,222
+Holding the open council decree aloft in bright
+
+670
+00:27:31,234 --> 00:27:34,522
+afternoon light, Julian announces the binding ruling clearly
+
+671
+00:27:34,534 --> 00:27:36,009
+across the quiet courtyard:
+
+672
+00:27:36,122 --> 00:27:38,534
+Cadet Ronan Hale enters Round Two at dawn
+
+673
+00:27:38,547 --> 00:27:41,172
+tomorrow twelve hours from this exact second,
+
+674
+00:27:41,209 --> 00:27:42,747
+with zero right of appeal!
+
+675
+00:27:43,612 --> 00:27:45,875
+Julian lets a thin cold smile cross his
+
+676
+00:27:45,887 --> 00:27:49,000
+pale aristocrat face while Gideon Sterling watches avidly
+
+677
+00:27:49,012 --> 00:27:50,450
+right behind his shoulder.
+
+678
+00:27:51,212 --> 00:27:53,925
+No fragile physical shields tomorrow morning,
+
+679
+00:27:54,087 --> 00:27:54,625
+Hale.
+
+680
+00:27:55,387 --> 00:27:58,337
+Round Two fights inside our closed Mirror-Ward Arena
+
+681
+00:27:58,350 --> 00:28:01,312
+filled with Mirror-Puppet Constructs and layered spatial evasion
+
+682
+00:28:01,325 --> 00:28:01,950
+wards."
+
+683
+00:28:02,812 --> 00:28:05,512
+Every shifting phantom decoy and spatial blink stone
+
+684
+00:28:05,525 --> 00:28:08,000
+inside that sealed chamber is engineered for one
+
+685
+00:28:08,012 --> 00:28:11,112
+clean outcome," Julian murmurs smoothly under the darkening
+
+686
+00:28:11,125 --> 00:28:12,237
+courtyard pillars.
+
+687
+00:28:13,000 --> 00:28:15,762
+Force your fifth strike straight through empty illusionary
+
+688
+00:28:15,775 --> 00:28:18,025
+air once and watch your own talent wipe
+
+689
+00:28:18,037 --> 00:28:19,837
+itself cleanly back to zero!"
+
+690
+00:28:20,716 --> 00:28:23,741
+Accepting the wax-stamped decree firmly without flinching,
+
+691
+00:28:23,804 --> 00:28:26,366
+Ronan hears a sharp crimson alert chime inside
+
+692
+00:28:26,379 --> 00:28:28,891
+his mind as a stark twelve-hour tournament countdown
+
+693
+00:28:28,904 --> 00:28:30,679
+locks straight across the top edge of his
+
+694
+00:28:30,691 --> 00:28:33,729
+floating status window with zero option to decline!
+
+695
+00:28:34,612 --> 00:28:37,425
+Directly beneath that unforgiving crimson clock shine his
+
+696
+00:28:37,437 --> 00:28:40,725
+newly forged level-seventeen numbers two hundred thirty-five
+
+697
+00:28:40,737 --> 00:28:43,412
+maximum health, one hundred eighty-eight mana,
+
+698
+00:28:43,562 --> 00:28:46,600
+and one-thousand-five-hundred-percent critical resonance about to
+
+699
+00:28:46,612 --> 00:28:49,700
+collide against deceptive phantom decoys built specifically to
+
+700
+00:28:49,712 --> 00:28:52,512
+vanish mid-swing and force zero-contact whiffs!
+
+701
+00:28:53,380 --> 00:28:56,668
+Standing squarely beneath Astoria's twin runic obelisks
+
+702
+00:28:56,680 --> 00:28:58,843
+as afternoon wind tugs at his torn left
+
+703
+00:28:58,855 --> 00:29:01,918
+sleeve, Ronan locks razor-sharp dark-grey eyes straight
+
+704
+00:29:01,930 --> 00:29:04,593
+onto Julian Mercer vowing to trace every false
+
+705
+00:29:04,605 --> 00:29:06,793
+tether and shatter the Council's mirror trap at
+
+706
+00:29:06,805 --> 00:29:07,368
+dawn!

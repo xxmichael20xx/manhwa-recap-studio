@@ -1,0 +1,143 @@
+{
+  "hunter_gear_emporium": {
+    "id": "hunter_gear_emporium",
+    "name": "Hunter Gear Emporium",
+    "canon": "Warm lantern-lit fantasy adventurer equipment shop interior with polished dark oak counters, glass potion shelves, forged-steel plate stands on stone pedestals, and glowing enchanted weapon racks.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, warm lantern-lit fantasy adventurer equipment shop interior, polished dark oak counters, glass potion shelves, forged-steel plate stands on stone pedestals, glowing enchanted weapon racks, pure interior room with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/hunter_gear_emporium.jpg",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "novice_beast_forest_gate",
+      "grand_awakening_colosseum"
+    ],
+    "vantage_rule": "Shop counter eye-level perspective showing oak counters, weapon racks, and forged-steel plate pedestals.",
+    "boundary_tags": "oak counters, glass potion shelves, forged-steel plate stands, glowing weapon racks"
+  },
+  "novice_beast_forest_gate": {
+    "id": "novice_beast_forest_gate",
+    "name": "Novice Rift Forest Gate",
+    "canon": "Sunlit ancient woodland dungeon clearing with towering gnarled trees, mossy granite ruins, glowing blue mana-mist drifting near a stone rift archway, and shafts of golden daylight.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, sunlit ancient woodland dungeon clearing, towering gnarled trees, mossy granite ruins, glowing blue mana-mist near a stone rift archway, shafts of golden daylight breaking through the canopy, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/novice_beast_forest_gate.jpg",
+    "elevation": "ground",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "hunter_gear_emporium",
+      "academy_hunter_archive",
+      "grand_awakening_colosseum"
+    ],
+    "vantage_rule": "Ground-level woodland clearing perspective framed by towering trees and mossy granite ruins.",
+    "boundary_tags": "ancient woodland clearing, gnarled trees, mossy granite ruins, glowing blue mana-mist"
+  },
+  "grand_awakening_colosseum": {
+    "id": "grand_awakening_colosseum",
+    "name": "Grand Awakening Colosseum",
+    "canon": "Vast open-air white-marble circular colosseum stadium with towering tiered seating beneath a clear cobalt-blue sky, gilded archway banners, and a raised central granite Awakening Dais.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, vast open-air white-marble circular colosseum stadium, towering tiered stone seating beneath a clear cobalt-blue daylight sky, gilded triumphal arches, raised central granite Awakening Dais, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/grand_awakening_colosseum.jpg",
+    "elevation": "ground",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "hunter_gear_emporium",
+      "novice_beast_forest_gate",
+      "academy_hunter_archive"
+    ],
+    "vantage_rule": "Wide open-air stadium arena perspective showing tiered marble seating, open sky, and central Awakening Dais.",
+    "boundary_tags": "open-air marble colosseum, tiered stadium seating, clear blue sky, central Awakening Dais"
+  },
+  "academy_hunter_archive": {
+    "id": "academy_hunter_archive",
+    "name": "Academy Hunter Archive",
+    "canon": "Quiet sunlit two-story stone and mahogany archive library lined with monster-core ledgers, illuminated reading tables, and tall arched daylight windows.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, quiet sunlit two-story stone and mahogany archive library lined with monster-core ledgers, illuminated reading tables, tall arched daylight windows, pure interior room with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/academy_hunter_archive.jpg",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "grand_awakening_colosseum",
+      "hunter_gear_emporium",
+      "novice_beast_forest_gate"
+    ],
+    "vantage_rule": "Eye-level library aisle and reading table perspective with tall sunlit arched windows.",
+    "boundary_tags": "mahogany bookshelves, monster-core ledgers, reading tables, tall arched windows"
+  },
+  "imperial_rift_spire_plaza": {
+    "id": "imperial_rift_spire_plaza",
+    "name": "Imperial Rift Spire Plaza",
+    "canon": "Grand sunlit white-limestone concourse outside Solaria's walls dominated by a towering obsidian-and-sun-quartz arcane spire with a glowing amber-and-violet C-Rank portal archway at its base.",
+    "scene_anchor": "sunlit limestone plaza before a towering obsidian-and-quartz spire with an amber-violet C-Rank portal",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, grand sunlit white-limestone concourse outside Solaria's walls, towering obsidian-and-sun-quartz arcane spire rising into clear cobalt daylight sky, glowing amber-and-violet C-Rank portal archway at the spire base, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/imperial_rift_spire_plaza.jpg",
+    "elevation": "ground",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "academy_hunter_archive",
+      "c_rank_spire_obsidian_hall"
+    ],
+    "vantage_rule": "Low-angle wide concourse perspective framing the towering obsidian spire and glowing C-Rank portal archway.",
+    "boundary_tags": "limestone concourse, towering obsidian spire, sun-quartz ribs, amber-violet C-Rank portal"
+  },
+  "c_rank_spire_obsidian_hall": {
+    "id": "c_rank_spire_obsidian_hall",
+    "name": "C-Rank Spire Obsidian Hall",
+    "canon": "Vast interior obsidian stone combat chamber inside the Imperial Spire, lined with carved golden meridian pillars, glowing amber mana-vein fractures along the walls, and cracked basalt floor tiles.",
+    "scene_anchor": "vast obsidian stone spire chamber with golden meridian pillars and amber mana-vein walls",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, vast interior obsidian stone combat chamber inside an arcane spire, carved golden meridian pillars, glowing amber mana-vein fractures along dark stone walls, cracked basalt combat floor tiles, pure interior room with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/c_rank_spire_obsidian_hall.jpg",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "imperial_rift_spire_plaza"
+    ],
+    "vantage_rule": "Wide interior chamber perspective showing golden meridian pillars, amber wall veins, and basalt combat floor.",
+    "boundary_tags": "obsidian stone walls, golden meridian pillars, amber mana veins, cracked basalt floor"
+  },
+  "b_rank_spire_breach_sanctum": {
+    "id": "b_rank_spire_breach_sanctum",
+    "name": "B-Rank Spire Breach Sanctum",
+    "canon": "Deep interior B-Rank third-floor breach chamber inside the Imperial Rift Spire, featuring shattered obsidian bridge walkways over a glowing crimson-violet rift chasm, towering fractured basalt pillars, and pulsing amber-and-crimson meridian veins.",
+    "scene_anchor": "interior obsidian breach chamber with crimson-violet rift fissures and fractured basalt pillars",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, deep interior B-Rank arcane spire breach chamber, shattered obsidian bridge walkways over a glowing crimson-violet rift chasm, towering fractured basalt pillars with pulsing amber-and-crimson meridian veins, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/b_rank_spire_breach_sanctum.jpg",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "c_rank_spire_obsidian_hall",
+      "imperial_rift_spire_plaza"
+    ],
+    "vantage_rule": "Wide interior breach-chamber perspective framing shattered obsidian walkways, fractured basalt pillars, and crimson-violet rift fissures.",
+    "boundary_tags": "obsidian bridge walkways, crimson-violet rift chasm, fractured basalt pillars, amber-crimson meridian veins"
+  },
+  "spire_floor_four_lower_strata": {
+    "id": "spire_floor_four_lower_strata",
+    "name": "Floor Four Lower Strata",
+    "canon": "Deep interior fourth-floor descent of the Imperial Rift Spire: cracked obsidian spiral ramps winding down a hollow basalt shaft, black basalt walls crusted with jagged amber meridian crystal growths, and erratically flickering amber-gold meridian veins.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, deep interior arcane spire descent shaft, cracked obsidian spiral ramps winding down a hollow black basalt shaft, walls crusted with jagged amber meridian crystal growths, erratically flickering amber-gold meridian veins, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "b_rank_spire_breach_sanctum",
+      "meridian_siphon_chamber"
+    ],
+    "vantage_rule": "Vertical-depth interior perspective down the spiral shaft framing obsidian ramps, amber crystal growths, and flickering meridian veins.",
+    "boundary_tags": "obsidian spiral ramps, hollow basalt shaft, amber meridian crystal growths, flickering amber-gold veins",
+    "scene_anchor": "interior obsidian spiral descent shaft with flickering amber meridian veins and crystal growths",
+    "plate": "vault/spire_floor_four_lower_strata.jpg"
+  },
+  "meridian_siphon_chamber": {
+    "id": "meridian_siphon_chamber",
+    "name": "Meridian Siphon Chamber",
+    "canon": "Vast circular subterranean basalt vault beneath the Spire's fourth floor: cracked floor-inlaid golden meridian lines converging into a sunken central pit, collapsed basalt columns around the rim, and a low domed black-stone ceiling.",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, vast circular subterranean basalt vault, cracked floor-inlaid golden meridian lines converging into a sunken central pit, collapsed basalt columns around the rim, low domed black-stone ceiling, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "elevation": "subterranean",
+    "lighting": "subterranean_meridian_glow",
+    "adjacent": [
+      "spire_floor_four_lower_strata"
+    ],
+    "vantage_rule": "Wide circular-vault perspective framing converging golden meridian lines, the sunken central pit, and collapsed basalt columns.",
+    "boundary_tags": "circular basalt vault, converging golden meridian lines, sunken central pit, collapsed basalt columns",
+    "scene_anchor": "subterranean circular basalt vault with converging golden meridian lines and sunken central pit",
+    "plate": "vault/meridian_siphon_chamber.jpg"
+  }
+}

@@ -1,0 +1,457 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in astoria dueling amphitheater.",
+    "narrative_sync": "Stepping swiftly onto the scarred granite floor beside both halted duelists as thunderous cheers shake the upper stone benches, Chief Examiner Bramwell Cole raises one authoritative hand to end the bout and formally declares Ronan Hale the official victor of the Ranked Bracket opener!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Chief Examiner Bramwell Cole",
+      "Astoria Dueling Amphitheater",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Meeting Ronan's steady dark-grey gaze across the narrow strip of open air separating them, Freya Ashworth lowers her silver rapier point cleanly toward the scuffed granite slabs in crisp formal concession—acknowledging a decisive defeat earned strictly through sharp tactical boxing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Answering with a crisp nod of genuine respect, Ronan steps back one measured pace and slides both dark-steel spell-daggers smoothly back into his hip sheaths while Freya returns her slender silver rapier cleanly to its waist scabbard.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Glancing down briefly at the scattered charcoal-and-silver fragments of her shattered rune-buckler gleaming across the granite floor, Freya takes in the harsh proof in plain daylight—one single fifteen-times critical impact destroys C-Rank family steel completely on contact!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Turning squarely back toward Ronan, Freya speaks evenly across the stone. \"I built my whole plan around forcing whiffs with Slip-Step Reflex and never thought you would cage both lateral lanes with needles to force a fatal flat block,\" she admits.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "\"Your thirty-one agility pushed me all the way down to eighty-six health and forced every angle I had,\" Ronan replies honestly despite his stinging flank cut. Freya gives one sharp nod and strides briskly toward the shaded stone exit tunnel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Ronan Hale",
+      "Chief Examiner Bramwell Cole",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in astoria dueling amphitheater.",
+    "narrative_sync": "As excited chatter washes down from the crowded stone spectator galleries overhead, Dean Isolde Mercer crosses the scuffed granite ring beside Chief Examiner Bramwell Cole, holding an open academy payout ledger stamped firmly in fresh silver ink.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Ronan Hale",
+      "Chief Examiner Bramwell Cole",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in astoria dueling amphitheater.",
+    "narrative_sync": "\"Five hundred silver from your ranked bracket victory purse has already cleared onto your academy credit, lifting your coin reserve straight back to six thousand one hundred fifty,\" Dean Mercer announces briskly before closing the official match record.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV.17 | XP: 300/4800 | HP 235/235 | MP 188/188 | STR 22 | AGI 30 | INT 29",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Golden chimes flood Ronan's floating status window as four thousand two hundred ranked combat experience points push him across the threshold to level seventeen—sealing his bruised ribs and flank cut shut instantly while his torn left sleeve stays shredded!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV.17 | HP 235/235 | MP 188/188 | STR 22 | AGI 30 | INT 29",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Ronan reads every single updated line across the glowing display carefully: level seventeen with three hundred experience banked toward four thousand eight hundred, two hundred thirty-five maximum health, one hundred eighty-eight mana, twenty-two strength, thirty agility, and twenty-nine intelligence.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Ronan Hale",
+      "Dean Isolde Mercer",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in astoria dueling amphitheater.",
+    "narrative_sync": "\"Shattering a C-Rank House Ashworth buckler clean off the wrist in one critical hit just tore up every upper-bracket scouting sheet on campus,\" Bramwell Cole murmurs quietly beside Ronan. \"Keep your guard up upstairs—Julian Mercer walked straight out of the balcony before the bell rang.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Giving a sharp, alert nod, Ronan falls straight into step beside Dean Mercer and Bramwell Cole—climbing steadily up out of the sunken arena bowl past dimming brass-and-quartz pylons toward Astoria's open white-limestone placement courtyard outside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "astoria_placement_courtyard",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in astoria placement courtyard.",
+    "narrative_sync": "Warm late-afternoon sunlight washes across the vast white-limestone placement courtyard outside, stretching crisp long afternoon shadows from the towering twin runic obelisks, silent rowed black placement golems, and tall slate-roofed Gothic arcades surrounding the wide open plaza.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ronan Hale",
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria placement courtyard.",
+    "narrative_sync": "Emerging from the shaded amphitheater archway onto the sunlit limestone flagstones beside Dean Mercer and Bramwell Cole as cool afternoon breeze tugs at his torn left sleeve, Ronan slows mid-stride when sudden icy tension freezes the open plaza ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Gideon Sterling",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in astoria placement courtyard.",
+    "narrative_sync": "Along the shaded Gothic arcade edge as tribunal whispers about House Sterling murmur across the stone, a bitter Gideon Sterling grips the carved limestone pillar and glares fiercely toward Ronan, waiting eagerly for Student Council authority to drop a fresh hammer.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Ronan Hale",
+      "Dean Isolde Mercer",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in astoria placement courtyard.",
+    "narrative_sync": "Striding smoothly down the broad limestone council steps beside the towering twin runic obelisks, Student Council Commander Lord Julian Mercer cuts straight across their path, holding aloft a crimson-ribboned Emergency Bracket Seeding Decree sealed in heavy gold wax.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Lord Julian Mercer",
+      "Ronan Hale",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in astoria placement courtyard.",
+    "narrative_sync": "\"Academy tournament rules guarantee every winning freshman forty-eight full hours of mandatory rest after ranked combat, Julian,\" Dean Mercer warns coldly, stepping half a pace forward. \"You already spent your single emergency override just to rush today's match.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Dean Isolde Mercer",
+      "Ronan Hale",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in astoria placement courtyard.",
+    "narrative_sync": "\"Not when the Council invokes extraordinary seeding review over an anomalous damage trait,\" Julian replies evenly, snapping the heavy gold wax seal clean in half without looking aside while noble upperclassmen gather on the steps behind him.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in astoria placement courtyard.",
+    "narrative_sync": "Holding the open council decree aloft in bright afternoon light, Julian announces the binding ruling clearly across the quiet courtyard: Cadet Ronan Hale enters Round Two at dawn tomorrow—twelve hours from this exact second, with zero right of appeal!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Ronan Hale",
+      "Gideon Sterling",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in astoria placement courtyard.",
+    "narrative_sync": "Julian lets a thin cold smile cross his pale aristocrat face while Gideon Sterling watches avidly right behind his shoulder. \"No fragile physical shields tomorrow morning, Hale. Round Two fights inside our closed Mirror-Ward Arena filled with Mirror-Puppet Constructs and layered spatial evasion wards.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in astoria placement courtyard.",
+    "narrative_sync": "\"Every shifting phantom decoy and spatial blink stone inside that sealed chamber is engineered for one clean outcome,\" Julian murmurs smoothly under the darkening courtyard pillars. \"Force your fifth strike straight through empty illusionary air once—and watch your own talent wipe itself cleanly back to zero!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Placement Courtyard",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "TOURNAMENT_TIMER: 12:00:00 | LV.17 | HP 235/235 | MP 188/188",
+    "visual_literal": "@{Ronan Hale} in astoria placement courtyard.",
+    "narrative_sync": "Accepting the wax-stamped decree firmly without flinching, Ronan hears a sharp crimson alert chime inside his mind as a stark twelve-hour tournament countdown locks straight across the top edge of his floating status window with zero option to decline!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Placement Courtyard",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV.17 | HP 235/235 | MP 188/188 | 1500% CRIT_RESONANCE",
+    "visual_literal": "@{Ronan Hale} in astoria placement courtyard.",
+    "narrative_sync": "Directly beneath that unforgiving crimson clock shine his newly forged level-seventeen numbers—two hundred thirty-five maximum health, one hundred eighty-eight mana, and one-thousand-five-hundred-percent critical resonance about to collide against deceptive phantom decoys built specifically to vanish mid-swing and force zero-contact whiffs!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Lord Julian Mercer",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria placement courtyard.",
+    "narrative_sync": "Standing squarely beneath Astoria's twin runic obelisks as afternoon wind tugs at his torn left sleeve, Ronan locks razor-sharp dark-grey eyes straight onto Julian Mercer—vowing to trace every false tether and shatter the Council's mirror trap at dawn!",
+    "locked_state_clauses": []
+  }
+]

@@ -1,8 +1,8 @@
 # 🎬 Series Bible: My Cursed Iron Sword Kept Every Spell That Killed Me Across 999 Regressions
 
-> **[PLANNING PHASE DATA ONLY — AWAITING OPERATOR REVIEW & WORLD SETTING VISUAL GATE]**  
+> **[STAGE 1 WORLD SETTING & VAULT LOCKED: CONCEPT 2 (`00_World_Setting_Concept_2_Astral_Spire.jpg`) — ALL 13 PLATES LOCKED]**  
 > This Series Bible locks the world architecture, grounded math, causal lore, entity roster, and Discrete Act roadmap for `series_08`.  
-> **Pending Next Gate:** Operator sign-off on Planning Data before running `World Setting Visual Selection Gate`, populating `character_vault/` reference plates, or scaffolding `EP01/`.
+> **Approved Visual Direction:** Concept 2 High-Contrast Dark Gothic Storm-Lit Astral Kingdom (`00_World_Setting_Concept_2_Astral_Spire.jpg`). All `13` entity reference plates (`01`–`13`: 6 characters + 3 weapons/relics + 4 locations) are verified, uniquely hashed, and locked in Stage 1 Vault.
 
 > **Series ID:** `Series_08_Cursed_Iron_Sword_999_Regressions`  
 > **Franchise Code:** `FRAN-CIS-008` (`id: "series_08"`)  
@@ -86,26 +86,32 @@ Instead of ungrounded zero-cost 10x damage inflation, *Epitaph* operates on **Pr
 All future vault entries MUST use pure `@{Entity Name}` tokens (zero UUIDs) and full 4-field DNA transcribed 1:1 from approved plates.
 
 ### Characters
-1. **`@{Damon Cross}`** — Age 17, Protagonist. Sharp reactive amber-steel eyes, windblown dark-ash hair, pale scar over left brow, battered `45 sp` charcoal leather shoulder-guard armor over dark slate tunic, scorched leather dueling gauntlets, boots strapped for agile footwork.
-2. **`@{Lady Seraphina Ashveil}`** — Age 17, Timeline-1 betrayer & Ashveil heiress. Sleek auburn half-up hair, sharp emerald eyes, tailored crimson-and-gold noble mage tunic with high collar and gold filigree capelet; wears the bound `@{Crimson Meteor Signet Ring}`.
-3. **`@{Grand Archmage Vaelen Thorne}`** — Age 52, Sovereign of the Imperial Spire. Silver-streaked dark hair, neatly trimmed white beard, cold calculating slate eyes, layered obsidian-and-silver Spire Archmage mantle embossed with astral brass constellations.
-4. **`@{Headmaster Alaric Vance}`** — Age 58, Academy Regent & Veteran Swordmaster. Weathered square jaw, scarred right temple, steel-gray swept hair, navy-and-brass Royal Academy Regent coat over mithril chainmail.
-5. **`@{Senior Examiner Garrett Holt}`** — Age 41, Chief Assessment Officer. Sharp spectacles, dark slicked hair, slate-and-copper instructor doublet carrying a brass telemetry clipboard.
-6. **`@{Lord Cassian Thorne}`** — Age 18, Vaelen's nephew & Tactical Vanguard Duelist. Platinum-blonde undercut, steel-blue eyes, silver-trimmed white Vanguard half-plate over cobalt gambeson, carries layered ward-stones and a steel longsword.
+1. **`@{Damon Cross}`** — Age 17, Protagonist. Sharp reactive amber-steel eyes, windblown messy dark-ash hair, pale horizontal scar above left eyebrow, dark charcoal layered leather shoulder pauldrons and crossed chest harness over dark slate long-sleeve linen tunic, belted dark trousers, scorched dark-brown leather forearm dueling gauntlets, tall laced brown leather squire boots.
+2. **`@{Lady Seraphina Ashveil}`** — Age 17, Timeline-1 betrayer & Ashveil heiress. Sleek auburn half-up long wavy hair, sharp emerald eyes, tailored deep-crimson high-collar noble mage tunic with ornate gold filigree shoulder capelet and gold-embroidered cuffs, pleated charcoal riding skirt, tall brown laced riding boots; wears the crimson-and-gold `@{Crimson Meteor Signet Ring}` on her left ring finger (left hand).
+3. **`@{Grand Archmage Vaelen Thorne}`** — Age 52, Sovereign of the Imperial Spire. Silver-streaked swept-back dark hair, neatly trimmed white beard and mustache, cold slate eyes, towering high-collared obsidian-and-silver Spire Archmage robes embossed with gold brass astral constellation patterns and twin golden chest clasps, layered dark mantle, silver bracers, gripping a carved wooden astrolabe staff.
+4. **`@{Headmaster Alaric Vance}`** — Age 58, Academy Regent & Veteran Swordmaster. Weathered square jaw, scar across right cheek/temple, steel-gray swept hair, trimmed gray-white beard, heavy navy-and-gold-trimmed Royal Academy Regent greatcoat with brass shoulder clasps worn over gleaming silver steel gorget and chainmail hauberk, twin leather sword belts with brass buckles, sheathed straight sword at left hip, dark trousers and brown leather boots.
+5. **`@{Senior Examiner Garrett Holt}`** — Age 41, Chief Assessment Officer. Dark slicked-back hair, rectangular wire-framed spectacles, analytical dark eyes, fitted slate-gray copper-buttoned standing-collar doublet (five copper front buttons) over dark inner shirt, diagonal brown leather satchel strap across torso, holding a wooden brass-cornered telemetry clipboard.
+6. **`@{Lord Cassian Thorne}`** — Age 18, Vaelen's nephew & Tactical Vanguard Duelist. Immaculate platinum-blonde undercut hair, steel-blue eyes, silver-trimmed pristine white Vanguard steel breastplate and layered shoulder pauldrons over a quilted deep cobalt-blue padded gambeson, dark cobalt half-cape fastened by buckled chest strap, steel-cuffed dark gauntlets, double leather waist belts with pouch and sheathed steel longsword at left hip, tall black leather boots.
 
 ### Signature Weapons & Plot-Critical Relics (`kind: "item", isAnimate: false`)
-1. **`@{Epitaph Cursed Iron Broadsword}`** — Notched, matte rust-black Void-Quenched iron broadsword; straight iron crossguard, worn dark-leather grip, and 999 microscopic glowing gold tally grooves etched along both sides of the fuller.
-2. **`@{Crimson Meteor Signet Ring}`** — Heavy gold-and-ruby noble signet ring gifted by the Imperial Spire, inlaid with a pulsing Tier-6 fire-circle seal.
-3. **`@{Resonance Appraisal Obelisk}`** — Octagonal eight-foot black granite assessment pillar banded with brass mana-gauge rings and glowing azure diagnostic runes.
+1. **`@{Epitaph Cursed Iron Broadsword}`** — Matte rust-black notched Void-Quenched iron double-edged broadsword resting diagonally on raw dark basalt stone, straight blackened-iron crossguard, corded dark-leather grip with round iron disc pommel, rows of glowing microscopic golden tally marks etched down the central fuller.
+2. **`@{Crimson Meteor Signet Ring}`** — Heavy sculpted yellow-gold noble signet ring resting upright on creased dark-violet-black velvet cushion inside an open dark-wood brass-cornered ebony presentation chest, octagonal flat gold bezel set with a glowing deep-crimson ruby etched with concentric circular resonance ripple rings, ornate scrollwork filigree carved along both gold band shoulders.
+3. **`@{Resonance Appraisal Obelisk}`** — Tall eight-foot octagonal matte charcoal-black granite pillar standing upright on a three-stepped dark basalt plinth inside a dim vaulted gothic stone hall, banded around its shaft by three heavy riveted tarnished-brass mana-gauge rings and an angled brass collar at the base, etched down the front face with luminous glowing cyan-azure geometric diamond-and-circle diagnostic circuitry.
+
+### Canonical Locations (`kind: "item", isAnimate: false`)
+1. **`@{Academy Grand Amphitheater}`** (`academy_grand_amphitheater`) — Sunken circular rain-slicked dark basalt dueling arena encircled by black wrought-iron gothic railings, three pointed gothic entry arches with stepped stone walkways, concentric stepped limestone spectator galleries, tall obsidian-and-gold obelisks glowing with golden hexagram runes around the rim, faint translucent hexagonal azure barrier dome arcing overhead, soaring dark gothic spires encircled by luminous golden concentric astrolabe rings under brooding storm clouds and warm amber-crimson horizon light.
+2. **`@{Appraisal Stone Hall}`** (`appraisal_stone_hall`) — Vaulted dark gothic limestone testing chamber with ribbed stone arches, central stepped rectangular dark-basalt appraisal dais flanked by twin carved stone pedestals holding circular brass astrolabe dials and hanging stone-grey heraldic banners, damp reflective flagstone floor, warm orange wall torch sconces, and tall pointed triple lancet gothic windows overlooking indigo-amber dusk skies.
+3. **`@{Ashen Border Rift Cavern}`** (`ashen_border_rift_cavern`) — Subterranean fractured black-basalt rift cavern illuminated by glowing pale-violet mana-crystal seams and thin hairline amber-gold leyline cracks across jagged walls, sharp overhead stalactites, collapsed ancient carved dwarven stone arch bridge broken over a shadowed abyss, drifting warm ochre-gold sulfur mist on rocky ledges.
+4. **`@{Astral Spire Council Chamber}`** (`astral_spire_council_chamber`) — High-altitude circular dark gothic observatory room with reflective black-obsidian marble floor inlaid with a central six-pointed geometric star inside glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres beneath ribbed stone vaults, and tall pointed gothic arched windows framing indigo tempest storm clouds, crimson-gold lightning bolts, and glowing outer golden spire astrolabe rings.
 
 ---
 
 ## 🏰 5. Canonical World Setting & Spatial Enclosures (16:9)
 
-* **`academy_grand_amphitheater`:** Sunken circular basalt-and-granite dueling colosseum ringed by tiered limestone spectator galleries, tall brass Leyline grounding pylons, shimmering translucent azure barrier domes, and wrought-iron Royal Academy arches under crisp daylight skies.
-* **`appraisal_stone_hall`:** Vaulted medieval limestone testing chamber housing the octagonal `@{Resonance Appraisal Obelisk}`, brass pressure-dial pedestals, arched lancet windows overlooking the courtyard, and stone heraldic banners.
-* **`ashen_border_rift_cavern`:** Subterranean fractured granite rift cavern lit by jagged pale-violet mana veins, crumbling dwarven stone bridges, hanging stalactites, and thin wisps of geothermal sulfur mist.
-* **`astral_spire_council_chamber`:** High-altitude circular observatory atop the Imperial Spire featuring inlaid mithril astrolabe rings on dark marble floors, rotating brass celestial spheres, and towering arched windows framing storm clouds.
+* **`academy_grand_amphitheater` (`@{Academy Grand Amphitheater}`):** Sunken circular rain-slicked dark basalt dueling arena encircled by black wrought-iron gothic railings, three pointed gothic entry arches with stepped stone walkways, concentric stepped limestone spectator galleries, tall obsidian-and-gold obelisks glowing with golden hexagram runes around the rim, faint translucent hexagonal azure barrier dome arcing overhead, and soaring dark gothic spires encircled by luminous golden concentric astrolabe rings under brooding storm clouds and warm amber-crimson horizon light.
+* **`appraisal_stone_hall` (`@{Appraisal Stone Hall}`):** Vaulted dark gothic limestone testing chamber with ribbed stone arches, central stepped rectangular dark-basalt appraisal dais flanked by twin carved stone pedestals holding circular brass astrolabe dials and hanging stone-grey heraldic banners, damp reflective flagstone floor, warm orange wall torch sconces, and tall pointed triple lancet gothic windows overlooking indigo-amber dusk skies.
+* **`ashen_border_rift_cavern` (`@{Ashen Border Rift Cavern}`):** Subterranean fractured black-basalt rift cavern illuminated by glowing pale-violet mana-crystal seams and thin hairline amber-gold leyline cracks across jagged walls, sharp overhead stalactites, collapsed ancient carved dwarven stone arch bridge broken over a shadowed abyss, and drifting warm ochre-gold sulfur mist on rocky ledges.
+* **`astral_spire_council_chamber` (`@{Astral Spire Council Chamber}`):** High-altitude circular dark gothic observatory room with reflective black-obsidian marble floor inlaid with a central six-pointed geometric star inside glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres beneath ribbed stone vaults, and tall pointed gothic arched windows framing indigo tempest storm clouds, crimson-gold lightning bolts, and glowing outer golden spire astrolabe rings.
 
 ---
 
@@ -146,10 +152,10 @@ flowchart TD
   "styleName": "Cursed Iron Sword 999 Regressions (Grounded Dark Medieval Sword & Magic)",
   "format": "16:9",
   "voiceId": "en-GB-RyanNeural",
-  "genreRule": "Dark medieval fantasy action manhwa webtoon art style, sharp black ink linework, crisp atmospheric illumination, vibrant high-contrast cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed). Grounded medieval sword-and-magic kingdom of Valenreach: weathered basalt-and-limestone Royal Academy colosseums, brass leyline grounding pylons, vaulted stone appraisal chambers, fractured subterranean mana-vein caverns, and towering gothic spire observatories.",
+  "genreRule": "Dark gothic medieval fantasy action manhwa webtoon art style (Concept 2 Astral Spire direction), sharp black ink linework, high-contrast chiaroscuro illumination under indigo storm-dusk skies with electric golden-crimson rim highlights, rich cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed). Grounded medieval sword-and-magic kingdom of Valenreach: rain-darkened basalt-and-limestone Royal Academy colosseums, bronze-and-obsidian leyline obelisks carved with luminous golden arcane hexagram runes, towering gothic spires encircled by colossal glowing golden-amber astrolabe rings, vaulted stone appraisal chambers, fractured subterranean mana-vein caverns, and high-altitude spire observatories.",
   "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Never generate modern streetwear, modern haircuts, hoodies, sneakers, backpacks, asphalt roads, cars, contemporary cityscapes, smartphones, or laboratory science equipment. Never portray Damon Cross as nonchalant, deadpan, or standing with hands in pockets during combat. All characters must strictly wear period-accurate medieval fantasy squire leathers, steel half-plate, or noble/archmage robes.",
   "crowdRule": "Background academy cadets, instructors, and noble spectators in soft depth-of-field blur permitted ONLY in public amphitheater duels and appraisal hall assemblies. In solo rift caverns and private council rooms, enforce strict isolation with zero extraneous background characters.",
-  "defaultVaultDna": "dark medieval fantasy action manhwa art style, sharp black ink linework, crisp atmospheric illumination, vibrant cel shading, period medieval fantasy attire, textless artwork",
+  "defaultVaultDna": "dark gothic medieval fantasy action manhwa art style, sharp black ink linework, high-contrast chiaroscuro storm-lit illumination, indigo-slate shadows with warm amber-gold rim highlights, rich cel shading, period medieval fantasy attire, textless artwork",
   "exampleEntities": [
     "@{Damon Cross}",
     "@{Epitaph Cursed Iron Broadsword}",
@@ -159,7 +165,11 @@ flowchart TD
     "@{Headmaster Alaric Vance}",
     "@{Senior Examiner Garrett Holt}",
     "@{Lord Cassian Thorne}",
-    "@{Resonance Appraisal Obelisk}"
+    "@{Resonance Appraisal Obelisk}",
+    "@{Academy Grand Amphitheater}",
+    "@{Appraisal Stone Hall}",
+    "@{Ashen Border Rift Cavern}",
+    "@{Astral Spire Council Chamber}"
   ],
   "vocabulary": {
     "diegeticScrolls": "wax-sealed parchment charters/vellum ledgers/spell scrolls",
@@ -168,10 +178,10 @@ flowchart TD
     "diegeticUi": "microscopic glowing gold blade tally grooves/arcane circle projections"
   },
   "spatialEnclosures": {
-    "academy_grand_amphitheater": "Sunken basalt-and-granite medieval dueling colosseum ringed by tiered limestone galleries, tall brass leyline grounding pylons, translucent azure barrier dome, and wrought-iron arches under crisp daylight sky.",
-    "appraisal_stone_hall": "Vaulted limestone assessment chamber with an octagonal black-granite appraisal obelisk, brass mana-gauge dials, stone heraldic banners, and tall lancet windows.",
-    "ashen_border_rift_cavern": "Subterranean fractured granite cavern lit by pale-violet mana-vein crystals, collapsed ancient stone bridgeworks, stalactites, and thin wisps of geothermal sulfur mist.",
-    "astral_spire_council_chamber": "High-altitude circular gothic observatory with inlaid mithril astrolabe floor rings, rotating brass celestial spheres, and arched windows framing storm clouds."
+    "academy_grand_amphitheater": "Sunken circular rain-slicked dark basalt dueling arena encircled by black wrought-iron gothic railings, three pointed gothic entry arches with stepped stone walkways, concentric stepped limestone spectator galleries, tall obsidian-and-gold obelisks glowing with golden hexagram runes around the rim, faint translucent hexagonal azure barrier dome arcing overhead, soaring dark gothic spires encircled by luminous golden concentric astrolabe rings under brooding storm clouds and warm amber-crimson horizon light.",
+    "appraisal_stone_hall": "Vaulted dark gothic limestone testing chamber with ribbed stone arches, central stepped rectangular dark-basalt appraisal dais flanked by twin carved stone pedestals holding circular brass astrolabe dials and hanging stone-grey heraldic banners, damp reflective flagstone floor, warm orange wall torch sconces, and tall pointed triple lancet gothic windows overlooking indigo-amber dusk skies.",
+    "ashen_border_rift_cavern": "Subterranean fractured black-basalt rift cavern illuminated by glowing pale-violet mana-crystal seams and thin hairline amber-gold leyline cracks across jagged walls, sharp overhead stalactites, collapsed ancient carved dwarven stone arch bridge broken over a shadowed abyss, drifting warm ochre-gold sulfur mist on rocky ledges.",
+    "astral_spire_council_chamber": "High-altitude circular dark gothic observatory room with reflective black-obsidian marble floor inlaid with a central six-pointed geometric star inside glowing concentric golden-amber rune rings, three suspended rotating brass celestial armillary spheres beneath ribbed stone vaults, and tall pointed gothic arched windows framing indigo tempest storm clouds, crimson-gold lightning bolts, and glowing outer golden spire astrolabe rings."
   }
 }
 STUDIO_BIBLE_DIRECTIVES_END -->

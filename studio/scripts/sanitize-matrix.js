@@ -122,12 +122,17 @@ for (const sceneXml of sceneBlocks) {
     }
   }
 
-  // 2. Clean dialogue quotes inside <prompt> (Gate 04)
+  // 2. Clean dialogue quotes inside <prompt> (Gate 04), preserving whitelisted "<hud_text>" verbatim
+  const hudMatch = updatedScene.match(/<hud_text>([\s\S]*?)<\/hud_text>/i)
+  const hudText = hudMatch ? hudMatch[1].trim() : ''
   const promptMatch = updatedScene.match(/<prompt>([\s\S]*?)<\/prompt>/i)
   if (promptMatch) {
     let pText = promptMatch[1]
     if (pText.includes('"')) {
-      const cleaned = pText.replace(/"([^"]*)"/g, '$1').replace(/"/g, '')
+      const hudSentinel = '__HUD_TEXT_VERBATIM_MASK__'
+      const maskedText = hudText ? pText.split(`"${hudText}"`).join(hudSentinel) : pText
+      const stripped = maskedText.replace(/"([^"]*)"/g, '$1').replace(/"/g, '')
+      const cleaned = hudText ? stripped.split(hudSentinel).join(`"${hudText}"`) : stripped
       if (cleaned !== pText) {
         updatedScene = updatedScene.replace(promptMatch[0], `<prompt>${cleaned}</prompt>`)
         fixCounts.quotes++
@@ -144,14 +149,15 @@ for (const sceneXml of sceneBlocks) {
     }
   }
 
-  // 4. Synchronise Spatial Enclosure with canonical zone definition (Gate 12 & G27 Tech-Stage aware)
-  if (zoneId && zonesData[zoneId]?.canon) {
+  // 4. Synchronise Spatial Enclosure with canonical zone definition (Gate 12, Lean scene_anchor & G27 Tech-Stage aware)
+  if (zoneId && (zonesData[zoneId]?.canon || zonesData[zoneId]?.scene_anchor)) {
     const lifecycleCanons = (worldStateData?.zone_lifecycles?.[zoneId] || []).map(c => String(c.desc || '').trim().replace(/\.$/, '')).filter(Boolean)
     const rawCanons = [
-      zonesData[zoneId].canon.trim().replace(/\.$/, ''),
+      zonesData[zoneId].scene_anchor ? zonesData[zoneId].scene_anchor.trim().replace(/\.$/, '') : null,
+      zonesData[zoneId].canon ? zonesData[zoneId].canon.trim().replace(/\.$/, '') : null,
       ...Object.values(zonesData[zoneId]?.tech_stages || {}).map(s => s.trim().replace(/\.$/, '')),
       ...lifecycleCanons
-    ]
+    ].filter(Boolean)
     const validCanons = [...rawCanons]
     for (const rc of rawCanons) {
       for (const lm of ['overcast_crimson_morning', 'bright_morning_sunlight', 'day_sunlit', 'daylight', 'dawn', 'dusk']) {
@@ -163,15 +169,11 @@ for (const sceneXml of sceneBlocks) {
     if (curEnclosureMatch) {
       const curText = curEnclosureMatch[2].trim().replace(/\.$/, '')
       if (!validCanons.includes(curText)) {
-        const sNum = sceneId ? PromptDnaCompiler.sceneNumberFromId(sceneId) : 0
-        let fallbackCanon = zonesData[zoneId].canon.trim().replace(/\.$/, '')
-        const shiftLighting = (worldStateData?.timeline?.timeline_shifts || []).find(sh =>
-          sNum >= PromptDnaCompiler.sceneNumberFromId(sh.from_scene || sh.from || '') &&
-          sNum <= PromptDnaCompiler.sceneNumberFromId(sh.to_scene || sh.to || '')
-        )?.lighting || worldStateData?.timeline?.default_lighting
-        if (shiftLighting) {
-          fallbackCanon = PromptDnaCompiler.sanitizeZoneCanon(fallbackCanon, shiftLighting)
-        }
+        const baseFallback = (zonesData[zoneId].scene_anchor || zonesData[zoneId].canon || '').trim().replace(/\.$/, '')
+        const resolvedLighting = PromptDnaCompiler.resolveSceneLighting(sceneId || 'IMG_001', zonesData[zoneId], worldStateData, '', zoneId)
+        const fallbackCanon = resolvedLighting
+          ? PromptDnaCompiler.sanitizeZoneCanon(baseFallback, resolvedLighting)
+          : baseFallback
         updatedScene = updatedScene.replace(curEnclosureMatch[0], `${curEnclosureMatch[1]}${fallbackCanon}${curEnclosureMatch[3]}`)
         fixCounts.zoneCanon++
       }

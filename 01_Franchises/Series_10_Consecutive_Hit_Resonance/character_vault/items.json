@@ -1,0 +1,141 @@
+{
+  "franchise": "Series_10_Consecutive_Hit_Resonance",
+  "items": [
+    {
+      "id": "arcane_fang_dagger",
+      "name": "Arcane Fang Dagger",
+      "token": "@{Arcane Fang Dagger}",
+      "flowName": "Arcane Fang Dagger",
+      "type": "Weapon",
+      "category": "Weapons",
+      "placement": "handheld",
+      "owner": "ronan_hale",
+      "description": "Slender dark-steel short single-edge spell-dagger with carved runic fuller, black leather handle, blunt steel butt-cap, and crimson-gold resonance edge (canonical solitary plate; dual-wielded as one per hand).",
+      "dna": "ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, rounded steel pommel cap, and subtle crimson-gold rune edge, single item only, clean neutral light-gray studio background, textless artwork",
+      "dna_prompt_anchor": "@{Arcane Fang Dagger}, ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, and subtle crimson-gold rune edge",
+      "visual_dna": "ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, rounded steel pommel cap, and subtle crimson-gold rune edge, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "short single-edge dark-steel knife with wrapped handle, rounded pommel cap, crimson-gold edge",
+      "negative_guard": "single forward blade tip only, bare rounded steel pommel cap behind pinky",
+      "generationPrompt": "2D Korean manhwa webtoon art style, sharp black ink linework, vibrant high-contrast cel shading, horizontal 16:9 widescreen, clean neutral light-gray studio background. Single centered item showcase of ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, rounded blunt steel butt-cap, and subtle crimson-gold rune edge. Solitary single dagger only, zero second dagger, zero turnaround sheets, zero multiple angles, zero double-ended blades, zero hands, pure 100% textless artwork, no speech bubbles, no watermarks, no photorealistic 3D CGI.",
+      "reference_plate": "09_Item_Arcane_Fang_Twin_Daggers.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04"
+      ]
+    },
+    {
+      "id": "obsidian_placement_golem",
+      "name": "Obsidian Placement Golem",
+      "token": "@{Obsidian Placement Golem}",
+      "flowName": "Obsidian Placement Golem",
+      "type": "Apparatus",
+      "category": "Artifacts",
+      "placement": "stationary",
+      "description": "3-meter Null-Basalt Academy assessment statue with a recessed chestplate 1-Second Peak-Impact Crystal.",
+      "dna": "3-meter carved black Null-Basalt stone placement golem statue with broad angular shoulders, glowing runic chestplate recess housing a faceted Peak-Impact Crystal, standing on a carved granite plinth, clean neutral light-gray studio background, textless artwork",
+      "dna_prompt_anchor": "@{Obsidian Placement Golem}, 3-meter carved black Null-Basalt stone placement golem statue with broad angular shoulders, glowing runic chestplate recess housing a faceted Peak-Impact Crystal, standing on a carved granite plinth, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "visual_dna": "3-meter carved black Null-Basalt stone placement golem statue with broad angular shoulders, glowing runic chestplate recess housing a faceted Peak-Impact Crystal, standing on a carved granite plinth, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "3-meter black Null-Basalt stone golem statue with glowing chest Peak-Impact Crystal on granite plinth",
+      "reference_plate": "10_Item_Obsidian_Placement_Golem.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01"
+      ]
+    },
+    {
+      "id": "aegis_tortoise_bulwark_ring",
+      "name": "Aegis Tortoise Bulwark Ring",
+      "token": "@{Aegis Tortoise Bulwark Ring}",
+      "flowName": "Aegis Tortoise Bulwark Ring",
+      "type": "Accessory",
+      "category": "Artifacts",
+      "placement": "handheld",
+      "owner": "@{Gideon Sterling}",
+      "description": "Gold-and-emerald C-Rank heirloom signet ring worn singly on left middle finger projecting hexagonal translucent green mana-light barrier facets.",
+      "dna": "single slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes, solitary single ring only, zero turnaround sheets, zero multiple views, zero duplicate rings, zero gauntlets, zero hands, clean neutral light-gray studio background, textless artwork",
+      "dna_prompt_anchor": "@{Aegis Tortoise Bulwark Ring}, single slim forged gold signet ring on left middle finger only, bare right hand, zero duplicate rings, zero floating oversized rings, zero gauntlets, projecting a translucent green mana-light hexagonal barrier, zero red or orange barrier",
+      "visual_dna": "single slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes, solitary single ring only, zero turnaround sheets, zero multiple views, zero duplicate rings, zero floating oversized rings, zero gauntlets, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "single slim gold signet ring with tiny emerald stone on left middle finger, bare knuckles and bare right hand",
+      "negative_guard": "single ring on left middle finger only, all other fingers bare, bare right hand, zero gauntlets, zero armored gloves, zero bracers, zero duplicate rings, zero floating rings",
+      "generationPrompt": "2D Korean manhwa webtoon art style, sharp black ink linework, vibrant high-contrast cel shading, horizontal 16:9 widescreen, clean neutral light-gray studio background. Single centered close-up item showcase of ONE slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes. Solitary single ring only, zero turnaround sheets, zero multiple angles, zero duplicate rings, zero floating oversized rings, zero gauntlets, zero gloves, zero hands, pure 100% textless artwork, no speech bubbles, no watermarks, no photorealistic 3D CGI.",
+      "reference_plate": "11_Item_Aegis_Tortoise_Bulwark_Ring.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01"
+      ]
+    },
+    {
+      "id": "system_hud_panel",
+      "name": "System HUD Panel",
+      "token": "@{System HUD Panel}",
+      "flowName": "System HUD Panel",
+      "type": "Interface",
+      "category": "System UI",
+      "placement": "stationary",
+      "description": "Ronan Hale's flat front-facing translucent obsidian-black holographic RPG status window frame with glowing crimson-gold resonance borders and clean unobstructed glass interior.",
+      "dna": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, textless UI frame",
+      "dna_prompt_anchor": "@{System HUD Panel}, flat front-facing translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders, sharp geometric corner brackets, clean unobstructed dark glass interior, zero empty inventory grids",
+      "visual_dna": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, sharp black ink linework, textless UI frame",
+      "scene_anchor": "flat translucent obsidian-black holographic RPG status window with glowing crimson-gold circuit borders and clean dark glass",
+      "generationPrompt": "2D Korean manhwa webtoon art style, sharp black ink linework, vibrant high-contrast cel shading, horizontal 16:9 widescreen, clean neutral light-gray studio background. Flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, pure 100% textless UI frame, zero pre-printed numbers, zero gibberish text, no watermarks, no photorealistic 3D CGI.",
+      "reference_plate": "12_Item_System_HUD_Panel.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05"
+      ]
+    },
+    {
+      "id": "ashworth_silver_rapier",
+      "name": "Ashworth Silver Rapier",
+      "token": "@{Ashworth Silver Rapier}",
+      "flowName": "Ashworth Silver Rapier",
+      "type": "Weapon",
+      "category": "Weapons",
+      "placement": "handheld",
+      "owner": "freya_ashworth",
+      "description": "Freya Ashworth's slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller, charcoal leather-wrapped grip, and rounded silver pommel.",
+      "dna": "ONE solitary slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller along the spine, charcoal leather-wrapped grip, and rounded silver pommel, single item only, zero duplicate swords, zero hands, clean neutral light-gray studio background, textless artwork",
+      "dna_prompt_anchor": "@{Ashworth Silver Rapier}, slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller along the spine, charcoal leather-wrapped grip, rounded silver pommel",
+      "visual_dna": "ONE solitary slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller along the spine, charcoal leather-wrapped grip, and rounded silver pommel, single item only, zero duplicate swords, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "slender silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller, charcoal leather grip",
+      "negative_guard": "single solitary dueling rapier only, zero duplicate blades, zero scabbard, zero hands",
+      "generationPrompt": "2D Korean manhwa webtoon art style, sharp black ink linework, vibrant high-contrast cel shading, horizontal 16:9 widescreen, clean neutral light-gray studio background. Single centered item showcase of ONE solitary slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller along the spine, charcoal leather-wrapped grip, and rounded silver pommel. Solitary single rapier only, zero second sword, zero turnaround sheets, zero multiple angles, zero scabbards, zero hands, pure 100% textless artwork, no speech bubbles, no watermarks, no photorealistic 3D CGI.",
+      "reference_plate": "18_Item_Ashworth_Silver_Rapier.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP05",
+        "EP06"
+      ]
+    },
+    {
+      "id": "ashworth_rune_buckler",
+      "name": "Ashworth Rune-Buckler",
+      "token": "@{Ashworth Rune-Buckler}",
+      "flowName": "Ashworth Rune-Buckler",
+      "type": "Weapon",
+      "category": "Weapons",
+      "placement": "handheld",
+      "owner": "freya_ashworth",
+      "description": "Freya Ashworth's compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and a central raised steel boss.",
+      "dna": "ONE solitary compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and central raised steel boss, single item only, zero duplicate shields, zero hands, zero straps visible on front face, clean neutral light-gray studio background, textless artwork",
+      "dna_prompt_anchor": "@{Ashworth Rune-Buckler}, compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and central raised steel boss",
+      "visual_dna": "ONE solitary compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and central raised steel boss, single item only, zero duplicate shields, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "compact circular charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and raised central boss",
+      "negative_guard": "single solitary circular parry buckler only, zero duplicate shields, zero gauntlets, zero hands, zero tower shields",
+      "generationPrompt": "2D Korean manhwa webtoon art style, sharp black ink linework, vibrant high-contrast cel shading, horizontal 16:9 widescreen, clean neutral light-gray studio background. Single centered front-facing item showcase of ONE solitary compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and central raised steel boss. Solitary single circular buckler only, zero second shield, zero turnaround sheets, zero multiple angles, zero gauntlets, zero hands, pure 100% textless artwork, no speech bubbles, no watermarks, no photorealistic 3D CGI.",
+      "reference_plate": "19_Item_Ashworth_Rune_Buckler.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP05",
+        "EP06"
+      ]
+    }
+  ]
+}

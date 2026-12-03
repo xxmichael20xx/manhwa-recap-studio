@@ -182,14 +182,25 @@ export class TtsService {
 
     const createClientWithRetry = async (maxAttempts = 3) => {
       for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+        let connectTimer = null
         try {
           const client = new MsEdgeTTS()
-          await client.setMetadata(voice, OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3, {
-            wordBoundaryEnabled: true,
-            sentenceBoundaryEnabled: true
-          })
+          await Promise.race([
+            client.setMetadata(voice, OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3, {
+              wordBoundaryEnabled: true,
+              sentenceBoundaryEnabled: true
+            }),
+            new Promise((_, reject) => {
+              connectTimer = setTimeout(() => {
+                try { client.close() } catch (_) {}
+                reject(new Error('Edge-TTS WebSocket handshake timed out after 15s'))
+              }, 15000)
+            })
+          ])
+          clearTimeout(connectTimer)
           return client
         } catch (err) {
+          if (connectTimer) clearTimeout(connectTimer)
           const is429 = /429|Too Many Requests/i.test(err.message)
           if (attempt === maxAttempts) throw err
           const waitMs = is429 ? Math.min(30000, attempt * 8000) : (attempt * 2000)
@@ -207,9 +218,21 @@ export class TtsService {
 
     let tts = null
 
+    const manifestPath = path.join(audioDir, '.tts-manifest.json')
+    let ttsManifest = {}
+    if (!force && fsSync.existsSync(manifestPath)) {
+      try {
+        ttsManifest = JSON.parse(await fs.readFile(manifestPath, 'utf-8')) || {}
+      } catch (_) {
+        ttsManifest = {}
+      }
+    }
+
     let globalTimeMs = 0
     let sceneIndex = 1
+    let synthesizedCount = 0
     const generatedAudioFiles = []
+    const newManifest = {}
 
     for (const item of extractedScenes) {
       let text = item.text
@@ -255,18 +278,26 @@ export class TtsService {
         }
 
         let isCacheValid = false
+        const sceneHash = PromptDnaCompiler.sha256(`${voice}:${text}`, 32)
+        const manifestEntry = ttsManifest[filename]
         if (fileExists && !force && fsSync.existsSync(metaPath)) {
           try {
             const meta = JSON.parse(await fs.readFile(metaPath, 'utf-8'))
             const cachedText = meta.text || (Array.isArray(meta.relativeCues) ? meta.relativeCues.map(c => c.text).join(' ') : '')
             const normalize = s => s.toLowerCase().replace(/[^a-z0-9]/g, '')
-            if (cachedText && normalize(cachedText) === normalize(text)) {
+            const hashMatches = manifestEntry && manifestEntry.hash === sceneHash
+            const textMatches = cachedText && normalize(cachedText) === normalize(text)
+            if (hashMatches || (!manifestEntry && textMatches)) {
               isCacheValid = true
               buffer = await fs.readFile(filePath)
-              const exactDurationSec = await this.getAudioDuration(filePath)
-              exactDurationMs = exactDurationSec > 0 
-                ? Math.round(exactDurationSec * 1000) 
-                : Math.round((buffer.length * 8 * 1000) / 48000)
+              if (Number(meta.durationMs) > 0) {
+                exactDurationMs = Math.round(Number(meta.durationMs))
+              } else {
+                const exactDurationSec = await this.getAudioDuration(filePath)
+                exactDurationMs = exactDurationSec > 0 
+                  ? Math.round(exactDurationSec * 1000) 
+                  : Math.round((buffer.length * 8 * 1000) / 48000)
+              }
               
               if (Array.isArray(meta.relativeCues) && meta.relativeCues.length > 0) {
                 parsedSentences = meta.relativeCues.map(c => ({
@@ -278,6 +309,7 @@ export class TtsService {
               if (Array.isArray(meta.rawWords)) {
                 rawWords = meta.rawWords
               }
+              newManifest[filename] = { hash: sceneHash, updatedAt: manifestEntry?.updatedAt || new Date().toISOString() }
               success = true
             }
           } catch (e) {}
@@ -290,60 +322,78 @@ export class TtsService {
           }
 
           let attempts = 0
-          while (!success && attempts < 3) {
+          const SCENE_TIMEOUT_MS = 60000
+          while (!success && attempts < 2) {
             attempts++
+            let timeoutHandle = null
             try {
-              const res = await tts.toStream(text)
-              const chunks = []
-              rawWords = []
+              const synthesizeScene = async () => {
+                const res = await tts.toStream(text)
+                const chunks = []
+                rawWords = []
 
-              if (res.metadataStream) {
-                res.metadataStream.on('data', d => {
-                  const str = d.toString()
-                  try {
-                    const json = JSON.parse(str.trim())
-                    if (json.Metadata) {
-                      for (const m of json.Metadata) {
-                        if (m.Type === 'WordBoundary' && m.Data && m.Data.text) {
-                          rawWords.push({
-                            ttsWord: m.Data.text.Text,
-                            startMs: Math.round(m.Data.Offset / 10000),
-                            endMs: Math.round((m.Data.Offset + m.Data.Duration) / 10000)
-                          })
+                if (res.metadataStream) {
+                  res.metadataStream.on('data', d => {
+                    const str = d.toString()
+                    try {
+                      const json = JSON.parse(str.trim())
+                      if (json.Metadata) {
+                        for (const m of json.Metadata) {
+                          if (m.Type === 'WordBoundary' && m.Data && m.Data.text) {
+                            rawWords.push({
+                              ttsWord: m.Data.text.Text,
+                              startMs: Math.round(m.Data.Offset / 10000),
+                              endMs: Math.round((m.Data.Offset + m.Data.Duration) / 10000)
+                            })
+                          }
+                        }
+                      }
+                    } catch (e) {
+                      const matches = str.match(/\{[\s\S]*?"Metadata"\s*:\s*\[[\s\S]*?\][\s\S]*?\}/g)
+                      if (matches) {
+                        for (const block of matches) {
+                          try {
+                            const json = JSON.parse(block)
+                            if (json.Metadata) {
+                              for (const m of json.Metadata) {
+                                if (m.Type === 'WordBoundary' && m.Data && m.Data.text) {
+                                  rawWords.push({
+                                    ttsWord: m.Data.text.Text,
+                                    startMs: Math.round(m.Data.Offset / 10000),
+                                    endMs: Math.round((m.Data.Offset + m.Data.Duration) / 10000)
+                                  })
+                                }
+                              }
+                            }
+                          } catch (err) {}
                         }
                       }
                     }
-                  } catch (e) {
-                    const matches = str.match(/\{[\s\S]*?"Metadata"\s*:\s*\[[\s\S]*?\][\s\S]*?\}/g)
-                    if (matches) {
-                      for (const block of matches) {
-                        try {
-                          const json = JSON.parse(block)
-                          if (json.Metadata) {
-                            for (const m of json.Metadata) {
-                              if (m.Type === 'WordBoundary' && m.Data && m.Data.text) {
-                                rawWords.push({
-                                  ttsWord: m.Data.text.Text,
-                                  startMs: Math.round(m.Data.Offset / 10000),
-                                  endMs: Math.round((m.Data.Offset + m.Data.Duration) / 10000)
-                                })
-                              }
-                            }
-                          }
-                        } catch (err) {}
-                      }
-                    }
-                  }
+                  })
+                }
+
+                for await (const chunk of res.audioStream) {
+                  chunks.push(chunk)
+                }
+
+                return Buffer.concat(chunks)
+              }
+
+              buffer = await Promise.race([
+                synthesizeScene(),
+                new Promise((_, reject) => {
+                  timeoutHandle = setTimeout(() => {
+                    try { tts.close() } catch (_) {}
+                    reject(new Error(`Scene ${sceneIndex} synthesis timed out after ${SCENE_TIMEOUT_MS / 1000}s`))
+                  }, SCENE_TIMEOUT_MS)
                 })
-              }
+              ])
+              clearTimeout(timeoutHandle)
 
-              for await (const chunk of res.audioStream) {
-                chunks.push(chunk)
-              }
-
-              buffer = Buffer.concat(chunks)
               if (buffer.length > 500) {
                 await fs.writeFile(filePath, buffer)
+                newManifest[filename] = { hash: sceneHash, updatedAt: new Date().toISOString() }
+                synthesizedCount++
                 success = true
                 const exactDurationSec = await this.getAudioDuration(filePath)
                 exactDurationMs = exactDurationSec > 0 
@@ -353,14 +403,17 @@ export class TtsService {
                 throw new Error('Incomplete audio buffer received')
               }
             } catch (err) {
+              if (timeoutHandle) clearTimeout(timeoutHandle)
               const is429 = /429|Too Many Requests/i.test(err.message)
-              console.warn(`Retry ${attempts}/3 for scene ${sceneIndex}: ${err.message}`)
+              console.warn(`Retry ${attempts}/2 for scene ${sceneIndex}: ${err.message}`)
               try { tts.close() } catch (e) {}
-              
-              const backoffMs = is429 
-                ? ([6000, 15000, 30000][attempts - 1] || 15000) 
-                : (1000 * attempts)
-              
+
+              if (attempts >= 2) {
+                console.error(`[ERROR] Scene ${sceneIndex} failed after 2 attempts: ${err.message}`)
+                break
+              }
+
+              const backoffMs = is429 ? 8000 : 2000
               const currentLogs = [...(this.getStatus(franchiseId, episodeId).log || [])]
               this.updateStatus(franchiseId, episodeId, {
                 status: 'running',
@@ -368,7 +421,7 @@ export class TtsService {
                 message: is429 
                   ? `Rate limit (429) on scene ${sceneIndex}: cooling down ${backoffMs/1000}s...` 
                   : `Retrying scene ${sceneIndex} in ${backoffMs/1000}s (${err.message})...`,
-                log: [...currentLogs.slice(-20), `[Retry ${attempts}/3] ${is429 ? 'Rate limit (429) cooldown' : 'Connection retry'} waiting ${backoffMs/1000}s...`]
+                log: [...currentLogs.slice(-20), `[Retry ${attempts}/2] ${is429 ? 'Rate limit (429) cooldown' : 'Connection/timeout retry'} waiting ${backoffMs/1000}s...`]
               })
 
               await new Promise(r => setTimeout(r, backoffMs))
@@ -387,11 +440,13 @@ export class TtsService {
           try {
             generatedAudioFiles.push(filePath)
 
-            // Measure exact audio duration via ffprobe
-            const exactDurationSec = await this.getAudioDuration(filePath)
-            const exactDurationMs = exactDurationSec > 0 
-              ? Math.round(exactDurationSec * 1000) 
-              : Math.round((buffer.length * 8 * 1000) / 48000)
+            // Reuse already-measured exactDurationMs when valid, otherwise measure via ffprobe
+            if (!(exactDurationMs > 0)) {
+              const exactDurationSec = await this.getAudioDuration(filePath)
+              exactDurationMs = exactDurationSec > 0 
+                ? Math.round(exactDurationSec * 1000) 
+                : Math.round((buffer.length * 8 * 1000) / 48000)
+            }
 
           let parsedSentences = []
 
@@ -558,6 +613,10 @@ export class TtsService {
       } catch (e) {}
     }
 
+    try {
+      await fs.writeFile(manifestPath, JSON.stringify(newManifest, null, 2), 'utf-8')
+    } catch (_) {}
+
     this.updateStatus(franchiseId, episodeId, {
       status: 'running',
       progress: 90,
@@ -583,10 +642,12 @@ export class TtsService {
     await fs.writeFile(srtPath, srtContent.trim(), 'utf-8')
     await fs.writeFile(vttPath, vttContent.trim(), 'utf-8')
 
-    // Concatenate all audio files into a seamless master track via FFmpeg
+    // Concatenate all audio files into a seamless master track via FFmpeg (skip if all scenes cached and master exists)
     const masterAudioPath = path.join(audioDir, '01_Episode_Master.mp3')
-    if (generatedAudioFiles.length > 0) {
+    if (generatedAudioFiles.length > 0 && (synthesizedCount > 0 || force || !fsSync.existsSync(masterAudioPath))) {
       await this.concatenateAudioFiles(generatedAudioFiles, masterAudioPath)
+    } else if (synthesizedCount === 0 && fsSync.existsSync(masterAudioPath)) {
+      console.log(`[CACHE] All ${results.length} scene(s) matched cache; reusing existing ${masterAudioPath}`)
     }
     // Write real audio telemetry cache
     const totalSeconds = Math.round(globalTimeMs / 1000)

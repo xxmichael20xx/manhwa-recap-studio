@@ -1,0 +1,56 @@
+{"s":0,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","aura":"primordial_starlight","posture":"standing_calm","held_weapon":"none"},"reason":"EP16 seed: Lu Chen uncloaked sovereign days after EP15 Coronation"}
+{"s":0,"e":"vanguard_envoy_xuan_ming","set":{"outfit":"astral_sovereign_armor","posture":"standing_imperious","held_weapon":"none"},"reason":"EP16 seed: Vanguard Envoy Xuan Ming aboard Astral Harvester Ark"}
+{"s":0,"e":"jiang_qingxue","set":{"outfit":"white_trench","posture":"standing_aloof"},"reason":"EP16 seed: Jiang Qingxue stationed at North Campus Perimeter Gate Daylight"}
+{"s":0,"e":"han_feng","set":{"outfit":"tactical_uniform","posture":"standing_command","held_weapon":"none"},"reason":"EP16 seed: Commander Han Feng unarmed at North Campus Perimeter Gate Daylight"}
+{"s":0,"e":"grandmaster_shen","set":{"outfit":"martial_duster","posture":"standing_calm"},"reason":"EP16 seed: Grandmaster Shen stationed at North Campus Perimeter Gate Daylight"}
+{"s":0,"e":"marshal_lei_gang","set":{"outfit":"marshal_coat","posture":"standing_command"},"reason":"EP16 seed: Marshal Lei Gang inside Defense Council War Room"}
+{"s":0,"e":"ye_xingchen","set":{"outfit":"charcoal_bespoke_suit","posture":"stunned_recoil"},"reason":"EP16 seed: Ye Xingchen in stripped-rank custody in Jiangnan Transit Plaza Morning"}
+{"s":0,"e":"wang_bao","set":{"outfit":"red_plain_tee","posture":"standing_animated"},"reason":"EP16 seed: Wang Bao on Qindu University Campus Pathway"}
+{"s":0,"e":"astral_harvester_ark","set":{"lifecycle":"intact"},"reason":"EP16 seed: Astral Harvester Ark intact in outer-realm transit"}
+{"s":0,"e":"astral_gravity_seal","set":{"lifecycle":"intact"},"reason":"EP16 seed: Astral Gravity Seal intact"}
+{"s":0,"e":"astral_soul_beacon","set":{"lifecycle":"dormant"},"reason":"EP16 seed: Astral Soul Beacon dormant inside Xuan Ming armor"}
+{"s":0,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"EP16 seed: Heavenly Dao Simulator Interface dormant until scene 2 alert"}
+{"s":0,"e":"heaven_earth_golden_stele","set":{"lifecycle":"active"},"reason":"EP16 seed: Heaven-Earth Golden Stele active in morning troposphere"}
+{"s":0,"e":"primordial_sovereign_decree_seal","set":{"lifecycle":"radiant"},"reason":"EP16 seed: Primordial Sovereign Decree Seal radiant beside Golden Stele"}
+{"s":0,"e":"bureau_recon_drone","set":{"lifecycle":"active"},"reason":"EP16 seed: Bureau Recon Drone patrolling airspace"}
+{"s":0,"e":"aegis_hover_tank","set":{"lifecycle":"active"},"reason":"EP16 seed: Aegis Tactical Hover-Tank column guarding north gate"}
+{"s":0,"e":"bureau_alloy_longsword","set":{"lifecycle":"sheathed"},"reason":"EP16 seed: Bureau Tactical Alloy Longsword sheathed in charcoal scabbard"}
+{"s":2,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface opens flashing incoming cosmic assimilation warning"}
+{"s":4,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Simulator Interface closes as scene shifts to Defense Council War Room"}
+{"s":5,"e":"marshal_lei_gang","set":{"posture":"pointing_hologram"},"reason":"Marshal Lei Gang inspects cosmic signal lock on war room hologram"}
+{"s":18,"e":"bureau_recon_drone","set":{"lifecycle":"damaged"},"reason":"Bureau Recon Drone disabled by Ark outer-realm pulse as war room loses orbital feed"}
+{"s":19,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang reacts to northern satellite link crashing offline"}
+{"s":27,"e":"vanguard_envoy_xuan_ming","set":{"posture":"channeling_seal"},"reason":"Vanguard Envoy Xuan Ming channels pale-violet astral gravity rings into orbit"}
+{"s":35,"e":"grandmaster_shen","set":{"posture":"martial_aura_stance"},"reason":"Grandmaster Shen channels golden wind aura against 520M-year pressure at North Gate"}
+{"s":36,"e":"jiang_qingxue","set":{"posture":"lotus_channelling"},"reason":"Jiang Qingxue raises cyan frost mist along North Gate cordon"}
+{"s":55,"e":"han_feng","set":{"posture":"combat_guard","held_weapon":"bureau_alloy_longsword"},"reason":"Commander Han Feng draws Bureau Tactical Alloy Longsword at north gate"}
+{"s":55,"e":"bureau_alloy_longsword","set":{"lifecycle":"equipped"},"reason":"Bureau Tactical Alloy Longsword drawn to shield perimeter gate"}
+{"s":57,"e":"grandmaster_shen","set":{"posture":"airborne_assault"},"reason":"Grandmaster Shen drives both fists upward through golden wind against falling debris"}
+{"s":60,"e":"jiang_qingxue","set":{"posture":"kneeling"},"reason":"Jiang Qingxue driven onto one knee on cracked north gate pavement"}
+{"s":63,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"none"},"reason":"Commander Han Feng sheathes longsword as Lu Chen's golden beam clears pressure"}
+{"s":63,"e":"bureau_alloy_longsword","set":{"lifecycle":"sheathed"},"reason":"Bureau Tactical Alloy Longsword returned to charcoal scabbard"}
+{"s":63,"e":"jiang_qingxue","set":{"posture":"standing_aloof"},"reason":"Jiang Qingxue pushes back to her feet after gravity wave lifts"}
+{"s":63,"e":"grandmaster_shen","set":{"posture":"standing_calm"},"reason":"Grandmaster Shen lowers guard as gravity wave clears"}
+{"s":64,"e":"lu_chen","set":{"posture":"releasing_micro_aura"},"reason":"Lu Chen releases golden aura on campus promenade before ascending"}
+{"s":64,"e":"wang_bao","set":{"posture":"standing_stunned"},"reason":"Wang Bao urges Lu Chen upward toward North Gate breach"}
+{"s":76,"e":"vanguard_envoy_xuan_ming","set":{"posture":"stunned_recoil"},"reason":"Xuan Ming staggers backward after Lu Chen breaks his probing lance"}
+{"s":77,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface opens beside Lu Chen in sky breach"}
+{"s":80,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Lu Chen dismisses Simulator Interface into golden motes"}
+{"s":82,"e":"vanguard_envoy_xuan_ming","set":{"posture":"channeling_seal"},"reason":"Xuan Ming clamps both hands on Astral Gravity Seal to lock space"}
+{"s":85,"e":"lu_chen","set":{"posture":"releasing_micro_aura"},"reason":"Lu Chen releases 0.1% unthrottled Primordial Sovereign aura exposing 1B-year signature"}
+{"s":87,"e":"marshal_lei_gang","set":{"posture":"pointing_hologram"},"reason":"Marshal Lei Gang sees deep-space sensor alarm trigger in war room"}
+{"s":89,"e":"vanguard_envoy_xuan_ming","set":{"posture":"stunned_recoil"},"reason":"Xuan Ming recoils in shock at 1B-year primordial pulse"}
+{"s":90,"e":"vanguard_envoy_xuan_ming","set":{"posture":"channeling_seal"},"reason":"Xuan Ming pours full 520M-year output into Astral Gravity Seal"}
+{"s":96,"e":"lu_chen","set":{"posture":"finger_flick_calm"},"reason":"Lu Chen raises single index finger beneath descending gravity vortex"}
+{"s":101,"e":"astral_gravity_seal","set":{"lifecycle":"shattered"},"reason":"Astral Gravity Seal shatters into jade fragments in mid-air"}
+{"s":103,"e":"vanguard_envoy_xuan_ming","set":{"posture":"stunned_recoil","attire_damage":"right_arm_fractured"},"reason":"fractured right arm guard"}
+{"s":112,"e":"astral_harvester_ark","set":{"lifecycle":"damaged"},"reason":"Astral Harvester Ark cleaved and dissolved into drifting golden embers"}
+{"s":118,"e":"vanguard_envoy_xuan_ming","set":{"attire_damage":"broken_armor"},"reason":"broken silver-obsidian battle armor and scorched white-gold mantle"}
+{"s":120,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen lowers palm as battered Xuan Ming plummets below rift"}
+{"s":128,"e":"astral_soul_beacon","set":{"lifecycle":"transmitting"},"reason":"Astral Soul Beacon erupts and fires scarlet coordinate beam into deep space"}
+{"s":134,"e":"jiang_qingxue","set":{"posture":"standing_aloof"},"reason":"Jiang Qingxue stands beside Han Feng and Shen at North Gate watching the red beacon fade"}
+{"s":135,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang tracks scarlet coordinate beam heading toward Celestial Court"}
+{"s":136,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes 72-hour Star-Legion invasion countdown"}
+{"s":142,"e":"lu_chen","set":{"posture":"releasing_micro_aura"},"reason":"Lu Chen faces 72-hour cosmic invasion timer above sunlit Blue Star"}
+{"s":62,"e":"grandmaster_shen","set":{"posture":"standing_calm"},"reason":"Grandmaster Shen braces calmly beside Han Feng as golden starlight cuts the beam"}
+{"s":62,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"bureau_alloy_longsword"},"reason":"Commander Han Feng stands ready holding longsword as golden starlight cuts the beam"}

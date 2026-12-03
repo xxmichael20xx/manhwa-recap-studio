@@ -1,0 +1,54 @@
+{"s":0,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","aura":"primordial_starlight","posture":"standing_calm","held_weapon":"none"},"reason":"EP17 seed: Lu Chen uncloaked sovereign at troposphere beside Golden Stele and Decree Seal"}
+{"s":0,"e":"marshal_lei_gang","set":{"outfit":"marshal_coat","posture":"standing_command"},"reason":"EP17 seed: Marshal Lei Gang inside Defense Council War Room"}
+{"s":0,"e":"han_feng","set":{"outfit":"tactical_uniform","posture":"standing_command","held_weapon":"none"},"reason":"EP17 seed: Commander Han Feng unarmed inside Defense Council War Room"}
+{"s":0,"e":"jiang_qingxue","set":{"outfit":"white_trench","posture":"standing_aloof"},"reason":"EP17 seed: Jiang Qingxue inside Defense Council War Room holding Celestial Star Astrolabe"}
+{"s":0,"e":"grandmaster_shen","set":{"outfit":"martial_duster","posture":"standing_calm"},"reason":"EP17 seed: Grandmaster Shen inside Defense Council War Room"}
+{"s":0,"e":"ye_xingchen","set":{"outfit":"charcoal_bespoke_suit","posture":"standing_poised"},"reason":"EP17 seed: Ye Xingchen in custody at Jiangnan Transit Plaza Morning"}
+{"s":0,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"EP17 seed: Heavenly Dao Simulator Interface active displaying 72-hour Star-Legion countdown"}
+{"s":0,"e":"heaven_earth_golden_stele","set":{"lifecycle":"active"},"reason":"EP17 seed: Heaven-Earth Golden Stele active in morning troposphere"}
+{"s":0,"e":"primordial_sovereign_decree_seal","set":{"lifecycle":"radiant"},"reason":"EP17 seed: Primordial Sovereign Decree Seal active beside Golden Stele"}
+{"s":0,"e":"celestial_star_astrolabe","set":{"lifecycle":"active"},"reason":"EP17 seed: Celestial Star Astrolabe active in Jiang Qingxue care"}
+{"s":0,"e":"tactical_spirit_spectrometer","set":{"lifecycle":"equipped"},"reason":"EP17 seed: Tactical Spirit Spectrometer carried by Commander Han Feng"}
+{"s":0,"e":"starfall_telemetry_relay_core","set":{"lifecycle":"active"},"reason":"EP17 seed: Starfall Telemetry Relay Core under Bureau lock at Jiangnan Plaza"}
+{"s":0,"e":"bureau_recon_drone","set":{"lifecycle":"active"},"reason":"EP17 seed: Bureau Recon Drone monitoring Ye Xingchen in Jiangnan Plaza"}
+{"s":0,"e":"aegis_hover_tank","set":{"lifecycle":"active"},"reason":"EP17 seed: Aegis Tactical Hover-Tank battery stationed at North Gate"}
+{"s":4,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Simulator Interface fades as scene moves to Defense Council War Room"}
+{"s":7,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang watches Star-Gate Ultimatum projection in War Room"}
+{"s":25,"e":"marshal_lei_gang","set":{"posture":"pointing_hologram"},"reason":"Marshal Lei Gang reviews Ye Xingchen live transmission in War Room"}
+{"s":36,"e":"han_feng","set":{"posture":"scanning_device"},"reason":"Commander Han Feng scans Starfall Telemetry Relay Core with Tactical Spirit Spectrometer"}
+{"s":39,"e":"han_feng","set":{"posture":"standing_command"},"reason":"Commander Han Feng clips Tactical Spirit Spectrometer onto belt after clean scan"}
+{"s":44,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface opens beside Lu Chen to inspect Starfall schematics"}
+{"s":48,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Lu Chen dismisses Simulator Interface after authorizing vanguard probation"}
+{"s":49,"e":"han_feng","set":{"posture":"reporting_urgent"},"reason":"Commander Han Feng receives Lu Chen authorization in Jiangnan Plaza"}
+{"s":51,"e":"ye_xingchen","set":{"posture":"standing_poised"},"reason":"Ye Xingchen activates Starfall Telemetry Relay Core at Jiangnan Plaza"}
+{"s":54,"e":"han_feng","set":{"posture":"scanning_device"},"reason":"Commander Han Feng monitors rising leyline output on Tactical Spirit Spectrometer"}
+{"s":55,"e":"han_feng","set":{"posture":"standing_command"},"reason":"Commander Han Feng lowers spectrometer as Jiang Qingxue aligns Astrolabe"}
+{"s":57,"e":"han_feng","set":{"posture":"scanning_device"},"reason":"Commander Han Feng verifies grid sync on Tactical Spirit Spectrometer and signals North Gate"}
+{"s":58,"e":"han_feng","set":{"posture":"standing_command"},"reason":"Commander Han Feng watches leyline beam roar upward beside Jiang Qingxue"}
+{"s":61,"e":"grandmaster_shen","set":{"posture":"martial_aura_stance"},"reason":"Grandmaster Shen channels wind aura at North Gate"}
+{"s":64,"e":"grandmaster_shen","set":{"posture":"reeling_shocked"},"reason":"Grandmaster Shen staggers clutching bruised ribs after absorbing northern Starfall backlash"}
+{"s":65,"e":"grandmaster_shen","set":{"posture":"standing_calm"},"reason":"Grandmaster Shen seals ruptured northern circuit sacrificing reserve capacitors"}
+{"s":66,"e":"marshal_lei_gang","set":{"posture":"pointing_hologram"},"reason":"Marshal Lei Gang inspects 40 percent stalled continental grid in War Room"}
+{"s":70,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang reacts to early outer-realm spatial spike"}
+{"s":75,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes incoming spatial fold warning"}
+{"s":78,"e":"lu_chen","set":{"posture":"releasing_micro_aura"},"reason":"Lu Chen burns 100M years of simulated reserve into Primordial Sovereign Decree Seal"}
+{"s":83,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Scene cuts to Defense Council War Room as 48-hour breach alarm triggers"}
+{"s":95,"e":"ye_xingchen","set":{"posture":"standing_poised"},"reason":"Ye Xingchen intercepts advance scout construct in Astral Sky Breach"}
+{"s":101,"e":"jiang_qingxue","set":{"posture":"lotus_channelling"},"reason":"Jiang Qingxue raises cyan frost barrier against stray violet bolts"}
+{"s":102,"e":"ye_xingchen","set":{"posture":"stunned_recoil","attire_damage":"scorched_suit_cuff"},"reason":"scorched right charcoal suit cuff and frayed right shoulder seam, intact left sleeve"}
+{"s":103,"e":"ye_xingchen","set":{"posture":"standing_poised"},"reason":"Ye Xingchen drives purple starlight flare upward despite scorched suit cuff"}
+{"s":113,"e":"lu_chen","set":{"posture":"releasing_micro_aura"},"reason":"Lu Chen ascends from Golden Stele toward Astral Sky Breach"}
+{"s":116,"e":"lu_chen","set":{"posture":"finger_flick_calm"},"reason":"Lu Chen condenses golden starlight on index finger"}
+{"s":121,"e":"ye_xingchen","set":{"posture":"standing_poised"},"reason":"Ye Xingchen eyes unstable sparks in shattered pylon ash while descending with Jiang Qingxue and Lu Chen"}
+{"s":122,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang sees planetary dome hit 100 percent before crimson lunar-orbit alarm flashes"}
+{"s":125,"e":"han_feng","set":{"posture":"reporting_urgent"},"reason":"Commander Han Feng and Grandmaster Shen react to vanishing lunar satellites"}
+{"s":126,"e":"han_feng","set":{"posture":"standing_command"},"reason":"Commander Han Feng flags three threat rings inside lunar perimeter"}
+{"s":127,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes 00:00:00 lunar-edge breach alert"}
+{"s":132,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Lu Chen dismisses Simulator Interface as far horizon fractures"}
+{"s":133,"e":"jiang_qingxue","set":{"posture":"standing_aloof"},"reason":"Jiang Qingxue and Ye Xingchen look skyward across Jiangnan Plaza"}
+{"s":134,"e":"ye_xingchen","set":{"posture":"standing_poised"},"reason":"Ye Xingchen watches Starfall Telemetry Relay Core tremble under lunar shockwaves"}
+{"s":135,"e":"jiang_qingxue","set":{"posture":"lotus_channelling"},"reason":"Jiang Qingxue channels frost mist across Jiangnan Plaza"}
+{"s":143,"e":"jiang_qingxue","set":{"posture":"standing_aloof"},"reason":"Jiang Qingxue and Ye Xingchen brace under crushing lunar-edge pressure"}
+{"s":144,"e":"lu_chen","set":{"posture":"releasing_micro_aura"},"reason":"Lu Chen faces three Star-Generals beside Golden Stele and Decree Seal"}
+{"s":93,"e":"ye_xingchen","set":{"posture":"standing_poised"},"reason":"Ye Xingchen hovers poised in sky.astral_breach"}
+{"s":127,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen reads Heavenly Dao Simulator Interface"}

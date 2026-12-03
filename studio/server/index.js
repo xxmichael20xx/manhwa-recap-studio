@@ -1061,31 +1061,46 @@ function formatAppearance(appearance, fallbackRole = '') {
   return fallbackRole
 }
 
+function resolveDnaFields(entry) {
+  const token = entry.token || `@{${entry.name}}`
+  const fullDna = entry.visual_dna || entry.dna || entry.description || entry.dna_prompt_anchor || ''
+  const rawAnchor = (entry.dna_prompt_anchor || '').trim()
+  const hasRichAnchor = rawAnchor && !/^@\{[^}]+\}$/.test(rawAnchor)
+  const dnaAnchor = hasRichAnchor ? rawAnchor : (fullDna && fullDna !== token ? `${token}, ${fullDna}` : token)
+  return { dnaAnchor, fullDna, token }
+}
+
 function buildModelGenerationPrompt(item, format = '16:9 Full-Bleed Landscape', isItem = false) {
   if (item.generation_prompt) return item.generation_prompt
   if (item.generationPrompt) return item.generationPrompt
 
   const isLandscape = (format || '').includes('16:9') || (item.dna_prompt_anchor || '').includes('16:9')
-  const ratioPrefix = isLandscape 
-    ? '16:9 horizontal widescreen cinematic composition.' 
-    : 'Vertical 9:16 portrait.'
-  const ratioSuffix = isLandscape 
-    ? 'horizontal 16:9, widescreen, cinematic composition, edge-to-edge full bleed landscape, completely textless artwork, no speech bubbles, no words, no banners.' 
-    : 'vertical 9:16, completely textless artwork, no speech bubbles, no words, no banners.'
+  const ratioLabel = isLandscape ? 'horizontal 16:9 widescreen' : 'vertical 9:16 portrait'
 
+  const anchor = (item.dna_prompt_anchor || '').trim()
+  const anchorBody = anchor.replace(/^@\{[^}]+\},?\s*/, '').trim()
   let desc = ''
-  if (item.dna_prompt_anchor) {
-    desc = item.dna_prompt_anchor.replace(/^@\{[^}]+\},\s*/, '')
+  if (item.visual_dna || item.dna) {
+    desc = (item.visual_dna || item.dna).replace(/^@\{[^}]+\},?\s*/, '').trim()
+  } else if (anchorBody) {
+    desc = anchorBody
     if (desc.includes('horizontal 16:9') || desc.includes('vertical 9:16')) {
-      return `${ratioPrefix} ${desc}`
+      return `${ratioLabel} ${desc}`
     }
   } else if (!isItem && item.appearance) {
     desc = formatAppearance(item.appearance, item.role || '')
   } else {
-    desc = item.description || item.visual_dna || item.name
+    desc = item.description || item.name
   }
 
-  return `${ratioPrefix} ${item.name}, ${desc}. Dark fantasy action manhwa art style, sharp ink linework, high contrast cel shading, cinematic dramatic lighting, ${ratioSuffix}`
+  const kindStr = `${item.kind || ''} ${item.type || ''} ${item.category || ''}`.toLowerCase()
+  if (kindStr.includes('location') || kindStr.includes('zone')) {
+    return `${ratioLabel} environment establishing reference plate, completely unpopulated, zero humans, zero characters. ${desc}. Sharp black ink linework, vibrant cel shading, completely textless artwork, no speech bubbles, no watermarks.`
+  }
+  if (isItem || kindStr.includes('weapon') || kindStr.includes('item') || kindStr.includes('artifact') || kindStr.includes('relic')) {
+    return `${ratioLabel} prop still-life reference plate on a clean neutral studio background, completely unpopulated, zero humans, zero hands. ${desc}. Sharp black ink linework, vibrant cel shading, completely textless artwork, no labels, no borders.`
+  }
+  return `${ratioLabel} character reference plate on a clean neutral light-gray studio background, upright standing pose with arms relaxed at sides, empty hands, zero weapons, zero combat poses. ${desc}. Sharp black ink linework, vibrant cel shading, completely textless artwork, no speech bubbles, no borders.`
 }
 
 /**
@@ -1211,9 +1226,7 @@ app.get('/api/franchises/:franchiseId/character-models', async (req, res) => {
           hasPlate: diskExists,
           url: `/api/franchises/${franchiseId}/character-models/${plateFile}`,
           description: formatAppearance(c.appearance, c.role || ''),
-          dnaAnchor: c.dna_prompt_anchor || c.token || c.name,
-          fullDna: c.dna_prompt_anchor || '',
-          token: c.token || `@{${c.name}}`,
+          ...resolveDnaFields(c),
           generationPrompt: genPrompt,
           flowUuid: c.flowUuid || null,
           episodes: Array.isArray(c.episodes) ? c.episodes : []
@@ -1321,9 +1334,7 @@ app.get('/api/franchises/:franchiseId/character-models', async (req, res) => {
           hasPlate: diskExists,
           url: `/api/franchises/${franchiseId}/character-models/${plateFile}`,
           description: item.description || item.visual_dna || item.dna || `${item.name} (${categoryName})`,
-          dnaAnchor: item.dna_prompt_anchor || (item.dna ? (item.dna.startsWith('@{') ? item.dna : `@{${item.name}}, ${item.dna}`) : null) || item.token || `@{${item.name}}`,
-          fullDna: item.dna_prompt_anchor || item.visual_dna || item.dna || '',
-          token: item.token || `@{${item.name}}`,
+          ...resolveDnaFields(item),
           generationPrompt: buildModelGenerationPrompt(item, seriesFormat, true),
             flowUuid: item.flowUuid || null,
             episodes: Array.isArray(item.episodes) ? item.episodes : []
@@ -1460,25 +1471,42 @@ app.get('/api/franchises/:franchiseId/character-models', async (req, res) => {
 app.post('/api/franchises/:franchiseId/character-models/:modelId/upload-plate', async (req, res) => {
   try {
     const { franchiseId, modelId } = req.params
-    const { base64Data, filename: customFilename } = req.body
-    if (!base64Data) {
-      return res.status(400).json({ error: 'base64Data is required' })
+    const { base64Data, imageUrl, filename: customFilename } = req.body
+    if (!base64Data && !imageUrl) {
+      return res.status(400).json({ error: 'base64Data or imageUrl is required' })
     }
 
     const vaultDir = path.resolve(projectRoot, '01_Franchises', franchiseId, 'character_vault')
+    const zonesVaultDir = path.resolve(projectRoot, '01_Franchises', franchiseId, 'vault')
     const charFilesDir = path.resolve(projectRoot, '01_Franchises', franchiseId, '00_Characters')
     const modelsDir = path.resolve(projectRoot, '01_Franchises', franchiseId, '00_Series_Bible_and_Character_DNA', 'models')
     
     await fs.promises.mkdir(vaultDir, { recursive: true })
 
-    // Determine extension
+    let buffer = null
     let ext = 'jpg'
-    const match = base64Data.match(/^data:image\/([a-zA-Z0-9+]+);base64,/)
-    if (match) {
-      const sub = match[1].toLowerCase()
-      if (sub === 'png') ext = 'png'
-      else if (sub === 'webp') ext = 'webp'
-      else if (sub === 'jpeg' || sub === 'jpg') ext = 'jpg'
+
+    if (imageUrl && /^https?:\/\//i.test(imageUrl)) {
+      const imgRes = await fetch(imageUrl, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' }
+      })
+      if (!imgRes.ok) {
+        return res.status(400).json({ error: `Failed to fetch dragged image URL (HTTP ${imgRes.status})` })
+      }
+      const ctype = (imgRes.headers.get('content-type') || '').toLowerCase()
+      if (ctype.includes('png')) ext = 'png'
+      else if (ctype.includes('webp')) ext = 'webp'
+      buffer = Buffer.from(await imgRes.arrayBuffer())
+    } else {
+      const match = base64Data.match(/^data:image\/([a-zA-Z0-9+]+);base64,/)
+      if (match) {
+        const sub = match[1].toLowerCase()
+        if (sub === 'png') ext = 'png'
+        else if (sub === 'webp') ext = 'webp'
+        else if (sub === 'jpeg' || sub === 'jpg') ext = 'jpg'
+      }
+      const cleanBase64 = base64Data.replace(/^data:image\/\w+;base64,/, '')
+      buffer = Buffer.from(cleanBase64, 'base64')
     }
 
     // Lookup metadata in characters.json or items.json
@@ -1538,10 +1566,13 @@ app.post('/api/franchises/:franchiseId/character-models/:modelId/upload-plate', 
     }
 
     // Save image buffer to vaultDir
-    const cleanBase64 = base64Data.replace(/^data:image\/\w+;base64,/, '')
-    const buffer = Buffer.from(cleanBase64, 'base64')
     const targetPath = path.join(vaultDir, targetFilename)
     await fs.promises.writeFile(targetPath, buffer)
+
+    // Mirror to vault/ if it exists (required for location zone plates)
+    if (fs.existsSync(zonesVaultDir)) {
+      await fs.promises.writeFile(path.join(zonesVaultDir, targetFilename), buffer)
+    }
 
     // Mirror to 00_Characters if directory exists
     if (fs.existsSync(charFilesDir)) {

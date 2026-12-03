@@ -1,0 +1,181 @@
+{
+  "episodeId": "EP08",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-11-29T11:50:47.910Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": [
+      {
+        "from_scene": "IMG_001",
+        "to_scene": "IMG_086",
+        "lighting": "day_sunlit"
+      },
+      {
+        "from_scene": "IMG_087",
+        "to_scene": "IMG_128",
+        "lighting": "bright_morning_sunlight"
+      },
+      {
+        "from_scene": "IMG_129",
+        "to_scene": "IMG_134",
+        "lighting": "dusk"
+      },
+      {
+        "from_scene": "IMG_135",
+        "to_scene": "IMG_135",
+        "lighting": "night_floodlit"
+      },
+      {
+        "from_scene": "IMG_136",
+        "to_scene": "IMG_143",
+        "lighting": "dusk"
+      },
+      {
+        "from_scene": "IMG_144",
+        "to_scene": "IMG_152",
+        "lighting": "night_floodlit"
+      }
+    ]
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots",
+    "abyssal_spire_warden": "natural armored obsidian-and-basalt plating with crimson-veined shoulder spires",
+    "meridian_warped_gargoyle": "natural jagged basalt hide with amber meridian crystal growths and torn slate-stone wings",
+    "archmagister_cedric_thorne": "layered midnight-blue and gold astral vestments with high gold-embroidered collar, meridian astrolabe brooch, and dark tailored trousers",
+    "selena_hart": "tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings",
+    "magister_victor_krell": "immaculate obsidian-and-ash bureaucratic robes with silver-trimmed shoulder lapels, gold-rimmed spectacles, dark leather gloves, and black leather boots",
+    "crimson_rift_stalker": "natural obsidian-scaled hide with swept crimson crystal horns and pulsing crimson spine fissure",
+    "siphon_vein_crawler": "natural segmented basalt armor plates with amber crystal back spines",
+    "meridian_siphon_custodian": "riveted skeletal black-iron frame with faceless amber-slit helm"
+  },
+  "held_props": {
+    "illumination_calibration_orb": {
+      "canonical_name": "Illumination Calibration Orb",
+      "container": null,
+      "visual_form": "faceted fist-sized clear crystal sphere mounted on a precision brass ring stand with a dark oak base, emitting a warm golden internal glow, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "obsidian_core_archstaff": {
+      "canonical_name": "Obsidian Core Archstaff",
+      "container": null,
+      "visual_form": "single sleek forged black-obsidian archstaff with gilded bronze meridian inlays along the shaft and a twin-pronged obsidian-crescent crown cradling a faceted glowing crimson-amber core, centered vertically on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "floor_four_lower_strata": {
+      "canonical_name": "Floor Four Lower Strata",
+      "container": null,
+      "visual_form": "deep interior fourth-floor descent of the Imperial Rift Spire with cracked obsidian spiral ramps winding down a hollow basalt shaft, black basalt walls crusted with jagged amber meridian crystal growths, and erratically flickering amber-gold meridian veins, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ministry_counter_ward_seal": {
+      "canonical_name": "Ministry Counter-Ward Seal",
+      "container": null,
+      "visual_form": "single palm-sized octagonal silver-and-obsidian Ministry damping medallion engraved with glowing violet anti-magic runes, centered on neutral studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "hunter_gear_emporium": {
+      "canonical_name": "Hunter Gear Emporium",
+      "container": null,
+      "visual_form": "warm lantern-lit fantasy adventurer equipment shop interior, polished dark oak counters, glass potion shelves, forged-steel chestplate stands on stone pedestals, glowing enchanted weapon racks, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "c_rank_solo_gate_permit": {
+      "canonical_name": "C-Rank Solo Gate Permit",
+      "container": null,
+      "visual_form": "single rectangular gilded bronze-and-ivory Imperial metal pass plate engraved with a glowing amber meridian crest, centered on neutral studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "meridian_siphon_array": {
+      "canonical_name": "Meridian Siphon Array",
+      "container": null,
+      "visual_form": "ring of six tall black-iron pylons etched with faint angular black-iron Syndicate glyph carvings, linked by taut black-iron chains to a cracked central sun-quartz conduit crystal mounted on a squat basalt plinth, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "academy_hunter_archive": {
+      "canonical_name": "Academy Hunter Archive",
+      "container": null,
+      "visual_form": "quiet sunlit two-story stone and mahogany archive library lined with monster-core ledgers, illuminated reading tables, tall arched daylight windows, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_001",
+      "to_scene": "IMG_002",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_004",
+      "to_scene": "IMG_057",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_059",
+      "to_scene": "IMG_066",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_064",
+      "to_scene": "IMG_066",
+      "holder_id": "magister_victor_krell",
+      "prop_token": "@{Ministry Counter-Ward Seal}"
+    },
+    {
+      "from_scene": "IMG_068",
+      "to_scene": "IMG_078",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_080",
+      "to_scene": "IMG_086",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_088",
+      "to_scene": "IMG_094",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_096",
+      "to_scene": "IMG_097",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_099",
+      "to_scene": "IMG_138",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_140",
+      "to_scene": "IMG_150",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

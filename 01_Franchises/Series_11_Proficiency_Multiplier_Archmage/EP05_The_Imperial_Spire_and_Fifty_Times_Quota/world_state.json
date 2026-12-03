@@ -1,0 +1,139 @@
+{
+  "episodeId": "EP05_The_Imperial_Spire_and_Fifty_Times_Quota",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-11-29T04:07:02.429Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": [
+      {
+        "from_scene": "IMG_001",
+        "to_scene": "IMG_109",
+        "lighting": "day_sunlit"
+      },
+      {
+        "from_scene": "IMG_110",
+        "to_scene": "IMG_216",
+        "lighting": "bright_morning_sunlight"
+      }
+    ]
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots",
+    "selena_hart": "tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings",
+    "cinder_core_gargoyle": "natural jagged basalt hide and swept slate-stone wings",
+    "obsidian_spire_sentinel": "natural articulated obsidian-stone plating inlaid with bronze meridian runes",
+    "archmagister_cedric_thorne": "layered midnight-blue and gold astral vestments with high gold-embroidered collar, meridian astrolabe brooch, and dark tailored trousers"
+  },
+  "held_props": {
+    "ash_fang_core_staff": {
+      "canonical_name": "Ash-Fang Core Staff",
+      "container": null,
+      "visual_form": "forged dark-iron and obsidian mage staff crowned with curved slate-gray obsidian-stone crests cradling a glowing ash-amber mana core, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "c_rank_solo_gate_permit": {
+      "canonical_name": "C-Rank Solo Gate Permit",
+      "container": null,
+      "visual_form": "single rectangular gilded bronze-and-ivory Imperial metal pass plate engraved with a glowing amber meridian crest, centered on neutral studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_006",
+      "to_scene": "IMG_007",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{C-Rank Solo Gate Permit}"
+    },
+    {
+      "from_scene": "IMG_016",
+      "to_scene": "IMG_018",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_020",
+      "to_scene": "IMG_021",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_026",
+      "to_scene": "IMG_043",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_046",
+      "to_scene": "IMG_062",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_065",
+      "to_scene": "IMG_107",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_127",
+      "to_scene": "IMG_131",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_134",
+      "to_scene": "IMG_135",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{C-Rank Solo Gate Permit}"
+    },
+    {
+      "from_scene": "IMG_136",
+      "to_scene": "IMG_138",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_142",
+      "to_scene": "IMG_155",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_158",
+      "to_scene": "IMG_180",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_208",
+      "to_scene": "IMG_210",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_212",
+      "to_scene": "IMG_214",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

@@ -226,6 +226,26 @@ flowchart TD
   * **EP14: The Downfall of Patriarch Valerius**  
     *Karma:* Desperate to regain family standing, Valerius attempts a forbidden blood ritual to force a breakthrough, causing a catastrophic mana implosion in the capital. Michael neutralizes the fallout, saving thousands of innocent citizens while leaving Valerius permanently stripped of his core—a helpless mortal dependent on the world he once looked down upon.
 
+#### ⚔️ Act IV Vault Tokens (`EP11` – `EP14`)
+* **Characters & Allies / Antagonists:**
+  * `@{Michael Montrey (Frontier Commander)}` — Protagonist (Frontier Sovereign Commander phase, age fifteen in metadata). Messy raven-black hair, piercing glowing cyan eyes, midnight-navy imperial sovereign battle-archmage coat with silver-trimmed high collar and silver pauldrons over dark leather combat doublet.
+  * `@{Grand Marshal Adrian Sterling}` — Veteran Imperial Military Supreme Commander. Cropped steel-grey hair, weathered scarred jawline, piercing steel-blue eyes, ornate polished silver-and-gold breastplate over crimson arming doublet with flowing white-and-gold marshal cape.
+  * `@{Arch-Invoker Malakor}` — Dark Magocracy Vanguard Commander. Pale gaunt aristocratic face, swept-back ash-black hair with silver temples, glowing crimson-violet eyes, heavy charcoal-and-obsidian spiked war archmage vestments with crimson abyssal trim.
+* **Creatures & Siege Bosses:**
+  * `@{Abyssal Dread Ravager}` — Colossal twelve-foot quadruped horned obsidian-chitin abyssal siege beast with glowing violet fissure veins and twin curved bone-blade forelimbs.
+  * `@{Crimson Rune War Golem}` — Towering twenty-foot dark-iron and basalt magocracy siege automaton construct with pulsing crimson chest core and twin siege-hammer gauntlets.
+  * `@{Tier 10 Trial Sentinel}` — Colossal fourteen-foot astral starlight-and-alabaster sentinel construct guarding the White Library Inner Sanctum with four floating crystalline rune wings and crackling cyan-gold gauntleted fists.
+* **Weapons, Relics & Props:**
+  * `@{Abyssal Bone Scepter}` — Five-foot twisted obsidian-and-ivory bone war scepter crowned with a floating crimson abyssal crystal prism.
+  * `@{Sovereign Command Medallion}` — Heavy octagonal gold-and-sapphire imperial sovereign military command medallion embossed with an eagle and glowing cyan arcane circle.
+  * `@{Continental Frontier War Map}` — Massive carved dark-slate imperial tactical table inlaid with glowing cyan frontier ridge lines and pulsing crimson incursion crystals.
+* **Locations:**
+  * `@{Imperial War Council Chamber}` — Vaulted pale silver-granite imperial war council hall inside the citadel with tall arched gothic windows overlooking Bastion spires.
+  * `@{Northern Frontier Fortress}` — Towering pale grey granite border fortress and crenellated stone battlements perched along rugged rocky northern mountain crags under clear daylight.
+  * `@{Red Plains Frontier Trench}` — Expansive dry rust-crimson iron-rich earth battlefield bordered by jagged dark granite ridges and stone frontier trenchworks under clear daylight.
+  * `@{Northern Abyss Canyon Pass}` — Shadowed jagged dark-granite northern canyon staging pass choked with crimson war-beacon smoke under dusk sky.
+  * `@{White Library Inner Sanctum}` — Deepest pearlescent-white and starlight-sapphire vaulted astral rotunda at the heart of the White Dimension Library with floating alabaster monoliths and rotating celestial astrolabe rings.
+
 ---
 
 ### 🌌 Act V: The Three Hidden Pillars & The Magius Threshold (EP15 – EP17)
@@ -314,7 +334,23 @@ flowchart TD
     "@{Montrey Gilded Velvet Carriage}",
     "@{Platinum Crown Chest}",
     "@{Imperial Reinstatement Scroll}",
-    "@{Montrey Estate Grand Gates}"
+    "@{Montrey Estate Grand Gates}",
+    "@{Michael Montrey (Frontier Commander)}",
+    "@{Grand Marshal Adrian Sterling}",
+    "@{Arch-Invoker Malakor}",
+    "@{Abyssal Dread Ravager}",
+    "@{Crimson Rune War Golem}",
+    "@{Abyssal Bone Scepter}",
+    "@{Sovereign Command Medallion}",
+    "@{Continental Frontier War Map}",
+    "@{Imperial War Council Chamber}",
+    "@{Northern Frontier Fortress}",
+    "@{Red Plains Frontier Trench}",
+    "@{Northern Abyss Canyon Pass}",
+    "@{White Library Inner Sanctum}",
+    "@{Tier 10 Trial Sentinel}",
+    "@{Valerius Grand Citizen Plaza}",
+    "@{Crimson Blood Ritual Dais}"
   ],
   "vocabulary": {
     "diegeticScrolls": "ancient grimoires/spellbooks/scrolls",
@@ -325,7 +361,11 @@ flowchart TD
   "spatialEnclosures": {
     "Montrey_Appraisal_Hall": "Grand gothic appraisal hall of House Montrey built from pale silver granite, towering stained-glass windows, polished marble floor, and glowing blue mana sconces.",
     "Blackwood_Forest_Clearing": "Ancient mist-shrouded Blackwood frontier forest with towering dark ironwood trees, mossy roots, and dappled cold moonlight.",
-    "Rowan_Apothecary_Shop": "Warm rustic frontier apothecary workshop interior with cedar shelves lined with glass herb jars, copper alembics, and a polished oak counter."
+    "Rowan_Apothecary_Shop": "Warm rustic frontier apothecary workshop interior with cedar shelves lined with glass herb jars, copper alembics, and a polished oak counter.",
+    "Imperial_War_Council_Chamber": "Vaulted pale silver-granite imperial war council hall with arched gothic windows overlooking Bastion spires.",
+    "Northern_Frontier_Fortress": "Fortified grey stone northern frontier ramparts and watchtowers overlooking rocky mountain valley.",
+    "Red_Plains_Frontier_Trench": "Expansive dry rust-crimson earth and granite ridge battlefield scarred by defensive stone trenches.",
+    "Northern_Abyss_Canyon_Pass": "Shadowed jagged black granite canyon staging pass choked with drifting crimson war-beacon smoke."
   }
 }
 STUDIO_BIBLE_DIRECTIVES_END -->

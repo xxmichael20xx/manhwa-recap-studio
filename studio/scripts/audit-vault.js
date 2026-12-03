@@ -37,6 +37,9 @@ if (!fs.existsSync(franchiseDir)) {
 }
 
 const entitiesPath = path.join(franchiseDir, 'vault', 'entities.json')
+const zonesPath = path.join(franchiseDir, 'vault', 'zones.json')
+const franchiseJsonPath = path.join(franchiseDir, 'franchise.json')
+const rpgLedgerPath = path.join(franchiseDir, 'rpg_state_ledger.json')
 const charsPath = path.join(franchiseDir, 'character_vault', 'characters.json')
 const itemsPath = path.join(franchiseDir, 'character_vault', 'items.json')
 const flowPath = path.join(franchiseDir, 'character_vault', 'flow_entities.json')
@@ -54,7 +57,8 @@ const issues = {
   flowMissing: [],
   plates: [],
   clonedPlates: [],
-  bible: []
+  bible: [],
+  schemaGates: []
 }
 
 let modifiedFiles = []
@@ -73,7 +77,23 @@ const readJson = p => {
   }
 }
 
-// 1. Audit vault/entities.json
+// 1. Audit vault/entities.json + Pre-Script Schema Gates
+const franchiseJson = readJson(franchiseJsonPath) || {}
+const rawZones = readJson(zonesPath) || {}
+const seriesNumM = String(franchiseJson.id || franchiseId).match(/series_0*(\d+)/i)
+const seriesNum = seriesNumM ? parseInt(seriesNumM[1], 10) : 99
+const WEAPON_OR_HELD_RE = /\b(?:sword|rapier|greatsword|greatblade|greataxe|blade|staff|wand|dagger|spear|bow|longbow|axe|halberd|polearm|scythe|lance|hammer|shield|grimoire|tome)s?\b/i
+const MONSTER_NAME_RE = /\b(?:dire\s+wolf|ash\s+wolf|granite\s+golem|golem|wyrm|dragon|spider|slime|goblin|orc|titan|hydra|serpent|treant|beast|monster)\b/i
+const HUMAN_ROLE_RE = /\b(?:human|mage|knight|assassin|instructor|archmagister|lady|lord|commander|broker|doctor|protagonist|examiner|auditor)\b/i
+
+if ((seriesNum >= 10 || fs.existsSync(rpgLedgerPath)) && typeof franchiseJson.rpg_mechanics !== 'boolean') {
+  issues.schemaGates.push({
+    id: 'franchise.json',
+    name: 'franchise.json',
+    issue: 'Missing explicit boolean "rpg_mechanics" (true/false) in franchise.json'
+  })
+}
+
 const rawEntities = readJson(entitiesPath) || {}
 const entityList = Array.isArray(rawEntities) ? rawEntities : Object.entries(rawEntities).map(([id, val]) => ({ id, ...val }))
 
@@ -81,6 +101,49 @@ for (const ent of entityList) {
   const dna = (ent.dna || ent.dna_prompt_anchor || '').trim()
   const isChar = ent.kind === 'character'
   const outfits = ent.outfits ? Object.values(ent.outfits).join(' ') : ''
+
+  if (isChar && MONSTER_NAME_RE.test(ent.name || '') && !HUMAN_ROLE_RE.test(`${ent.description || ''} ${dna}`)) {
+    issues.schemaGates.push({
+      id: ent.id,
+      name: ent.name || ent.id,
+      issue: 'Non-human monster/creature misclassified as "kind": "character" — must use "kind": "creature"'
+    })
+  }
+  if ((isChar || ent.kind === 'creature') && /\bempty\s+(?:hands|hip\s+sheaths?|sheaths?|scabbards?)\b/i.test(`${dna} ${outfits}`)) {
+    issues.schemaGates.push({
+      id: ent.id,
+      name: ent.name || ent.id,
+      issue: 'Permanent dna/outfits hardcodes "empty hands" or "empty sheaths" — move to dynamic Layer 5 guard to prevent C15 traps'
+    })
+  }
+  if (ent.kind === 'item' && seriesNum >= 11) {
+    if (!['handheld', 'stationary'].includes(String(ent.placement || '').toLowerCase())) {
+      issues.schemaGates.push({
+        id: ent.id,
+        name: ent.name || ent.id,
+        issue: 'Item entity missing explicit "placement" ("handheld" or "stationary")'
+      })
+    } else if (ent.placement === 'handheld' && seriesNum >= 12 && WEAPON_OR_HELD_RE.test(ent.name || '') && !ent.owner) {
+      issues.schemaGates.push({
+        id: ent.id,
+        name: ent.name || ent.id,
+        issue: 'Handheld weapon/tool missing explicit "owner" (or "shared") in vault/entities.json'
+      })
+    } else if (ent.placement === 'stationary' && seriesNum >= 12 && !String(ent.scene_anchor || '').trim()) {
+      issues.schemaGates.push({
+        id: ent.id,
+        name: ent.name || ent.id,
+        issue: 'Stationary prop missing concise "scene_anchor" (10-15 words)'
+      })
+    }
+  }
+  if (franchiseJson.dual_world === true && (isChar || ent.kind === 'creature') && !ent.world_layer) {
+    issues.schemaGates.push({
+      id: ent.id,
+      name: ent.name || ent.id,
+      issue: 'Dual-world entity missing "world_layer" ("irl_2026", "vr_fantasy", "shared", or "merged")'
+    })
+  }
 
   if (!dna) {
     issues.entities.push({ id: ent.id, name: ent.name || ent.id, issue: 'Missing DNA string' })
@@ -130,6 +193,15 @@ for (const ent of entityList) {
         issue: 'Weapon DNA mixes two-handed/colossal scale with one-handed/lightweight wording'
       })
     }
+  }
+
+  // Singular Visual Entity Rule: flag quantity multipliers in visual entity names
+  if (['character', 'creature', 'item'].includes(ent.kind) && /\b(?:Twin|Dual|Pair|Double)\b/i.test(ent.name || '')) {
+    issues.schemaGates.push({
+      id: ent.id,
+      name: ent.name || ent.id,
+      issue: `Entity name "${ent.name}" contains a quantity multiplier (Twin/Dual/Pair/Double) — use singular entity name + dual_wield/scriptAliases`
+    })
   }
 }
 
@@ -190,6 +262,14 @@ for (const c of charList) {
     issues.characters.push({ id: c.id, name: c.name || c.id, issue: 'Missing DNA / dna_prompt_anchor' })
   } else if (dna.length < 25) {
     issues.characters.push({ id: c.id, name: c.name || c.id, issue: `Short DNA (${dna.length} chars)` })
+  }
+  if (/^@\{[^}]+\}$/.test((c.dna_prompt_anchor || '').trim())) {
+    if (autoFix && (c.visual_dna || c.dna)) {
+      c.dna_prompt_anchor = `${c.token || `@{${c.name}}`}, ${c.visual_dna || c.dna}`
+      charsModified = true
+    } else {
+      issues.characters.push({ id: c.id, name: c.name || c.id, issue: 'Bare-token dna_prompt_anchor (missing visual description)' })
+    }
   }
 
   if (!plateExists) {
@@ -284,6 +364,14 @@ for (const it of itemsList) {
   }
 
   // Auto-Fix: Normalise 4-field DNA schema
+  if (/^@\{[^}]+\}$/.test((it.dna_prompt_anchor || '').trim())) {
+    if (autoFix && (it.visual_dna || it.dna || it.description)) {
+      it.dna_prompt_anchor = `${it.token || `@{${it.name}}`}, ${it.visual_dna || it.dna || it.description}`
+      itemsModified = true
+    } else {
+      issues.items.push({ id: it.id, name: it.name || it.id, issue: 'Bare-token dna_prompt_anchor (missing visual description)' })
+    }
+  }
   if (autoFix) {
     const bestDna = it.dna_prompt_anchor || it.dna || it.visual_dna || it.description || ''
     const bestDesc = it.description || it.visual_dna || (it.dna ? it.dna.replace(/^@\{[^}]+\},\s*/, '') : '') || it.name
@@ -444,6 +532,33 @@ if (fs.existsSync(biblePath)) {
   }
 }
 
+// 4a. Audit vault/zones.json schema invariants
+const zoneEntries = Array.isArray(rawZones) ? rawZones : Object.entries(rawZones).map(([id, val]) => ({ id, ...val }))
+for (const z of zoneEntries) {
+  const zBlob = `${z.id || ''} ${z.name || ''} ${z.canon || ''}`.toLowerCase()
+  if (/\b(?:subterranean|underground|cavern|crypt|tomb|sewer|dungeon\s+vault)\b/.test(zBlob) && String(z.lighting || '').toLowerCase() === 'day_sunlit') {
+    issues.schemaGates.push({
+      id: z.id || z.name,
+      name: z.name || z.id,
+      issue: 'Subterranean/underground zone cannot use "lighting": "day_sunlit"'
+    })
+  }
+  if (seriesNum >= 12 && !String(z.scene_anchor || '').trim()) {
+    issues.schemaGates.push({
+      id: z.id || z.name,
+      name: z.name || z.id,
+      issue: 'Zone missing concise "scene_anchor" (10-15 words)'
+    })
+  }
+  if (franchiseJson.dual_world === true && !z.world_layer) {
+    issues.schemaGates.push({
+      id: z.id || z.name,
+      name: z.name || z.id,
+      issue: 'Dual-world zone missing "world_layer" ("irl_2026", "vr_fantasy", "shared", or "merged")'
+    })
+  }
+}
+
 // Execute Auto-Fix File Writes
 if (autoFix) {
   if (charsModified) {
@@ -467,7 +582,8 @@ const totalIssues =
   issues.flowMissing.length +
   issues.plates.length +
   issues.clonedPlates.length +
-  issues.bible.length
+  issues.bible.length +
+  issues.schemaGates.length
 
 if (jsonOnly) {
   console.log(JSON.stringify({ franchiseId, clean: totalIssues === 0, totalIssues, issues, modifiedFiles }, null, 2))
@@ -530,6 +646,10 @@ if (totalIssues === 0) {
   if (issues.bible.length > 0) {
     console.log(`\n  \x1b[33mTokens Missing from Series_Bible.md (${issues.bible.length}):\x1b[0m`)
     issues.bible.forEach(i => console.log(`    - ${i.name} (${i.token})`))
+  }
+  if (issues.schemaGates.length > 0) {
+    console.log(`\n  \x1b[31mPre-Script RPG / Vault Schema Gate Violations (${issues.schemaGates.length}):\x1b[0m`)
+    issues.schemaGates.forEach(i => console.log(`    - ${i.name} (${i.id}): ${i.issue}`))
   }
   if (!autoFix) {
     console.log(`\n\x1b[36m[TIP]\x1b[0m Run with '--fix' to automatically normalise missing dual-keys:`)

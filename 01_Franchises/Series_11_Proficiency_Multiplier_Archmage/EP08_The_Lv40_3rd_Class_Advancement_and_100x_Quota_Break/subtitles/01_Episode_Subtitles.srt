@@ -1,0 +1,3159 @@
+1
+00:00:00,100 --> 00:00:01,950
+Evan Mercer stands at the threshold of the
+
+2
+00:00:01,963 --> 00:00:03,213
+Spire's fourth floor,
+
+3
+00:00:03,388 --> 00:00:06,063
+his obsidian staff humming with steady blue light.
+
+4
+00:00:06,825 --> 00:00:09,188
+The air down here tastes like burnt ozone
+
+5
+00:00:09,200 --> 00:00:10,213
+and cracked stone.
+
+6
+00:00:11,092 --> 00:00:13,905
+A translucent blue status window flickers in front
+
+7
+00:00:13,917 --> 00:00:14,755
+of his eyes.
+
+8
+00:00:15,517 --> 00:00:17,967
+Four thousand eight hundred and twenty casts.
+
+9
+00:00:18,730 --> 00:00:20,617
+Only one hundred and eighty more before the
+
+10
+00:00:20,630 --> 00:00:22,792
+hundred-times multiplier unlocks.
+
+11
+00:00:23,668 --> 00:00:26,206
+Ahead, the lower strata cavern opens into a
+
+12
+00:00:26,218 --> 00:00:28,531
+vast, pillared hall of dark basalt.
+
+13
+00:00:29,293 --> 00:00:32,206
+Unstable violet veins pulse along the distant floor,
+
+14
+00:00:32,393 --> 00:00:34,331
+feeding raw mana into the chamber.
+
+15
+00:00:35,212 --> 00:00:36,550
+At the far end of the hall,
+
+16
+00:00:36,650 --> 00:00:39,037
+a towering armored guardian rises from its stone
+
+17
+00:00:39,050 --> 00:00:39,700
+pedestal.
+
+18
+00:00:40,462 --> 00:00:42,962
+Its hollow visor ignites with crimson fire as
+
+19
+00:00:42,975 --> 00:00:44,062
+it locks onto Evan.
+
+20
+00:00:44,932 --> 00:00:46,832
+Before the boss even takes a step,
+
+21
+00:00:46,957 --> 00:00:49,370
+two warped stone gargoyles drop from the ceiling
+
+22
+00:00:49,382 --> 00:00:50,070
+rafters.
+
+23
+00:00:50,832 --> 00:00:52,945
+Their jagged wings tear through the heavy air
+
+24
+00:00:52,957 --> 00:00:55,457
+as they dive straight for Evan's blind spot.
+
+25
+00:00:56,332 --> 00:00:58,520
+Evan plants his boots and sweeps his staff
+
+26
+00:00:58,532 --> 00:01:00,457
+in a tight arc without uttering a single
+
+27
+00:01:00,470 --> 00:01:01,082
+syllable.
+
+28
+00:01:01,845 --> 00:01:04,520
+Three condensed wind blades erupt from the iron-capped
+
+29
+00:01:04,532 --> 00:01:07,270
+end, slicing through the lead gargoyle's wing.
+
+30
+00:01:08,140 --> 00:01:11,165
+The second gargoyle lunges with stone claws outstretched,
+
+31
+00:01:11,253 --> 00:01:13,590
+but Evan sidesteps behind a basalt pillar.
+
+32
+00:01:14,353 --> 00:01:16,415
+He slams his staff against the ground,
+
+33
+00:01:16,503 --> 00:01:18,603
+raising a jagged stone spike that skewers the
+
+34
+00:01:18,615 --> 00:01:19,653
+beast mid-lunge
+
+35
+00:01:20,524 --> 00:01:23,112
+Both gargoyles shatter into glowing mana dust,
+
+36
+00:01:23,312 --> 00:01:25,312
+their cores clattering across the stone.
+
+37
+00:01:26,074 --> 00:01:27,687
+Evan doesn't pause to collect them;
+
+38
+00:01:27,849 --> 00:01:29,574
+his eyes are already fixed on the main
+
+39
+00:01:29,587 --> 00:01:30,149
+threat.
+
+40
+00:01:31,012 --> 00:01:33,125
+The Abyssal Spire Warden steps forward,
+
+41
+00:01:33,287 --> 00:01:35,862
+each heavy footfall cracking the basalt tiles beneath
+
+42
+00:01:35,875 --> 00:01:36,225
+it.
+
+43
+00:01:36,987 --> 00:01:38,012
+Level forty.
+
+44
+00:01:38,775 --> 00:01:41,400
+The exact wall where second-class mages are supposed
+
+45
+00:01:41,412 --> 00:01:42,400
+to hit their limit.
+
+46
+00:01:43,276 --> 00:01:45,564
+Evan raises his staff and fires a rapid
+
+47
+00:01:45,576 --> 00:01:47,539
+volley of five arcane bolts to test the
+
+48
+00:01:47,551 --> 00:01:48,989
+guardian's defenses.
+
+49
+00:01:49,751 --> 00:01:52,164
+Blue light streaks across the hall like incoming
+
+50
+00:01:52,176 --> 00:01:52,776
+artillery.
+
+51
+00:01:53,644 --> 00:01:56,044
+The Warden doesn't even raise its greatsword.
+
+52
+00:01:56,807 --> 00:01:59,769
+A dark violet barrier flares around its chestplate,
+
+53
+00:01:59,844 --> 00:02:01,882
+absorbing all five bolts with a dull,
+
+54
+00:02:01,982 --> 00:02:03,019
+metallic chime.
+
+55
+00:02:03,892 --> 00:02:05,242
+Evan narrows his eyes,
+
+56
+00:02:05,292 --> 00:02:07,480
+reading the shimmer on the barrier's surface.
+
+57
+00:02:08,242 --> 00:02:10,780
+It's drawing power directly from the meridian veins
+
+58
+00:02:10,792 --> 00:02:12,280
+pulsing beneath the floor.
+
+59
+00:02:13,156 --> 00:02:15,631
+The guardian swings its massive blade downward,
+
+60
+00:02:15,731 --> 00:02:17,831
+sending a crescent wave of dark energy tearing
+
+61
+00:02:17,844 --> 00:02:18,906
+across the chamber.
+
+62
+00:02:19,669 --> 00:02:21,994
+The shockwave carves a deep trench straight through
+
+63
+00:02:22,006 --> 00:02:23,081
+the basalt floor.
+
+64
+00:02:23,956 --> 00:02:25,069
+Evan leaps backward,
+
+65
+00:02:25,194 --> 00:02:27,331
+channeling a wind step to clear the collapsing
+
+66
+00:02:27,344 --> 00:02:27,931
+stone.
+
+67
+00:02:28,694 --> 00:02:30,794
+Debris rains down around him as he lands
+
+68
+00:02:30,806 --> 00:02:32,731
+lightly on an intact pillar base.
+
+69
+00:02:33,604 --> 00:02:35,754
+His status panel updates in the corner of
+
+70
+00:02:35,767 --> 00:02:36,429
+his vision.
+
+71
+00:02:37,192 --> 00:02:38,642
+Every spell he casts,
+
+72
+00:02:38,842 --> 00:02:40,104
+even a basic dodge,
+
+73
+00:02:40,217 --> 00:02:43,179
+pushes his proficiency counter closer to the five-thousand
+
+74
+00:02:43,192 --> 00:02:43,704
+mark.
+
+75
+00:02:44,572 --> 00:02:46,560
+Instead of aiming at the Warden's chest,
+
+76
+00:02:46,697 --> 00:02:48,810
+Evan points his staff at the glowing meridian
+
+77
+00:02:48,822 --> 00:02:50,497
+vein feeding its left heel.
+
+78
+00:02:51,260 --> 00:02:53,885
+He fires a concentrated fire lance straight into
+
+79
+00:02:53,897 --> 00:02:54,547
+the floor.
+
+80
+00:02:55,420 --> 00:02:57,558
+The fire lance detonates against the stone,
+
+81
+00:02:57,570 --> 00:02:59,370
+severing the violet vein in a shower of
+
+82
+00:02:59,383 --> 00:03:00,095
+sparks.
+
+83
+00:03:00,858 --> 00:03:02,933
+The Warden's barrier flickers violently,
+
+84
+00:03:03,083 --> 00:03:04,983
+losing half its glow in an instant.
+
+85
+00:03:05,860 --> 00:03:08,935
+Enraged, the guardian charges forward with terrifying
+
+86
+00:03:08,948 --> 00:03:10,260
+speed for its size.
+
+87
+00:03:11,023 --> 00:03:13,035
+Its heavy armor groans as it closes the
+
+88
+00:03:13,048 --> 00:03:15,198
+distance in three thunderous strides.
+
+89
+00:03:16,060 --> 00:03:17,298
+Evan doesn't retreat.
+
+90
+00:03:18,060 --> 00:03:20,410
+He grips his obsidian staff with both hands
+
+91
+00:03:20,423 --> 00:03:21,598
+and slams it down,
+
+92
+00:03:21,685 --> 00:03:23,998
+erecting a layered stone wall between himself and
+
+93
+00:03:24,010 --> 00:03:25,123
+the charging boss.
+
+94
+00:03:25,996 --> 00:03:28,634
+The Warden's greatsword smashes straight through the stone
+
+95
+00:03:28,646 --> 00:03:31,259
+wall, blasting chunks of rock across the hall.
+
+96
+00:03:32,021 --> 00:03:33,234
+Dust billows outward,
+
+97
+00:03:33,346 --> 00:03:35,084
+swallowing the center of the arena.
+
+98
+00:03:35,956 --> 00:03:37,769
+Evan bursts out of the dust cloud to
+
+99
+00:03:37,781 --> 00:03:38,756
+the boss's flank,
+
+100
+00:03:38,881 --> 00:03:42,081
+already weaving three chantless circles around his staff.
+
+101
+00:03:42,844 --> 00:03:44,994
+He unleashes a triple-layered wind cutter at the
+
+102
+00:03:45,006 --> 00:03:45,981
+weakened barrier.
+
+103
+00:03:46,852 --> 00:03:49,240
+The wind blades shriek against the violet shield,
+
+104
+00:03:49,340 --> 00:03:51,702
+carving deep cracks into the magic shell.
+
+105
+00:03:52,465 --> 00:03:54,152
+The Warden staggers half a step,
+
+106
+00:03:54,240 --> 00:03:56,252
+its crimson visor flaring brighter.
+
+107
+00:03:57,124 --> 00:03:58,999
+Evan lands twenty paces back,
+
+108
+00:03:59,137 --> 00:04:01,187
+his breathing steady despite the heat.
+
+109
+00:04:01,949 --> 00:04:03,924
+He's burned through a third of his mana,
+
+110
+00:04:03,949 --> 00:04:06,099
+but the boss's pattern is already clear.
+
+111
+00:04:06,964 --> 00:04:09,227
+The Warden raises its greatsword high above its
+
+112
+00:04:09,239 --> 00:04:12,077
+head, drawing power from every remaining meridian vein
+
+113
+00:04:12,089 --> 00:04:12,752
+in the room.
+
+114
+00:04:13,514 --> 00:04:15,339
+The real fight is about to begin.
+
+115
+00:04:16,204 --> 00:04:18,704
+The guardian brings its greatsword crashing down,
+
+116
+00:04:18,767 --> 00:04:21,817
+unleashing a radial shockwave of dark violet force.
+
+117
+00:04:22,579 --> 00:04:24,854
+Stone pillars along the perimeter groan and crack
+
+118
+00:04:24,867 --> 00:04:26,067
+under the sudden pressure.
+
+119
+00:04:26,932 --> 00:04:28,957
+Evan channels a burst of wind beneath his
+
+120
+00:04:28,970 --> 00:04:32,032
+boots, launching himself onto a high basalt ledge.
+
+121
+00:04:32,795 --> 00:04:35,345
+The shockwave passes harmlessly underneath him,
+
+122
+00:04:35,445 --> 00:04:37,645
+shattering the pillar base he just vacated.
+
+123
+00:04:38,524 --> 00:04:39,874
+From the elevated perch,
+
+124
+00:04:39,987 --> 00:04:42,049
+Evan aims his staff downward and fires a
+
+125
+00:04:42,062 --> 00:04:44,312
+rapid stream of twelve arcane bolts.
+
+126
+00:04:45,074 --> 00:04:46,474
+He isn't aiming for damage;
+
+127
+00:04:46,624 --> 00:04:48,949
+he's targeting the remaining floor veins.
+
+128
+00:04:49,828 --> 00:04:52,216
+Each bolt detonates along the basalt floor,
+
+129
+00:04:52,416 --> 00:04:55,578
+snapping three more meridian conduits in rapid succession.
+
+130
+00:04:56,341 --> 00:04:58,691
+The violet glow feeding the Warden's armor dims
+
+131
+00:04:58,703 --> 00:04:59,453
+noticeably.
+
+132
+00:05:00,316 --> 00:05:02,579
+Three more warped gargoyles peel off the upper
+
+133
+00:05:02,591 --> 00:05:05,241
+cavern walls, screeching as they dive toward Evan's
+
+134
+00:05:05,254 --> 00:05:05,754
+ledge.
+
+135
+00:05:06,516 --> 00:05:09,141
+The boss is summoning reinforcements to protect its
+
+136
+00:05:09,154 --> 00:05:10,191
+power lines.
+
+137
+00:05:11,068 --> 00:05:13,331
+Evan spins his staff in a tight circle,
+
+138
+00:05:13,431 --> 00:05:15,856
+conjuring a swirling ring of blue fire around
+
+139
+00:05:15,868 --> 00:05:16,493
+the ledge.
+
+140
+00:05:17,256 --> 00:05:19,543
+The first two gargoyles fly straight into the
+
+141
+00:05:19,556 --> 00:05:21,043
+flames and detonate mid-air
+
+142
+00:05:21,916 --> 00:05:24,204
+The third gargoyle banks hard and swipes at
+
+143
+00:05:24,216 --> 00:05:25,391
+Evan's left shoulder.
+
+144
+00:05:26,154 --> 00:05:28,079
+Evan ducks under the claws and drives the
+
+145
+00:05:28,091 --> 00:05:30,241
+flat iron-capped end of his staff into its
+
+146
+00:05:30,254 --> 00:05:32,329
+chest, blasting it off the ledge.
+
+147
+00:05:33,196 --> 00:05:35,871
+The status window chimes softly in his vision.
+
+148
+00:05:36,634 --> 00:05:39,146
+Four thousand nine hundred and ten casts.
+
+149
+00:05:39,909 --> 00:05:41,059
+Ninety more to go,
+
+150
+00:05:41,196 --> 00:05:43,271
+and his mana pool is hovering just above
+
+151
+00:05:43,284 --> 00:05:44,309
+forty percent.
+
+152
+00:05:45,172 --> 00:05:47,922
+Below, the Abyssal Spire Warden slams its fist
+
+153
+00:05:47,935 --> 00:05:49,772
+against the ledge's supporting column.
+
+154
+00:05:50,535 --> 00:05:52,897
+Massive cracks race upward through the basalt,
+
+155
+00:05:52,997 --> 00:05:55,647
+threatening to bring the entire perch crashing down.
+
+156
+00:05:56,524 --> 00:05:58,549
+Evan leaps off the crumbling stone before it
+
+157
+00:05:58,562 --> 00:06:01,974
+collapses, dropping straight toward the Warden's blind side.
+
+158
+00:06:02,737 --> 00:06:05,187
+He channels a fire lance mid-fall hurling it
+
+159
+00:06:05,199 --> 00:06:06,637
+at the boss's neck joint.
+
+160
+00:06:07,516 --> 00:06:09,429
+The Warden twists just in time,
+
+161
+00:06:09,504 --> 00:06:11,941
+catching the fire lance on its heavy pauldrons.
+
+162
+00:06:12,704 --> 00:06:14,054
+Scorched metal hisses,
+
+163
+00:06:14,129 --> 00:06:16,691
+and the weakened violet barrier finally shatters into
+
+164
+00:06:16,704 --> 00:06:17,816
+fading sparks.
+
+165
+00:06:18,700 --> 00:06:19,938
+Its shield is gone.
+
+166
+00:06:20,700 --> 00:06:22,100
+Evan lands in a crouch,
+
+167
+00:06:22,125 --> 00:06:25,050
+immediately chaining five rapid-fire wind blades at the
+
+168
+00:06:25,063 --> 00:06:27,450
+exposed seams of the guardian's knee armor.
+
+169
+00:06:28,324 --> 00:06:30,387
+The blades bite deep into the dark metal,
+
+170
+00:06:30,487 --> 00:06:32,999
+forcing the towering guardian onto one knee.
+
+171
+00:06:33,762 --> 00:06:36,362
+A metallic groan echoes through the cavernous hall.
+
+172
+00:06:37,228 --> 00:06:40,003
+Even wounded, the Warden refuses to yield.
+
+173
+00:06:40,766 --> 00:06:43,528
+It sweeps its greatsword horizontally at waist height,
+
+174
+00:06:43,603 --> 00:06:45,866
+forcing Evan to backflip out of range.
+
+175
+00:06:46,732 --> 00:06:49,282
+Evan touches down and immediately casts a pair
+
+176
+00:06:49,295 --> 00:06:51,882
+of stone shackles around the Warden's ankles.
+
+177
+00:06:52,645 --> 00:06:54,470
+He follows up with a barrage of arcane
+
+178
+00:06:54,482 --> 00:06:56,095
+bolts to keep the boss pinned.
+
+179
+00:06:56,956 --> 00:06:59,581
+Four thousand nine hundred and sixty casts.
+
+180
+00:07:00,344 --> 00:07:02,094
+His mana is dropping fast,
+
+181
+00:07:02,219 --> 00:07:04,219
+and the Warden is already shattering the stone
+
+182
+00:07:04,231 --> 00:07:06,169
+shackles with sheer brute strength.
+
+183
+00:07:07,036 --> 00:07:09,361
+The guardian wrenches its legs free and lunges
+
+184
+00:07:09,374 --> 00:07:11,611
+forward, its crimson visor blazing.
+
+185
+00:07:12,374 --> 00:07:14,799
+It swings its greatsword in a relentless three-hit
+
+186
+00:07:14,811 --> 00:07:16,486
+combo that tears up the floor.
+
+187
+00:07:17,356 --> 00:07:19,819
+Evan weaves between the massive strikes using short
+
+188
+00:07:19,831 --> 00:07:20,706
+wind bursts,
+
+189
+00:07:20,869 --> 00:07:22,856
+each step counting as another cast.
+
+190
+00:07:23,619 --> 00:07:26,269
+He fires point-blank arcane sparks into the boss's
+
+191
+00:07:26,281 --> 00:07:27,919
+visor to disrupt its aim.
+
+192
+00:07:28,780 --> 00:07:30,280
+Blinded for a split second,
+
+193
+00:07:30,393 --> 00:07:32,768
+the Warden's final downward cleave misses Evan by
+
+194
+00:07:32,780 --> 00:07:33,493
+inches.
+
+195
+00:07:34,255 --> 00:07:36,480
+The blade buries itself deep into the basalt
+
+196
+00:07:36,493 --> 00:07:36,968
+floor,
+
+197
+00:07:37,118 --> 00:07:38,043
+wedging tight.
+
+198
+00:07:38,908 --> 00:07:40,133
+This is his opening.
+
+199
+00:07:40,896 --> 00:07:42,258
+Evan plants both feet,
+
+200
+00:07:42,358 --> 00:07:44,033
+raises his obsidian staff,
+
+201
+00:07:44,158 --> 00:07:46,883
+and begins stacking rapid chantless circles one after
+
+202
+00:07:46,896 --> 00:07:47,433
+another.
+
+203
+00:07:48,316 --> 00:07:50,666
+Four thousand nine hundred and ninety-five
+
+204
+00:07:51,429 --> 00:07:53,679
+Four thousand nine hundred and ninety-eight
+
+205
+00:07:54,441 --> 00:07:55,604
+Five thousand.
+
+206
+00:07:56,476 --> 00:07:58,801
+A blinding golden chime rings out inside his
+
+207
+00:07:58,814 --> 00:08:00,914
+mind as the status window flashes.
+
+208
+00:08:01,676 --> 00:08:03,201
+Quota milestone reached.
+
+209
+00:08:03,964 --> 00:08:07,164
+The hundred-times proficiency multiplier is now active.
+
+210
+00:08:08,044 --> 00:08:10,632
+The level forty cap shatters like thin glass.
+
+211
+00:08:11,394 --> 00:08:13,832
+A surge of pure mana floods Evan's channels,
+
+212
+00:08:13,957 --> 00:08:16,719
+instantly refilling his exhausted reserves and pushing him
+
+213
+00:08:16,732 --> 00:08:18,932
+straight into third-class advancement.
+
+214
+00:08:19,804 --> 00:08:21,842
+The Warden rips its greatsword free from the
+
+215
+00:08:21,854 --> 00:08:22,904
+floor and charges,
+
+216
+00:08:23,029 --> 00:08:25,129
+sensing the sudden spike in Evan's power.
+
+217
+00:08:25,892 --> 00:08:26,954
+It's too late.
+
+218
+00:08:27,820 --> 00:08:29,758
+Evan doesn't retreat a single step.
+
+219
+00:08:30,520 --> 00:08:33,520
+Three interlocking azure mana rings snap into existence
+
+220
+00:08:33,533 --> 00:08:35,195
+around his obsidian staff,
+
+221
+00:08:35,295 --> 00:08:37,245
+spinning faster than the eye can follow.
+
+222
+00:08:38,116 --> 00:08:39,591
+Third-circle magic.
+
+223
+00:08:40,354 --> 00:08:42,979
+His first true third-class spell condenses into a
+
+224
+00:08:42,991 --> 00:08:45,479
+razor-thin spear of compressed sapphire light at the
+
+225
+00:08:45,491 --> 00:08:46,391
+staff's end.
+
+226
+00:08:47,260 --> 00:08:48,973
+Evan thrusts the staff forward,
+
+227
+00:08:49,085 --> 00:08:51,435
+firing the sapphire lance straight down the center
+
+228
+00:08:51,448 --> 00:08:52,160
+of the hall.
+
+229
+00:08:52,923 --> 00:08:54,635
+The air cracks with a sonic boom as
+
+230
+00:08:54,648 --> 00:08:56,635
+it tears toward the charging boss.
+
+231
+00:08:57,508 --> 00:09:00,071
+The Warden raises its massive greatsword to block,
+
+232
+00:09:00,183 --> 00:09:01,821
+just as it has done a hundred times
+
+233
+00:09:01,833 --> 00:09:02,446
+before.
+
+234
+00:09:03,208 --> 00:09:05,558
+The sapphire lance punches straight through the dark
+
+235
+00:09:05,571 --> 00:09:07,558
+steel like it's made of dry paper.
+
+236
+00:09:08,428 --> 00:09:09,553
+A heartbeat later,
+
+237
+00:09:09,566 --> 00:09:12,316
+the lance pierces the guardian's chestplate and detonates
+
+238
+00:09:12,328 --> 00:09:13,553
+from the inside out.
+
+239
+00:09:14,316 --> 00:09:16,691
+Blinding blue light erupts through every seam in
+
+240
+00:09:16,703 --> 00:09:17,366
+its armor.
+
+241
+00:09:18,244 --> 00:09:21,357
+The Abyssal Spire Warden freezes mid-stride its crimson
+
+242
+00:09:21,369 --> 00:09:24,257
+visor flickering once before going completely dark.
+
+243
+00:09:25,019 --> 00:09:27,857
+Its towering frame collapses onto the basalt floor,
+
+244
+00:09:27,994 --> 00:09:29,719
+shattering into glowing ash.
+
+245
+00:09:30,580 --> 00:09:33,818
+A cascade of golden notifications fills Evan's vision.
+
+246
+00:09:34,580 --> 00:09:36,655
+Floor four guardian defeated solo.
+
+247
+00:09:37,418 --> 00:09:39,068
+Level forty-one reached.
+
+248
+00:09:39,830 --> 00:09:41,855
+Third-class advancement complete.
+
+249
+00:09:42,724 --> 00:09:45,024
+Silence settles over the ruined basalt hall as
+
+250
+00:09:45,037 --> 00:09:47,262
+the last embers of the guardian fade away.
+
+251
+00:09:48,024 --> 00:09:49,449
+Evan lowers his staff,
+
+252
+00:09:49,562 --> 00:09:52,337
+feeling the vastly expanded mana capacity humming through
+
+253
+00:09:52,349 --> 00:09:53,249
+his veins.
+
+254
+00:09:54,124 --> 00:09:55,887
+He walks over to the pile of glowing
+
+255
+00:09:55,899 --> 00:09:57,274
+ash and picks up a dense,
+
+256
+00:09:57,337 --> 00:10:00,074
+fist-sized obsidian core pulsing with clean energy.
+
+257
+00:10:00,837 --> 00:10:02,637
+Floor four is officially cleared.
+
+258
+00:10:03,508 --> 00:10:04,946
+Behind the shattered pedestal,
+
+259
+00:10:05,071 --> 00:10:06,983
+the heavy stone archway leading back to the
+
+260
+00:10:06,996 --> 00:10:08,683
+surface lift grinds open.
+
+261
+00:10:09,446 --> 00:10:11,646
+Warm daylight spills down the stairwell,
+
+262
+00:10:11,733 --> 00:10:13,996
+cutting through the lingering ozone haze.
+
+263
+00:10:14,860 --> 00:10:16,623
+Evan rides the stone lift up from the
+
+264
+00:10:16,635 --> 00:10:17,523
+lower strata,
+
+265
+00:10:17,673 --> 00:10:19,898
+emerging into the midday sun of the Imperial
+
+266
+00:10:19,910 --> 00:10:21,198
+Rift Spire Plaza.
+
+267
+00:10:21,960 --> 00:10:23,748
+The plaza is packed with hunters,
+
+268
+00:10:23,785 --> 00:10:26,685
+guild scouts, and Ministry officials waiting for news
+
+269
+00:10:26,698 --> 00:10:27,435
+from below.
+
+270
+00:10:28,300 --> 00:10:30,963
+Archmagister Cedric Thorne and Lady Selena Hart are
+
+271
+00:10:30,975 --> 00:10:33,200
+standing near the Spire's main archway.
+
+272
+00:10:33,963 --> 00:10:35,950
+Both of them freeze the moment Evan walks
+
+273
+00:10:35,963 --> 00:10:36,788
+into view.
+
+274
+00:10:37,660 --> 00:10:40,373
+Selena's eyes widen as she senses the dense,
+
+275
+00:10:40,473 --> 00:10:43,498
+unmistakable pressure of a third-class mage radiating off
+
+276
+00:10:43,510 --> 00:10:43,910
+him.
+
+277
+00:10:44,673 --> 00:10:46,923
+There's no rivalry left in her expression,
+
+278
+00:10:46,948 --> 00:10:48,185
+only quiet shock.
+
+279
+00:10:49,060 --> 00:10:51,010
+Level forty-one Cedric mutters,
+
+280
+00:10:51,148 --> 00:10:53,023
+his gaze dropping to the pulsing Floor four
+
+281
+00:10:53,035 --> 00:10:54,710
+core in Evan's left hand.
+
+282
+00:10:55,473 --> 00:10:57,773
+You actually broke the second-class wall down there
+
+283
+00:10:57,785 --> 00:10:58,423
+alone."
+
+284
+00:10:59,284 --> 00:11:01,534
+The guardian was drawing power from the meridian
+
+285
+00:11:01,547 --> 00:11:03,472
+veins," Evan replies evenly.
+
+286
+00:11:04,234 --> 00:11:05,759
+Once I severed the conduits,
+
+287
+00:11:05,772 --> 00:11:07,109
+its barrier collapsed."
+
+288
+00:11:07,972 --> 00:11:09,472
+Before Cedric can answer,
+
+289
+00:11:09,610 --> 00:11:12,072
+Magister Victor Krell pushes through the onlookers,
+
+290
+00:11:12,222 --> 00:11:14,285
+holding up his bronze Ministry seal.
+
+291
+00:11:15,047 --> 00:11:17,660
+His face is tight with barely concealed anger.
+
+292
+00:11:18,532 --> 00:11:21,307
+The seventy-two-hour lockdown clock is still active,
+
+293
+00:11:21,357 --> 00:11:23,107
+Mercer," Krell snaps.
+
+294
+00:11:23,870 --> 00:11:27,257
+Unauthorized tampering with Spire strata carries immediate license
+
+295
+00:11:27,270 --> 00:11:28,032
+suspension."
+
+296
+00:11:28,900 --> 00:11:30,388
+Cedric steps between them,
+
+297
+00:11:30,500 --> 00:11:32,525
+raising one hand to silence Krell.
+
+298
+00:11:33,288 --> 00:11:34,400
+Save your seal,
+
+299
+00:11:34,563 --> 00:11:35,100
+Victor.
+
+300
+00:11:35,863 --> 00:11:38,000
+The Spire's own monolith just logged a solo
+
+301
+00:11:38,013 --> 00:11:39,038
+Floor four clear."
+
+302
+00:11:39,916 --> 00:11:42,529
+Krell's jaw locks as the Spire's towering obsidian
+
+303
+00:11:42,541 --> 00:11:44,054
+obelisk chimes behind him,
+
+304
+00:11:44,154 --> 00:11:47,141
+projecting a golden verification rune into the afternoon
+
+305
+00:11:47,154 --> 00:11:47,791
+sky.
+
+306
+00:11:48,554 --> 00:11:50,729
+His lockdown threat just evaporated.
+
+307
+00:11:51,604 --> 00:11:52,767
+Without another word,
+
+308
+00:11:52,854 --> 00:11:54,229
+Krell lowers his seal,
+
+309
+00:11:54,317 --> 00:11:55,367
+turns on his heel,
+
+310
+00:11:55,442 --> 00:11:58,004
+and disappears back toward the Ministry carriages.
+
+311
+00:11:58,767 --> 00:12:01,179
+Selena lets out a slow breath of relief.
+
+312
+00:12:02,044 --> 00:12:04,669
+You've officially outpaced every second-year cadet in the
+
+313
+00:12:04,682 --> 00:12:06,219
+capital," Selena says,
+
+314
+00:12:06,357 --> 00:12:08,082
+offering Evan a respectful nod.
+
+315
+00:12:08,844 --> 00:12:10,494
+If you ever decide to lead a raid
+
+316
+00:12:10,507 --> 00:12:12,382
+squad, my house will back you."
+
+317
+00:12:13,252 --> 00:12:14,602
+I appreciate the offer,
+
+318
+00:12:14,740 --> 00:12:15,340
+Selena,"
+
+319
+00:12:15,490 --> 00:12:16,515
+Evan replies.
+
+320
+00:12:17,277 --> 00:12:19,815
+But my third-circle spells are still raw.
+
+321
+00:12:20,577 --> 00:12:22,527
+I need to calibrate them under real pressure
+
+322
+00:12:22,540 --> 00:12:24,327
+before I worry about squads."
+
+323
+00:12:25,204 --> 00:12:27,017
+Taking Cedric's advice to heart,
+
+324
+00:12:27,142 --> 00:12:29,404
+Evan heads across the commercial district toward the
+
+325
+00:12:29,417 --> 00:12:30,454
+Guild Emporium.
+
+326
+00:12:31,217 --> 00:12:33,892
+A third-class mage shouldn't be walking around without
+
+327
+00:12:33,904 --> 00:12:35,317
+a proper Rift License.
+
+328
+00:12:36,196 --> 00:12:38,396
+Evan parts ways with Cedric and Selena,
+
+329
+00:12:38,546 --> 00:12:40,909
+heading across the sunlit plaza toward the Guild's
+
+330
+00:12:40,921 --> 00:12:42,084
+commercial district.
+
+331
+00:12:42,846 --> 00:12:44,571
+The Spire is behind him now;
+
+332
+00:12:44,671 --> 00:12:47,259
+the real test of his hundred-times multiplier is
+
+333
+00:12:47,271 --> 00:12:47,859
+next.
+
+334
+00:12:48,724 --> 00:12:50,637
+Evan pushes open the heavy oak doors of
+
+335
+00:12:50,649 --> 00:12:52,074
+the Hunter Gear Emporium.
+
+336
+00:12:52,837 --> 00:12:55,437
+Warm lantern light spills over racks of enchanted
+
+337
+00:12:55,449 --> 00:12:56,924
+armor, mana vials,
+
+338
+00:12:57,037 --> 00:12:58,262
+and polished staves.
+
+339
+00:12:59,140 --> 00:13:01,078
+He steps up to the polished brass counter
+
+340
+00:13:01,090 --> 00:13:03,353
+and places the dense Floor four obsidian core
+
+341
+00:13:03,365 --> 00:13:05,003
+onto the velvet appraisal mat.
+
+342
+00:13:05,765 --> 00:13:07,028
+The core hums softly,
+
+343
+00:13:07,128 --> 00:13:09,478
+casting a faint violet glow across the wood.
+
+344
+00:13:10,348 --> 00:13:12,986
+Within minutes, the Guild appraiser verifies the core's
+
+345
+00:13:12,998 --> 00:13:14,923
+purity and counts out a heavy pouch of
+
+346
+00:13:14,936 --> 00:13:15,936
+gold coins.
+
+347
+00:13:16,698 --> 00:13:18,986
+Three hundred and twenty goldâ€ more than enough
+
+348
+00:13:18,998 --> 00:13:20,461
+for what Evan needs next.
+
+349
+00:13:21,340 --> 00:13:23,628
+Evan slides two hundred and fifty gold across
+
+350
+00:13:23,640 --> 00:13:25,378
+the counter and receives a stamped,
+
+351
+00:13:25,465 --> 00:13:27,965
+wax-sealed C-Rank Solo Rift License.
+
+352
+00:13:28,728 --> 00:13:30,678
+Now he has legal clearance to enter any
+
+353
+00:13:30,690 --> 00:13:32,090
+mid-tier rift alone.
+
+354
+00:13:32,956 --> 00:13:35,644
+Before leaving, he checks his status panel one
+
+355
+00:13:35,656 --> 00:13:36,494
+more time.
+
+356
+00:13:37,256 --> 00:13:39,794
+Level forty-one third-class Archmage,
+
+357
+00:13:39,944 --> 00:13:42,506
+hundred-times proficiency multiplier active.
+
+358
+00:13:43,372 --> 00:13:46,622
+His third-circle spells currently sit at zero proficiency
+
+359
+00:13:46,635 --> 00:13:49,472
+experience, capped at one thousand two hundred per
+
+360
+00:13:49,485 --> 00:13:49,997
+tier.
+
+361
+00:13:50,760 --> 00:13:52,222
+With a hundred-times boost,
+
+362
+00:13:52,335 --> 00:13:55,047
+every single cast in real combat will skyrocket
+
+363
+00:13:55,060 --> 00:13:55,872
+his mastery.
+
+364
+00:13:56,740 --> 00:13:59,753
+Outside, the afternoon sun casts long shadows
+
+365
+00:13:59,765 --> 00:14:02,090
+across the Imperial Rift Spire Plaza.
+
+366
+00:14:02,853 --> 00:14:04,115
+Beyond the city walls,
+
+367
+00:14:04,178 --> 00:14:06,490
+the jagged silhouette of the Ash-Glass Rift gate
+
+368
+00:14:06,503 --> 00:14:08,040
+rises against the horizon.
+
+369
+00:14:08,908 --> 00:14:09,808
+An hour later,
+
+370
+00:14:09,946 --> 00:14:12,133
+Evan arrives at the perimeter checkpoint of the
+
+371
+00:14:12,146 --> 00:14:13,221
+Ash-Glass Rift.
+
+372
+00:14:13,983 --> 00:14:16,521
+He flashes his newly stamped solo license to
+
+373
+00:14:16,533 --> 00:14:17,458
+the gate wardens,
+
+374
+00:14:17,583 --> 00:14:19,708
+who immediately wave him through the barrier.
+
+375
+00:14:20,572 --> 00:14:22,272
+Stepping through the shimmering portal,
+
+376
+00:14:22,360 --> 00:14:24,222
+the familiar forest air vanishes.
+
+377
+00:14:24,985 --> 00:14:27,560
+The Ash-Glass Rift greets him with jagged obsidian
+
+378
+00:14:27,572 --> 00:14:29,960
+spires and a sky stained pale silver.
+
+379
+00:14:30,820 --> 00:14:32,745
+Evan grips his obsidian staff,
+
+380
+00:14:32,845 --> 00:14:33,833
+feeling the dense,
+
+381
+00:14:33,970 --> 00:14:36,333
+hostile mana of a true C-Rank rift pressing
+
+382
+00:14:36,345 --> 00:14:37,370
+against his skin.
+
+383
+00:14:38,133 --> 00:14:39,670
+No Spire safety nets,
+
+384
+00:14:39,783 --> 00:14:42,958
+no Ministry observersâ€ just pure solo grinding.
+
+385
+00:14:43,828 --> 00:14:46,116
+A pair of Crimson Rift Stalkers bursts from
+
+386
+00:14:46,128 --> 00:14:48,203
+behind a cluster of ash-glass boulders,
+
+387
+00:14:48,353 --> 00:14:50,791
+their jagged blades gleaming in the silver light.
+
+388
+00:14:51,553 --> 00:14:52,991
+Evan raises his staff,
+
+389
+00:14:53,078 --> 00:14:55,291
+ready to test his third-circle magic.
+
+390
+00:14:56,164 --> 00:14:58,689
+Three azure mana rings snap into place around
+
+391
+00:14:58,702 --> 00:15:01,227
+his staff, condensing into a sweeping arc of
+
+392
+00:15:01,239 --> 00:15:02,414
+sapphire frost.
+
+393
+00:15:03,177 --> 00:15:05,952
+One clean cast freezes both stalkers solid before
+
+394
+00:15:05,964 --> 00:15:07,752
+they can close half the distance.
+
+395
+00:15:08,620 --> 00:15:10,983
+His status window chimes immediately.
+
+396
+00:15:11,745 --> 00:15:14,633
+Third-circle Frost Arc proficiency jumps by a hundred
+
+397
+00:15:14,645 --> 00:15:16,245
+points from a single cast.
+
+398
+00:15:17,116 --> 00:15:18,491
+Evan exhales slowly,
+
+399
+00:15:18,604 --> 00:15:21,254
+watching the frozen stalkers shatter into harmless mana
+
+400
+00:15:21,266 --> 00:15:22,041
+crystals.
+
+401
+00:15:22,804 --> 00:15:23,666
+At this rate,
+
+402
+00:15:23,841 --> 00:15:27,441
+he'll master his entire third-circle arsenal before nightfall.
+
+403
+00:15:28,324 --> 00:15:30,174
+Deep within the rift's silver-lit canyon,
+
+404
+00:15:30,324 --> 00:15:31,412
+however, a low,
+
+405
+00:15:31,562 --> 00:15:33,912
+rhythmic tremor shakes the ash-glass ground.
+
+406
+00:15:34,674 --> 00:15:37,049
+Something far larger than a stalker is waking
+
+407
+00:15:37,062 --> 00:15:37,399
+up.
+
+408
+00:15:38,260 --> 00:15:40,660
+Evan turns toward the canyon's darkened mouth,
+
+409
+00:15:40,760 --> 00:15:42,960
+his eyes narrowing as he feels a familiar,
+
+410
+00:15:43,035 --> 00:15:45,723
+unstable meridian pulse echoing from the depths.
+
+411
+00:15:46,485 --> 00:15:49,498
+The Spire's anomaly wasn't an isolated incidentâ€ the
+
+412
+00:15:49,510 --> 00:15:51,135
+real battle is just ahead.
+
+413
+00:15:52,012 --> 00:15:54,337
+Three more Crimson Rift Stalkers emerge from the
+
+414
+00:15:54,350 --> 00:15:55,687
+jagged ash-glass pillars,
+
+415
+00:15:55,812 --> 00:15:57,075
+circling Evan with low,
+
+416
+00:15:57,200 --> 00:15:58,300
+predatory hisses.
+
+417
+00:15:59,062 --> 00:16:01,962
+Their crimson carapaces reflect the pale silver sky
+
+418
+00:16:01,975 --> 00:16:03,575
+as they spread out to cut off his
+
+419
+00:16:03,587 --> 00:16:04,262
+retreat.
+
+420
+00:16:05,140 --> 00:16:07,928
+Evan doesn't waste mana on wide area spells.
+
+421
+00:16:08,690 --> 00:16:10,665
+He plants his boots in the black ash,
+
+422
+00:16:10,753 --> 00:16:12,428
+raises his obsidian staff,
+
+423
+00:16:12,528 --> 00:16:14,540
+and weaves three tight azure rings around the
+
+424
+00:16:14,553 --> 00:16:17,678
+iron-capped end to test his third-circle casting speed.
+
+425
+00:16:18,556 --> 00:16:20,269
+The lead stalker lunges first,
+
+426
+00:16:20,369 --> 00:16:22,644
+its forelimbs blurring toward Evan's throat.
+
+427
+00:16:23,406 --> 00:16:24,756
+Evan snaps his wrist,
+
+428
+00:16:24,881 --> 00:16:27,519
+firing a compressed sapphire lance that punches straight
+
+429
+00:16:27,531 --> 00:16:29,569
+through the creature's chest before it can even
+
+430
+00:16:29,581 --> 00:16:30,181
+land.
+
+431
+00:16:31,060 --> 00:16:34,098
+The remaining two stalkers leap simultaneously from opposite
+
+432
+00:16:34,110 --> 00:16:34,785
+flanks.
+
+433
+00:16:35,548 --> 00:16:37,710
+Evan spins his staff in a smooth arc,
+
+434
+00:16:37,835 --> 00:16:40,435
+unleashing a sweeping crescent of third-circle frost that
+
+435
+00:16:40,448 --> 00:16:42,060
+freezes both beasts mid-air
+
+436
+00:16:42,940 --> 00:16:45,365
+A pair of golden notifications chimes in his
+
+437
+00:16:45,378 --> 00:16:45,890
+vision.
+
+438
+00:16:46,653 --> 00:16:49,115
+Sapphire Lance and Frost Arc both jump by
+
+439
+00:16:49,128 --> 00:16:50,690
+a hundred proficiency points,
+
+440
+00:16:50,790 --> 00:16:53,590
+pushing his third-circle mastery past three hundred out
+
+441
+00:16:53,603 --> 00:16:54,640
+of twelve hundred.
+
+442
+00:16:55,516 --> 00:16:56,866
+Evan exhales slowly,
+
+443
+00:16:56,966 --> 00:16:59,991
+watching the frozen stalkers shatter into crystalline dust.
+
+444
+00:17:00,754 --> 00:17:04,004
+The hundred-times multiplier isn't just fastâ€ it's letting
+
+445
+00:17:04,016 --> 00:17:06,291
+him refine the mana cost of every third-circle
+
+446
+00:17:06,304 --> 00:17:07,679
+cast in real time.
+
+447
+00:17:08,548 --> 00:17:10,061
+Deeper inside the canyon,
+
+448
+00:17:10,136 --> 00:17:12,573
+the ash-glass spires grow taller and denser,
+
+449
+00:17:12,623 --> 00:17:14,598
+blocking out most of the silver sky.
+
+450
+00:17:15,361 --> 00:17:17,836
+Faint violet tremors pulse beneath the cracked stone
+
+451
+00:17:17,848 --> 00:17:18,386
+floor,
+
+452
+00:17:18,536 --> 00:17:20,211
+echoing the same anomaly he saw in the
+
+453
+00:17:20,223 --> 00:17:20,848
+Spire.
+
+454
+00:17:21,724 --> 00:17:23,824
+Evan follows the rhythmic tremor down a narrow
+
+455
+00:17:23,837 --> 00:17:24,974
+basalt incline.
+
+456
+00:17:25,737 --> 00:17:28,287
+If there's another meridian siphon operating inside a
+
+457
+00:17:28,299 --> 00:17:29,237
+C-Rank rift,
+
+458
+00:17:29,399 --> 00:17:30,699
+he needs to see it with his own
+
+459
+00:17:30,712 --> 00:17:32,624
+eyes before reporting to Cedric.
+
+460
+00:17:33,508 --> 00:17:34,908
+At the bottom of the incline,
+
+461
+00:17:34,933 --> 00:17:37,546
+the canyon opens into a hidden subterranean chamber
+
+462
+00:17:37,558 --> 00:17:39,308
+bathed in eerie violet light.
+
+463
+00:17:40,071 --> 00:17:42,483
+Thick obsidian conduits snake across the floor,
+
+464
+00:17:42,683 --> 00:17:45,033
+all feeding into a central metallic array.
+
+465
+00:17:45,916 --> 00:17:48,729
+The Meridian Siphon Array hums with unstable energy,
+
+466
+00:17:48,841 --> 00:17:50,779
+pulling raw mana straight out of the rifts.
+
+467
+00:17:50,791 --> 00:17:52,229
+natural ley lines
+
+468
+00:17:52,991 --> 00:17:55,509
+Whoever built this didn't just tap the Spireâ€
+
+469
+00:17:55,529 --> 00:17:57,779
+they're draining the entire region's rifts
+
+470
+00:17:58,660 --> 00:18:00,323
+Before Evan can approach the array,
+
+471
+00:18:00,385 --> 00:18:02,635
+two armored Siphon Vein Crawlers drop from the
+
+472
+00:18:02,648 --> 00:18:04,110
+glowing conduits overhead.
+
+473
+00:18:04,873 --> 00:18:07,785
+Their segmented shells crackle with stolen violet mana
+
+474
+00:18:07,798 --> 00:18:09,273
+as they hiss at the intruder.
+
+475
+00:18:10,156 --> 00:18:12,719
+Evan raises his staff and casts a third-circle
+
+476
+00:18:12,731 --> 00:18:14,856
+Aegis Ward just as the first crawler spits
+
+477
+00:18:14,869 --> 00:18:16,731
+a bolt of corrosive violet mana.
+
+478
+00:18:17,494 --> 00:18:20,144
+The translucent azure barrier absorbs the blast with
+
+479
+00:18:20,156 --> 00:18:21,706
+a sharp, ringing chime.
+
+480
+00:18:22,588 --> 00:18:24,751
+The second crawler scuttles around the array to
+
+481
+00:18:24,763 --> 00:18:26,913
+flank him, its mandibles snapping.
+
+482
+00:18:27,676 --> 00:18:28,951
+Evan drops his ward,
+
+483
+00:18:29,026 --> 00:18:30,351
+steps inside its reach,
+
+484
+00:18:30,488 --> 00:18:32,926
+and drives a point-blank Frost Arc straight into
+
+485
+00:18:32,938 --> 00:18:33,876
+its armored belly.
+
+486
+00:18:34,756 --> 00:18:36,694
+Ice explodes outward from the impact,
+
+487
+00:18:36,819 --> 00:18:39,294
+encasing the crawler's legs in solid crystal.
+
+488
+00:18:40,056 --> 00:18:42,456
+Evan pivots cleanly and fires a sapphire lance
+
+489
+00:18:42,469 --> 00:18:43,944
+through the first crawler's skull,
+
+490
+00:18:44,069 --> 00:18:45,881
+ending both threats in seconds.
+
+491
+00:18:46,756 --> 00:18:49,806
+Suddenly, the central array flares blindingly bright,
+
+492
+00:18:49,931 --> 00:18:52,681
+and a towering Meridian Siphon Custodian steps out
+
+493
+00:18:52,694 --> 00:18:54,356
+from behind the obsidian pillar.
+
+494
+00:18:55,119 --> 00:18:57,894
+Its heavy bronze-and-obsidian frame is built purely to
+
+495
+00:18:57,906 --> 00:18:58,919
+guard the siphon.
+
+496
+00:18:59,788 --> 00:19:02,413
+The Custodian raises a massive halberd crackling with
+
+497
+00:19:02,426 --> 00:19:04,401
+violet lightning and swings downward.
+
+498
+00:19:05,163 --> 00:19:06,313
+Evan leaps backward,
+
+499
+00:19:06,401 --> 00:19:08,076
+feeling the heat of the arc scorch the
+
+500
+00:19:08,088 --> 00:19:09,951
+air inches from his chestplate.
+
+501
+00:19:10,828 --> 00:19:13,203
+Evan lands on a raised conduit and immediately
+
+502
+00:19:13,216 --> 00:19:16,391
+chains two third-circle spells togetherâ€ a Frost
+
+503
+00:19:16,403 --> 00:19:18,453
+Arc to slow the Custodian's joints,
+
+504
+00:19:18,603 --> 00:19:20,716
+followed by a Sapphire Lance aimed straight at
+
+505
+00:19:20,728 --> 00:19:21,803
+its glowing core.
+
+506
+00:19:22,684 --> 00:19:25,184
+The frost slows the construct's swing just enough,
+
+507
+00:19:25,334 --> 00:19:28,059
+and the sapphire lance slams into its chestplate.
+
+508
+00:19:28,822 --> 00:19:31,172
+Sparks and violet mana erupt from the crack,
+
+509
+00:19:31,284 --> 00:19:33,597
+forcing the Custodian to stagger back against the
+
+510
+00:19:33,609 --> 00:19:34,109
+array.
+
+511
+00:19:34,972 --> 00:19:37,335
+Refusing to give the construct time to recover,
+
+512
+00:19:37,447 --> 00:19:40,222
+Evan channels his third-circle mana into the obsidian
+
+513
+00:19:40,235 --> 00:19:40,897
+staff.
+
+514
+00:19:41,660 --> 00:19:44,685
+He fires three rapid sapphire lances in succession,
+
+515
+00:19:44,760 --> 00:19:47,122
+each one striking the exact same fracture.
+
+516
+00:19:48,004 --> 00:19:49,979
+The third lance pierces all the way through
+
+517
+00:19:49,992 --> 00:19:51,292
+the Custodian's core.
+
+518
+00:19:52,054 --> 00:19:53,667
+Its glowing eyes flicker out,
+
+519
+00:19:53,742 --> 00:19:55,917
+and the heavy construct collapses onto the stone
+
+520
+00:19:55,929 --> 00:19:58,004
+floor with a deafening metallic crash.
+
+521
+00:19:58,876 --> 00:20:00,739
+His status panel chimes again.
+
+522
+00:20:01,501 --> 00:20:02,889
+Level forty-two reached,
+
+523
+00:20:03,001 --> 00:20:05,439
+and his third-circle spells have already crossed eight
+
+524
+00:20:05,451 --> 00:20:07,026
+hundred proficiency points.
+
+525
+00:20:07,900 --> 00:20:10,063
+Evan walks up to the humming Meridian Siphon
+
+526
+00:20:10,075 --> 00:20:12,225
+Array and examines its central socket.
+
+527
+00:20:12,988 --> 00:20:14,650
+Rather than smashing it blindly,
+
+528
+00:20:14,763 --> 00:20:17,525
+he carefully extracts the intact B-Rank meridian core
+
+529
+00:20:17,538 --> 00:20:18,688
+powering the machine.
+
+530
+00:20:19,564 --> 00:20:20,777
+With the core removed,
+
+531
+00:20:20,852 --> 00:20:23,377
+the violet conduits across the chamber immediately go
+
+532
+00:20:23,389 --> 00:20:23,977
+dark.
+
+533
+00:20:24,739 --> 00:20:26,802
+Evan stows the pulsing core safely in his
+
+534
+00:20:26,814 --> 00:20:27,252
+coat;
+
+535
+00:20:27,389 --> 00:20:29,514
+this is irrefutable proof of who is behind
+
+536
+00:20:29,527 --> 00:20:30,827
+the Spire's anomalies.
+
+537
+00:20:31,708 --> 00:20:33,571
+Climbing back out of the canyon into the
+
+538
+00:20:33,583 --> 00:20:35,758
+pale silver light of the Ash-Glass Rift,
+
+539
+00:20:35,883 --> 00:20:37,946
+Evan looks toward the distant horizon.
+
+540
+00:20:38,708 --> 00:20:42,108
+With the hundred-times multiplier and third-class power unlocked,
+
+541
+00:20:42,246 --> 00:20:44,133
+the real hunt for the Siphon Syndicate has
+
+542
+00:20:44,146 --> 00:20:45,271
+only just begun.
+
+543
+00:20:46,132 --> 00:20:48,157
+Before Evan can even reach the main canyon
+
+544
+00:20:48,170 --> 00:20:50,595
+trail, four Crimson Rift Stalkers drop from the
+
+545
+00:20:50,607 --> 00:20:51,995
+ash-glass ledges above,
+
+546
+00:20:52,132 --> 00:20:53,920
+cutting off his path back to the rift
+
+547
+00:20:53,932 --> 00:20:54,620
+entrance.
+
+548
+00:20:55,382 --> 00:20:57,995
+Their crimson carapaces gleam under the pale silver
+
+549
+00:20:58,007 --> 00:20:59,707
+sky as they fan out in a tight
+
+550
+00:20:59,720 --> 00:21:00,695
+hunting crescent.
+
+551
+00:21:01,564 --> 00:21:02,889
+Evan doesn't hesitate.
+
+552
+00:21:03,652 --> 00:21:05,564
+He plants his boots firmly in the black
+
+553
+00:21:05,577 --> 00:21:08,477
+ash, grips his obsidian staff with both hands,
+
+554
+00:21:08,552 --> 00:21:10,877
+and weaves three interlocking azure rings around the
+
+555
+00:21:10,889 --> 00:21:14,202
+iron-capped endâ€ his third-circle casting speed already
+
+556
+00:21:14,214 --> 00:21:16,264
+noticeably faster than an hour ago.
+
+557
+00:21:17,140 --> 00:21:19,640
+The two center stalkers lunge forward in unison,
+
+558
+00:21:19,803 --> 00:21:22,403
+their jagged forelimbs aimed straight at his ribs.
+
+559
+00:21:23,165 --> 00:21:25,178
+Evan sweeps his staff horizontally,
+
+560
+00:21:25,278 --> 00:21:27,290
+unleashing a wide Frost Arc that coats the
+
+561
+00:21:27,303 --> 00:21:30,390
+entire canyon floor in razor-sharp sapphire ice.
+
+562
+00:21:31,252 --> 00:21:33,415
+Both charging stalkers lose their footing on the
+
+563
+00:21:33,427 --> 00:21:34,552
+sudden sheet of ice,
+
+564
+00:21:34,652 --> 00:21:36,940
+sliding helplessly past Evan's flank.
+
+565
+00:21:37,702 --> 00:21:38,990
+Before they can recover,
+
+566
+00:21:39,040 --> 00:21:41,765
+he pivots and fires two rapid sapphire lances
+
+567
+00:21:41,777 --> 00:21:43,852
+that shatter their carapaces in a spray of
+
+568
+00:21:43,865 --> 00:21:44,877
+blue sparks.
+
+569
+00:21:45,748 --> 00:21:47,823
+The remaining pair leaps from the left ridge,
+
+570
+00:21:47,923 --> 00:21:49,811
+trying to overwhelm him from above.
+
+571
+00:21:50,573 --> 00:21:52,823
+Evan raises his staff overhead and triggers a
+
+572
+00:21:52,836 --> 00:21:54,486
+third-circle Aegis Ward,
+
+573
+00:21:54,598 --> 00:21:56,736
+catching both sets of claws against a dome
+
+574
+00:21:56,748 --> 00:21:58,048
+of solid azure light.
+
+575
+00:21:58,924 --> 00:22:00,799
+The impact sends a dull ring across the
+
+576
+00:22:00,812 --> 00:22:03,099
+canyon, but the ward holds without a single
+
+577
+00:22:03,112 --> 00:22:03,674
+crack.
+
+578
+00:22:04,437 --> 00:22:05,674
+Evan drops the barrier,
+
+579
+00:22:05,749 --> 00:22:07,174
+steps inside their guard,
+
+580
+00:22:07,262 --> 00:22:09,749
+and blasts both beasts backward with a point-blank
+
+581
+00:22:09,762 --> 00:22:11,199
+burst of condensed wind.
+
+582
+00:22:12,076 --> 00:22:14,514
+A series of golden chimes echoes inside his
+
+583
+00:22:14,526 --> 00:22:16,664
+mind as the status window updates.
+
+584
+00:22:17,426 --> 00:22:19,364
+Sapphire Lance, Frost Arc,
+
+585
+00:22:19,501 --> 00:22:21,751
+and Aegis Ward all hit one thousand two
+
+586
+00:22:21,764 --> 00:22:24,289
+hundred out of one thousand two hundred proficiency
+
+587
+00:22:24,301 --> 00:22:27,389
+experienceâ€ third-circle mastery complete.
+
+588
+00:22:28,252 --> 00:22:30,102
+Evan lowers his staff and lets out a
+
+589
+00:22:30,115 --> 00:22:32,365
+steady breath, watching the last of the stalkers
+
+590
+00:22:32,377 --> 00:22:33,977
+dissolve into mana dust.
+
+591
+00:22:34,740 --> 00:22:36,065
+In a single afternoon,
+
+592
+00:22:36,140 --> 00:22:38,465
+the hundred-times multiplier has carried him from a
+
+593
+00:22:38,477 --> 00:22:41,515
+fresh third-class mage to full third-circle mastery.
+
+594
+00:22:42,388 --> 00:22:44,413
+He walks back to the shimmering rift portal
+
+595
+00:22:44,426 --> 00:22:46,326
+at the canyon's edge and flashes his stamped
+
+596
+00:22:46,338 --> 00:22:48,413
+solo license to the gate wardens.
+
+597
+00:22:49,176 --> 00:22:50,538
+Stepping through the barrier,
+
+598
+00:22:50,563 --> 00:22:52,376
+the cold silver air of the rift gives
+
+599
+00:22:52,388 --> 00:22:53,363
+way to the warm,
+
+600
+00:22:53,438 --> 00:22:55,276
+golden light of late afternoon.
+
+601
+00:22:56,140 --> 00:22:58,153
+By the time Evan returns to the Imperial
+
+602
+00:22:58,165 --> 00:22:59,365
+Rift Spire Plaza,
+
+603
+00:22:59,415 --> 00:23:01,990
+the midday crowds have thinned into quiet patrols
+
+604
+00:23:02,003 --> 00:23:03,103
+of Guild scouts.
+
+605
+00:23:03,865 --> 00:23:06,453
+Long shadows stretch across the cobblestones from the
+
+606
+00:23:06,465 --> 00:23:09,078
+towering obsidian obelisk at the plaza's center.
+
+607
+00:23:09,940 --> 00:23:12,578
+Evan heads straight into the Academy Hunter Archive,
+
+608
+00:23:12,590 --> 00:23:15,428
+where Archmagister Cedric Thorne is reviewing Spire strata
+
+609
+00:23:15,440 --> 00:23:16,915
+logs by lantern light.
+
+610
+00:23:17,678 --> 00:23:20,090
+Cedric looks up immediately as Evan approaches the
+
+611
+00:23:20,103 --> 00:23:21,253
+heavy oak desk.
+
+612
+00:23:22,132 --> 00:23:23,095
+Without a word,
+
+613
+00:23:23,182 --> 00:23:25,682
+Evan sets the intact B-Rank meridian core onto
+
+614
+00:23:25,695 --> 00:23:26,920
+the desk between them.
+
+615
+00:23:27,682 --> 00:23:30,320
+Its faint violet pulse illuminates the parchment maps
+
+616
+00:23:30,332 --> 00:23:31,420
+spread across the wood,
+
+617
+00:23:31,520 --> 00:23:34,445
+casting sharp shadows over Cedric's weathered face.
+
+618
+00:23:35,308 --> 00:23:37,708
+Cedric's eyes widen as he leans forward,
+
+619
+00:23:37,783 --> 00:23:40,321
+inspecting the clean extraction marks along the core's
+
+620
+00:23:40,333 --> 00:23:40,971
+casing.
+
+621
+00:23:41,733 --> 00:23:43,783
+This isn't from the Spire," he murmurs,
+
+622
+00:23:43,946 --> 00:23:45,283
+his voice dropping low.
+
+623
+00:23:46,046 --> 00:23:47,696
+Where did you pull a siphon core like
+
+624
+00:23:47,708 --> 00:23:48,171
+this?"
+
+625
+00:23:49,036 --> 00:23:52,086
+Beneath the Ash-Glass Rift," Evan replies evenly.
+
+626
+00:23:52,849 --> 00:23:55,349
+Someone built a full meridian siphon array down
+
+627
+00:23:55,361 --> 00:23:57,149
+there, guarded by a construct.
+
+628
+00:23:57,911 --> 00:23:59,861
+They're draining the regional ley lines,
+
+629
+00:23:59,974 --> 00:24:01,174
+not just the Spire."
+
+630
+00:24:02,044 --> 00:24:04,694
+Cedric exhales slowly and locks the core inside
+
+631
+00:24:04,707 --> 00:24:06,332
+a lead-lined archive box.
+
+632
+00:24:07,094 --> 00:24:09,607
+If a rogue faction is tapping multiple rifts,
+
+633
+00:24:09,732 --> 00:24:12,494
+the Ministry's lockdown was never about safetyâ€
+
+634
+00:24:12,644 --> 00:24:13,644
+it was a cover-up
+
+635
+00:24:14,524 --> 00:24:17,224
+Evan nods, his grip tightening slightly on his
+
+636
+00:24:17,237 --> 00:24:18,462
+obsidian staff.
+
+637
+00:24:19,224 --> 00:24:21,737
+I'm going back into the Ash-Glass Rift tomorrow.
+
+638
+00:24:22,499 --> 00:24:24,562
+If I want to trace their deeper network,
+
+639
+00:24:24,687 --> 00:24:27,424
+third-circle spells won't be enoughâ€ I need to
+
+640
+00:24:27,437 --> 00:24:28,874
+push into fourth-circle
+
+641
+00:24:29,740 --> 00:24:32,165
+Stepping back out onto the dusk-lit plaza,
+
+642
+00:24:32,265 --> 00:24:34,690
+Evan glances one final time at his status
+
+643
+00:24:34,703 --> 00:24:35,353
+window.
+
+644
+00:24:36,115 --> 00:24:38,640
+Level forty-two third-class Archmage,
+
+645
+00:24:38,765 --> 00:24:41,890
+hundred-times multiplier activeâ€ and the real war
+
+646
+00:24:41,903 --> 00:24:43,828
+beneath the rifts is just beginning.
+
+647
+00:24:44,692 --> 00:24:46,305
+Before Evan leaves the archive,
+
+648
+00:24:46,367 --> 00:24:49,155
+Cedric unlocks a reinforced iron cabinet behind his
+
+649
+00:24:49,167 --> 00:24:51,692
+desk and pulls out a weathered leather-bound ledger.
+
+650
+00:24:52,455 --> 00:24:53,930
+Wait," Cedric says,
+
+651
+00:24:54,055 --> 00:24:56,342
+sliding the volume across the oak table.
+
+652
+00:24:57,105 --> 00:24:59,117
+If you're going back into the Ash-Glass Rift
+
+653
+00:24:59,130 --> 00:24:59,630
+tomorrow,
+
+654
+00:24:59,842 --> 00:25:01,617
+you need to see the Guild's old ley-line
+
+655
+00:25:01,630 --> 00:25:02,630
+survey maps."
+
+656
+00:25:03,508 --> 00:25:05,396
+Evan steps back to the desk and opens
+
+657
+00:25:05,408 --> 00:25:06,221
+the heavy ledger,
+
+658
+00:25:06,333 --> 00:25:08,396
+tracing the faded ink lines with one gloved
+
+659
+00:25:08,408 --> 00:25:08,958
+finger.
+
+660
+00:25:09,721 --> 00:25:12,571
+Three major mana veins converge directly beneath the
+
+661
+00:25:12,583 --> 00:25:15,608
+Ash-Glass Rift's central canyonâ€ the exact spot
+
+662
+00:25:15,621 --> 00:25:17,246
+where he found the siphon array.
+
+663
+00:25:18,124 --> 00:25:20,649
+That convergence point is why the monsters inside
+
+664
+00:25:20,662 --> 00:25:22,424
+are mutating faster than normal,"
+
+665
+00:25:22,587 --> 00:25:25,237
+Evan notes, tapping the intersection on the map.
+
+666
+00:25:25,999 --> 00:25:28,374
+Whoever planted that array knew the rift's natural
+
+667
+00:25:28,387 --> 00:25:30,824
+mana pressure would hide their siphon signature from
+
+668
+00:25:30,837 --> 00:25:32,037
+surface scans."
+
+669
+00:25:32,908 --> 00:25:35,296
+Cedric nods grimly and marks the coordinates on
+
+670
+00:25:35,308 --> 00:25:37,571
+a smaller parchment slip for Evan to carry.
+
+671
+00:25:38,333 --> 00:25:39,546
+Be careful down there,
+
+672
+00:25:39,696 --> 00:25:40,171
+Evan.
+
+673
+00:25:40,933 --> 00:25:43,046
+A B-Rank core means whoever is funding that
+
+674
+00:25:43,058 --> 00:25:45,871
+syndicate has access to high-tier artificers and armored
+
+675
+00:25:45,883 --> 00:25:46,608
+wardens."
+
+676
+00:25:47,476 --> 00:25:49,751
+Evan folds the parchment slip into his coat
+
+677
+00:25:49,764 --> 00:25:51,764
+pocket and gives Cedric a sharp nod.
+
+678
+00:25:52,526 --> 00:25:53,339
+I'll be ready.
+
+679
+00:25:54,101 --> 00:25:57,014
+Once I stabilize my fourth-circle mana channels,
+
+680
+00:25:57,126 --> 00:25:59,126
+their wardens won't be able to stop me."
+
+681
+00:26:00,004 --> 00:26:03,017
+Outside, the evening lanterns along the Imperial Rift
+
+682
+00:26:03,029 --> 00:26:05,417
+Spire Plaza flicker to life one by one,
+
+683
+00:26:05,529 --> 00:26:08,729
+casting warm amber pools across the dark cobblestones.
+
+684
+00:26:09,492 --> 00:26:11,442
+Evan pauses at the edge of the plaza,
+
+685
+00:26:11,554 --> 00:26:13,942
+feeling the cool night breeze against his face.
+
+686
+00:26:14,812 --> 00:26:16,912
+He brings up his status window one more
+
+687
+00:26:16,925 --> 00:26:18,375
+time in the quiet dusk.
+
+688
+00:26:19,137 --> 00:26:21,637
+Level forty-two third-class Archmage,
+
+689
+00:26:21,787 --> 00:26:24,850
+hundred-times proficiency multiplier activeâ€ and
+
+690
+00:26:24,862 --> 00:26:27,762
+every third-circle spell sitting at maximum mastery.
+
+691
+00:26:28,636 --> 00:26:30,874
+Evan closes the window and turns toward the
+
+692
+00:26:30,886 --> 00:26:32,874
+academy's quiet training courtyard,
+
+693
+00:26:33,011 --> 00:26:35,349
+his obsidian staff humming softly in his right
+
+694
+00:26:35,361 --> 00:26:35,936
+hand.
+
+695
+00:26:36,699 --> 00:26:39,911
+Tomorrow, he enters the Ash-Glass Rift aloneâ€ and
+
+696
+00:26:39,924 --> 00:26:42,586
+the real test of his third-class power begins.
+
+697
+00:26:43,468 --> 00:26:45,243
+Before heading back to his quarters,
+
+698
+00:26:45,393 --> 00:26:47,718
+Evan stops by the Spire's empty testing hall
+
+699
+00:26:47,731 --> 00:26:48,818
+on the first floor.
+
+700
+00:26:49,581 --> 00:26:51,856
+The vast obsidian chamber is silent at this
+
+701
+00:26:51,868 --> 00:26:53,906
+hour, lit only by the faint blue glow
+
+702
+00:26:53,918 --> 00:26:55,768
+of the mana lamps along the walls.
+
+703
+00:26:56,644 --> 00:26:58,169
+At the center of the room rests a
+
+704
+00:26:58,182 --> 00:27:00,644
+crystal test orb on its dark stone pedestal,
+
+705
+00:27:00,732 --> 00:27:02,832
+untouched since the afternoon trials.
+
+706
+00:27:03,594 --> 00:27:05,869
+Its crystal surface is completely dark,
+
+707
+00:27:05,907 --> 00:27:07,882
+waiting for a mage's mana signature.
+
+708
+00:27:08,764 --> 00:27:10,689
+Evan steps up to the pedestal and rests
+
+709
+00:27:10,702 --> 00:27:12,814
+his bare left palm lightly against the cool
+
+710
+00:27:12,827 --> 00:27:13,889
+glass of the orb.
+
+711
+00:27:14,652 --> 00:27:17,177
+He wants to measure his exact third-class output
+
+712
+00:27:17,189 --> 00:27:20,077
+before attempting any fourth-circle spellcraft tomorrow.
+
+713
+00:27:20,956 --> 00:27:22,969
+The moment his mana touches the crystal,
+
+714
+00:27:23,094 --> 00:27:24,531
+the orb erupts with a blinding,
+
+715
+00:27:24,631 --> 00:27:26,931
+steady pillar of sapphire light that illuminates the
+
+716
+00:27:26,944 --> 00:27:27,906
+entire hall.
+
+717
+00:27:28,669 --> 00:27:30,881
+The needle on the pedestal's brass gauge swings
+
+718
+00:27:30,894 --> 00:27:33,231
+past the second-class limit and locks firmly in
+
+719
+00:27:33,244 --> 00:27:34,719
+the upper third-class tier.
+
+720
+00:27:35,596 --> 00:27:37,871
+His status panel confirms the reading.
+
+721
+00:27:38,634 --> 00:27:40,871
+Two thousand four hundred maximum mana,
+
+722
+00:27:40,971 --> 00:27:42,496
+zero meridian blockages,
+
+723
+00:27:42,621 --> 00:27:45,421
+and a clean third-class foundation ready for fourth-circle
+
+724
+00:27:45,434 --> 00:27:46,234
+expansion.
+
+725
+00:27:47,116 --> 00:27:48,554
+Evan pulls his hand back,
+
+726
+00:27:48,666 --> 00:27:50,941
+letting the crystal orb fade back into quiet
+
+727
+00:27:50,954 --> 00:27:51,666
+darkness.
+
+728
+00:27:52,429 --> 00:27:54,254
+He grips his obsidian staff,
+
+729
+00:27:54,366 --> 00:27:56,216
+feeling the subtle hum of the core inside
+
+730
+00:27:56,229 --> 00:27:57,879
+itâ€ every battle,
+
+731
+00:27:57,954 --> 00:28:00,404
+every cast, and every upgrade has brought him
+
+732
+00:28:00,416 --> 00:28:01,941
+to this exact threshold.
+
+733
+00:28:02,812 --> 00:28:04,925
+Stepping out of the Spire's main doors into
+
+734
+00:28:04,937 --> 00:28:05,987
+the cool night air,
+
+735
+00:28:06,137 --> 00:28:07,737
+Evan looks up at the stars above the
+
+736
+00:28:07,750 --> 00:28:08,400
+capital.
+
+737
+00:28:09,162 --> 00:28:12,337
+Tomorrow, he returns to the Ash-Glass Rift aloneâ€
+
+738
+00:28:12,350 --> 00:28:14,375
+and nothing standing in his way will survive
+
+739
+00:28:14,387 --> 00:28:16,112
+his hundred-times multiplier.
+
+740
+00:28:16,996 --> 00:28:19,371
+As he crosses the quiet cobblestones toward the
+
+741
+00:28:19,384 --> 00:28:22,246
+academy gates, Evan mentally maps out every detail
+
+742
+00:28:22,259 --> 00:28:24,371
+of the underground chamber he found beneath the
+
+743
+00:28:24,384 --> 00:28:25,446
+Ash-Glass Rift.
+
+744
+00:28:26,209 --> 00:28:28,659
+The siphon array wasn't built by scavengers;
+
+745
+00:28:28,771 --> 00:28:31,921
+its obsidian conduits were forged with Ministry-grade precision.
+
+746
+00:28:32,788 --> 00:28:35,188
+That explains why Magister Victor Krell was so
+
+747
+00:28:35,201 --> 00:28:37,388
+desperate to lock down the Spire's fourth floor
+
+748
+00:28:37,401 --> 00:28:39,901
+before anyone else could reach the lower strata.
+
+749
+00:28:40,663 --> 00:28:42,701
+If the Ministry's own inspectors are covering up
+
+750
+00:28:42,713 --> 00:28:44,326
+a regional ley-line siphon,
+
+751
+00:28:44,488 --> 00:28:46,938
+then tomorrow's expedition won't just be about hunting
+
+752
+00:28:46,951 --> 00:28:47,651
+monsters.
+
+753
+00:28:48,532 --> 00:28:51,257
+Evan checks the wax-sealed C-Rank Solo Gate Permit
+
+754
+00:28:51,270 --> 00:28:52,632
+tucked inside his coat,
+
+755
+00:28:52,757 --> 00:28:54,545
+confirming the stamp is intact.
+
+756
+00:28:55,307 --> 00:28:56,945
+With legal clearance in hand,
+
+757
+00:28:57,070 --> 00:28:59,257
+no Ministry clerk can bar him from entering
+
+758
+00:28:59,270 --> 00:29:00,907
+the Ash-Glass Rift at dawn.
+
+759
+00:29:01,780 --> 00:29:03,993
+He pauses beneath a wrought-iron streetlamp,
+
+760
+00:29:04,105 --> 00:29:06,668
+raising his obsidian staff slightly to inspect the
+
+761
+00:29:06,680 --> 00:29:08,805
+faint blue glow of its embedded core.
+
+762
+00:29:09,568 --> 00:29:11,405
+The weapon has carried him from an F-Rank
+
+763
+00:29:11,418 --> 00:29:13,430
+outcast to a third-class Archmage,
+
+764
+00:29:13,555 --> 00:29:15,430
+and it hasn't even reached its true limit
+
+765
+00:29:15,443 --> 00:29:15,905
+yet.
+
+766
+00:29:16,780 --> 00:29:19,268
+A final glance at his status panel confirms
+
+767
+00:29:19,280 --> 00:29:20,293
+everything is ready:
+
+768
+00:29:20,405 --> 00:29:21,455
+Level forty-two
+
+769
+00:29:21,618 --> 00:29:23,430
+third-class advancement complete,
+
+770
+00:29:23,568 --> 00:29:26,455
+and the hundred-times proficiency multiplier locked in.
+
+771
+00:29:27,218 --> 00:29:29,418
+Every spell he casts tomorrow will push him
+
+772
+00:29:29,430 --> 00:29:31,305
+closer to fourth-circle mastery.
+
+773
+00:29:32,188 --> 00:29:34,701
+Evan dismisses the translucent window with a subtle
+
+774
+00:29:34,713 --> 00:29:36,776
+flick of his fingers and resumes his walk
+
+775
+00:29:36,788 --> 00:29:38,626
+toward the academy dormitories.
+
+776
+00:29:39,388 --> 00:29:41,801
+The capital sleeps peacefully under the stars,
+
+777
+00:29:41,901 --> 00:29:44,301
+completely unaware of the storm gathering beneath its
+
+778
+00:29:44,313 --> 00:29:45,001
+rifts.
+
+779
+00:29:45,868 --> 00:29:49,018
+Behind him, the towering obsidian Spire stands silent
+
+780
+00:29:49,031 --> 00:29:50,256
+against the night sky,
+
+781
+00:29:50,393 --> 00:29:52,831
+its upper tiers reflecting the pale moonlight.
+
+782
+00:29:53,593 --> 00:29:55,518
+For the first time since his awakening,
+
+783
+00:29:55,718 --> 00:29:58,681
+Evan isn't chasing anyone else's paceâ€ he's setting
+
+784
+00:29:58,693 --> 00:29:59,043
+it.
+
+785
+00:29:59,908 --> 00:30:01,858
+Stepping through the academy archway,
+
+786
+00:30:02,021 --> 00:30:04,446
+Evan disappears into the quiet courtyard to rest
+
+787
+00:30:04,458 --> 00:30:05,408
+before dawn.
+
+788
+00:30:06,171 --> 00:30:09,196
+Tomorrow, the Ash-Glass Rift awaitsâ€ and the Siphon
+
+789
+00:30:09,208 --> 00:30:11,408
+Syndicate is about to learn what a hundred-times
+
+790
+00:30:11,421 --> 00:30:12,796
+Archmage can really do.

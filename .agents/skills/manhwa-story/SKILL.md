@@ -17,6 +17,7 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
 4. **70/30 Dynamic Combat Spectrum:** 70% high-tactical realism (choke-points, elevation) for bosses; 30% breezy fodder curb-stomps.
 5. **Tiered Antagonist Hierarchy:** Calculating high-level oligarchs vs. arrogant low-tier bullies/examiners for underdog face-slap catharsis.
 6. **Dynamic Pulse Pacing Standard (Anti-Stagnation Law):**
+   - **New-Episode Density & 2-Turn Rule (All Series Forward):** Target **120–144 scenes per episode** (~15–18m, ~2.2k–2.8k words) packing **2 major plot turns per episode** (4 episodes = 60–75m Act feature). Never retroactively rewrite completed episodes; apply to all newly drafted episodes (including **Series 08 `EP02`+**).
    - **Target Tripartite Ratio:** 40% High-Stakes Action / 35% Forward-Moving Dialogue / 20% Active In-Transit World-Building / 5% Climax Delivery.
    - **The 8-to-10 Scene Ceiling:** Strictly ban consecutive static dialogue or exposition exceeding 10 panels without an action beat or scene change.
    - **3-Phase Action Engine:** Major fights must feature Probe -> Escalation -> Decisive Spellcraft Strike (18–26 scenes total). Cap spectator reaction echo at 1–2 sharp panels.
@@ -38,15 +39,20 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
 
 ## 4. Spoken-Prose Sanitization, 1:1 Tagging & Edge-TTS Synthesis
 1. **Zero-Bleed Spoken Prose Laws:**
-   - **Zero `@` Tokens in Script:** Never write `@` or `@{...}` in `01_Episode_Script.md` or `<narrative_sync>` (TTS reads `@` as *"at"*). Use canonical names (including explicitly named family members—never *"his mother"*).
+   - **Natural YouTube Recap Storytelling (Zero Prompt-DNA Bleed):** Spoken prose MUST read like a brisk, natural human narrator—NEVER an image prompt. Strictly forbid visual-DNA filler (`bare`, `ungloved`, `white-gloved`, hairline/eye/coat-hem descriptions, lighting reflections) and robotic full database titles (`Church Saboteur Envoy`, `Vaelgard Silver Training Rapier`, `Academy Dueling Amphitheater`) in spoken lines/dialogue; use natural short nouns (`"his rapier"`, `"the envoy"`, `"Malakor"`, `"the arena"`).
+   - **Zero Step-by-Step Over-Explanation:** Cut unnecessary play-by-play padding and after-beat inner monologues explaining what the viewer already sees or why a basic move worked. Keep narration direct, causal, and free of repetitive filler adverbs (`cleanly`, `calmly`, `quietly`, `smoothly`).
+   - **Plain-English Everyday Narration (Grade-6/8 Clarity):** Write for an average YouTube viewer, not a textbook. Replace dense, formal, or scientific words (*reservoir, volatile, calibration, amplitude, harmonic, telemetry, structural constant, clerical archiving*) with punchy everyday English (*hidden power, test orb, magic shield, 8x boost, desk job*).
+   - **10-Second Setup -> Instant Awakening -> Brief Lore Hook (Zero 30s+ Lore Dumps):** Limit the opening setup (`0:00–0:10`, 1–2 cuts) strictly to what is happening *right now* (zero ancient history). Cut straight to the instant-touch Awakening (`0:10–0:20`), give a brief 1–2 line plain-English lore explanation (`0:20–0:30`), and dive straight into live action—drip deeper world-building only when triggered by live events.
+   - **Zero `@` Tokens in Script:** Never write `@` or `@{...}` in `01_Episode_Script.md` or `<narrative_sync>` (TTS reads `@` as *"at"*). Use natural spoken names/pronouns.
    - **Zero Trademarks, LaTeX/Math Operators, Meta-Jargon, or Clinical Technobabble:** Ban real-world brands (*"Solo Leveling"*, *"Glock"*), raw math (`<=`, `+3`, `$...$`), engine terms (*"Invariant"*, *"Batch"*), broadcast breaks (*"Episode 1"*, *"Next week"*), and dry textbook physics/engineering jargon (*"kinetic force"*, *"vectors"*, *"telemetry"*, *"cellular lattice"*, *"calibration"*). Spoken voiceovers must use visceral, punchy, natural sensory language.
    - **Prompt-Safe Lexicon & Continuous Weapon Tracking:** Use high-fantasy terms (`thermal spring basin`, `botanical cleansing bar`, `mana crystal dust`) over policy-triggering domestic terms (`hot bath`, `soap`, `white powder`). Explicitly track drawn/sheathed/shattered weapon states and fixed debris coordinates across consecutive sentences.
    - **Punchy HUDs (<12 words), Sharp Tactical Comebacks (zero nonchalant/deadpan clichés), Ticking-Clock Cliffhangers (final 30–45s), & Viral Shorts Tags (`<!-- CLIMAX_START/END -->`, `<!-- SHORT_EARLY_START/END -->`).**
 2. **Strict 1:1 Clause-to-Plate Tagging (`[IMG_XXX]`) & V2.0 Inline Staging Headers:**
    - Place `[IMG_XXX]` (only on narrative lines, never in headers) immediately before the exact spoken clause where that visual action begins (1–2 sentences, 15–30 words, max 8.0s hold). Split compound multi-action sentences into separate `[IMG_XXX]` clauses so actions never bleed across cuts.
-   - **V2.0 Staging Header Invariant:** Directly underneath (or inline with) each `[IMG_XXX]`, embed a non-spoken staging header using HTML comment syntax (100% ignored by Edge-TTS audio synthesis):
-     `[IMG_XXX] <!-- ZONE: [zone_id] | STAGE: [establishing|solo|entrance|interaction] | ACTOR: @{Name} | CAST: [@{Name1}, ...]| PROPS: [...]| TECH_STAGE: [ep01_stage1|ep02_stage2|arc3_stage3]| PLAN_TALK: [true|false] -->`
-     - **Header Delimiter Spacing Invariant:** Strictly format `CAST: [...]| PROPS: [...]` with ZERO whitespace between the closing bracket `]` and pipe `|`. `antiSlopValidator.js` uses `\]\|` to parse staging headers; adding spaces causes 0 headers to be parsed and silently skips Gate 31.
+   - **V2.0 Staging Header Invariant & Explicit Prop Ownership:** Directly underneath (or inline with) each `[IMG_XXX]`, embed a non-spoken staging header using HTML comment syntax (100% ignored by Edge-TTS audio synthesis):
+     `[IMG_XXX] <!-- ZONE: [zone_id] | STAGE: [establishing|solo|entrance|interaction|combat|prop] | ACTOR: @{Name} | CAST: [@{Name1}, ...]| PROPS: [@{Prop} or @{Owner}:@{Prop}, ...]| TECH_STAGE: [ep01_stage1|ep02_stage2|arc3_stage3]| PLAN_TALK: [true|false] -->`
+     - **Explicit Prop Ownership Syntax:** In multi-character scenes (`CAST.length >= 2`), any handheld prop that does NOT have a single fixed `owner` in `vault/entities.json` (or `held_weapon` in `state_events.jsonl`) MUST use explicit inline ownership syntax `@{Owner}:@{Prop}` inside `PROPS: [...]` (e.g., `PROPS: [@{Ronan Hale}:@{Arcane Fang Twin Daggers}, @{Gideon Sterling}:@{Aegis Tortoise Bulwark Ring}]`). `compile-matrix.js` fails fast on unowned multi-cast handheld props.
+     - **Header Delimiter Spacing Invariant:** Strictly format `CAST: [...]| PROPS: [...]` with ZERO whitespace between the closing bracket `]` and pipe `|`. `audit-script.js` and `antiSlopValidator.js` parse staging headers deterministically.
      - **Semantic STAGE Enum & Establishing Purity:**
        - `STAGE: establishing`: Strictly reserved for completely unpopulated environment plates (`CAST: []`). Never assign `establishing` when characters are in `CAST` (violates Gate 23 & Gate 31).
        - `STAGE: solo`: Exactly 1 character in `CAST`.
@@ -56,7 +62,7 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
      - **Protagonist Visual Anchor Law:** During spectator reactions immediately following a major feat, stage the protagonist in `CAST` and `<action_layer>` (e.g. composed in the foreground) rather than cutting away to isolated strings of solo spectator cuts where the protagonist vanishes.
      - **PLAN_TALK Guard:** Set `PLAN_TALK: true` when characters discuss future unbuilt blueprints or inventions.
 3. **Mandatory Deterministic CLI Audit & Edge-TTS Synthesis:**
-   - Execute `node studio/scripts/audit-script.js <franchiseId> <episodeId> --heal-headers` (Exit Code 0).
+   - Record every weapon draw/dissolve (`held_weapon`) and clothing/armor damage beat (`attire_damage`) in `state_events.jsonl`, keep Batch 01 openings punchy (`< 6` consecutive solo exposition scenes), and execute `node studio/scripts/audit-script.js <franchiseId> <episodeId>` (Exit Code 0; reserve `--heal-headers` strictly for missing headers).
    - Audio TTS synthesis is decoupled from drafting: execute `node studio/scripts/generate-tts.js <franchiseId> <episodeId> <voice>` or synthesize audio on-demand within the Studio UI when ready for compilation.
 
 ## 5. The Spatial Enclosure & Viewer Common Sense Gate (Pre-Flight)
@@ -76,11 +82,50 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
 2. **Dynamic Vault Lexicon Lock (Zero-Improvisation Vocabulary):**
    The drafter MUST dynamically inspect the active franchise's `vault/entities.json`. For every character, monster, and prop:
    - The drafter is strictly restricted to using **only the canonical `name` and registered `aliases`** defined in the active vault.
-   - Never invent unvaulted role nouns, generic category labels (*"the beast"*, *"the monster"*, *"the old man"*, *"the youth"*), or colloquial descriptors.
+   - Never invent unvaulted role nouns, generic category labels (*"the beast"*, *"the monster"*, *"the old man"*, *"the youth"*, *"the protagonist"*, *"the actor"*, *"the opponent"*, *"the duelist"*, *"initiates"*, *"spectators"*, *"strangers"*), or unanchored crowd words in visual staging beats. If a character or group acts on screen, vault and declare them via `CAST: [...]` or keep the beat purely architectural/environmental.
 3. **Exposition vs. Physical Stage Presence Contract:**
    - **Spoken Mention (Dialogue):** Words spoken inside quotation marks (`"..."`) represent dialogue exposition and do NOT place an entity in `CAST`.
    - **Compound Remnant Mention:** Handling harvested remnants, trophies, or materials maps strictly to items/props, NOT the living character.
    - **Physical Action:** When an entity is physically present, acting, or reacting in the visual field, the drafter MUST explicitly declare them in `CAST: [...]`.
-4. **The Universal Entity Recurrence & Lexical Monomorphism Law (Anti-Synonym Drift):**
+4. **Visual Staging Monomorphism vs. Natural Spoken Freedom:**
    - **>= 2 Recurrence Rule:** Any physical weapon, held tool, signature garment (boots, gloves, mantle, pendant, ring), architectural dais/podium/bench, or relic mentioned or manipulated >= 2 times in an episode MUST be registered in the vault as an official entity.
-   - **Lexical Monomorphism:** Once an entity is named, that single canonical noun phrase MUST be used monotonically across spoken audio narrative (`01_Episode_Script.md`) and staging headers (`CAST`, `PROPS`). Casual descriptive mutation or synonym drift (e.g. alternating between "wooden practice rod", "wooden stick", and "wooden rod", or "silver training rapier" vs "silver blade") is STRICTLY PROHIBITED.
+   - **Decoupled Channels:** Canonical monomorphic tokens (`@{Entity Name}`, exact weapon/garment DNA) apply strictly to staging headers (`CAST`, `PROPS`) and `02_Prompt_Matrix.md` (`<action_layer>`), NOT spoken Edge-TTS lines in `01_Episode_Script.md`.
+
+
+---
+
+## Section D: Story-Hook, Stakes, Anti-Cliché & Action-Handoff Contract (Mandatory)
+
+1. **Burn-List Compliance (`D-06`):**
+   - Read `ACT_NOVELTY_LEDGER` in `Series_Bible.md` before outlining.
+   - Never reuse a `burned_arena` as a primary location within the same Act.
+   - Never reuse a `burned_antagonist_types` archetype for 3 consecutive episodes.
+   - Carry forward at least one item from `active_debts` into the current episode's plot.
+
+2. **The Mandatory Bleed Rule (`D-04`):**
+   - The MC is banned from winning a major confrontation effortlessly.
+   - Before any `BEAT: DECISIVE_STRIKE` against a named opponent or boss, the MC must pay at least one verifiable cost:
+     - `RESOURCE_BLEED`: Permanent loss of a consumable, broken weapon/gear, or loss of >=30% currency/mana.
+     - `PHYSICAL_SETBACK`: MC takes a clean injury, loses an ally/escort, or is forced to abandon a secondary objective.
+     - `STRATEGIC_EXPOSURE`: Winning exposes a critical weakness or draws immediate aggro from a higher-tier faction.
+   - Tag the exact plate where the cost occurs:
+     `<!-- COST_PAID: [RESOURCE_BLEED|PHYSICAL_SETBACK|STRATEGIC_EXPOSURE] | DESCRIPTION: ... -->`
+
+3. **Plate Utility & Anti-Padding Rule (`D-03` & `D-02`):**
+   - **Max 1 reaction plate per beat.** The plate immediately following a strike, reveal, or shock may show a reaction (`BEAT: REACTION`), but the very next plate *must* show a physical consequence (broken environment, fleeing enemy, shifting trap, updated system penalty).
+   - **Zero transit filler.** Never spend `[IMG_XXX]` plates on walking from A to B unless a threat, clue, or transaction happens *during* the walk.
+   - **Arena Stagnation Cap (`D-02`):** No more than 35% of an episode's plates may share the same `ZONE` as the previous episode.
+
+4. **The "Open-Wound" Episode Ending (`D-05`):**
+   - Episodes are banned from ending on loot counting, stat screens, or the MC walking away smiling.
+   - The final `4–6` `[IMG_XXX]` plates must introduce a **new, unresolved threat, betrayal, or ticking clock** triggered directly by the MC's actions in this episode.
+   - Keep `STAGE: [establishing|solo|entrance|interaction|prop]` intact for `G31` compatibility, and tag the closing threat plate with:
+     `<!-- BEAT: HOOK_THREAT | DAMAGE_STATE: ... -->`
+
+5. **Single-Keyframe Action Lock & `DAMAGE_STATE` Tracking (`D-08`):**
+   - **1 Motion = 1 Plate:** During combat beats (`BEAT: PROBE`, `BEAT: ESCALATION`, `BEAT: DECISIVE_STRIKE`), never stack multiple sequential combat moves inside a single `[IMG_XXX]` tag (e.g., *"He parries the blade, pivots low, and shatters the knight's ribs"*).
+   - Split compound combat chains into distinct single-frame plates:
+     - **Plate A:** Wind-up / Telegraph
+     - **Plate B:** Point of Impact
+     - **Plate C:** Physical Aftermath / Displacement
+   - **Persistent `DAMAGE_STATE` Field:** Add `<!-- BEAT: [PROBE|ESCALATION|DECISIVE_STRIKE|REACTION|HOOK_THREAT] | DAMAGE_STATE: ... -->` on every combat/threat plate to carry forward broken terrain, torn gear, wounds, and displaced weapons until the `ZONE` changes or a heal/repair beat occurs.

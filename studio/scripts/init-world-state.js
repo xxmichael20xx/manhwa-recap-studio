@@ -63,8 +63,23 @@ const items = readJsonSafe(path.join(franchiseDir, 'character_vault/items.json')
 const scriptText = fs.readFileSync(scriptPath, 'utf-8')
 const scriptClauses = PromptDnaCompiler.parseScriptClauses(scriptText)
 
-// Parse Staging Headers
-const headerRegex = /\[(IMG_\d+)\][^\n]*\n?\s*<!--\s*ZONE:\s*([^|]+)\|\s*STAGE:\s*([^|]+)\|\s*ACTOR:\s*([^|]+)\|\s*CAST:\s*\[([^\]]*)\]\|\s*PROPS:\s*\[([^\]]*)\]/gi
+// Helper: resolve vault entity by id, name, token, or alias
+const findEntity = (rawKey = '') => {
+  const clean = String(rawKey || '').replace(/^@\{?|\}?$/g, '').trim().toLowerCase()
+  if (!clean) return null
+  const slug = clean.replace(/[^a-z0-9]+/g, '_')
+  if (entities[clean]) return entities[clean]
+  if (entities[slug]) return entities[slug]
+  return Object.values(entities).find(e =>
+    (e.id && (e.id.toLowerCase() === clean || e.id.toLowerCase() === slug)) ||
+    (e.name && e.name.toLowerCase() === clean) ||
+    (e.token && e.token.replace(/^@\{|\}$/g, '').toLowerCase() === clean) ||
+    (e.aliases || []).some(a => a.toLowerCase() === clean)
+  ) || null
+}
+
+// Parse Staging Headers (supports both @{Prop} and explicit inline @{Owner}:@{Prop})
+const headerRegex = /\[(IMG_\d+)\][^\n]*\n?\s*<!--\s*ZONE:\s*([^|]+?)\s*\|\s*STAGE:\s*([^|]+?)\s*\|\s*ACTOR:\s*([^|]+?)\s*\|\s*CAST:\s*\[([^\]]*)\]\s*\|\s*PROPS:\s*\[([^\]]*)\]/gi
 const scriptHeaders = new Map()
 const activeCharacters = new Set()
 const activeProps = new Set()
@@ -74,14 +89,16 @@ let hm
 while ((hm = headerRegex.exec(scriptText)) !== null) {
   const zone = hm[2].trim()
   const cast = hm[5].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
-  const props = hm[6].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
+  const propBindings = PromptDnaCompiler.parsePropBindings(hm[6])
+  const props = propBindings.map(b => b.prop)
 
   scriptHeaders.set(hm[1].toUpperCase(), {
     zone,
     stage: hm[3].trim(),
     actor: hm[4].trim(),
     cast,
-    props
+    props,
+    propBindings
   })
 
   if (zone) activeZones.add(zone)
@@ -89,44 +106,71 @@ while ((hm = headerRegex.exec(scriptText)) !== null) {
   props.forEach(p => activeProps.add(p))
 }
 
-// 1. Detect timeline cues across scenes
-const timelineShifts = []
-let currentLighting = 'bright_morning_sunlight'
-let currentShiftStart = 'IMG_001'
-
+// 1. Detect timeline cues across scenes (respecting zone-level interior/subterranean lighting)
 const sceneIds = [...scriptClauses.keys()]
+const isLockedZoneLighting = lighting => PromptDnaCompiler.INTERIOR_OR_SUBTERRANEAN_LIGHTING.has(lighting)
+
+const firstExteriorScene = sceneIds.find(sId => {
+  const zId = scriptHeaders.get(sId)?.zone
+  const zLight = zId && zones[zId]?.lighting
+  return zLight && !isLockedZoneLighting(zLight)
+})
+const firstZoneId = scriptHeaders.get(sceneIds[0])?.zone
+const initialExteriorLighting = (firstExteriorScene && zones[scriptHeaders.get(firstExteriorScene)?.zone]?.lighting) ||
+  (firstZoneId && zones[firstZoneId]?.lighting && !isLockedZoneLighting(zones[firstZoneId].lighting) ? zones[firstZoneId].lighting : null)
+
+const timelineShifts = []
+let currentLighting = initialExteriorLighting || 'bright_morning_sunlight'
+let currentShiftStart = sceneIds[0] || 'IMG_001'
+let detectedExteriorCue = false
+
 for (let i = 0; i < sceneIds.length; i++) {
   const sId = sceneIds[i]
+  const h = scriptHeaders.get(sId)
+  const zLight = h?.zone && zones[h.zone]?.lighting
+  if (zLight && isLockedZoneLighting(zLight)) {
+    // Subterranean/interior/nocturnal zones retain their canonical zone lighting
+    continue
+  }
+
   const clause = scriptClauses.get(sId) || ''
   const cLower = clause.toLowerCase()
 
   let detected = null
-  if (/\b(?:morning\s+sunlight|early\s+morning|sunrise|dawn|breakfast|waking\s+up)\b/i.test(cLower)) {
+  if (/(?<!before\s)(?<!at\s)(?<!until\s)(?<!till\s)(?<!survive\s)(?<!by\s)\b(?:morning\s+sunlight|early\s+morning|sunrise|dawn|breakfast|waking\s+up)\b/i.test(cLower)) {
     detected = 'bright_morning_sunlight'
-  } else if (/(?<!-)\b(?:night|midnight(?!\s*-(?:navy|blue))|evening\s+sky|dark\s+night|under\s+the\s+stars)\b/i.test(cLower)) {
+  } else if (/(?<!-)(?<!before\s)\b(?:night(?!\s+fell)|midnight(?!\s*-(?:navy|blue|indigo|black|purple))|evening\s+sky|dark\s+night|under\s+the\s+stars)\b/i.test(cLower)) {
     detected = 'night_floodlit'
   } else if (/\b(?:sunset|dusk|twilight)\b/i.test(cLower)) {
     detected = 'dusk'
   }
 
-  if (detected && detected !== currentLighting) {
-    timelineShifts.push({
-      from_scene: currentShiftStart,
-      to_scene: sceneIds[Math.max(0, i - 1)],
-      lighting: currentLighting
-    })
-    currentLighting = detected
-    currentShiftStart = sId
+  if (detected) {
+    detectedExteriorCue = true
+    if (detected !== currentLighting) {
+      if (i > 0) {
+        timelineShifts.push({
+          from_scene: currentShiftStart,
+          to_scene: sceneIds[Math.max(0, i - 1)],
+          lighting: currentLighting
+        })
+      }
+      currentLighting = detected
+      currentShiftStart = sId
+    }
   }
 }
 
-if (sceneIds.length > 0) {
+if (sceneIds.length > 0 && timelineShifts.length > 0) {
   timelineShifts.push({
     from_scene: currentShiftStart,
     to_scene: sceneIds[sceneIds.length - 1],
     lighting: currentLighting
   })
 }
+
+const resolvedDefaultLighting = initialExteriorLighting ||
+  (detectedExteriorCue ? currentLighting : (firstZoneId && zones[firstZoneId]?.lighting ? zones[firstZoneId].lighting : 'day_sunlit'))
 
 // 2. Build wardrobe locks from entities
 const wardrobeLocks = {}
@@ -139,8 +183,9 @@ for (const charName of activeCharacters) {
   )
 
   if (ent) {
-    const outfitMatch = (ent.dna || ent.dna_prompt_anchor || '').match(/wearing ([^,.]+)/i)
-    wardrobeLocks[ent.id || clean] = outfitMatch ? outfitMatch[1].trim() : 'clean signature standard attire'
+    const defaultOutfit = (ent.outfits && typeof ent.outfits.default === 'string') ? ent.outfits.default.trim() : ''
+    const outfitMatch = (ent.dna || ent.dna_prompt_anchor || ent.visual_dna || '').match(/wearing ([^,.]+)/i)
+    wardrobeLocks[ent.id || clean] = defaultOutfit || (outfitMatch ? outfitMatch[1].trim() : (ent.visual_dna ? ent.visual_dna.trim() : 'clean signature standard attire'))
   }
 }
 
@@ -209,28 +254,70 @@ const ledgerText = fs.existsSync(ledgerPath) ? fs.readFileSync(ledgerPath, 'utf-
 const parsedLedgerEvents = PromptDnaCompiler.parseLedgerEvents(ledgerText)
 
 // 5. Build prop_continuity_windows from contiguous scene spans (>= 2 scenes)
+// Strict ownership priority: (1) inline @{Owner}:@{Prop}, (2) ent.owner, (3) state_events.jsonl held_weapon, (4) solo living actor fallback
 const propContinuityWindows = []
 const propRuns = new Map() // propName -> { startScene, lastScene, count, holderId }
+const STATIONARY_NAME_RE = /\b(?:statue|pedestal|monolith|hud|panel|interface|altar|pillar|monument|stele|bench|formation|dummy|target|sedan)\b/i
+
 for (let i = 0; i < sceneIds.length; i++) {
   const sId = sceneIds[i]
   const h = scriptHeaders.get(sId)
   const sceneNum = PromptDnaCompiler.sceneNumberFromId(sId)
   const { entityStates } = PromptDnaCompiler.replayLedgerState(entities, zones, parsedLedgerEvents, sceneNum)
-  const sceneProps = new Set(h?.props || [])
-  const rawHolder = (h?.actor && h.actor !== 'NONE' ? h.actor : h?.cast?.[0] || '').replace(/^@\{?|\}?$/g, '').trim()
-  const holderEnt = Object.values(entities).find(e =>
-    (e.name && e.name.toLowerCase() === rawHolder.toLowerCase()) ||
-    (e.token && e.token.replace(/^@\{|\}$/g, '').toLowerCase() === rawHolder.toLowerCase())
-  )
-  const fallbackHolderId = holderEnt?.id || rawHolder.toLowerCase().replace(/[^a-z0-9_]/g, '_')
+  const livingCast = (h?.cast || []).filter(cName => {
+    const cEnt = findEntity(cName)
+    return !cEnt || (cEnt.kind !== 'location' && cEnt.kind !== 'item')
+  })
+
+  const rawActor = (h?.actor && h.actor !== 'NONE' ? h.actor : livingCast[0] || '').replace(/^@\{?|\}?$/g, '').trim()
+  const actorEnt = findEntity(rawActor)
+  const soloFallbackHolderId = livingCast.length === 1 && rawActor
+    ? (actorEnt?.id || rawActor.toLowerCase().replace(/[^a-z0-9_]/g, '_'))
+    : null
+
+  const sceneBindingMap = new Map() // propName -> { holderId }
+  for (const binding of h?.propBindings || []) {
+    const propEnt = findEntity(binding.prop)
+    // Skip stationary props and location entities
+    if (propEnt?.placement === 'stationary' || propEnt?.kind === 'location') continue
+    if (!propEnt && STATIONARY_NAME_RE.test(binding.prop)) continue
+
+    const propSlug = propEnt?.id || binding.prop.toLowerCase().replace(/[^a-z0-9]+/g, '_')
+    let resolvedHolderId = null
+
+    // Priority 1: Explicit inline @{Owner}:@{Prop}
+    if (binding.owner) {
+      const ownerEnt = findEntity(binding.owner)
+      resolvedHolderId = ownerEnt?.id || binding.owner.toLowerCase().replace(/[^a-z0-9_]/g, '_')
+    }
+    // Priority 2: Vault entity `owner`
+    if (!resolvedHolderId && propEnt?.owner) {
+      const ownerEnt = findEntity(propEnt.owner)
+      resolvedHolderId = ownerEnt?.id || String(propEnt.owner).replace(/^@\{?|\}?$/g, '').trim().toLowerCase().replace(/[^a-z0-9_]/g, '_')
+    }
+    // Priority 3: state_events.jsonl `held_weapon`
+    if (!resolvedHolderId) {
+      const ledgerHolder = Object.entries(entityStates).find(([, st]) =>
+        st.held_weapon && (st.held_weapon === propSlug || (propEnt?.id && st.held_weapon === propEnt.id))
+      )?.[0]
+      if (ledgerHolder) resolvedHolderId = ledgerHolder
+    }
+    // Priority 4: Solo living character fallback (only when prop has no vault owner)
+    if (!resolvedHolderId && !propEnt?.owner && soloFallbackHolderId) {
+      resolvedHolderId = soloFallbackHolderId
+    }
+
+    sceneBindingMap.set(binding.prop, { holderId: resolvedHolderId })
+  }
 
   for (const [pName, run] of [...propRuns.entries()]) {
-    if (sceneProps.has(pName)) {
+    const nextMeta = sceneBindingMap.get(pName)
+    if (nextMeta && nextMeta.holderId === run.holderId) {
       run.lastScene = sId
       run.count++
-      sceneProps.delete(pName)
+      sceneBindingMap.delete(pName)
     } else {
-      if (run.count >= 2) {
+      if (run.count >= 2 && run.holderId) {
         propContinuityWindows.push({
           from_scene: run.startScene,
           to_scene: run.lastScene,
@@ -241,14 +328,12 @@ for (let i = 0; i < sceneIds.length; i++) {
       propRuns.delete(pName)
     }
   }
-  for (const newProp of sceneProps) {
-    const newPropSlug = newProp.toLowerCase().replace(/[^a-z0-9]+/g, '_')
-    const ledgerHolder = Object.entries(entityStates).find(([, st]) => st.held_weapon && st.held_weapon === newPropSlug)?.[0]
-    propRuns.set(newProp, { startScene: sId, lastScene: sId, count: 1, holderId: ledgerHolder || fallbackHolderId })
+  for (const [newProp, meta] of sceneBindingMap.entries()) {
+    propRuns.set(newProp, { startScene: sId, lastScene: sId, count: 1, holderId: meta.holderId })
   }
 }
 for (const [pName, run] of propRuns.entries()) {
-  if (run.count >= 2) {
+  if (run.count >= 2 && run.holderId) {
     propContinuityWindows.push({
       from_scene: run.startScene,
       to_scene: run.lastScene,
@@ -267,46 +352,59 @@ const timelineOverrides = PromptDnaCompiler.extractTimelineOverrides({
   ledgerEvents: parsedLedgerEvents
 })
 
-// Augment sleeve/cuff/attire slash & tatter persistence from state_events.jsonl + script clauses
+// Data-driven attire/armor damage persistence strictly from explicit state_events.jsonl entries
 const maxSceneNum = sceneIds.length > 0 ? PromptDnaCompiler.sceneNumberFromId(sceneIds[sceneIds.length - 1]) : 999
-for (const evt of parsedLedgerEvents) {
-  if (evt.set?.attire_damage) {
-    const sNum = Math.max(1, Number(evt.s) || 1)
-    const dmg = String(evt.set.attire_damage)
-    const already = timelineOverrides.character_conditions.some(c => c.entity_id === evt.e && c.state === dmg)
-    if (!already) {
-      timelineOverrides.character_conditions.push({
-        entity_id: evt.e,
-        from_scene: sNum,
-        to_scene: maxSceneNum,
-        state: dmg,
-        dna_append: dmg.includes('cuff')
-          ? 'torn tattered crimson right sleeve cuff slashed open at the wrist, frayed fabric hanging from forearm'
-          : 'scorched tattered academy coat with torn sleeve cuff and scuffed fabric',
-        strip_patterns: ['silver-trimmed cuffs', 'pristine', 'flawless']
-      })
+for (let idx = 0; idx < parsedLedgerEvents.length; idx++) {
+  const evt = parsedLedgerEvents[idx]
+  if (!evt.set?.attire_damage || evt.set.attire_damage === 'none') continue
+
+  const sNum = Math.max(1, Number(evt.s) || 1)
+  const dmg = String(evt.set.attire_damage).trim()
+  const ent = entities[evt.e] || findEntity(evt.e)
+  const targetEntId = ent?.id || evt.e
+
+  const nextChange = parsedLedgerEvents.slice(idx + 1).find(n =>
+    n.e === evt.e && n.set && Object.prototype.hasOwnProperty.call(n.set, 'attire_damage')
+  )
+  const endScene = nextChange ? Math.max(sNum, Number(nextChange.s) - 1) : maxSceneNum
+
+  const already = timelineOverrides.character_conditions.some(
+    c => c.entity_id === targetEntId && c.state === dmg && c.from_scene === sNum
+  )
+  if (already) continue
+
+  const lexEntry = ent?.state_lexicon?.attire_damage?.[dmg]
+  let dnaAppend = ''
+  let stripPatterns = ['pristine', 'flawless']
+
+  if (typeof lexEntry === 'string' && lexEntry.trim()) {
+    dnaAppend = lexEntry.trim()
+  } else if (lexEntry && typeof lexEntry === 'object') {
+    dnaAppend = String(lexEntry.dna_append || lexEntry.phrase || '').trim()
+    if (Array.isArray(lexEntry.strip_patterns) && lexEntry.strip_patterns.length > 0) {
+      stripPatterns = lexEntry.strip_patterns
+    } else if (Array.isArray(lexEntry.contradicts) && lexEntry.contradicts.length > 0) {
+      stripPatterns = lexEntry.contradicts
     }
   }
-}
-const CUFF_DAMAGE_RX = /\b(?:slit|sliced|severed|torn|tattered|shredded|ripped)\b.{0,40}\b(?:cuff|sleeve|hem)\b|\b(?:cuff|sleeve)\b.{0,30}\b(?:slit|sliced|severed|torn|tattered|shredded|ripped)\b/i
-for (const sId of sceneIds) {
-  const clause = scriptClauses.get(sId) || ''
-  if (!CUFF_DAMAGE_RX.test(clause)) continue
-  const sNum = PromptDnaCompiler.sceneNumberFromId(sId)
-  const header = scriptHeaders.get(sId) || {}
-  const cast = (header.cast || []).map(c => Object.values(entities).find(e => e.name?.toLowerCase() === c.toLowerCase() || e.id?.toLowerCase() === c.toLowerCase())).filter(Boolean)
-  const victim = cast.find(e => clause.toLowerCase().includes((e.name || '').split(/\s+/).slice(-1)[0].toLowerCase()) && !clause.toLowerCase().startsWith((e.name || '').toLowerCase())) || cast.find(e => e.id !== 'julian_vaelgard_academy' && e.kind === 'character')
-  if (victim && !timelineOverrides.character_conditions.some(c => c.entity_id === victim.id && sNum >= c.from_scene && sNum <= c.to_scene)) {
-    timelineOverrides.character_conditions.push({
-      entity_id: victim.id,
-      from_scene: sNum,
-      to_scene: maxSceneNum,
-      state: 'tattered_cuff',
-      dna_append: 'torn tattered right sleeve cuff slashed open at the wrist, frayed fabric hanging from forearm',
-      strip_patterns: ['silver-trimmed cuffs', 'pristine', 'flawless']
-    })
+
+  if (!dnaAppend) {
+    // Neutral fallback derived strictly from evt.reason or human-readable damage slug (never hardcoded clothing)
+    dnaAppend = evt.reason
+      ? String(evt.reason).trim()
+      : dmg.replace(/[_-]+/g, ' ').trim()
   }
+
+  timelineOverrides.character_conditions.push({
+    entity_id: targetEntId,
+    from_scene: sNum,
+    to_scene: endScene,
+    state: dmg,
+    dna_append: dnaAppend,
+    strip_patterns: stripPatterns
+  })
 }
+timelineOverrides.character_conditions.sort((a, b) => a.from_scene - b.from_scene)
 
 const worldStateData = {
   episodeId,
@@ -314,7 +412,8 @@ const worldStateData = {
   generatedAt: new Date().toISOString(),
   timeline: {
     enforced: true,
-    default_lighting: timelineShifts[0]?.lighting || 'bright_morning_sunlight',
+    respect_zone_lighting: true,
+    default_lighting: resolvedDefaultLighting,
     timeline_shifts: timelineShifts.length > 1 ? timelineShifts : []
   },
   wardrobe_locks: wardrobeLocks,

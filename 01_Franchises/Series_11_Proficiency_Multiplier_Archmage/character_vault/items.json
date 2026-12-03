@@ -1,0 +1,73 @@
+{
+  "franchise": "Series_11_Proficiency_Multiplier_Archmage",
+  "items": [
+    {
+      "id": "illumination_calibration_orb",
+      "name": "Illumination Calibration Orb",
+      "token": "@{Illumination Calibration Orb}",
+      "flowName": "Illumination Calibration Orb",
+      "type": "Apparatus",
+      "category": "Artifacts",
+      "description": "Faceted fist-sized clear crystal sphere mounted on a precision brass ring stand with a dark oak base, emitting a warm golden internal glow.",
+      "dna": "faceted fist-sized clear crystal sphere mounted on a precision brass ring stand with a dark oak base, emitting a warm golden internal glow, textless artwork",
+      "dna_prompt_anchor": "@{Illumination Calibration Orb}, faceted fist-sized clear crystal sphere mounted on a precision brass ring stand with a dark oak base, emitting a warm golden internal glow, textless artwork",
+      "visual_dna": "faceted fist-sized clear crystal sphere mounted on a precision brass ring stand with a dark oak base, emitting a warm golden internal glow, textless artwork",
+      "reference_plate": "05_Item_Illumination_Calibration_Orb.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Socketless_Constant_and_Classroom_1F"
+      ]
+    },
+    {
+      "id": "black_iron_mage_staff",
+      "name": "Black Iron Mage Staff",
+      "token": "@{Black Iron Mage Staff}",
+      "flowName": "Black Iron Mage Staff",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "Sleek dark forged-iron mage staff with silver grip wrapping and a faceted glowing cyan mana crystal seated in three dark-iron prongs at the tip.",
+      "dna": "sleek dark forged-iron mage staff with silver grip wrapping and a faceted glowing cyan mana crystal seated in three dark-iron prongs at the tip, textless artwork",
+      "dna_prompt_anchor": "@{Black Iron Mage Staff}, sleek dark forged-iron mage staff with silver grip wrapping and a faceted glowing cyan mana crystal seated in three dark-iron prongs at the tip, textless artwork",
+      "visual_dna": "sleek dark forged-iron mage staff with silver grip wrapping and a faceted glowing cyan mana crystal seated in three dark-iron prongs at the tip, textless artwork",
+      "reference_plate": "10_Item_Black_Iron_Mage_Staff.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Socketless_Constant_and_Classroom_1F"
+      ]
+    },
+    {
+      "id": "ash_fang_core_staff",
+      "name": "Ash-Fang Core Staff",
+      "token": "@{Ash-Fang Core Staff}",
+      "flowName": "Ash-Fang Core Staff",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "Monster-matched Rare weapon forged from Ash Dire Wolf cores and obsidian fangs via Evan's 2.5x harvest multiplier.",
+      "dna": "twisted dark-iron mage staff with black leather grip wrapping, recessed dark crystal inlays, and a broad oversized six-pronged curved slate-gray obsidian-talon crown cradling a large glowing fiery-orange ember orb, textless artwork",
+      "dna_prompt_anchor": "@{Ash-Fang Core Staff}, twisted dark-iron mage staff with black leather grip wrapping, recessed dark crystal inlays, and a broad oversized six-pronged curved slate-gray obsidian-talon crown cradling a large glowing fiery-orange ember orb, textless artwork",
+      "visual_dna": "twisted dark-iron mage staff with black leather grip wrapping, recessed dark crystal inlays, and a broad oversized six-pronged curved slate-gray obsidian-talon crown cradling a large glowing fiery-orange ember orb, textless artwork",
+      "reference_plate": "11_Item_Ash_Fang_Core_Staff.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Socketless_Constant_and_Classroom_1F"
+      ]
+    },
+    {
+      "id": "system_hud_panel",
+      "name": "System HUD Panel",
+      "token": "@{System HUD Panel}",
+      "flowName": "System HUD Panel",
+      "type": "Interface",
+      "category": "System UI",
+      "description": "Evan Mercer's private obsidian-and-amber holographic RPG system interface frame (Status, Skills, 64-Slot Inventory, Item Inspection Card, and 2.5x Multiplier).",
+      "dna": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "dna_prompt_anchor": "@{System HUD Panel}, translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "visual_dna": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "reference_plate": "12_Item_System_HUD_Panel.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Socketless_Constant_and_Classroom_1F"
+      ]
+    }
+  ]
+}

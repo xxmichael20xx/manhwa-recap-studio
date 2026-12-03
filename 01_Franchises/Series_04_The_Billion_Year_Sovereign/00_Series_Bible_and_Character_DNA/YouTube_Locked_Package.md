@@ -80,8 +80,8 @@ While arrogant campus scions and corporate oligarchs brag about 50,000 years of 
 🔥 Series: The Billion-Year Sovereign: Reality Convergence
 🎬 Episode: Episode 01: The One-Billion-Year Awakening and The Broken Blade
 ⏱️ FULL EPISODE RUNTIME & TIMELINE:
-• Full Runtime: 135.6 Minutes (2:15:35)
-• Episode Bounds: 00:00 - 2:15:35
+• Full Runtime: 100.4 Minutes (1:40:23)
+• Episode Bounds: 00:00 - 1:40:23
 
 💬 COMMUNITY QUESTION:
 If reality merged with your gaming save and you kept all your progress, would you hide your 1-billion-year power like Lu Chen, or flex it immediately on the first arrogant scion? Let me know in the comments below! 👇
@@ -125,13 +125,12 @@ While arrogant campus scions and corporate oligarchs brag about 50,000 years of 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ⏱️ CHAPTER TIMESTAMPS:
-00:00 - Episode 10: The Unsealed Sovereign and The Project Samsara Conspiracy (19m 20s)
-19:20 - Episode 11: The Telemetry Reversal and The Starfall Exodus (22m 23s)
-41:43 - Episode 12: The Starfall Exodus and The Vanguard Siege (24m 34s)
-1:06:18 - Episode 13: The Clash of Sovereigns and The Constellation Siege (23m 02s)
-1:29:20 - Episode 14: The Shattered Constellation and The Oligarch Reckoning (23m 11s)
-1:52:31 - Episode 15: The One Billion Year Coronation (23m 04s)
-2:15:35 - Act 4 Climax & Cliffhanger
+00:00 - Episode 16: The Cosmic Beacon and The Astral Vanguard (19m 31s)
+19:31 - Episode 17: The Star Gate Ultimatum and The Fallen Sovereigns Gambit (20m 41s)
+40:12 - Episode 18: The First Star Legion and The Broken Moon Barrier (22m 03s)
+1:02:15 - Episode 19: The Celestial Court Arbiter and The Star Gate Siege (21m 10s)
+1:23:25 - Episode 20: The Three Thousand Star Emperor and The Final Seal (16m 58s)
+1:40:23 - Act 5 Climax & Cliffhanger
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 💬 COMMUNITY QUESTION:

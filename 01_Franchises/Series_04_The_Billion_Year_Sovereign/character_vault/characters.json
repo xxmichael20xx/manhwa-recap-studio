@@ -72,7 +72,8 @@
       "outfits": {
         "hoodie_charcoal": "clean oversized charcoal-black streetwear pullover hoodie with loose sleeves covering wrists, dark casual utility trousers, minimalist white sneakers",
         "streetwear_hoodie": "clean oversized charcoal-black streetwear pullover hoodie with loose sleeves covering wrists, dark casual utility trousers, minimalist white sneakers",
-        "casual_pullover": "clean oversized charcoal-black pullover hoodie with loose sleeves and casual utility trousers"
+        "casual_pullover": "clean oversized charcoal-black pullover hoodie with loose sleeves and casual utility trousers",
+        "hoodie_charcoal_singed": "oversized charcoal-black streetwear pullover hoodie with frayed singed cuffs covering wrists, dark casual utility trousers, minimalist white sneakers"
       },
       "default_outfit": "hoodie_charcoal",
       "state_lexicon": {
@@ -122,6 +123,14 @@
           },
           "releasing_micro_aura": {
             "phrase": "standing completely still mid-stride gazing coldly forward while releasing faint golden aura"
+          }
+        },
+        "attire_damage": {
+          "singed_cuffs": {
+            "dna_append": "oversized charcoal-black streetwear pullover hoodie with frayed singed cuffs covering wrists, dark casual utility trousers, minimalist white sneakers",
+            "strip_patterns": [
+              "clean oversized charcoal-black streetwear pullover hoodie with loose sleeves covering wrists, dark casual utility trousers, minimalist white sneakers"
+            ]
           }
         }
       },
@@ -292,6 +301,9 @@
           },
           "observing_sky": {
             "phrase": "standing composed on overpass railing gazing upward at dark crimson rift clouds"
+          },
+          "observing_sky_plaza": {
+            "phrase": "standing poised on fissured stone pavement in bright daylight gazing calmly skyward"
           }
         }
       },
@@ -1172,6 +1184,147 @@
         "EP09",
         "EP10"
       ]
+    },
+    {
+      "id": "vanguard_envoy_xuan_ming",
+      "name": "Vanguard Envoy Xuan Ming",
+      "token": "@{Vanguard Envoy Xuan Ming}",
+      "tier": 1,
+      "role": "Outer-Realm Three-Thousand-Star Court Vanguard Envoy",
+      "category": "antagonist",
+      "age": 30,
+      "appearance": {
+        "dna": "30-year-old tall cold aristocratic outer-realm male cultivator, long waist-length silver-white hair with twin braided temples, piercing pale-violet astral eyes with vertical starlight pupils, haughty imperious expression",
+        "attire": "ornate silver-and-obsidian celestial battle armor with high upturned pauldrons, flowing white-and-gold outer-realm mantle cloak, black armored greaves"
+      },
+      "dna_prompt_anchor": "@{Vanguard Envoy Xuan Ming}, 30-year-old tall cold aristocratic outer-realm male cultivator, long waist-length silver-white hair with twin braided temples, piercing pale-violet astral eyes with vertical starlight pupils, haughty imperious expression, ornate silver-and-obsidian celestial battle armor with high upturned pauldrons, flowing white-and-gold outer-realm mantle cloak, black armored greaves, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "dna": "30-year-old tall cold aristocratic outer-realm male cultivator, long waist-length silver-white hair with twin braided temples, piercing pale-violet astral eyes with vertical starlight pupils, haughty imperious expression",
+      "visual_dna": "30-year-old tall cold aristocratic outer-realm male cultivator, long waist-length silver-white hair with twin braided temples, piercing pale-violet astral eyes with vertical starlight pupils, haughty imperious expression, ornate silver-and-obsidian celestial battle armor with high upturned pauldrons, flowing white-and-gold outer-realm mantle cloak, black armored greaves",
+      "reference_plate": "58_Antagonist_Vanguard_Envoy_Xuan_Ming.jpg",
+      "flowName": "Vanguard Envoy Xuan Ming",
+      "outfits": {
+        "astral_sovereign_armor": "ornate silver-and-obsidian celestial battle armor with high upturned pauldrons, flowing white-and-gold outer-realm mantle cloak, black armored greaves"
+      },
+      "default_outfit": "astral_sovereign_armor",
+      "default_state": {
+        "posture": "standing_imperious"
+      },
+      "episodes": [
+        "EP16"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "star_general_xuan_hai",
+      "name": "Star-General Xuan Hai",
+      "token": "@{Star-General Xuan Hai}",
+      "tier": 1,
+      "role": "First Star-Legion Commander",
+      "category": "antagonist",
+      "age": 35,
+      "appearance": {
+        "dna": "35-year-old towering muscular outer-realm general, long flowing crimson-black hair, piercing golden-violet eyes, scarred jaw",
+        "attire": "ornate crimson-and-gold celestial war-plate armor with twin dragon shoulder pauldrons, flowing dark crimson battle cape, black armored greaves"
+      },
+      "dna_prompt_anchor": "@{Star-General Xuan Hai}, 35-year-old towering muscular outer-realm general, long flowing crimson-black hair, piercing golden-violet eyes, scarred jaw, ornate crimson-and-gold celestial war-plate armor with twin dragon shoulder pauldrons, flowing dark crimson battle cape, black armored greaves, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "dna": "35-year-old towering muscular outer-realm general, long flowing crimson-black hair, piercing golden-violet eyes, scarred jaw",
+      "visual_dna": "35-year-old towering muscular outer-realm general, long flowing crimson-black hair, piercing golden-violet eyes, scarred jaw, ornate crimson-and-gold celestial war-plate armor with twin dragon shoulder pauldrons, flowing dark crimson battle cape, black armored greaves",
+      "reference_plate": "63_Antagonist_Star_General_Xuan_Hai.jpg",
+      "flowName": "Star-General Xuan Hai",
+      "outfits": {
+        "star_legion_war_plate": "ornate crimson-and-gold celestial war-plate armor with twin dragon shoulder pauldrons, flowing dark crimson battle cape, black armored greaves"
+      },
+      "default_outfit": "star_legion_war_plate",
+      "default_state": {
+        "posture": "standing_imperious"
+      },
+      "episodes": [
+        "EP18"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "arbiter_tai_cang",
+      "name": "Celestial Court Arbiter Tai Cang",
+      "token": "@{Celestial Court Arbiter Tai Cang}",
+      "tier": 1,
+      "role": "Three-Thousand-Star Celestial Court Arbiter",
+      "category": "antagonist",
+      "age": 40,
+      "appearance": {
+        "dna": "40-year-old imposing imperial outer-realm arbiter, long flowing pure-white hair with golden crown-pin, cold piercing golden-amber eyes, austere expression",
+        "attire": "ornate white-and-gold celestial imperial battle robes over obsidian inner tunic, twin golden-lotus shoulder pauldrons, flowing golden-trimmed white mantle cloak, black armored boots"
+      },
+      "dna_prompt_anchor": "@{Celestial Court Arbiter Tai Cang}, 40-year-old imposing imperial outer-realm arbiter, long flowing pure-white hair with golden crown-pin, cold piercing golden-amber eyes, austere expression, ornate white-and-gold celestial imperial battle robes over obsidian inner tunic, twin golden-lotus shoulder pauldrons, flowing golden-trimmed white mantle cloak, black armored boots, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "dna": "40-year-old imposing imperial outer-realm arbiter, long flowing pure-white hair with golden crown-pin, cold piercing golden-amber eyes, austere expression",
+      "visual_dna": "40-year-old imposing imperial outer-realm arbiter, long flowing pure-white hair with golden crown-pin, cold piercing golden-amber eyes, austere expression, ornate white-and-gold celestial imperial battle robes over obsidian inner tunic, twin golden-lotus shoulder pauldrons, flowing golden-trimmed white mantle cloak, black armored boots",
+      "reference_plate": "64_Antagonist_Arbiter_Tai_Cang.jpg",
+      "flowName": "Celestial Court Arbiter Tai Cang",
+      "outfits": {
+        "celestial_arbiter_robes": "ornate white-and-gold celestial imperial battle robes over obsidian inner tunic, twin golden-lotus shoulder pauldrons, flowing golden-trimmed white mantle cloak, black armored boots"
+      },
+      "default_outfit": "celestial_arbiter_robes",
+      "default_state": {
+        "posture": "standing_imperious"
+      },
+      "episodes": [
+        "EP19",
+        "EP20"
+      ],
+      "hasPlate": true,
+      "state_lexicon": {
+        "posture": {
+          "rubble_collapsed": {
+            "phrase": "slumped defeated on broken rubble with widened golden-amber eyes"
+          },
+          "hurled_retreat": {
+            "phrase": "thrown helplessly backward mid-air through swirling portal haze"
+          }
+        }
+      }
+    },
+    {
+      "id": "three_thousand_star_emperor",
+      "name": "Three-Thousand-Star Emperor",
+      "token": "@{Three-Thousand-Star Emperor}",
+      "flowName": "Three-Thousand-Star Emperor",
+      "role": "antagonist",
+      "age": 50,
+      "appearance": {
+        "dna": "50-year-old supreme outer-realm celestial monarch, tall regal muscular build, cascading waist-length silver-gold hair crowned by a jagged floating star-halo diadem, piercing twin-ring radiant gold eyes, imperious cold expression",
+        "attire": "ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves"
+      },
+      "dna": "50-year-old supreme outer-realm celestial monarch, tall regal muscular build, cascading waist-length silver-gold hair crowned by a jagged floating star-halo crest, piercing twin-ring radiant gold eyes",
+      "dna_prompt_anchor": "@{Three-Thousand-Star Emperor}, 50-year-old supreme outer-realm celestial monarch, tall regal muscular build, cascading waist-length silver-gold hair crowned by a jagged floating star-halo crest, piercing twin-ring radiant gold eyes, imperious cold expression, ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "visual_dna": "50-year-old supreme outer-realm celestial monarch, tall regal muscular build, cascading waist-length silver-gold hair crowned by a jagged floating star-halo crest, piercing twin-ring radiant gold eyes, imperious cold expression, ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves",
+      "reference_plate": "65_Antagonist_Three_Thousand_Star_Emperor.jpg",
+      "outfits": {
+        "imperial_star_regalia": "ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves",
+        "imperial_star_regalia_broken": "ornate deep-indigo celestial emperor battle robes with extinguished blackened starlight glyphs, broken left and right golden phoenix shoulder pauldrons, torn crimson silk inner sash, dark armored greaves"
+      },
+      "default_outfit": "imperial_star_regalia",
+      "default_state": {
+        "posture": "standing_imperious"
+      },
+      "episodes": [
+        "EP20"
+      ],
+      "hasPlate": true,
+      "state_lexicon": {
+        "posture": {
+          "hurled_retreat": {
+            "phrase": "thrown helplessly backward off both feet through broken air in defeat"
+          }
+        },
+        "attire_damage": {
+          "shattered_pauldrons_extinguished": {
+            "dna_append": "ornate deep-indigo celestial emperor battle robes with extinguished blackened starlight glyphs, broken left and right golden phoenix shoulder pauldrons, torn crimson silk inner sash, dark armored greaves, broken floating star-halo crest, bruised cheek",
+            "strip_patterns": [
+              "ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves"
+            ]
+          }
+        }
+      }
     }
   ]
 }

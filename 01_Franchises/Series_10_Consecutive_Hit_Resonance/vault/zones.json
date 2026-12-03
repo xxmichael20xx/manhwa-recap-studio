@@ -1,0 +1,126 @@
+{
+  "astoria_placement_courtyard": {
+    "id": "astoria_placement_courtyard",
+    "name": "Astoria Placement Courtyard",
+    "canon": "Expansive sunlit white-limestone academy courtyard flanked by slate-roofed Gothic arcades, twin runic obelisks, and rowed obsidian placement golems under a clear cobalt sky.",
+    "scene_anchor": "sunlit white-limestone academy courtyard, slate-roofed Gothic arcades, twin runic obelisks under clear cobalt sky",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, expansive sunlit white-limestone academy courtyard flanked by slate-roofed Gothic arcades, twin runic obelisks, and rowed obsidian placement golems under a clear cobalt sky, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/astoria_placement_courtyard.jpg",
+    "elevation": "ground",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "astoria_dueling_amphitheater",
+      "sub_basement_trial_gate_04"
+    ],
+    "vantage_rule": "Ground-level courtyard perspective showing limestone flagstones, Gothic arcades, and twin runic obelisks.",
+    "boundary_tags": "white-limestone courtyard, slate-roofed Gothic arcades, twin runic obelisks, cobalt sky"
+  },
+  "astoria_dueling_amphitheater": {
+    "id": "astoria_dueling_amphitheater",
+    "name": "Astoria Dueling Amphitheater",
+    "canon": "Sunken circular granite dueling arena ringed by glowing brass-and-quartz barrier pylons and tiered stone spectator galleries under open daylight.",
+    "scene_anchor": "sunken circular granite dueling arena, glowing brass-and-quartz pylons, tiered spectator galleries under open daylight",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, sunken circular granite dueling arena ringed by glowing brass-and-quartz barrier pylons and tiered stone spectator galleries under open daylight, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/astoria_dueling_amphitheater.jpg",
+    "elevation": "ground",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "astoria_placement_courtyard",
+      "sub_basement_trial_gate_04"
+    ],
+    "vantage_rule": "Arena floor eye-level perspective showing brass-and-quartz barrier pylons and tiered granite spectator galleries.",
+    "boundary_tags": "circular granite arena, brass-and-quartz barrier pylons, tiered spectator galleries, open daylight"
+  },
+  "sub_basement_trial_gate_04": {
+    "id": "sub_basement_trial_gate_04",
+    "name": "Sub-Basement Trial Vault",
+    "canon": "Vaulted subterranean stone chamber lit by mounted iron mana sconces, centered around a massive anchored iron-and-runestone rift gate collar pulsing with violet mist.",
+    "scene_anchor": "vaulted subterranean stone chamber lit by mounted iron mana sconces, violet-mist runestone rift collar",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, vaulted subterranean stone chamber lit by mounted iron mana sconces, centered around a massive anchored iron-and-runestone rift gate collar pulsing with violet mist, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/sub_basement_trial_gate_04.jpg",
+    "elevation": "interior",
+    "lighting": "subterranean_sconce",
+    "adjacent": [
+      "astoria_placement_courtyard",
+      "ashfall_frontier_gorge"
+    ],
+    "vantage_rule": "Subterranean vault eye-level perspective showing iron mana sconces and anchored runestone rift gate collar.",
+    "boundary_tags": "subterranean stone vault, iron mana sconces, iron-and-runestone gate collar, violet rift mist"
+  },
+  "ashfall_frontier_gorge": {
+    "id": "ashfall_frontier_gorge",
+    "name": "Ashfall Frontier Gorge",
+    "canon": "Jagged volcanic basalt canyon streaked with glowing crimson rift fissures and drifting ash under a tense overcast horizon.",
+    "scene_anchor": "jagged volcanic basalt canyon streaked with glowing crimson rift fissures under overcast drifting ash",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, jagged volcanic basalt canyon streaked with glowing crimson rift fissures and drifting ash under a tense overcast horizon, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/ashfall_frontier_gorge.jpg",
+    "elevation": "ground",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "sub_basement_trial_gate_04"
+    ],
+    "vantage_rule": "Wide basalt canyon perspective showing jagged volcanic cliffs and glowing crimson rift fissures.",
+    "boundary_tags": "volcanic basalt canyon, glowing crimson rift fissures, drifting ash, overcast horizon"
+  },
+  "e_rank_crawler_caverns": {
+    "id": "e_rank_crawler_caverns",
+    "name": "E-Rank Crawler Caverns",
+    "canon": "Deep subterranean limestone-and-obsidian rift cavern illuminated by glowing violet mana crystal veins, slick damp slate ledges, and jagged stalagmites.",
+    "scene_anchor": "subterranean crystal rift cavern, glowing violet mana veins, damp slate ledges and jagged stalagmites",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, deep subterranean limestone-and-obsidian rift cavern illuminated by glowing violet mana crystal veins, slick damp slate ledges, and jagged stalagmites, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/e_rank_crawler_caverns.jpg",
+    "elevation": "interior",
+    "lighting": "subterranean_crystal_cavern",
+    "adjacent": [
+      "sub_basement_trial_gate_04"
+    ],
+    "vantage_rule": "Subterranean cavern eye-level perspective showing glowing violet mana crystal clusters, jagged stalagmites, and damp slate rock ledges.",
+    "boundary_tags": "subterranean crystal cavern, glowing violet mana veins, jagged stalagmites, damp slate ledges"
+  },
+  "astoria_quartermaster_armory": {
+    "id": "astoria_quartermaster_armory",
+    "name": "Astoria Quartermaster Armory",
+    "canon": "Vaulted stone-and-oak Academy quartermaster hall lit by warm forge hearths and high sunlit clerestory windows, lined with steel dagger racks, alchemy tonic shelves, and folded midnight-blue uniforms.",
+    "scene_anchor": "vaulted stone-and-oak academy armory, warm forge hearth glow, sunlit clerestory windows, weapon racks",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, vaulted stone-and-oak Academy quartermaster hall lit by warm forge hearths and high sunlit clerestory windows, lined with steel dagger racks, alchemy tonic shelves, and folded midnight-blue uniforms, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/astoria_quartermaster_armory.jpg",
+    "elevation": "interior",
+    "lighting": "interior_forge_daylight",
+    "adjacent": [
+      "astoria_placement_courtyard",
+      "sub_basement_trial_gate_04"
+    ],
+    "vantage_rule": "Interior armory counter perspective showing oak-and-iron weapon racks, glowing forge hearth, and high clerestory daylight windows.",
+    "boundary_tags": "stone-and-oak quartermaster armory, forge hearth, sunlit clerestory windows, dagger racks, tonic shelves"
+  },
+  "d_rank_swarm_hive": {
+    "id": "d_rank_swarm_hive",
+    "name": "D-Rank Swarm Hive Chamber",
+    "canon": "Vast subterranean amber-resin and obsidian honeycomb hive cavern illuminated by glowing molten-amber brood cells, hexagonal dark-basalt pillars, and hardened chitinous floor ridges.",
+    "scene_anchor": "subterranean amber-resin honeycomb hive cavern, glowing molten-amber cells, hexagonal dark-basalt pillars",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, vast subterranean amber-resin and obsidian honeycomb hive cavern illuminated by glowing molten-amber brood cells, hexagonal dark-basalt pillars, and hardened chitinous floor ridges, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/d_rank_swarm_hive.jpg",
+    "elevation": "interior",
+    "lighting": "subterranean_amber_hive",
+    "adjacent": [
+      "sub_basement_trial_gate_04"
+    ],
+    "vantage_rule": "Subterranean hive chamber eye-level perspective showing glowing molten-amber honeycomb wall cells, hexagonal dark-basalt pillars, and ridged chitinous cavern floor.",
+    "boundary_tags": "subterranean amber-resin hive cavern, glowing molten-amber brood cells, hexagonal dark-basalt pillars, chitinous floor ridges"
+  },
+  "c_rank_magma_anomaly_chamber": {
+    "id": "c_rank_magma_anomaly_chamber",
+    "name": "C-Rank Magma Anomaly Chamber",
+    "canon": "Cavernous subterranean obsidian-and-basalt volcanic rift chamber cracked by glowing crimson magma fissures and shattered runestone pillars.",
+    "scene_anchor": "subterranean obsidian-basalt volcanic rift chamber, glowing crimson magma fissures, shattered runestone pillars",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, cavernous subterranean obsidian-and-basalt volcanic rift chamber cracked by glowing crimson magma fissures and shattered runestone pillars, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/c_rank_magma_anomaly_chamber.jpg",
+    "elevation": "interior",
+    "lighting": "subterranean_magma_rift",
+    "adjacent": [
+      "sub_basement_trial_gate_04"
+    ],
+    "vantage_rule": "Subterranean volcanic rift chamber eye-level perspective showing cracked obsidian-and-basalt floor, glowing crimson magma fissures, and shattered runestone pillars.",
+    "boundary_tags": "obsidian-and-basalt volcanic rift chamber, glowing crimson magma fissures, shattered runestone pillars"
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "franchise": "Series_10_Consecutive_Hit_Resonance",
+  "characters": [
+    {
+      "id": "ronan_hale",
+      "name": "Ronan Hale",
+      "token": "@{Ronan Hale}",
+      "flowName": "Ronan Hale",
+      "kind": "character",
+      "tier": 1,
+      "role": "Protagonist (Tactical Academy Duelist & Solo Gate Grinder)",
+      "age": 18,
+      "stats_baseline": {
+        "level": 1,
+        "class": "Resonance Striker",
+        "talent": "Relentless Resonance (Every 5th Hit 1,000% / 10x Upgradable Crit, Party-Safe, Target-Switch Safe)"
+      },
+      "appearance": {
+        "hair": "Tousled jet-black hair",
+        "eyes": "Sharp dark-grey eyes",
+        "physique": "Lean athletic duelist build with alert upright posture",
+        "attire": "Fitted midnight-blue Astoria Academy combat uniform jacket with crisp silver cuff piping, dark tactical trousers, dual hip dagger sheaths, polished black combat boots",
+        "weapons": "Empty hands",
+        "footwear": "Polished black combat boots"
+      },
+      "dna": "18-year-old tactical academy duelist, lean athletic build, tousled jet-black hair, sharp dark-grey eyes, alert focused expression, upright ready posture",
+      "dna_prompt_anchor": "@{Ronan Hale}, 18-year-old tactical academy duelist, lean athletic build, tousled jet-black hair, sharp dark-grey eyes, alert focused expression, upright ready posture, fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dual hip dagger sheaths, polished black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "18-year-old tactical academy duelist, lean athletic build, tousled jet-black hair, sharp dark-grey eyes, alert focused expression, upright ready posture, fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dual hip dagger sheaths, polished black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "tousled jet-black hair, dark-grey eyes, fitted midnight-blue academy combat jacket with silver cuff piping",
+      "outfits": {
+        "default": "fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dual hip dagger sheaths, polished black combat boots",
+        "repaired": "clean replacement fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dual hip dagger sheaths, reinforced dark leather wrist guards, polished black combat boots"
+      },
+      "state_lexicon": {
+        "attire_damage": {
+          "torn_left_sleeve": {
+            "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+            "strip_patterns": [
+              "with silver cuff piping",
+              "silver cuff piping",
+              "pristine"
+            ]
+          },
+          "repaired_uniform": {
+            "dna_append": "wearing a crisp clean replacement midnight-blue Astoria Academy combat uniform jacket with intact silver cuff piping on both sleeves and reinforced dark leather wrist guards",
+            "strip_patterns": [
+              "torn jagged left uniform sleeve slashed open above wrist",
+              "torn left sleeve"
+            ]
+          }
+        }
+      },
+      "description": "Scholarship cadet at Royal Astoria Academy graded F-Rank by the 1-second Obsidian Placement Golem before unleashing every-5th-hit 1,000% (10x) upgradable critical bursts in solo RPG Trial Gates.",
+      "reference_plate": "01_Protagonist_Ronan_Hale.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04"
+      ]
+    },
+    {
+      "id": "gideon_sterling",
+      "name": "Gideon Sterling",
+      "token": "@{Gideon Sterling}",
+      "flowName": "Gideon Sterling",
+      "kind": "character",
+      "tier": 1,
+      "role": "Lv 5 Noble Vanguard Scion",
+      "age": 19,
+      "appearance": {
+        "hair": "Swept platinum-blond hair",
+        "eyes": "Sharp golden-amber eyes",
+        "physique": "Broad-shouldered noble vanguard build",
+        "attire": "Tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots"
+      },
+      "dna": "19-year-old noble vanguard scion, broad-shouldered athletic build, swept platinum-blond hair, sharp golden-amber eyes, proud confident expression",
+      "dna_prompt_anchor": "@{Gideon Sterling}, 19-year-old noble vanguard scion, broad-shouldered athletic build, swept platinum-blond hair, sharp golden-amber eyes, proud confident expression, tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "19-year-old noble vanguard scion, broad-shouldered athletic build, swept platinum-blond hair, sharp golden-amber eyes, proud confident expression, tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "swept platinum-blond hair, golden-amber eyes, tailored crimson-trimmed white noble academy coat over dark waistcoat",
+      "description": "Lv 5 Noble Vanguard Scion wielding the Aegis Tortoise Bulwark Ring who clashes with Ronan Hale after Freshman Placement.",
+      "reference_plate": "02_Gideon_Sterling.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04"
+      ]
+    },
+    {
+      "id": "bramwell_cole",
+      "name": "Chief Examiner Bramwell Cole",
+      "token": "@{Chief Examiner Bramwell Cole}",
+      "flowName": "Chief Examiner Bramwell Cole",
+      "kind": "character",
+      "tier": 1,
+      "role": "Chief Placement Examiner & Veteran Imperial Battlemage",
+      "age": 42,
+      "appearance": {
+        "hair": "Stern silver-templed dark hair",
+        "eyes": "Steely slate-grey eyes",
+        "physique": "Upright disciplined veteran battlemage build",
+        "attire": "Tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots"
+      },
+      "dna": "42-year-old veteran Imperial battlemage examiner, upright disciplined build, stern silver-templed dark hair, steely slate-grey eyes, composed analytical expression",
+      "dna_prompt_anchor": "@{Chief Examiner Bramwell Cole}, 42-year-old veteran Imperial battlemage examiner, upright disciplined build, stern silver-templed dark hair, steely slate-grey eyes, composed analytical expression, tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "42-year-old veteran Imperial battlemage examiner, upright disciplined build, stern silver-templed dark hair, steely slate-grey eyes, composed analytical expression, tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "silver-templed dark hair, slate-grey eyes, tailored slate-and-gold Imperial examiner coat with brass clasps",
+      "description": "Veteran Imperial Battlemage overseeing Astoria Freshman Placement who audits Ronan Hale's combat telemetry and authorizes solo Trial Gate access.",
+      "reference_plate": "03_Chief_Examiner_Bramwell_Cole.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04"
+      ]
+    },
+    {
+      "id": "isolde_mercer",
+      "name": "Dean Isolde Mercer",
+      "token": "@{Dean Isolde Mercer}",
+      "flowName": "Dean Isolde Mercer",
+      "kind": "character",
+      "tier": 1,
+      "role": "6th-Circle Grand Archmage & Dean of Astoria",
+      "age": 50,
+      "appearance": {
+        "hair": "Long silver-streaked midnight hair pinned in a regal chignon",
+        "eyes": "Piercing amethyst-blue eyes",
+        "physique": "Poised aristocratic grand archmage bearing",
+        "attire": "Deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash, polished dark heels"
+      },
+      "dna": "50-year-old 6th-Circle Grand Archmage Dean, poised aristocratic bearing, long silver-streaked midnight hair in a regal chignon, piercing amethyst-blue eyes, serene authoritative expression",
+      "dna_prompt_anchor": "@{Dean Isolde Mercer}, 50-year-old 6th-Circle Grand Archmage Dean, poised aristocratic bearing, long silver-streaked midnight hair in a regal chignon, piercing amethyst-blue eyes, serene authoritative expression, deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "50-year-old 6th-Circle Grand Archmage Dean, poised aristocratic bearing, long silver-streaked midnight hair in a regal chignon, piercing amethyst-blue eyes, serene authoritative expression, deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "silver-streaked midnight hair chignon, amethyst-blue eyes, deep indigo-and-gold chancellor robes with crimson silk sash",
+      "description": "6th-Circle Grand Archmage of Royal Astoria Academy who protects Ronan Hale's solo rift access from noble interference.",
+      "reference_plate": "04_Dean_Isolde_Mercer.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP03",
+        "EP04"
+      ]
+    },
+    {
+      "id": "freya_ashworth",
+      "name": "Freya Ashworth",
+      "token": "@{Freya Ashworth}",
+      "flowName": "Freya Ashworth",
+      "kind": "character",
+      "tier": 1,
+      "role": "Act II Duelist Prodigy of House Ashworth",
+      "age": 18,
+      "appearance": {
+        "hair": "Sleek waist-length silver-white hair",
+        "eyes": "Sharp ice-blue eyes",
+        "physique": "Agile poised fencer build",
+        "attire": "Tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots"
+      },
+      "dna": "18-year-old duelist prodigy, agile poised fencer build, sleek waist-length silver-white hair, sharp ice-blue eyes, calm calculating expression",
+      "dna_prompt_anchor": "@{Freya Ashworth}, 18-year-old duelist prodigy, agile poised fencer build, sleek waist-length silver-white hair, sharp ice-blue eyes, calm calculating expression, tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "18-year-old duelist prodigy, agile poised fencer build, sleek waist-length silver-white hair, sharp ice-blue eyes, calm calculating expression, tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "waist-length silver-white hair, ice-blue eyes, tailored charcoal-and-silver duelist coat over white ruffled shirt",
+      "description": "Act II rival duelist prodigy who studies Ronan's 3.0-second decay window and deploys a rune-buckler to parry-reset his stacks.",
+      "reference_plate": "05_Freya_Ashworth.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04",
+        "EP05",
+        "EP06"
+      ]
+    },
+    {
+      "id": "julian_mercer",
+      "name": "Lord Julian Mercer",
+      "token": "@{Lord Julian Mercer}",
+      "flowName": "Lord Julian Mercer",
+      "kind": "character",
+      "tier": 1,
+      "role": "Act II Third-Year Student Council Commander",
+      "age": 21,
+      "appearance": {
+        "hair": "Neatly parted obsidian-black hair",
+        "eyes": "Cold emerald-green eyes",
+        "physique": "Tall slender aristocratic tactician build",
+        "attire": "Ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots"
+      },
+      "dna": "21-year-old Student Council Commander, tall slender aristocratic build, neatly parted obsidian-black hair, cold emerald-green eyes, composed calculating expression",
+      "dna_prompt_anchor": "@{Lord Julian Mercer}, 21-year-old Student Council Commander, tall slender aristocratic build, neatly parted obsidian-black hair, cold emerald-green eyes, composed calculating expression, ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "21-year-old Student Council Commander, tall slender aristocratic build, neatly parted obsidian-black hair, cold emerald-green eyes, composed calculating expression, ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "parted obsidian-black hair, cold emerald-green eyes, ornate black-and-gold Student Council commander coat with epaulettes",
+      "description": "Act II Student Council Commander who deploys Mirror-Puppet Constructs and evasion wards to force missed swings.",
+      "reference_plate": "06_Lord_Julian_Mercer.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04",
+        "EP07",
+        "EP08"
+      ]
+    },
+    {
+      "id": "e_rank_alpha_dire_kobold",
+      "name": "E-Rank Alpha Dire Kobold",
+      "token": "@{E-Rank Alpha Dire Kobold}",
+      "flowName": "E-Rank Alpha Dire Kobold",
+      "kind": "creature",
+      "tier": 2,
+      "role": "EP01 Sub-Basement Gate 04 Alpha Boss",
+      "appearance": {
+        "hair": "Coarse charcoal-brown mane along hunched shoulders",
+        "eyes": "Glowing amber-red predator eyes",
+        "physique": "Hulking 2.4-meter scarred reptilian-canine dungeon warchief",
+        "attire": "Salvaged dented iron shoulder pauldrons, leather war-harness, jagged iron cleaver"
+      },
+      "dna": "hulking 2.4-meter scarred reptilian-canine alpha kobold warchief, coarse charcoal-brown mane, glowing amber-red predator eyes, battle-scarred snout, salvaged dented iron shoulder pauldrons, heavy leather war-harness, jagged iron cleaver",
+      "dna_prompt_anchor": "@{E-Rank Alpha Dire Kobold}, hulking 2.4-meter scarred reptilian-canine alpha kobold warchief, coarse charcoal-brown mane, glowing amber-red predator eyes, battle-scarred snout, salvaged dented iron shoulder pauldrons, heavy leather war-harness, gripping a jagged iron cleaver, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "hulking 2.4-meter scarred reptilian-canine alpha kobold warchief, coarse charcoal-brown mane, glowing amber-red predator eyes, battle-scarred snout, salvaged dented iron shoulder pauldrons, heavy leather war-harness, gripping a jagged iron cleaver, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "hulking 2.4-meter wolf-snouted kobold with coarse charcoal-brown mane, amber-red eyes, salvaged dented iron shoulder pauldrons, single jagged iron cleaver in right claw, bare empty left claw",
+      "negative_guard": "wolf-canine snout with thick furred charcoal-brown mane, zero bald lizard head, zero scaly reptile head, single iron cleaver only, bare left claw, zero second cleaver, zero daggers",
+      "state_lexicon": {
+        "attire_damage": {
+          "shattered_pauldrons": {
+            "dna_append": "shattered broken iron shoulder pauldrons with glowing cracks and missing armor plates",
+            "strip_patterns": [
+              "salvaged dented iron shoulder pauldrons"
+            ]
+          }
+        },
+        "weapon_state": {
+          "disarmed": {
+            "dna_append": "both clawed paws empty and weaponless",
+            "strip_patterns": [
+              "single jagged iron cleaver in right claw, bare empty left claw",
+              "single jagged iron cleaver in right claw",
+              "gripping a jagged iron cleaver",
+              "jagged iron cleaver"
+            ]
+          }
+        }
+      },
+      "description": "Lv 7 Alpha Boss of Sub-Basement Trial Gate 04 slain by Ronan Hale's every-5th-hit 1,000% Critical Burst combo in EP01.",
+      "reference_plate": "07_Monster_E_Rank_Alpha_Kobold.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01"
+      ]
+    },
+    {
+      "id": "obsidian_gate_behemoth",
+      "name": "Obsidian Gate Behemoth",
+      "token": "@{Obsidian Gate Behemoth}",
+      "flowName": "Obsidian Gate Behemoth",
+      "kind": "creature",
+      "tier": 2,
+      "role": "EP04 Sabotaged C-Rank Gate Anomaly Boss",
+      "appearance": {
+        "hair": "Jagged dorsal volcanic-glass spines",
+        "eyes": "Blazing molten-crimson eyes",
+        "physique": "Massive armored volcanic-plate quadruped beast",
+        "attire": "Interlocking black Null-Basalt carapace plates with glowing crimson magma fissures"
+      },
+      "dna": "massive armored volcanic-plate quadruped dungeon boss, interlocking black Null-Basalt carapace plates, glowing crimson magma fissures between armor seams, jagged dorsal volcanic-glass spines, blazing molten-crimson eyes, heavy seismic forelimbs",
+      "dna_prompt_anchor": "@{Obsidian Gate Behemoth}, massive armored volcanic-plate quadruped dungeon boss, interlocking black Null-Basalt carapace plates, glowing crimson magma fissures between armor seams, jagged dorsal volcanic-glass spines, blazing molten-crimson eyes, heavy seismic forelimbs, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "massive armored volcanic-plate quadruped dungeon boss, interlocking black Null-Basalt carapace plates, glowing crimson magma fissures between armor seams, jagged dorsal volcanic-glass spines, blazing molten-crimson eyes, heavy seismic forelimbs, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "massive volcanic-plate quadruped boss, blazing molten-crimson eyes, black Null-Basalt carapace with glowing crimson fissures",
+      "negative_guard": "wingless four-legged basalt magma quadruped",
+      "state_lexicon": {
+        "attire_damage": {
+          "cracked_magma_core": {
+            "dna_append": "deeply shattered volcanic basalt chest plates leaking blinding molten crimson magma light",
+            "strip_patterns": [
+              "black Null-Basalt carapace plates",
+              "black Null-Basalt carapace"
+            ]
+          }
+        }
+      },
+      "description": "Lv 24 C-Rank Anomaly Boss inside the sabotaged Gate 07 chamber whose 2.2-second radial shockwaves force Ronan Hale to bridge stacks with mid-air 1-MP Arcane Needles.",
+      "reference_plate": "08_Monster_Obsidian_Gate_Behemoth.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04"
+      ]
+    },
+    {
+      "id": "garrett_vance",
+      "name": "Quartermaster Garrett Vance",
+      "token": "@{Quartermaster Garrett Vance}",
+      "flowName": "Quartermaster Garrett Vance",
+      "kind": "character",
+      "tier": 1,
+      "role": "Royal Astoria Academy Armory Quartermaster",
+      "age": 48,
+      "appearance": {
+        "hair": "Short salt-and-pepper hair",
+        "eyes": "Sharp hazel eyes",
+        "physique": "Broad sturdy veteran armorer build with weathered scar across left eyebrow and clipped grey-streaked beard",
+        "attire": "Heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots"
+      },
+      "dna": "48-year-old veteran Academy armory quartermaster, broad sturdy build, short salt-and-pepper hair, neatly clipped grey-streaked beard, sharp hazel eyes, weathered scar across left eyebrow, calm pragmatic expression",
+      "dna_prompt_anchor": "@{Quartermaster Garrett Vance}, 48-year-old veteran Academy armory quartermaster, broad sturdy build, short salt-and-pepper hair, neatly clipped grey-streaked beard, sharp hazel eyes, weathered scar across left eyebrow, calm pragmatic expression, heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "48-year-old veteran Academy armory quartermaster, broad sturdy build, short salt-and-pepper hair, neatly clipped grey-streaked beard, sharp hazel eyes, weathered scar across left eyebrow, calm pragmatic expression, heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "salt-and-pepper hair, clipped beard, eyebrow scar, heavy dark-brown leather apron over slate-grey tunic",
+      "description": "Royal Astoria Academy Quartermaster who issues replacement uniforms, sharpens spell-daggers, sells stamina tonics, and logs E-Rank monster core bounties.",
+      "reference_plate": "13_Quartermaster_Garrett_Vance.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP02",
+        "EP03"
+      ]
+    },
+    {
+      "id": "e_rank_cave_crawler",
+      "name": "E-Rank Cave Crawler",
+      "token": "@{E-Rank Cave Crawler}",
+      "flowName": "E-Rank Cave Crawler",
+      "kind": "creature",
+      "tier": 2,
+      "role": "EP02 Deep E-Rank Cavern Pack Predator",
+      "appearance": {
+        "hair": "None (chitinous exoskeleton)",
+        "eyes": "Glowing violet compound eyes",
+        "physique": "1.4-meter low-slung six-legged chitinous slate-purple insectoid cave crawler with segmented armored thorax and paired curved obsidian fore-mandibles",
+        "attire": "Segmented slate-purple chitinous exoskeleton plates and paired curved obsidian fore-mandibles"
+      },
+      "dna": "1.4-meter low-slung six-legged chitinous slate-purple insectoid cave crawler monster, segmented armored thorax, glowing violet compound eyes, paired curved obsidian fore-mandibles",
+      "dna_prompt_anchor": "@{E-Rank Cave Crawler}, 1.4-meter low-slung six-legged chitinous slate-purple insectoid cave crawler monster, segmented armored thorax, glowing violet compound eyes, paired curved obsidian fore-mandibles, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "1.4-meter low-slung six-legged chitinous slate-purple insectoid cave crawler monster, segmented armored thorax, glowing violet compound eyes, paired curved obsidian fore-mandibles, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "six-legged slate-purple chitinous insectoid crawler, glowing violet eyes, paired curved obsidian fore-mandibles only",
+      "negative_guard": "insectoid cave crawler with paired curved obsidian mandibles only, zero humanoid torso, zero canines, zero reptiles, zero metal swords, zero cleavers",
+      "description": "Lv 4-5 subterranean chitinous pack predator inhabiting the deeper E-Rank Crawler Caverns.",
+      "reference_plate": "14_Monster_E_Rank_Cave_Crawler.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP02"
+      ]
+    },
+    {
+      "id": "e_rank_broodmother_crawler",
+      "name": "E-Rank Broodmother Crawler",
+      "token": "@{E-Rank Broodmother Crawler}",
+      "flowName": "E-Rank Broodmother Crawler",
+      "kind": "creature",
+      "tier": 2,
+      "role": "EP02 Deep E-Rank Cavern Nest Boss",
+      "appearance": {
+        "hair": "Jagged glowing violet dorsal spine crystals",
+        "eyes": "Blazing violet cluster eyes",
+        "physique": "Towering 3.2-meter obsidian-indigo armored chitinous broodmother crawler with six heavy articulated chitin legs and paired serrated obsidian scythe-forelimbs",
+        "attire": "Obsidian-indigo armored dorsal carapace with glowing violet spine crystals and paired serrated obsidian scythe-forelimbs"
+      },
+      "dna": "towering 3.2-meter obsidian-indigo armored chitinous broodmother crawler boss, jagged glowing violet dorsal spine crystals, six heavy articulated chitin legs, paired serrated obsidian scythe-forelimbs, blazing violet cluster eyes",
+      "dna_prompt_anchor": "@{E-Rank Broodmother Crawler}, towering 3.2-meter obsidian-indigo armored chitinous broodmother crawler boss, jagged glowing violet dorsal spine crystals, six heavy articulated chitin legs, paired serrated obsidian scythe-forelimbs, blazing violet cluster eyes, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "towering 3.2-meter obsidian-indigo armored chitinous broodmother crawler boss, jagged glowing violet dorsal spine crystals, six heavy articulated chitin legs, paired serrated obsidian scythe-forelimbs, blazing violet cluster eyes, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "3.2m obsidian-indigo armored broodmother crawler, glowing violet spine crystals, paired serrated obsidian scythe-forelimbs",
+      "negative_guard": "giant six-legged insectoid broodmother with serrated obsidian scythe-forelimbs only, zero humanoid torso, zero metal swords, zero cleavers, zero winged limbs",
+      "state_lexicon": {
+        "attire_damage": {
+          "cracked_dorsal_carapace": {
+            "dna_append": "deeply fractured obsidian-indigo dorsal carapace oozing violet ichor with shattered spine crystals",
+            "strip_patterns": [
+              "armored dorsal carapace",
+              "obsidian-indigo armored"
+            ]
+          }
+        }
+      },
+      "description": "Lv 9 Alpha Nest Boss of the deep E-Rank Crawler Caverns guarded by chitinous pack crawlers.",
+      "reference_plate": "15_Monster_E_Rank_Broodmother_Crawler.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP02"
+      ]
+    },
+    {
+      "id": "d_rank_amber_swarm_drone",
+      "name": "D-Rank Amber Swarm Drone",
+      "token": "@{D-Rank Amber Swarm Drone}",
+      "flowName": "D-Rank Amber Swarm Drone",
+      "kind": "creature",
+      "tier": 2,
+      "role": "EP03 D-Rank Swarm Gate Pack Stalker",
+      "appearance": {
+        "hair": "None (segmented amber-and-onyx chitin)",
+        "eyes": "Glowing compound amber eyes",
+        "physique": "Fast 1.2-meter crouched amber-and-onyx chitinous swarm stalker with six agile legs and paired curved amber-edged obsidian scythe-claws",
+        "attire": "Segmented amber-and-onyx chitinous carapace plates and paired curved amber-edged obsidian scythe-claws"
+      },
+      "dna": "fast 1.2-meter crouched amber-and-onyx chitinous swarm stalker, segmented armored carapace, glowing compound amber eyes, paired curved amber-edged obsidian scythe-claws",
+      "dna_prompt_anchor": "@{D-Rank Amber Swarm Drone}, fast 1.2-meter crouched amber-and-onyx chitinous swarm stalker, segmented armored carapace, glowing compound amber eyes, paired curved amber-edged obsidian scythe-claws, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "fast 1.2-meter crouched amber-and-onyx chitinous swarm stalker, segmented armored carapace, glowing compound amber eyes, paired curved amber-edged obsidian scythe-claws, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "crouched 1.2m amber-and-onyx chitinous swarm stalker, compound amber eyes, paired curved obsidian scythe-claws",
+      "negative_guard": "wingless non-human chitinous stalker with paired curved obsidian scythe-claws",
+      "description": "Lv 10-11 fast D-Rank swarm stalker hunting in coordinated packs inside the Gate 09 Swarm Hive Chamber.",
+      "reference_plate": "16_Monster_D_Rank_Amber_Swarm_Drone.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP03"
+      ]
+    },
+    {
+      "id": "d_rank_hive_sentinel",
+      "name": "D-Rank Obsidian Hive Sentinel",
+      "token": "@{D-Rank Obsidian Hive Sentinel}",
+      "flowName": "D-Rank Obsidian Hive Sentinel",
+      "kind": "creature",
+      "tier": 2,
+      "role": "EP03 D-Rank Swarm Hive Alpha Juggernaut",
+      "appearance": {
+        "hair": "Thick horned obsidian head crest",
+        "eyes": "Glowing amber-crimson eyes",
+        "physique": "Hulking 3.0-meter bronze-and-obsidian heavily plated D-Rank swarm juggernaut with massive plated chitin shield-forelimbs",
+        "attire": "Bronze-and-obsidian interlocking chitin armor plating, thick horned obsidian crest, and massive plated chitin shield-forelimbs"
+      },
+      "dna": "hulking 3.0-meter bronze-and-obsidian heavily plated D-Rank swarm juggernaut, thick horned obsidian crest, glowing amber-crimson eyes, massive plated chitin shield-forelimbs",
+      "dna_prompt_anchor": "@{D-Rank Obsidian Hive Sentinel}, hulking 3.0-meter bronze-and-obsidian heavily plated D-Rank swarm juggernaut, thick horned obsidian crest, glowing amber-crimson eyes, massive plated chitin shield-forelimbs, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "hulking 3.0-meter bronze-and-obsidian heavily plated D-Rank swarm juggernaut, thick horned obsidian crest, glowing amber-crimson eyes, massive plated chitin shield-forelimbs, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "hulking 3.0m bronze-and-obsidian plated juggernaut, horned obsidian crest, amber-crimson eyes, massive chitin shield-forelimbs",
+      "negative_guard": "wingless non-human chitin juggernaut with massive forearm shields",
+      "state_lexicon": {
+        "attire_damage": {
+          "cracked_shield_plating": {
+            "dna_append": "shattered deeply fractured bronze-and-obsidian chitin shield-forelimbs oozing glowing amber ichor while maintaining intact dorsal carapace",
+            "strip_patterns": [
+              "massive plated chitin shield-forelimbs",
+              "massive chitin shield-forelimbs",
+              "heavily plated"
+            ]
+          }
+        }
+      },
+      "description": "Lv 14 heavily armored D-Rank Swarm Hive Alpha Juggernaut defending the Gate 09 swarm core with towering chitin shield-forelimbs.",
+      "reference_plate": "17_Monster_D_Rank_Hive_Sentinel.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP03"
+      ]
+    }
+  ]
+}

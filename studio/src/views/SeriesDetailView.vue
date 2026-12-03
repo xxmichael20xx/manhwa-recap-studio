@@ -291,15 +291,15 @@
 
             <div class="flex items-center space-x-2 shrink-0">
               <span class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-lg bg-purple-50 dark:bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-500/20">
-                {{ act.episodes.length }} {{ act.episodes.length === 1 ? 'Episode' : 'Episodes' }}
+                {{ act.episodes.length < act.plannedCount ? `${act.episodes.length}/${act.plannedCount} Drafted` : `${act.plannedCount} ${act.plannedCount === 1 ? 'Episode' : 'Episodes'}` }}
               </span>
               <span
                 class="text-[11px] font-mono font-bold px-2.5 py-1 rounded-lg border"
-                :class="act.episodes.filter(e => e.hasCompiledVideo || e.isLoggedCompiled).length === act.episodes.length
+                :class="act.compiledCount === act.plannedCount
                   ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-700/50'
                   : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'"
               >
-                {{ act.episodes.filter(e => e.hasCompiledVideo || e.isLoggedCompiled).length }}/{{ act.episodes.length }} Compiled
+                {{ act.compiledCount }}/{{ act.plannedCount }} Compiled
               </span>
             </div>
           </button>
@@ -1949,7 +1949,15 @@ const hiddenCompilerCount = computed(() => {
 const pipelineActs = computed(() => {
   if (!hideLoggedPipeline.value) return groupedActs.value
   return groupedActs.value
-    .map(a => ({ ...a, episodes: a.episodes.filter(e => !e.isPrunedVideo) }))
+    .map(a => {
+      const episodes = a.episodes.filter(e => !e.isPrunedVideo)
+      return {
+        ...a,
+        episodes,
+        plannedCount: episodes.length,
+        compiledCount: episodes.filter(e => e.hasCompiledVideo || e.isLoggedCompiled).length
+      }
+    })
     .filter(a => a.episodes.length > 0)
 })
 
@@ -1968,10 +1976,14 @@ const groupedActs = computed(() => {
   const epMap = new Map(availableEpisodes.value.map(e => [e.id, e]))
   const rawActs = franchise.value?.acts || []
   if (rawActs.length > 0) {
-    return rawActs.map(a => ({
-      ...a,
-      episodes: (a.episodeIds || []).map(id => epMap.get(id)).filter(Boolean)
-    })).filter(a => a.episodes.length > 0)
+    return rawActs.map(a => {
+      const episodes = (a.episodeIds || []).map(id => epMap.get(id)).filter(Boolean)
+      const plannedCount = (a.startEp != null && a.endEp != null)
+        ? Math.max(episodes.length, a.endEp - a.startEp + 1)
+        : episodes.length
+      const compiledCount = episodes.filter(e => e.hasCompiledVideo || e.isLoggedCompiled).length
+      return { ...a, episodes, plannedCount, compiledCount }
+    }).filter(a => a.episodes.length > 0)
   }
   if (availableEpisodes.value.length === 0) return []
   const chunks = []
@@ -1983,6 +1995,8 @@ const groupedActs = computed(() => {
       title: `Act ${num}`,
       rangeLabel: `EP${String(i + 1).padStart(2, '0')}–EP${String(i + eps.length).padStart(2, '0')}`,
       episodes: eps,
+      plannedCount: eps.length,
+      compiledCount: eps.filter(e => e.hasCompiledVideo || e.isLoggedCompiled).length,
       hasCompiledAct: false
     })
   }

@@ -1,0 +1,299 @@
+{
+  "episodeId": "EP16_The_Cosmic_Beacon_and_The_Astral_Vanguard",
+  "franchiseId": "Series_04_The_Billion_Year_Sovereign",
+  "generatedAt": "2026-11-25T17:53:00.272Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "daylight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "lu_chen": "clean signature standard attire",
+    "marshal_lei_gang": "clean signature standard attire",
+    "vanguard_envoy_xuan_ming": "clean signature standard attire",
+    "han_feng": "clean signature standard attire",
+    "jiang_qingxue": "clean signature standard attire",
+    "grandmaster_shen": "clean signature standard attire",
+    "ye_xingchen": "clean signature standard attire",
+    "wang_bao": "clean signature standard attire"
+  },
+  "held_props": {
+    "heavenly_dao_simulator_hud": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes.",
+      "notes": "Locked across all episode scenes: Heavenly Dao Simulator Interface."
+    },
+    "heaven_earth_golden_stele": {
+      "canonical_name": "Heaven-Earth Golden Stele",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "bureau_alloy_longsword": {
+      "canonical_name": "Bureau Tactical Alloy Longsword",
+      "container": null,
+      "visual_form": "Straight dark gunmetal-silver steel double-edged tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard",
+      "notes": "Locked across all episode scenes: Bureau Tactical Alloy Longsword."
+    },
+    "aegis_hover_tank": {
+      "canonical_name": "Aegis Tactical Hover-Tank",
+      "container": null,
+      "visual_form": "Unmanned futuristic Defense Council matte dark-titanium anti-gravity hover-tank armed with twin cyan electromagnetic railguns.",
+      "notes": "Locked across all episode scenes: Aegis Tactical Hover-Tank."
+    },
+    "bureau_recon_drone": {
+      "canonical_name": "Bureau Recon Drone",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "primordial_sovereign_decree_seal": {
+      "canonical_name": "Primordial Sovereign Decree Seal",
+      "container": null,
+      "visual_form": "octagonal matte black-obsidian and brushed-gold imperial decree seal bordered by sculpted brushed-gold dragons coiled around eight edges and gold trigram bars along dark bevels, centered on a dark obsidian glass mirror enclosing a radiant faceted eight-pointed golden starlight core crystal with golden motes inside three concentric pale-gold geometric compass halo rings",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "astral_harvester_ark": {
+      "canonical_name": "Astral Harvester Ark",
+      "container": null,
+      "visual_form": "colossal 500-metre angular matte obsidian-black and brushed-gold outer-realm celestial warship, split cathedral prow with glowing pale-violet astral core slit, twin swept-back star-steel wing pylons etched with golden constellation runes",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "astral_gravity_seal": {
+      "canonical_name": "Astral Gravity Seal",
+      "container": null,
+      "visual_form": "single hexagonal white-jade and brushed-gold celestial command seal with carved star-serpent top handle and glowing pale-violet constellation runes engraved on its base",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "astral_soul_beacon": {
+      "canonical_name": "Astral Soul Beacon",
+      "container": null,
+      "visual_form": "single elongated diamond-faceted crimson-and-gold celestial jade core crystal with hair-thin golden constellation filigree and glowing scarlet inner starlight pulse",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "heavenly_dao_simulator_interface": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_tactical_hover_tank": {
+      "canonical_name": "Aegis Tactical Hover-Tank",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "bureau_tactical_alloy_longsword": {
+      "canonical_name": "Bureau Tactical Alloy Longsword",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_022",
+      "to_scene": "IMG_029",
+      "holder_id": "vanguard_envoy_xuan_ming",
+      "prop_token": "@{Astral Gravity Seal}"
+    },
+    {
+      "from_scene": "IMG_045",
+      "to_scene": "IMG_049",
+      "holder_id": "vanguard_envoy_xuan_ming",
+      "prop_token": "@{Astral Gravity Seal}"
+    },
+    {
+      "from_scene": "IMG_055",
+      "to_scene": "IMG_056",
+      "holder_id": "han_feng",
+      "prop_token": "@{Bureau Tactical Alloy Longsword}"
+    },
+    {
+      "from_scene": "IMG_061",
+      "to_scene": "IMG_062",
+      "holder_id": "han_feng",
+      "prop_token": "@{Bureau Tactical Alloy Longsword}"
+    },
+    {
+      "from_scene": "IMG_068",
+      "to_scene": "IMG_070",
+      "holder_id": "vanguard_envoy_xuan_ming",
+      "prop_token": "@{Astral Gravity Seal}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_076",
+      "holder_id": "vanguard_envoy_xuan_ming",
+      "prop_token": "@{Astral Gravity Seal}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_083",
+      "holder_id": "vanguard_envoy_xuan_ming",
+      "prop_token": "@{Astral Gravity Seal}"
+    },
+    {
+      "from_scene": "IMG_089",
+      "to_scene": "IMG_091",
+      "holder_id": "vanguard_envoy_xuan_ming",
+      "prop_token": "@{Astral Gravity Seal}"
+    },
+    {
+      "from_scene": "IMG_093",
+      "to_scene": "IMG_094",
+      "holder_id": "vanguard_envoy_xuan_ming",
+      "prop_token": "@{Astral Gravity Seal}"
+    },
+    {
+      "from_scene": "IMG_099",
+      "to_scene": "IMG_100",
+      "holder_id": "vanguard_envoy_xuan_ming",
+      "prop_token": "@{Astral Gravity Seal}"
+    },
+    {
+      "from_scene": "IMG_121",
+      "to_scene": "IMG_129",
+      "holder_id": "vanguard_envoy_xuan_ming",
+      "prop_token": "@{Astral Soul Beacon}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "vanguard_envoy_xuan_ming",
+        "from_scene": 103,
+        "to_scene": 117,
+        "state": "right_arm_fractured",
+        "dna_append": "fractured right arm guard",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "vanguard_envoy_xuan_ming",
+        "from_scene": 118,
+        "to_scene": 144,
+        "state": "broken_armor",
+        "dna_append": "broken silver-obsidian battle armor and scorched white-gold mantle",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [
+      {
+        "entity_id": "jiang_qingxue",
+        "from_scene": 60,
+        "to_scene": 62,
+        "state": "kneeling",
+        "dna_append": "kneeling directly on the ground floor",
+        "strip_patterns": [
+          "proud upright posture with raised chin",
+          "proud upright posture",
+          "standing tall",
+          "standing command",
+          "upright posture"
+        ],
+        "force_grounded_camera": true
+      }
+    ],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "bureau_alloy_longsword",
+        "from_scene": 1,
+        "to_scene": 54,
+        "state": "sheathed",
+        "forbid_holding": true,
+        "strip_patterns": [],
+        "dna_append": "sheathed at hip inside scabbard",
+        "layer4_append": "sheathed at hip in scabbard"
+      },
+      {
+        "entity_id": "bureau_recon_drone",
+        "from_scene": 18,
+        "to_scene": 144,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "a large flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks",
+          "flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks",
+          "faintly crackles with azure sparks",
+          "crackles with azure sparks",
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft with shattered dark crystal completely devoid of mana, lying broken on the ground, zero sparks, zero glow",
+        "forbidden_terms": [
+          "flawless octagonal-cut",
+          "crackles with azure sparks"
+        ]
+      },
+      {
+        "entity_id": "bureau_alloy_longsword",
+        "from_scene": 63,
+        "to_scene": 144,
+        "state": "sheathed",
+        "forbid_holding": true,
+        "strip_patterns": [],
+        "dna_append": "sheathed at hip inside scabbard",
+        "layer4_append": "sheathed at hip in scabbard"
+      },
+      {
+        "entity_id": "astral_gravity_seal",
+        "from_scene": 101,
+        "to_scene": 144,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "a large flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks",
+          "flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks",
+          "faintly crackles with azure sparks",
+          "crackles with azure sparks",
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft with shattered dark crystal completely devoid of mana, lying broken on the ground, zero sparks, zero glow",
+        "forbidden_terms": [
+          "flawless octagonal-cut",
+          "crackles with azure sparks"
+        ]
+      },
+      {
+        "entity_id": "astral_harvester_ark",
+        "from_scene": 112,
+        "to_scene": 144,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "a large flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks",
+          "flawless octagonal-cut star-sapphire mana crystal tip that faintly crackles with azure sparks",
+          "faintly crackles with azure sparks",
+          "crackles with azure sparks",
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft with shattered dark crystal completely devoid of mana, lying broken on the ground, zero sparks, zero glow",
+        "forbidden_terms": [
+          "flawless octagonal-cut",
+          "crackles with azure sparks"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

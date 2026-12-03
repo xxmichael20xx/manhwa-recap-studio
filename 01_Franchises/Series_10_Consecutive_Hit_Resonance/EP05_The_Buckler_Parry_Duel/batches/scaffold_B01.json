@@ -1,0 +1,459 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in astoria quartermaster armory.",
+    "narrative_sync": "Warm forge hearths glow beside tall sunlit clerestory windows inside the academy armory, where steel dagger racks and blue alchemy shelves line the vaulted stone walls. With seventy-two hours ticking on his ranked duel challenge, every silver coin from Gate Seven counts right now.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ronan Hale",
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Pushing open the heavy oak door into the forge warmth, Ronan Hale steps up to the broad timber counter and slides his freshly stamped C-Rank bounty payout slip forward while Quartermaster Garrett Vance sets down his brass calipers beside an iron ledger.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Garrett checks the silver column twice and lets out a low whistle. Six thousand one hundred fifty silver sit under Ronan's scholarship account, yet the young duelist's waist loops hang completely empty after burning every last mana vial against the volcanic dungeon boss.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "\"I burned through every drop just keeping my three-second combo clock alive inside Gate Seven,\" Ronan tells him across the counter. \"I need eight minor mana draughts first, plus dagger-balance tuning and thick leather wrist-wraps built to hold up under close-range shield clashes.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Garrett turns briskly toward the tall oak shelves without wasting a breath, pulling eight corked blue mana draughts from the alchemy rack alongside reinforced dark leather wrist-wraps, waxed linen cord, and a brass sheath-balancing gauge built specifically for high-speed duelists.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "\"Eight minor mana draughts run two hundred silver,\" Garrett says, laying the thick leather braces beside the blue glass vials. \"Three hundred more covers the wrist-wrap refit and twin-dagger balance service, bringing your remaining academy credit cleanly down to five thousand six hundred fifty.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan stamps the purchase slate without hesitating, secures all eight blue vials tight along his waist loops, and cinches the leather wrist-wraps snug while Garrett tests his twin sheath buckles—warning that House Ashworth's top first-year fencer punishes every sloppy draw.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV: 16 | HP: 220/220 | MP: 176/176 | STR: 21 | AGI: 29 | INT: 28 | SILVER: 5,650",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Stepping back from the oak counter, Ronan checks his glowing status window before heading outside: level sixteen, two hundred twenty health, one hundred seventy-six mana, twenty-one strength, twenty-nine agility, twenty-eight intelligence, and five thousand six hundred fifty silver remaining.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "TIER 2 | 5TH-HIT CRIT: 1500% | CLOCK: 3.0s",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Beneath his stats burns Tier Two of Relentless Resonance. Every fifth landed hit detonates at one thousand five hundred percent critical power—and even blocks or parries count as contact, meaning only three idle seconds or a complete empty-air whiff resets him to zero.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "astoria_placement_courtyard",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in astoria placement courtyard.",
+    "narrative_sync": "Outside under bright midday light, white-limestone flagstones stretch across the wide placement courtyard past twin runic obelisks, slate-roofed Gothic arcades, and silent rows of black stone placement golems as cadets murmur anxiously along the shaded walkways.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ronan Hale",
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria placement courtyard.",
+    "narrative_sync": "Emerging from the armory hall into crisp midday sunlight with eight fresh mana draughts strapped tight along his belt, Ronan walks straight toward Dean Isolde Mercer and Chief Examiner Bramwell Cole waiting beside the stone arcade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Ronan Hale",
+      "Chief Examiner Bramwell Cole",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in astoria placement courtyard.",
+    "narrative_sync": "\"House Sterling's bribery clerk is locked in tribunal custody under the forged Gate Seven tampering pin,\" Dean Mercer tells him quietly. \"Your solo dungeon license stands completely cleared now, though the noble council blocked every request to postpone your ranked bracket opener.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Dean Isolde Mercer",
+      "Ronan Hale",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in astoria placement courtyard.",
+    "narrative_sync": "Bramwell Cole holds out a freshly stamped duel notice sealed in silver wax. \"Student Council Commander Julian Mercer just pushed through an emergency schedule override. Instead of three days to recover, your ranked match against Freya Ashworth begins right now.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Chief Examiner Bramwell Cole",
+      "Dean Isolde Mercer",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria placement courtyard.",
+    "narrative_sync": "Ronan scans the accelerated bracket seal once without flinching. Julian clearly dragged the schedule forward hoping to catch him bruised and unprepared after Gate Seven, so he settles his new leather wrist-wraps snug and asks which arena ring holds their match.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Ronan Hale",
+      "Dean Isolde Mercer",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in astoria placement courtyard.",
+    "narrative_sync": "\"Center pit of the main amphitheater, and the upper stone galleries are already packed tight,\" Bramwell Cole says, pointing briskly toward the sunlit arena archway. \"Get inside the barrier ring before the council calls a technical forfeit on your bracket.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in astoria dueling amphitheater.",
+    "narrative_sync": "Minutes later, the sunken circular granite arena opens beneath bright daylight, ringed by brass-and-quartz barrier pylons projecting a C-Rank protective shell rated for four thousand health before emergency drop while crowded student tiers pack every stone row overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Stepping out from the shaded stone tunnel onto the granite floor as sharp murmurs ripple down from the stands above, Ronan plants his boots squarely on the center line while keeping both spell-daggers sheathed smoothly along his hips.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "From the opposite archway steps level eighteen Noble Aegis-Fencer Freya Ashworth—boasting thirty-one agility, eighteen strength, and twenty vitality—gripping a slender silver rapier in her right hand with a compact C-Rank charcoal rune-buckler braced tightly along her left arm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Beneath her calm poise sits Slip-Step Reflex—a B-Rank evasion talent firing a three-tenths-of-a-second sideways dodge burst at twenty-five percent extra speed on a one-and-a-half-second cooldown—built specifically because her one-hundred-durability C-Rank buckler cannot survive a single fifth-hit critical block.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria dueling amphitheater.",
+    "narrative_sync": "Halting ten paces across the ring, Freya salutes sharply with her silver tip. \"I studied your Gate Seven battle crystal frame by frame,\" she calls out across the stone. \"Blocks still count toward your fifth strike—so I will simply make your fifth strike hit empty air.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria dueling amphitheater.",
+    "narrative_sync": "Ronan drops smoothly into a balanced stance, reading every detail of her compact shield and coiled heels. She knows blocking Hit Five shatters C-Rank steel—so she plans to swallow his light priming taps, then dodge Hit Five cleanly to wipe his stack.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Gideon Sterling",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in astoria dueling amphitheater.",
+    "narrative_sync": "High inside the shaded VIP balcony above the ring, while noble upperclassmen mutter over wagering slates nearby, Student Council Commander Julian Mercer leans evenly over the stone railing to study Ronan's opening stance as a tight-jawed Gideon Sterling glares down beside his shoulder.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Gideon Sterling",
+      "Astoria Dueling Amphitheater"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in astoria dueling amphitheater.",
+    "narrative_sync": "\"Watch closely, Gideon,\" Julian murmurs evenly, never taking his eyes off the ring below. \"Once Freya's evasion talent forces his fifth strike into empty air, everyone in these stands will see how quickly an F-Rank streak collapses back to zero.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "astoria_dueling_amphitheater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Astoria Dueling Amphitheater",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in astoria dueling amphitheater.",
+    "narrative_sync": "At the edge of the barrier ring as hundreds of eyes lock onto the pit below, Chief Examiner Bramwell Cole raises one hand while the quartz pylons seal the dome—then drops his arm sharply for the opening bell!",
+    "locked_state_clauses": []
+  }
+]

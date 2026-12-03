@@ -76,6 +76,61 @@
     "Starfall Constellation Gunship": "@{Starfall Constellation Gunship}",
     "Celestial Constellation Siege Pylon": "@{Celestial Constellation Siege Pylon}",
     "Shattered Constellation Crown": "@{Shattered Constellation Crown}",
-    "Primordial Sovereign Decree Seal": "@{Primordial Sovereign Decree Seal}"
+    "Primordial Sovereign Decree Seal": "@{Primordial Sovereign Decree Seal}",
+    "Vanguard Envoy Xuan Ming": {
+      "name": "Vanguard Envoy Xuan Ming",
+      "kind": "character",
+      "plate": "58_Antagonist_Vanguard_Envoy_Xuan_Ming.jpg"
+    },
+    "Astral Harvester Ark": {
+      "name": "Astral Harvester Ark",
+      "kind": "item",
+      "plate": "59_Prop_Astral_Harvester_Ark.jpg"
+    },
+    "Astral Gravity Seal": {
+      "name": "Astral Gravity Seal",
+      "kind": "item",
+      "plate": "60_Prop_Astral_Gravity_Seal.jpg"
+    },
+    "Astral Soul Beacon": {
+      "name": "Astral Soul Beacon",
+      "kind": "item",
+      "plate": "61_Prop_Astral_Soul_Beacon.jpg"
+    },
+    "Astral Sky Breach": {
+      "name": "Astral Sky Breach",
+      "kind": "location",
+      "plate": "62_Location_Sky_Astral_Breach.jpg"
+    },
+    "Star-General Xuan Hai": {
+      "name": "Star-General Xuan Hai",
+      "kind": "character",
+      "plate": "63_Antagonist_Star_General_Xuan_Hai.jpg"
+    },
+    "Celestial Court Arbiter Tai Cang": {
+      "name": "Celestial Court Arbiter Tai Cang",
+      "kind": "character",
+      "plate": "64_Antagonist_Arbiter_Tai_Cang.jpg"
+    },
+    "Three-Thousand-Star Emperor": {
+      "name": "Three-Thousand-Star Emperor",
+      "kind": "character",
+      "plate": "65_Antagonist_Three_Thousand_Star_Emperor.jpg"
+    },
+    "Star-Court Imperial Scepter": {
+      "name": "Star-Court Imperial Scepter",
+      "kind": "item",
+      "plate": "66_Prop_Star_Court_Imperial_Scepter.jpg"
+    },
+    "Astral Throne Citadel": {
+      "name": "Astral Throne Citadel",
+      "kind": "location",
+      "plate": "67_Location_Astral_Throne_Citadel.jpg"
+    },
+    "Dormitory Room 402 Daylight": {
+      "name": "Dormitory Room 402 Daylight",
+      "kind": "location",
+      "plate": "68_Location_Dormitory_Room_402_Daylight.jpg"
+    }
   }
 }

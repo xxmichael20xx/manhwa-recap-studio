@@ -1,0 +1,16 @@
+{"s":1,"e":"evan_mercer","set":{"lifecycle":"active","outfit":"default","held_weapon":"none"}}
+{"s":3,"e":"illumination_calibration_orb","set":{"lifecycle":"intact","state":"active_testing"}}
+{"s":7,"e":"gareth_holt","set":{"lifecycle":"active","outfit":"default","held_weapon":"none"}}
+{"s":11,"e":"selena_hart","set":{"lifecycle":"active","outfit":"default","held_weapon":"none"}}
+{"s":29,"e":"evan_mercer_combat_plate","set":{"lifecycle":"active","outfit":"default","held_weapon":"none"}}
+{"s":32,"e":"evan_mercer_combat_plate","set":{"held_weapon":"black_iron_mage_staff"}}
+{"s":32,"e":"black_iron_mage_staff","set":{"lifecycle":"active","state":"equipped"}}
+{"s":41,"e":"ash_dire_wolf","set":{"lifecycle":"active","outfit":"default","held_weapon":"none"}}
+{"s":60,"e":"evan_mercer_combat_plate","set":{"held_weapon":"none"}}
+{"s":74,"e":"evan_mercer_combat_plate","set":{"held_weapon":"black_iron_mage_staff"}}
+{"s":74,"e":"black_iron_mage_staff","set":{"lifecycle":"active","state":"equipped"}}
+{"s":107,"e":"ash_fang_core_staff","set":{"lifecycle":"active","state":"dropped_loot"}}
+{"s":107,"e":"evan_mercer_combat_plate","set":{"held_weapon":"none"}}
+{"s":107,"e":"black_iron_mage_staff","set":{"lifecycle":"stowed","state":"stowed"}}
+{"s":111,"e":"evan_mercer_combat_plate","set":{"held_weapon":"ash_fang_core_staff"}}
+{"s":111,"e":"ash_fang_core_staff","set":{"lifecycle":"active","state":"equipped"}}

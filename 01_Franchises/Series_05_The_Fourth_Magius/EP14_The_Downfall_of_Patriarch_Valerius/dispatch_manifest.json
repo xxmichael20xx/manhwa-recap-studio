@@ -1,0 +1,11 @@
+{
+  "franchiseHash": "30777d70fd3566812784b991674abb85",
+  "entitiesHash": "8fc7c474cf3d13b6a453b0380769d3f8",
+  "zonesHash": "ef0a868956e28de417bb9790807ab566",
+  "ledgerHash": "2494eeadbc6f7603d1a172c5e55330cd",
+  "scriptHash": "8336d11f98b56ca3a2164d7446e86b0a",
+  "matrixHash": "17b33e482b09420645cee5c58ceb247a",
+  "compilerVersion": "2.0.0-universal",
+  "signature": "4fbded533f5faff0ae6047f71b2ec2ff8c470f78de558a33f112fb72f4eccde0",
+  "issuedAt": "2026-11-28T05:07:55.201Z"
+}

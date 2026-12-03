@@ -70,7 +70,7 @@ IMG001, @{Ethan Drake - Outcast}, 9:16 vertical format, wide subterranean dungeo
 4. **The 4 High-Retention Storytelling Directives:**
    * **Strict Linear Chronological Continuity (Zero In Medias Res / Flash-Forward Loops):** Strictly forbidden from opening episodic scripts with flash-forwards to future crises (*in medias res*, *"X Days Earlier..."*, *"12 Hours Earlier..."*). Seamless chronological 1:1 continuation across all episodes.
    * **Punchy System HUD Voiceovers:** Keep spoken holographic system notices under 12 words with crisp impact and zero academic jargon (e.g. `[SYSTEM: CALCULATION RATE 10,000x. ENEMY TRAJECTORY PREDICTED.]`).
-   * **Deadpan Sarcasm & Charismatic MC Dialogue:** Inject unbothered, witty, deadpan one-liners to make the protagonist instantly memorable and likable.
+   * **Smart, Reactive Protagonist (Zero Deadpan Slop):** Replace unbothered/deadpan tropes with sharp, calculating, visibly engaged protagonist reactions and decisive tactical counterplay.
    * **Ticking Clock & Looming Threat Outro Hook:** End the episode with an unresolved external crisis in the final 30–45s to maximize binge-watching.
 
 ---
@@ -112,10 +112,10 @@ Every single prompt entry generated across all franchises must adhere unconditio
 7. **HUD Quadrant Space Pinning:** System interfaces MUST float in open background quadrants (`upper-right quadrant of empty air`) with clear facial clearance.
 8. **Dominant Illumination Locking:** Specify the single primary light source per room (`overhead brass chandeliers`, `bioluminescent teal moss`, `sunset amber rays`).
 9. **Context-Scoped Environmental Enclosures:** Strictly partition spatial strings per room, eliminating cross-room prop teleportation.
-10. **Decoupled Floating HUDs & Mandatory Arm Pinning (Zero-Disembodied-Hand Invariant):** Floating holographic system screens, diagnostic menus, and stat windows must float freely in open air without literal text strings `[...]`. Characters viewing the screen must have both arms physically anchored to their body (e.g. resting at sides, hand on quiver strap) with EXACTLY two arms. ZERO third hands, ZERO disembodied hands touching holographic screens, ZERO hands inside or holding the UI glass.
+10. **Decoupled Floating HUDs & Exact `<hud_text>` Contract (Zero-Disembodied-Hand Invariant):** Floating holographic system screens, diagnostic menus, and stat windows MUST declare `<hud_text>...</hud_text>` (or remain 100% textless when no HUD prop is declared) matching `state_events.jsonl` and `rpg_state_ledger.json` (`hud_render_template` per HUD entity). Characters viewing the screen must have both arms physically anchored to their body with EXACTLY two arms—ZERO third hands, ZERO disembodied hands touching holographic screens.
 11. **Single-Perspective Threshold Geometry (Zero Split-Room Distortion):** Doorways, airlocks, and entrance/exit transitions must be composed from ONE unified camera perspective inside a single space. NEVER render split 50/50 dual-room compositions. ZERO non-Euclidean door jambs, ZERO floating disconnected door panels, and ZERO split-dimensional geometry.
-12. **Unabridged Universal Negative Anti-Slop Quality Clause:** Include the complete, unabridged negative block on every scene node without exception:
-    `dark fantasy action manhwa art style, sharp ink linework, cinematic dramatic lighting, horizontal 16:9, cleanly rendered hand linework, distinct individual fingers, detailed knuckles, perfectly drawn footwear, crisp pupil reflections, no character cloning, no duplicate protagonist, no multiple copies of the same character, no twin clones, no self-interaction, no clone audience, diverse background faces, no floating hands, no detached hands, no disembodied hands touching screens, no hands holding floating holographic windows, no hands inside UI glass, no ghost limbs, no morphing artifacts, no missing fingers, no extra limbs, complete limbs, pristine anatomy, no split-room perspectives, no non-euclidean doors, no fractured doorways, no swords on archer, no heavy paladin armor on archer, no random female gender swap for Caelen, no outdoor forest in underground rooms, pure textless artwork.`
+12. **Unabridged Universal Negative Anti-Slop Quality Clause:** Include the complete, entity-neutral negative guard on every scene node (`compile-matrix.js` Layer 5):
+    `cleanly rendered hand linework, distinct individual fingers, crisp pupil reflections, zero character cloning, zero duplicate protagonist, zero floating hands, zero disembodied hands touching screens, zero ghost limbs, zero extra limbs, complete limbs, zero split-room perspectives, zero photorealistic 3D CGI` (plus `pure 100% textless artwork` on non-HUD scenes and per-entity `negative_guard` tokens from `vault/entities.json`).
 13. **Mandatory Character Identity Anchoring & Zero-Anonymous-Actor Invariant:**
     - Every scene depicting combat action, physical impacts, punches, arrow releases, spellcasting, stat harvesting, emotional reactions, or scene presence MUST explicitly identify the acting character using their locked Character DNA token (`@{Character Name - Archetype}`) directly within the prompt body before the spatial enclosure.
     - **Zero Anonymous Actors:** The studio prompt engine and authoring agents are strictly forbidden from writing abstract action descriptions (e.g. "a fist punching a monster", "arrows striking targets", "swords clashing") without explicitly specifying the named actor delivering or receiving the action.
@@ -124,11 +124,11 @@ Every single prompt entry generated across all franchises must adhere unconditio
 ---
 
 
-14. **The Unconstrained Hyper-Dense Visual Prompt Invariant (Nano Banana 2.1 Engine Law):**
-    - **Zero Length Penalty:** Vision models such as Nano Banana 2.1 process highly complex, structured instructions with zero token-choke issues. Never abbreviate or truncate prompts.
-    - **Detail as Anti-Slop:** Doubling visual detail locks specific 2D manhwa cel-shading, prevents facial morphing, and stops anatomical chaos.
-    - **Mandatory Weapon & Prop Entity Extraction:** In Google Flow, weapons and key props MUST be registered as Character Entities with standalone 9:16 master reference plates and passed under character_refs for active image-to-image conditioning.
-    - **Zero Silent UI Truncation:** Lean Mode must default to `false` so 100% of negative quality clauses and detailed scene instructions are copied into Google Flow.
+14. **The Lean Reference-Bound Prompt Standard (`Gate G45` <= 330w 1-Char, `+75w` Per Extra Cast):**
+    - **Full Character DNA + Zone/Prop `scene_anchor`:** Characters and creatures emit full `dna` + `outfits` + active `state_events.jsonl` deltas, while `vault/zones.json` and stationary props use concise 10–15 word `scene_anchor`s so prompts stay sharp and free of diffusion attention dilution.
+    - **Deterministic Compilation Parity:** `compile-matrix.js` enforces lean zone/stationary anchors while keeping full Layer 5 anti-slop tails and per-entity `negative_guard`s intact.
+    - **Mandatory Weapon & Prop Entity Extraction:** Weapons and key props MUST be registered in `vault/entities.json` / `character_vault/items.json` (`placement`: `"handheld"` | `"stationary"`, explicit `"owner"` on handheld weapons) with standalone reference plates matching `franchise.format` (`16:9` for Series 07+, `9:16` for legacy) and passed under `item_refs`.
+    - **Zero Legacy Override:** Lean Mode stays aligned with `compile-matrix.js` (`G45` ceiling) so full character DNA and Layer 5 safety clauses compile without bloat.
 
 ---
 

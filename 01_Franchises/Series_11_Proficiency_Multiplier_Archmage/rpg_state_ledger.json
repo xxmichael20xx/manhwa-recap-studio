@@ -1,0 +1,436 @@
+{
+  "franchise": "Series_11_Proficiency_Multiplier_Archmage",
+  "protagonist": "Evan Mercer",
+  "currency_unit": "Silver (sp) | 100 cp = 1 sp | 1,000 sp = 1 gp | 10,000 gp = 1 pp",
+  "stat_panel_format": "Base (+Bonus) starting EP04",
+  "inventory_max_slots": 64,
+  "auto_loot_enabled": true,
+  "episodes": {
+    "EP01_The_Socketless_Constant_and_Classroom_1F": {
+      "start_state": {
+        "day": 1,
+        "trial_days_remaining": 30,
+        "level": 1,
+        "exp": 0,
+        "exp_to_next": 500,
+        "class": "Arcane Apprentice",
+        "rank": "F-Rank",
+        "hp": { "current": 50, "max": 50 },
+        "mp": { "current": 40, "max": 40 },
+        "stats": { "STR": 1, "AGI": 1, "INT": 2, "VIT": 1, "unspent_points": 0 },
+        "multiplier": {
+          "tier": 1,
+          "value": 2.5,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 0,
+          "total_casts": 0,
+          "next_tier": { "value": 3.5, "exp_required": 5000, "casts_required": 250 }
+        },
+        "skills": {
+          "max_slots": 4,
+          "equipped": [
+            { "slot": 1, "name": "Firebolt", "level": 1, "mp_cost": 8, "cooldown_s": 2.0, "casts": 0 }
+          ]
+        },
+        "equipped_gear": {
+          "armor": null,
+          "main_hand": null,
+          "accessory": null
+        },
+        "inventory": {
+          "used_slots": 1,
+          "max_slots": 64,
+          "silver": 500,
+          "items": [
+            { "slot": 1, "name": "Silver Coin Pouch", "qty": 500, "category": "currency" }
+          ]
+        },
+        "titles": [],
+        "cleared_gates": []
+      },
+      "end_state": {
+        "day": 1,
+        "trial_days_remaining": 29,
+        "level": 5,
+        "exp": 420,
+        "exp_to_next": 1200,
+        "class": "Arcane Apprentice",
+        "rank": "F-Rank",
+        "hp": { "current": 170, "max": 170 },
+        "mp": { "current": 160, "max": 160 },
+        "stats": { "STR": 1, "AGI": 2, "INT": 14, "VIT": 1, "unspent_points": 0 },
+        "multiplier": {
+          "tier": 1,
+          "value": 2.5,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 4480,
+          "total_casts": 228,
+          "next_tier": { "value": 3.5, "exp_required": 5000, "casts_required": 250 }
+        },
+        "skills": {
+          "max_slots": 4,
+          "equipped": [
+            { "slot": 1, "name": "Firebolt", "level": 9, "mp_cost": 8, "cooldown_s": 1.7, "casts": 205 },
+            { "slot": 2, "name": "Cinder Fang Volley", "level": 1, "mp_cost": 14, "cooldown_s": 3.4, "casts": 23, "source": "Ash-Fang Core Staff" }
+          ]
+        },
+        "equipped_gear": {
+          "armor": { "name": "Black Iron Combat Plate", "bonus": "DEF +10, HP +100" },
+          "main_hand": { "name": "Ash-Fang Core Staff", "rank": "Rare", "bonus": "INT +12, Spell Power +35%, Mana Cost -20%, Cooldown -15%" },
+          "accessory": null
+        },
+        "inventory": {
+          "used_slots": 7,
+          "max_slots": 64,
+          "silver": 456,
+          "items": [
+            { "slot": 1, "name": "Black Iron Mage Staff", "qty": 1, "category": "stowed_weapon" },
+            { "slot": 2, "name": "Lesser Mana Potion", "qty": 1, "category": "consumable" },
+            { "slot": 3, "name": "Ash Wolf Pelt", "qty": 18, "category": "monster_material" },
+            { "slot": 4, "name": "Ash Wolf Fang", "qty": 24, "category": "monster_material" },
+            { "slot": 5, "name": "F-Rank Ash Mana Shard", "qty": 15, "category": "monster_core" }
+          ]
+        },
+        "titles": ["Solo Gate Explorer"],
+        "cleared_gates": ["Novice Rift Forest Gate (Outer & Mid Sectors)"]
+      }
+    },
+    "EP02_The_Alpha_Wolf_and_Three_Point_Five_Quota": {
+      "start_state": {
+        "day": 2,
+        "trial_days_remaining": 29,
+        "level": 5,
+        "exp": 420,
+        "exp_to_next": 1200,
+        "class": "Arcane Apprentice",
+        "rank": "F-Rank",
+        "hp": { "current": 170, "max": 170 },
+        "mp": { "current": 160, "max": 160 },
+        "stats": { "STR": 1, "AGI": 2, "INT": 14, "VIT": 1, "unspent_points": 0 },
+        "multiplier": {
+          "tier": 1,
+          "value": 2.5,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 4480,
+          "total_casts": 228,
+          "next_tier": { "value": 3.5, "exp_required": 5000, "casts_required": 250 }
+        },
+        "skills": {
+          "max_slots": 4,
+          "equipped": [
+            { "slot": 1, "name": "Firebolt", "level": 9, "mp_cost": 8, "cooldown_s": 1.7, "casts": 205 },
+            { "slot": 2, "name": "Cinder Fang Volley", "level": 1, "mp_cost": 14, "cooldown_s": 3.4, "casts": 23, "source": "Ash-Fang Core Staff" }
+          ]
+        },
+        "equipped_gear": {
+          "armor": { "name": "Black Iron Combat Plate", "bonus": "DEF +10, HP +100" },
+          "main_hand": { "name": "Ash-Fang Core Staff", "rank": "Rare", "bonus": "INT +12, Spell Power +35%, Mana Cost -20%, Cooldown -15%" },
+          "accessory": null
+        },
+        "inventory": {
+          "used_slots": 7,
+          "max_slots": 64,
+          "silver": 456,
+          "items": [
+            { "slot": 1, "name": "Black Iron Mage Staff", "qty": 1, "category": "stowed_weapon" },
+            { "slot": 2, "name": "Lesser Mana Potion", "qty": 1, "category": "consumable" },
+            { "slot": 3, "name": "Ash Wolf Pelt", "qty": 18, "category": "monster_material" },
+            { "slot": 4, "name": "Ash Wolf Fang", "qty": 24, "category": "monster_material" },
+            { "slot": 5, "name": "F-Rank Ash Mana Shard", "qty": 15, "category": "monster_core" }
+          ]
+        },
+        "titles": ["Solo Gate Explorer"],
+        "cleared_gates": ["Novice Rift Forest Gate (Outer & Mid Sectors)"]
+      },
+      "end_state": {
+        "day": 2,
+        "trial_days_remaining": 29,
+        "level": 10,
+        "exp": 0,
+        "exp_to_next": 0,
+        "level_cap_status": "1st-Class Cap Reached (Solo Advancement Trial Gate Detected)",
+        "class": "Arcane Apprentice",
+        "rank": "F-Rank",
+        "hp": { "current": 270, "max": 270 },
+        "mp": { "current": 300, "max": 300 },
+        "stats": { "STR": 1, "AGI": 2, "INT": 29, "VIT": 1, "unspent_points": 0, "effective_INT": 47 },
+        "multiplier": {
+          "tier": 2,
+          "value": 3.5,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 8160,
+          "total_casts": 250,
+          "next_tier": { "value": 5.0, "exp_required": 50000, "casts_required": 1500 }
+        },
+        "skills": {
+          "max_slots": 4,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 1, "evolved_from": "Firebolt Lv.10", "mp_cost": 10, "cooldown_s": 1.7, "casts": 220 },
+            { "slot": 2, "name": "Cinder Fang Volley", "level": 5, "mp_cost": 14, "cooldown_s": 3.4, "casts": 30, "source": "Ash-Fang Core Staff" }
+          ]
+        },
+        "equipped_gear": {
+          "armor": { "name": "Black Iron Combat Plate", "bonus": "DEF +10, HP +100" },
+          "main_hand": { "name": "Ash-Fang Core Staff", "rank": "Rare", "bonus": "INT +12, Spell Power +35%, Mana Cost -20%, Cooldown -15%" },
+          "accessory": { "name": "Alpha Ash-Fang Signet", "rank": "Rare", "bonus": "INT +6, Max MP +40, Mana Regen +15%" }
+        },
+        "inventory": {
+          "used_slots": 6,
+          "max_slots": 64,
+          "silver": 2278,
+          "items": [
+            { "slot": 1, "name": "Black Iron Mage Staff", "qty": 1, "category": "stowed_weapon" },
+            { "slot": 2, "name": "Lesser Mana Potion", "qty": 8, "category": "consumable" },
+            { "slot": 3, "name": "Ash Wolf Pelt", "qty": 70, "category": "monster_material" },
+            { "slot": 4, "name": "Curved Ash Tusk", "qty": 70, "category": "monster_material" },
+            { "slot": 5, "name": "F-Rank Ash Mana Shard", "qty": 18, "category": "monster_core" },
+            { "slot": 6, "name": "E-Rank Alpha Wolf Core", "qty": 1, "category": "boss_core" }
+          ]
+        },
+        "titles": ["Solo Gate Explorer", "Alpha Ridge Conqueror"],
+        "cleared_gates": [
+          "Novice Rift Forest Gate (Outer & Mid Sectors)",
+          "Novice Rift Forest Gate (Lv.15 Alpha Wolf Gorge)"
+        ]
+      }
+    },
+    "EP03_The_Solo_Advancement_Trial_and_Twenty_Times_Break": {
+      "start_state": {
+        "day": 3,
+        "trial_days_remaining": 28,
+        "level": 10,
+        "exp": 0,
+        "exp_to_next": 0,
+        "level_cap_status": "1st-Class Cap Reached (Solo Advancement Trial Gate Entered)",
+        "class": "Arcane Apprentice",
+        "rank": "F-Rank",
+        "hp": { "current": 270, "max": 270 },
+        "mp": { "current": 300, "max": 300 },
+        "stats": { "STR": 1, "AGI": 2, "INT": 29, "VIT": 1, "unspent_points": 0, "effective_INT": 47 },
+        "multiplier": {
+          "tier": 2,
+          "value": 3.5,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 8160,
+          "total_casts": 250,
+          "next_tier": { "value": 20.0, "condition": "Clear Lv.10 Solo Advancement Trial" }
+        },
+        "skills": {
+          "max_slots": 4,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 1, "evolved_from": "Firebolt Lv.10", "mp_cost": 10, "cooldown_s": 1.7, "casts": 220 },
+            { "slot": 2, "name": "Cinder Fang Volley", "level": 5, "mp_cost": 14, "cooldown_s": 3.4, "casts": 30, "source": "Ash-Fang Core Staff" }
+          ]
+        },
+        "equipped_gear": {
+          "armor": { "name": "Black Iron Combat Plate", "bonus": "DEF +10, HP +100" },
+          "main_hand": { "name": "Ash-Fang Core Staff", "rank": "Rare", "bonus": "INT +12, Spell Power +35%, Mana Cost -20%, Cooldown -15%" },
+          "accessory": { "name": "Alpha Ash-Fang Signet", "rank": "Rare", "bonus": "INT +6, Max MP +40, Mana Regen +15%" }
+        },
+        "inventory": {
+          "used_slots": 6,
+          "max_slots": 64,
+          "silver": 2278,
+          "items": [
+            { "slot": 1, "name": "Black Iron Mage Staff", "qty": 1, "category": "stowed_weapon" },
+            { "slot": 2, "name": "Lesser Mana Potion", "qty": 8, "category": "consumable" },
+            { "slot": 3, "name": "Ash Wolf Pelt", "qty": 70, "category": "monster_material" },
+            { "slot": 4, "name": "Curved Ash Tusk", "qty": 70, "category": "monster_material" },
+            { "slot": 5, "name": "F-Rank Ash Mana Shard", "qty": 18, "category": "monster_core" },
+            { "slot": 6, "name": "E-Rank Alpha Wolf Core", "qty": 1, "category": "boss_core" }
+          ]
+        },
+        "titles": ["Solo Gate Explorer", "Alpha Ridge Conqueror"],
+        "cleared_gates": [
+          "Novice Rift Forest Gate (Outer & Mid Sectors)",
+          "Novice Rift Forest Gate (Lv.15 Alpha Wolf Gorge)"
+        ]
+      },
+      "end_state": {
+        "day": 3,
+        "trial_days_remaining": 28,
+        "level": 14,
+        "exp": 2600,
+        "exp_to_next": 5000,
+        "level_cap_status": "2nd-Class Unlocked (Lv.11-40 Tier)",
+        "class": "Arcane Circuit Weaver",
+        "class_passives": ["Mana Cost -15%", "Skill Slot 3/4 Unlocked"],
+        "rank": "E-Rank",
+        "hp": { "current": 350, "max": 350 },
+        "mp": { "current": 420, "max": 420 },
+        "stats": { "STR": 1, "AGI": 2, "INT": 41, "VIT": 1, "unspent_points": 0, "effective_INT": 59 },
+        "multiplier": {
+          "tier": 3,
+          "value": 20.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 41000,
+          "total_casts": 305,
+          "next_tier": { "value": 50.0, "exp_required": 50000, "casts_required": 1500 }
+        },
+        "skills": {
+          "max_slots": 4,
+          "unlocked_slots": 3,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 4, "mp_cost": 8, "cooldown_s": 1.6, "casts": 238 },
+            { "slot": 2, "name": "Cinder Fang Volley", "level": 6, "mp_cost": 12, "cooldown_s": 3.3, "casts": 47, "source": "Ash-Fang Core Staff" },
+            { "slot": 3, "name": "Twin Arcane Arc", "level": 2, "mp_cost": 14, "cooldown_s": 2.4, "casts": 20, "source": "Arcane Circuit Weaver" }
+          ]
+        },
+        "equipped_gear": {
+          "armor": { "name": "Black Iron Combat Plate", "bonus": "DEF +10, HP +100" },
+          "main_hand": { "name": "Ash-Fang Core Staff", "rank": "Rare", "bonus": "INT +12, Spell Power +35%, Mana Cost -20%, Cooldown -15%" },
+          "accessory": { "name": "Alpha Ash-Fang Signet", "rank": "Rare", "bonus": "INT +6, Max MP +40, Mana Regen +15%" }
+        },
+        "inventory": {
+          "used_slots": 6,
+          "max_slots": 64,
+          "silver": 4430,
+          "items": [
+            { "slot": 1, "name": "Black Iron Mage Staff", "qty": 1, "category": "stowed_weapon" },
+            { "slot": 2, "name": "Lesser Mana Potion", "qty": 7, "category": "consumable" },
+            { "slot": 3, "name": "Ash Wolf Pelt", "qty": 210, "category": "monster_material" },
+            { "slot": 4, "name": "Curved Ash Tusk", "qty": 210, "category": "monster_material" },
+            { "slot": 5, "name": "F-Rank Ash Mana Shard", "qty": 18, "category": "monster_core" },
+            { "slot": 6, "name": "E-Rank Alpha Wolf Core", "qty": 1, "category": "boss_core" }
+          ]
+        },
+        "titles": [
+          "Solo Gate Explorer",
+          "Alpha Ridge Conqueror",
+          { "name": "First Solo Gate Clear", "bonus": "Mana Regen +5%, Cast Speed +3%" }
+        ],
+        "cleared_gates": [
+          "Novice Rift Forest Gate (Outer & Mid Sectors)",
+          "Novice Rift Forest Gate (Lv.15 Alpha Wolf Gorge)",
+          "Lv.10 Solo Advancement Trial Gate"
+        ]
+      }
+    },
+    "EP04_The_E_Rank_Rift_Breach_and_College_Trial": {
+      "start_state": {
+        "day": 30,
+        "trial_days_remaining": 0,
+        "level": 14,
+        "exp": 2600,
+        "exp_to_next": 5000,
+        "level_cap_status": "2nd-Class Unlocked (Lv.11-40 Tier)",
+        "class": "Arcane Circuit Weaver",
+        "class_passives": ["Mana Cost -15%", "Skill Slot 3/4 Unlocked"],
+        "rank": "E-Rank",
+        "hp": { "current": 350, "max": 350 },
+        "mp": { "current": 420, "max": 420 },
+        "stats": { "STR": 1, "AGI": 2, "INT": 41, "VIT": 1, "unspent_points": 0, "effective_INT": 59 },
+        "multiplier": {
+          "tier": 3,
+          "value": 20.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 41000,
+          "total_casts": 305,
+          "next_tier": { "value": 50.0, "exp_required": 50000, "casts_required": 1500 }
+        },
+        "skills": {
+          "max_slots": 4,
+          "unlocked_slots": 3,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 4, "mp_cost": 8, "cooldown_s": 1.6, "casts": 238 },
+            { "slot": 2, "name": "Cinder Fang Volley", "level": 6, "mp_cost": 12, "cooldown_s": 3.3, "casts": 47, "source": "Ash-Fang Core Staff" },
+            { "slot": 3, "name": "Twin Arcane Arc", "level": 2, "mp_cost": 14, "cooldown_s": 2.4, "casts": 20, "source": "Arcane Circuit Weaver" }
+          ]
+        },
+        "equipped_gear": {
+          "armor": { "name": "Black Iron Combat Plate", "bonus": "DEF +10, HP +100" },
+          "main_hand": { "name": "Ash-Fang Core Staff", "rank": "Rare", "bonus": "INT +12, Spell Power +35%, Mana Cost -20%, Cooldown -15%" },
+          "accessory": { "name": "Alpha Ash-Fang Signet", "rank": "Rare", "bonus": "INT +6, Max MP +40, Mana Regen +15%" }
+        },
+        "inventory": {
+          "used_slots": 6,
+          "max_slots": 64,
+          "silver": 4430,
+          "items": [
+            { "slot": 1, "name": "Black Iron Mage Staff", "qty": 1, "category": "stowed_weapon" },
+            { "slot": 2, "name": "Lesser Mana Potion", "qty": 7, "category": "consumable" },
+            { "slot": 3, "name": "Ash Wolf Pelt", "qty": 210, "category": "monster_material" },
+            { "slot": 4, "name": "Curved Ash Tusk", "qty": 210, "category": "monster_material" },
+            { "slot": 5, "name": "F-Rank Ash Mana Shard", "qty": 18, "category": "monster_core" },
+            { "slot": 6, "name": "E-Rank Alpha Wolf Core", "qty": 1, "category": "boss_core" }
+          ]
+        },
+        "titles": [
+          "Solo Gate Explorer",
+          "Alpha Ridge Conqueror",
+          { "name": "First Solo Gate Clear", "bonus": "Mana Regen +5%, Cast Speed +3%" }
+        ],
+        "cleared_gates": [
+          "Novice Rift Forest Gate (Outer & Mid Sectors)",
+          "Novice Rift Forest Gate (Lv.15 Alpha Wolf Gorge)",
+          "Lv.10 Solo Advancement Trial Gate"
+        ]
+      },
+      "end_state": {
+        "day": 30,
+        "trial_days_remaining": 0,
+        "trial_status": "30-Day Hunter Trial: PASSED (1st Place Solo)",
+        "level": 18,
+        "exp": 4000,
+        "exp_to_next": 10000,
+        "level_cap_status": "2nd-Class Active (Lv.11-40 Tier)",
+        "class": "Arcane Circuit Weaver",
+        "class_passives": ["Mana Cost -15%", "Skill Slot 3/4 Unlocked"],
+        "rank": "E-Rank (C-Rank Solo Gate Permit Awarded)",
+        "hp": { "current": 580, "max": 580 },
+        "mp": { "current": 540, "max": 540 },
+        "stats": { "STR": 1, "AGI": 14, "INT": 49, "VIT": 11, "unspent_points": 0, "effective_INT": 67 },
+        "multiplier": {
+          "tier": 3,
+          "value": 20.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 124000,
+          "total_casts": 410,
+          "next_tier": { "value": 50.0, "exp_required": 50000, "casts_required": 1500, "note": "EXP cleared; 1,090 casts remaining" }
+        },
+        "skills": {
+          "max_slots": 4,
+          "unlocked_slots": 3,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 6, "mp_cost": 8, "cooldown_s": 1.5, "casts": 273 },
+            { "slot": 2, "name": "Cinder Fang Volley", "level": 9, "mp_cost": 12, "cooldown_s": 3.1, "casts": 82, "source": "Ash-Fang Core Staff" },
+            { "slot": 3, "name": "Twin Arcane Arc", "level": 5, "mp_cost": 14, "cooldown_s": 2.2, "casts": 55, "source": "Arcane Circuit Weaver" }
+          ]
+        },
+        "equipped_gear": {
+          "armor": { "name": "Black Iron Combat Plate", "bonus": "DEF +10, HP +100" },
+          "main_hand": { "name": "Ash-Fang Core Staff", "rank": "Rare", "bonus": "INT +12, Spell Power +35%, Mana Cost -20%, Cooldown -15%" },
+          "boots": { "name": "Wind-Step Greaves", "rank": "Uncommon", "bonus": "AGI +10" },
+          "bracers": { "name": "Ward-Rune Bracers", "rank": "Rare", "bonus": "VIT +8, HP +150" },
+          "accessory": { "name": "Alpha Ash-Fang Signet", "rank": "Rare", "bonus": "INT +6, Max MP +40, Mana Regen +15%" }
+        },
+        "inventory": {
+          "used_slots": 6,
+          "max_slots": 64,
+          "silver": 11230,
+          "items": [
+            { "slot": 1, "name": "Black Iron Mage Staff", "qty": 1, "category": "stowed_weapon" },
+            { "slot": 2, "name": "Lesser Mana Potion", "qty": 7, "category": "consumable" },
+            { "slot": 3, "name": "Medium Mana Potion", "qty": 8, "category": "consumable" },
+            { "slot": 4, "name": "Ash Wolf Pelt", "qty": 80, "category": "monster_material" },
+            { "slot": 5, "name": "Curved Ash Tusk", "qty": 80, "category": "monster_material" },
+            { "slot": 6, "name": "F-Rank Ash Mana Shard", "qty": 40, "category": "monster_core" }
+          ]
+        },
+        "titles": [
+          "Solo Gate Explorer",
+          "Alpha Ridge Conqueror",
+          { "name": "First Solo Gate Clear", "bonus": "Mana Regen +5%, Cast Speed +3%" },
+          "Day 30 College Trial 1st Place Solo"
+        ],
+        "permits": ["C-Rank Solo Gate Permit"],
+        "cleared_gates": [
+          "Novice Rift Forest Gate (Outer & Mid Sectors)",
+          "Novice Rift Forest Gate (Lv.15 Alpha Wolf Gorge)",
+          "Lv.10 Solo Advancement Trial Gate",
+          "Day 30 E-Rank Rift Breach & Hunter College Trial (1st Place Solo)"
+        ]
+      }
+    }
+  }
+}

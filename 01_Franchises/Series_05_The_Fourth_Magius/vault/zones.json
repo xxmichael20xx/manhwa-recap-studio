@@ -35,6 +35,7 @@
   "montrey_patriarch_study": {
     "id": "montrey_patriarch_study",
     "name": "Montrey Patriarch Study",
+    "scene_anchor": "vaulted mahogany ancestral study with sapphire dragon banners and tall arched gothic windows",
     "canon": "Opulent private ancestral council study within House Montrey estate. High-vaulted dark cedar and pale silver-granite walls hung with sapphire-blue velvet banners embroidered with silver coiled dragon crests, massive polished dark mahogany council desk at center-left with glowing blue crystal lamp sconces, carved mahogany bookshelves lined with leather-bound grimoires, and tall arched gothic windows along the right wall overlooking soaring pale silver cathedral spires and hovering cyan mana circles.",
     "lighting": "interior_warm",
     "window_vantage": "Tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles of the Crystalline Arcane Bastion in clear daylight.",
@@ -258,6 +259,7 @@
   "white_dimension_library": {
     "id": "white_dimension_library",
     "name": "The Infinite White Dimension Library",
+    "scene_anchor": "boundless pearlescent white marble astral library filled with hovering stone bookshelves and glowing grimoires",
     "canon": "Infinite pristine pearlescent white astral dimension left by the First Magicians, boundless polished white marble floor reflecting faint golden starlight mists, millions of colossal floating white-stone bookshelves and glowing ancient leather grimoires gently drifting in serene zero-gravity silence, absolute stillness, ethereal cyan arcane constellation rings rotating horizontally in distant white void.",
     "lighting": "day_sunlit",
     "forbidden_tokens": [
@@ -291,6 +293,7 @@
   "valerius_imperial_highway": {
     "id": "valerius_imperial_highway",
     "name": "Valerius Imperial Highway",
+    "scene_anchor": "broad dry cobblestone imperial highway winding north through sunlit green pine ravines",
     "canon": "Expansive temperate cobblestone and packed dirt imperial highway winding through rolling pine ravines and weathered grey granite boulders. Roadside milestone markers made of chiseled stone, clear daylight sunbeams cutting through green pine canopies, distant mountain ranges on the northern horizon. Temperate forest climate with zero snow.",
     "lighting": "day_sunlit",
     "forbidden_tokens": [
@@ -363,6 +366,7 @@
   "academy_courtyard": {
     "id": "academy_courtyard",
     "name": "Imperial Arcane Academy Courtyard",
+    "scene_anchor": "expansive sunlit pale silver-granite and white marble academy courtyard with gothic colonnades and spires",
     "canon": "Expansive grand entrance courtyard of the Imperial Arcane Academy in Valerius, paved with pristine reflective pale silver granite and gleaming white marble. Flanked by multi-tiered gothic colonnades, crystal mana fountains emitting faint azure luminescence, and colossal arched entrance portals leading to the testing halls, with hovering ethereal cyan magic circles faintly visible above cathedral spires.",
     "lighting": "day_sunlit",
     "forbidden_tokens": [
@@ -561,6 +565,145 @@
     ],
     "adjacent": [
       "ancient_labyrinth_corridor"
+    ]
+  },
+  "imperial_war_council_chamber": {
+    "id": "imperial_war_council_chamber",
+    "name": "Imperial War Council Chamber",
+    "scene_anchor": "vaulted pale silver-granite imperial war council hall with arched gothic windows overlooking Bastion spires",
+    "canon": "Grand high-vaulted pale silver-granite imperial war council chamber inside the Valerius Citadel, polished dark-slate and white marble floor, fluted stone colonnades with glowing blue crystal sconces, navy-and-gold imperial eagle banners, and tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles under clear daylight.",
+    "lighting": "interior_warm",
+    "window_vantage": "Tall arched gothic windows overlooking soaring pale silver cathedral spires and hovering cyan mana circles of the Crystalline Arcane Bastion under clear daylight.",
+    "forbidden_tokens": [
+      "snow",
+      "blizzard",
+      "mud",
+      "straw bed",
+      "modern screens"
+    ],
+    "adjacent": [
+      "academy_courtyard",
+      "northern_frontier_fortress"
+    ]
+  },
+  "northern_frontier_fortress": {
+    "id": "northern_frontier_fortress",
+    "name": "Northern Frontier Fortress",
+    "scene_anchor": "fortified grey stone northern frontier ramparts and watchtowers overlooking rocky mountain valley",
+    "canon": "Towering fortified pale grey granite border fortress and crenellated stone battlements perched along rugged rocky northern mountain crags under crisp morning daylight, dry packed earth rampart courtyard, heavy iron-shod siege ballista emplacements along parapet, fluttering navy-and-silver imperial banners, overlooking deep rocky mountain pass with zero snow.",
+    "lighting": "day_sunlit",
+    "forbidden_tokens": [
+      "snow",
+      "blizzard",
+      "glacial ice",
+      "modern concrete",
+      "cars"
+    ],
+    "adjacent": [
+      "imperial_war_council_chamber",
+      "red_plains_frontier_trench"
+    ]
+  },
+  "red_plains_frontier_trench": {
+    "id": "red_plains_frontier_trench",
+    "name": "Red Plains Frontier Trench",
+    "scene_anchor": "expansive dry rust-crimson earth and granite ridge battlefield scarred by defensive stone trenches",
+    "canon": "Expansive open-air rust-crimson iron-rich dirt plains bordered by jagged dark granite mountain ridges and reinforced timber-and-stone defensive frontier trenchworks under dramatic sunlit sky, scattered sharp boulders, dry packed crimson soil, distant ruined watchtower, zero snow.",
+    "lighting": "day_sunlit",
+    "forbidden_tokens": [
+      "snow",
+      "blizzard",
+      "ice",
+      "modern barbed wire",
+      "tanks"
+    ],
+    "adjacent": [
+      "northern_frontier_fortress"
+    ]
+  },
+  "northern_abyss_pass": {
+    "id": "northern_abyss_pass",
+    "name": "Northern Abyss Canyon Pass",
+    "scene_anchor": "shadowed jagged black granite canyon staging pass choked with drifting crimson war-beacon smoke",
+    "canon": "Narrow towering jagged dark-granite mountain canyon miles north of the Red Plains under ominous crimson-amber dusk sky, dry packed gravel floor, crumbling ancient boundary stones, crimson abyssal war-beacon haze rising between sheer rock cliffs, zero snow.",
+    "lighting": "dusk",
+    "forbidden_tokens": [
+      "snow",
+      "blizzard",
+      "glacial ice",
+      "academy",
+      "modern concrete"
+    ],
+    "adjacent": [
+      "red_plains_frontier_trench"
+    ]
+  },
+  "white_library_inner_sanctum": {
+    "id": "white_library_inner_sanctum",
+    "name": "White Library Inner Sanctum",
+    "scene_anchor": "pearlescent white astral rotunda with floating alabaster monoliths and rotating sapphire astrolabe rings",
+    "canon": "Deepest pearlescent-white and starlight-sapphire vaulted astral rotunda at the heart of the White Dimension Library, translucent crystal-marble floor reflecting a suspended cosmic dimensional web, towering floating alabaster runic monoliths, and rotating celestial sapphire-gold astrolabe rings in serene zero-gravity void.",
+    "lighting": "day_sunlit",
+    "forbidden_tokens": [
+      "muddy road",
+      "thatched roof",
+      "dirt floor",
+      "snow",
+      "modern screens"
+    ],
+    "adjacent": [
+      "white_dimension_library"
+    ]
+  },
+  "valerius_grand_citizen_plaza": {
+    "id": "valerius_grand_citizen_plaza",
+    "name": "Valerius Grand Citizen Plaza",
+    "scene_anchor": "expansive pale silver-granite capital citizen plaza below hilltop Montrey spires under clear daylight",
+    "canon": "Expansive pale silver-granite capital public plaza in the Valerius Empire, dry wide marble-and-cobble square with tiered stone water fountain and arched market colonnades, overlooking the distant hilltop gothic cathedral spires of House Montrey under clear bright daytime sky, zero snow.",
+    "lighting": "day_sunlit",
+    "forbidden_tokens": [
+      "snow",
+      "blizzard",
+      "pitch black midnight",
+      "modern cars",
+      "asphalt"
+    ],
+    "adjacent": [
+      "academy_courtyard",
+      "montrey_estate_gates"
+    ]
+  },
+  "celestial_boundary_summit": {
+    "id": "celestial_boundary_summit",
+    "name": "Celestial Boundary Summit",
+    "scene_anchor": "high-altitude white-marble celestial dais above the clouds with three ancient monolith thrones and starlight sky",
+    "canon": "High-altitude white-marble celestial sanctuary dais floating above a vast sea of sunlit white clouds, three towering carved ancient monolith thrones arranged in a wide semicircle, glowing cyan-gold planetary ley-line inscriptions inlaid into polished marble floor, clear stratospheric sapphire sky overhead.",
+    "lighting": "day_sunlit",
+    "forbidden_tokens": [
+      "muddy road",
+      "thatched roof",
+      "snow",
+      "modern screens",
+      "underground cave"
+    ],
+    "adjacent": [
+      "tectonic_bastion_ledge"
+    ]
+  },
+  "tectonic_bastion_ledge": {
+    "id": "tectonic_bastion_ledge",
+    "name": "Tectonic Bastion Ledge",
+    "scene_anchor": "jagged basalt-and-iron mountain boundary ridge overlooking northern mist and glowing tectonic rune pillars",
+    "canon": "Jagged dark basalt-and-forged-iron northern mountain boundary ledge overlooking swirling pale-gold dawn mist, towering ancient iron rune pillars anchored into sheer cliffside rock, dry weathered stone parapet, zero snow.",
+    "lighting": "dawn",
+    "forbidden_tokens": [
+      "snow",
+      "blizzard",
+      "modern screens",
+      "indoor tavern"
+    ],
+    "adjacent": [
+      "celestial_boundary_summit"
     ]
   }
 }

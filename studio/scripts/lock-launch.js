@@ -125,8 +125,21 @@ if (inputTitle) {
 
   console.log(`\x1b[32m[TITLE]\x1b[0m Locking Base Series Title: "${cleanBase}" (${cleanBase.length} chars)`)
 
+  if (!fs.existsSync(masterLockedPkgPath)) {
+    fs.writeFileSync(masterLockedPkgPath, `# 🔒 YouTube Locked Package (Canonical SSOT)\n\n> **Franchise:** \`${franchiseId}\`\n> **Canonical Series Title:** ${cleanBase}\n`, 'utf-8')
+  }
+
   if (fs.existsSync(masterLockedPkgPath)) {
     let bibleContent = fs.readFileSync(masterLockedPkgPath, 'utf-8')
+
+    // Guarantee > **Canonical Series Title:** line exists and matches cleanBase
+    if (/^>\s*\*\*Canonical Series Title:\*\*/im.test(bibleContent)) {
+      bibleContent = bibleContent.replace(/^(>\s*\*\*Canonical Series Title:\*\*)\s*[^\r\n]*/im, `$1 ${cleanBase}  `)
+    } else if (/^>\s*\*\*Franchise:\*\*/im.test(bibleContent)) {
+      bibleContent = bibleContent.replace(/^(>\s*\*\*Franchise:\*\*[^\r\n]*\r?\n)/im, `$1> **Canonical Series Title:** ${cleanBase}  \n`)
+    } else {
+      bibleContent = `> **Canonical Series Title:** ${cleanBase}  \n` + bibleContent
+    }
 
     // Pattern A: Update Base Locked Title block
     const baseBlockRegex = /(\*\*Base Locked Title[^\n]*\*\*:?\s*\r?\n```(?:text)?\r?\n)([\s\S]*?)(\r?\n```)/i

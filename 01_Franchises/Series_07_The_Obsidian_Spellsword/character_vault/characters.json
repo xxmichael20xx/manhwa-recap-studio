@@ -22,7 +22,7 @@
         "footwear": "Polished black leather dueling boots"
       },
       "dna": "young noble manhwa protagonist, slender aristocratic build, sleek raven-black hair parted neatly, piercing sharp silver eyes gleaming with ancient intellect, pale refined complexion, calm aristocratic expression, relaxed youthful posture, wearing tailored midnight-navy silk doublet with silver filigree embroidery, white lace cravat, dark tailored trousers, polished black leather boots",
-      "dna_prompt_anchor": "@{Julian Vaelgard - Reincarnated Sword Saint}",
+      "dna_prompt_anchor": "@{Julian Vaelgard}, young noble manhwa protagonist, slender aristocratic build, sleek raven-black hair parted neatly, piercing sharp silver eyes gleaming with ancient intellect, pale refined complexion, calm aristocratic expression, relaxed youthful posture, wearing tailored midnight-navy silk doublet with silver filigree embroidery, white lace cravat, dark tailored trousers, polished black leather boots",
       "reference_plate": "01_Protagonist_Julian_Vaelgard.jpg",
       "flowUuid": "7a18a240-3b8e-4d1a-9f5e-11a2e4f00001",
       "flowName": "Julian Vaelgard",
@@ -53,7 +53,7 @@
         "footwear": "Reinforced steel-capped sabatons"
       },
       "dna": "40-year-old imposing nobleman, short raven hair with distinguished silver temples, dark beard, amber eyes, commanding aristocratic father, wearing thick silver-grey wolf fur collar draped across broad shoulders, ornate silver-and-steel plate pauldrons over a deep navy velvet tunic with Vaelgard twin-crest mantle, sheathed Diamond-Rank greatsword resting at his hip",
-      "dna_prompt_anchor": "@{Duke Gerald Vaelgard - Diamond Swordmaster}",
+      "dna_prompt_anchor": "@{Duke Gerald Vaelgard}, 40-year-old imposing nobleman, short raven hair with distinguished silver temples, dark beard, amber eyes, commanding aristocratic father, wearing thick silver-grey wolf fur collar draped across broad shoulders, ornate silver-and-steel plate pauldrons over a deep navy velvet tunic with Vaelgard twin-crest mantle, sheathed Diamond-Rank greatsword resting at his hip",
       "reference_plate": "02_Patriarch_Duke_Gerald_Vaelgard.jpg",
       "flowUuid": "7a18a240-3b8e-4d1a-9f5e-11a2e4f00002",
       "flowName": "Duke Gerald Vaelgard",
@@ -82,7 +82,7 @@
         "footwear": "Embroidered velvet slippers"
       },
       "dna": "36-year-old elegant noblewoman, long cascading sapphire-tinted midnight hair styled in graceful braided updo, warm azure eyes, refined aristocratic features, gentle maternal smile, wearing exquisite high-collared cerulean silk robe embroidered with glowing silver constellation runes, delicate sapphire mana pendant",
-      "dna_prompt_anchor": "@{Duchess Eleanor Vaelgard - 5-Star Court Archmage}",
+      "dna_prompt_anchor": "@{Duchess Eleanor Vaelgard}, 36-year-old elegant noblewoman, long cascading sapphire-tinted midnight hair styled in graceful braided updo, warm azure eyes, refined aristocratic features, gentle maternal smile, wearing exquisite high-collared cerulean silk robe embroidered with glowing silver constellation runes, delicate sapphire mana pendant",
       "reference_plate": "03_Duchess_Eleanor_Vaelgard.jpg",
       "flowUuid": "7a18a240-3b8e-4d1a-9f5e-11a2e4f00003",
       "flowName": "Duchess Eleanor Vaelgard",
@@ -111,7 +111,7 @@
         "footwear": "Silken frost-patterned boots"
       },
       "dna": "26-year-old elite ice archmage, cascading waist-length crystalline platinum-ice silver hair, piercing glowing glacial-cyan eyes, serene composed porcelain countenance, wearing silver snowflake drop earrings, high silver-embroidered mandarin collar with frosted sapphire gem clasp, flowing frosted pale-blue capelet with jagged snowflake filigree hems over split frost-white high-collared archmage gown and tall silver-embroidered white leather heeled boots, bare ungloved hands summoning swirling cold frost mist and hovering blue ice shards, zero staff",
-      "dna_prompt_anchor": "@{Archmage Lyra - The Frozen Star}",
+      "dna_prompt_anchor": "@{Archmage Lyra}, 26-year-old elite ice archmage, cascading waist-length crystalline platinum-ice silver hair, piercing glowing glacial-cyan eyes, serene composed porcelain countenance, wearing silver snowflake drop earrings, high silver-embroidered mandarin collar with frosted sapphire gem clasp, flowing frosted pale-blue capelet with jagged snowflake filigree hems over split frost-white high-collared archmage gown and tall silver-embroidered white leather heeled boots, bare ungloved hands summoning swirling cold frost mist and hovering blue ice shards, zero staff",
       "reference_plate": "04_Archmage_Lyra_The_Frozen_Star.jpg",
       "flowUuid": "7a18a240-3b8e-4d1a-9f5e-11a2e4f00004",
       "flowName": "Archmage Lyra",
@@ -141,7 +141,7 @@
         "footwear": "Sturdy buckled training boots"
       },
       "dna": "34-year-old veteran sword instructor, sharp angular features, steel-grey hair tied back in a short warrior tail, scarred left forearm, calm exacting gaze, wearing fitted midnight-blue combat tunic reinforced with hardened dark leather pauldrons, dueling bracers, and a polished silver scabbard at his hip",
-      "dna_prompt_anchor": "@{Master Swordsman Kael - Vaelgard Chief Instructor}",
+      "dna_prompt_anchor": "@{Master Swordsman Kael}, 34-year-old veteran sword instructor, sharp angular features, steel-grey hair tied back in a short warrior tail, scarred left forearm, calm exacting gaze, wearing fitted midnight-blue combat tunic reinforced with hardened dark leather pauldrons, dueling bracers, and a polished silver scabbard at his hip",
       "reference_plate": "05_Instructor_Master_Swordsman_Kael.jpg",
       "flowUuid": "7a18a240-3b8e-4d1a-9f5e-11a2e4f00005",
       "flowName": "Master Swordsman Kael",
@@ -170,7 +170,7 @@
         "footwear": "Polished ivory leather ecclesiastical shoes"
       },
       "dna": "45-year-old stern imperial inquisitor with gaunt severe facial structure, slicked-back iron-grey hair, piercing fanatical pale gold eyes, sinister pious smirk, wearing white-and-gold ecclesiastical inquisitor vestments with high rigid gold collar, wide white mantle with deep crimson inner lining, three golden sunburst chest and shoulder medallions, golden sunburst waist clasp over gold-embroidered front tabard, fitted white filigree gloves with ornate gold ring-bands, tall dark black leather boots",
-      "dna_prompt_anchor": "@{High Inquisitor Malakor - Church of the Radiant Dawn}",
+      "dna_prompt_anchor": "@{High Inquisitor Malakor}, 45-year-old stern imperial inquisitor with gaunt severe facial structure, slicked-back iron-grey hair, piercing fanatical pale gold eyes, sinister pious smirk, wearing white-and-gold ecclesiastical inquisitor vestments with high rigid gold collar, wide white mantle with deep crimson inner lining, three golden sunburst chest and shoulder medallions, golden sunburst waist clasp over gold-embroidered front tabard, fitted white filigree gloves with ornate gold ring-bands, tall dark black leather boots",
       "reference_plate": "06_Antagonist_High_Inquisitor_Malakor.jpg",
       "flowUuid": "7a18a240-3b8e-4d1a-9f5e-11a2e4f00006",
       "flowName": "High Inquisitor Malakor",
@@ -200,7 +200,7 @@
         "footwear": "Weathered black leather traveling boots"
       },
       "dna": "28-year-old battle-weathered peerless swordsman, raven hair whipped by storm winds, fierce silver eyes, sharp aristocratic jawline, tragic defiant sneer, wearing shredded midnight-black swordmaster duster over silver-trimmed warrior tunic, dark battle-worn trousers, heavy combat boots",
-      "dna_prompt_anchor": "@{Aiden Drake - The First Sword Saint}",
+      "dna_prompt_anchor": "@{Aiden Drake}, 28-year-old battle-weathered peerless swordsman, raven hair whipped by storm winds, fierce silver eyes, sharp aristocratic jawline, tragic defiant sneer, wearing shredded midnight-black swordmaster duster over silver-trimmed warrior tunic, dark battle-worn trousers, heavy combat boots",
       "reference_plate": "00_Prologue_Aiden_Drake.jpg",
       "flowUuid": "7a18a240-3b8e-4d1a-9f5e-11a2e4f00000",
       "flowName": "Aiden Drake",
@@ -227,7 +227,7 @@
         "hilt": "Black leather-wrapped two-handed grip with pointed faceted steel pommel"
       },
       "dna": "colossal two-handed obsidian greatsword forged from deep dark obsidian volcanic glass stone, broad battle-notched double-edged blade etched with glowing violet arcane runes along the central fuller, radiating gentle wisps of violet mana luminescence along the blade edge, blackened winged gothic steel crossguard with central faceted violet gem, black leather wrapped two-handed hilt, pointed faceted steel pommel",
-      "dna_prompt_anchor": "@{Obsidian Greatsword - Sovereign Void Blade}",
+      "dna_prompt_anchor": "@{Obsidian Greatsword}, colossal two-handed obsidian greatsword forged from deep dark obsidian volcanic glass stone, broad battle-notched double-edged blade etched with glowing violet arcane runes along the central fuller, radiating gentle wisps of violet mana luminescence along the blade edge, blackened winged gothic steel crossguard with central faceted violet gem, black leather wrapped two-handed hilt, pointed faceted steel pommel",
       "reference_plate": "13_Weapon_Obsidian_Greatsword.jpg",
       "flowUuid": "7a18a240-3b8e-4d1a-9f5e-11a2e4f00013",
       "flowName": "Obsidian Greatsword",

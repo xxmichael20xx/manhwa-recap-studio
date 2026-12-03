@@ -2,11 +2,11 @@
 
 > **Series ID:** `series_10` (`Series_10_Consecutive_Hit_Resonance`)  
 > **Code:** `FRAN-CHR-010`  
-> **Canonical Title:** *My Academy Talent Stacks +35% Damage Per Hit So 1-Mana Strikes Slay S-Ranks*  
+> **Canonical Title:** *My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks*  
 > **Format:** 16:9 Full-Bleed Landscape (`1920x1080`)  
-> **Release Cadence:** Discrete Act / Part Model (`(Part 1)`..`(Complete)`, $\ge 60$ mins per Act feature)  
-> **Narrative Archetype:** Tactical Academy Duelist • Open Consecutive-Hit Multiplier • Solo Rift Grinder  
-> **Studio Core Standard:** Manhwa Recap Studio 8 Core Pillars, Grounded Codex Math (`00_Engine/05`), Smart/Reactive Protagonist, Zero Causal Skips
+> **Release Cadence:** Discrete Act / Part Model (`(Part 1)`..`(Complete)`, $\ge 120$ mins (2h+) per Act feature; `30m/ep` for 4-ep Acts)  
+> **Narrative Archetype:** Tactical Academy Duelist • Every-5th-Hit `1,000%` (`10x`) Upgradable Critical Burst • Solo RPG Gate Grinder  
+> **Studio Core Standard:** Manhwa Recap Studio 8 Core Pillars, Grounded Codex Math (`00_Engine/05`), RPG Numeric-Sync (`C13` + `state_events.jsonl`), Smart/Reactive Protagonist, Zero Causal Skips
 
 ---
 
@@ -21,20 +21,19 @@ Every institutional barrier, golem, and dungeon portal at Astoria has a concrete
 * **Arena Barrier Pylons:** Brass-and-quartz perimeter pillars wired into Astoria's subterranean geothermal leyline cistern. Freshman rings project `C-Rank` containment shells (`4,000 HP` absorption threshold) and automatically trip an emergency ward-drop when structural integrity falls below `10%` to prevent lethal collateral damage during ranked spars.
 * **Sub-Basement Dungeon Access Gates:** Naturally occurring dimensional rifts stabilized beneath Astoria's granite vaults using heavy iron-and-runestone *Gate Collars* leased from the Imperial Rift Authority (`250 gp` standard commercial license, subsidized under Astoria's cadet charter). Gates regenerate monster fauna every 72 hours from ambient rift density, functioning as controlled training and core-harvesting grounds.
 
-### 3. Immediate Talent-Failure Lore (Why Kaelen Was Graded F-Rank)
-During Freshman Placement, 18-year-old scholarship cadet **Kaelen Cross** steps up to the Obsidian Placement Golem and delivers a clean opening strike with his `15 sp` iron-steel twin spell-dagger (`Arcane Fang`). Because his awakened talent **`Relentless Resonance`** begins at **0 Stacks (`1.0x` base output)**, his single permitted blow registers only `15 Units` against the `40-Unit` minimum threshold. The golem's 1.0-second crystal logs `F-RANK / FAILED` and flushes its kinetic-mana buffer before Kaelen can land a second hit.
-* **No Hidden Powers & Smart Reaction:** Kaelen does not shrug passively or hide his power. Seeing the glowing 1.0-second reset glyph pulse on the golem's chestplate, he immediately deduces the mechanical flaw—single-sample telemetry cannot read cumulative consecutive strikes—and challenges the grading methodology openly as soon as he is placed in a live continuous-combat spar where no 1-second crystal wipes his chain.
+### 3. Immediate Talent-Failure Lore (Why Ronan Was Graded F-Rank)
+During Freshman Placement, 18-year-old scholarship cadet **Ronan Hale** (`Lv 1`) steps up to the **Obsidian Placement Golem**—an absolute, ancient royal artifact—and delivers a single strike with his `15 sp` iron-steel twin spell-daggers (`Arcane Fang Twin Daggers`). Because his awakened talent **`Relentless Resonance`** deals normal `100%` (`1.00x`) base damage on Hits `1–4` and only triggers its **`1,000%` (`10x`) Critical Burst** on every **5th consecutive hit**, his single permitted blow registers only `15 Units` against the `40-Unit` minimum threshold, so the artifact grades him `F-RANK`. Ronan accepts the grade, clashes briefly with `Lv 5` vanguard scion **Gideon Sterling**, and immediately takes his upgradable 5-hit critical engine into **RPG Trial Gates** (`EP01–EP04`) where continuous rapid strikes detonate `1,000%+` critical bursts on demand.
 
 ---
 
-## ⚡ 2. Power System, Grounded Math & Combo Resonance Codex
+## ⚡ 2. Power System, Grounded Math & 5-Hit Upgradable Critical Codex
 
-All progression, combat physics, and economic transactions strictly obey `00_Engine/05_Universal_Arithmetic_and_Economy_Codex.md`.
+All progression, combat physics, and economic transactions strictly obey `00_Engine/05_Universal_Arithmetic_and_Economy_Codex.md` and `rpg_state_ledger.json` (`C13` + `state_events.jsonl` parity).
 
 ### 1. Grounded Economy & Gear Progression
 * **Currency Standard:** `1 gp` (`£10,000`) = `100 sp` (`£100`) = `10,000 cp` (`£1`).
 * **Monster Core Bounties:** `F-Rank` (`20–40 sp`), `E-Rank` (`1–2 gp`), `D-Rank` (`5–8 gp`), `C-Rank` (`25–40 gp`), `B-Rank` (`100–150 gp`), `A-Rank` (`500–800 gp`), `S-Rank` (`3,000–5,000 gp`).
-* **Kaelen's Starting Economics:** Scholarship orphan living on `50 sp/month` dorm stipend (`5 cp` bread, `15 sp` per standard iron spell-dagger, `25 sp` minor mana draught). Every solo dungeon clear directly funds better blade steel, stamina tonics, and independent rift permits.
+* **Ronan's Starting Economics:** Scholarship orphan living on `50 sp/month` dorm stipend (`5 cp` bread, `15 sp` per standard iron spell-dagger, `25 sp` minor mana draught). Every solo dungeon clear directly funds better blade steel, stamina tonics, and independent rift permits.
 
 ### 2. Level Cap, EXP Curve & Absolute Durability Rule
 * **Level Cap:** `Lv 100` (hard physiological ceiling). **Standard Human Baseline:** `10` per attribute. **Stat Growth:** `+3 stat points` per level up.
@@ -46,101 +45,129 @@ All progression, combat physics, and economic transactions strictly obey `00_Eng
   * **Lv 76–100 (Sovereign / S-Rank):** `300,000 -> 1,000,000 EXP/lvl` (`S-Rank Calamity`: `150,000 EXP`).
 * **Absolute Durability Rule:**
   $$\text{Effective Damage} = \max(0, \text{Incoming Strike Energy} - (\text{CON} \times \text{Density Factor}))$$
-  When $\text{Attack} - \text{Defence} \le 0$, the strike inflicts **0 damage**. Kaelen's opening hits bounce harmlessly off armored shields or monster carapaces until consecutive stacks push his output above the target's Defence threshold.
+  When $\text{Attack} - \text{Defence} \le 0$, the strike inflicts **0 damage**. Ronan's priming hits (`1–4`) bounce harmlessly off armored shields or monster carapaces—merely incrementing his hit counter—until every **5th-hit `1,000%` (`10x`+) Critical Strike** blasts cleanly past the target's Defence threshold.
 
-### 3. `Relentless Resonance` — Grounded Additive Stacking & Tactical Reset Rules
-Kaelen pairs his innate talent **`Relentless Resonance`** with rapid twin spell-dagger slashes and a `1-MP Arcane Needle` cantrip (`14` base kinetic-mana force per needle, `60 MP` pool at Lv 1 rising with Intelligence/Spirit).
+### 3. `Relentless Resonance` — Every 5th Hit `1,000%` (`10x`) Upgradable Critical Burst (Party-Safe, Target-Switch Safe)
+Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutive hit** triggers a **`1,000%` / `10x` Critical Strike** at Lv 1) with rapid twin spell-dagger slashes and a `1-MP Arcane Needle` cantrip (`14` base kinetic-mana force per needle, `60 MP` pool at Lv 1 rising with Intelligence/Spirit)—firing four cheap needles (`1, 2, 3, 4`) to prime his counter before detonating Hit #5 with a heavy dagger strike.
+* **Exact Critical Formula (Lv 1 Baseline):**
+  * Hits `1, 2, 3, 4` (`Priming Strikes`): `100%` (`1.00x` normal damage)
+  * **Every 5th Hit (`Crit Trigger`):** **`1,000%` (`10.0x` Critical Damage)** (resets hit counter to `0/5` after detonating, immediately ready to cycle `1 -> 2 -> 3 -> 4 -> 5!`)
+* **Three Upgradable Talent Paths (Unlocked via Level / Rank Milestones):**
+  1. **Critical Multiplier Upgrade:** `1,000% (10x)` (Act I start) → `1,500% (15x)` (Act I Boss / EP04) → `2,500% (25x)` (Act II–IV) → `5,000% (50x)` (Act V Zenith).
+  2. **Hit Threshold Reduction:** Every **5th hit** (Act I) → **4th hit** (Act II / EP07–08) → **3rd hit** (Act III–IV / EP09–15) → **2nd hit** (Act V Zenith / EP16–18).
+  3. **Decay Window Extension:** **`3.0 seconds`** (Tier 1–2 / Act I `EP01–04`) → **`6.0 seconds`** (Tier 3–4 / Act II–IV `EP07–15`) → **`Permanent (Never Decays)`** (Tier 5 Sovereign Zenith / Act V `EP16–18`, immune to idle timeout—only clean parries/whiffs apply until mastered).
+* **Canonical Tier Progression Lock:**
+  * **Tier 1 (Act I Start / `EP01–03`):** Every **5th hit** | **`1,000%` (`10x`) Crit** | **`3.0s` decay**
+  * **Tier 2 (Act I Boss / `EP04`):** Every **5th hit** | **`1,500%` (`15x`) Crit** | **`3.0s` decay**
+  * **Tier 3 (Act II / `EP07–08`):** Every **4th hit** | **`2,500%` (`25x`) Crit** | **`6.0s` decay**
+  * **Tier 4 (Act III–IV / `EP09–15`):** Every **3rd hit** | **`2,500%` (`25x`) Crit** | **`6.0s` decay**
+  * **Tier 5 (Act V Zenith / `EP16–18`):** Every **2nd hit** | **`5,000%` (`50x`) Crit** | **Permanent (`Never Decays`)**
+* **Party-Safe & Target-Switch Safe:**
+  1. **Repeatable Cycle:** Every Nth landed hit fires the Critical Burst with no daily limit—only mana endurance and the active decay window (`3.0s` → `6.0s` → Permanent) govern how fast Ronan cycles Crits.
+  2. **Party-Safe:** Allied strikes, heals, or buffs **do NOT break or dilute** Ronan's hit counter.
+  3. **Target-Switch Safe:** Switching targets mid-cycle in a multi-mob swarm Gate **does NOT reset** his count, allowing Ronan to bank priming hits on fodder mobs and drop the Critical Burst directly onto an Alpha Boss.
+  4. **Reset Conditions & Shield Durability (Absolute Contact Rule):** **Blocks AND parries STILL count as landed hits and detonate the Critical Burst**—contact transfers the full `1,000%–5,000%` kinetic shockwave directly into the defender's shield, weapon, and arms:
+     * **Gear Durability Lock:** `C-Rank` shields (`100` Durability) **shatter on 1st `1,500%` Crit** (never surviving 2 crits); `B-Rank` shields (`250` Durability) crack on 1st `1,500%` Crit and shatter on 2nd (or 1st `2,500%` Crit); `A-Rank+` shields (`500+` Durability) require `2,500%–5,000%` Crits to break.
+     * Only **a complete whiff into empty air (zero contact)** or **letting the active decay window expire (`3.0s` in Act I, `6.0s` in Act II–IV, never expires at Tier 5 Permanent)** resets the active hit counter to `0`.
 
-| Talent Tier | Unlock Horizon | Stack Increment (Additive) | Hard Stack Cap | Peak Multiplier |
-| :--- | :--- | :---: | :---: | :---: |
-| **Tier 1: Cadet** | Lv 1–15 (Act I) | `+35%` per consecutive hit | **20 Stacks** | `+700%` (`8.0x` Base) |
-| **Tier 2: Vanguard** | Lv 16–35 (Act II–III) | `+50%` per consecutive hit | **25 Stacks** | `+1,250%` (`13.5x` Base) |
-| **Tier 3: Elite** | Lv 36–65 (Act IV) | `+75%` per consecutive hit | **30 Stacks** | `+2,250%` (`23.5x` Base) |
-| **Tier 4: Sovereign** | Lv 66–100 (Act V) | `+100%` per consecutive hit | **35 Stacks** | `+3,500%` (`36.0x` Base) |
-
-* **Hard Reset Conditions (Real Combat Risk — Zero Free Wins):**
-  1. **Clean Parry or Complete Miss:** If an enemy completely evades a swing or deflects Kaelen's blade cleanly without taking contact, the resonance chain snaps immediately back to **0 Stacks**. *(Note: Striking an active mana shield or carapace counts as physical target contact and feeds the stack.)*
-  2. **Target Switch:** Striking any second enemy, decoy, or summon immediately zeroes all stacks built on the first target.
-  3. **2.5-Second Decay Window:** Failing to land a hit on the locked target within `2.5 seconds` dissipates the crimson resonance ring back to `0`.
-  4. **Mana & Stamina Economy:** Each `Arcane Needle` costs `1 MP`. Firing a 12-needle burst drains `12 MP`—meaning Kaelen must pace dagger-feints, breathing intervals, and mana recovery rather than spamming blindly.
-* **Act I Benchmark Proof (Viktor Thorne Spar):**
-  * **Viktor Thorne (Lv 12 Noble Scion):** Channels an heirloom `C-Rank` ring (`35 gp`) to manifest *Iron Tortoise Bulwark*: **`3,500 HP` Shield Integrity / `45` Effective Defence** (built to stonewall standard `100–250` damage freshman bursts).
-  * **Kaelen Cross (Lv 3):** Base strike `16` (dagger) / `14` (`1-MP Arcane Needle`). Hits #1–#3 deal **`0` net damage** (`16 < 45`), letting Viktor laugh aloud (`30%` plausible arrogance). Hits #4–#8 breach `45` Defence and spiderweb the dome; Hits #9–#20 (`3.8x` to `8.0x` base, `60–128` net damage per rapid strike across 3.5 seconds of non-stop footwork + needle volleys) exhaust the `3,500 HP` shield matrix and slam Viktor into the arena apron.
+### 4. RPG Numeric-Sync (`C13` + `state_events.jsonl` + `rpg_state_ledger.json`)
+* **State Ledger Parity:** Every episode tracks Ronan's exact `Level`, `EXP`, `HP/MP`, `STR/AGI/INT/VIT`, `Stack Count`, `Silver/Gold`, and `64-Slot Inventory` in `rpg_state_ledger.json` and per-episode `state_events.jsonl` logs.
+* **C13 Gate Enforcement:** Any numeric stat, skill level, stack multiplier, or HP/MP value spoken in `<narrative_sync>` MUST match `<action_layer>` and `state_events.jsonl` bit-for-bit (`audit-matrix.js` Gate `C13`).
+* **HUD Spec:** Public Academy telemetry uses frost-white/silver-blue glass panels; Ronan's private resonance tracker (`@{System HUD Panel}`) is a translucent obsidian-black frame with glowing crimson-gold resonance borders.
 
 ---
 
 ## 👥 3. Narrative & Protagonist Invariants (Non-Negotiable)
 
-1. **No Hidden Powers:** Kaelen fights openly, announces his combo mechanics when pressed by faculty, and refuses to sandbag for dramatic convenience.
-2. **Smart & Reactive MC (Banned Nonchalant):** Zero hands-in-pockets stoicism or deadpan boredom. Kaelen tracks enemy shield recovery cycles, reads shoulder tells to anticipate parries, sweats under mana strain, and visibly pivots tactics when opponents counter his chain.
-3. **Solo Grinding Bias:** Kaelen clears Academy trial gates and frontier rifts **solo by default**—party allies disrupt target-lock continuity and risk stray hits stealing aggro. Temporary alliances happen only under mandatory multi-squad exam rules or city-wide breach containment, where Kaelen isolates an independent boss lane.
-4. **Normal-IQ World (~70% Smart / ~30% Plausible Initial Underestimation):** After Act I's shield-break, examiners and rivals adapt rationally. Opponents deploy **parry-bucklers, blink-evasion boots, decoy golems (forcing target-switch resets), and AoE denial zones** to break his `2.5s` combo timer.
+1. **No Hidden Powers:** Ronan fights openly, announces his combo mechanics when pressed by faculty, and refuses to sandbag for dramatic convenience.
+2. **Smart & Reactive MC (Banned Nonchalant):** Zero hands-in-pockets stoicism or deadpan boredom. Ronan tracks enemy shield recovery cycles, reads shoulder tells to anticipate parries, sweats under mana strain, and visibly pivots tactics when opponents counter his chain.
+3. **Solo Grinding Bias (Even Though Party-Safe):** Although `Relentless Resonance` is party-safe, Ronan prefers clearing Academy trial gates and frontier rifts **solo by default** so he retains `100%` of monster EXP and `100%` of core bounties without splitting loot. Temporary alliances happen only under mandatory multi-squad exam rules or city-wide breach containment.
+4. **Normal-IQ World (~70% Smart / ~30% Plausible Initial Underestimation):** After Act I's Gate clears and Gideon's shield-break, examiners and rivals adapt rationally in Act II. Opponents deploy **parry-bucklers, blink-evasion boots, decoy golems, and AoE denial zones** to force a miss or stall him past `3.0 seconds`.
 
 ---
 
-## 📜 4. Complete Unified Entity & Zone Roster (Planning Seed)
+## 📜 4. Complete Unified Entity & Zone Roster (Stage 1 Vault)
 
-### Characters & Bosses
-* **`@{Kaelen Cross}`** — 18-year-old tactical duelist; lean athletic build, sharp dark-grey eyes, tousled black hair, wearing a **fitted midnight-blue Astoria Academy combat uniform** with silver cuff piping and dual hip sheaths. Smart, alert, expressive under pressure.
-* **`@{Viktor Thorne}`** — 19-year-old Lv 12 Noble Vanguard Scion; broad-shouldered, platinum-blond hair, crimson-trimmed white noble coat, wielding an emerald **Aegis Tortoise Bulwark Ring**. Overconfident initially, later adopts reactive counter-shield tactics.
-* **`@{Chief Examiner Marcus Vance}`** — 42-year-old veteran Imperial Battlemage; stern silver-templed hair, slate-and-gold examiner coat. Follows Army single-strike quota strictly until seeing Kaelen's telemetry, then swiftly recalibrates Academy combat brackets.
-* **`@{Dean Evelyn Voss}`** — 50-year-old 6th-Circle Grand Archmage of Astoria; composed aristocratic bearing, deep indigo-and-gold chancellor robes. Protects Kaelen's solo rift access from noble interference in exchange for Crown-shared dungeon telemetry.
-* **`@{Seraphina Crowe}`** — 18-year-old Lv 14 Duelist Prodigy of House Crowe; sleek silver-white hair, rapier-and-buckler fencing stance. The first smart rival to study Kaelen's `2.5s` decay window and actively parry to reset his stacks.
-* **`@{Lord Damian Vane}`** — 21-year-old Third-Year Student Council Commander (Lv 28); calculating noble tactician using mirror-decoy constructs specifically to punish single-target combo locks.
-* **`@{Obsidian Gate Behemoth}`** — Act II Solo Boss (Lv 24 D/C-Rank Anomaly); hulking volcanic-plate quadruped with rhythmic slam shockwaves designed to zone melee duelists past `2.5s`.
-* **`@{Abyssal Dread-Knight Vaelor}`** — Act IV/V S-Rank Calamity Sovereign (Lv 78); towering obsidian-armored rift commander wielding a parry-capable greatsword and phase-step blinks.
+### Characters, Rivals & Bosses
+* **`@{Ronan Hale}`** — 18-year-old tactical duelist; lean athletic build, sharp dark-grey eyes, tousled black hair, wearing a **fitted midnight-blue Astoria Academy combat uniform** with silver cuff piping and dual hip sheaths. Smart, alert, expressive under pressure.
+* **`@{Gideon Sterling}`** — 19-year-old Lv 5 Noble Vanguard Scion; broad-shouldered, platinum-blond hair, crimson-trimmed white noble coat, wielding an emerald **Aegis Tortoise Bulwark Ring**. Overconfident initially, later adopts reactive counter-shield tactics.
+* **`@{Chief Examiner Bramwell Cole}`** — 42-year-old veteran Imperial Battlemage; stern silver-templed hair, slate-and-gold examiner coat. Follows Army single-strike quota strictly until seeing Ronan's telemetry, then swiftly recalibrates Academy combat brackets.
+* **`@{Dean Isolde Mercer}`** — 50-year-old 6th-Circle Grand Archmage of Astoria; composed aristocratic bearing, deep indigo-and-gold chancellor robes. Protects Ronan's solo rift access from noble interference in exchange for Crown-shared dungeon telemetry.
+* **`@{Freya Ashworth}`** — 18-year-old `Lv 18` Noble Aegis-Fencer of House Ashworth (`AGI 31 | STR 18 | VIT 20`, Act II); sleek silver-white hair, rapier-and-buckler fencing stance. Possesses **`Slip-Step Reflex`** (`B-Rank` Evasion Talent: `0.3s` lateral dodge burst at `+25%` sidestep speed, `1.5s` cooldown) to force whiffs past Ronan's `3.0s` window—though her `C-Rank` rune-buckler shatters if forced into a flat block on Hit #5.
+* **`@{Lord Julian Mercer}`** — 21-year-old Third-Year Student Council Commander (Act II); calculating noble tactician using mirror-decoy constructs and evasion wards to force missed swings.
+* **`@{E-Rank Alpha Dire Kobold}`** — Act I (`EP01`) E-Rank Gate 04 Alpha Boss (`Lv 7`); hulking scarred subterranean alpha kobold warchief with iron-plated pauldrons, glowing amber eyes, and a jagged iron cleaver.
+* **`@{Quartermaster Garrett Vance}`** — 48-year-old veteran Royal Astoria Academy Armory Quartermaster (`EP02`); broad sturdy build, short salt-and-pepper hair, clipped beard, eyebrow scar, heavy dark-brown leather apron over slate-grey tunic. Issues replacement academy uniforms, sharpens blades, sells stamina tonics, and logs Gate core bounties.
+* **`@{E-Rank Cave Crawler}`** — Act I (`EP02`) Deep E-Rank Cavern Pack Predator (`Lv 4–5`); 1.4-meter six-legged slate-purple chitinous insectoid crawler with glowing violet compound eyes and twin curved obsidian fore-mandibles.
+* **`@{E-Rank Broodmother Crawler}`** — Act I (`EP02`) Deep E-Rank Cavern Nest Boss (`Lv 9`); towering 3.2-meter obsidian-indigo armored chitinous broodmother with glowing violet dorsal spine crystals, six articulated legs, and twin serrated obsidian scythe-forelimbs.
+* **`@{D-Rank Amber Swarm Drone}`** — Act I (`EP03`) D-Rank Swarm Gate Pack Stalker (`Lv 10–11`); fast 1.2-meter crouched amber-and-onyx chitinous swarm stalker with glowing compound amber eyes and paired curved amber-edged obsidian scythe-claws.
+* **`@{D-Rank Obsidian Hive Sentinel}`** — Act I (`EP03`) D-Rank Swarm Hive Alpha Juggernaut (`Lv 14`); hulking 3.0-meter bronze-and-obsidian heavily plated D-Rank swarm juggernaut with glowing amber-crimson eyes, thick horned obsidian crest, and massive plated chitin shield-forelimbs.
+* **`@{Obsidian Gate Behemoth}`** — Act I (`EP04`) Sabotaged C-Rank Gate Boss (`Lv 24` Anomaly); hulking volcanic-plate quadruped with glowing crimson magma fissures and rhythmic slam shockwaves designed to zone melee duelists past `3.0s`.
 
-### Signature Props & Zones
-* **`@{Arcane Fang Twin Daggers}`** — Matched pair of slender dark-steel short spell-daggers with runic fullers emitting crisp crimson resonance trails as stacks climb (`+35%` -> `+700%`).
+### Signature Props & Apparatus
+* **`@{Arcane Fang Twin Daggers}`** — Matched pair of slender dark-steel short spell-daggers with runic fullers emitting crisp crimson-gold resonance trails as 5-hit Crit stacks charge.
 * **`@{Obsidian Placement Golem}`** — 3-meter Null-Basalt statue with a recessed chestplate **1-Second Peak-Impact Crystal** that flashes rank glyphs and resets to zero between blows.
 * **`@{Aegis Tortoise Bulwark Ring}`** — Gold-and-emerald `C-Rank` heirloom signet projecting hexagonal defensive barrier facets.
-* **Core Zones:** `Astoria Placement Courtyard` (daylight granite plaza with twin obsidian monoliths and placement golems), `Astoria Dueling Amphitheater` (sunken limestone ring ringed by brass-and-quartz barrier pylons), `Sub-Basement Trial Gate 04` (torch-lit subterranean stone vault housing iron-collared E/D-Rank rift portals), `Ashfall Frontier Gorge` (craggy basalt rift canyon for Tier-2+ solo boss hunts).
+* **`@{System HUD Panel}`** — Translucent obsidian-black holographic RPG system window frame with glowing crimson-gold resonance circuit borders and geometric corner brackets.
+* **`@{Ashworth Silver Rapier}`** — Slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller along the spine, charcoal leather-wrapped grip, and rounded silver pommel wielded by `@{Freya Ashworth}`.
+* **`@{Ashworth Rune-Buckler}`** — Compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and central raised steel boss wielded by `@{Freya Ashworth}`.
+
+### Core Zones
+* **`astoria_placement_courtyard`** (`Astoria Placement Courtyard`) — Daylight white-limestone plaza with twin runic obelisks and rowed obsidian placement golems.
+* **`astoria_dueling_amphitheater`** (`Astoria Dueling Amphitheater`) — Sunken circular granite dueling ring ringed by brass-and-quartz barrier pylons under open daylight.
+* **`sub_basement_trial_gate_04`** (`Sub-Basement Trial Vault`) — Torch-lit subterranean stone vault housing heavy iron-collared E/D/C-Rank rift portals.
+* **`e_rank_crawler_caverns`** (`E-Rank Crawler Caverns`) — Bioluminescent subterranean limestone-and-obsidian rift cavern lit by glowing violet mana crystal veins, slick damp slate ledges, and jagged stalagmites.
+* **`astoria_quartermaster_armory`** (`Astoria Quartermaster Armory`) — Vaulted stone-and-oak Academy quartermaster hall lit by warm forge hearths and sunlit clerestory windows, lined with steel dagger racks, tonic shelves, and folded replacement uniforms.
+* **`d_rank_swarm_hive`** (`D-Rank Swarm Hive Chamber`) — Vast subterranean amber-resin and obsidian honeycomb hive cavern illuminated by glowing molten-amber brood cells, hexagonal dark-basalt pillars, and hardened chitinous floor ridges.
+* **`c_rank_magma_anomaly_chamber`** (`C-Rank Magma Anomaly Chamber`) — Cavernous subterranean obsidian-and-basalt volcanic rift chamber cracked by glowing crimson magma fissures and shattered runestone pillars.
+* **`ashfall_frontier_gorge`** (`Ashfall Frontier Gorge`) — Craggy volcanic basalt rift canyon for sabotaged/frontier boss hunts.
 
 ---
 
 ## 🗺️ 5. Master Multi-Episode Arc Roadmap (18 Episodes • 5 Discrete Acts)
 
+> **Act 1 Production Lock:** `EP01–EP04` (144 scenes/episode, 2 major plot turns/episode) is locked as a **Pure RPG Gate Grind** (`F-Rank Obelisk -> Lv 5 Gideon Clash -> E-Rank Gate 04 Alpha Boss -> Deep E-Rank Lv 3->8 Grind -> D-Rank Swarm Gate -> Sabotaged C-Rank Gate & Obsidian Gate Behemoth`). Sanctioned **Academy Duels** (Freya Ashworth & Lord Julian Mercer) move to **Act 2**.
+
 ```mermaid
 flowchart TD
-    Act1["Part 1 / Act I: The F-Rank Combo Shatter (EP01–EP03)"] --> Act2["Part 2 / Act II: Counter-Combo Tactics & Solo Rift Grind (EP04–EP07)"]
-    Act2 --> Act3["Part 3 / Act III: Inter-Academy Gauntlet & Tier-2 Resonance (EP08–EP11)"]
-    Act3 --> Act4["Part 4 / Act IV: The Crimson Breach & A-Rank Siege (EP12–EP14)"]
-    Act4 --> Act5["Part 5 / Act V: Sovereign Calamity & Resonance Zenith (EP15–EP18)"]
+    Act1["Part 1 / Act I: Pure RPG Gate Grind (EP01–EP04)"] --> Act2["Part 2 / Act II: Academy Duels & Counter-Combo Tactics (EP05–EP08)"]
+    Act2 --> Act3["Part 3 / Act III: Inter-Academy Gauntlet & Tier-2 Resonance (EP09–EP12)"]
+    Act3 --> Act4["Part 4 / Act IV: The Crimson Breach & A-Rank Siege (EP13–EP15)"]
+    Act4 --> Act5["Part 5 / Act V: Sovereign Calamity & Resonance Zenith (EP16–EP18)"]
 ```
 
-### Part 1 / Act I: The F-Rank Combo Shatter (`EP01 – EP03` | Target: ~75–90m Feature)
-* **EP01: The One-Second Golem & The 3,500-HP Tortoise Shell**  
-  *Placement Failure:* Kaelen's single dagger strike logs `15 Units` on the Astoria Obsidian Golem before its 1.0-second crystal wipes to zero. Assigned to Class 12, he deduces the telemetry blind spot and openly declares his consecutive-hit resonance before facing Lv 12 scion **Viktor Thorne**.  
-  *First-Act Payoff:* Hits #1–#3 bounce off Viktor's `45-Defence` emerald tortoise shell (`0` net damage). Kaelen adapts with rapid `1-MP Arcane Needle` intervals and twin-dagger angles, pushing to **20 Stacks (`+700%`)** in 3.5 seconds to shatter the `3,500 HP` shell and knock Viktor onto the barrier apron.
-* **EP02: Telemetry Audit & Solo Gate 04**  
-  *Faculty Adaptation:* Chief Examiner Marcus Vance reviews the barrier pylon logs, verifies zero illicit artifacts, and grants Kaelen solo access to **Sub-Basement Trial Gate 04** (`E-Rank` Kobold Warren) on standard 40% Crown core-tithe terms.  
-  *Solo Grind:* Hunting strictly alone so no ally breaks his target locks, Kaelen learns real mana pacing (`60 MP` ceiling), climbs from Lv 3 to Lv 7 (`+12` stats into Agility & Spirit), and harvests `18 E-Rank Cores` (`22 gp` net share) to upgrade his twin spell-daggers.
-* **EP03: The Buckler Counter & The Parry Reset**  
-  *Normal-IQ Rival:* Top freshman duelist **Seraphina Crowe** studies Kaelen's Viktor footage, spots the `2.5s` decay and clean-parry reset condition, and challenges him in a sanctioned ranking duel using a rune-buckler.  
-  *Tactical Pivot:* Seraphina twice snaps Kaelen's chain at 8 stacks with crisp blade parries, forcing Kaelen to abandon linear flurries—using `1-MP Arcane Needles` to bait her guard angles laterally until an off-beat dagger feint slips past her buckler for a 15-stack victory.
+### Part 1 / Act I: Pure RPG Gate Grind (`EP01 – EP04` | 144 Scenes/Ep • 2 Turns/Ep | Target: ~60–75m Feature)
+* **EP01: The F-Rank Obelisk, Lv 5 Clash & E-Rank Gate 04 Alpha Boss**  
+  *Turn 1 (Obelisk & Lv 5 Gideon Clash):* Ronan's single dagger strike logs `15 Units` on the Astoria Obsidian Golem before its 1.0-second crystal wipes to zero. Assigned `F-Rank`, he clashes briefly with `Lv 5` vanguard scion **Gideon Sterling**—firing rapid `1-MP Arcane Needles` to stack hits `1–4` and detonating every **5th-hit `1,000%` (`10x`) Critical Strike** to shatter Gideon's `Aegis Tortoise` guard before Chief Examiner Bramwell Cole halts the bout and logs his telemetry.  
+  *Turn 2 (E-Rank Gate 04 Alpha Boss):* Granted solo access to **Sub-Basement Trial Vault**, Ronan enters alone to keep `100%` EXP/cores, chains 5-hit `1,000%` Critical Bursts across kobold sentries (`Lv 1 -> Lv 3`), and carries primed hits `1–4` straight onto the **E-Rank Alpha Dire Kobold**, shattering its armor and finishing it with repeated `10x` Crits.
+* **EP02: Deep E-Rank Gate Grind (`Lv 3 -> Lv 8`)**  
+  *Turn 1 (Sustained Solo Grind & Mana Pacing):* Ronan pushes into the deeper E-Rank Gate 04 sectors, managing his `60–110 MP` ceiling with `1-MP Arcane Needles` (`1-2-3-4 -> 5th-Hit Crit!`), harvesting `E-Rank` monster cores (`1–2 gp` each), and leveling from **Lv 3 to Lv 6** while logging every stat allocation in `state_events.jsonl`.  
+  *Turn 2 (Elite Pack Clear & Gear Upgrade):* Clearing a multi-wave cave-crawler nest without dropping his `3.0s` timer, Ronan hits **Lv 8** and returns to Astoria's quartermaster to upgrade his twin spell-dagger edges and stock stamina tonics.
+* **EP03: The D-Rank Swarm Gate (`Target-Switch-Safe Crit Mastery`)**  
+  *Turn 1 (Swarm Gate Entry):* With Dean Isolde Mercer's endorsement, Ronan enters a high-density **D-Rank Swarm Gate** where dozens of chitinous swarmers attack simultaneously to overwhelm soloists.  
+  *Turn 2 (Target-Switch-Safe 5th-Hit Crit Chain):* Proving that switching targets does **not** break `Relentless Resonance`, Ronan lands hits `1–4` across fodder swarmers and detonates his `1,000%` 5th-hit Critical Bursts directly into armored D-Rank elites to clear the swarm core.
+* **EP04: Sabotaged C-Rank Gate & The Obsidian Gate Behemoth**  
+  *Turn 1 (Gate Collar Sabotage):* A rival noble faction bribes a corrupt rift clerk to falsify the Gate Collar reading on Trial Gate 07, sealing Ronan inside an unstable **C-Rank Anomaly Chamber**.  
+  *Turn 2 (Obsidian Gate Behemoth & First Crit Upgrade):* Trapped with the **Lv 24 Obsidian Gate Behemoth**, whose radial slam shockwaves knock him back every `2.2 seconds`, Ronan weaves mid-air `1-MP Arcane Needles` *while tumbling* to keep his hit counter alive past `3.0s`, unlocks his first talent upgrade (**`1,000% -> 1,500%` Critical Multiplier**), and shatters the Behemoth's magma core to force the gate open.
 
-### Part 2 / Act II: Counter-Combo Tactics & Solo Rift Grind (`EP04 – EP07` | Target: ~85–105m Feature)
-* **EP04: The Council's Decoy Gambit:** Student Council Commander **Lord Damian Vane** deploys twin *Mirror-Puppet Constructs* in a mid-term evaluation to force accidental target-switching resets; Kaelen isolates the real core signature by tracking mana tether density and clears solo.
-* **EP05: The Deep-Vault D-Rank Gate:** Kaelen enters a solo D-Rank Iron-Boar cavern to clear his tuition debt (`50 gp`), hitting **Lv 14** and discovering how heavy armor-piercing intervals differ from barrier grinding.
-* **EP06: Sabotaged Gate Collar:** Rival noble faction bribes a corrupt rift clerk to under-report the density of Gate 07, sealing Kaelen inside an unstable **Lv 24 Obsidian Gate Behemoth** chamber.
-* **EP07: Breaking the Shockwave Timer:** The Behemoth's radial slam knocks Kaelen back every `2.2 seconds`, threatening his `2.5s` chain; Kaelen weaves mid-air `1-MP Arcane Needles` *while tumbling* to keep the resonance timer alive and kills the Behemoth at 20 Stacks, unlocking **Tier 2 Vanguard (`+50%`/stack, Cap 25)**.
+### Part 2 / Act II: Academy Duels & Counter-Combo Tactics (`EP05 – EP08` | Target: ~120m Feature (`30m/ep` • `120 scenes/ep`))
+* **EP05–EP06 (The Buckler Parry Duel):** Top freshman duelist **Freya Ashworth** (`Lv 18`, `AGI 31`, **`Slip-Step Reflex`**) studies Ronan's Gate telemetry and uses lateral dodge bursts to force early whiffs (`4/5 -> 0/5` max once)—forcing Ronan to cover her exit angles with off-beat `1-MP Arcane Needles` and pin her into a flat buckler block where Hit #5's `1,500%` crit visibly cracks and shatters her rune-buckler.
+* **EP07–EP08 (The Council's Decoy Gambit):** Student Council Commander **Lord Julian Mercer** deploys *Mirror-Puppet Constructs* and evasion wards to force missed swings right before Hit #5; Ronan isolates real mana tethers, ascends to **Tier 3 (`Every 4th hit | 2,500% Crit | 6.0s decay`)**, and clears the ranked bracket.
 
-### Part 3 / Act III: Inter-Academy Gauntlet & Tier-2 Resonance (`EP08 – EP11` | Target: ~85–105m Feature)
-* **EP08–EP09:** Astoria enters the Tri-Academy Frontier Tournament; foreign champions bring **blink-step boots** and **group-formation shields** explicitly briefed on Kaelen's Tier-2 dossier. Forced into a mandatory 3-person bracket (plot-mandatory alliance with Seraphina & Viktor), Kaelen locks the enemy Vanguard Captain in a solo duel lane while allies screen flankers.
-* **EP10–EP11:** Tournament Finals against an A-Rank heir (`Lv 34`) wearing enchanted deflection mail; Kaelen pushes to **25 Stacks (`+1,250%`)**, breaking `A-Rank` plate durability (`Absolute Durability Rule`) and earning an Imperial **Tier-C Solo Rift License (`250 gp` value)**.
+### Part 3 / Act III: Inter-Academy Gauntlet (`EP09 – EP12` | Target: ~75–90m Feature)
+* **EP09–EP12:** Astoria enters the Tri-Academy Frontier Tournament. In mandatory 3-person brackets alongside Freya & Gideon (showcasing **party-safe** hit counting where allies never break Ronan's cycles), Ronan unlocks **Tier 4 (`Every 3rd hit | 2,500% Crit | 6.0s decay`)**, breaks `A-Rank` deflection plate, and earns an Imperial **Tier-C Solo Rift License (`250 gp` value)**.
 
-### Part 4 / Act IV: The Crimson Breach & A-Rank Siege (`EP12 – EP14` | Target: ~75–95m Feature)
-* **EP12–EP14:** An unscheduled **A-Rank Crimson Breach** erupts in the Ashfall Frontier Gorge. While Guild regiments hold the perimeter cordon, Kaelen solo-flanks a `Lv 58` **Ash-Drake Goliath** (`25,000 EXP` class), evolving `Relentless Resonance` to **Tier 3 Elite (`+75%`/stack, Cap 30)** and neutralizing the breach core before city walls fall.
+### Part 4 / Act IV: The Crimson Breach & A-Rank Siege (`EP13 – EP15` | Target: ~70–85m Feature)
+* **EP13–EP15:** An unscheduled **A-Rank Crimson Breach** erupts in the **Ashfall Frontier Gorge**. While Guild regiments hold the perimeter cordon, Ronan solo-flanks a `Lv 58` **Ash-Drake Goliath** (`25,000 EXP` class), chaining rapid **Tier 4 (`Every 3rd hit | 2,500% Crit | 6.0s decay`)** bursts to neutralize the breach core before city walls fall.
 
-### Part 5 / Act V: Sovereign Calamity & Resonance Zenith (`EP15 – EP18` | Target: ~90–110m Feature)
-* **EP15–EP18:** The mastermind behind the Rift Collar sabotage triggers an **S-Rank Abyssal Calamity** led by **Dread-Knight Vaelor** (`Lv 78`, parry-capable sovereign). Kaelen ascends past `Lv 70` into **Tier 4 Sovereign (`+100%`/stack, Cap 35)**—where `1-MP Arcane Needles` bridge parry recovery frames into a decisive **35-Stack (`+3,500%`)** finisher that severs the S-Rank Boss core and stabilizes the kingdom's rift network.
+### Part 5 / Act V: Sovereign Calamity & Resonance Zenith (`EP16 – EP18` | Target: ~80–100m Feature)
+* **EP16–EP18:** The mastermind behind the Rift Collar sabotage triggers an **S-Rank Abyssal Calamity** led by **Dread-Knight Vaelor** (`Lv 78`, parry-capable sovereign). Ascending past `Lv 70`, Ronan unlocks **Tier 5 Sovereign Zenith (`Every 2nd hit | 5,000% (50x) Crit | Permanent — Never Decays`)** and bridges parry recovery frames with `1-MP Arcane Needles` to sever the S-Rank Boss core.
 
 ---
 
 ## ⚖️ 6. Production Pacing & Visual Consistency Rules (`EP01`+)
 
-1. **Dynamic Pulse Pacing:** Target `~45–50` words per scene (`max 8s` TTS duration) driven by active tactical exchanges, clean causality explanations, and physical stakes—zero static dummy-whacking loops.
-2. **Strict Prop & Weapon Parity:** Keep Kaelen's visual silhouette locked to `@{Arcane Fang Twin Daggers}` and `1-MP Arcane Needles` (crimson-gold spark trails) without spawning unvaulted trinkets.
+1. **Dynamic Pulse Pacing:** Target `120` scenes per episode (`5 x 24-scene` batches, `15s` avg/scene, `~38–40` words per scene; `8–10s` rapid combat cuts & `16–20s` dialogue/establishing holds; `>= 30m` `.srt` runtime for 4-ep Acts) with `2` major plot turns per episode, driven by active tactical exchanges, clean causality explanations, and physical stakes—zero static dummy-whacking loops.
+2. **Strict Prop & Weapon Parity:** Keep Ronan's visual silhouette locked to `@{Arcane Fang Twin Daggers}` and `1-MP Arcane Needles` (crimson-gold spark trails) without spawning unvaulted trinkets.
 3. **16:9 Single-Panel Full-Bleed:** Zero split panels, zero comic strips, zero duplicated character tokens, and zero nonchalant hands-in-pockets posing.
 
 ---
@@ -153,33 +180,78 @@ flowchart TD
   "format": "16:9",
   "voiceId": "en-GB-RyanNeural",
   "genreRule": "High-fantasy academy action manhwa webtoon art style, sharp black ink linework, crisp atmospheric illumination, vibrant high-contrast cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed). Royal Astoria Academy: soaring carved limestone and slate-blue spires, brass-and-quartz arena barrier pylons, carved obsidian test monoliths, subterranean granite rift vaults with heavy iron gate collars, and crisp crimson-gold combo resonance trails.",
-  "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Never generate modern streetwear, hoodies, sneakers, backpacks, asphalt streets, smartphones, cars, skyscrapers, or digital HUD text boxes. Never use nonchalant hands-in-pockets idle poses in combat. All characters strictly wear tailored high-fantasy academy combat uniforms, noble dueling coats, leather vambraces, or forged armor.",
+  "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Never generate modern streetwear, hoodies, sneakers, backpacks, asphalt streets, smartphones, cars, skyscrapers, or unrequested comic speech bubbles / non-HUD text captions. Never use nonchalant hands-in-pockets idle poses in combat. All characters strictly wear tailored high-fantasy academy combat uniforms, noble dueling coats, leather vambraces, or forged armor.",
   "crowdRule": "Softly blurred academy cadets, faculty, and noble spectators permitted ONLY in the Placement Courtyard and Dueling Amphitheater seating tiers. Inside Sub-Basement Trial Gates and Ashfall Rift Canyons, enforce strict solo-grinding isolation with zero extraneous spectators.",
   "defaultVaultDna": "high-fantasy academy action manhwa art style, sharp black ink linework, crisp cel shading, tailored academy fantasy combat attire, textless artwork",
   "exampleEntities": [
-    "@{Kaelen Cross}",
-    "@{Viktor Thorne}",
-    "@{Chief Examiner Marcus Vance}",
-    "@{Dean Evelyn Voss}",
-    "@{Seraphina Crowe}",
-    "@{Lord Damian Vane}",
+    "@{Ronan Hale}",
+    "@{Gideon Sterling}",
+    "@{Chief Examiner Bramwell Cole}",
+    "@{Dean Isolde Mercer}",
+    "@{Freya Ashworth}",
+    "@{Lord Julian Mercer}",
+    "@{E-Rank Alpha Dire Kobold}",
+    "@{Quartermaster Garrett Vance}",
+    "@{E-Rank Cave Crawler}",
+    "@{E-Rank Broodmother Crawler}",
+    "@{D-Rank Amber Swarm Drone}",
+    "@{D-Rank Obsidian Hive Sentinel}",
     "@{Obsidian Gate Behemoth}",
-    "@{Abyssal Dread-Knight Vaelor}",
     "@{Arcane Fang Twin Daggers}",
     "@{Obsidian Placement Golem}",
-    "@{Aegis Tortoise Bulwark Ring}"
+    "@{Aegis Tortoise Bulwark Ring}",
+    "@{System HUD Panel}",
+    "@{Ashworth Silver Rapier}",
+    "@{Ashworth Rune-Buckler}"
   ],
   "vocabulary": {
     "diegeticScrolls": "wax-sealed academy dossiers/parchment evaluation ledgers",
     "diegeticSignage": "carved stone crest banners/brass pylon markers",
     "diegeticSteles": "Null-Basalt obsidian test golems/runic rift gate collars",
-    "diegeticUi": "concentric crimson-and-gold resonance rings/subtle spark trails (textless)"
+    "diegeticUi": "compact side-floating @{System HUD Panel} cards with exact <hud_text> readouts, concentric crimson-and-gold resonance rings/subtle spark trails"
   },
   "spatialEnclosures": {
     "astoria_placement_courtyard": "Expansive sunlit white-limestone academy courtyard flanked by slate-roofed Gothic arcades, twin runic obelisks, and rowed obsidian placement golems under a clear cobalt sky.",
     "astoria_dueling_amphitheater": "Sunken circular granite dueling arena ringed by glowing brass-and-quartz barrier pylons and tiered stone spectator galleries under open daylight.",
     "sub_basement_trial_gate_04": "Vaulted subterranean stone chamber lit by mounted iron mana sconces, centered around a massive anchored iron-and-runestone rift gate collar pulsing with violet mist.",
+    "e_rank_crawler_caverns": "Deep subterranean limestone-and-obsidian rift cavern illuminated by glowing violet mana crystal veins, slick damp slate ledges, and jagged stalagmites.",
+    "astoria_quartermaster_armory": "Vaulted stone-and-oak Academy quartermaster hall lit by warm forge hearths and high sunlit clerestory windows, lined with steel dagger racks, alchemy tonic shelves, and folded midnight-blue uniforms.",
+    "d_rank_swarm_hive": "Vast subterranean amber-resin and obsidian honeycomb hive cavern illuminated by glowing molten-amber brood cells, hexagonal dark-basalt pillars, and hardened chitinous floor ridges.",
+    "c_rank_magma_anomaly_chamber": "Cavernous subterranean obsidian-and-basalt volcanic rift chamber cracked by glowing crimson magma fissures and shattered runestone pillars.",
     "ashfall_frontier_gorge": "Jagged volcanic basalt canyon streaked with glowing crimson rift fissures and drifting ash under a tense overcast horizon."
   }
 }
 STUDIO_BIBLE_DIRECTIVES_END -->
+
+---
+
+## 📋 8. Act Novelty Ledger (`ACT_NOVELTY_LEDGER`)
+
+```yaml
+ACT_NOVELTY_LEDGER:
+  current_act: 2
+  burned_arenas:
+    - "astoria_placement_courtyard (EP01 Placement Obelisk & Gideon Clash; EP02 post-armory emergency summons return hub only; EP04 public tribunal & challenge return)"
+    - "sub_basement_trial_gate_04 (EP01 Alpha Dire Kobold Boss Chamber — 72-hour respawn cooldown; EP02 bounty & Gate 09 dispatch hub only; EP03 post-clear serial bronze lure inspection & Trial Gate 07 dispatch; EP04 Gate 07 dispatch & bounty payout)"
+    - "e_rank_crawler_caverns (EP02 Deep E-Rank Crawler Pack & Broodmother Nest — cleared)"
+    - "astoria_quartermaster_armory (EP02 uniform replacement & dagger runic honing — supply hub only)"
+    - "d_rank_swarm_hive (EP03 D-Rank Gate 09 Amber Swarm Hive Chamber — cleared)"
+    - "c_rank_magma_anomaly_chamber (EP04 Sabotaged C-Rank Gate 07 Magma Anomaly Chamber — cleared)"
+  burned_antagonist_types:
+    - "Arrogant Noble Vanguard Scion (Public Courtyard Duel — Gideon Sterling)"
+    - "Hulking Melee Alpha Warchief (E-Rank Alpha Dire Kobold)"
+    - "Violet-Crystal Cavern Pack Stalkers & Nest Boss (E-Rank Cave Crawler pack & E-Rank Broodmother Crawler)"
+    - "Amber-Resin Swarm Pack Stalkers & Shield-Forelimb Hive Juggernaut (D-Rank Amber Swarm Drone pack & D-Rank Obsidian Hive Sentinel)"
+    - "Volcanic Seismic Quadruped Anomaly Boss (Obsidian Gate Behemoth — Lv 24, 2.2s radial shockwave zoner)"
+  burned_tropes:
+    - "Placement_Obelisk_F_Rank_Underestimation"
+    - "Hexagonal_Barrier_Shatter_By_5th_Hit_Crit"
+    - "Single_Boss_Armor_Crack_Finisher"
+    - "4_Core_Expulsion_Writ_Clear_And_Notched_Blade_Rehone"
+    - "Target_Switch_Safe_Swarm_Stacking_And_Bronze_Lure_Sabotage_Trace"
+    - "Sabotaged_C_Rank_Gate_Shockwave_Bridging_And_Tier2_1500_Crit_Unlock"
+  active_debts:
+    - "Lv 16 | EXP 600/4500 | HP 220/220 | MP 176/176 | STR 21 | AGI 29 | INT 28 | 6,150 sp | 0x Minor Mana Draughts | Tier 2 Relentless Resonance (Every 5th hit, 1,500% / 15x Crit, 3.0s decay)"
+    - "72-hour Ranked Dueling Bracket Challenge served by Freya Ashworth & Lord Julian Mercer (Astoria Dueling Amphitheater)"
+    - "Sealed bribery docket & Gate 07 forged tampering pin held by Dean Isolde Mercer for House Sterling tribunal"
+```

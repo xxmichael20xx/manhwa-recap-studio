@@ -1,0 +1,217 @@
+{
+  "episodeId": "EP01_The_F_Rank_Obelisk_and_The_First_E_Rank_Gate",
+  "franchiseId": "Series_10_Consecutive_Hit_Resonance",
+  "generatedAt": "2026-11-24T06:41:50.214Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "ronan_hale": "clean signature standard attire",
+    "bramwell_cole": "clean signature standard attire",
+    "gideon_sterling": "clean signature standard attire",
+    "e_rank_alpha_dire_kobold": "clean signature standard attire"
+  },
+  "held_props": {
+    "arcane_fang_twin_daggers": {
+      "canonical_name": "Arcane Fang Twin Daggers",
+      "container": null,
+      "visual_form": "matched pair of slender dark-steel short spell-daggers with carved runic fullers, black leather-wrapped hilts, and subtle crimson-gold mana edges, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "obsidian_placement_golem": {
+      "canonical_name": "Obsidian Placement Golem",
+      "container": null,
+      "visual_form": "3-meter carved black Null-Basalt stone placement golem statue with broad angular shoulders, glowing runic chestplate recess housing a faceted Peak-Impact Crystal, standing on a carved granite plinth, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_tortoise_bulwark_ring": {
+      "canonical_name": "Aegis Tortoise Bulwark Ring",
+      "container": null,
+      "visual_form": "single slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes, solitary single ring only, zero turnaround sheets, zero multiple views, zero duplicate rings, zero floating oversized rings, zero gauntlets, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, sharp black ink linework, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_010",
+      "to_scene": "IMG_011",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_028",
+      "to_scene": "IMG_029",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_033",
+      "to_scene": "IMG_034",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_034",
+      "to_scene": "IMG_035",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_036",
+      "to_scene": "IMG_038",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_037",
+      "to_scene": "IMG_038",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_040",
+      "to_scene": "IMG_041",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_042",
+      "to_scene": "IMG_044",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_043",
+      "to_scene": "IMG_046",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_046",
+      "to_scene": "IMG_047",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_049",
+      "to_scene": "IMG_051",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_053",
+      "to_scene": "IMG_054",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_053",
+      "to_scene": "IMG_055",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_080",
+      "to_scene": "IMG_083",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_087",
+      "to_scene": "IMG_092",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_096",
+      "to_scene": "IMG_098",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_101",
+      "to_scene": "IMG_106",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_109",
+      "to_scene": "IMG_111",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_114",
+      "to_scene": "IMG_115",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_117",
+      "to_scene": "IMG_118",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    },
+    {
+      "from_scene": "IMG_120",
+      "to_scene": "IMG_122",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Twin Daggers}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 104,
+        "to_scene": 144,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "e_rank_alpha_dire_kobold",
+        "from_scene": 122,
+        "to_scene": 144,
+        "state": "shattered_pauldrons",
+        "dna_append": "shattered broken iron shoulder pauldrons with glowing cracks and missing armor plates",
+        "strip_patterns": [
+          "salvaged dented iron shoulder pauldrons"
+        ]
+      },
+      {
+        "entity_id": "e_rank_alpha_dire_kobold",
+        "from_scene": 123,
+        "to_scene": 144,
+        "state": "disarmed",
+        "dna_append": "both clawed paws empty and weaponless",
+        "strip_patterns": [
+          "single jagged iron cleaver in right claw, bare empty left claw",
+          "single jagged iron cleaver in right claw",
+          "gripping a jagged iron cleaver",
+          "jagged iron cleaver"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

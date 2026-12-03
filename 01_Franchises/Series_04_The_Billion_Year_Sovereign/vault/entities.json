@@ -17,7 +17,8 @@
     "outfits": {
       "hoodie_charcoal": "clean oversized charcoal-black streetwear pullover hoodie with loose sleeves covering wrists, dark casual utility trousers, minimalist white sneakers",
       "streetwear_hoodie": "clean oversized charcoal-black streetwear pullover hoodie with loose sleeves covering wrists, dark casual utility trousers, minimalist white sneakers",
-      "casual_pullover": "clean oversized charcoal-black pullover hoodie with loose sleeves and casual utility trousers"
+      "casual_pullover": "clean oversized charcoal-black pullover hoodie with loose sleeves and casual utility trousers",
+      "hoodie_charcoal_singed": "oversized charcoal-black streetwear pullover hoodie with frayed singed cuffs covering wrists, dark casual utility trousers, minimalist white sneakers"
     },
     "default_state": {
       "eyes": "normal",
@@ -72,6 +73,14 @@
         "releasing_micro_aura": {
           "phrase": "standing completely still mid-stride gazing coldly forward while releasing faint golden aura"
         }
+      },
+      "attire_damage": {
+        "singed_cuffs": {
+          "dna_append": "oversized charcoal-black streetwear pullover hoodie with frayed singed cuffs covering wrists, dark casual utility trousers, minimalist white sneakers",
+          "strip_patterns": [
+            "clean oversized charcoal-black streetwear pullover hoodie with loose sleeves covering wrists, dark casual utility trousers, minimalist white sneakers"
+          ]
+        }
       }
     },
     "plate": "01_Protagonist_Lu_Chen.jpg",
@@ -86,7 +95,8 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "scene_anchor": "20-year-old student in oversized charcoal-black hoodie, dark utility trousers, white sneakers"
   },
   "wang_bao": {
     "id": "wang_bao",
@@ -206,6 +216,12 @@
         },
         "observing_sky": {
           "phrase": "standing composed on overpass railing gazing upward at dark crimson rift clouds"
+        },
+        "kneeling": {
+          "phrase": "dropping gracefully onto one knee on stone pavement with frost mist swirling"
+        },
+        "observing_sky_plaza": {
+          "phrase": "standing poised on fissured stone pavement in bright daylight gazing calmly skyward"
         }
       }
     },
@@ -221,7 +237,8 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "scene_anchor": "21-year-old woman with long flowing silk-black hair with frosted silver tips, ice-blue eyes, white designer trench coat over pale cyan dress"
   },
   "han_feng": {
     "id": "han_feng",
@@ -286,7 +303,8 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "scene_anchor": "42-year-old commander with short grizzled dark hair, left-cheek scar, olive-drab trench coat over black armored vest, fingerless tactical gloves"
   },
   "ye_xingchen": {
     "id": "ye_xingchen",
@@ -330,7 +348,8 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "scene_anchor": "28-year-old aristocrat with long waist-length jet-black hair with silver streaks, golden eyes, charcoal bespoke three-piece suit"
   },
   "asura_blood_sovereign": {
     "id": "asura_blood_sovereign",
@@ -655,7 +674,8 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "scene_anchor": "olive-drab and brushed-brass handheld sensor box with analog dial gauge and orange vacuum tube"
   },
   "heavenly_dao_simulator_hud": {
     "id": "heavenly_dao_simulator_hud",
@@ -743,7 +763,8 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "scene_anchor": "spherical brass-and-silver armillary astrolabe with rotating cyan starlight gimbal rings"
   },
   "forged_primordial_token": {
     "id": "forged_primordial_token",
@@ -1337,7 +1358,8 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "scene_anchor": "48-year-old commander with short silver-streaked black hair, dark charcoal-navy double-breasted trench coat with gold epaulettes"
   },
   "grandmaster_shen": {
     "id": "grandmaster_shen",
@@ -1366,7 +1388,7 @@
           "phrase": "balanced empty-handed martial stance with faint golden wind aura around shoulders"
         },
         "airborne_assault": {
-          "phrase": "lunging forward through swirling wind spirit aura with bare fists raised"
+          "phrase": "lunging forward through swirling azure wind aura with bare fists raised"
         },
         "reeling_shocked": {
           "phrase": "staggering backward across cracked asphalt clutching bruised ribs in awe"
@@ -1382,7 +1404,8 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "scene_anchor": "45-year-old clean-shaven grandmaster with long silver-white low ponytail, midnight-navy gold-trim duster over black zip-turtleneck"
   },
   "aegis_hover_tank": {
     "id": "aegis_hover_tank",
@@ -1407,7 +1430,8 @@
     "plate": "42_Vehicle_Aegis_Hover_Tank.jpg",
     "episodes": [
       "EP08"
-    ]
+    ],
+    "state_lexicon": {}
   },
   "bureau_recon_drone": {
     "id": "bureau_recon_drone",
@@ -1641,7 +1665,8 @@
     "plate": "53_Prop_Starfall_Telemetry_Relay_Core.jpg",
     "episodes": [
       "EP11"
-    ]
+    ],
+    "scene_anchor": "tall octagonal matte obsidian-black telemetry monolith with brushed-gold gimbal rings and violet prism"
   },
   "starfall_constellation_gunship": {
     "id": "starfall_constellation_gunship",
@@ -1693,13 +1718,16 @@
     "lifecycle": [
       "active",
       "cracked",
-      "shattered"
+      "shattered",
+      "destroyed"
     ],
     "default_lifecycle": "active",
     "plate": "55_Prop_Celestial_Constellation_Siege_Pylon.jpg",
     "episodes": [
       "EP13"
-    ]
+    ],
+    "scene_anchor": "split hexagonal matte obsidian-black war-obelisk etched with purple star-charts around a violet core",
+    "state_lexicon": {}
   },
   "shattered_constellation_crown": {
     "id": "shattered_constellation_crown",
@@ -1756,6 +1784,380 @@
     "plate": "57_Prop_Primordial_Sovereign_Decree_Seal.jpg",
     "episodes": [
       "EP15"
+    ]
+  },
+  "vanguard_envoy_xuan_ming": {
+    "id": "vanguard_envoy_xuan_ming",
+    "name": "Vanguard Envoy Xuan Ming",
+    "kind": "character",
+    "token": "@{Vanguard Envoy Xuan Ming}",
+    "aliases": [
+      "Vanguard Envoy Xuan Ming",
+      "Xuan Ming",
+      "Envoy Xuan Ming",
+      "Astral Envoy"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "dna": "30-year-old tall cold aristocratic outer-realm male cultivator, long waist-length silver-white hair with twin braided temples, piercing pale-violet astral eyes with vertical starlight pupils, haughty imperious expression",
+    "scene_anchor": "tall silver-haired outer-realm envoy in silver-obsidian battle armor and white-gold mantle cloak",
+    "default_outfit": "astral_sovereign_armor",
+    "outfits": {
+      "astral_sovereign_armor": "ornate silver-and-obsidian celestial battle armor with high upturned pauldrons, flowing white-and-gold outer-realm mantle cloak, black armored greaves"
+    },
+    "default_state": {
+      "posture": "standing_imperious"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing_imperious": {
+          "phrase": "hovering upright with cold imperious gaze and white-gold mantle billowing"
+        },
+        "channeling_seal": {
+          "phrase": "extending right arm downward while channeling pale-violet astral gravity rings"
+        },
+        "stunned_recoil": {
+          "phrase": "staggering backward mid-air with widened pale-violet eyes"
+        }
+      }
+    },
+    "plate": "58_Antagonist_Vanguard_Envoy_Xuan_Ming.jpg",
+    "episodes": [
+      "EP16"
+    ]
+  },
+  "astral_harvester_ark": {
+    "id": "astral_harvester_ark",
+    "name": "Astral Harvester Ark",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "token": "@{Astral Harvester Ark}",
+    "aliases": [
+      "Astral Harvester Ark",
+      "Harvester Ark",
+      "celestial warship"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "colossal 500-metre angular matte obsidian-black and brushed-gold outer-realm celestial warship, split cathedral prow with glowing pale-violet astral core slit, twin swept-back star-steel wing pylons etched with golden constellation runes",
+    "scene_anchor": "colossal angular obsidian-and-gold outer-realm celestial warship with glowing violet prow slit",
+    "dna_prompt_anchor": "@{Astral Harvester Ark}, colossal 500-metre angular matte obsidian-black and brushed-gold outer-realm celestial warship, split cathedral prow with glowing pale-violet astral core slit, twin swept-back star-steel wing pylons etched with golden constellation runes, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "colossal 500-metre angular matte obsidian-black and brushed-gold outer-realm celestial warship, split cathedral prow with glowing pale-violet astral core slit, twin swept-back star-steel wing pylons etched with golden constellation runes",
+    "lifecycle": [
+      "intact",
+      "destroyed"
+    ],
+    "default_lifecycle": "intact",
+    "plate": "59_Prop_Astral_Harvester_Ark.jpg",
+    "episodes": [
+      "EP16"
+    ]
+  },
+  "astral_gravity_seal": {
+    "id": "astral_gravity_seal",
+    "name": "Astral Gravity Seal",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "vanguard_envoy_xuan_ming",
+    "token": "@{Astral Gravity Seal}",
+    "aliases": [
+      "Astral Gravity Seal",
+      "gravity seal"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "single hexagonal white-jade and brushed-gold celestial command seal with carved star-serpent top handle and glowing pale-violet constellation runes engraved on its base",
+    "scene_anchor": "hexagonal white-jade and brushed-gold celestial command seal with star-serpent handle",
+    "dna_prompt_anchor": "@{Astral Gravity Seal}, single hexagonal white-jade and brushed-gold celestial command seal with carved star-serpent top handle and glowing pale-violet constellation runes engraved on its base, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "single hexagonal white-jade and brushed-gold celestial command seal with carved star-serpent top handle and glowing pale-violet constellation runes engraved on its base",
+    "lifecycle": [
+      "intact",
+      "shattered"
+    ],
+    "default_lifecycle": "intact",
+    "plate": "60_Prop_Astral_Gravity_Seal.jpg",
+    "episodes": [
+      "EP16"
+    ]
+  },
+  "astral_soul_beacon": {
+    "id": "astral_soul_beacon",
+    "name": "Astral Soul Beacon",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "vanguard_envoy_xuan_ming",
+    "token": "@{Astral Soul Beacon}",
+    "aliases": [
+      "Astral Soul Beacon",
+      "soul beacon",
+      "crimson coordinate crystal"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "single elongated diamond-faceted crimson-and-gold celestial jade core crystal with hair-thin golden constellation filigree and glowing scarlet inner starlight pulse",
+    "scene_anchor": "elongated diamond-faceted crimson-and-gold celestial jade crystal pulsing scarlet starlight",
+    "dna_prompt_anchor": "@{Astral Soul Beacon}, single elongated diamond-faceted crimson-and-gold celestial jade core crystal with hair-thin golden constellation filigree and glowing scarlet inner starlight pulse, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "single elongated diamond-faceted crimson-and-gold celestial jade core crystal with hair-thin golden constellation filigree and glowing scarlet inner starlight pulse",
+    "lifecycle": [
+      "dormant",
+      "transmitting"
+    ],
+    "default_lifecycle": "dormant",
+    "plate": "61_Prop_Astral_Soul_Beacon.jpg",
+    "episodes": [
+      "EP16"
+    ]
+  },
+  "sky_astral_breach": {
+    "id": "sky_astral_breach",
+    "name": "Astral Sky Breach",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Astral Sky Breach}",
+    "aliases": [
+      "Astral Sky Breach",
+      "sky.astral_breach"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "high sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline",
+    "scene_anchor": "sunlit upper troposphere split by jagged violet-gold cosmic spatial rift above white clouds",
+    "dna_prompt_anchor": "@{Astral Sky Breach}, high sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "high sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline",
+    "plate": "62_Location_Sky_Astral_Breach.jpg",
+    "episodes": [
+      "EP16"
+    ]
+  },
+  "star_general_xuan_hai": {
+    "id": "star_general_xuan_hai",
+    "name": "Star-General Xuan Hai",
+    "kind": "character",
+    "token": "@{Star-General Xuan Hai}",
+    "aliases": [
+      "Star-General Xuan Hai",
+      "Xuan Hai",
+      "Star-General"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "dna": "35-year-old towering muscular outer-realm general, long flowing crimson-black hair, piercing golden-violet eyes, scarred jaw",
+    "scene_anchor": "35-year-old towering muscular general with long flowing crimson-black hair, twin dragon shoulder pauldrons, crimson-gold battle armor, dark crimson battle cape",
+    "default_outfit": "star_legion_war_plate",
+    "outfits": {
+      "star_legion_war_plate": "ornate crimson-and-gold celestial battle armor with twin dragon shoulder pauldrons, flowing dark crimson battle cape, black armored greaves"
+    },
+    "default_state": {
+      "posture": "standing_imperious"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing_imperious": {
+          "phrase": "hovering upright in crimson-gold battle armor with battle cape billowing"
+        },
+        "channeling_strike": {
+          "phrase": "driving both armored gauntlets forward wrapped in blazing violet-gold starlight"
+        },
+        "stunned_recoil": {
+          "phrase": "staggering backward mid-air with widened golden-violet eyes"
+        }
+      }
+    },
+    "plate": "63_Antagonist_Star_General_Xuan_Hai.jpg",
+    "episodes": [
+      "EP18"
+    ]
+  },
+  "arbiter_tai_cang": {
+    "id": "arbiter_tai_cang",
+    "name": "Celestial Court Arbiter Tai Cang",
+    "kind": "character",
+    "token": "@{Celestial Court Arbiter Tai Cang}",
+    "aliases": [
+      "Celestial Court Arbiter Tai Cang",
+      "Arbiter Tai Cang",
+      "Tai Cang",
+      "Court Arbiter"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "dna": "40-year-old imposing imperial outer-realm arbiter, long flowing pure-white hair with golden crown-pin, cold piercing golden-amber eyes, austere expression",
+    "default_outfit": "celestial_arbiter_robes",
+    "outfits": {
+      "celestial_arbiter_robes": "ornate white-and-gold celestial imperial battle robes over obsidian inner tunic, twin golden-lotus shoulder pauldrons, flowing golden-trimmed white mantle cloak, black armored boots"
+    },
+    "default_state": {
+      "posture": "standing_imperious"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing_imperious": {
+          "phrase": "hovering upright in white-and-gold celestial battle robes with mantle cloak billowing"
+        },
+        "channeling_decree": {
+          "phrase": "raising both hands in open palms wrapped in blinding golden-violet starlight light"
+        },
+        "stunned_recoil": {
+          "phrase": "staggering backward mid-air with widened golden-amber eyes"
+        },
+        "rubble_collapsed": {
+          "phrase": "slumped defeated on broken rubble with widened golden-amber eyes"
+        },
+        "hurled_retreat": {
+          "phrase": "thrown helplessly backward mid-air through swirling portal haze"
+        }
+      }
+    },
+    "plate": "64_Antagonist_Arbiter_Tai_Cang.jpg",
+    "episodes": [
+      "EP19",
+      "EP20"
+    ]
+  },
+  "three_thousand_star_emperor": {
+    "id": "three_thousand_star_emperor",
+    "name": "Three-Thousand-Star Emperor",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Three-Thousand-Star Emperor}",
+    "flowName": "Three-Thousand-Star Emperor",
+    "aliases": [
+      "Three-Thousand-Star Emperor",
+      "Star Emperor",
+      "Throne Emperor"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "dna": "50-year-old supreme outer-realm celestial monarch, tall regal muscular build, cascading waist-length silver-gold hair crowned by a jagged floating star-halo crest, piercing twin-ring radiant gold eyes",
+    "dna_prompt_anchor": "@{Three-Thousand-Star Emperor}, 50-year-old supreme outer-realm celestial monarch, tall regal muscular build, cascading waist-length silver-gold hair crowned by a jagged floating star-halo crest, piercing twin-ring radiant gold eyes, imperious cold expression, ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "visual_dna": "50-year-old supreme outer-realm celestial monarch, tall regal muscular build, cascading waist-length silver-gold hair crowned by a jagged floating star-halo crest, piercing twin-ring radiant gold eyes, imperious cold expression, ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves",
+    "default_outfit": "imperial_star_regalia",
+    "outfits": {
+      "imperial_star_regalia": "ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves",
+      "imperial_star_regalia_broken": "ornate deep-indigo celestial emperor battle robes with extinguished blackened starlight glyphs, broken left and right golden phoenix shoulder pauldrons, torn crimson silk inner sash, dark armored greaves"
+    },
+    "default_state": {
+      "posture": "standing_imperious"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing_imperious": {
+          "phrase": "hovering with imperious cold expression in midnight-indigo and gold emperor robes with waist-length silver-gold hair billowing"
+        },
+        "kneeling_broken": {
+          "phrase": "forced down onto both knees on the fractured marble floor with trembling hands"
+        },
+        "hurled_retreat": {
+          "phrase": "thrown helplessly backward off both feet through broken air in defeat"
+        }
+      },
+      "attire_damage": {
+        "cracked_regalia": {
+          "dna_append": "broken floating star-halo crest, cracked right golden phoenix pauldron, torn deep-indigo hem, bruised cheek",
+          "strip_patterns": [
+            "pristine"
+          ]
+        },
+        "shattered_pauldrons_extinguished": {
+          "dna_append": "ornate deep-indigo celestial emperor battle robes with extinguished blackened starlight glyphs, broken left and right golden phoenix shoulder pauldrons, torn crimson silk inner sash, dark armored greaves, broken floating star-halo crest, bruised cheek",
+          "strip_patterns": [
+            "ornate midnight-indigo and blazing gold celestial emperor battle robes woven with glowing constellation embroidery, towering dual golden phoenix-and-star shoulder pauldrons, crimson silk inner sash, dark armored greaves"
+          ]
+        }
+      }
+    },
+    "plate": "65_Antagonist_Three_Thousand_Star_Emperor.jpg",
+    "episodes": [
+      "EP20"
+    ]
+  },
+  "star_court_imperial_scepter": {
+    "id": "star_court_imperial_scepter",
+    "name": "Star-Court Imperial Scepter",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "three_thousand_star_emperor",
+    "token": "@{Star-Court Imperial Scepter}",
+    "flowName": "Star-Court Imperial Scepter",
+    "aliases": [
+      "Star-Court Imperial Scepter",
+      "Imperial Scepter",
+      "Star Scepter"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "single straight tall brushed-gold and midnight-obsidian imperial ceremonial scepter crowned by three interlocking golden armillary rings cradling a glowing white-gold star core",
+    "scene_anchor": "tall brushed-gold and obsidian ceremonial scepter with three armillary rings",
+    "dna_prompt_anchor": "@{Star-Court Imperial Scepter}, single straight tall brushed-gold and midnight-obsidian imperial ceremonial scepter crowned by three interlocking golden armillary rings cradling a glowing white-gold star core, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "visual_dna": "single straight tall brushed-gold and midnight-obsidian imperial ceremonial scepter crowned by three interlocking golden armillary rings cradling a glowing white-gold star core",
+    "lifecycle": [
+      "active",
+      "damaged",
+      "destroyed"
+    ],
+    "default_lifecycle": "active",
+    "state_lexicon": {
+      "damaged": {
+        "dna_append": "fractured brushed-gold shaft with extinguished dark star core and bent armillary rings lying broken on marble",
+        "strip_patterns": [
+          "glowing white-gold star core"
+        ],
+        "forbidden_terms": [
+          "glowing white-gold star core"
+        ]
+      }
+    },
+    "plate": "66_Prop_Star_Court_Imperial_Scepter.jpg",
+    "episodes": [
+      "EP20"
+    ]
+  },
+  "astral_throne_citadel": {
+    "id": "astral_throne_citadel",
+    "name": "Astral Throne Citadel",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Astral Throne Citadel}",
+    "flowName": "Astral Throne Citadel",
+    "aliases": [
+      "Astral Throne Citadel",
+      "sky.astral_throne_citadel",
+      "Three-Thousand-Star Throne"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "colossal floating white-marble and gilded-gold celestial throne citadel emerging straight through the blazing Main Three-Thousand-Star Throne Gate above sunlit morning clouds, terraced star-carved obelisk colonnades and a towering empty central dais overlooking distant modern metropolis skyline",
+    "scene_anchor": "floating white-marble and gold celestial throne citadel inside sunlit star gate",
+    "dna_prompt_anchor": "@{Astral Throne Citadel}, colossal floating white-marble and gilded-gold celestial throne citadel emerging straight through the blazing Main Three-Thousand-Star Throne Gate above sunlit morning clouds, terraced star-carved obelisk colonnades and a towering empty central dais overlooking distant modern metropolis skyline, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "visual_dna": "colossal floating white-marble and gilded-gold celestial throne citadel emerging straight through the blazing Main Three-Thousand-Star Throne Gate above sunlit morning clouds, terraced star-carved obelisk colonnades and a towering empty central dais overlooking distant modern metropolis skyline",
+    "plate": "67_Location_Astral_Throne_Citadel.jpg",
+    "episodes": [
+      "EP20"
+    ]
+  },
+  "dormitory_room_402_daylight": {
+    "id": "dormitory_room_402_daylight",
+    "name": "Dormitory Room 402 Daylight",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Dormitory Room 402 Daylight}",
+    "flowName": "Dormitory Room 402 Daylight",
+    "aliases": [
+      "dorm.402_daylight",
+      "Dormitory Room 402 Daylight",
+      "Dorm Room 402 Daylight"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "dna": "Clean modern Qindu University male dormitory Room 402 bathed in clear daytime sunlight, single brushed-steel lofted bunk bed with neat grey bedding, minimalist study desk below with stainless steel electric kettle, matte white walls, spotless clean white tiled floor, window overlooking sunlit green campus trees",
+    "scene_anchor": "sunlit modern male dormitory Room 402 with brushed-steel loft bunk, minimalist study desk, daylight campus tree window",
+    "plate": "68_Location_Dormitory_Room_402_Daylight.jpg",
+    "episodes": [
+      "EP20"
     ]
   }
 }

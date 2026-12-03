@@ -1,8 +1,7 @@
 # 🎬 Series Bible: Series 11 — The Proficiency Multiplier Archmage
 
-> **[PLANNING PHASE DATA ONLY — `EP01` DEFERRED PENDING OPERATOR REVIEW]**  
-> This Series Bible defines the canonical world architecture, grounded progression math, causal lore, entity roster, and 18-episode roadmap for `Series_11_Proficiency_Multiplier_Archmage` (`series_11` / `FRAN-PMA-011`).  
-> *Hard Production Boundary:* No `EPXX/` folders, scripts, prompt matrices, or generated images exist during planning review.
+> **[ACTIVE PRODUCTION — `EP01` SCRIPT & MATRIX LOCKED]**  
+> This Series Bible defines the canonical world architecture, grounded progression math, causal lore, entity roster, and 18-episode roadmap for `Series_11_Proficiency_Multiplier_Archmage` (`series_11` / `FRAN-PMA-011`).
 
 > **Series ID:** `Series_11_Proficiency_Multiplier_Archmage` (`series_11` / `FRAN-PMA-011`)  
 > **Canonical Title:** *My Non-Upgradable EXP Multiplier Works On Spells Too, Maxing Forbidden Magic*  
@@ -15,9 +14,9 @@
 
 ## 🔒 Core Narrative & Character Invariants
 
-1. **No Hidden Powers (Open Casting):** Cassian Vale never conceals his accelerated spell-proficiency multiplier or stages fake weakness. He casts openly in class, registers his anomaly with the Academy Tribunal, and leverages faculty curiosity and institutional audits to secure solo-trial permits and restricted archive access.
-2. **Smart & Reactive Protagonist (Banned Nonchalant Tropes):** Zero deadpan, emotionless, or hands-in-pockets unbothered tropes. Cassian is a sharp, calculating mage researcher who tests mana-circuit efficiency, anticipates faculty politics, adjusts geometric rune angles mid-cast, and visibly manages **mana-core recoil and meridian heat** whenever a spell surges past its standard circle ceiling.
-3. **Solo Grinding Bias:** Cassian conducts spell-lattice research, endurance casting, and dungeon-trial clearances **solo by default**. Rare temporary alliances occur only when explicitly mandated by Academy tournament rules or high-tier containment protocols.
+1. **Secret Multiplier, Open Combat Results:** Evan Mercer keeps his obsidian `2.5x -> 200x` Multiplier HUD strictly secret from everyone (including Selena, Cedric, and Krell), while fighting and casting openly in trials—leaving rivals and Ministry auditors to suspect illegal mana overclocking or hidden relics.
+2. **Smart & Reactive Protagonist (Banned Nonchalant Tropes):** Zero deadpan, emotionless, or hands-in-pockets unbothered tropes. Evan is a sharp, calculating mage researcher who tests mana-circuit efficiency, anticipates faculty politics, adjusts geometric rune angles mid-cast, and visibly manages **mana-core recoil and meridian heat** whenever a spell surges past its standard circle ceiling.
+3. **Solo Grinding Bias:** Evan conducts spell-lattice research, endurance casting, and dungeon-trial clearances **solo by default**. Rare temporary alliances occur only when explicitly mandated by Academy tournament rules or high-tier containment protocols.
 4. **Zero Causal Skips (Meridian & Relic Grounding):** Every major institutional reaction—solar relics igniting across the Imperial Capital, Classroom 1-F's dark-ward shattering, and the 9th-Circle Tower Master teleporting straight into the room—is explicitly grounded in pre-established Imperial architecture and ley-line infrastructure.
 5. **Immediate Talent-Failure Lore:** The Academy's `Null / Locked` assessment is explained immediately through technical grading mechanics rather than arbitrary cruelty.
 6. **Grounded Math (`00_Engine/05` Compliant):** Zero `100,000 EXP` inflation or 1-cast instant godhood. Progression runs on a fixed `8x` flat EXP and Spell-Proficiency multiplier paired with genuine mana cost, casting fatigue, and `00_Engine/05` metallic currency and level caps.
@@ -27,24 +26,24 @@
 
 ## 🏛️ World Overview, Talent-Failure Lore & Causal Infrastructure
 
-### 1. The Solarian Empire & The Royal Arcanum Academy
-Set in **Solaria**, the high-magic capital of the **Solarian Empire**, arcane authority is governed jointly by the **Royal Arcanum Academy**, the **High Spire Magic Tower**, and the **Imperial Ministry of Arcane Regulation**.
-* **Why the Academy Holds Solar Relics & Teleport Anchors (Zero Causal Skips):**  
-  Three centuries ago, the Empire's founding Solar Sovereigns built the Royal Academy directly atop the **First Solar Meridian**—a concentrated ley-line nexus beneath the Capital. To prevent uncontrolled Origin-tier solar awakenings or Abyssal flare-ups, the dynasty embedded synchronized **Sun-Quartz Resonance Relics** across three linked tiers:
-  1. The **Imperial Cathedral Bell-Spires** and **Treasury Solar Seals** in the Capital (passive harmonic monitors that chime and flare gold whenever an Origin-tier solar matrix exceeds Class-4 containment).
-  2. **Classroom Sub-Foundation Ward Stones** inside the Academy's lower lecture halls (fitted with regulation *Dark-Mana Suppression Wards* to absorb routine student misfires before they disturb the meridian below).
-  3. The **9th-Circle High Spire Meridian Anchor**, maintained by Tower Master **Archmagister Valerius Thorne**, which maintains a live spatial coordinate lock on every Academy ward stone. When an overclocked spell shatters Classroom 1-F's dark-mana damper and strikes the underlying Solar Meridian, the feedback rings every linked solar relic in the Capital and triggers Valerius's automated priority breach teleport directly to the source coordinates.
+### 1. The Solarian Empire & Climax-Triggered Infrastructure
+Set in **Solaria**, the magic capital of the **Solarian Empire**, magic law is shared by the **Royal Arcanum Academy**, the **High Spire Magic Tower**, and the **Imperial Ministry of Magic** (*Imperial Ministry of Arcane Regulation*).
+* **Why the Academy Holds Sun-Quartz Relics & Warp Locks (Tied to the Climax Trigger, Not a Front-Loaded Lecture):**  
+  Do **not** open episodes with a 30-second history lecture. Drip this world lore only when the **Climax** triggers it: long ago, the Empire's founders built the Royal Academy straight atop the **First Sun Vein** (First Solar Meridian)—a deep locked river of solar power beneath the Capital—and wired it to three linked safeguards:
+  1. **Capital Alarm Bells & Courtyard Sun-Quartz Pillars:** Cathedral bell-spires across Solaria and carved sun-quartz pillars in the `Royal Arcanum Grand Courtyard` flare gold and ring out whenever an Origin-tier solar burst breaks past Class-Four containment.
+  2. **Classroom Ward Stones (`@{Dark-Mana Suppression Ward Stone}`):** Eight-sided black basalt plinths in lower lecture halls throw heavy violet magic shields over test stages to soak up stray student blasts before they reach the vein below.
+  3. **High Spire Warp Anchor (`@{Solarian Meridian Beacon}`):** Maintained nine floors above by Tower Master `@{Archmagister Cedric Thorne}`, this floating golden beacon tracks every classroom ward stone. When Evan's overclocked light spell shatters Classroom 1-F's ward stone and punches into the **First Sun Vein**, the surge lights up the courtyard pillars, sets off the Capital's alarm bells, and gives `@{Archmagister Cedric Thorne}` an instant breach lock to warp straight onto Classroom 1-F's floor.
 
-### 2. Immediate Talent-Failure Lore: Why the Awakening Stone Read `Null / Locked`
-Imperial **Awakening Stones** are bureaucratic grading instruments calibrated to measure only two commercial metrics:
-1. **Active Elemental Amplitude** (raw mana surge flared outward on contact), and
-2. **Talent-Tier Upgrade Sockets** (open spiritual slots indicating whether a talent can ascend from F-Rank toward S-Rank).
+### 2. Opening Benchmark & Immediate Talent-Failure Lore (`0:00–0:30+`)
+Every episode opening follows the tight retention benchmark—zero textbook jargon and zero front-loaded lore dumps:
+* **0:00–0:10 Setup:** Open directly on Awakening Day in the sunlit `Royal Arcanum Grand Courtyard`, where noble students line up to test their magic ranks while scholarship mage `@{Evan Mercer}` waits his turn.
+* **0:10–0:20 Instant-Touch Awakening:** `@{Evan Mercer}` steps onto the marble stage and presses his palm onto the Awakening Stone, which flashes a harsh red ruling in front of the crowd: **Rank Null, Locked, zero growth slots**.
+* **0:20–0:30 Brief 2-Line Lore:** In two crisp plain-English lines, explain why it failed: the Awakening Stone only reads flashy power bursts and open upgrade slots, so it saw nothing inside Evan—completely missing his silent, fixed **`8x` boost** (**Fixed Sovereign Comprehension**), which multiplies both his EXP and every spell he casts.
+* **0:30+ Straight into Classroom 1-F Action:** Dumped into Remedial **Class 1-F**, `@{Evan Mercer}` walks straight to a front-row oak bench and opens `@{Arcane Circuit Grimoire}` as `@{Instructor Gareth Holt}` strides onto the stage to start the test.
 
-Cassian Vale's innate trait—**Fixed Sovereign Comprehension**—is a **purely passive, non-upgradable comprehension constant** with **zero upgrade sockets** and **zero outward elemental flare**. When Cassian touched the stone at registration, the orb detected no upgradeable slots and zero elemental spike, outputting `Rank: Null / Upgrade Status: Locked (0 Sockets)`. Academy clerks filed him into Remedial **Magic Theory Class 1-F**, treating a socketless passive roll as an unviable career dead-end rather than a structural multiplier.
-
-### 3. The Class 1-F Ignition (Grounded Hook to Payoff)
-* **Minute 0–3 Hook:** In Class 1-F, practical battle-mage **Instructor Corvus Vance** runs a timed three-minute calibration test using standard **1-Circle Illumination Orbs** under a mild **Dark-Mana Suppression Ward** (intended to prevent reckless noble duels and force clean mana control). Because Cassian's file reads `Null / Locked`, Vance warns him openly: if his orb cannot pierce the classroom ward at standard threshold within three minutes, his Academy scholarship stipend transfers out of the Combat Theory track into clerical archiving.
-* **Minute 8–15 First-Act Payoff:** Instead of pushing brute force into a single wasteful burst, Cassian draws open his `@{Arcane Circuit Grimoire}`, strips redundant vocal filler from the 1-Circle light formula, and executes a rapid sequence of **tightly compressed geometric casts**—stacking his **`8x` Spell-Proficiency Multiplier** across focused iterations while bracing against rising meridian heat. By the final minute, his accumulated Proficiency EXP breaches **Mastery Lv. 10 (240/240)** and triggers the hidden **Origin Threshold (`+160` overflow under active ward resistance)**, evolving *1-Circle Illumination Orb* into **Origin-Tier: Solar Sovereign Domain**. A dense miniature golden sun ignites above his desk, burning through Vance's dark-mana damper, tripping the First Solar Meridian beneath the floor, resonating across the Capital's Sun-Quartz Relics, and snapping **Archmagister Valerius Thorne** onto Classroom 1-F's floor via emergency spatial lock.
+### 3. The Class 1-F Ignition (Plain-English Hook to Climax Payoff)
+* **The 3-Minute Test:** Inside `Magic Theory Classroom 1-F`, scarred former battle-mage `@{Instructor Gareth Holt}` activates `@{Dark-Mana Suppression Ward Stone}` to throw a thick violet magic shield across the dais. He gives `@{Evan Mercer}` three minutes to make `@{Illumination Calibration Orb}` shine past the passing mark—or lose his combat scholarship to a boring desk job.
+* **The 8x Chain Grind & Climax Payoff:** Opening `@{Arcane Circuit Grimoire}`, `@{Evan Mercer}` cuts four seconds of wasted chanting from the basic first-circle light spell and chains fast, tight casts against the violet shield. Every clean cast earns `8` mastery points (`8x` boost) while draining his third-level mana pool and driving real heat and recoil down his casting arm and chest. Reaching **Mastery Lv. 10 (`240/240`)** on cast thirty, he pushes through live shield pushback (`+160` bonus points past the Level 10 wall) to break into the hidden **Origin** tier: **Solar Sovereign Domain**. The test orb turns to harmless sparkling dust as a blinding mini sun ignites above the stage, crushing the violet shield, blowing `@{Dark-Mana Suppression Ward Stone}` into smoking black chunks, punching into the **First Sun Vein** to ring the Capital's alarm bells, and snapping `@{Archmagister Cedric Thorne}` straight into Classroom 1-F before Ministry inspectors arrive with a warrant.
 
 ---
 
@@ -52,29 +51,56 @@ Cassian Vale's innate trait—**Fixed Sovereign Comprehension**—is a **purely 
 
 All arithmetic strictly enforces `00_Engine/05_Universal_Arithmetic_and_Economy_Codex.md` (zero `100,000 EXP` inflation).
 
-### 1. Monetary Currency & Core Bounties (`00_Engine/05`)
-* **3-Tier Metallic Standard:**
-  * **Copper (`cp`):** $1\text{ cp} \approx £1.00$ (daily rations `10 cp`, transit `2 cp`, street meal `5 cp`).
-  * **Silver (`sp`):** $1\text{ sp} = 100\text{ cp} \approx £100$ (Academy spell-ink/texts `3 sp`, standard iron dagger `15 sp`, cadet dorm/rent `50 sp/month`).
-  * **Gold Sovereign (`gp`):** $1\text{ gp} = 100\text{ sp} \approx £10,000$ (Grade-1 enchanted robe `5 gp`, Academy semester tuition `50 gp`, solo Rift permit `250 gp`).
+### 1. Monetary Currency & Core Bounties (`4-Tier Metallic Standard`)
+* **4-Tier Metallic Standard (`100 -> 1,000 -> 10,000`):**
+  * **Copper (`cp`):** Base unit (`100 cp = 1 sp`).
+  * **Silver (`sp`):** `1 sp = 100 cp` (starter potions, F/E-Rank bounties).
+  * **Gold Sovereign (`gp`):** `1 gp = 1,000 sp` (`11,230 sp = 11 gp, 230 sp`; high-tier gear & permits).
+  * **Platinum Crown (`pp`):** `1 pp = 10,000 gp` (Imperial & S-Rank Sovereign reserves).
 * **Monster Core Bounty Scale:** F-Rank (`20–40 sp`), E-Rank (`1–2 gp`), D-Rank (`5–8 gp`), C-Rank (`25–40 gp`), B-Rank (`100–150 gp`), A-Rank (`500–800 gp`), S-Rank (`3,000–5,000 gp`).
 
-### 2. Character Leveling & Attribute Baseline
-* **Level Cap:** **Level 100** (historical human physiological ceiling).
-* **Baseline & Stat Allocation:** Adult baseline attribute score is **10**. Every level up grants strictly **`+3` stat points**.
-* **EXP Curve per Level Tier:**
-  * **Lv 1–10 (Cadet / 1st–2nd Circle):** `500 -> 1,200 EXP/lvl` (F-Rank beast `30–50 EXP`; E-Rank beast `150–250 EXP`).
-  * **Lv 11–25 (Vanguard / 3rd–4th Circle):** `2,500 -> 6,000 EXP/lvl` (D-Rank boss `1,200 EXP`).
-  * **Lv 26–50 (Elite / 5th–6th Circle):** `12,000 -> 30,000 EXP/lvl`.
-  * **Lv 51–75 (High Commander / 7th–8th Circle):** `60,000 -> 150,000 EXP/lvl` (A-Rank Goliath `25,000 EXP`).
-  * **Lv 76–100 (Sovereign / 9th Circle):** `300,000 -> 1,000,000 EXP/lvl` (S-Rank Calamity `150,000 EXP`).
+### 2. Character Leveling & Attribute Baseline (`Lv. 200` Cap)
+* **Level Cap & `Lv. 200` Ascension Quest:** **Level 200**. Reaching `Lv. 200` triggers a mandatory **HUD System Ascension Quest** offering two paths: **(1) Ascend to the Higher Dimensional Realm** or **(2) Break the Cap as a World Anchor** against `S/SSS-Rank` Rift Monarchs.
+* **Baseline & Stat Allocation (`2 + 1` Balanced Rule & `Base (+Bonus)` HUD Spec from `EP04+`):** Adult baseline attribute score is **10**. Every level up grants strictly **`+3` stat points**; from `Lv. 15+` onward, Evan allocates **`+2 INT` + `+1 AGI` or `+1 VIT`** alternating each level. Every `[Status]` HUD panel from `EP04+` displays **`Base (+Bonus)`** format (e.g., `INT: 49 (+18)`, `AGI: 4 (+10)`, `VIT: 3 (+8)`).
+* **EXP Curve per Class Tier (Branching Advancement Caps):**
+  * **1st Class (`Lv. 1–10` — `Magic Apprentice`):** `500 -> 1,200 EXP/lvl`. At `Lv. 10`, the HUD offers **3 Branching Paths** (*Arcane Circuit Weaver*, *Solar Battlemage*, or *Barrier Tactician*, plus hidden rare classes).
+  * **2nd Class (`Lv. 11–40`):** `2,500 -> 12,000 EXP/lvl` (E/D-Rank Gates).
+  * **3rd Class (`Lv. 41–100`):** `25,000 -> 150,000 EXP/lvl` (C/B-Rank Gates).
+  * **4th Class (`Lv. 101–150`):** `250,000 -> 600,000 EXP/lvl` (A-Rank Gates).
+  * **5th Class / Sovereign (`Lv. 151–200`):** `800,000 -> 2,500,000 EXP/lvl` (S-Rank Calamity Rifts).
 
-### 3. Fixed `8x` Comprehension Multiplier & Spell Mastery Mechanics
-* **The Fixed Constant (`8x` Flat Multiplier — Non-Upgradable):** Cassian's talent cannot be upgraded from `8x` to `16x` or `100x`. It permanently multiplies earned **Character EXP** and **Spell Proficiency EXP** by **`8x`**—meaning an F-Rank beast yields `240–400 EXP` instead of `30–50`, and a solo classroom/trial cast yields `8 Proficiency EXP` instead of `1`.
-* **Spell Proficiency Tiers (per Spell):**
-  * **Lv. 1–10 (Standard Mastery):** A 1-Circle spell requires **240 Proficiency EXP** (`30` clean solo casts for Cassian, or `5–6` chained geometric multi-loop casts in a single session); a 3-Circle spell requires **1,200 Proficiency EXP** (`150` focused casts); a 5-Circle spell requires **4,800 Proficiency EXP** (`600` casts).
-  * **Origin Tier Ascension (Beyond Lv. 10):** Reaching Lv. 10 unlocks a hidden **Origin Threshold** (`+160` to `+2,400` overflow Proficiency EXP depending on Circle, achieved only by pushing the spell under live resistance or solo combat stress).
-  * **Mana-Core Recoil & Risk Gate:** Accelerating a spell to Origin Tier does **not** grant free infinite mana. Overclocked circuits draw real mana reserves and scorch unconditioned pathways—forcing Cassian to balance **Constitution/Mana-Vessel reinforcement (`+3 pts/lvl`)**, vent thermal recoil, and pace his solo grinding intelligently.
+### 3. `2.5x -> 200x` Exponential Class-Break Multiplier & RPG Codex
+* **Exponential Multiplier Ladder (Character EXP, Spell Mastery & Monster Loot Drops):**
+  * **Tier 1 (`2.5x` — Awakening Start):** `0 / 5,000` EXP (`1` Ash Dire Wolf = `25 -> 63 EXP`; `1` cast = `+2.5` Mastery; `1x -> 3x` Auto-Loot).
+  * **Tier 2 (`3.5x` — 1st-Class Quota):** Unlocks at **`5,000` Total EXP + `250` Spell Casts** (`EP02`).
+  * **Tier 3 (`20x` — 2nd-Class Limiter Break):** Unlocks upon clearing the **`Lv. 10` Solo Advancement Trial (`EP03`)** — triggering explosive `20x` EXP, `20x` Mastery, and `20x` Loot Drops.
+  * **Tier 4 (`50x` — 3rd-Class Break, `Lv. 40`):** Unlocks at `3rd-Class` Advancement (`50,000` EXP + `1,500` Casts).
+  * **Tier 5 (`100x` — 4th-Class Break, `Lv. 100`):** Unlocks at `4th-Class` Advancement (`250,000` EXP + `5,000` Casts).
+  * **Tier 6 (`150x` — 5th-Class Sovereign, `Lv. 150`):** Unlocks at `5th-Class` Advancement (`1,000,000` EXP + `15,000` Casts).
+  * **Tier 7 (`200x` — `Lv. 200` World Anchor Pinnacle):** Unlocks during the `Lv. 200` Ascension Quest.
+* **Hunter & Talent Ranks (`F -> S`):** `F-Rank` (Apprentice/Common) -> `E-Rank` -> `D-Rank` -> `C-Rank` -> `B-Rank` -> `A-Rank` -> `S-Rank` (Guild Ace / Prodigy). Talent Rank sets standard base growth speed—which is why `F-Rank` gets mocked publicly.
+* **Adventurer / Guild License Ranks (`F -> S`):** `F-Rank` (Iron Tag — Novice Wilds only) -> `E-Rank` (Copper) -> `D-Rank` (Silver) -> `C-Rank` (Gold — Solo Gate Permit unlocked) -> `B-Rank` (Platinum) -> `A-Rank` (Vanguard) -> `S-Rank` (Imperial Sovereign Badge).
+* **Dungeon Gate Ranks (`F -> S`):** `F-Rank` (`Lv. 1–10`, e.g., *Novice Rift Forest Gate*) -> `E-Rank` (`Lv. 11–20`) -> `D-Rank` (`Lv. 21–35`) -> `C-Rank` (`Lv. 36–50`) -> `B-Rank` (`Lv. 51–70`) -> `A-Rank` (`Lv. 71–85`) -> `S-Rank` (`Lv. 86–100` Calamity Rifts). Gate color & mist glow shift with rank (pale blue `F/E` -> amber `D/C` -> violet `B/A` -> crimson `S`).
+* **Class Advancement Caps (4 Tiers):**
+  1. **1st Class (`Lv. 1–10`):** Novice / Apprentice (must clear a Solo Advancement Trial at `Lv.10` to unlock `Lv.11+`).
+  2. **2nd Class (`Lv. 11–30`):** Battle-Mage / Vanguard.
+  3. **3rd Class (`Lv. 31–60`):** Archmage / High Commander.
+  4. **4th Class (`Lv. 61–100`):** Sovereign / Mythic.
+* **Equipment & Monster-Matched Drop Tiers (5 Tiers):** `Common` (Gray/Iron) -> `Uncommon` (Green/Steel) -> `Rare` (Blue/Monster-Core, e.g., `@{Ash-Fang Core Staff}` forged strictly from `Ash Dire Wolf` cores & fangs) -> `Epic` (Purple) -> `Gold / Legendary` (Gold). Zero random unrelated drops.
+* **Skill Mastery Levels (`Lv. 1–10 -> Evolved`):** Every spell starts at `Lv.1` and climbs to `Lv.10` via live casts. At `Lv.10` under combat pressure, a spell **evolves** (e.g., `Firebolt Lv.10` -> `Solar Fang Bolt`).
+* **Anti-Slop Realism & Ticking Clock:**
+  1. **30-Day Hunter Trial Deadline:** Evan must reach `Lv.10` and clear his Solo Trial within **30 days**.
+  2. **Low-Mana Penalty (`<10%` MP):** Over-casting below `10%` MP triggers spell fizzle and dizziness—forcing real mana potions and smart **Library Research** into Mana-Cost & Cooldown-Reduction drops (`-20%` Mana Cost, `-15%` Cooldown on `@{Ash-Fang Core Staff}`).
+  3. **Tactical Monster AI (`EP02+`):** Bosses (`Lv.15 Alpha Wolf`, etc.) flank, howl for pack support, and punish static standing.
+* **Active Skill-Slot Cap, Titles & Solo Split:**
+  1. **Active Skill-Slot Cap (`4 Slots` at 1st Class):** Evan can only equip `4` active spells at once (expanding at Class Advancement), forcing deliberate loadout choices.
+  2. **Earned Title Passives:** Feats (*First Solo Gate Clear*, *Mana-Burn Survivor*) grant grounded passives (`+5% Mana Regen`, `+3% Cast Speed`).
+  3. **Solo vs. Party EXP Split Rule:** Parties split EXP and loot by damage share—explaining why Evan hunts **solo** (`100%` EXP + Multiplier + `100%` monster cores).
+* **Dual-HUD Visual Spec, 64-Slot Inventory, Auto-Loot & Live Combat UI:**
+  1. **Dual-HUD Visual Spec:** Public Imperial HUDs are translucent **frost-white / silver-blue glass panels**; Evan's secret Multiplier HUD (`@{System HUD Panel}`) is a translucent **obsidian-black glass panel with glowing amber-gold circuit borders** (diegetic RPG typography permitted on all HUD/combat UI scenes).
+  2. **64-Slot Spatial Inventory Cap & Auto-Loot (`[AUTO-LOOT: ON]`):** Max **`64` grid slots** (`1/64` -> `64/64` tracked in `rpg_state_ledger.json`). On every kill, **`[AUTO-LOOT: ON]`** pulls **`2.5x` Silver coin drops** (`+15 -> +38 Silver` on Ash Dire Wolves) and monster materials straight into Evan's bag with a toast feed (`[AUTO-LOOT: +38 Silver | Pelt x3 | Fang x3]`).
+  3. **Live Combat Feedback (`DMG` & `HP/MP` Bars):** Combat hits render floating crimson **Damage / Crit popups** (`-48 DMG`), overhead **Enemy Nameplates & HP Bars** (`[Ash Dire Wolf | Lv.3 | HP 80/80 -> 0]`), and Evan's corner **MP / Cooldown strip**.
+  4. **Interactive `+` Stat Allocation & Item Inspection Cards:** Level-up stat spending shows the full **`[STATUS]` panel** (`HP, MP, STR, AGI, INT, VIT, Free Points`) with Evan tapping **`+`** next to the target stat; new gear/drops show a dedicated **Item Inspection Card** (Name, Rank, Stats, Granted Skill).
 
 ### 4. Standard Magic Circles (1-Circle to 9-Circle)
 1. **1-Circle – 2-Circle (Cadet / Apprentice):** Illumination Orbs, Mana Bolts, Basic Ward Shields, Thermal Sparks.
@@ -90,14 +116,14 @@ All arithmetic strictly enforces `00_Engine/05_Universal_Arithmetic_and_Economy_
 > *Note:* Pure `@{Entity Name}` tokens only (ZERO UUIDs). Character reference plates and JSON vault entries will be generated only after planning review approval.
 
 ### 1. Core Characters
-* **`@{Cassian Vale}`** *(Protagonist — Age 17, Lv 3 -> Scaling)*: Scholarship mage researcher from a minor provincial apothecary line. Sharp cobalt-grey eyes, neatly swept dark slate hair, focused analytical expression, wearing a clean black-and-gold Royal Academy cadet robe with brass cuff clasps. Never hides his `8x` multiplier; carries his open leather grimoire and regulates mana recoil through controlled breathing and circuit diagrams.
-* **`@{Archmagister Valerius Thorne}`** *(9th-Circle Tower Master — Age 58)*: Sovereign of the High Spire Magic Tower. Tall, silver-streaked beard, sharp amber eyes, layered midnight-blue and gold astral vestments with a meridian astrolabe brooch. Pragmatic scholar-regulator who arrives via spatial anchor to audit Classroom 1-F, recognizes the danger of an Origin-tier solar breach, and sponsors Cassian's controlled solo testing while keeping the Ministry at bay.
-* **`@{Instructor Corvus Vance}`** *(4th-Circle Combat Theory Examiner — Age 36)*: Disciplined former frontier battle-mage in charcoal-and-silver Academy instructor coat. Initially skeptical of `Null/Locked` file holders due to practical casualty rates on the rift frontier; deploys a standard Dark-Mana Suppression Ward during testing, then recalibrates his evaluation immediately once Cassian's geometric proof holds up under inspection.
-* **`@{Lady Seraphina Ashworth}`** *(4th-Circle Noble Prodigy — Age 18)*: Top scion of the solar-line House Ashworth. Crisp crimson-and-ivory Academy uniform with silver epaulettes, braided auburn hair, piercing emerald eyes. Rational, prideful, and technically brilliant—treats Cassian as a legitimate academic rival, studying his circuit compression and challenging him in sanctioned solo ranking trials.
-* **`@{Magister Damien Krell}`** *(6th-Circle Ministry Auditor — Age 44)*: Senior investigator for the Imperial Ministry of Arcane Regulation. Immaculate obsidian-and-ash bureaucratic robes, gold-rimmed spectacles, cold calculating demeanor. Seeks to classify Origin-tier cantrips as state-restricted munitions using portable counter-ward arrays and legal injunctions rather than brute stupidity.
+* **`@{Evan Mercer}`** *(Protagonist — Age 17, Lv 3 -> Scaling)*: Scholarship mage researcher from a minor provincial apothecary line. Sharp cobalt-grey eyes, neatly swept dark slate hair, focused analytical expression, wearing a tailored black-and-gold Royal Academy uniform jacket with gold lapel trim and brass cuff clasps, crisp white collared dress shirt, dark necktie, dark tailored trousers, and knee-high black leather boots. Never hides his `8x` multiplier; carries his open leather grimoire and regulates mana recoil through controlled breathing and circuit diagrams.
+* **`@{Archmagister Cedric Thorne}`** *(9th-Circle Tower Master — Age 58)*: Sovereign of the High Spire Magic Tower. Tall, silver-streaked beard, sharp amber eyes, layered midnight-blue and gold astral vestments with a meridian astrolabe brooch. Pragmatic scholar-regulator who arrives via spatial anchor to audit Classroom 1-F, recognizes the danger of an Origin-tier solar breach, and sponsors Evan's controlled solo testing while keeping the Ministry at bay.
+* **`@{Instructor Gareth Holt}`** *(4th-Circle Combat Theory Examiner — Age 36)*: Disciplined former frontier battle-mage in charcoal-and-silver Academy instructor coat. Initially skeptical of `Null/Locked` file holders due to practical casualty rates on the rift frontier; deploys a standard Dark-Mana Suppression Ward during testing, then recalibrates his evaluation immediately once Evan's geometric proof holds up under inspection.
+* **`@{Lady Selena Hart}`** *(4th-Circle Noble Prodigy — Age 18)*: Top scion of the solar-line House Ashworth. Crisp crimson-and-ivory Academy uniform with silver epaulettes, braided auburn hair, piercing emerald eyes. Rational, prideful, and technically brilliant—treats Evan as a legitimate academic rival, studying his circuit compression and challenging him in sanctioned solo ranking trials.
+* **`@{Magister Victor Krell}`** *(6th-Circle Ministry Auditor — Age 44)*: Senior investigator for the Imperial Ministry of Arcane Regulation. Immaculate obsidian-and-ash bureaucratic robes, gold-rimmed spectacles, cold calculating demeanor. Seeks to classify Origin-tier cantrips as state-restricted munitions using portable counter-ward arrays and legal injunctions rather than brute stupidity.
 
 ### 2. Signature Props & Relics (Universal Recurrence $\ge 2$)
-* **`@{Arcane Circuit Grimoire}`**: Heavy dark-leather tome with brass corner guards and illuminated parchment pages that flip automatically as golden hexagonal mastery seals form along Cassian's cast trajectories.
+* **`@{Arcane Circuit Grimoire}`**: Heavy dark-leather tome with brass corner guards and illuminated parchment pages that flip automatically as golden hexagonal mastery seals form along Evan's cast trajectories.
 * **`@{Illumination Calibration Orb}`**: Faceted fist-sized clear crystal sphere mounted on a brass ring stand, used in Academy assessments to measure luminosity and circuit stability.
 * **`@{Dark-Mana Suppression Ward Stone}`**: Octagonal basalt-and-silver Academy plinth engraved with violet damping runes that absorb stray low-circle light and flame output.
 * **`@{Solarian Meridian Beacon}`**: Floating gold-and-quartz imperial resonance relay linking Academy wards to the High Spire Tower Master's spatial array.
@@ -114,57 +140,71 @@ All arithmetic strictly enforces `00_Engine/05_Universal_Arithmetic_and_Economy_
 
 ```mermaid
 flowchart TD
-    Act1["Part 1 / Act I: The Null Stone & Solar Ignition (EP01–EP03)"] --> Act2["Part 2 / Act II: Origin Circuits & Imperial Archives (EP04–EP07)"]
+    Act1["Part 1 / Act I: The Colosseum, 20x Limiter Break & College Trial (EP01–EP04)"] --> Act2["Part 2 / Act II: The C-Rank Imperial Spire & 50x Quota (EP05–EP08)"]
     Act2 --> Act3["Part 3 / Act III: The Rift Calibration & Core Recoil (EP08–EP10)"]
     Act3 --> Act4["Part 4 / Act IV: The Arcane Congress & Counter-Wards (EP11–EP14)"]
     Act4 --> Act5["Part 5 / Act V: The Ninth Circle & Meridian Horizon (EP15–EP18)"]
 ```
 
-### Part 1 — Act I: The Null Stone & The Solar Ignition (`EP01 – EP03`)
-* **EP01: The Socketless Constant & Classroom 1-F**  
-  Cassian's Awakening Stone registers `Null / Locked (0 Sockets)` due to his passive, non-upgradable `8x` comprehension constant. Facing clerical reassignment under Instructor Corvus Vance's 3-minute calibration test, Cassian trims wasted rune syntax from *1-Circle Illumination Orb*, executes rapid geometric casts under mana strain, breaks Mastery Lv. 10 (`240 Prof. EXP` + `160` overflow), ignites *Solar Sovereign Domain*, shatters the Dark-Mana Suppression Ward, rings the Capital's solar relics, and brings Tower Master Valerius Thorne teleporting into Class 1-F.
-* **EP02: Open Audit & The High Spire Calibration**  
-  Zero hiding: Cassian openly declares his fixed `8x` EXP and Spell-Proficiency multiplier before Valerius and Vance. Valerius runs a controlled diagnostic in the High Spire Sanctuary, verifying Cassian's meridian recoil limits and granting him an official **Independent Researcher Charter**—while Lady Seraphina Ashworth observes the solar resonance trace and demands a sanctioned ranking evaluation.
-* **EP03: The Subterranean Solar Conduit & Ministry Injunction**  
-  To pay his `50 gp` semester debt and condition his Lv 4 -> Lv 8 mana vessel (`+3 stats/lvl`), Cassian enters the Subterranean Solar Trial Vault solo, clearing dormant E-Rank construct guardians (`150–250 EXP` $\times 8$) and harvesting cores (`1–2 gp` each). Outside, Ministry Auditor Damien Krell serves an inspection injunction attempting to seal Cassian's Origin-tier light notes under state regulation.
+### Act I: The Colosseum, `2.5x` Quota System & Novice Gate (EP01 – EP04)
+* **EP01: F-Rank Apprentice, `2.5x` Quota System & The Ash-Fang Drop**  
+  **0:00–0:10 Setup -> 0:10–0:20 Instant-Touch Awakening -> 0:20–0:30 Tension & Hidden HUD -> 0:30+ Gear Shop, Gate Test, Library Research & Wolf Pack Hunt:** In the open-air `@{Grand Awakening Colosseum}`, `@{Evan Mercer}` touches `@{Illumination Calibration Orb}` and a **frost-silver Public HUD** labels him `F-Rank Magic Apprentice (Lv.1)` with a **30-Day Hunter Trial clock**. Amid mockery and `@{Lady Selena Hart}`'s S-Rank awakening, a secret **obsidian-and-gold Multiplier HUD** unlocks: **`2.5x` Multiplier (`Quota: 0 / 5,000 EXP | 0 / 250 Casts`)**. At `@{Hunter Gear Emporium}`, Evan buys `@{Black Iron Mage Staff}` and equips `@{Evan Mercer (Combat Plate)}`, declines Selena's party at `@{Novice Rift Forest Gate}`, and enters solo. Struggling on his first `@{Ash Dire Wolf}` skirmish and studying his `2.5x` window (`25 -> 63 EXP`, `+2.5` Spell Mastery), he drops below `10%` MP and suffers spell fizzle/dizziness. Returning to `@{Academy Hunter Archive}`, Evan researches monster-matched Mana/CDR builds, then re-enters the Gate to hunt the wolf pack to `Lv.5` and fuse harvested wolf cores & fangs into **`@{Ash-Fang Core Staff}`** (`-20%` Mana Cost, `-15%` Cooldown) before heading toward the tactical Lv.15 Alpha Wolf zone.
+* **EP02: The Lv.15 Alpha Wolf & Quota Milestone `3.5x`**  
+  Evan confronts the tactical `Lv.15 Alpha Wolf` that flanks and summons pack-mates. Using his `-15%` Cooldown `@{Ash-Fang Core Staff}` and terrain choke-points, he clears the boss, crosses **`5,000 EXP + 250 Casts`** to unlock the **`3.5x` Multiplier**, and hits the `Lv.10` 1st-Class cap.
+* **EP03: The Lv.10 Solo Advancement Trial, `Arcane Circuit Weaver` & `20x` Limiter Break**  
+  Carrying over `EP02` (`Lv.10`, `3.5x`, `8,160 EXP`), Evan steps through the glowing Solo Advancement Trial Gate inside `@{Novice Rift Forest Gate}`, fights elite Trial Beasts under strict mana pressure, selects **Path A: `Arcane Circuit Weaver`** (unlocking Slot 3/4 + `-Mana Cost`), shatters his `1st-Class` cap to **`Lv.11–Lv.14`**, unlocks the **`20x` Multiplier**, earns the *First Solo Gate Clear* title (`+5% Mana Regen, +3% Cast Speed`), and draws `@{Lady Selena Hart}`'s guild offer ahead of the Day 30 Rift Breach (`EP04`).
+* **EP04: The E-Rank Rift Breach & The 30-Day College Trial**  
+  On Day 30, Evan enters the `E-Rank` Hunter College Trial Bracket inside a live Rift arena, outmaneuvers arrogant noble squads with his `3.5x`-evolved spells, and secures his `C-Rank` Solo Gate Permit for Act II.
 
-### Part 2 — Act II: Origin Circuits & The Imperial Archives (`EP04 – EP07`)
-* **EP04: The Sanctioned Duel & Geometric Counter-Play**  
-  Cassian defends his open research charter in the Grand Courtyard Arena against Lady Seraphina's 4th-Circle *Crimson Spear Array*. Rather than shrugging off attacks, Cassian actively counters her multi-node trajectories with an Origin-tier 1-Circle *Refractive Shield* and carefully budgets his mana pool to force a tactical draw that earns Seraphina's grudging respect.
-* **EP05: Grinding the 2-Circle Matrix Solo**  
-  Granted Restricted Archive access by Valerius, Cassian locks himself in an isolated containment chamber for 72 hours of solo drilling—pushing 2-Circle *Mana Bolt* and *Thermal Pulse* through hundreds of `8x`-accelerated repetitions (`600 Prof. EXP` tier), tracking every spike of meridian burn in his grimoire.
-* **EP06: The Ministry Counter-Ward Tribunal**  
-  Auditor Krell deploys a 6th-Circle dampening lattice during the Mid-Term Practical Exam, designed specifically to choke Origin-tier overflow casting. Cassian diagnoses the lattice's harmonic frequency mid-test and splits his output across three low-circle Origin formulas simultaneously, passing the audit legally in front of the entire Academy board.
-* **EP07: The Flickering Meridian & The Vault Breach**  
-  While testing a new 3-Circle construct solo in the lower vaults, Cassian uncovers why the First Solar Meridian has been pulsing erratically: an unauthorized siphon tap linked to a border noble syndicate draining Imperial solar pressure.
+### Act II: The C-Rank Imperial Spire & `50x` Quota (EP05 – EP08)
+* **EP05: The C-Rank Imperial Spire, `50x` Multiplier & Floor 2 Solo Clear**  
+  Using his `C-Rank Solo Gate Permit`, `@{Evan Mercer (Combat Plate)}` (`Lv.18`) enters the C-Rank Imperial Spire solo while `@{Lady Selena Hart}` (`Lv.13`) prepares with her party. Grinding `@{Cinder-Core Gargoyle}`s (`Lv.22–24`) and defeating the `Lv.26` `@{Obsidian Spire Sentinel}` boss, Evan crosses `1,500` casts to unlock **`50x` Multiplier**, reaches `Lv.23 -> Lv.26`, resupplies at `@{Hunter Gear Emporium}`, and blows past Selena's pace by clearing **Floor 2 solo** ahead of a **Floor 3 B-Rank Breach** cliffhanger.
+* **EP06: Floor 3 Spire Breach & The Obsidian Core Upgrade**  
+  Evan confronts the Floor 3 B-Rank Spire Breach solo (`Lv.26 -> Lv.32`), pushing toward `3rd-Class` (`Lv.40`) and the `100x` Multiplier (`5,000` casts) while forging C-Rank Spire Boss cores into higher-tier gear.
+* **EP07: The Flickering Meridian & Spire Core Anomaly**  
+  Reaching `Lv.35+`, Evan uncovers an unstable meridian siphon deep beneath the Spire's lower strata that is accelerating monster mutations across the C-Rank and B-Rank floors.
+* **EP08: The Lv.40 3rd-Class Advancement & `100x` Quota Break**  
+  Evan clears the Spire's Floor 4 Guardian Boss solo to break his `2nd-Class` cap, advance to `3rd-Class` (`Lv.41+`), and unlock the **`100x` Multiplier** (`250,000 EXP | 5,000 Casts`).
 
-### Part 3 — Act III: The Rift Calibration & Core Recoil (`EP08 – EP10`)
+### 📒 ACT_NOVELTY_LEDGER (Anti-Repetition SSOT)
+| EP | Primary Zone(s) | Antagonist Type | Tropes Used | Unresolved Debts / Burned Items |
+|---|---|---|---|---|
+| EP01 | novice_beast_forest_gate, grand_awakening_colosseum | Ash Dire Wolf pack | Public F-Rank mockery, hidden 2.5x HUD, MP-fizzle collapse, core-fusion crafting | Black Iron Mage Staff stowed; Selena party declined |
+| EP02 | novice_beast_forest_gate | Lv.15 Alpha Wolf (flanker/summoner) | Choke-point terrain fight, 3.5x quota break | Lv.10 1st-Class cap wall |
+| EP03 | novice_beast_forest_gate (Solo Trial Gate) | Elite Trial Ash Dire Wolves | Class pick (Arcane Circuit Weaver), 20x limiter break, title reward | Selena guild offer pending |
+| EP04 | novice_beast_forest_gate (Rift arena), grand_awakening_colosseum | Noble cadet squads + Rift wolves | Trial bracket, noble humiliation, permit reward | C-Rank Solo Gate Permit earned |
+| EP05 | c_rank_spire_obsidian_hall, imperial_rift_spire_plaza | Cinder-Core Gargoyles; Lv.26 Obsidian Spire Sentinel | Floor race vs Selena, 50x quota break, Floor 2 solo clear | Floor 3 B-Rank Breach cliffhanger |
+| EP06 | b_rank_spire_breach_sanctum, imperial_rift_spire_plaza | Crimson Rift Stalkers; Lv.38 Abyssal Spire Warden | Breach-core solo, cracked staff → Obsidian Core Archstaff forge, Ministry audit | Bandaged left forearm; Krell audit + 72h lockdown threat; siphon below Floor 4; 48h clock; Lv.32; 1,400 casts to 100x |
+
+> **EP07+ Banned Repeats:** no new floor-race vs Selena, no second staff-crack → reforge, no Ministry audit scene that only repeats EP06.
+
+### Act III: The Rift Calibration & Core Recoil (EP09 – EP10)
 * **EP08: Solo Entry Into the Ash-Glass Rift**  
-  Reaching Lv 15–20 (`2,500–6,000 EXP/lvl`), Cassian buys a solo `250 gp` Rift License using harvested C-Rank bounties and enters the C-Rank *Ash-Glass Rift* alone to push his 3-Circle spells (`1,200 Prof. EXP` cap) under genuine monster pressure.
+  Fresh off `3rd-Class` Advancement (`Lv.41+`, `100x` Multiplier), Evan buys a solo `250 gp` Rift License using harvested C-Rank bounties and enters the C-Rank *Ash-Glass Rift* alone to push his 3-Circle spells (`1,200 Prof. EXP` cap) under genuine monster pressure.
 * **EP09: Recoil Fracture & Circuit Re-Engineering**  
-  Over-pushing a 4-Circle Origin evolution against an armored Rift Warden tears Cassian's outer mana channels. Forced to retreat to a fortified stone alcove inside the rift, he spends a tense night re-deriving a safer coolant loop in his grimoire before returning to finish the Warden solo.
+  Over-pushing a 4-Circle Origin evolution against an armored Rift Warden tears Evan's outer mana channels. Forced to retreat to a fortified stone alcove inside the rift, he spends a tense night re-deriving a safer coolant loop in his grimoire before returning to finish the Warden solo.
 * **EP10: The Siphon Syndicate & The B-Rank Core**  
-  Cassian tracks the meridian siphon back to a rogue Guild faction operating beneath the rift's lower stratum, outmaneuvering their trap wards with Origin-tier illumination flares and delivering an intact B-Rank Core (`100–150 gp`) plus irrefutable evidence to Valerius and Seraphina.
+  Evan tracks the meridian siphon back to a rogue Guild faction operating beneath the rift's lower stratum, outmaneuvering their trap wards with Origin-tier illumination flares and delivering an intact B-Rank Core (`100–150 gp`) plus irrefutable evidence to Cedric and Selena.
 
-### Part 4 — Act IV: The Continental Arcane Congress & Counter-Wards (`EP11 – EP14`)
+### Act IV: The Continental Arcane Congress & Counter-Wards (EP11 – EP14)
 * **EP11: The Tri-Empire Symposium**  
-  Representing the Royal Academy openly as an Origin Specialist (`Lv 32–38`), Cassian faces foreign 6th-Circle scholars who attempt to dissect and nullify his non-upgradable multiplier using ancient anti-resonance artifacts.
+  Representing the Royal Academy openly as an Origin Specialist (`Lv 32–38`), Evan faces foreign 6th-Circle scholars who attempt to dissect and nullify his non-upgradable multiplier using ancient anti-resonance artifacts.
 * **EP12: The Frozen Treatise & Solo Spire Trial**  
-  Challenged to clear the Congress's Seven-Layer Gauntlet without team support, Cassian adapts 1-Circle through 5-Circle Origin variants sequentially, proving that fundamental spell geometry mastered to Origin Tier rivals raw 7th-Circle output.
+  Challenged to clear the Congress's Seven-Layer Gauntlet without team support, Evan adapts 1-Circle through 5-Circle Origin variants sequentially, proving that fundamental spell geometry mastered to Origin Tier rivals raw 7th-Circle output.
 * **EP13: Krell's Defection & The Abyssal Crack**  
   Ministry Auditor Krell reveals his harsh regulations were driven by classified intelligence: the First Solar Meridian's seals are weakening toward an A-Rank/S-Rank Abyssal tear beneath the Capital.
 * **EP14: Rebuilding the Capital Solar Grid**  
-  Working on opposite wings of the underground grid while holding his own sector solo, Cassian uses his Origin-tier *Solar Sovereign Domain* to weld fractured Sun-Quartz relays before the Capital's outer wall collapses.
+  Working on opposite wings of the underground grid while holding his own sector solo, Evan uses his Origin-tier *Solar Sovereign Domain* to weld fractured Sun-Quartz relays before the Capital's outer wall collapses.
 
-### Part 5 — Act V: The Ninth Circle & The Meridian Horizon (`EP15 – EP18`)
+### Act V: The Ninth Circle & The Meridian Horizon (EP15 – EP18)
 * **EP15: The A-Rank Goliath Solo Hunt**  
-  Needing high-tier combat EXP (`60,000–150,000 EXP/lvl` at `Lv 51+`) to survive 7th-Circle resonance, Cassian enters an isolated frontier collapse zone solo to hunt an A-Rank Goliath (`25,000 EXP x 8 = 200,000 EXP`), earning the endurance and core density required for higher circles.
+  Needing high-tier combat EXP (`60,000–150,000 EXP/lvl` at `Lv 51+`) to survive 7th-Circle resonance, Evan enters an isolated frontier collapse zone solo to hunt an A-Rank Goliath (`25,000 EXP x 8 = 200,000 EXP`), earning the endurance and core density required for higher circles.
 * **EP16: Forbidden Script Decoding**  
-  With Valerius's unlocked 9th-Circle archives, Cassian takes an ancient damaged *Solar Annihilation* fragment—classified "forbidden" because its unfinished mana-loops burn casters alive—and uses his `8x` proficiency grind to map every safe stabilization node.
+  With Cedric's unlocked 9th-Circle archives, Evan takes an ancient damaged *Solar Annihilation* fragment—classified "forbidden" because its unfinished mana-loops burn casters alive—and uses his `8x` proficiency grind to map every safe stabilization node.
 * **EP17: The Abyssal Hollow Breach**  
-  The Abyssal Hollow Archon ruptures the lower meridian beneath the Royal Academy. While Valerius and Seraphina hold the upper Capital evacuation perimeter, Cassian descends solo into the core chamber to sever the breach's anchor pylons.
+  The Abyssal Hollow Archon ruptures the lower meridian beneath the Royal Academy. While Cedric and Selena hold the upper Capital evacuation perimeter, Evan descends solo into the core chamber to sever the breach's anchor pylons.
 * **EP18: Dawn Over the First Meridian**  
-  Maxing the reconstructed Forbidden Solar Matrix to Origin Tier at the cost of near-total mana exhaustion, Cassian seals the Hollow breach cleanly in full view of the Capital's sunlit towers, standing openly beside Valerius as the Solarian Empire's youngest recognized Origin Archmage.
+  Maxing the reconstructed Forbidden Solar Matrix to Origin Tier at the cost of near-total mana exhaustion, Evan seals the Hollow breach cleanly in full view of the Capital's sunlit towers, standing openly beside Cedric as the Solarian Empire's youngest recognized Origin Archmage.
 
 ---
 
@@ -184,15 +224,15 @@ flowchart TD
   "format": "16:9",
   "voiceId": "en-GB-RyanNeural",
   "genreRule": "High fantasy arcane academy manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed). The Royal Arcanum Academy of Solaria: grand sunlit white limestone and gilded bronze spires built atop ancient solar meridian conduits, arched stained-glass lecture halls, floating brass astrolabes, crystalline illumination orbs, and luminous golden geometric spell arrays.",
-  "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Never generate modern streetwear, hoodies, sneakers, backpacks, plastic lab equipment, computer monitors, fluorescent ceiling tubes, smartphones, or modern asphalt cities. Never depict Cassian with hands in pockets acting deadpan or unbothered during exertion. All characters must strictly wear period-accurate high-fantasy arcane academy uniforms, tailored wool-and-gold robes, velvet academic mantles, or enchanted leather-and-steel battle-mage attire.",
+  "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Never generate modern streetwear, hoodies, sneakers, backpacks, plastic lab equipment, computer monitors, fluorescent ceiling tubes, smartphones, or modern asphalt cities. Never depict Evan with hands in pockets acting deadpan or unbothered during exertion. All characters must strictly wear period-accurate high-fantasy arcane academy uniforms, tailored wool-and-gold robes, velvet academic mantles, or enchanted leather-and-steel battle-mage attire.",
   "crowdRule": "Fellow Academy cadets and Ministry clerks in soft depth-of-field blur permitted ONLY in Magic Theory Classroom 1-F, the Royal Arcanum Grand Courtyard, and the Arena Galleries. In the High Spire Meridian Sanctuary and Subterranean Solar Trial Vault, enforce strict solo or named-duet isolation with zero extraneous background spectators.",
   "defaultVaultDna": "high fantasy arcane academy manhwa art style, sharp black ink linework, clean crisp illumination, vibrant cel shading, tailored black-and-gold fantasy mage attire, textless artwork",
   "exampleEntities": [
-    "@{Cassian Vale}",
-    "@{Archmagister Valerius Thorne}",
-    "@{Instructor Corvus Vance}",
-    "@{Lady Seraphina Ashworth}",
-    "@{Magister Damien Krell}",
+    "@{Evan Mercer}",
+    "@{Archmagister Cedric Thorne}",
+    "@{Instructor Gareth Holt}",
+    "@{Lady Selena Hart}",
+    "@{Magister Victor Krell}",
     "@{Arcane Circuit Grimoire}",
     "@{Illumination Calibration Orb}",
     "@{Dark-Mana Suppression Ward Stone}",

@@ -1,0 +1,72 @@
+{
+  "id": "series_13",
+  "code": "FRAN-IDA-013",
+  "title": "I Awakened a Basic Archer Talent, But My Infinite Bloodline Devours Monster Stats",
+  "format": "16:9",
+  "aspect_token": "horizontal 16:9 (1920x1080)",
+  "rpg_mechanics": true,
+  "dual_world": true,
+  "forbidden_aspect_tokens": [
+    "9:16",
+    "1080x1920",
+    "vertical 9:16",
+    "1:1",
+    "4:3",
+    "21:9",
+    "square 1:1",
+    "vertical format"
+  ],
+  "voice": {
+    "id": "en-GB-RyanNeural"
+  },
+  "pacing": {
+    "max_scene_seconds": 8,
+    "tts_wpm_measured": 155
+  },
+  "tier_distribution": {
+    "min_multi_panel_ratio": 0,
+    "layout_headers": {
+      "A": "Single-panel full-bleed horizontal hero plate.",
+      "B": "Single-panel full-bleed horizontal cinematic composition.",
+      "C": "Single-panel full-bleed horizontal dynamic action plate."
+    }
+  },
+  "style": {
+    "base": "Vibrant sunlit high-fantasy LitRPG manhwa webtoon art style with crisp modern 2026 Earth contrast, full adult manhwa proportions, sharp black ink linework, crisp daylight illumination, high-contrast 2D cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed)",
+    "lighting_modes": {
+      "day_sunlit": {
+        "text": "",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "pitch black midnight",
+          "midnight darkness",
+          "starry night sky"
+        ]
+      },
+      "night_moonlit": {
+        "text": "",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun"
+        ]
+      },
+      "interior_warm": {
+        "text": "",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "pitch black midnight",
+          "starry night sky"
+        ]
+      }
+    },
+    "tail_positive": "",
+    "tail_negative": ""
+  },
+  "new_entity_policy": "pending_stub",
+  "paths": {
+    "entities": "vault/entities.json",
+    "zones": "vault/zones.json"
+  }
+}

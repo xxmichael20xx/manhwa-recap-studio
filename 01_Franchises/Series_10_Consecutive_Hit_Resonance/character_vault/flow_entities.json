@@ -1,0 +1,31 @@
+{
+  "rawText": "Active Google Flow Native @{Entity Name} Entities for Series 10: Consecutive Hit Resonance (19 Models Locked + 7 Locations):\n\n01. @{Ronan Hale}\n02. @{Gideon Sterling}\n03. @{Chief Examiner Bramwell Cole}\n04. @{Dean Isolde Mercer}\n05. @{Freya Ashworth}\n06. @{Lord Julian Mercer}\n07. @{E-Rank Alpha Dire Kobold}\n08. @{Obsidian Gate Behemoth}\n09. @{Arcane Fang Dagger}\n10. @{Obsidian Placement Golem}\n11. @{Aegis Tortoise Bulwark Ring}\n12. @{System HUD Panel}\n13. @{Quartermaster Garrett Vance}\n14. @{E-Rank Cave Crawler}\n15. @{E-Rank Broodmother Crawler}\n16. @{D-Rank Amber Swarm Drone}\n17. @{D-Rank Obsidian Hive Sentinel}\n18. @{Ashworth Silver Rapier}\n19. @{Ashworth Rune-Buckler}\n\nLocations (7):\n- Astoria Placement Courtyard\n- Astoria Dueling Amphitheater\n- Sub-Basement Trial Vault\n- E-Rank Crawler Caverns\n- Astoria Quartermaster Armory\n- D-Rank Swarm Hive Chamber\n- C-Rank Magma Anomaly Chamber",
+  "entities": {
+    "Ronan Hale": "@{Ronan Hale}",
+    "Gideon Sterling": "@{Gideon Sterling}",
+    "Chief Examiner Bramwell Cole": "@{Chief Examiner Bramwell Cole}",
+    "Dean Isolde Mercer": "@{Dean Isolde Mercer}",
+    "Freya Ashworth": "@{Freya Ashworth}",
+    "Lord Julian Mercer": "@{Lord Julian Mercer}",
+    "E-Rank Alpha Dire Kobold": "@{E-Rank Alpha Dire Kobold}",
+    "Obsidian Gate Behemoth": "@{Obsidian Gate Behemoth}",
+    "Arcane Fang Dagger": "@{Arcane Fang Dagger}",
+    "Obsidian Placement Golem": "@{Obsidian Placement Golem}",
+    "Aegis Tortoise Bulwark Ring": "@{Aegis Tortoise Bulwark Ring}",
+    "System HUD Panel": "@{System HUD Panel}",
+    "Quartermaster Garrett Vance": "@{Quartermaster Garrett Vance}",
+    "E-Rank Cave Crawler": "@{E-Rank Cave Crawler}",
+    "E-Rank Broodmother Crawler": "@{E-Rank Broodmother Crawler}",
+    "D-Rank Amber Swarm Drone": "@{D-Rank Amber Swarm Drone}",
+    "D-Rank Obsidian Hive Sentinel": "@{D-Rank Obsidian Hive Sentinel}",
+    "Ashworth Silver Rapier": "@{Ashworth Silver Rapier}",
+    "Ashworth Rune-Buckler": "@{Ashworth Rune-Buckler}",
+    "Astoria Placement Courtyard": "@{Astoria Placement Courtyard}",
+    "Astoria Dueling Amphitheater": "@{Astoria Dueling Amphitheater}",
+    "Sub-Basement Trial Vault": "@{Sub-Basement Trial Vault}",
+    "E-Rank Crawler Caverns": "@{E-Rank Crawler Caverns}",
+    "Astoria Quartermaster Armory": "@{Astoria Quartermaster Armory}",
+    "D-Rank Swarm Hive Chamber": "@{D-Rank Swarm Hive Chamber}",
+    "C-Rank Magma Anomaly Chamber": "@{C-Rank Magma Anomaly Chamber}"
+  }
+}

@@ -161,10 +161,10 @@ The goal of this Codex is to eliminate all forms of **"narrative slop"**—plot 
   7. **HUD Quadrant Space Pinning:** System interfaces MUST float in open background quadrants (`upper-right quadrant of empty air`) with clear facial clearance.
   8. **Dominant Illumination Locking:** Specify the single primary light source per room (`illuminated by warm overhead brass chandeliers`, `illuminated by bioluminescent teal moss`).
   9. **Context-Scoped Environmental Enclosures:** Strictly partition spatial strings per room, eliminating cross-room prop teleportation.
-  10. **Decoupled Floating HUDs & Mandatory Arm Pinning (Zero-Disembodied-Hand Invariant):** Floating holographic system screens, diagnostic menus, and stat windows must float freely in open air without literal text strings `[...]`. Characters viewing the screen must have both arms physically anchored to their body (e.g. resting at sides, hand on quiver strap) with EXACTLY two arms. ZERO third hands, ZERO disembodied hands touching holographic screens, ZERO hands inside or holding the UI glass.
+  10. **Decoupled Floating HUDs & Exact `<hud_text>` Contract (Zero-Disembodied-Hand Invariant):** Floating holographic system screens, diagnostic menus, and stat windows MUST declare `<hud_text>...</hud_text>` synced to `state_events.jsonl` / `rpg_state_ledger.json` (or remain 100% textless when no HUD prop is declared). Characters viewing the screen must have both arms physically anchored to their body with EXACTLY two arms. ZERO third hands, ZERO disembodied hands touching holographic screens, ZERO hands inside or holding UI glass.
   11. **Single-Perspective Threshold Geometry (Zero Split-Room Distortion):** Doorways, airlocks, and entrance/exit transitions must be composed from ONE unified camera perspective inside a single space. NEVER render split 50/50 dual-room compositions. ZERO non-Euclidean door jambs, ZERO floating disconnected door panels, and ZERO split-dimensional geometry.
-  12. **Unabridged Universal Negative Anti-Slop Quality Clause:** Every prompt entry across all batches MUST conclude with the complete, unabridged negative clause:
-      `dark fantasy action manhwa art style, sharp ink linework, cinematic dramatic lighting, horizontal 16:9, cleanly rendered hand linework, distinct individual fingers, detailed knuckles, perfectly drawn footwear, crisp pupil reflections, no character cloning, no duplicate protagonist, no multiple copies of the same character, no twin clones, no self-interaction, no clone audience, diverse background faces, no floating hands, no detached hands, no disembodied hands touching screens, no hands holding floating holographic windows, no hands inside UI glass, no ghost limbs, no morphing artifacts, no missing fingers, no extra limbs, complete limbs, pristine anatomy, no split-room perspectives, no non-euclidean doors, no fractured doorways, no swords on archer, no heavy paladin armor on archer, no random female gender swap for Caelen, no outdoor forest in underground rooms, pure textless artwork.`
+  12. **Universal Entity-Neutral Negative Anti-Slop Quality Clause:** Every prompt entry across all batches MUST conclude with entity-neutral anatomy, cloning, and framing guards (`compile-matrix.js` Layer 5):
+      `cleanly rendered hand linework, distinct individual fingers, crisp pupil reflections, zero character cloning, zero duplicate protagonist, zero floating hands, zero disembodied hands touching screens, zero ghost limbs, zero extra limbs, complete limbs, zero split-room perspectives, zero photorealistic 3D CGI` (plus `pure 100% textless artwork` on non-HUD scenes and per-entity `negative_guard` tokens from `vault/entities.json`).
 
 ---
 
@@ -178,12 +178,12 @@ The goal of this Codex is to eliminate all forms of **"narrative slop"**—plot 
 
 ---
 
-### 19. The Unconstrained Hyper-Dense Visual Prompt Invariant (Nano Banana 2.1 Engine Law)
-* **Defect:** Prompts artificially abbreviated or simplified due to imaginary token-choke limits, leading to generic AI slop, facial morphing, costume hallucinations, and loss of 2D manhwa linework.
-* **Fix (The Exhaustive Visual Density Standard):**
-  1. **Zero Technical Token Penalty:** Vision engines like Nano Banana 2.1 natively parse long, structured prompts. Doubling visual detail reinforces aesthetic constraints.
-  2. **Non-Contradictory Visual Focus:** Prompts describe pure visible scene geometry, camera lenses, lighting, and wardrobe without abstract meta-commentary.
-  3. **Mandatory Weapon & Prop Entity Extraction:** Weapons and props are registered as Character Entities with dedicated 9:16 reference plates and mapped to `character_refs` for active image conditioning.
+### 19. The Lean Reference-Bound Visual Prompt Standard (`Gate G45`: `<= 330w` 1-Char, `+75w` Per Extra Cast)
+* **Defect:** 350–450+ word bloated prompts dilute diffusion attention, causing dropped props, anatomical defects, and style drift.
+* **Fix (Lean Reference-Bound Compilation):**
+  1. **Character/Creature Fidelity + Zone/Prop `scene_anchor`:** Characters and creatures emit full `dna` + `outfits` + active state deltas, while `vault/zones.json` and stationary props use concise 10–15 word `scene_anchor`s.
+  2. **Non-Contradictory Visual Focus:** Prompts describe pure visible freeze-frame geometry, camera lenses, lighting, and wardrobe without abstract meta-commentary or RPG telemetry leaks (`D-07`).
+  3. **Mandatory Weapon & Prop Entity Extraction:** Weapons and props are registered in `vault/entities.json` / `items.json` (`placement`, `owner`) with standalone reference plates matching `franchise.format` (`16:9` for Series 07+, `9:16` for legacy) and bound via `item_refs`.
 
 
 ---

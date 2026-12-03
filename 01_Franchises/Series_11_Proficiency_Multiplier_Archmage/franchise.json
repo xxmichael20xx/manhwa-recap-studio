@@ -1,7 +1,8 @@
 {
   "id": "series_11",
   "code": "FRAN-PMA-011",
-  "title": "My Non-Upgradable EXP Multiplier Works On Spells Too, Maxing Forbidden Magic",
+  "rpg_mechanics": true,
+  "title": "Mocked as an F-Rank Mage—Until My 20x System Multiplied Every Spell & Drop",
   "format": "16:9",
   "aspect_token": "horizontal 16:9 (1920x1080)",
   "forbidden_aspect_tokens": [
@@ -18,7 +19,7 @@
     "id": "en-GB-RyanNeural"
   },
   "pacing": {
-    "max_scene_seconds": 8,
+    "max_scene_seconds": 20,
     "tts_wpm_measured": 155
   },
   "tier_distribution": {
@@ -48,6 +49,16 @@
           "bright blue sky",
           "clear blue sky",
           "blazing noon sun"
+        ]
+      },
+      "subterranean_meridian_glow": {
+        "text": "",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun",
+          "sunlit sky"
         ]
       }
     },

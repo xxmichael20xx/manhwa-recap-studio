@@ -1,0 +1,77 @@
+{
+  "episodeId": "EP04_The_E_Rank_Rift_Breach_and_College_Trial",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-11-22T12:33:36.947Z",
+  "timeline": {
+    "enforced": true,
+    "default_lighting": "bright_morning_sunlight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "clean signature standard attire",
+    "gareth_holt": "clean signature standard attire",
+    "selena_hart": "clean signature standard attire",
+    "ash_dire_wolf": "clean signature standard attire"
+  },
+  "held_props": {
+    "ash_fang_core_staff": {
+      "canonical_name": "Ash-Fang Core Staff",
+      "container": null,
+      "visual_form": "forged dark-iron and obsidian mage staff crowned with curved slate-gray obsidian-stone crests cradling a glowing ash-amber mana core, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_042",
+      "to_scene": "IMG_043",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_046",
+      "to_scene": "IMG_060",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_063",
+      "to_scene": "IMG_072",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_077",
+      "to_scene": "IMG_095",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    },
+    {
+      "from_scene": "IMG_099",
+      "to_scene": "IMG_120",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Ash-Fang Core Staff}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "ash_fang_core_staff",
+        "from_scene": 121,
+        "to_scene": 144,
+        "state": "stowed",
+        "forbid_holding": true,
+        "strip_patterns": [],
+        "dna_append": "resting unheld",
+        "forbidden_terms": []
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

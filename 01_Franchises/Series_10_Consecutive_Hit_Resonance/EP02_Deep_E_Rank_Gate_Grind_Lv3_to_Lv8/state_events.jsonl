@@ -1,0 +1,37 @@
+{"s":0,"e":"ronan_hale","set":{"outfit":"default","level":3,"exp":150,"exp_to_next":800,"hp":100,"max_hp":100,"mp":72,"max_mp":72,"str":10,"agi":15,"int":14,"silver":170,"attire_damage":"torn_left_sleeve"},"reason":"EP02 start carrying over EP01 Lv 3 stats, 170 silver, and torn left uniform sleeve"}
+{"s":0,"e":"bramwell_cole","set":{"outfit":"default"},"reason":"EP02 Chief Examiner at Sub-Basement Trial Vault"}
+{"s":0,"e":"e_rank_cave_crawler","set":{"outfit":"default"},"reason":"EP02 deep E-Rank cavern pack predator"}
+{"s":0,"e":"e_rank_broodmother_crawler","set":{"outfit":"default"},"reason":"EP02 Lv 10 deep cavern nest boss"}
+{"s":0,"e":"garrett_vance","set":{"outfit":"default"},"reason":"EP02 Academy Armory Quartermaster"}
+{"s":0,"e":"isolde_mercer","set":{"outfit":"default"},"reason":"EP02 Dean delivering Gate 09 Swarm Anomaly summons"}
+{"s":0,"e":"gideon_sterling","set":{"outfit":"default"},"reason":"EP02 rival observing House Sterling solo-draft retaliation"}
+{"s":9,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_twin_daggers"},"reason":"Ronan draws Arcane Fang Twin Daggers inside E-Rank Crawler Caverns"}
+{"s":15,"e":"ronan_hale","set":{"mp":69},"reason":"Three 1-MP Arcane Needles prime counter against lead Cave Crawler"}
+{"s":19,"e":"ronan_hale","set":{"mp":65},"reason":"Four 1-MP Arcane Needles prime counter against second Cave Crawler"}
+{"s":22,"e":"ronan_hale","set":{"level":4,"exp":100,"exp_to_next":900,"hp":110,"max_hp":110,"mp":80,"max_mp":80,"agi":16,"int":16},"reason":"Three Cave Crawlers defeated; Ronan levels from Lv 3 to Lv 4 with full restoration"}
+{"s":29,"e":"ronan_hale","set":{"mp":76},"reason":"Four 1-MP Arcane Needles open tunnel fork pack battle"}
+{"s":33,"e":"ronan_hale","set":{"hp":78,"mp":34},"reason":"COST_PAID: PHYSICAL_SETBACK from flanking Cave Crawler slam and acid graze plus sustained Arcane Needle barrage"}
+{"s":38,"e":"ronan_hale","set":{"mp":33},"reason":"Arcane Needle timer save lowers MP to 33/80"}
+{"s":42,"e":"ronan_hale","set":{"mp":29},"reason":"Four 1-MP Arcane Needles prime counter on third Cave Crawler"}
+{"s":46,"e":"ronan_hale","set":{"level":5,"exp":100,"exp_to_next":1000,"hp":115,"max_hp":115,"mp":88,"max_mp":88,"agi":18,"int":17},"reason":"Tunnel fork pack cleared; Ronan levels to Lv 5 and closes acid graze"}
+{"s":50,"e":"ronan_hale","set":{"mp":84},"reason":"Four 1-MP Arcane Needles engage crystal shelf pack"}
+{"s":54,"e":"ronan_hale","set":{"level":6,"exp":150,"exp_to_next":1100,"hp":120,"max_hp":120,"mp":96,"max_mp":96,"str":11,"agi":19,"int":18},"reason":"Crystal shelf pack cleared; Ronan levels to Lv 6 and secures 4/4 writ cores"}
+{"s":73,"e":"ronan_hale","set":{"mp":94},"reason":"Two 1-MP Arcane Needles open Broodmother boss fight"}
+{"s":77,"e":"ronan_hale","set":{"mp":93},"reason":"Mid-air 1-MP Arcane Needle bridges 3.0s decay window"}
+{"s":82,"e":"ronan_hale","set":{"hp":76,"mp":38},"reason":"COST_PAID: PHYSICAL_SETBACK as Broodmother scythe shockwave slashes ribs to HP 76/120, MP 38/96, and notches right blade"}
+{"s":85,"e":"ronan_hale","set":{"mp":37},"reason":"Desperate 1-MP Arcane Needle saves resonance timer"}
+{"s":89,"e":"ronan_hale","set":{"mp":36},"reason":"Pinpoint 1-MP Arcane Needle locks 4/5 before leap"}
+{"s":94,"e":"e_rank_broodmother_crawler","set":{"attire_damage":"cracked_dorsal_carapace"},"reason":"Fifth-hit 1,000% critical strike fractures Broodmother dorsal carapace"}
+{"s":98,"e":"ronan_hale","set":{"mp":32},"reason":"Four 1-MP Arcane Needles prime final X-slash against Broodmother"}
+{"s":106,"e":"e_rank_broodmother_crawler","set":{"attire_damage":null},"reason":"Defeated Broodmother dissolved completely into violet rift motes at s:105"}
+{"s":107,"e":"ronan_hale","set":{"level":8,"exp":150,"exp_to_next":1500,"hp":135,"max_hp":135,"mp":112,"max_mp":112,"str":13,"agi":21,"int":20},"reason":"Broodmother defeated; Ronan levels from Lv 6 to Lv 8 (+6 stat points: +2 STR, +2 AGI, +2 INT)"}
+{"s":110,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan sheaths notched daggers before exiting Crawler Caverns"}
+{"s":114,"e":"ronan_hale","set":{"silver":490},"reason":"Bramwell Cole clears 4-core writ and credits 320 sp in core bounties"}
+{"s":122,"e":"ronan_hale","set":{"outfit":"repaired","attire_damage":null},"reason":"Quartermaster Garrett Vance replaces torn uniform with intact Astoria jacket and wrist guards"}
+{"s":124,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_twin_daggers"},"reason":"Ronan draws notched Arcane Fang Twin Daggers onto armory smithing bench"}
+{"s":125,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan hands notched blades to Garrett Vance for runic honing"}
+{"s":125,"e":"garrett_vance","set":{"held_weapon":"arcane_fang_twin_daggers"},"reason":"Garrett Vance inspects and rune-hones Arcane Fang Twin Daggers"}
+{"s":131,"e":"garrett_vance","set":{"held_weapon":null},"reason":"Garrett Vance returns freshly honed twin daggers"}
+{"s":131,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_twin_daggers"},"reason":"Ronan tests balanced weight of newly honed Arcane Fang Twin Daggers"}
+{"s":132,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan sheaths freshly honed Arcane Fang Twin Daggers"}
+{"s":134,"e":"ronan_hale","set":{"silver":350},"reason":"Ronan pays 140 sp for runic honing and four Minor Mana Draughts"}
