@@ -294,8 +294,8 @@ const findVaultEntity = (rawKey = '') => {
   ) || null
 }
 
-function pruneToCombatSilhouetteDna(block, ent) {
-  return PromptDnaCompiler.pruneToCombatSilhouetteDna(block, ent)
+function pruneToCombatSilhouetteDna(block, ent, activeStatePhrases = []) {
+  return PromptDnaCompiler.pruneToCombatSilhouetteDna(block, ent, activeStatePhrases)
 }
 
 function enforceCombatWordCeiling(sId, l1, l2, l3, l4, l5, maxWords = 250) {
@@ -821,7 +821,7 @@ for (let i = 0; i < sceneIds.length; i++) {
         let block = PromptDnaCompiler.applyEntityTimelineOverride(comp.compiledBlock, ent.id, sceneNum, activeTimelineOverrides).block
         const isCombatPruning = (livingCast.length >= 2 || (header.stage || '').toLowerCase() === 'combat') && !/\b(?:wide|full[- ]body|establishing)\b/i.test(lens)
         if (ent.kind === 'character' && isCombatPruning) {
-          block = pruneToCombatSilhouetteDna(block, ent)
+          block = pruneToCombatSilhouetteDna(block, ent, comp.activeStatePhrases || [])
         }
         if (ent.kind === 'creature' && typeof ent.silhouette === 'string' && ent.silhouette.trim()) {
           const sil = ent.silhouette.trim()
@@ -948,8 +948,11 @@ for (let i = 0; i < sceneIds.length; i++) {
 
   // 3. Layer 3: Spatial Enclosure & Lighting (Respecting Zone Interior/Subterranean Lighting + Lean Anchor)
   const activeLightingMode = resolveSceneLighting(sId, scriptClauses.get(sId) || '', zone, worldState, zoneId)
+  const useCompactZone = isLeanMode && (livingCast.length >= 2 || (header.stage || '').toLowerCase() === 'combat') && typeof zone.compact_anchor === 'string' && zone.compact_anchor.trim().length > 0
   const useLeanZone = isLeanMode && typeof zone.scene_anchor === 'string' && zone.scene_anchor.trim().length > 0
-  const baseZoneCanon = useLeanZone ? zone.scene_anchor : resolveZoneCanon(sId, zoneId, zone, header, worldState)
+  const baseZoneCanon = useCompactZone
+    ? zone.compact_anchor
+    : (useLeanZone ? zone.scene_anchor : resolveZoneCanon(sId, zoneId, zone, header, worldState))
   let sanitizedCanon = sanitizeZoneCanon(baseZoneCanon, activeLightingMode)
   for (const zSurf of activeTimelineOverrides?.zone_surfaces || []) {
     if (zSurf.zone_id && zoneId.toLowerCase().includes(zSurf.zone_id.toLowerCase()) && sceneNum >= zSurf.from_scene && sceneNum <= zSurf.to_scene) {

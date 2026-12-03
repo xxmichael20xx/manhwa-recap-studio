@@ -48,7 +48,8 @@
       "EP03",
       "EP04",
       "EP05"
-    ]
+    ],
+    "combat_silhouette_dna": "tousled jet-black hair, sharp dark-grey eyes, fitted midnight-blue Astoria Academy combat uniform jacket, reinforced dark leather wrist guards"
   },
   "gideon_sterling": {
     "id": "gideon_sterling",
@@ -80,7 +81,8 @@
       "EP03",
       "EP04",
       "EP05"
-    ]
+    ],
+    "combat_silhouette_dna": "swept platinum-blond hair, arrogant amber eyes, white-and-gold noble vanguard academy coat with embossed shoulder trim"
   },
   "bramwell_cole": {
     "id": "bramwell_cole",
@@ -113,7 +115,8 @@
       "EP03",
       "EP04",
       "EP05"
-    ]
+    ],
+    "combat_silhouette_dna": "stern silver-streaked dark hair, amber-gold eyes, sharp goatee, charcoal-and-gold Imperial Examiner battlemage longcoat"
   },
   "isolde_mercer": {
     "id": "isolde_mercer",
@@ -143,7 +146,8 @@
       "EP03",
       "EP04",
       "EP05"
-    ]
+    ],
+    "combat_silhouette_dna": "long silver-streaked midnight-blue hair, sharp violet eyes, deep navy-and-gold Archmage Dean mantle"
   },
   "freya_ashworth": {
     "id": "freya_ashworth",
@@ -173,7 +177,8 @@
       "EP04",
       "EP05",
       "EP06"
-    ]
+    ],
+    "combat_silhouette_dna": "sleek waist-length silver-white hair, sharp ice-blue eyes, tailored charcoal-and-silver duelist academy coat"
   },
   "julian_mercer": {
     "id": "julian_mercer",
@@ -204,7 +209,8 @@
       "EP05",
       "EP07",
       "EP08"
-    ]
+    ],
+    "combat_silhouette_dna": "neatly parted obsidian-black hair, cold slate-grey eyes, crisp ivory-and-crimson Student Council Commander tailcoat"
   },
   "e_rank_alpha_dire_kobold": {
     "id": "e_rank_alpha_dire_kobold",
@@ -485,7 +491,8 @@
       "EP02",
       "EP03",
       "EP05"
-    ]
+    ],
+    "combat_silhouette_dna": "short salt-and-pepper hair, clipped grey-streaked beard, hazel eyes, left eyebrow scar, heavy dark-brown leather smithing apron over slate tunic"
   },
   "e_rank_cave_crawler": {
     "id": "e_rank_cave_crawler",

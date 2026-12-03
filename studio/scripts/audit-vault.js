@@ -203,6 +203,27 @@ for (const ent of entityList) {
       issue: `Entity name "${ent.name}" contains a quantity multiplier (Twin/Dual/Pair/Double) — use singular entity name + dual_wield/scriptAliases`
     })
   }
+
+  // Combat silhouette DNA validation (<= 35w, zero lower-body items)
+  if (isChar) {
+    const csDna = String(ent.combat_silhouette_dna || '').trim()
+    if (seriesNum >= 10 && !csDna) {
+      issues.schemaGates.push({
+        id: ent.id,
+        name: ent.name || ent.id,
+        issue: 'Character missing "combat_silhouette_dna" (<= 35w upper-body silhouette for multi-cast/combat)'
+      })
+    } else if (csDna) {
+      const wc = csDna.split(/\s+/).filter(Boolean).length
+      if (wc > 35) {
+        issues.schemaGates.push({
+          id: ent.id,
+          name: ent.name || ent.id,
+          issue: `"combat_silhouette_dna" exceeds 35 words (${wc}w)`
+        })
+      }
+    }
+  }
 }
 
 // 2. Audit character_vault/characters.json
@@ -542,6 +563,23 @@ for (const z of zoneEntries) {
       name: z.name || z.id,
       issue: 'Subterranean/underground zone cannot use "lighting": "day_sunlit"'
     })
+  }
+  const compactAnchor = String(z.compact_anchor || '').trim()
+  if (seriesNum >= 10 && !compactAnchor) {
+    issues.schemaGates.push({
+      id: z.id || z.name,
+      name: z.name || z.id,
+      issue: 'Zone missing "compact_anchor" (<= 18w for multi-cast/combat)'
+    })
+  } else if (compactAnchor) {
+    const wc = compactAnchor.split(/\s+/).filter(Boolean).length
+    if (wc > 18) {
+      issues.schemaGates.push({
+        id: z.id || z.name,
+        name: z.name || z.id,
+        issue: `Zone "compact_anchor" exceeds 18 words (${wc}w)`
+      })
+    }
   }
   if (seriesNum >= 12 && !String(z.scene_anchor || '').trim()) {
     issues.schemaGates.push({

@@ -13,7 +13,8 @@
       "sub_basement_trial_gate_04"
     ],
     "vantage_rule": "Ground-level courtyard perspective showing limestone flagstones, Gothic arcades, and twin runic obelisks.",
-    "boundary_tags": "white-limestone courtyard, slate-roofed Gothic arcades, twin runic obelisks, cobalt sky"
+    "boundary_tags": "white-limestone courtyard, slate-roofed Gothic arcades, twin runic obelisks, cobalt sky",
+    "compact_anchor": "sunlit white-limestone academy courtyard, Gothic arcades, twin runic obelisks"
   },
   "astoria_dueling_amphitheater": {
     "id": "astoria_dueling_amphitheater",
@@ -29,7 +30,8 @@
       "sub_basement_trial_gate_04"
     ],
     "vantage_rule": "Arena floor eye-level perspective showing brass-and-quartz barrier pylons and tiered granite spectator galleries.",
-    "boundary_tags": "circular granite arena, brass-and-quartz barrier pylons, tiered spectator galleries, open daylight"
+    "boundary_tags": "circular granite arena, brass-and-quartz barrier pylons, tiered spectator galleries, open daylight",
+    "compact_anchor": "sunken circular granite dueling arena, brass-and-quartz barrier pylons, tiered galleries"
   },
   "sub_basement_trial_gate_04": {
     "id": "sub_basement_trial_gate_04",
@@ -45,7 +47,8 @@
       "ashfall_frontier_gorge"
     ],
     "vantage_rule": "Subterranean vault eye-level perspective showing iron mana sconces and anchored runestone rift gate collar.",
-    "boundary_tags": "subterranean stone vault, iron mana sconces, iron-and-runestone gate collar, violet rift mist"
+    "boundary_tags": "subterranean stone vault, iron mana sconces, iron-and-runestone gate collar, violet rift mist",
+    "compact_anchor": "vaulted subterranean stone chamber, iron mana sconces, violet-mist rift collar"
   },
   "ashfall_frontier_gorge": {
     "id": "ashfall_frontier_gorge",
@@ -60,7 +63,8 @@
       "sub_basement_trial_gate_04"
     ],
     "vantage_rule": "Wide basalt canyon perspective showing jagged volcanic cliffs and glowing crimson rift fissures.",
-    "boundary_tags": "volcanic basalt canyon, glowing crimson rift fissures, drifting ash, overcast horizon"
+    "boundary_tags": "volcanic basalt canyon, glowing crimson rift fissures, drifting ash, overcast horizon",
+    "compact_anchor": "volcanic basalt canyon, glowing crimson rift fissures, drifting ash"
   },
   "e_rank_crawler_caverns": {
     "id": "e_rank_crawler_caverns",
@@ -75,7 +79,8 @@
       "sub_basement_trial_gate_04"
     ],
     "vantage_rule": "Subterranean cavern eye-level perspective showing glowing violet mana crystal clusters, jagged stalagmites, and damp slate rock ledges.",
-    "boundary_tags": "subterranean crystal cavern, glowing violet mana veins, jagged stalagmites, damp slate ledges"
+    "boundary_tags": "subterranean crystal cavern, glowing violet mana veins, jagged stalagmites, damp slate ledges",
+    "compact_anchor": "subterranean crystal rift cavern, violet mana veins, damp slate ledges"
   },
   "astoria_quartermaster_armory": {
     "id": "astoria_quartermaster_armory",
@@ -91,7 +96,8 @@
       "sub_basement_trial_gate_04"
     ],
     "vantage_rule": "Interior armory counter perspective showing oak-and-iron weapon racks, glowing forge hearth, and high clerestory daylight windows.",
-    "boundary_tags": "stone-and-oak quartermaster armory, forge hearth, sunlit clerestory windows, dagger racks, tonic shelves"
+    "boundary_tags": "stone-and-oak quartermaster armory, forge hearth, sunlit clerestory windows, dagger racks, tonic shelves",
+    "compact_anchor": "vaulted stone-and-oak academy armory, warm forge hearth, weapon racks"
   },
   "d_rank_swarm_hive": {
     "id": "d_rank_swarm_hive",
@@ -106,7 +112,8 @@
       "sub_basement_trial_gate_04"
     ],
     "vantage_rule": "Subterranean hive chamber eye-level perspective showing glowing molten-amber honeycomb wall cells, hexagonal dark-basalt pillars, and ridged chitinous cavern floor.",
-    "boundary_tags": "subterranean amber-resin hive cavern, glowing molten-amber brood cells, hexagonal dark-basalt pillars, chitinous floor ridges"
+    "boundary_tags": "subterranean amber-resin hive cavern, glowing molten-amber brood cells, hexagonal dark-basalt pillars, chitinous floor ridges",
+    "compact_anchor": "subterranean amber-resin honeycomb hive cavern, hexagonal basalt pillars"
   },
   "c_rank_magma_anomaly_chamber": {
     "id": "c_rank_magma_anomaly_chamber",
@@ -121,6 +128,7 @@
       "sub_basement_trial_gate_04"
     ],
     "vantage_rule": "Subterranean volcanic rift chamber eye-level perspective showing cracked obsidian-and-basalt floor, glowing crimson magma fissures, and shattered runestone pillars.",
-    "boundary_tags": "obsidian-and-basalt volcanic rift chamber, glowing crimson magma fissures, shattered runestone pillars"
+    "boundary_tags": "obsidian-and-basalt volcanic rift chamber, glowing crimson magma fissures, shattered runestone pillars",
+    "compact_anchor": "subterranean obsidian volcanic rift chamber, glowing crimson magma fissures"
   }
 }

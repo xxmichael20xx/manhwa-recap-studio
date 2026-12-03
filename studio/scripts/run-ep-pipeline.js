@@ -74,10 +74,21 @@ steps.push(scriptAuditStep)
 // Step 2b: Non-blocking Edge-TTS synthesis off critical path (when Stage 2->3 bridge runs without --compile)
 if (!doCompile && !args.includes('--no-tts') && scriptAuditStep.exitCode === 0) {
   try {
+    const fDir = fs.existsSync(path.join(projectRoot, '01_Franchises'))
+      ? fs.readdirSync(path.join(projectRoot, '01_Franchises')).find(d => d.toLowerCase().startsWith(franchiseId.toLowerCase()))
+      : null
+    const eDir = fDir
+      ? fs.readdirSync(path.join(projectRoot, '01_Franchises', fDir)).find(d => d.toLowerCase().startsWith(episodeId.toLowerCase()))
+      : null
+    const audioDir = (fDir && eDir)
+      ? path.join(projectRoot, '01_Franchises', fDir, eDir, 'audio')
+      : path.join(projectRoot, '01_Franchises', franchiseId, episodeId, 'audio')
+    fs.mkdirSync(audioDir, { recursive: true })
+    const logFd = fs.openSync(path.join(audioDir, 'tts-bg.log'), 'a')
     const ttsProc = spawn(process.execPath, [path.join(__dirname, 'generate-tts.js'), franchiseId, episodeId], {
       cwd: projectRoot,
       detached: true,
-      stdio: 'ignore'
+      stdio: ['ignore', logFd, logFd]
     })
     ttsProc.unref()
   } catch (_) {}

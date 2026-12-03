@@ -11,9 +11,11 @@ import crypto from 'crypto'
 export class PromptDnaCompiler {
   static COMBAT_PRUNE_RE = /\b(?:boots?|footwear|shoes?|greaves|sabatons|trousers|pants|legwear|leggings|pleated\s+dark\s+skirt|belt\s+pouches?|lower-body\s+trim|ankle|shin|knee-high|alert\s+focused\s+expression|calm\s+pragmatic\s+expression|calm\s+calculating\s+expression|upright\s+ready\s+posture|lean\s+athletic\s+build|broad\s+sturdy\s+build|agile\s+poised\s+fencer\s+build|tall\s+slender\s+build|dark\s+leather\s+waist\s+belt|brass-buckled\s+utility\s+belt|dark\s+work\s+trousers|dark\s+tactical\s+trousers)\b/i
 
-  static pruneToCombatSilhouetteDna(block, ent = null) {
+  static pruneToCombatSilhouetteDna(block, ent = null, activeStatePhrases = []) {
     if (ent && typeof ent.combat_silhouette_dna === 'string' && ent.combat_silhouette_dna.trim()) {
-      return `${ent.token}, ${ent.combat_silhouette_dna.trim().replace(/\.$/, '')}`
+      const base = `${ent.token}, ${ent.combat_silhouette_dna.trim().replace(/\.$/, '')}`
+      const extras = (activeStatePhrases || []).filter(ph => ph && !base.toLowerCase().includes(ph.toLowerCase()))
+      return extras.length > 0 ? `${base}, ${extras.join(', ')}` : base
     }
     const parts = String(block || '').split(/,\s*/)
     const kept = parts
@@ -48,6 +50,14 @@ export class PromptDnaCompiler {
     // 4. Trim secondary trailing atmospheric phrases in Layer 4 without touching DNA/state clauses
     out = out
       .replace(/,\s*(?:clean\s+staging|studio\s+lighting|sharp\s+focus\s+on|dramatic\s+[^,.]*perspective)[^.]*\./gi, '.')
+      .replace(/\s{2,}/g, ' ')
+      .trim()
+    if (countWords(out) <= maxWords) return out
+
+    // 5. Trim redundant negative tail extras while keeping G05/G06/C05/G07/G12
+    out = out
+      .replace(/,?\s*single\s+blade\s+per\s+dagger/gi, '')
+      .replace(/,?\s*wielding\s+only\s+declared\s+blades/gi, '')
       .replace(/\s{2,}/g, ' ')
       .trim()
     return out

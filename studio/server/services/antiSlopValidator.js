@@ -872,7 +872,8 @@ export class AntiSlopValidator {
             g07Fails.push(scene.id)
             break
           }
-          if (ent.kind === 'character' && ent.outfits && Object.keys(ent.outfits).length > 0) {
+          const skipOutfitVerbatim = isCombatPruned && ent.combat_silhouette_dna && scene.prompt.includes(ent.combat_silhouette_dna)
+          if (ent.kind === 'character' && !skipOutfitVerbatim && ent.outfits && Object.keys(ent.outfits).length > 0) {
             const anyRegisteredOutfitPresent = Object.values(ent.outfits).some(outfitStr => {
               const overriddenOut = worldState?.timeline_overrides
                 ? PromptDnaCompiler.applyEntityTimelineOverride(outfitStr, ent.id, sceneNum, worldState.timeline_overrides).block
@@ -1428,7 +1429,10 @@ export class AntiSlopValidator {
       }
 
       const useLeanZone = isLeanMode && typeof zone.scene_anchor === 'string' && zone.scene_anchor.trim().length > 0
+      const headerG12 = scriptStagingHeaders.get(scene.id)
+      const isCompactZone = (headerG12?.cast?.length || 0) >= 2 || (headerG12?.stage || '').toLowerCase() === 'combat' || scene.tier === 'C'
       const rawCanons = [
+        (isCompactZone && typeof zone.compact_anchor === 'string' && zone.compact_anchor.trim()) ? zone.compact_anchor : null,
         useLeanZone ? zone.scene_anchor : null,
         zone.canon,
         ...Object.values(zone.tech_stages || {}),
