@@ -2,12 +2,23 @@ import { createCanvas, loadImage } from '@napi-rs/canvas'
 import fs from 'fs/promises'
 import fsSync from 'fs'
 import path from 'path'
+import { fileURLToPath } from 'url'
 import { spawn } from 'child_process'
-import sharp from 'sharp'
+
+const __filename = fileURLToPath(import.meta.url)
+const __dirname = path.dirname(__filename)
+const GPU_SCRIPT_PATH = path.resolve(__dirname, '../../scripts/gpu-kenburns.py')
 
 export class MotionEngine {
   static cachedEncoder = null
+  static cachedSinglePassEncoder = null
+  static gpuProbeResult = null // { available: boolean, pythonBin: string | null }
   static activeProcesses = new Set()
+
+  // Reusable per-worker surfaces & decoded watermark cache to avoid GC churn
+  static _mainCanvas = null
+  static _bgCanvas = null
+  static _watermarkCache = new Map()
 
   static killAll() {
     for (const proc of this.activeProcesses) {
@@ -16,19 +27,87 @@ export class MotionEngine {
     this.activeProcesses.clear()
   }
 
+  static _getMainCanvas() {
+    if (!this._mainCanvas) this._mainCanvas = createCanvas(1920, 1080)
+    return this._mainCanvas
+  }
+
+  static _getBgCanvas() {
+    if (!this._bgCanvas) this._bgCanvas = createCanvas(1920, 1080)
+    return this._bgCanvas
+  }
+
+  static async _loadCachedWatermark(watermarkPath) {
+    if (!watermarkPath || !fsSync.existsSync(watermarkPath)) return null
+    if (this._watermarkCache.has(watermarkPath)) {
+      return this._watermarkCache.get(watermarkPath)
+    }
+    const img = await loadImage(watermarkPath)
+    this._watermarkCache.set(watermarkPath, img)
+    return img
+  }
+
+  /**
+   * Probe whether Python + moderngl + Pillow + numpy GPU shader renderer is available.
+   * Cached once per worker/process.
+   */
+  static async probeGpuShaderEngine() {
+    if (this.gpuProbeResult !== null) return this.gpuProbeResult
+    if (!fsSync.existsSync(GPU_SCRIPT_PATH)) {
+      this.gpuProbeResult = { available: false, pythonBin: null }
+      return this.gpuProbeResult
+    }
+
+    const candidates = process.platform === 'win32' ? ['python', 'py', 'python3'] : ['python3', 'python']
+    for (const bin of candidates) {
+      const ok = await new Promise((resolve) => {
+        const args = bin === 'py' ? ['-3', GPU_SCRIPT_PATH, '--check'] : [GPU_SCRIPT_PATH, '--check']
+        const proc = spawn(bin, args, { stdio: 'ignore' })
+        const timer = setTimeout(() => {
+          try { proc.kill('SIGKILL') } catch (_) {}
+          resolve(false)
+        }, 4000)
+        proc.on('close', (code) => {
+          clearTimeout(timer)
+          resolve(code === 0)
+        })
+        proc.on('error', () => {
+          clearTimeout(timer)
+          resolve(false)
+        })
+      })
+      if (ok) {
+        this.gpuProbeResult = { available: true, pythonBin: bin }
+        return this.gpuProbeResult
+      }
+    }
+
+    this.gpuProbeResult = { available: false, pythonBin: null }
+    return this.gpuProbeResult
+  }
+
   /**
    * Auto-detect the fastest available hardware-accelerated H.264 encoder.
-   * Cascade: NVIDIA NVENC -> Windows Media Foundation (MFT) -> Intel QSV -> libx264 ultrafast fallback.
+   * - singlePass = true: final G22 studio quality (no -tune ll, explicit -b:v 0 VBR CQ 22).
+   * - singlePass = false: fast high-quality intermediate for 2-pass libass muxing.
    */
-  static async getOptimalH264Encoder() {
-    if (this.cachedEncoder) return this.cachedEncoder
+  static async getOptimalH264Encoder(singlePass = false) {
+    if (singlePass && this.cachedSinglePassEncoder) return this.cachedSinglePassEncoder
+    if (!singlePass && this.cachedEncoder) return this.cachedEncoder
 
-    const candidates = [
-      { name: 'h264_nvenc', args: ['-c:v', 'h264_nvenc', '-preset', 'p1', '-tune', 'll', '-rc', 'vbr', '-cq', '20', '-pix_fmt', 'yuv420p'] },
-      { name: 'h264_mf', args: ['-c:v', 'h264_mf', '-b:v', '14M', '-pix_fmt', 'yuv420p'] },
-      { name: 'h264_qsv', args: ['-c:v', 'h264_qsv', '-global_quality', '20', '-pix_fmt', 'nv12'] },
-      { name: 'libx264', args: ['-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '18', '-pix_fmt', 'yuv420p'] }
-    ]
+    const candidates = singlePass
+      ? [
+          { name: 'h264_nvenc', args: ['-c:v', 'h264_nvenc', '-preset', 'p2', '-rc', 'vbr', '-cq', '22', '-b:v', '0', '-pix_fmt', 'yuv420p'] },
+          { name: 'h264_qsv', args: ['-c:v', 'h264_qsv', '-global_quality', '22', '-pix_fmt', 'nv12'] },
+          { name: 'h264_mf', args: ['-c:v', 'h264_mf', '-b:v', '10M', '-pix_fmt', 'yuv420p'] },
+          { name: 'libx264', args: ['-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'stillimage', '-crf', '21', '-pix_fmt', 'yuv420p'] }
+        ]
+      : [
+          { name: 'h264_nvenc', args: ['-c:v', 'h264_nvenc', '-preset', 'p1', '-rc', 'vbr', '-cq', '19', '-b:v', '0', '-pix_fmt', 'yuv420p'] },
+          { name: 'h264_mf', args: ['-c:v', 'h264_mf', '-b:v', '14M', '-pix_fmt', 'yuv420p'] },
+          { name: 'h264_qsv', args: ['-c:v', 'h264_qsv', '-global_quality', '20', '-pix_fmt', 'nv12'] },
+          { name: 'libx264', args: ['-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '18', '-pix_fmt', 'yuv420p'] }
+        ]
 
     for (const cand of candidates) {
       try {
@@ -45,63 +124,193 @@ export class MotionEngine {
           testProc.on('error', () => resolve(false))
         })
         if (works) {
-          console.log(`[MotionEngine] Hardware Acceleration Active: Using ${cand.name}`)
-          this.cachedEncoder = cand
+          if (singlePass) this.cachedSinglePassEncoder = cand
+          else this.cachedEncoder = cand
           return cand
         }
       } catch (_) {}
     }
 
-    this.cachedEncoder = candidates[candidates.length - 1]
-    return this.cachedEncoder
+    const fallback = candidates[candidates.length - 1]
+    if (singlePass) this.cachedSinglePassEncoder = fallback
+    else this.cachedEncoder = fallback
+    return fallback
   }
 
   /**
-   * Deterministically cycle through all 6 directional presets based on scene index
+   * Deterministically cycle through all 6 directional presets based on scene index.
    */
   static getMotionType(isVertical, isTallStrip, motionIndex) {
     if (isVertical) {
-      if (isTallStrip) {
-        const tallPresets = [
-          'vertical_glide_down',              // 0. Top to Bottom Constant Reading Glide
-          'vertical_diagonal_left_to_right', // 1. Constant Diagonal Glide Down-Right
-          'vertical_zoom_in',                // 2. Constant Glide with Subtle Push-In
-          'vertical_glide_up',                // 3. Bottom to Top Constant Reveal Glide
-          'vertical_diagonal_right_to_left', // 4. Constant Diagonal Glide Down-Left
-          'vertical_zoom_out'                // 5. Constant Glide with Subtle Pull-Out
-        ]
-        return tallPresets[motionIndex % tallPresets.length]
-      } else {
-        const cardPresets = [
-          'vertical_glide_down',
-          'vertical_diagonal_left_to_right',
-          'vertical_zoom_in',
-          'vertical_glide_up',
-          'vertical_diagonal_right_to_left',
-          'vertical_zoom_out'
-        ]
-        return cardPresets[motionIndex % cardPresets.length]
-      }
-    } else {
-      const landPresets = [
-        'pan_left_to_right',     // 0. Constant Left to Right Pan
-        'hero_zoom_in',          // 1. Constant Hero Push-In
-        'pan_right_to_left',     // 2. Constant Right to Left Pan
-        'pan_diagonal_sweep',    // 3. Constant Diagonal Sweep
-        'hero_zoom_out',         // 4. Constant Hero Pull-Out
-        'pan_top_to_bottom'      // 5. Constant Top to Bottom Pan
+      const verticalPresets = [
+        'vertical_glide_down',
+        'vertical_diagonal_left_to_right',
+        'vertical_zoom_in',
+        'vertical_glide_up',
+        'vertical_diagonal_right_to_left',
+        'vertical_zoom_out'
       ]
-      return landPresets[motionIndex % landPresets.length]
+      return verticalPresets[motionIndex % verticalPresets.length]
     }
+    const landPresets = [
+      'pan_left_to_right',
+      'hero_zoom_in',
+      'pan_right_to_left',
+      'pan_diagonal_sweep',
+      'hero_zoom_out',
+      'pan_top_to_bottom'
+    ]
+    return landPresets[motionIndex % landPresets.length]
   }
 
   /**
-   * Render a pristine 60 FPS Sub-Pixel Clip via Native C++ Skia Engine:
-   * - Supports dual-engine execution: 'old_cpu' (pure software libx264) vs 'new_gpu' (hardware h264_mf/nvenc).
-   * - 100% Constant uniform linear velocity.
-   * - 40px feathered ambient drop-shadow + 1.5px delicate border.
+   * Wrap and draw crisp broadcast subtitles matching libass style:
+   * Arial Bold, white fill, 2.5px black outline, 1.5px shadow, bottom-centered MarginV=42.
    */
-  static async renderSceneClip({ imagePath, durationSec, fps = 24, motionIndex = 0, outputPath, encoder = 'auto' }) {
+  static _drawSubtitle(ctx, text) {
+    if (!text || !text.trim()) return
+    const clean = text.replace(/<[^>]+>/g, '').replace(/\r/g, '').trim()
+    if (!clean) return
+
+    ctx.save()
+    // 1080p scale for libass FontSize=20, Outline=2.5, Shadow=1.5, MarginV=42 on 288p PlayResY (3.75x)
+    const fontSize = 75
+    ctx.font = `700 ${fontSize}px Arial, "Segoe UI", sans-serif`
+    ctx.textAlign = 'center'
+    ctx.textBaseline = 'bottom'
+    ctx.lineJoin = 'round'
+    ctx.miterLimit = 2
+
+    const maxWidth = 1760
+    const rawLines = clean.split('\n')
+    const wrapped = []
+    for (const rawLine of rawLines) {
+      const words = rawLine.trim().split(/\s+/)
+      let cur = ''
+      for (const word of words) {
+        const test = cur ? `${cur} ${word}` : word
+        if (ctx.measureText(test).width > maxWidth && cur) {
+          wrapped.push(cur)
+          cur = word
+        } else {
+          cur = test
+        }
+      }
+      if (cur) wrapped.push(cur)
+    }
+
+    const lineHeight = Math.round(fontSize * 1.20)
+    const bottomY = 1080 - 158
+
+    for (let idx = 0; idx < wrapped.length; idx++) {
+      const line = wrapped[idx]
+      const y = bottomY - (wrapped.length - 1 - idx) * lineHeight
+
+      // Subtle drop shadow + crisp black outline (18px Canvas stroke = ~9px outer)
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.85)'
+      ctx.shadowBlur = 6
+      ctx.shadowOffsetX = 5
+      ctx.shadowOffsetY = 5
+      ctx.strokeStyle = '#000000'
+      ctx.lineWidth = 18
+      ctx.strokeText(line, 960, y)
+
+      ctx.shadowColor = 'transparent'
+      ctx.fillStyle = '#FFFFFF'
+      ctx.fillText(line, 960, y)
+    }
+    ctx.restore()
+  }
+
+  /**
+   * Resolve encoder arguments for Pass 1 (intermediate or single-pass final).
+   */
+  static async _resolveEncoderArgs(encoder, singlePass) {
+    if (encoder === 'old_cpu' || encoder === 'libx264') {
+      return singlePass
+        ? ['-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'stillimage', '-crf', '21', '-pix_fmt', 'yuv420p']
+        : ['-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '18', '-pix_fmt', 'yuv420p']
+    }
+    const opt = await this.getOptimalH264Encoder(singlePass)
+    return opt.args
+  }
+
+  /**
+   * GPU Shader Renderer (Option 4) for 16:9 landscape scenes via studio/scripts/gpu-kenburns.py.
+   */
+  static async _renderLandscapeWithGpu({
+    pythonBin,
+    imagePath,
+    durationSec,
+    fps,
+    motionType,
+    outputPath,
+    encoderArgs,
+    watermarkPath,
+    watermarkPos,
+    subtitleCues
+  }) {
+    const payload = JSON.stringify({
+      imagePath,
+      durationSec,
+      fps,
+      motionType,
+      outputPath,
+      encoderArgs,
+      watermarkPath: watermarkPath || null,
+      watermarkPos: watermarkPos || null,
+      subtitleCues: subtitleCues || []
+    })
+
+    return new Promise((resolve, reject) => {
+      const args = pythonBin === 'py' ? ['-3', GPU_SCRIPT_PATH] : [GPU_SCRIPT_PATH]
+      const proc = spawn(pythonBin, args)
+      this.activeProcesses.add(proc)
+
+      let stderr = ''
+      proc.stderr.on('data', d => { stderr += d.toString() })
+
+      const timer = setTimeout(() => {
+        try { proc.kill('SIGKILL') } catch (_) {}
+        reject(new Error(`GPU shader render timed out after 45s for ${path.basename(outputPath)}`))
+      }, 45000)
+
+      proc.on('close', (code) => {
+        clearTimeout(timer)
+        this.activeProcesses.delete(proc)
+        if (code === 0) resolve(outputPath)
+        else reject(new Error(`gpu-kenburns exited ${code}: ${stderr.slice(-500)}`))
+      })
+      proc.on('error', (err) => {
+        clearTimeout(timer)
+        this.activeProcesses.delete(proc)
+        reject(err)
+      })
+
+      proc.stdin.end(payload)
+    })
+  }
+
+  /**
+   * Render a 24 fps Sub-Pixel Ken Burns Clip:
+   * - Option 4: Routes 16:9 landscape scenes to GPU shader (moderngl) when available, auto-falling back to Skia.
+   * - Option 1 fixes: Skips wasted bgCanvas blur/draw for 16:9 landscape, pre-scales landscape bitmap once,
+   *   reuses worker canvas, drops unnecessary +faststart on temp clips, fixes backpressure & NVENC -b:v 0.
+   * - Option 2: Optional single-pass compositing of pre-baked watermark + scene subtitles so muxBatch can use -c:v copy.
+   */
+  static async renderSceneClip({
+    imagePath,
+    durationSec,
+    fps = 24,
+    motionIndex = 0,
+    outputPath,
+    encoder = 'auto',
+    engine = 'auto',        // 'auto' | 'gpu' | 'skia'
+    singlePass = false,     // true = encode final G22 quality + composite watermark/subtitles in Pass 1
+    watermarkPath = null,   // pre-baked scaled & faded PNG path
+    watermarkPos = null,    // { x, y } in 1920x1080 coordinates
+    subtitleCues = null     // [{ startSec, endSec, text }] relative to clip start
+  }) {
     const img = await loadImage(imagePath)
     const imgW = img.width
     const imgH = img.height
@@ -109,25 +318,56 @@ export class MotionEngine {
     const isTallStrip = (imgH / imgW) >= 1.35
     const motionType = this.getMotionType(isVertical, isTallStrip, motionIndex)
     const totalFrames = Math.max(24, Math.round(durationSec * fps))
+    const encoderArgs = await this._resolveEncoderArgs(encoder, singlePass)
 
-    const mainCanvas = createCanvas(1920, 1080)
+    // Option 4: Fast GPU shader path for 16:9 landscape scenes
+    if (!isVertical && engine !== 'skia') {
+      const gpu = await this.probeGpuShaderEngine()
+      if (gpu.available) {
+        try {
+          return await this._renderLandscapeWithGpu({
+            pythonBin: gpu.pythonBin,
+            imagePath,
+            durationSec,
+            fps,
+            motionType,
+            outputPath,
+            encoderArgs,
+            watermarkPath: singlePass ? watermarkPath : null,
+            watermarkPos: singlePass ? watermarkPos : null,
+            subtitleCues: singlePass ? subtitleCues : null
+          })
+        } catch (gpuErr) {
+          if (engine === 'gpu') throw gpuErr
+          // Graceful automatic fallback to optimized Skia
+        }
+      } else if (engine === 'gpu') {
+        throw new Error('GPU shader engine (--engine gpu) requested, but Python moderngl/Pillow/numpy is not available.')
+      }
+    }
+
+    const mainCanvas = this._getMainCanvas()
     const ctx = mainCanvas.getContext('2d')
 
-    // 1. Pre-render Ambient Blurred Background ONCE (<5ms)
-    const bgCanvas = createCanvas(1920, 1080)
-    const bgCtx = bgCanvas.getContext('2d')
-    const bgScale = Math.max(1920 / imgW, 1080 / imgH)
-    const bgDrawW = imgW * bgScale
-    const bgDrawH = imgH * bgScale
-    bgCtx.filter = 'blur(48px) brightness(0.60) saturate(1.25)'
-    bgCtx.drawImage(img, (1920 - bgDrawW) / 2, (1080 - bgDrawH) / 2, bgDrawW, bgDrawH)
-    bgCtx.filter = 'none'
+    // 1. Pre-render Ambient Blurred Background ONLY for vertical strips (16:9 landscape covers 100% of frame)
+    let bgCanvas = null
+    if (isVertical) {
+      bgCanvas = this._getBgCanvas()
+      const bgCtx = bgCanvas.getContext('2d')
+      const bgScale = Math.max(1920 / imgW, 1080 / imgH)
+      const bgDrawW = imgW * bgScale
+      const bgDrawH = imgH * bgScale
+      bgCtx.clearRect(0, 0, 1920, 1080)
+      bgCtx.filter = 'blur(48px) brightness(0.60) saturate(1.25)'
+      bgCtx.drawImage(img, (1920 - bgDrawW) / 2, (1080 - bgDrawH) / 2, bgDrawW, bgDrawH)
+      bgCtx.filter = 'none'
 
-    const grad = bgCtx.createRadialGradient(960, 540, 350, 960, 540, 1150)
-    grad.addColorStop(0, 'rgba(0,0,0,0.12)')
-    grad.addColorStop(1, 'rgba(0,0,0,0.82)')
-    bgCtx.fillStyle = grad
-    bgCtx.fillRect(0, 0, 1920, 1080)
+      const grad = bgCtx.createRadialGradient(960, 540, 350, 960, 540, 1150)
+      grad.addColorStop(0, 'rgba(0,0,0,0.12)')
+      grad.addColorStop(1, 'rgba(0,0,0,0.82)')
+      bgCtx.fillStyle = grad
+      bgCtx.fillRect(0, 0, 1920, 1080)
+    }
 
     // 2. Pre-calculate Dimensions & Cached Sprite
     let stripDisplayW = 680
@@ -140,16 +380,15 @@ export class MotionEngine {
     const baseCenterX = isVertical ? (1920 - stripDisplayW) / 2 : 0
     const baseCenterY = (!isTallStrip && isVertical) ? 20 : 0
 
-    // Landscape calculations
+    // Landscape pre-scaled bitmap (scale ONCE at high quality instead of resampling 24x/sec)
     const landScale = Math.max(1920 / imgW, 1080 / imgH) * 1.28
-    const landW = imgW * landScale
-    const landH = imgH * landScale
+    const landW = Math.round(imgW * landScale)
+    const landH = Math.round(imgH * landScale)
     const maxLandScrollX = Math.max(0, landW - 1920)
     const maxLandScrollY = Math.max(0, landH - 1080)
     const landCenterX = (1920 - landW) / 2
     const landCenterY = (1080 - landH) / 2
 
-    // 3. Pre-render Cached Strip Sprite with Drop Shadow ONCE
     const pad = 80
     let spriteCanvas = null
     if (isVertical) {
@@ -163,20 +402,19 @@ export class MotionEngine {
       sCtx.lineWidth = 1.5
       sCtx.strokeStyle = 'rgba(255, 255, 255, 0.10)'
       sCtx.strokeRect(pad, pad, stripDisplayW, stripDisplayH)
-    }
-
-    // 4. Initialize FFmpeg Raw RGBA Pipe with Target Encoder (Old CPU vs New GPU)
-    let encoderArgs = []
-    let resolvedEncoderName = 'libx264'
-    if (encoder === 'old_cpu' || encoder === 'libx264') {
-      encoderArgs = ['-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '18', '-pix_fmt', 'yuv420p']
-      resolvedEncoderName = 'libx264 (CPU Software)'
     } else {
-      const opt = await this.getOptimalH264Encoder()
-      encoderArgs = opt.args
-      resolvedEncoderName = opt.name
+      spriteCanvas = createCanvas(landW, landH)
+      const sCtx = spriteCanvas.getContext('2d')
+      sCtx.imageSmoothingEnabled = true
+      sCtx.imageSmoothingQuality = 'high'
+      sCtx.drawImage(img, 0, 0, landW, landH)
     }
 
+    // Load pre-baked watermark once if single-pass compositing is active
+    const wmImg = (singlePass && watermarkPath) ? await this._loadCachedWatermark(watermarkPath) : null
+    const cues = (singlePass && Array.isArray(subtitleCues) && subtitleCues.length > 0) ? subtitleCues : null
+
+    // 3. Spawn FFmpeg Raw RGBA Pipe (no +faststart on temp clips to avoid double disk write)
     const ffmpeg = spawn('ffmpeg', [
       '-y',
       '-f', 'rawvideo',
@@ -185,7 +423,6 @@ export class MotionEngine {
       '-r', String(fps),
       '-i', '-',
       ...encoderArgs,
-      '-movflags', '+faststart',
       '-r', String(fps),
       outputPath
     ])
@@ -194,7 +431,7 @@ export class MotionEngine {
 
     let ffmpegErr = ''
     ffmpeg.stderr.on('data', d => { ffmpegErr += d.toString() })
-    ffmpeg.stdin.on('error', () => {}) // Suppress EPIPE on early exit
+    ffmpeg.stdin.on('error', () => {})
 
     const pipePromise = new Promise((resolve, reject) => {
       ffmpeg.on('close', code => {
@@ -208,15 +445,19 @@ export class MotionEngine {
       })
     })
 
-    // 5. 100% Constant Uniform Linear Velocity Frame Loop with Stream Backpressure
+    // 4. Constant Uniform Linear Velocity Frame Loop with Proper Backpressure
+    let cueIdx = 0
     for (let i = 0; i < totalFrames; i++) {
       if (ffmpeg.stdin.destroyed) break
       const progress = totalFrames > 1 ? (i / (totalFrames - 1)) : 0
 
-      ctx.drawImage(bgCanvas, 0, 0)
+      if (isVertical) {
+        ctx.drawImage(bgCanvas, 0, 0)
+      }
+
       ctx.save()
       ctx.imageSmoothingEnabled = true
-      ctx.imageSmoothingQuality = 'high'
+      ctx.imageSmoothingQuality = 'medium'
 
       if (isVertical) {
         let curX = baseCenterX
@@ -225,34 +466,27 @@ export class MotionEngine {
 
         if (isTallStrip) {
           if (motionType === 'vertical_glide_up') {
-            // 1. Bottom to Top Constant Glide
             curY = -((1.0 - progress) * maxScrollY)
             curZoom = 1.10 - 0.08 * progress
           } else if (motionType === 'vertical_diagonal_left_to_right') {
-            // 2. Constant Diagonal Glide Down-Right
             curY = -(progress * maxScrollY)
             curX = (baseCenterX - 36) + (progress * 72)
             curZoom = 1.02 + 0.08 * progress
           } else if (motionType === 'vertical_diagonal_right_to_left') {
-            // 3. Constant Diagonal Glide Down-Left
             curY = -(progress * maxScrollY)
             curX = (baseCenterX + 36) - (progress * 72)
             curZoom = 1.02 + 0.08 * progress
           } else if (motionType === 'vertical_zoom_in') {
-            // 4. Constant Glide with Dynamic Push-In
             curY = -(progress * maxScrollY)
             curZoom = 1.00 + 0.14 * progress
           } else if (motionType === 'vertical_zoom_out') {
-            // 5. Constant Glide with Dynamic Pull-Out
             curY = -(progress * maxScrollY)
             curZoom = 1.14 - 0.10 * progress
           } else {
-            // 6. Standard Top to Bottom Constant Linear Glide
             curY = -(progress * maxScrollY)
             curZoom = 1.02 + 0.08 * progress
           }
         } else {
-          // Single vertical panel (All 6 presets actively handled with fluid dual-axis motion)
           if (motionType === 'vertical_glide_down') {
             curY = baseCenterY - (progress * 60)
             curZoom = 1.02 + 0.12 * progress
@@ -287,43 +521,35 @@ export class MotionEngine {
 
         ctx.drawImage(spriteCanvas, curX - pad, curY - pad)
       } else {
-        // Landscape Artwork Cinematic Omni-Directional Modes (Coupled Dual-Axis Pan + Dynamic Zoom)
         let curX = landCenterX
         let curY = landCenterY
         let curZoom = 1.0
 
         if (motionType === 'pan_left_to_right') {
-          // 0. Sweep Left to Right with Continuous Push-In
           curX = -(maxLandScrollX * (1.0 - progress))
           curY = landCenterY + (progress - 0.5) * 36
           curZoom = 1.02 + 0.12 * progress
         } else if (motionType === 'pan_right_to_left') {
-          // 1. Sweep Right to Left with Continuous Push-In
           curX = -(maxLandScrollX * progress)
           curY = landCenterY - (progress - 0.5) * 36
           curZoom = 1.02 + 0.12 * progress
         } else if (motionType === 'pan_top_to_bottom') {
-          // 2. Ascending/Descending Crane Pan with Lateral Pan & Push-In
           curX = landCenterX + (progress - 0.5) * 60
           curY = -(maxLandScrollY * progress)
           curZoom = 1.03 + 0.12 * progress
         } else if (motionType === 'pan_bottom_to_top') {
-          // 3. Bottom to Top Reveal Crane with Lateral Pan & Push-In
           curX = landCenterX - (progress - 0.5) * 60
           curY = -(maxLandScrollY * (1.0 - progress))
           curZoom = 1.03 + 0.12 * progress
         } else if (motionType === 'hero_zoom_in') {
-          // 4. Dramatic Hero Push-In + Upward Drift toward Head/Torso
           curX = landCenterX + (progress - 0.5) * 40
           curY = landCenterY - (progress * (maxLandScrollY * 0.45))
           curZoom = 1.00 + 0.18 * progress
         } else if (motionType === 'hero_zoom_out') {
-          // 5. Cinematic Reveal Pull-Out from Detail to Vista + Lateral Drift
           curX = landCenterX - (progress - 0.5) * 48
           curY = landCenterY + (progress - 0.5) * 36
           curZoom = 1.18 - 0.14 * progress
         } else if (motionType === 'pan_diagonal_sweep') {
-          // 6. Action Diagonal Cleave (Full Dual-Axis Travel + Steady Zoom)
           curX = -(maxLandScrollX * (1.0 - progress))
           curY = -(maxLandScrollY * (1.0 - progress))
           curZoom = 1.04 + 0.14 * progress
@@ -339,25 +565,34 @@ export class MotionEngine {
           ctx.translate(-960, -540)
         }
 
-        ctx.drawImage(img, curX, curY, landW, landH)
+        ctx.drawImage(spriteCanvas, curX, curY)
       }
 
       ctx.restore()
+
+      // Single-pass compositing: pre-baked watermark + active SRT subtitle
+      if (wmImg && watermarkPos) {
+        ctx.drawImage(wmImg, watermarkPos.x, watermarkPos.y)
+      }
+      if (cues) {
+        const t = i / fps
+        while (cueIdx < cues.length && cues[cueIdx].endSec <= t) cueIdx++
+        if (cueIdx < cues.length && cues[cueIdx].startSec <= t && t < cues[cueIdx].endSec) {
+          this._drawSubtitle(ctx, cues[cueIdx].text)
+        }
+      }
 
       const frameData = mainCanvas.data()
       if (!ffmpeg.stdin.destroyed) {
         const canWrite = ffmpeg.stdin.write(frameData)
         if (!canWrite && !ffmpeg.stdin.destroyed) {
           await new Promise((resolve) => {
-            let timer = null
             const finish = () => {
-              if (timer) clearTimeout(timer)
               ffmpeg.stdin.removeListener('drain', finish)
               ffmpeg.removeListener('close', finish)
               ffmpeg.removeListener('error', finish)
               resolve()
             }
-            timer = setTimeout(finish, 1500)
             ffmpeg.stdin.once('drain', finish)
             ffmpeg.once('close', finish)
             ffmpeg.once('error', finish)
@@ -380,6 +615,6 @@ export class MotionEngine {
   }
 
   static async closeBrowser() {
-    // No-op for backwards compatibility: native Skia has zero browser instances
+    // No-op for backwards compatibility: native Skia/GPU has zero browser instances
   }
 }

@@ -1,19 +1,20 @@
 /**
  * Headless Multi-Core + GPU Batch Video Compiler (`studio/scripts/fast-compile.mjs`)
  *
- * Runs outside Express/Vite UI using Node `worker_threads` for parallel C++ Skia
- * (`@napi-rs/canvas`) rendering via `MotionEngine` and NVIDIA `h264_nvenc` for
- * Step 6 batch muxing, then calls `VideoService.stitchBatches()` for lossless
- * `-c copy` master assembly.
- *
- * Preserves 100% visual, motion, subtitle, watermark, and audio DSP parity with
- * `VideoService.compileEpisodeVideo()`.
+ * Upgraded Unified Architecture (Option 1 + Option 2 + Option 4):
+ * - Single-Pass Composite Default (`-c:v copy` muxing, zero double-encode loss) with `--libass` 2-pass opt-out.
+ * - GPU Shader Ken Burns Renderer (`studio/scripts/gpu-kenburns.py`) for 16:9 landscape scenes with auto Skia fallback.
+ * - Single-Pass Episode Audio Mastering (BGM + sidechaincompress + loudnorm run ONCE in parallel with Batch 01).
+ * - Pre-baked watermark PNG via `sharp` (zero per-frame scale/colorchannelmixer overhead).
+ * - Overlapped Producer-Consumer pipeline (renders Batch N+1 while Batch N muxes).
+ * - NVENC concurrency semaphore (`--nvenc-sessions`, default 3) preventing consumer GPU session-cap CPU fallbacks.
  */
 
 import fs from 'fs/promises'
 import fsSync from 'fs'
 import path from 'path'
 import os from 'os'
+import crypto from 'crypto'
 import { fileURLToPath } from 'url'
 import { spawn } from 'child_process'
 import readline from 'node:readline'
@@ -34,7 +35,7 @@ const projectRoot = path.resolve(__dirname, '../../')
 const franchisesDir = path.resolve(projectRoot, '01_Franchises')
 
 // ============================================================================
-// WORKER THREAD ENTRYPOINT: Parallel C++ Skia + NVENC Clip Renderer
+// WORKER THREAD ENTRYPOINT: Parallel GPU Shader / Skia + NVENC Clip Renderer
 // ============================================================================
 if (!isMainThread) {
   const renderTask = async (task) => {
@@ -45,7 +46,13 @@ if (!isMainThread) {
       clipPath,
       cachedClipPath,
       fresh,
-      tag
+      tag,
+      encoder,
+      engine,
+      singlePass,
+      watermarkPath,
+      watermarkPos,
+      subtitleCues
     } = task
 
     const fps = 24
@@ -72,6 +79,7 @@ if (!isMainThread) {
     }
 
     const start = Date.now()
+    const targetEncoder = encoder || 'new_gpu'
     try {
       await MotionEngine.renderSceneClip({
         imagePath,
@@ -79,18 +87,27 @@ if (!isMainThread) {
         fps,
         motionIndex,
         outputPath: clipPath,
-        encoder: 'new_gpu'
+        encoder: targetEncoder,
+        engine: engine || 'auto',
+        singlePass: Boolean(singlePass),
+        watermarkPath: watermarkPath || null,
+        watermarkPos: watermarkPos || null,
+        subtitleCues: subtitleCues || null
       })
     } catch (err) {
-      // Retry once with index 0 and CPU fallback if NVENC session cap is hit
-      const fallbackEncoder = /nvenc|session|memory|resource/i.test(err.message) ? 'old_cpu' : 'new_gpu'
+      const fallbackEncoder = /nvenc|session|memory|resource/i.test(err.message) ? 'old_cpu' : targetEncoder
       await MotionEngine.renderSceneClip({
         imagePath,
         durationSec,
         fps,
         motionIndex: fallbackEncoder === 'new_gpu' ? 0 : motionIndex,
         outputPath: clipPath,
-        encoder: fallbackEncoder
+        encoder: fallbackEncoder,
+        engine: 'skia',
+        singlePass: Boolean(singlePass),
+        watermarkPath: watermarkPath || null,
+        watermarkPos: watermarkPos || null,
+        subtitleCues: subtitleCues || null
       })
     }
 
@@ -118,11 +135,36 @@ if (!isMainThread) {
 // ============================================================================
 // MAIN THREAD HELPERS
 // ============================================================================
+class AsyncSemaphore {
+  constructor(max) {
+    this.max = Math.max(1, max)
+    this.active = 0
+    this.waiters = []
+  }
+
+  async run(fn) {
+    if (this.active >= this.max) {
+      await new Promise(resolve => this.waiters.push(resolve))
+    }
+    this.active++
+    try {
+      return await fn()
+    } finally {
+      this.active--
+      const next = this.waiters.shift()
+      if (next) next()
+    }
+  }
+}
+
 const parseCliArgs = (argv) => {
   const args = argv.slice(2)
   const positional = []
   const opts = {
     workers: Math.min(6, Math.max(2, os.cpus().length - 2)),
+    nvencSessions: 3,
+    engine: 'auto', // 'auto' | 'gpu' | 'skia'
+    singlePass: true,
     batches: null,
     actNumber: null,
     skipExisting: false,
@@ -145,6 +187,15 @@ const parseCliArgs = (argv) => {
     const a = args[i]
     if (a === '--workers' && args[i + 1]) {
       opts.workers = Math.max(1, Math.min(10, parseInt(args[++i], 10) || 4))
+    } else if (a === '--nvenc-sessions' && args[i + 1]) {
+      opts.nvencSessions = Math.max(1, Math.min(8, parseInt(args[++i], 10) || 3))
+    } else if (a === '--engine' && args[i + 1]) {
+      const val = String(args[++i]).toLowerCase()
+      if (['auto', 'gpu', 'skia'].includes(val)) opts.engine = val
+    } else if (a === '--libass' || a === '--two-pass') {
+      opts.singlePass = false
+    } else if (a === '--single-pass') {
+      opts.singlePass = true
     } else if ((a === '--batch' || a === '--batches') && args[i + 1]) {
       opts.batches = parseBatchSpec(args[++i])
     } else if (a === '--act' && args[i + 1]) {
@@ -183,9 +234,6 @@ const parseCliArgs = (argv) => {
   return { positional, opts }
 }
 
-/**
- * Parse 1-based batch specification like "3", "1,3,5", or "1-4,7" into 0-based indices.
- */
 const parseBatchSpec = (spec) => {
   const indices = new Set()
   for (const part of String(spec).split(',')) {
@@ -205,9 +253,6 @@ const parseBatchSpec = (spec) => {
   return Array.from(indices).sort((a, b) => a - b)
 }
 
-/**
- * Resolve exact or unambiguous prefix folder name inside parentDir.
- */
 const resolveFolder = async (parentDir, query, label) => {
   const entries = await fs.readdir(parentDir, { withFileTypes: true })
   const dirs = entries.filter(e => e.isDirectory()).map(e => e.name)
@@ -228,9 +273,6 @@ const resolveFolder = async (parentDir, query, label) => {
   throw new Error(`${label} "${query}" not found in ${parentDir}`)
 }
 
-/**
- * Persistent worker pool reusing worker_threads across all clips and batches.
- */
 class ClipWorkerPool {
   constructor(size) {
     this.size = size
@@ -287,18 +329,13 @@ const CPU_MUX_ENCODER = {
   args: ['-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'stillimage', '-crf', '22', '-pix_fmt', 'yuv420p']
 }
 
-/**
- * Probe the best quality/compression VBR H.264 mux encoder on this host:
- * NVIDIA NVENC (VBR CQ 24) -> CPU libx264 (veryfast stillimage CRF 22).
- * Excludes fixed-bitrate h264_mf (-b:v 8M) from Step 6 so 9:16 and 16:9 masters stay compact.
- */
 const detectMuxEncoder = async (cpuOnly = false) => {
   if (cpuOnly) return CPU_MUX_ENCODER
   const candidates = [
     {
       name: 'h264_nvenc',
-      label: 'GPU h264_nvenc (VBR CQ 24)',
-      args: ['-c:v', 'h264_nvenc', '-preset', 'p4', '-rc', 'vbr', '-cq', '24', '-b:v', '0', '-pix_fmt', 'yuv420p']
+      label: 'GPU h264_nvenc (p2 VBR CQ 22)',
+      args: ['-c:v', 'h264_nvenc', '-preset', 'p2', '-rc', 'vbr', '-cq', '22', '-b:v', '0', '-pix_fmt', 'yuv420p']
     }
   ]
 
@@ -332,8 +369,7 @@ const resolveBeatImagePath = (tag, globalBeatIdx, existingFiles, imagesDir) => {
   return path.join(imagesDir, filename)
 }
 
-const buildBatchSrt = async (srtPath, batchStartTime, batchDuration, outSrtPath) => {
-  const rawCues = await VideoService.parseSrtCues(srtPath)
+const buildBatchSrt = async (rawCues, batchStartTime, batchDuration, outSrtPath) => {
   const formatTm = (sec) => {
     const h = String(Math.floor(sec / 3600)).padStart(2, '0')
     const m = String(Math.floor((sec % 3600) / 60)).padStart(2, '0')
@@ -353,7 +389,33 @@ const buildBatchSrt = async (srtPath, batchStartTime, batchDuration, outSrtPath)
   await fs.writeFile(outSrtPath, batchCues.join('\n\n'), 'utf-8')
 }
 
-const computeWatermarkLayout = async (targetBeats, existingFiles, imagesDir, watermarkPosition) => {
+const sliceSceneSubtitles = (rawCues, startTime, endTime) => {
+  if (!Array.isArray(rawCues) || rawCues.length === 0) return []
+  const dur = Math.max(0.1, endTime - startTime)
+  return rawCues
+    .filter(c => c.endSec > startTime && c.startSec < endTime)
+    .map(c => ({
+      startSec: Number(Math.max(0, c.startSec - startTime).toFixed(3)),
+      endSec: Number(Math.min(dur, Math.max(0.05, c.endSec - startTime)).toFixed(3)),
+      text: c.text
+    }))
+}
+
+/**
+ * Pre-bake watermark ONCE per episode with sharp (scaled + opacity baked into alpha).
+ * Returns { bakedPath, pos: { x, y }, overlayExpr, signature }.
+ */
+const prepareBakedWatermark = async ({ targetBeats, existingFiles, imagesDir, opts, tmpDir }) => {
+  if (!opts.watermark) return null
+
+  const brandDir = path.resolve(projectRoot, 'assets/brand')
+  let sourcePath = null
+  const t = path.join(brandDir, 'recap_runic_logo_transparent.png')
+  const d = path.join(brandDir, 'recap_runic_logo.jpg')
+  if (fsSync.existsSync(t)) sourcePath = t
+  else if (fsSync.existsSync(d)) sourcePath = d
+  if (!sourcePath) return null
+
   let isVerticalDeck = false
   if (targetBeats.length > 0 && existingFiles.length > 0) {
     const samplePath = resolveBeatImagePath(targetBeats[0].tag, 0, existingFiles, imagesDir)
@@ -366,49 +428,59 @@ const computeWatermarkLayout = async (targetBeats, existingFiles, imagesDir, wat
   }
 
   const watermarkScale = isVerticalDeck ? 200 : 240
-  let overlayExpr = 'W-w-36:36'
+  const safeOpacity = Math.max(0.05, Math.min(1.0, Number(opts.watermarkOpacity) || 0.20))
+
+  // Pre-scale & bake opacity into RGBA alpha channel ONCE
+  const { data, info } = await sharp(sourcePath)
+    .resize({ width: watermarkScale })
+    .ensureAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true })
+
+  for (let i = 3; i < data.length; i += 4) {
+    data[i] = Math.round(data[i] * safeOpacity)
+  }
+
+  const bakedPath = path.join(tmpDir, `wm_baked_${watermarkScale}_${Math.round(safeOpacity * 100)}.png`)
+  await sharp(data, { raw: { width: info.width, height: info.height, channels: 4 } })
+    .png()
+    .toFile(bakedPath)
+
+  const w = info.width
+  const h = info.height
+  const W = 1920
+  const H = 1080
+  let x = W - w - 36
+  let y = 36
 
   if (isVerticalDeck) {
     const stripW = 680
-    const stripLeft = `(W-${stripW})/2`
-    const stripRight = `(W+${stripW})/2`
-    if (watermarkPosition === 'top_left') overlayExpr = `${stripLeft}+20:36`
-    else if (watermarkPosition === 'bottom_right') overlayExpr = `${stripRight}-w-20:H-h-36`
-    else if (watermarkPosition === 'bottom_left') overlayExpr = `${stripLeft}+20:H-h-36`
-    else if (watermarkPosition === 'custom_user') overlayExpr = `${stripLeft}+${stripW}*0.65-w/2:H*0.75-h/2`
-    else if (watermarkPosition === 'center') overlayExpr = '(W-w)/2:(H-h)/2'
-    else overlayExpr = `${stripRight}-w-20:36`
+    const stripLeft = (W - stripW) / 2
+    const stripRight = (W + stripW) / 2
+    if (opts.watermarkPosition === 'top_left') { x = stripLeft + 20; y = 36 }
+    else if (opts.watermarkPosition === 'bottom_right') { x = stripRight - w - 20; y = H - h - 36 }
+    else if (opts.watermarkPosition === 'bottom_left') { x = stripLeft + 20; y = H - h - 36 }
+    else if (opts.watermarkPosition === 'custom_user') { x = stripLeft + stripW * 0.65 - w / 2; y = H * 0.75 - h / 2 }
+    else if (opts.watermarkPosition === 'center') { x = (W - w) / 2; y = (H - h) / 2 }
+    else { x = stripRight - w - 20; y = 36 }
   } else {
-    if (watermarkPosition === 'top_left') overlayExpr = '36:36'
-    else if (watermarkPosition === 'bottom_right') overlayExpr = 'W-w-36:H-h-36'
-    else if (watermarkPosition === 'bottom_left') overlayExpr = '36:H-h-36'
-    else if (watermarkPosition === 'custom_user') overlayExpr = 'W*0.65-w/2:H*0.75-h/2'
-    else if (watermarkPosition === 'center') overlayExpr = '(W-w)/2:(H-h)/2'
+    if (opts.watermarkPosition === 'top_left') { x = 36; y = 36 }
+    else if (opts.watermarkPosition === 'bottom_right') { x = W - w - 36; y = H - h - 36 }
+    else if (opts.watermarkPosition === 'bottom_left') { x = 36; y = H - h - 36 }
+    else if (opts.watermarkPosition === 'custom_user') { x = W * 0.65 - w / 2; y = H * 0.75 - h / 2 }
+    else if (opts.watermarkPosition === 'center') { x = (W - w) / 2; y = (H - h) / 2 }
   }
 
-  return { watermarkScale, overlayExpr }
+  const pos = { x: Math.round(x), y: Math.round(y) }
+  const signature = `wm_${watermarkScale}_${Math.round(safeOpacity * 100)}_${opts.watermarkPosition}`
+  return { bakedPath, pos, overlayExpr: `${pos.x}:${pos.y}`, signature }
 }
 
-const muxBatch = async ({
-  franchiseId,
-  episodeId,
-  batchCode,
-  concatListPath,
-  masterAudioPath,
-  batchStartTime,
-  batchDuration,
-  effectiveSrtPath,
-  targetBeats,
-  existingFiles,
-  imagesDir,
-  targetVideoPath,
-  opts,
-  muxEncoder
-}) => {
-  const cleanTempSrt = path.join(os.tmpdir(), `sub_${franchiseId}_${episodeId}_${batchCode}_${Date.now()}.srt`)
-  await fs.copyFile(effectiveSrtPath, cleanTempSrt).catch(() => {})
-  const safeSrtPath = cleanTempSrt.replace(/\\/g, '/').replace(/:/g, '\\:')
-
+/**
+ * Option 1: Master full-episode audio (BGM + sidechaincompress + loudnorm) ONCE in parallel
+ * with Batch 01 rendering, eliminating per-batch 192kHz loudnorm CPU stalls and loudness seams.
+ */
+const prepareEpisodeAudio = async ({ masterAudioPath, opts, outAudioPath }) => {
   const bgmDir = path.resolve(projectRoot, 'assets/audio/bgm')
   let bgmPath = null
   if (opts.bgmTrack && opts.bgmTrack !== 'none') {
@@ -416,54 +488,119 @@ const muxBatch = async ({
     if (fsSync.existsSync(candidate)) bgmPath = candidate
   }
 
-  const brandDir = path.resolve(projectRoot, 'assets/brand')
-  let watermarkPath = null
-  if (opts.watermark) {
-    const t = path.join(brandDir, 'recap_runic_logo_transparent.png')
-    const d = path.join(brandDir, 'recap_runic_logo.jpg')
-    if (fsSync.existsSync(t)) watermarkPath = t
-    else if (fsSync.existsSync(d)) watermarkPath = d
-  }
-
-  const { watermarkScale, overlayExpr } = await computeWatermarkLayout(
-    targetBeats,
-    existingFiles,
-    imagesDir,
-    opts.watermarkPosition
-  )
-  const safeOpacity = Math.max(0.05, Math.min(1.0, Number(opts.watermarkOpacity) || 0.20))
-  const subStyle = "force_style='FontSize=20,FontName=Arial,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=2.5,Shadow=1.5,Alignment=2,MarginV=42'"
-
-  let nextInputIdx = 2
-  const bgmInputIdx = bgmPath ? nextInputIdx++ : null
-  const watermarkInputIdx = watermarkPath ? nextInputIdx++ : null
-
   const filterParts = []
-  if (opts.burnSubtitles) {
-    if (watermarkPath) {
-      filterParts.push(`[0:v]subtitles='${safeSrtPath}':${subStyle}[v_sub]`)
-      filterParts.push(`[${watermarkInputIdx}:v]scale=${watermarkScale}:-1,format=rgba,colorchannelmixer=aa=${safeOpacity}[wm_faded]`)
-      filterParts.push(`[v_sub][wm_faded]overlay=${overlayExpr}:format=auto[v]`)
-    } else {
-      filterParts.push(`[0:v]subtitles='${safeSrtPath}':${subStyle}[v]`)
-    }
-  } else if (watermarkPath) {
-    filterParts.push(`[0:v]null[v_sub]`)
-    filterParts.push(`[${watermarkInputIdx}:v]scale=${watermarkScale}:-1,format=rgba,colorchannelmixer=aa=${safeOpacity}[wm_faded]`)
-    filterParts.push(`[v_sub][wm_faded]overlay=${overlayExpr}:format=auto[v]`)
-  } else {
-    filterParts.push(`[0:v]null[v]`)
-  }
-
   if (bgmPath) {
     const calibratedGain = (Number.isFinite(Number(opts.bgmVolume)) ? Number(opts.bgmVolume) : -22) + 33
     const gainStr = calibratedGain >= 0 ? `+${calibratedGain}` : `${calibratedGain}`
-    filterParts.push(`[1:a]volume=1.0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asplit=2[vo_main][vo_sc]`)
-    filterParts.push(`[${bgmInputIdx}:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,volume=${gainStr}dB[bgm_base]`)
+    filterParts.push(`[0:a]volume=1.0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asplit=2[vo_main][vo_sc]`)
+    filterParts.push(`[1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,volume=${gainStr}dB[bgm_base]`)
     filterParts.push(`[bgm_base][vo_sc]sidechaincompress=threshold=0.08:ratio=2.5:attack=15:release=320:link=average[bgm_ducked]`)
     filterParts.push(`[vo_main][bgm_ducked]amix=inputs=2:duration=first:dropout_transition=2:normalize=false,loudnorm=I=-14:TP=-1.5:LRA=7[aout]`)
   } else {
-    filterParts.push(`[1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,loudnorm=I=-14:TP=-1.5:LRA=7[aout]`)
+    filterParts.push(`[0:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,loudnorm=I=-14:TP=-1.5:LRA=7[aout]`)
+  }
+
+  const args = ['-y', '-i', masterAudioPath.replace(/\\/g, '/')]
+  if (bgmPath) args.push('-stream_loop', '-1', '-i', bgmPath.replace(/\\/g, '/'))
+  args.push(
+    '-filter_complex', filterParts.join(';'),
+    '-map', '[aout]',
+    '-c:a', 'aac',
+    '-b:a', '192k',
+    '-ar', '48000',
+    '-ac', '2',
+    '-shortest',
+    outAudioPath.replace(/\\/g, '/')
+  )
+
+  return new Promise((resolve, reject) => {
+    let stderr = ''
+    const proc = spawn('ffmpeg', args, { cwd: projectRoot })
+    proc.stderr.on('data', d => { stderr += d.toString() })
+    proc.on('close', (code) => {
+      if (code === 0) resolve(outAudioPath)
+      else reject(new Error(`Episode audio pre-mix failed (${code}): ${stderr.slice(-600)}`))
+    })
+    proc.on('error', reject)
+  })
+}
+
+/**
+ * Option 2 Fast Mux: Zero video re-encoding (`-c:v copy`) + pre-mastered audio slice (`-c:a copy`).
+ */
+const muxBatchSinglePass = async ({
+  concatListPath,
+  masteredAudioPath,
+  batchStartTime,
+  batchDuration,
+  targetVideoPath
+}) => {
+  const args = [
+    '-y',
+    '-f', 'concat',
+    '-safe', '0',
+    '-i', concatListPath.replace(/\\/g, '/'),
+    '-ss', String(batchStartTime),
+    '-t', String(batchDuration),
+    '-i', masteredAudioPath.replace(/\\/g, '/'),
+    '-map', '0:v:0',
+    '-map', '1:a:0',
+    '-c:v', 'copy',
+    '-c:a', 'copy',
+    '-movflags', '+faststart',
+    '-shortest',
+    targetVideoPath.replace(/\\/g, '/')
+  ]
+
+  return new Promise((resolve, reject) => {
+    let stderr = ''
+    const proc = spawn('ffmpeg', args, { cwd: projectRoot })
+    proc.stderr.on('data', d => { stderr += d.toString() })
+    proc.on('close', (code) => {
+      if (code === 0) resolve()
+      else reject(new Error(`Single-pass stream-copy mux failed (${code}): ${stderr.slice(-600)}`))
+    })
+    proc.on('error', reject)
+  })
+}
+
+/**
+ * Option 1 Two-Pass Mux (used when `--libass` is passed):
+ * Uses pre-baked watermark PNG (no -loop 1 per-frame scale/fade) and pre-mastered episode audio (`-c:a copy`).
+ */
+const muxBatchTwoPass = async ({
+  franchiseId,
+  episodeId,
+  batchCode,
+  concatListPath,
+  masteredAudioPath,
+  batchStartTime,
+  batchDuration,
+  effectiveSrtPath,
+  bakedWatermark,
+  targetVideoPath,
+  opts,
+  muxEncoder
+}) => {
+  const cleanTempSrt = path.join(os.tmpdir(), `sub_${franchiseId}_${episodeId}_${batchCode}_${Date.now()}.srt`)
+  if (opts.burnSubtitles && effectiveSrtPath) {
+    await fs.copyFile(effectiveSrtPath, cleanTempSrt).catch(() => {})
+  }
+  const safeSrtPath = cleanTempSrt.replace(/\\/g, '/').replace(/:/g, '\\:')
+  const subStyle = "force_style='FontSize=20,FontName=Arial,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=2.5,Shadow=1.5,Alignment=2,MarginV=42'"
+
+  const filterParts = []
+  if (opts.burnSubtitles) {
+    if (bakedWatermark) {
+      filterParts.push(`[0:v]subtitles='${safeSrtPath}':${subStyle}[v_sub]`)
+      filterParts.push(`[v_sub][2:v]overlay=${bakedWatermark.overlayExpr}:format=auto:eof_action=repeat[v]`)
+    } else {
+      filterParts.push(`[0:v]subtitles='${safeSrtPath}':${subStyle}[v]`)
+    }
+  } else if (bakedWatermark) {
+    filterParts.push(`[0:v][2:v]overlay=${bakedWatermark.overlayExpr}:format=auto:eof_action=repeat[v]`)
+  } else {
+    filterParts.push(`[0:v]null[v]`)
   }
 
   const ffmpegArgs = [
@@ -473,10 +610,9 @@ const muxBatch = async ({
     '-i', concatListPath.replace(/\\/g, '/'),
     '-ss', String(batchStartTime),
     '-t', String(batchDuration),
-    '-i', masterAudioPath.replace(/\\/g, '/')
+    '-i', masteredAudioPath.replace(/\\/g, '/')
   ]
-  if (bgmPath) ffmpegArgs.push('-stream_loop', '-1', '-i', bgmPath.replace(/\\/g, '/'))
-  if (watermarkPath) ffmpegArgs.push('-loop', '1', '-i', watermarkPath.replace(/\\/g, '/'))
+  if (bakedWatermark) ffmpegArgs.push('-i', bakedWatermark.bakedPath.replace(/\\/g, '/'))
 
   const videoEncoderArgs = (muxEncoder && Array.isArray(muxEncoder.args))
     ? muxEncoder.args
@@ -485,14 +621,11 @@ const muxBatch = async ({
   ffmpegArgs.push(
     '-filter_complex', filterParts.join(';'),
     '-map', '[v]',
-    '-map', '[aout]',
+    '-map', '1:a:0',
     ...videoEncoderArgs,
     '-movflags', '+faststart',
     '-r', '24',
-    '-c:a', 'aac',
-    '-b:a', '192k',
-    '-ar', '48000',
-    '-ac', '2',
+    '-c:a', 'copy',
     '-shortest',
     targetVideoPath.replace(/\\/g, '/')
   )
@@ -833,6 +966,7 @@ const runInteractiveWizard = async (opts) => {
   }
 }
 
+
 const printUsage = () => {
   console.log(`
 Usage:
@@ -843,26 +977,28 @@ Usage:
 Examples:
   node studio/scripts/fast-compile.mjs
   node studio/scripts/fast-compile.mjs Series_07 EP07
-  node studio/scripts/fast-compile.mjs Series_07 --act 2
-  node studio/scripts/fast-compile.mjs Series_07_The_Obsidian_Spellsword EP07_The_Heresy_Summons_and_The_Frozen_Spire --skip-existing
-  node studio/scripts/fast-compile.mjs Series_07 EP07 --batches 1-4 --workers 6
-  node studio/scripts/fast-compile.mjs Series_07 EP07 --dry-run
+  node studio/scripts/fast-compile.mjs Series_07 EP07 --nvenc-sessions 5 --workers 6
+  node studio/scripts/fast-compile.mjs Series_07 EP07 --libass
+  node studio/scripts/fast-compile.mjs Series_07 EP07 --engine skia
 
 Options:
-  --act N           Compile & stitch all episodes in Act N + auto-update YouTube_ActN_Launch_Package.md
-  --workers N       Parallel Skia worker threads (default: 6, max: 10)
-  --batch SPEC      1-based batch index/range/list (e.g. 1, 1-4, 2,5,8)
-  --skip-existing   Skip batches whose Preview MP4 is newer than all source images
-  --fresh           Purge clip_cache and existing Batch Preview MP4s before compiling
-  --with-audio      Auto-generate Edge-TTS audio & SRT if missing (or with --fresh), then compile
-  --cpu-mux         Use CPU libx264 for final batch mux instead of GPU h264_nvenc
-  --no-stitch       Compile batch previews only; skip lossless Master stitch
-  --no-subtitles    Skip burning SRT subtitles
-  --no-watermark    Skip brand watermark overlay
-  --no-kenburns     Disable motion index cycling (motionIndex=0)
-  --bgm FILE        BGM filename in assets/audio/bgm/ or "none" (default: 01_Catacombs_SubBass_Drone.mp3)
-  --bgm-vol DB      BGM volume offset in dB (default: -22)
-  --dry-run         Validate audio, timeline, images, and cache hits without rendering
+  --act N              Compile & stitch all episodes in Act N + auto-update launch package
+  --workers N          Parallel worker threads (default: min(6, cpus-2), max: 10)
+  --nvenc-sessions N   Max concurrent NVENC encodes (default: 3, max: 8)
+  --engine MODE        Renderer engine: auto | gpu | skia (default: auto)
+  --libass / --two-pass Use 2-pass FFmpeg libass subtitle burn instead of single-pass -c:v copy
+  --batch SPEC         1-based batch index/range/list (e.g. 1, 1-4, 2,5,8)
+  --skip-existing      Skip batches whose Preview MP4 is newer than all source images
+  --fresh              Purge clip_cache and existing Batch Preview MP4s before compiling
+  --with-audio         Auto-generate Edge-TTS audio & SRT if missing (or stale), then compile
+  --cpu-mux            Use CPU libx264 instead of GPU h264_nvenc
+  --no-stitch          Compile batch previews only; skip lossless Master stitch
+  --no-subtitles       Skip burning SRT subtitles
+  --no-watermark       Skip brand watermark overlay
+  --no-kenburns        Disable motion index cycling (motionIndex=0)
+  --bgm FILE           BGM filename in assets/audio/bgm/ or "none"
+  --bgm-vol DB         BGM volume offset in dB (default: -22)
+  --dry-run            Validate audio, timeline, images, and cache hits without rendering
 `.trim())
 }
 
@@ -878,12 +1014,12 @@ if (isMainThread) {
   }
 
   const compileEpisode = async (franchiseId, episodeId) => {
-
     const imagesDir = ImageService.getImagesDir(franchiseId, episodeId)
     const audioDir = TtsService.getAudioDir(franchiseId, episodeId)
     const subtitlesDir = TtsService.getSubtitlesDir(franchiseId, episodeId)
     const videoDir = VideoService.getVideoDir(franchiseId, episodeId)
     const clipCacheDir = path.resolve(projectRoot, '.tmp', 'clip_cache', franchiseId, episodeId)
+    const epTmpDir = path.resolve(projectRoot, '.tmp', `ep_build_${franchiseId}_${episodeId}_${Date.now()}`)
 
     const masterAudioPath = path.join(audioDir, '01_Episode_Master.mp3')
     const srtPath = path.join(subtitlesDir, '01_Episode_Subtitles.srt')
@@ -921,188 +1057,266 @@ if (isMainThread) {
       throw new Error(`No valid batches matched. Episode has ${totalBatches} batches (${fullBeats.length} cuts).`)
     }
 
-    const muxEncoder = await detectMuxEncoder(opts.cpuMux)
+    const hasSrt = fsSync.existsSync(srtPath)
+    const rawSrtCues = (opts.burnSubtitles && hasSrt)
+      ? await VideoService.parseSrtCues(srtPath).catch(() => [])
+      : []
+
+    const [muxEncoder, gpuProbe] = await Promise.all([
+      detectMuxEncoder(opts.cpuMux),
+      opts.engine === 'skia' ? Promise.resolve({ available: false }) : MotionEngine.probeGpuShaderEngine()
+    ])
+    const resolvedEngineLabel = opts.engine === 'skia'
+      ? 'Skia CPU (forced)'
+      : (gpuProbe.available ? 'GPU Shader (moderngl) + Skia fallback' : 'Optimized Skia (install moderngl for GPU shader)')
 
     console.log('════════════════════════════════════════════════════════════════')
-    console.log('⚡ MANHWA FAST-COMPILE CLI (Worker Threads + Hardware Mux)')
+    console.log('⚡ MANHWA FAST-COMPILE V2 (Single-Pass + GPU Shader + Pipelined)')
     console.log('════════════════════════════════════════════════════════════════')
     console.log(`Franchise : ${franchiseId}`)
     console.log(`Episode   : ${episodeId}`)
     console.log(`Images    : ${imgFilesOnly.length} files | Timeline Cuts: ${fullBeats.length} (${totalBatches} batches)`)
-    console.log(`Audio     : ${totalDuration.toFixed(1)}s | SRT: ${fsSync.existsSync(srtPath) ? 'OK' : 'MISSING'}`)
-    console.log(`Workers   : ${opts.workers} parallel Skia threads | Step-6 Mux: ${muxEncoder.label}`)
+    console.log(`Audio     : ${totalDuration.toFixed(1)}s | SRT: ${hasSrt ? `${rawSrtCues.length} cues` : 'MISSING'}`)
+    console.log(`Engine    : ${resolvedEngineLabel}`)
+    console.log(`Mode      : ${opts.singlePass ? 'Single-Pass Composite (-c:v copy mux)' : `Two-Pass libass (${muxEncoder.label})`}`)
+    console.log(`Workers   : ${opts.workers} threads | NVENC Cap: ${opts.nvencSessions} concurrent sessions`)
     console.log(`Batches   : ${targetBatchIndices.map(b => String(b + 1).padStart(2, '0')).join(', ')}`)
     console.log('════════════════════════════════════════════════════════════════')
 
-    if (opts.dryRun) {
-      let cacheHits = 0
-      for (const bIdx of targetBatchIndices) {
-        const start = bIdx * batchSize
-        const slice = fullBeats.slice(start, start + batchSize)
-        for (let i = 0; i < slice.length; i++) {
-          const beat = slice[i]
-          const globalIdx = start + i
-          const cacheKey = `${beat.tag}_f${beat.frames}_m${opts.kenBurns ? globalIdx : 0}_sp20.mp4`
-          if (fsSync.existsSync(path.join(clipCacheDir, cacheKey))) cacheHits++
-        }
-      }
-      console.log(`Dry-run complete: ${cacheHits} cached clips available. Ready to compile.`)
-      return
+    const makeCacheKey = (beat, globalIdx, sceneCues, wmSig) => {
+      const base = `${beat.tag}_f${beat.frames}_m${opts.kenBurns ? globalIdx : 0}`
+      if (!opts.singlePass) return `${base}_2p.mp4`
+      const cueHash = crypto
+        .createHash('sha1')
+        .update(JSON.stringify({ sceneCues, wmSig: wmSig || 'none' }))
+        .digest('hex')
+        .slice(0, 8)
+      return `${base}_1p2_${cueHash}.mp4`
     }
 
     await fs.mkdir(videoDir, { recursive: true })
     await fs.mkdir(clipCacheDir, { recursive: true })
-
-    if (opts.fresh) {
-      console.log('Purging clip_cache and existing Batch Preview MP4s (--fresh)...')
-      await fs.rm(clipCacheDir, { recursive: true, force: true })
-      await fs.mkdir(clipCacheDir, { recursive: true })
-      const vFiles = await fs.readdir(videoDir)
-      for (const vf of vFiles) {
-        if (vf.startsWith('01_Episode_Batch_') && vf.endsWith('.mp4')) {
-          await fs.unlink(path.join(videoDir, vf)).catch(() => {})
-        }
-      }
-    }
-
-    const pool = new ClipWorkerPool(opts.workers)
+    await fs.mkdir(epTmpDir, { recursive: true })
 
     try {
-      for (const bIdx of targetBatchIndices) {
-        const batchCode = String(bIdx + 1).padStart(2, '0')
-        const batchStartWall = Date.now()
-        const outputFilename = `01_Episode_Batch_${batchCode}_Preview.mp4`
-        const targetVideoPath = path.join(videoDir, outputFilename)
+      const bakedWatermark = await prepareBakedWatermark({
+        targetBeats: fullBeats,
+        existingFiles: existingImages,
+        imagesDir,
+        opts,
+        tmpDir: epTmpDir
+      })
 
-        if (opts.skipExisting && await isBatchUpToDate(videoDir, batchCode, bIdx, fullBeats.length, imagesDir)) {
-          console.log(`⏩ [Batch ${batchCode}] Up to date on disk — skipping.`)
-          continue
-        }
-
-        const startIdx = bIdx * batchSize
-        const endIdx = Math.min(startIdx + batchSize, fullBeats.length)
-        const targetBeats = fullBeats.slice(startIdx, endIdx)
-        const batchStartTime = targetBeats[0].startTime
-        const batchEndTime = targetBeats[targetBeats.length - 1].endTime
-        const batchDuration = Math.max(0.1, batchEndTime - batchStartTime)
-
-        const sessionNonce = `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`
-        const tempClipsDir = path.resolve(projectRoot, '.tmp', `fast_clips_${franchiseId}_${episodeId}_b${batchCode}_${sessionNonce}`)
-        await fs.mkdir(tempClipsDir, { recursive: true })
-
-        console.log(`\n▶ [Batch ${batchCode}] Rendering ${targetBeats.length} cuts (${batchDuration.toFixed(1)}s) across ${opts.workers} workers...`)
-
-        let doneCount = 0
-        const clipPaths = new Array(targetBeats.length)
-
-        await Promise.all(targetBeats.map(async (beat, localIdx) => {
-          const globalBeatIdx = startIdx + localIdx
-          const clipPath = path.join(tempClipsDir, `clip_${String(localIdx).padStart(3, '0')}.mp4`)
-          const imagePath = resolveBeatImagePath(beat.tag, globalBeatIdx, existingImages, imagesDir)
-          const cacheKey = `${beat.tag}_f${beat.frames}_m${opts.kenBurns ? globalBeatIdx : 0}_sp20.mp4`
-          const cachedClipPath = path.join(clipCacheDir, cacheKey)
-
-          const res = await pool.run({
-            imagePath,
-            frames: beat.frames,
-            motionIndex: opts.kenBurns ? globalBeatIdx : 0,
-            clipPath,
-            cachedClipPath,
-            fresh: opts.fresh,
-            tag: beat.tag
-          })
-
-          clipPaths[localIdx] = clipPath
-          doneCount++
-          const statusLabel = res.isCached ? '⚡ cached' : `${res.elapsedSec}s`
-          process.stdout.write(`  [${batchCode}] ${doneCount}/${targetBeats.length} ${res.tag} (${statusLabel})\n`)
-        }))
-
-        const concatListPath = path.join(tempClipsDir, 'concat_list.txt')
-        await fs.writeFile(
-          concatListPath,
-          clipPaths.map(c => `file '${c.replace(/\\/g, '/')}'`).join('\n'),
-          'utf-8'
-        )
-
-        let effectiveSrtPath = srtPath
-        if (opts.burnSubtitles) {
-          const batchSrtPath = path.join(tempClipsDir, `batch_${batchCode}_subtitles.srt`)
-          await buildBatchSrt(srtPath, batchStartTime, batchDuration, batchSrtPath)
-          effectiveSrtPath = batchSrtPath
-        }
-
-        const muxStart = Date.now()
-        console.log(`  [${batchCode}] Muxing + Subtitles + Watermark + BGM (${muxEncoder.name})...`)
-
-        try {
-          await muxBatch({
-            franchiseId,
-            episodeId,
-            batchCode,
-            concatListPath,
-            masterAudioPath,
-            batchStartTime,
-            batchDuration,
-            effectiveSrtPath,
-            targetBeats,
-            existingFiles: existingImages,
-            imagesDir,
-            targetVideoPath,
-            opts,
-            muxEncoder
-          })
-        } catch (muxErr) {
-          if (muxEncoder.name !== 'libx264') {
-            console.warn(`  [${batchCode}] ${muxEncoder.name} mux failed (${muxErr.message.slice(0, 120)}), retrying with libx264...`)
-            await muxBatch({
-              franchiseId,
-              episodeId,
-              batchCode,
-              concatListPath,
-              masterAudioPath,
-              batchStartTime,
-              batchDuration,
-              effectiveSrtPath,
-              targetBeats,
-              existingFiles: existingImages,
-              imagesDir,
-              targetVideoPath,
-              opts,
-              muxEncoder: CPU_MUX_ENCODER
-            })
-          } else {
-            throw muxErr
+      if (opts.dryRun) {
+        let cacheHits = 0
+        for (const bIdx of targetBatchIndices) {
+          const start = bIdx * batchSize
+          const slice = fullBeats.slice(start, start + batchSize)
+          for (let i = 0; i < slice.length; i++) {
+            const beat = slice[i]
+            const globalIdx = start + i
+            const sceneCues = opts.singlePass ? sliceSceneSubtitles(rawSrtCues, beat.startTime, beat.endTime) : []
+            const cacheKey = makeCacheKey(beat, globalIdx, sceneCues, bakedWatermark?.signature)
+            if (fsSync.existsSync(path.join(clipCacheDir, cacheKey))) cacheHits++
           }
-        } finally {
-          await fs.rm(tempClipsDir, { recursive: true, force: true }).catch(() => {})
+        }
+        console.log(`Dry-run complete: ${cacheHits} cached clips available. Ready to compile.`)
+        return
+      }
+
+      if (opts.fresh) {
+        console.log('Purging clip_cache and existing Batch Preview MP4s (--fresh)...')
+        await fs.rm(clipCacheDir, { recursive: true, force: true })
+        await fs.mkdir(clipCacheDir, { recursive: true })
+        const vFiles = await fs.readdir(videoDir)
+        for (const vf of vFiles) {
+          if (vf.startsWith('01_Episode_Batch_') && vf.endsWith('.mp4')) {
+            await fs.unlink(path.join(videoDir, vf)).catch(() => {})
+          }
+        }
+      }
+
+      // Option 1: Kick off single-pass full-episode audio mastering in parallel with Batch 01 rendering!
+      const masteredAudioPath = path.join(epTmpDir, 'episode_mastered_audio.m4a')
+      console.log('▶ Mastering full-episode audio (BGM ducking + loudnorm) once in background...')
+      const audioReadyPromise = prepareEpisodeAudio({
+        masterAudioPath,
+        opts,
+        outAudioPath: masteredAudioPath
+      }).then((p) => {
+        console.log('✓ Full-episode audio mastered (ready for zero-reencode batch slicing).')
+        return p
+      })
+
+      const pool = new ClipWorkerPool(opts.workers)
+      const nvencSem = new AsyncSemaphore(opts.cpuMux ? opts.workers : opts.nvencSessions)
+      const muxSem = new AsyncSemaphore(2)
+      const activeMuxPromises = []
+
+      try {
+        for (const bIdx of targetBatchIndices) {
+          const batchCode = String(bIdx + 1).padStart(2, '0')
+          const batchStartWall = Date.now()
+          const outputFilename = `01_Episode_Batch_${batchCode}_Preview.mp4`
+          const targetVideoPath = path.join(videoDir, outputFilename)
+
+          if (opts.skipExisting && await isBatchUpToDate(videoDir, batchCode, bIdx, fullBeats.length, imagesDir)) {
+            console.log(`⏩ [Batch ${batchCode}] Up to date on disk — skipping.`)
+            continue
+          }
+
+          const startIdx = bIdx * batchSize
+          const endIdx = Math.min(startIdx + batchSize, fullBeats.length)
+          const targetBeats = fullBeats.slice(startIdx, endIdx)
+          const batchStartTime = targetBeats[0].startTime
+          const batchEndTime = targetBeats[targetBeats.length - 1].endTime
+          const batchDuration = Math.max(0.1, batchEndTime - batchStartTime)
+
+          const sessionNonce = `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`
+          const tempClipsDir = path.join(epTmpDir, `b${batchCode}_${sessionNonce}`)
+          await fs.mkdir(tempClipsDir, { recursive: true })
+
+          console.log(`\n▶ [Batch ${batchCode}] Rendering ${targetBeats.length} cuts (${batchDuration.toFixed(1)}s)...`)
+
+          let doneCount = 0
+          const clipPaths = new Array(targetBeats.length)
+
+          await Promise.all(targetBeats.map(async (beat, localIdx) => {
+            const globalBeatIdx = startIdx + localIdx
+            const clipPath = path.join(tempClipsDir, `clip_${String(localIdx).padStart(3, '0')}.mp4`)
+            const imagePath = resolveBeatImagePath(beat.tag, globalBeatIdx, existingImages, imagesDir)
+            const sceneCues = (opts.singlePass && opts.burnSubtitles)
+              ? sliceSceneSubtitles(rawSrtCues, beat.startTime, beat.endTime)
+              : []
+            const cacheKey = makeCacheKey(beat, globalBeatIdx, sceneCues, bakedWatermark?.signature)
+            const cachedClipPath = path.join(clipCacheDir, cacheKey)
+
+            // Gate NVENC sessions via shared semaphore so workers never trip consumer GPU session caps
+            const res = await nvencSem.run(() => pool.run({
+              imagePath,
+              frames: beat.frames,
+              motionIndex: opts.kenBurns ? globalBeatIdx : 0,
+              clipPath,
+              cachedClipPath,
+              fresh: opts.fresh,
+              tag: beat.tag,
+              encoder: opts.cpuMux ? 'old_cpu' : 'new_gpu',
+              engine: opts.engine,
+              singlePass: opts.singlePass,
+              watermarkPath: bakedWatermark?.bakedPath || null,
+              watermarkPos: bakedWatermark?.pos || null,
+              subtitleCues: sceneCues
+            }))
+
+            clipPaths[localIdx] = clipPath
+            doneCount++
+            const statusLabel = res.isCached ? '⚡ cached' : `${res.elapsedSec}s`
+            process.stdout.write(`  [${batchCode}] ${doneCount}/${targetBeats.length} ${res.tag} (${statusLabel})\n`)
+          }))
+
+          const concatListPath = path.join(tempClipsDir, 'concat_list.txt')
+          await fs.writeFile(
+            concatListPath,
+            clipPaths.map(c => `file '${c.replace(/\\/g, '/')}'`).join('\n'),
+            'utf-8'
+          )
+
+          // Overlap muxing asynchronously so workers immediately start Batch N+1!
+          const muxTask = (async () => {
+            await audioReadyPromise
+            return muxSem.run(async () => {
+              const muxStart = Date.now()
+              try {
+                if (opts.singlePass) {
+                  await muxBatchSinglePass({
+                    concatListPath,
+                    masteredAudioPath,
+                    batchStartTime,
+                    batchDuration,
+                    targetVideoPath
+                  })
+                } else {
+                  let effectiveSrtPath = srtPath
+                  if (opts.burnSubtitles) {
+                    const batchSrtPath = path.join(tempClipsDir, `batch_${batchCode}_subtitles.srt`)
+                    await buildBatchSrt(rawSrtCues, batchStartTime, batchDuration, batchSrtPath)
+                    effectiveSrtPath = batchSrtPath
+                  }
+                  try {
+                    await muxBatchTwoPass({
+                      franchiseId,
+                      episodeId,
+                      batchCode,
+                      concatListPath,
+                      masteredAudioPath,
+                      batchStartTime,
+                      batchDuration,
+                      effectiveSrtPath,
+                      bakedWatermark,
+                      targetVideoPath,
+                      opts,
+                      muxEncoder
+                    })
+                  } catch (muxErr) {
+                    if (muxEncoder.name !== 'libx264') {
+                      console.warn(`  [${batchCode}] ${muxEncoder.name} mux failed, retrying with libx264...`)
+                      await muxBatchTwoPass({
+                        franchiseId,
+                        episodeId,
+                        batchCode,
+                        concatListPath,
+                        masteredAudioPath,
+                        batchStartTime,
+                        batchDuration,
+                        effectiveSrtPath,
+                        bakedWatermark,
+                        targetVideoPath,
+                        opts,
+                        muxEncoder: CPU_MUX_ENCODER
+                      })
+                    } else {
+                      throw muxErr
+                    }
+                  }
+                }
+              } finally {
+                await fs.rm(tempClipsDir, { recursive: true, force: true }).catch(() => {})
+              }
+
+              const muxSec = ((Date.now() - muxStart) / 1000).toFixed(1)
+              const batchSec = ((Date.now() - batchStartWall) / 1000).toFixed(1)
+              const spec = await VideoService.auditStreamSpecs(targetVideoPath)
+              console.log(`✓ [Batch ${batchCode}] Complete in ${batchSec}s (mux ${muxSec}s) -> ${outputFilename} [${spec.width}x${spec.height} @ ${spec.fps}fps, ${spec.sampleRate}Hz]`)
+
+              ActivityLogService.success(
+                'video',
+                `Batch ${batchCode} Preview Compiled (Fast CLI V2)`,
+                `Rendered ${outputFilename} with ${targetBeats.length} Ken Burns cuts in ${batchSec}s (mux ${muxSec}s).`,
+                { cuts: targetBeats.length, isBatchCompile: true, batchCode, outputFilename, fastCli: true, singlePass: opts.singlePass },
+                franchiseId,
+                episodeId
+              )
+            })
+          })()
+
+          activeMuxPromises.push(muxTask)
         }
 
-        const muxSec = ((Date.now() - muxStart) / 1000).toFixed(1)
-        const batchSec = ((Date.now() - batchStartWall) / 1000).toFixed(1)
-        const spec = await VideoService.auditStreamSpecs(targetVideoPath)
-        console.log(`✓ [Batch ${batchCode}] Complete in ${batchSec}s (mux ${muxSec}s) -> ${outputFilename} [${spec.width}x${spec.height} @ ${spec.fps}fps, ${spec.sampleRate}Hz]`)
+        // Wait for all overlapped background mux jobs to complete
+        await Promise.all(activeMuxPromises)
+      } finally {
+        await pool.close()
+      }
 
-        ActivityLogService.success(
-          'video',
-          `Batch ${batchCode} Preview Compiled (Fast CLI)`,
-          `Rendered ${outputFilename} with ${targetBeats.length} Ken Burns cuts in ${batchSec}s.`,
-          { cuts: targetBeats.length, isBatchCompile: true, batchCode, outputFilename, fastCli: true },
-          franchiseId,
-          episodeId
-        )
+      if (opts.stitch) {
+        console.log('\n▶ Running Lossless Batch Stitcher (VideoService.stitchBatches)...')
+        const stitchRes = await VideoService.stitchBatches(franchiseId, episodeId, {})
+        console.log(`✓ Master Ready: ${stitchRes.videoPath}`)
       }
     } finally {
-      await pool.close()
-    }
-
-    if (opts.stitch) {
-      console.log('\n▶ Running Lossless Batch Stitcher (VideoService.stitchBatches)...')
-      const stitchRes = await VideoService.stitchBatches(franchiseId, episodeId, {})
-      console.log(`✓ Master Ready: ${stitchRes.videoPath}`)
+      await fs.rm(epTmpDir, { recursive: true, force: true }).catch(() => {})
     }
   }
-
   const run = async () => {
     const startWall = Date.now()
     let franchiseId
