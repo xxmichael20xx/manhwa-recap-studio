@@ -1,0 +1,314 @@
+{
+  "cole_harker": {
+    "id": "cole_harker",
+    "name": "Cole Harker",
+    "token": "@{Cole Harker}",
+    "flowName": "Cole Harker",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 28,
+    "aliases": [
+      "Cole",
+      "Cole Harker"
+    ],
+    "dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, calm grounded expression",
+    "combat_silhouette_dna": "lean-muscular 28-year-old man, short messy black hair, left cheekbone scar, dark charcoal canvas trench coat with rolled sleeves over dark ash-grey henley, grey athletic hand-wraps",
+    "dna_prompt_anchor": "@{Cole Harker}, lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms",
+    "visual_dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "ep01_stage1",
+    "outfits": {
+      "ep01_stage1": "dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms",
+      "ep02_stage2": "dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps reinforced with matte black runic obsidian knuckle-bands",
+      "arc3_stage3": "dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek ivory-bone and obsidian fingerless forearm gauntlets"
+    },
+    "default_state": {},
+    "state_lexicon": {
+      "attire_damage": {
+        "bloodied_trench": "intact right sleeve, blood-stained torn left trench coat sleeve and bruised knuckles"
+      }
+    },
+    "description": "28-year-old F-Rank outer-wall scavenger in Bastion 4 who bonds with the Zero-Throne Crucible and fights strictly bare-handed.",
+    "plate": "character_vault/01_Protagonist_Cole_Harker.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "bram_keller": {
+    "id": "bram_keller",
+    "name": "Bram Keller",
+    "token": "@{Bram Keller}",
+    "flowName": "Bram Keller",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 35,
+    "aliases": [
+      "Bram",
+      "Bram Keller",
+      "Captain Keller"
+    ],
+    "dna": "mid-30s corrupt guild raid captain, broad athletic build, slicked-back ash-blond hair, arrogant smirk, jagged scar along right jaw",
+    "combat_silhouette_dna": "mid-30s man, slicked-back ash-blond hair, right jaw scar, dark steel-plated Iron Ledger guild coat with crimson trim over tactical black armor",
+    "dna_prompt_anchor": "@{Bram Keller}, mid-30s corrupt guild raid captain, broad athletic build, slicked-back ash-blond hair, arrogant smirk, jagged scar along right jaw, dark steel-plated Iron Ledger guild coat with crimson collar trim over tactical black vest, steel-plated bracers, dark combat trousers, heavy steel-toed boots",
+    "visual_dna": "mid-30s corrupt guild raid captain, broad athletic build, slicked-back ash-blond hair, arrogant smirk, jagged scar along right jaw, dark steel-plated Iron Ledger guild coat with crimson collar trim over tactical black vest, steel-plated bracers, dark combat trousers, heavy steel-toed boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "dark steel-plated Iron Ledger guild coat with crimson collar trim over tactical black vest, steel-plated bracers, dark combat trousers, heavy steel-toed boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Corrupt B-Rank Iron Ledger Raid Captain who shoots Cole's leg and leaves him as Rift Stalker bait before his promotion audit.",
+    "plate": "character_vault/02_Antagonist_Bram_Keller.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "mina_cho": {
+    "id": "mina_cho",
+    "name": "Mina Cho",
+    "token": "@{Mina Cho}",
+    "flowName": "Mina Cho",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 31,
+    "aliases": [
+      "Mina",
+      "Mina Cho"
+    ],
+    "dna": "early-30s sharp black-market artificer woman, slender wiry build, messy tied-back dark hair, keen observant dark eyes, brass jeweler's monocle pushed onto forehead",
+    "combat_silhouette_dna": "early-30s woman, messy tied-back dark hair, brass jeweler's monocle on forehead, oil-stained dark leather smithing apron over charcoal work shirt",
+    "dna_prompt_anchor": "@{Mina Cho}, early-30s sharp black-market artificer woman, slender wiry build, messy tied-back dark hair, keen observant dark eyes, brass jeweler's monocle pushed onto forehead, heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots",
+    "visual_dna": "early-30s sharp black-market artificer woman, slender wiry build, messy tied-back dark hair, keen observant dark eyes, brass jeweler's monocle pushed onto forehead, heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Sharp, transactional Black-Market Artificer in Bastion 4's Rust-Wall District who crafts rings and knuckle-bands from Rift cores.",
+    "plate": "character_vault/03_Ally_Mina_Cho.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "ash_hound_rift_stalker": {
+    "id": "ash_hound_rift_stalker",
+    "name": "Ash-Hound Rift Stalker",
+    "token": "@{Ash-Hound Rift Stalker}",
+    "flowName": "Ash-Hound Rift Stalker",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Ash-Hound Rift Stalker",
+      "Rift Stalker"
+    ],
+    "dna": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs",
+    "dna_prompt_anchor": "@{Ash-Hound Rift Stalker}, massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "visual_dna": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "negative_guard": "zero human anatomy, zero weapons, zero armor saddles",
+    "description": "C-Rank (3,100 CP) six-limbed obsidian-plated beast with glowing crimson rib vents that ambushes Cole outside Bastion 4.",
+    "plate": "character_vault/04_Creature_Ash_Hound_Rift_Stalker.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "cracked_iron_ring": {
+    "id": "cracked_iron_ring",
+    "name": "Cracked Iron Ring",
+    "token": "@{Cracked Iron Ring}",
+    "flowName": "Cracked Iron Ring",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "cole_harker",
+    "aliases": [
+      "Cracked Iron Ring",
+      "iron ring"
+    ],
+    "dna": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band",
+    "dna_prompt_anchor": "@{Cracked Iron Ring}, single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, clean neutral light-gray studio background, textless artwork",
+    "description": "Plain dented iron band worn on Cole's right index finger acting as his Spatial Inventory conduit.",
+    "plate": "character_vault/05_Item_Cracked_Iron_Ring.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "runic_obsidian_knuckle_bands": {
+    "id": "runic_obsidian_knuckle_bands",
+    "name": "Runic Obsidian Knuckle-Bands",
+    "token": "@{Runic Obsidian Knuckle-Bands}",
+    "flowName": "Runic Obsidian Knuckle-Bands",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "cole_harker",
+    "aliases": [
+      "Runic Obsidian Knuckle-Bands",
+      "knuckle-bands"
+    ],
+    "dna": "single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap",
+    "dna_prompt_anchor": "@{Runic Obsidian Knuckle-Bands}, single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, clean neutral light-gray studio background, textless artwork",
+    "description": "Matte black stone knuckle-wraps etched with faint cyan runic lines forged by Mina Cho in Episode 2.",
+    "plate": "character_vault/06_Item_Runic_Obsidian_Knuckle_Bands.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "crimson_crescent_longsword": {
+    "id": "crimson_crescent_longsword",
+    "name": "Crimson Crescent Longsword",
+    "token": "@{Crimson Crescent Longsword}",
+    "flowName": "Crimson Crescent Longsword",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "bram_keller",
+    "aliases": [
+      "Crimson Crescent Longsword",
+      "red-veined longsword"
+    ],
+    "dna": "single solitary sleek dark-steel longsword with glowing crimson veins etched down the fuller and a black leather-wrapped crossguard hilt",
+    "dna_prompt_anchor": "@{Crimson Crescent Longsword}, single solitary sleek dark-steel longsword with glowing crimson veins etched down the fuller and a black leather-wrapped crossguard hilt, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary sleek dark-steel longsword with glowing crimson veins etched down the fuller and a black leather-wrapped crossguard hilt, clean neutral light-gray studio background, textless artwork",
+    "description": "Bram Keller's red-veined B-Rank longsword crushed into +3,500 Mastery Points at the end of Episode 1.",
+    "plate": "character_vault/07_Item_Crimson_Crescent_Longsword.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "combat_appraisal_crystal": {
+    "id": "combat_appraisal_crystal",
+    "name": "Combat Appraisal Crystal",
+    "token": "@{Combat Appraisal Crystal}",
+    "flowName": "Combat Appraisal Crystal",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "tall faceted glowing cyan appraisal crystal monolith mounted on a bolted steel pedestal",
+    "aliases": [
+      "Combat Appraisal Crystal",
+      "appraisal crystal"
+    ],
+    "dna": "tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal",
+    "dna_prompt_anchor": "@{Combat Appraisal Crystal}, tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, clean neutral light-gray studio background, textless artwork",
+    "description": "10,000-cap mid-tier Combat Appraisal Crystal inside the Iron Ledger Appraisal Hall.",
+    "plate": "character_vault/08_Item_Combat_Appraisal_Crystal.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "system_hud_panel": {
+    "id": "system_hud_panel",
+    "name": "System HUD Panel",
+    "token": "@{System HUD Panel}",
+    "flowName": "System HUD Panel",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "flat front-facing translucent obsidian holographic system window with glowing cyan and gold circuit borders",
+    "aliases": [
+      "System HUD Panel",
+      "Crucible HUD"
+    ],
+    "dna": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior",
+    "dna_prompt_anchor": "@{System HUD Panel}, flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+    "visual_dna": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+    "description": "Cole Harker's Zero-Throne Crucible holographic interface frame.",
+    "plate": "character_vault/09_Item_System_HUD_Panel.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "bastion_4_outer_breach_wasteland": {
+    "id": "bastion_4_outer_breach_wasteland",
+    "name": "Bastion 4 — Outer Breach Wasteland",
+    "token": "@{Bastion 4 — Outer Breach Wasteland}",
+    "flowName": "Bastion 4 — Outer Breach Wasteland",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "shattered ash-choked highway rubble outside a rusted steel wall under a crimson Rift sky",
+    "dna": "shattered concrete highway and ash-choked rubble outside a towering rusted steel perimeter wall beneath a crimson Rift sky",
+    "dna_prompt_anchor": "@{Bastion 4 — Outer Breach Wasteland}, shattered concrete highway and ash-choked rubble outside a towering rusted steel perimeter wall beneath a crimson Rift sky, textless artwork",
+    "visual_dna": "shattered concrete highway and ash-choked rubble outside a towering rusted steel perimeter wall beneath a crimson Rift sky, textless artwork",
+    "description": "Shattered highway and ash-choked rubble outside Bastion 4's rusted perimeter wall.",
+    "plate": "vault/bastion_4_outer_breach_wasteland.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "bastion_4_rust_wall_district": {
+    "id": "bastion_4_rust_wall_district",
+    "name": "Bastion 4 — Rust-Wall District",
+    "token": "@{Bastion 4 — Rust-Wall District}",
+    "flowName": "Bastion 4 — Rust-Wall District",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "cramped corrugated-steel outer slum alley with flickering blue mana-lanterns and iron toll gates",
+    "dna": "cramped outer-ring slum built from corrugated steel shanties, flickering blue mana-lanterns, and heavy iron toll gates",
+    "dna_prompt_anchor": "@{Bastion 4 — Rust-Wall District}, cramped outer-ring slum built from corrugated steel shanties, flickering blue mana-lanterns, and heavy iron toll gates, textless artwork",
+    "visual_dna": "cramped outer-ring slum built from corrugated steel shanties, flickering blue mana-lanterns, and heavy iron toll gates, textless artwork",
+    "description": "Poorest outer-ring slum inside Bastion 4 pressed against the Rift perimeter.",
+    "plate": "vault/bastion_4_rust_wall_district.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "iron_ledger_appraisal_hall": {
+    "id": "iron_ledger_appraisal_hall",
+    "name": "Iron Ledger Appraisal Hall",
+    "token": "@{Iron Ledger Appraisal Hall}",
+    "flowName": "Iron Ledger Appraisal Hall",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "cavernous concrete appraisal hall with tiered steel balconies, overhead floodlights, and central pedestal",
+    "dna": "cavernous reinforced concrete guild hall with tiered steel spectator balconies, overhead industrial floodlights, and a central steel appraisal pedestal",
+    "dna_prompt_anchor": "@{Iron Ledger Appraisal Hall}, cavernous reinforced concrete guild hall with tiered steel spectator balconies, overhead industrial floodlights, and a central steel appraisal pedestal, textless artwork",
+    "visual_dna": "cavernous reinforced concrete guild hall with tiered steel spectator balconies, overhead industrial floodlights, and a central steel appraisal pedestal, textless artwork",
+    "description": "Reinforced concrete guild hall where Iron Ledger promotion tests and Combat Appraisals take place.",
+    "plate": "vault/iron_ledger_appraisal_hall.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "mina_cho_workshop": {
+    "id": "mina_cho_workshop",
+    "name": "Mina Cho's Back-Alley Workshop",
+    "token": "@{Mina Cho's Back-Alley Workshop}",
+    "flowName": "Mina Cho's Back-Alley Workshop",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "cluttered subterranean forge lit by blue mana-lamps with iron workbenches and core racks",
+    "dna": "cluttered subterranean artificer forge lit by cool blue mana-lamps, iron workbenches, and racks of raw monster cores, rings, and knuckle-bands",
+    "dna_prompt_anchor": "@{Mina Cho's Back-Alley Workshop}, cluttered subterranean artificer forge lit by cool blue mana-lamps, iron workbenches, and racks of raw monster cores, rings, and knuckle-bands, textless artwork",
+    "visual_dna": "cluttered subterranean artificer forge lit by cool blue mana-lamps, iron workbenches, and racks of raw monster cores, rings, and knuckle-bands, textless artwork",
+    "description": "Mina Cho's subterranean black-market artificer workshop in the Rust-Wall District.",
+    "plate": "vault/mina_cho_workshop.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "zero_throne_crucible_void": {
+    "id": "zero_throne_crucible_void",
+    "name": "Zero-Throne Crucible Void",
+    "token": "@{Zero-Throne Crucible Void}",
+    "flowName": "Zero-Throne Crucible Void",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "infinite pitch-black reflective obsidian floor with frozen white dust motes in a dark void",
+    "dna": "infinite pitch-black reflective obsidian floor beneath a starless void, with frozen white dust motes suspended in mid-air",
+    "dna_prompt_anchor": "@{Zero-Throne Crucible Void}, infinite pitch-black reflective obsidian floor beneath a starless void, with frozen white dust motes suspended in mid-air, textless artwork",
+    "visual_dna": "infinite pitch-black reflective obsidian floor beneath a starless void, with frozen white dust motes suspended in mid-air, textless artwork",
+    "description": "Mindscape spar arena of the Zero-Throne Crucible.",
+    "plate": "vault/zero_throne_crucible_void.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  }
+}

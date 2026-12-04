@@ -130,5 +130,38 @@
     "vantage_rule": "Subterranean volcanic rift chamber eye-level perspective showing cracked obsidian-and-basalt floor, glowing crimson magma fissures, and shattered runestone pillars.",
     "boundary_tags": "obsidian-and-basalt volcanic rift chamber, glowing crimson magma fissures, shattered runestone pillars",
     "compact_anchor": "subterranean obsidian volcanic rift chamber, glowing crimson magma fissures"
+  },
+  "mirror_ward_arena": {
+    "id": "mirror_ward_arena",
+    "name": "Mirror-Ward Arena",
+    "canon": "Closed octagonal silver-slate and mirrored-quartz dueling chamber ringed by runescribed spatial evasion pylons and elevated Student Council observation balconies, lit by cool overhead mana chandeliers and pale dawn skylight slits.",
+    "scene_anchor": "closed octagonal silver-slate and mirrored-quartz dueling chamber, spatial evasion pylons, elevated observation balconies",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, closed octagonal silver-slate and mirrored-quartz dueling chamber ringed by runescribed spatial evasion pylons and elevated Student Council observation balconies, lit by cool overhead mana chandeliers and pale dawn skylight slits, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/mirror_ward_arena.jpg",
+    "elevation": "ground",
+    "lighting": "cool_interior_mana",
+    "adjacent": [
+      "astoria_placement_courtyard",
+      "astoria_dueling_amphitheater"
+    ],
+    "vantage_rule": "Arena floor eye-level perspective showing mirrored-quartz floor reflections, spatial evasion pylons, and elevated Student Council observation balconies.",
+    "boundary_tags": "octagonal silver-slate chamber, mirrored-quartz floor, spatial evasion pylons, elevated council balconies",
+    "compact_anchor": "closed octagonal silver-slate and mirrored-quartz dueling chamber, spatial evasion pylons"
+  },
+  "b_rank_abyssal_rift": {
+    "id": "b_rank_abyssal_rift",
+    "name": "B-Rank Abyssal Rift",
+    "canon": "Deep subterranean B-Rank abyssal rift cavern ringed by jagged obsidian spires, crackling deep-violet mana fissures, and shattered basalt bridge ledges.",
+    "scene_anchor": "subterranean B-Rank abyssal rift cavern, jagged obsidian spires, crackling deep-violet mana fissures, basalt ledges",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, deep subterranean B-Rank abyssal rift cavern ringed by jagged obsidian spires, crackling deep-violet mana fissures, and shattered basalt bridge ledges, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/b_rank_abyssal_rift.jpg",
+    "elevation": "interior",
+    "lighting": "subterranean_crystal_cavern",
+    "adjacent": [
+      "ashfall_frontier_gorge"
+    ],
+    "vantage_rule": "Subterranean abyssal rift perspective showing jagged obsidian spires, crackling deep-violet mana fissures, and shattered basalt bridge ledges.",
+    "boundary_tags": "subterranean abyssal rift cavern, jagged obsidian spires, deep-violet mana fissures, basalt ledges",
+    "compact_anchor": "subterranean abyssal rift cavern, obsidian spires, deep-violet mana fissures"
   }
 }

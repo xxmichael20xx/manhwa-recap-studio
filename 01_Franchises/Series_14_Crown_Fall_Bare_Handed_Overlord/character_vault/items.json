@@ -1,0 +1,90 @@
+{
+  "franchise": "Series_14_Crown_Fall_Bare_Handed_Overlord",
+  "items": [
+    {
+      "id": "cracked_iron_ring",
+      "name": "Cracked Iron Ring",
+      "token": "@{Cracked Iron Ring}",
+      "flowName": "Cracked Iron Ring",
+      "type": "Conduit",
+      "category": "Accessories",
+      "description": "Plain dented iron band worn on Cole's right index finger acting as his Spatial Inventory conduit.",
+      "dna": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, textless artwork",
+      "dna_prompt_anchor": "@{Cracked Iron Ring}, single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, textless artwork",
+      "visual_dna": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, textless artwork",
+      "reference_plate": "05_Item_Cracked_Iron_Ring.jpg",
+      "hasPlate": false,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    },
+    {
+      "id": "runic_obsidian_knuckle_bands",
+      "name": "Runic Obsidian Knuckle-Bands",
+      "token": "@{Runic Obsidian Knuckle-Bands}",
+      "flowName": "Runic Obsidian Knuckle-Bands",
+      "type": "Conduit",
+      "category": "Accessories",
+      "description": "Matte black stone knuckle-wraps etched with faint cyan runic lines forged by Mina Cho.",
+      "dna": "single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, textless artwork",
+      "dna_prompt_anchor": "@{Runic Obsidian Knuckle-Bands}, single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, textless artwork",
+      "visual_dna": "single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, textless artwork",
+      "reference_plate": "06_Item_Runic_Obsidian_Knuckle_Bands.jpg",
+      "hasPlate": false,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    },
+    {
+      "id": "crimson_crescent_longsword",
+      "name": "Crimson Crescent Longsword",
+      "token": "@{Crimson Crescent Longsword}",
+      "flowName": "Crimson Crescent Longsword",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "Bram Keller's red-veined B-Rank longsword.",
+      "dna": "single solitary sleek dark-steel longsword with glowing crimson veins etched down the fuller and a black leather-wrapped crossguard hilt, textless artwork",
+      "dna_prompt_anchor": "@{Crimson Crescent Longsword}, single solitary sleek dark-steel longsword with glowing crimson veins etched down the fuller and a black leather-wrapped crossguard hilt, textless artwork",
+      "visual_dna": "single solitary sleek dark-steel longsword with glowing crimson veins etched down the fuller and a black leather-wrapped crossguard hilt, textless artwork",
+      "reference_plate": "07_Item_Crimson_Crescent_Longsword.jpg",
+      "hasPlate": false,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    },
+    {
+      "id": "combat_appraisal_crystal",
+      "name": "Combat Appraisal Crystal",
+      "token": "@{Combat Appraisal Crystal}",
+      "flowName": "Combat Appraisal Crystal",
+      "type": "Apparatus",
+      "category": "Artifacts",
+      "description": "10,000-cap mid-tier Combat Appraisal Crystal inside the Iron Ledger Appraisal Hall.",
+      "dna": "tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, textless artwork",
+      "dna_prompt_anchor": "@{Combat Appraisal Crystal}, tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, textless artwork",
+      "visual_dna": "tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, textless artwork",
+      "reference_plate": "08_Item_Combat_Appraisal_Crystal.jpg",
+      "hasPlate": false,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    },
+    {
+      "id": "system_hud_panel",
+      "name": "System HUD Panel",
+      "token": "@{System HUD Panel}",
+      "flowName": "System HUD Panel",
+      "type": "Interface",
+      "category": "System UI",
+      "description": "Cole Harker's Zero-Throne Crucible holographic interface frame.",
+      "dna": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+      "dna_prompt_anchor": "@{System HUD Panel}, flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+      "visual_dna": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+      "reference_plate": "09_Item_System_HUD_Panel.jpg",
+      "hasPlate": false,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    }
+  ]
+}

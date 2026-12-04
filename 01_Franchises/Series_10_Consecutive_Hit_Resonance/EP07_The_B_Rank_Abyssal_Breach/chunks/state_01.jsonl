@@ -1,0 +1,18 @@
+{"s":0,"e":"ronan_hale","set":{"outfit":"repaired","held_weapon":null,"level":18,"exp":600,"exp_to_next":5200,"hp":250,"max_hp":250,"mp":198,"max_mp":198,"STR":23,"AGI":31,"INT":30,"silver":6000,"mana_draughts":2,"tier":2,"crit_every_n_hits":5,"crit_multiplier":15.0,"crit_percent":1500,"decay_window_seconds":3.0,"attire_damage":"torn_left_sleeve"},"reason":"EP07 start carrying over EP06 Lv 18 stats, repaired jacket with torn_left_sleeve, sheathed dagger, 6,000 sp, 2x Minor Mana Draughts, and Tier 2 Relentless Resonance"}
+{"s":0,"e":"viktor_kade","set":{"outfit":"default","held_weapon":null},"reason":"EP07 Lv 24 Guild Captain Viktor Kade commanding Iron-Vanguard suppression ambush above Ashfall Frontier Gorge"}
+{"s":0,"e":"b_rank_abyssal_hound","set":{"outfit":"default"},"reason":"EP07 Lv 25-26 B-Rank Abyssal Hound pack predators hunting inside B-Rank Abyssal Rift"}
+{"s":6,"e":"ronan_hale","set":{"mp":197},"reason":"Ronan fires one 1-MP Arcane Needle to probe the crimson suppression net (MP 198 -> 197/198)"}
+{"s":10,"e":"viktor_kade","set":{"held_weapon":"vanguard_iron_greatsword"},"reason":"Guild Captain Viktor Kade appears on high basalt canyon rim gripping Vanguard Iron Greatsword"}
+{"s":23,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_dagger"},"reason":"Ronan Hale draws Arcane Fang Dagger into right hand inside B-Rank Abyssal Rift"}
+{"s":26,"e":"ronan_hale","set":{"mp":172},"reason":"Ronan fires 25 rapid 1-MP Arcane Needles across obsidian bridge to probe closing B-Rank Abyssal Hound pack (MP 197 -> 172/198)"}
+{"s":28,"e":"ronan_hale","set":{"hp":178},"reason":"COST_PAID: PHYSICAL_SETBACK as flanking Lv 26 B-Rank Abyssal Hound shadow-claw grazes Ronan Hale's exposed left shoulder (HP 250 -> 178/250)"}
+{"s":29,"e":"ronan_hale","set":{"mp":132},"reason":"Ronan fires 40 emergency 1-MP Arcane Needles to force closing B-Rank Abyssal Hound pack back (MP 172 -> 132/198)"}
+{"s":31,"e":"ronan_hale","set":{"mp":172,"mana_draughts":1},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drinks 1 of 2 Minor Mana Draughts (1 vial left) restoring MP 132 -> 172/198"}
+{"s":33,"e":"ronan_hale","set":{"mp":168},"reason":"Split-Needle Volley #1 spends 4 MP priming Hits 1-4 on first B-Rank Abyssal Hound (MP 172 -> 168/198)"}
+{"s":34,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Fifth-hit 1,500% critical strike shatters first B-Rank Abyssal Hound dorsal spines into cracked_violet_spine"}
+{"s":35,"e":"ronan_hale","set":{"exp":3800},"reason":"First Lv 25 B-Rank Abyssal Hound kill awards +3,200 EXP (600 -> 3,800/5,200)"}
+{"s":36,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after first Abyssal Hound dissolves into rift mist before undamaged Hound #2 engages"}
+{"s":37,"e":"ronan_hale","set":{"mp":164},"reason":"Split-Needle Volley #2 spends 4 MP priming Hits 1-4 on second B-Rank Abyssal Hound (MP 168 -> 164/198)"}
+{"s":38,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Fifth-hit 1,500% critical strike shatters second B-Rank Abyssal Hound dorsal spines into cracked_violet_spine"}
+{"s":39,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after second Abyssal Hound dissolves before remaining Hounds press forward"}
+{"s":39,"e":"ronan_hale","set":{"level":19,"exp":1800,"exp_to_next":5600,"max_hp":265,"hp":178,"max_mp":210,"mp":164},"reason":"Second B-Rank Abyssal Hound kill awards +3,200 EXP advancing Ronan Lv 18 -> Lv 19 (EXP 1,800/5,600, HP 178/265, MP 164/210)"}

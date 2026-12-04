@@ -1,0 +1,92 @@
+{
+  "id": "series_14",
+  "code": "FRAN-CFB-014",
+  "title": "3,000 Emperors Invaded Earth—He Couldn't Hold A Sword, So He Crushed Their Thrones Bare-Handed",
+  "format": "16:9",
+  "aspect_token": "horizontal 16:9 (1920x1080)",
+  "rpg_mechanics": true,
+  "dual_world": false,
+  "forbidden_aspect_tokens": [
+    "9:16",
+    "1080x1920",
+    "vertical 9:16",
+    "1:1",
+    "4:3",
+    "21:9",
+    "square 1:1",
+    "vertical format"
+  ],
+  "voice": {
+    "id": "en-GB-RyanNeural"
+  },
+  "pacing": {
+    "max_scene_seconds": 15,
+    "tts_wpm_measured": 155
+  },
+  "tier_distribution": {
+    "min_multi_panel_ratio": 0,
+    "layout_headers": {
+      "A": "Single-panel full-bleed horizontal hero plate.",
+      "B": "Single-panel full-bleed horizontal cinematic composition.",
+      "C": "Single-panel full-bleed horizontal dynamic action plate."
+    }
+  },
+  "style": {
+    "base": "Gritty apocalyptic fantasy manhwa webtoon art style, sharp black ink linework, high-contrast 2D cel shading, ash-grey ruined concrete and crimson Rift sky contrast, vibrant kinetic shockwaves, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed)",
+    "lighting_modes": {
+      "day_overcast": {
+        "text": "",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "pitch black midnight",
+          "starry night sky"
+        ]
+      },
+      "crimson_rift_sky": {
+        "text": "",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "clear blue sky",
+          "blazing noon sun",
+          "peaceful pastel sunset"
+        ]
+      },
+      "interior_concrete": {
+        "text": "",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "pitch black midnight",
+          "starry night sky",
+          "open sky above"
+        ]
+      },
+      "subterranean_workshop": {
+        "text": "",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun",
+          "sunlit sky"
+        ]
+      },
+      "obsidian_void": {
+        "text": "",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun",
+          "sunlit sky"
+        ]
+      }
+    },
+    "tail_positive": "",
+    "tail_negative": ""
+  },
+  "new_entity_policy": "pending_stub",
+  "paths": {
+    "entities": "vault/entities.json",
+    "zones": "vault/zones.json"
+  }
+}

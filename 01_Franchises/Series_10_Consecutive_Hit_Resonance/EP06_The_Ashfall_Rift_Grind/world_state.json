@@ -1,0 +1,210 @@
+{
+  "episodeId": "EP06_The_Ashfall_Rift_Grind",
+  "franchiseId": "Series_10_Consecutive_Hit_Resonance",
+  "generatedAt": "2026-12-03T17:13:08.158Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "julian_mercer": "ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots",
+    "isolde_mercer": "deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash",
+    "ronan_hale": "fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dark leather waist belt, polished black combat boots",
+    "garrett_vance": "heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots",
+    "c_rank_basalt_stalker": "interlocking dark-basalt hide plates with jagged obsidian dorsal ridges",
+    "c_rank_ash_fang_wyvern": "overlapping charcoal-basalt volcanic scales with glowing crimson throat vents"
+  },
+  "held_props": {
+    "arcane_fang_dagger": {
+      "canonical_name": "Arcane Fang Dagger",
+      "container": null,
+      "visual_form": "ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, and subtle crimson-gold rune edge, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, sharp black ink linework, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashfall_frontier_gorge": {
+      "canonical_name": "Ashfall Frontier Gorge",
+      "container": null,
+      "visual_form": "Jagged volcanic basalt canyon streaked with glowing crimson rift fissures and drifting ash under a tense overcast horizon.",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_011",
+      "to_scene": "IMG_014",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_016",
+      "to_scene": "IMG_017",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_022",
+      "to_scene": "IMG_041",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_043",
+      "to_scene": "IMG_044",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_050",
+      "to_scene": "IMG_052",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_054",
+      "to_scene": "IMG_056",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_058",
+      "to_scene": "IMG_060",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_062",
+      "to_scene": "IMG_064",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_066",
+      "to_scene": "IMG_068",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_084",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_088",
+      "to_scene": "IMG_089",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_091",
+      "to_scene": "IMG_097",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_099",
+      "to_scene": "IMG_103",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_105",
+      "to_scene": "IMG_108",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 1,
+        "to_scene": 6,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 31,
+        "to_scene": 120,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "c_rank_basalt_stalker",
+        "from_scene": 46,
+        "to_scene": 47,
+        "state": "cracked_basalt_shoulder",
+        "dna_append": "deeply shattered volcanic basalt shoulder armor leaking ember-orange mana sparks while remaining quadrupedal",
+        "strip_patterns": [
+          "dark-basalt hide plates"
+        ]
+      },
+      {
+        "entity_id": "c_rank_basalt_stalker",
+        "from_scene": 56,
+        "to_scene": 56,
+        "state": "cracked_basalt_shoulder",
+        "dna_append": "deeply shattered volcanic basalt shoulder armor leaking ember-orange mana sparks while remaining quadrupedal",
+        "strip_patterns": [
+          "dark-basalt hide plates"
+        ]
+      },
+      {
+        "entity_id": "c_rank_basalt_stalker",
+        "from_scene": 63,
+        "to_scene": 63,
+        "state": "cracked_basalt_shoulder",
+        "dna_append": "deeply shattered volcanic basalt shoulder armor leaking ember-orange mana sparks while remaining quadrupedal",
+        "strip_patterns": [
+          "dark-basalt hide plates"
+        ]
+      },
+      {
+        "entity_id": "c_rank_basalt_stalker",
+        "from_scene": 70,
+        "to_scene": 71,
+        "state": "cracked_basalt_shoulder",
+        "dna_append": "deeply shattered volcanic basalt shoulder armor leaking ember-orange mana sparks while remaining quadrupedal",
+        "strip_patterns": [
+          "dark-basalt hide plates"
+        ]
+      },
+      {
+        "entity_id": "c_rank_ash_fang_wyvern",
+        "from_scene": 103,
+        "to_scene": 120,
+        "state": "shattered_wyvern_chest",
+        "dna_append": "deeply cracked charcoal-basalt chest scales leaking bright crimson core light while wings remain intact",
+        "strip_patterns": [
+          "overlapping charcoal-basalt volcanic scales"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

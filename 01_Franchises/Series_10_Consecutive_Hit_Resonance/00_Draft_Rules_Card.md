@@ -6,11 +6,11 @@
 > **RPG Contract:** `rpg_mechanics: true` -> HUD scenes MUST include `<hud_text>` matching `state_events.jsonl` (`LV`/`HP`/`MP`).
 
 ## 1. Approved Vault Tokens (Use ONLY These in CAST / PROPS / action_layer)
-- **Characters (7):** @{Ronan Hale}, @{Gideon Sterling}, @{Chief Examiner Bramwell Cole}, @{Dean Isolde Mercer}, @{Freya Ashworth}, @{Lord Julian Mercer}, @{Quartermaster Garrett Vance}
-- **Creatures (6):** @{E-Rank Alpha Dire Kobold}, @{Obsidian Gate Behemoth}, @{E-Rank Cave Crawler}, @{E-Rank Broodmother Crawler}, @{D-Rank Amber Swarm Drone}, @{D-Rank Obsidian Hive Sentinel}
-- **Handheld Items (4):** @{Arcane Fang Twin Daggers} (owner: ronan_hale), @{Aegis Tortoise Bulwark Ring} (owner: gideon_sterling), @{Ashworth Silver Rapier} (owner: freya_ashworth), @{Ashworth Rune-Buckler} (owner: freya_ashworth)
-- **Stationary Props (2):** @{Obsidian Placement Golem}, @{System HUD Panel}
-- **Zones (8):** `astoria_placement_courtyard` (day_sunlit), `astoria_dueling_amphitheater` (day_sunlit), `sub_basement_trial_gate_04` (subterranean_sconce), `ashfall_frontier_gorge` (day_sunlit), `e_rank_crawler_caverns` (subterranean_crystal_cavern), `astoria_quartermaster_armory` (interior_forge_daylight), `d_rank_swarm_hive` (subterranean_amber_hive), `c_rank_magma_anomaly_chamber` (subterranean_magma_rift)
+- **Characters (8):** @{Ronan Hale}, @{Gideon Sterling}, @{Chief Examiner Bramwell Cole}, @{Dean Isolde Mercer}, @{Freya Ashworth}, @{Lord Julian Mercer}, @{Quartermaster Garrett Vance}, @{Guild Captain Viktor Kade}
+- **Creatures (10):** @{E-Rank Alpha Dire Kobold}, @{Obsidian Gate Behemoth}, @{E-Rank Cave Crawler}, @{E-Rank Broodmother Crawler}, @{D-Rank Amber Swarm Drone}, @{D-Rank Obsidian Hive Sentinel}, @{C-Rank Basalt Stalker}, @{C-Rank Ash-Fang Wyvern}, @{B-Rank Abyssal Hound}, @{B-Rank Void-Carapace Tyrant}
+- **Handheld Items (5):** @{Arcane Fang Dagger} (owner: ronan_hale), @{Aegis Tortoise Bulwark Ring} (owner: gideon_sterling), @{Ashworth Silver Rapier} (owner: freya_ashworth), @{Ashworth Rune-Buckler} (owner: freya_ashworth), @{Vanguard Iron Greatsword} (owner: viktor_kade)
+- **Stationary Props (3):** @{Obsidian Placement Golem}, @{System HUD Panel}, @{Crimson Suppression Stake}
+- **Zones (10):** `astoria_placement_courtyard` (day_sunlit), `astoria_dueling_amphitheater` (day_sunlit), `sub_basement_trial_gate_04` (subterranean_sconce), `ashfall_frontier_gorge` (day_sunlit), `e_rank_crawler_caverns` (subterranean_crystal_cavern), `astoria_quartermaster_armory` (interior_forge_daylight), `d_rank_swarm_hive` (subterranean_amber_hive), `c_rank_magma_anomaly_chamber` (subterranean_magma_rift), `mirror_ward_arena` (cool_interior_mana), `b_rank_abyssal_rift` (subterranean_crystal_cavern)
 
 ## 2. Strictly Banned Action-Layer Words (Prevent Re-Audits)
 - **Unvaulted Creatures (G09):** Zero bare nouns (wolf, wolves, tiger, tigers, serpent, serpents, snake, snakes, parrot, parrots, chicken, chickens, toad, toads, frog, frogs, peacock, peacocks, monkey, monkeys, ape, apes, hound, hounds, pig, pigs, boar, boars, rat, rats, crow, crows, lion, lions, bear, scorpion, scorpions, chimera, wyrm, leviathan) — always use `@{Entity Name}`.

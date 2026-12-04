@@ -1,0 +1,46 @@
+{"s":0,"e":"ronan_hale","set":{"outfit":"repaired","held_weapon":null,"level":17,"exp":300,"exp_to_next":4800,"hp":235,"max_hp":235,"mp":188,"max_mp":188,"STR":22,"AGI":30,"INT":29,"silver":6150,"mana_draughts":0,"tier":2,"crit_every_n_hits":5,"crit_multiplier":15.0,"crit_percent":1500,"decay_window_seconds":3.0,"attire_damage":"torn_left_sleeve"},"reason":"EP06 start carrying over EP05 Lv 17 stats, torn left sleeve, sheathed dagger, 6,150 sp, 0x Minor Mana Draughts, and Tier 2 Relentless Resonance"}
+{"s":0,"e":"isolde_mercer","set":{"outfit":"default"},"reason":"EP06 Dean Isolde Mercer overriding Julian Mercer's 12-hour decree with House Sterling bribery docket"}
+{"s":0,"e":"julian_mercer","set":{"outfit":"default"},"reason":"EP06 Student Council Commander Lord Julian Mercer issuing 12-hour Mirror-Ward Arena decree"}
+{"s":0,"e":"garrett_vance","set":{"outfit":"default"},"reason":"EP06 Academy Armory Quartermaster Garrett Vance issuing clean replacement uniform and 6x Minor Mana Draughts"}
+{"s":0,"e":"c_rank_basalt_stalker","set":{"outfit":"default"},"reason":"EP06 Lv 18 C-Rank Basalt Stalker pack predators ambushing Ronan inside Ashfall Frontier Gorge"}
+{"s":7,"e":"ronan_hale","set":{"outfit":"repaired","attire_damage":null,"silver":6000,"mana_draughts":6},"reason":"uniform_repaired: Quartermaster Garrett Vance issues clean replacement uniform (clears torn_left_sleeve) and 6x Minor Mana Draughts for 150 sp (6,150 -> 6,000 sp)"}
+{"s":11,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_dagger"},"reason":"Ronan Hale draws Arcane Fang Dagger upon entering Ashfall Frontier Gorge alone"}
+{"s":25,"e":"ronan_hale","set":{"mp":186},"reason":"Two 1-MP Arcane Needles prime Hit 4/5 against lead C-Rank Basalt Stalker (MP 188 -> 186/188)"}
+{"s":28,"e":"ronan_hale","set":{"mp":166},"reason":"Twenty defensive 1-MP Arcane Needles fan across closing C-Rank Basalt Stalker triangle (MP 186 -> 166/188)"}
+{"s":31,"e":"ronan_hale","set":{"hp":162,"attire_damage":"torn_left_sleeve"},"reason":"COST_PAID: PHYSICAL_SETBACK as flanking Lv 18 C-Rank Basalt Stalker rips Ronan's left sleeve and claws his ribs (HP 235 -> 162/235, attire_damage: torn_left_sleeve)"}
+{"s":33,"e":"ronan_hale","set":{"mp":142},"reason":"Twenty-four emergency 1-MP Arcane Needles force C-Rank Basalt Stalker pack back three paces (MP 166 -> 142/188)"}
+{"s":37,"e":"ronan_hale","set":{"mp":182,"mana_draughts":5},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drains 1 of 6 Minor Mana Draughts (5 vials remaining) restoring MP 142 -> 182/188"}
+{"s":44,"e":"ronan_hale","set":{"mp":178},"reason":"COST_PAID: RESOURCE_BLEED as Ronan fires 4-MP Split-Needle Volley from open left palm in <0.5s (MP 182 -> 178/188)"}
+{"s":46,"e":"c_rank_basalt_stalker","set":{"attire_damage":"cracked_basalt_shoulder"},"reason":"Fifth-hit 1,500% critical strike shatters lead C-Rank Basalt Stalker shoulder armor into cracked_basalt_shoulder"}
+{"s":47,"e":"ronan_hale","set":{"exp":750},"reason":"Beat 2b C-Rank Basalt Stalker kill awards +450 EXP (300 -> 750/4800)"}
+{"s":48,"e":"c_rank_basalt_stalker","set":{"attire_damage":null},"reason":"Clears cracked_basalt_shoulder state after first Stalker dissolves into ash before undamaged 4-beast pack arrives"}
+{"s":51,"e":"ronan_hale","set":{"mp":174},"reason":"Split-Needle Volley #1 spends 4 MP priming 1-2-3-4 across Pack Stalker #1 (MP 178 -> 174/188)"}
+{"s":52,"e":"ronan_hale","set":{"exp":1200},"reason":"Target-switch fifth-hit 1,500% critical strike slays Pack Stalker #2 (+450 EXP -> 1,200/4800)"}
+{"s":54,"e":"ronan_hale","set":{"mp":142},"reason":"COST_PAID: RESOURCE_BLEED as Ronan fires 32-needle wide suppressing barrage to herd flanking Stalkers inward (MP 174 -> 142/188)"}
+{"s":55,"e":"ronan_hale","set":{"mp":138},"reason":"Split-Needle Volley #2 spends 4 MP priming 1-2-3-4 onto Pack Stalker #1 (MP 142 -> 138/188)"}
+{"s":56,"e":"c_rank_basalt_stalker","set":{"attire_damage":"cracked_basalt_shoulder"},"reason":"Target-switch fifth-hit 1,500% critical strike shatters Pack Stalker #3 basalt shoulder"}
+{"s":57,"e":"c_rank_basalt_stalker","set":{"attire_damage":null},"reason":"Pack Stalker #3 dissolves into embers before undamaged Stalkers #1 and #4 charge together"}
+{"s":57,"e":"ronan_hale","set":{"exp":1650},"reason":"Pack Stalker #3 kill awards +450 EXP (1,200 -> 1,650/4800)"}
+{"s":58,"e":"ronan_hale","set":{"mp":114},"reason":"24-needle barrage stalls Pack Stalker #4 and lands 1-2-3-4 across Pack Stalker #1 (MP 138 -> 114/188)"}
+{"s":59,"e":"ronan_hale","set":{"exp":2100},"reason":"Fifth-hit 1,500% critical strike slays Pack Stalker #1 (+450 EXP -> 2,100/4800)"}
+{"s":60,"e":"ronan_hale","set":{"mp":154,"mana_draughts":4},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drinks 2nd Minor Mana Draught restoring MP 114 -> 154/188 (4 vials remaining)"}
+{"s":63,"e":"c_rank_basalt_stalker","set":{"attire_damage":"cracked_basalt_shoulder"},"reason":"Melee 4-slash prime into fifth-hit 1,500% critical strike shatters Pack Stalker #4 basalt shoulder"}
+{"s":64,"e":"c_rank_basalt_stalker","set":{"attire_damage":null},"reason":"Clears cracked_basalt_shoulder state after Pack Stalker #4 dissolves into embers"}
+{"s":64,"e":"ronan_hale","set":{"exp":2550},"reason":"Pack Stalker #4 kill completes 4-beast pack (+450 EXP -> 2,550/4800)"}
+{"s":68,"e":"ronan_hale","set":{"mp":150},"reason":"COST_PAID: RESOURCE_BLEED as Ronan fires 4-MP Split-Needle Volley against final C-Rank Basalt Stalker (MP 154 -> 150/188)"}
+{"s":70,"e":"c_rank_basalt_stalker","set":{"attire_damage":"cracked_basalt_shoulder"},"reason":"Fifth-hit 1,500% critical strike shatters final C-Rank Basalt Stalker basalt shoulder"}
+{"s":71,"e":"ronan_hale","set":{"exp":3000},"reason":"Final C-Rank Basalt Stalker kill awards +450 EXP (2,550 -> 3,000/4800)"}
+{"s":72,"e":"c_rank_basalt_stalker","set":{"attire_damage":null},"reason":"Clears cracked_basalt_shoulder state after final Stalker dissolves into ash"}
+{"s":74,"e":"ronan_hale","set":{"basalt_cores":5},"reason":"Ronan harvests 5x C-Rank Basalt Cores (150 gp value) from slain frontier pack"}
+{"s":81,"e":"c_rank_ash_fang_wyvern","set":{"outfit":"default"},"reason":"EP06 Lv 22 C-Rank Ash-Fang Wyvern swoops from crimson rift fissure into Ashfall Frontier Gorge"}
+{"s":84,"e":"ronan_hale","set":{"mp":146},"reason":"Four rapid 1-MP Arcane Needles chime uselessly off thick volcanic scales of C-Rank Ash-Fang Wyvern (MP 150 -> 146/188)"}
+{"s":88,"e":"ronan_hale","set":{"mp":110},"reason":"Thirty-six rapid 1-MP Arcane Needles scatter across Wyvern dive path to disrupt sweeping tail angle (MP 146 -> 110/188)"}
+{"s":89,"e":"ronan_hale","set":{"hp":124},"reason":"COST_PAID: PHYSICAL_SETBACK as C-Rank Ash-Fang Wyvern sweeping tail-slam batters Ronan Hale's bruised ribs across shattered basalt rock (HP 162 -> 124/235)"}
+{"s":91,"e":"ronan_hale","set":{"mp":62},"reason":"Forty-eight emergency 1-MP Arcane Needles split descending Wyvern ember blast (MP 110 -> 62/188)"}
+{"s":92,"e":"ronan_hale","set":{"hp":98},"reason":"COST_PAID: PHYSICAL_SETBACK as ruptured Wyvern ember blast hurls Ronan Hale into jagged basalt rock (HP 124 -> 98/235)"}
+{"s":94,"e":"ronan_hale","set":{"mp":142,"mana_draughts":2},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drains 2 of 4 remaining Minor Mana Draughts (2 vials left) restoring MP 62 -> 142/188"}
+{"s":99,"e":"ronan_hale","set":{"mp":138},"reason":"Split-Needle Volley (4 MP) fires four staggered bolts inside 0.3s into Wyvern glowing crimson throat vent for Hits 1-4 (MP 142 -> 138/188)"}
+{"s":103,"e":"ronan_hale","set":{"crit_detonated":1500},"reason":"Hit #5 (1,500% Tier 2 Crit) drives Arcane Fang Dagger straight through C-Rank Ash-Fang Wyvern chest scales"}
+{"s":103,"e":"c_rank_ash_fang_wyvern","set":{"attire_damage":"shattered_wyvern_chest"},"reason":"1,500% critical strike splits C-Rank Ash-Fang Wyvern chest scales into shattered_wyvern_chest"}
+{"s":107,"e":"ronan_hale","set":{"level":18,"exp":600,"exp_to_next":5200,"hp":250,"max_hp":250,"mp":198,"max_mp":198,"STR":23,"AGI":31,"INT":30},"reason":"Slaying Lv 22 C-Rank Ash-Fang Wyvern awards +2,400 EXP advancing Ronan Lv 17 -> Lv 18 (EXP 600/5200, HP 250/250, MP 198/198, STR 23, AGI 31, INT 30; heals bruised ribs while torn_left_sleeve persists)"}
+{"s":109,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan Hale sheaths Arcane Fang Dagger cleanly after leveling up to Lv 18"}

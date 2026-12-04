@@ -1,0 +1,57 @@
+{"s":0,"e":"ronan_hale","set":{"outfit":"repaired","held_weapon":null,"level":18,"exp":600,"exp_to_next":5200,"hp":250,"max_hp":250,"mp":198,"max_mp":198,"STR":23,"AGI":31,"INT":30,"silver":6000,"mana_draughts":2,"tier":2,"crit_every_n_hits":5,"crit_multiplier":15.0,"crit_percent":1500,"decay_window_seconds":3.0,"attire_damage":"torn_left_sleeve"},"reason":"EP07 start carrying over EP06 Lv 18 stats, repaired jacket with torn_left_sleeve, sheathed dagger, 6,000 sp, 2x Minor Mana Draughts, and Tier 2 Relentless Resonance"}
+{"s":0,"e":"viktor_kade","set":{"outfit":"default","held_weapon":null},"reason":"EP07 Lv 24 Guild Captain Viktor Kade commanding Iron-Vanguard suppression ambush above Ashfall Frontier Gorge"}
+{"s":0,"e":"b_rank_abyssal_hound","set":{"outfit":"default"},"reason":"EP07 Lv 25-26 B-Rank Abyssal Hound pack predators hunting inside B-Rank Abyssal Rift"}
+{"s":6,"e":"ronan_hale","set":{"mp":197},"reason":"Ronan fires one 1-MP Arcane Needle to probe the crimson suppression net (MP 198 -> 197/198)"}
+{"s":10,"e":"viktor_kade","set":{"held_weapon":"vanguard_iron_greatsword"},"reason":"Guild Captain Viktor Kade appears on high basalt canyon rim gripping Vanguard Iron Greatsword"}
+{"s":23,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_dagger"},"reason":"Ronan Hale draws Arcane Fang Dagger into right hand inside B-Rank Abyssal Rift"}
+{"s":26,"e":"ronan_hale","set":{"mp":172},"reason":"Ronan fires 25 rapid 1-MP Arcane Needles across obsidian bridge to probe closing B-Rank Abyssal Hound pack (MP 197 -> 172/198)"}
+{"s":28,"e":"ronan_hale","set":{"hp":178},"reason":"COST_PAID: PHYSICAL_SETBACK as flanking Lv 26 B-Rank Abyssal Hound shadow-claw grazes Ronan Hale's exposed left shoulder (HP 250 -> 178/250)"}
+{"s":29,"e":"ronan_hale","set":{"mp":132},"reason":"Ronan fires 40 emergency 1-MP Arcane Needles to force closing B-Rank Abyssal Hound pack back (MP 172 -> 132/198)"}
+{"s":31,"e":"ronan_hale","set":{"mp":172,"mana_draughts":1},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drinks 1 of 2 Minor Mana Draughts (1 vial left) restoring MP 132 -> 172/198"}
+{"s":33,"e":"ronan_hale","set":{"mp":168},"reason":"Split-Needle Volley #1 spends 4 MP priming Hits 1-4 on first B-Rank Abyssal Hound (MP 172 -> 168/198)"}
+{"s":34,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Fifth-hit 1,500% critical strike shatters first B-Rank Abyssal Hound dorsal spines into cracked_violet_spine"}
+{"s":35,"e":"ronan_hale","set":{"exp":3800},"reason":"First Lv 25 B-Rank Abyssal Hound kill awards +3,200 EXP (600 -> 3,800/5,200)"}
+{"s":36,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after first Abyssal Hound dissolves into rift mist before undamaged Hound #2 engages"}
+{"s":37,"e":"ronan_hale","set":{"mp":164},"reason":"Split-Needle Volley #2 spends 4 MP priming Hits 1-4 on second B-Rank Abyssal Hound (MP 168 -> 164/198)"}
+{"s":38,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Fifth-hit 1,500% critical strike shatters second B-Rank Abyssal Hound dorsal spines into cracked_violet_spine"}
+{"s":39,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after second Abyssal Hound dissolves before remaining Hounds press forward"}
+{"s":39,"e":"ronan_hale","set":{"level":19,"exp":1800,"exp_to_next":5600,"max_hp":265,"hp":178,"max_mp":210,"mp":164},"reason":"Second B-Rank Abyssal Hound kill awards +3,200 EXP advancing Ronan Lv 18 -> Lv 19 (EXP 1,800/5,600, HP 178/265, MP 164/210)"}
+{"s":42,"e":"ronan_hale","set":{"mp":160},"reason":"Ronan Hale fires 4-MP Split-Needle Volley against B-Rank Abyssal Hound #1 (MP 164 -> 160/210, Hits 1-4)"}
+{"s":43,"e":"ronan_hale","set":{"crit_detonated":1500},"reason":"Target-switch 5th-hit (1,500% Tier 2 Crit) drives Arcane Fang Dagger through B-Rank Abyssal Hound #2 dorsal crystal spine"}
+{"s":43,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Fifth-hit 1,500% critical strike shatters B-Rank Abyssal Hound #2 dorsal crystal spine into cracked_violet_spine"}
+{"s":44,"e":"ronan_hale","set":{"exp":3700},"reason":"Slaying B-Rank Abyssal Hound #2 awards +1,900 EXP (1,800 -> 3,700/5,600)"}
+{"s":44,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine as slain B-Rank Abyssal Hound #2 dissolves into violet ash before undamaged final Hound charges"}
+{"s":45,"e":"ronan_hale","set":{"mp":156,"split_needle_volley_mastery":100},"reason":"Ronan Hale fires 4-MP Split-Needle Volley pushing Split-Needle Volley to 100% mastery against final B-Rank Abyssal Hound (MP 160 -> 156/210, Hits 1-4)"}
+{"s":46,"e":"ronan_hale","set":{"crit_detonated":1500},"reason":"Fifth-hit 1,500% critical strike drives Arcane Fang Dagger straight through final B-Rank Abyssal Hound dorsal spine"}
+{"s":46,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Fifth-hit 1,500% critical strike shatters final B-Rank Abyssal Hound dorsal crystal spine into cracked_violet_spine"}
+{"s":47,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after final B-Rank Abyssal Hound dissolves into violet ash"}
+{"s":47,"e":"ronan_hale","set":{"level":20,"exp":0,"exp_to_next":6200,"hp":280,"max_hp":280,"mp":220,"max_mp":220,"STR":25,"AGI":34,"INT":33},"reason":"Slaying final B-Rank Abyssal Hound awards +1,900 EXP advancing Ronan Lv 19 -> Lv 20 (EXP 0/6200, HP 280/280, MP 220/220, STR 25, AGI 34, INT 33; heals impact wounds while torn_left_sleeve persists)"}
+{"s":50,"e":"b_rank_void_carapace_tyrant","set":{"outfit":"default"},"reason":"Lv 29 B-Rank Void-Carapace Tyrant emerges onto central obsidian bridge ledge gripping a single void-obsidian cleaver in its right claw"}
+{"s":53,"e":"ronan_hale","set":{"mp":216},"reason":"Probe 4-MP Split-Needle Volley strikes B-Rank Void-Carapace Tyrant chest plates for Hits 1-4 (MP 220 -> 216/220)"}
+{"s":54,"e":"ronan_hale","set":{"crit_detonated":1500},"reason":"Probe 5th-hit (1,500% Tier 2 Crit) detonates against B-Rank Void-Carapace Tyrant obsidian chest carapace without breaching core"}
+{"s":57,"e":"ronan_hale","set":{"mp":180},"reason":"Ronan fires thirty-six 1-MP Arcane Needles at the Tyrant's cleaver wrist to deflect its horizontal sweep (MP 216 -> 180/220)"}
+{"s":58,"e":"ronan_hale","set":{"hp":142},"reason":"COST_PAID: PHYSICAL_SETBACK as B-Rank Void-Carapace Tyrant cleaver shockwave batters Ronan Hale across the shattered basalt bridge ledge (HP 280 -> 142/280)"}
+{"s":60,"e":"ronan_hale","set":{"mp":132},"reason":"Ronan fires forty-eight 1-MP Arcane Needles to shatter falling obsidian debris after rising upright (MP 180 -> 132/220)"}
+{"s":62,"e":"ronan_hale","set":{"mp":84},"reason":"Ronan unleashes forty-eight desperate 1-MP Arcane Needles across the Tyrant's advancing cleaver arc to stall its rush (MP 132 -> 84/220)"}
+{"s":64,"e":"ronan_hale","set":{"mp":124,"mana_draughts":0},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drains his final Minor Mana Draught (1 -> 0 vials remaining), restoring MP 84 -> 124/220"}
+{"s":67,"e":"ronan_hale","set":{"tier":3,"crit_every_n_hits":4,"crit_multiplier":25.0,"crit_percent":2500,"decay_window_seconds":6.0},"reason":"Ronan Hale pushes past his limit under Boss pressure and unlocks Tier 3 Relentless Resonance (Every 4th hit | 2,500% / 25x Crit | 6.0s decay)"}
+{"s":68,"e":"ronan_hale","set":{"mp":121},"reason":"Ronan fires three rapid 1-MP Arcane Needles (1-2-3) from his open left palm into the Tyrant's glowing chest fissure (MP 124 -> 121/220)"}
+{"s":71,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Hit #4 (2,500% / 25x Tier 3 Crit) drives Arcane Fang Dagger straight into B-Rank Void-Carapace Tyrant violet chest core fissure"}
+{"s":71,"e":"b_rank_void_carapace_tyrant","set":{"attire_damage":"shattered_void_carapace"},"reason":"2,500% critical strike fractures B-Rank Void-Carapace Tyrant chest carapace into shattered_void_carapace"}
+{"s":73,"e":"ronan_hale","set":{"level":22,"exp":1200,"exp_to_next":7200,"hp":310,"max_hp":310,"mp":244,"max_mp":244,"STR":27,"AGI":37,"INT":36},"reason":"Slaying Lv 29 B-Rank Void-Carapace Tyrant awards +14,000 EXP advancing Ronan Lv 20 -> Lv 22 (EXP 1200/7200, HP 310/310, MP 244/244, STR 27, AGI 37, INT 36; heals impact injuries while torn_left_sleeve persists)"}
+{"s":76,"e":"ronan_hale","set":{"void_tyrant_cores":1},"reason":"Ronan harvests 1x B-Rank Void-Carapace Boss Core (150 gp value) from slain Tyrant embers"}
+{"s":78,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan Hale sheaths Arcane Fang Dagger cleanly before stepping into the stabilizing rift exit portal"}
+{"s":81,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan Hale emerges from the collapsing B-Rank rift portal into Ashfall Frontier Gorge with Arcane Fang Dagger sheathed (Lv 22, EXP 1200/7200, HP 310/310, MP 244/244, STR 27, AGI 37, INT 36, 0x Minor Mana Draughts, torn_left_sleeve, Tier 3 Relentless Resonance)"}
+{"s":81,"e":"viktor_kade","set":{"outfit":"default","held_weapon":"vanguard_iron_greatsword"},"reason":"Lv 24 Guild Captain Viktor Kade waits by the Crimson Suppression Stake perimeter in Ashfall Frontier Gorge wielding Vanguard Iron Greatsword"}
+{"s":85,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_dagger"},"reason":"Ronan Hale draws Arcane Fang Dagger into his right hand to confront Viktor Kade"}
+{"s":89,"e":"ronan_hale","set":{"mp":230},"reason":"Ronan fires 14 rapid 1-MP Arcane Needles across Viktor's visor and blade flat (MP 244 -> 230/244)"}
+{"s":90,"e":"ronan_hale","set":{"hp":248},"reason":"COST_PAID: STRATEGIC_EXPOSURE as Viktor Kade's heavy greatsword cleave grazes Ronan Hale (HP 310 -> 248/310) before Viktor fires a crimson Iron-Vanguard Guild distress flare"}
+{"s":95,"e":"ronan_hale","set":{"mp":227},"reason":"Ronan fires 3 rapid 1-MP Arcane Needles (Hits 1-3) against Viktor's greatsword guard inside Tier 3's 6.0s decay window (MP 230 -> 227/244)"}
+{"s":96,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Tier 3 Hit #4 (2,500% Crit) slams Arcane Fang Dagger into Viktor's Vanguard Iron Greatsword, jolting the captain backward"}
+{"s":100,"e":"ronan_hale","set":{"mp":215},"reason":"Ronan fires 12 rapid 1-MP Arcane Needles to cut off Viktor's flanking escape lanes toward the Crimson Suppression Stake perimeter (MP 227 -> 215/244)"}
+{"s":103,"e":"ronan_hale","set":{"mp":212},"reason":"Ronan fires 3 staggered 1-MP Arcane Needles (Hits 1-3) inside Tier 3's 6.0s decay window (MP 215 -> 212/244)"}
+{"s":106,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Tier 3 Hit #4 (2,500% Crit) drives Arcane Fang Dagger straight through Viktor's greatsword guard and splits his brigandine chestplate"}
+{"s":106,"e":"viktor_kade","set":{"attire_damage":"cracked_brigandine_chest"},"reason":"Hit #4 (2,500% Crit) cracks Viktor Kade's greatsword guard and splits his gunmetal brigandine chestplate into cracked_brigandine_chest"}
+{"s":107,"e":"viktor_kade","set":{"held_weapon":null},"reason":"Fourth-hit explosive shockwave blasts Vanguard Iron Greatsword out of Viktor Kade's hands"}
+{"s":108,"e":"viktor_kade","set":{"posture":"collapsed_ground"},"reason":"Viktor Kade slams into the Crimson Suppression Stake and collapses grounded on the canyon floor"}
+{"s":108,"e":"crimson_suppression_stake","set":{"lifecycle":"destroyed"},"reason":"Impact shatters the Crimson Suppression Stake and drops the crimson suppression net across Ashfall Frontier Gorge"}

@@ -23,7 +23,9 @@
         "EP01",
         "EP02",
         "EP03",
-        "EP04"
+        "EP04",
+        "EP06",
+        "EP07"
       ]
     },
     {
@@ -88,7 +90,9 @@
         "EP02",
         "EP03",
         "EP04",
-        "EP05"
+        "EP05",
+        "EP06",
+        "EP07"
       ]
     },
     {
@@ -136,6 +140,83 @@
         "EP05",
         "EP06"
       ]
+    },
+    {
+      "id": "b_rank_abyssal_rift",
+      "name": "B-Rank Abyssal Rift",
+      "token": "@{B-Rank Abyssal Rift}",
+      "flowName": "B-Rank Abyssal Rift",
+      "type": "Location",
+      "category": "Locations",
+      "placement": "stationary",
+      "description": "Deep subterranean B-Rank abyssal rift cavern opened beneath Ashfall Frontier Gorge.",
+      "dna": "Deep subterranean B-Rank abyssal rift cavern ringed by jagged obsidian spires, crackling deep-violet mana fissures, and shattered basalt bridge ledges.",
+      "dna_prompt_anchor": "Deep subterranean B-Rank abyssal rift cavern ringed by jagged obsidian spires, crackling deep-violet mana fissures, and shattered basalt bridge ledges.",
+      "visual_dna": "Deep subterranean B-Rank abyssal rift cavern ringed by jagged obsidian spires, crackling deep-violet mana fissures, and shattered basalt bridge ledges.",
+      "scene_anchor": "subterranean B-Rank abyssal rift cavern, jagged obsidian spires, crackling deep-violet mana fissures, basalt ledges",
+      "generationPrompt": "2D Korean manhwa webtoon art style, sharp black ink linework, vibrant high-contrast cel shading, horizontal 16:9 widescreen landscape. Deep subterranean B-Rank abyssal rift cavern ringed by jagged obsidian spires, crackling deep-violet mana fissures, and shattered basalt bridge ledges. Pure environment with zero characters, 100% textless artwork, no speech bubbles, no text, no watermarks, no 3D CGI.",
+      "reference_plate": "b_rank_abyssal_rift.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP07",
+        "EP08"
+      ]
+    },
+    {
+      "id": "vanguard_iron_greatsword",
+      "name": "Vanguard Iron Greatsword",
+      "token": "@{Vanguard Iron Greatsword}",
+      "flowName": "Vanguard Iron Greatsword",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "handheld",
+      "owner": "viktor_kade",
+      "aliases": [
+        "Vanguard Iron Greatsword",
+        "iron greatsword"
+      ],
+      "dna": "ONE solitary heavy gunmetal-and-crimson notched iron greatsword with spiked dark-iron crossguard, crimson rune fuller, and dark leather-wrapped two-handed grip, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Vanguard Iron Greatsword}, ONE solitary heavy gunmetal-and-crimson notched iron greatsword with spiked dark-iron crossguard, crimson rune fuller, and dark leather-wrapped two-handed grip",
+      "visual_dna": "ONE solitary heavy gunmetal-and-crimson notched iron greatsword with spiked dark-iron crossguard, crimson rune fuller, and dark leather-wrapped two-handed grip, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "heavy gunmetal-and-crimson notched iron greatsword with spiked dark-iron crossguard",
+      "negative_guard": "single solitary iron greatsword only, zero second sword, zero hands, zero sheaths",
+      "description": "Heavy gunmetal-and-crimson notched iron greatsword wielded by Guild Captain Viktor Kade.",
+      "plate": "character_vault/25_Item_Vanguard_Iron_Greatsword.jpg",
+      "episodes": [
+        "EP07"
+      ],
+      "type": "Weapon",
+      "category": "Weapons",
+      "reference_plate": "25_Item_Vanguard_Iron_Greatsword.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "crimson_suppression_stake",
+      "name": "Crimson Suppression Stake",
+      "token": "@{Crimson Suppression Stake}",
+      "flowName": "Crimson Suppression Stake",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "stationary",
+      "aliases": [
+        "Crimson Suppression Stake",
+        "suppression stake",
+        "containment stake"
+      ],
+      "dna": "ONE solitary 1.8-meter octagonal dark-iron imperial containment pylon stake etched with glowing crimson barrier runes and pointed basalt-piercing base spike, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Crimson Suppression Stake}, ONE solitary 1.8-meter octagonal dark-iron imperial containment pylon stake etched with glowing crimson barrier runes",
+      "visual_dna": "ONE solitary 1.8-meter octagonal dark-iron imperial containment pylon stake etched with glowing crimson barrier runes and pointed basalt-piercing base spike, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "octagonal dark-iron containment pylon stake etched with glowing crimson barrier runes",
+      "negative_guard": "single solitary containment pylon stake only, zero hands, zero humans, zero duplicate stakes",
+      "description": "1.8-meter octagonal dark-iron imperial containment pylon stake deployed to seal Ashfall Frontier Gorge.",
+      "plate": "character_vault/26_Item_Crimson_Suppression_Stake.jpg",
+      "episodes": [
+        "EP07"
+      ],
+      "type": "Prop",
+      "category": "Props",
+      "reference_plate": "26_Item_Crimson_Suppression_Stake.jpg",
+      "hasPlate": true
     }
   ]
 }

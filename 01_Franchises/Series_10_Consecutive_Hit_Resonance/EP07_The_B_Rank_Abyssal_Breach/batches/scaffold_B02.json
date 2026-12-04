@@ -1,0 +1,492 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Level twenty-five and twenty-six predators fan rapidly across both shattered bridge ledges to seal off every retreat angle behind Ronan. Leveling his right-hand dagger ahead, he tracks four pairs of glowing magenta eyes locking straight onto his throat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Before the closing pack can launch a four-way pounce together, Ronan sweeps his bare left palm wide across the stone bridge and fires twenty-five rapid one-mana Arcane Needles—spending down to one hundred seventy-two mana to test their front armor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "B-Rank Abyssal Hound",
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Abyssal Hound} in b rank abyssal rift.",
+    "narrative_sync": "Thick chitin plates shrug off the scattered blue sparks without slowing a single stride! Two Abyssal Hounds charge straight through the fading spray ahead while a third blurs off a side spire straight toward Ronan's exposed left flank.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Abyssal Hound",
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Abyssal Hound} in b rank abyssal rift.",
+    "narrative_sync": "Blocking the front jaw lunge with his right-hand steel, Ronan twists violently clear of the blindside leap—yet razor obsidian shadow-claws still rake deep across his exposed left shoulder, slashing health from two hundred fifty to one hundred seventy-eight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Skidding backward across loose basalt rubble with hot red blood soaking his torn left sleeve, Ronan whips his bare left palm out and fires forty emergency Arcane Needles—draining down to one hundred thirty-two mana to drive them back!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Abyssal Hound} in b rank abyssal rift.",
+    "narrative_sync": "Dense blue mana bolts rattle fiercely off snapping jaws and armored brows, forcing all four Abyssal Hounds to dig their foreclaws deep into fractured basalt three paces short—snarling furiously behind unbroken glowing violet dorsal spines.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Keeping his dark dagger leveled steadily forward in his right hand, Ronan snatches one Minor Mana Draught from his belt with his free left hand and drains it dry—leaving one vial left while restoring mana to one hundred seventy-two!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Wide unfocused sprays waste too much mana against armored level-twenty-six packs. Raising his bare left palm beside his chest as the nearest predator crouches low to spring, Ronan aligns four tight staggered mana threads across his fingertips.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Spending four mana down to one hundred sixty-eight, Ronan snaps his open left palm forward in a Split-Needle Volley—four staggered glowing bolts hammering the lunging Hound's jaw in half a second to lock Hit Four out of five!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Driving straight inside the flinching predator's reach before its heavy foreclaws recover, Ronan slams his blazing fifth-hit spell-dagger fiercely downward into its glowing violet dorsal spines—detonating a full fifteen hundred percent critical burst straight through armor!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Abyssal Hound} in b rank abyssal rift.",
+    "narrative_sync": "Blinding crimson shockwaves blow the shattered violet dorsal spine apart from inside, dropping the first Abyssal Hound dead into drifting rift mist while pouring three thousand two hundred experience into Ronan's gauge—pushing straight up to three thousand eight hundred!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "B-Rank Abyssal Hound",
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Abyssal Hound} in b rank abyssal rift.",
+    "narrative_sync": "Before that dissolving mist clears the dark stone bridge, a second undamaged Abyssal Hound bursts straight through the haze toward Ronan's injured left shoulder—forcing him to plant both boots squarely and raise his bare left palm again!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Snapping his free left hand point-blank while spending four mana down to one hundred sixty-four, Ronan fires a second Split-Needle Volley—four staggered glowing bolts hammering across the charging Hound's brow and jolting its bared jaws wide off course!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Stepping deep inside the stunned predator's open reach with his right wrist locked solid on steel, Ronan buries his blazing fifth-hit spell-dagger straight downward through its glowing violet dorsal spines at full fifteen hundred percent critical power!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LEVEL: 19 | HP: 178/265 | MP: 164/210 | EXP: 1,800 / 5,600",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "As the second Hound scatters for three thousand two hundred more experience, golden chimes flare across Ronan's floating status window—advancing to level nineteen with one thousand eight hundred of five thousand six hundred experience, two hundred sixty-five max health, and two hundred ten max mana!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "HP: 178/265 | MP: 164/210 | MANA DRAUGHT: 1",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "With his status panel still glowing at one hundred seventy-eight health, one hundred sixty-four mana, and one last Mana Draught on his belt, Ronan braces his dark blade as the remaining Abyssal Hounds lunge straight back across the stone bridge!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Bracing across the shattered basalt ledge at level nineteen with one hundred seventy-eight health and one hundred sixty-four mana, Ronan raises his dark spell-dagger as the last two remaining Abyssal Hounds stalk forward through swirling violet rift mist.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "As the nearest predator springs from his left flank, Ronan whips his open left palm ahead in a four-mana Split-Needle Volley—hammering four staggered red bolts into its brow to stack four of five while dipping to one hundred sixty mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Refusing to waste his charged burst on the staggered attacker, Ronan pivots mid-step toward its lunging packmate and drives his blazing fifth-hit fifteen-times critical dagger arc straight down through its glowing violet dorsal crystal spine with bone-shaking force!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Abyssal Hound} in b rank abyssal rift.",
+    "narrative_sync": "One thousand nine hundred experience chimes immediately as the slain hound bursts into drifting purple ash—lifting Ronan to three thousand seven hundred out of five thousand six hundred—while the final surviving pack hunter vaults straight across cracked basalt toward his throat!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Ducking swiftly beneath razor foreclaws, Ronan flicks four tight mana threads off his open left palm—pushing Split-Needle Volley straight to one hundred percent mastery as four rapid bolts drop mana to one hundred fifty-six and stun the beast cold.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Before the stunned hound recovers its footing on broken stone, Ronan lunges straight inside its guard and buries his blazing fifth-hit fifteen-times critical blade deep between its violet dorsal crystal plates, splitting its heavy armored spine wide open!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Another one thousand nine hundred experience surges home as the final Abyssal Hound scatters into glowing embers—triggering warm golden level-up light across Ronan's battle-worn frame that seals his wounds while leaving his left uniform sleeve still torn open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LEVEL: 20 | HP: 280/280 | MP: 220/220 | STR: 25 | AGI: 34 | INT: 33",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Summoning his dark status window beside his shoulder, Ronan checks the readout: level twenty, two hundred eighty health, two hundred twenty mana, twenty-five strength, thirty-four agility, thirty-three intelligence, Split-Needle Volley at one hundred percent mastery, and one Minor Mana Draught remaining.",
+    "locked_state_clauses": []
+  }
+]

@@ -1,0 +1,278 @@
+{
+  "episodeId": "EP07_The_B_Rank_Abyssal_Breach",
+  "franchiseId": "Series_10_Consecutive_Hit_Resonance",
+  "generatedAt": "2026-12-04T00:46:41.996Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "ronan_hale": "fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dark leather waist belt, polished black combat boots",
+    "viktor_kade": "crimson-and-gunmetal plated guild coat over dark-iron brigandine armor, dark leather belt, black iron-studded combat boots",
+    "b_rank_abyssal_hound": "interlocking obsidian-and-violet chitinous hide plates with jagged glowing violet crystal dorsal spines",
+    "b_rank_void_carapace_tyrant": "heavy overlapping obsidian-and-violet void-carapace armor plates with glowing violet chest core fissure"
+  },
+  "held_props": {
+    "arcane_fang_dagger": {
+      "canonical_name": "Arcane Fang Dagger",
+      "container": null,
+      "visual_form": "ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, and subtle crimson-gold rune edge, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, sharp black ink linework, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "vanguard_iron_greatsword": {
+      "canonical_name": "Vanguard Iron Greatsword",
+      "container": null,
+      "visual_form": "ONE solitary heavy gunmetal-and-crimson notched iron greatsword with spiked dark-iron crossguard, crimson rune fuller, and dark leather-wrapped two-handed grip, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "crimson_suppression_stake": {
+      "canonical_name": "Crimson Suppression Stake",
+      "container": null,
+      "visual_form": "ONE solitary 1.8-meter octagonal dark-iron imperial containment pylon stake etched with glowing crimson barrier runes and pointed basalt-piercing base spike, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_010",
+      "to_scene": "IMG_013",
+      "holder_id": "viktor_kade",
+      "prop_token": "@{Vanguard Iron Greatsword}"
+    },
+    {
+      "from_scene": "IMG_025",
+      "to_scene": "IMG_029",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_031",
+      "to_scene": "IMG_034",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_036",
+      "to_scene": "IMG_043",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_045",
+      "to_scene": "IMG_048",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_052",
+      "to_scene": "IMG_054",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_057",
+      "to_scene": "IMG_060",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_062",
+      "to_scene": "IMG_064",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_066",
+      "to_scene": "IMG_068",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_070",
+      "to_scene": "IMG_071",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_073",
+      "to_scene": "IMG_076",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_085",
+      "to_scene": "IMG_086",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_086",
+      "to_scene": "IMG_087",
+      "holder_id": "viktor_kade",
+      "prop_token": "@{Vanguard Iron Greatsword}"
+    },
+    {
+      "from_scene": "IMG_089",
+      "to_scene": "IMG_091",
+      "holder_id": "viktor_kade",
+      "prop_token": "@{Vanguard Iron Greatsword}"
+    },
+    {
+      "from_scene": "IMG_088",
+      "to_scene": "IMG_096",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_094",
+      "to_scene": "IMG_097",
+      "holder_id": "viktor_kade",
+      "prop_token": "@{Vanguard Iron Greatsword}"
+    },
+    {
+      "from_scene": "IMG_104",
+      "to_scene": "IMG_106",
+      "holder_id": "viktor_kade",
+      "prop_token": "@{Vanguard Iron Greatsword}"
+    },
+    {
+      "from_scene": "IMG_098",
+      "to_scene": "IMG_114",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_118",
+      "to_scene": "IMG_120",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 1,
+        "to_scene": 120,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 34,
+        "to_scene": 35,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 38,
+        "to_scene": 38,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 43,
+        "to_scene": 43,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 46,
+        "to_scene": 46,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_void_carapace_tyrant",
+        "from_scene": 71,
+        "to_scene": 120,
+        "state": "shattered_void_carapace",
+        "dna_append": "deeply cracked obsidian-violet chest carapace leaking blinding violet core light while right claw still grips cleaver",
+        "strip_patterns": [
+          "heavy overlapping obsidian-and-violet void-carapace armor plates"
+        ]
+      },
+      {
+        "entity_id": "viktor_kade",
+        "from_scene": 106,
+        "to_scene": 120,
+        "state": "cracked_brigandine_chest",
+        "dna_append": "dented and split gunmetal chestplate and torn crimson left coat lapel while right shoulder plate remains intact",
+        "strip_patterns": [
+          "crimson-and-gunmetal plated guild coat over dark-iron brigandine",
+          "crimson-and-gunmetal plated guild coat"
+        ]
+      }
+    ],
+    "posture_locks": [
+      {
+        "entity_id": "viktor_kade",
+        "from_scene": 108,
+        "to_scene": 120,
+        "state": "collapsed_ground",
+        "dna_append": "collapsed low on the ground floor",
+        "strip_patterns": [
+          "proud upright posture with raised chin",
+          "proud upright posture",
+          "standing tall",
+          "standing command",
+          "upright posture"
+        ],
+        "force_grounded_camera": true
+      }
+    ],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "crimson_suppression_stake",
+        "from_scene": 108,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

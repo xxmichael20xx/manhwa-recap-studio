@@ -1,0 +1,14 @@
+{"s":81,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan Hale emerges from the collapsing B-Rank rift portal into Ashfall Frontier Gorge with Arcane Fang Dagger sheathed (Lv 22, EXP 1200/7200, HP 310/310, MP 244/244, STR 27, AGI 37, INT 36, 0x Minor Mana Draughts, torn_left_sleeve, Tier 3 Relentless Resonance)"}
+{"s":81,"e":"viktor_kade","set":{"outfit":"default","held_weapon":"vanguard_iron_greatsword"},"reason":"Lv 24 Guild Captain Viktor Kade waits by the Crimson Suppression Stake perimeter in Ashfall Frontier Gorge wielding Vanguard Iron Greatsword"}
+{"s":85,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_dagger"},"reason":"Ronan Hale draws Arcane Fang Dagger into his right hand to confront Viktor Kade"}
+{"s":89,"e":"ronan_hale","set":{"mp":230},"reason":"Ronan fires 14 rapid 1-MP Arcane Needles across Viktor's visor and blade flat (MP 244 -> 230/244)"}
+{"s":90,"e":"ronan_hale","set":{"hp":248},"reason":"COST_PAID: STRATEGIC_EXPOSURE as Viktor Kade's heavy greatsword cleave grazes Ronan Hale (HP 310 -> 248/310) before Viktor fires a crimson Iron-Vanguard Guild distress flare"}
+{"s":95,"e":"ronan_hale","set":{"mp":227},"reason":"Ronan fires 3 rapid 1-MP Arcane Needles (Hits 1-3) against Viktor's greatsword guard inside Tier 3's 6.0s decay window (MP 230 -> 227/244)"}
+{"s":96,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Tier 3 Hit #4 (2,500% Crit) slams Arcane Fang Dagger into Viktor's Vanguard Iron Greatsword, jolting the captain backward"}
+{"s":100,"e":"ronan_hale","set":{"mp":215},"reason":"Ronan fires 12 rapid 1-MP Arcane Needles to cut off Viktor's flanking escape lanes toward the Crimson Suppression Stake perimeter (MP 227 -> 215/244)"}
+{"s":103,"e":"ronan_hale","set":{"mp":212},"reason":"Ronan fires 3 staggered 1-MP Arcane Needles (Hits 1-3) inside Tier 3's 6.0s decay window (MP 215 -> 212/244)"}
+{"s":106,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Tier 3 Hit #4 (2,500% Crit) drives Arcane Fang Dagger straight through Viktor's greatsword guard and splits his brigandine chestplate"}
+{"s":106,"e":"viktor_kade","set":{"attire_damage":"cracked_brigandine_chest"},"reason":"Hit #4 (2,500% Crit) cracks Viktor Kade's greatsword guard and splits his gunmetal brigandine chestplate into cracked_brigandine_chest"}
+{"s":107,"e":"viktor_kade","set":{"held_weapon":null},"reason":"Fourth-hit explosive shockwave blasts Vanguard Iron Greatsword out of Viktor Kade's hands"}
+{"s":108,"e":"viktor_kade","set":{"posture":"collapsed_ground"},"reason":"Viktor Kade slams into the Crimson Suppression Stake and collapses grounded on the canyon floor"}
+{"s":108,"e":"crimson_suppression_stake","set":{"lifecycle":"destroyed"},"reason":"Impact shatters the Crimson Suppression Stake and drops the crimson suppression net across Ashfall Frontier Gorge"}

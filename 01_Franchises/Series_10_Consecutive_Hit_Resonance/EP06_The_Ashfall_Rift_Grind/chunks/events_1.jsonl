@@ -1,0 +1,12 @@
+{"s":0,"e":"ronan_hale","set":{"outfit":"repaired","held_weapon":null,"level":17,"exp":300,"exp_to_next":4800,"hp":235,"max_hp":235,"mp":188,"max_mp":188,"STR":22,"AGI":30,"INT":29,"silver":6150,"mana_draughts":0,"tier":2,"crit_every_n_hits":5,"crit_multiplier":15.0,"crit_percent":1500,"decay_window_seconds":3.0,"attire_damage":"torn_left_sleeve"},"reason":"EP06 start carrying over EP05 Lv 17 stats, torn left sleeve, sheathed dagger, 6,150 sp, 0x Minor Mana Draughts, and Tier 2 Relentless Resonance"}
+{"s":0,"e":"isolde_mercer","set":{"outfit":"default"},"reason":"EP06 Dean Isolde Mercer overriding Julian Mercer's 12-hour decree with House Sterling bribery docket"}
+{"s":0,"e":"julian_mercer","set":{"outfit":"default"},"reason":"EP06 Student Council Commander Lord Julian Mercer issuing 12-hour Mirror-Ward Arena decree"}
+{"s":0,"e":"garrett_vance","set":{"outfit":"default"},"reason":"EP06 Academy Armory Quartermaster Garrett Vance issuing clean replacement uniform and 6x Minor Mana Draughts"}
+{"s":0,"e":"c_rank_basalt_stalker","set":{"outfit":"default"},"reason":"EP06 Lv 18 C-Rank Basalt Stalker pack predators ambushing Ronan inside Ashfall Frontier Gorge"}
+{"s":7,"e":"ronan_hale","set":{"outfit":"repaired","attire_damage":null,"silver":6000,"mana_draughts":6},"reason":"uniform_repaired: Quartermaster Garrett Vance issues clean replacement uniform (clears torn_left_sleeve) and 6x Minor Mana Draughts for 150 sp (6,150 -> 6,000 sp)"}
+{"s":11,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_dagger"},"reason":"Ronan Hale draws Arcane Fang Dagger upon entering Ashfall Frontier Gorge alone"}
+{"s":25,"e":"ronan_hale","set":{"mp":186},"reason":"Two 1-MP Arcane Needles prime Hit 4/5 against lead C-Rank Basalt Stalker (MP 188 -> 186/188)"}
+{"s":28,"e":"ronan_hale","set":{"mp":166},"reason":"Twenty defensive 1-MP Arcane Needles fan across closing C-Rank Basalt Stalker triangle (MP 186 -> 166/188)"}
+{"s":31,"e":"ronan_hale","set":{"hp":162,"attire_damage":"torn_left_sleeve"},"reason":"COST_PAID: PHYSICAL_SETBACK as flanking Lv 18 C-Rank Basalt Stalker rips Ronan's left sleeve and claws his ribs (HP 235 -> 162/235, attire_damage: torn_left_sleeve)"}
+{"s":33,"e":"ronan_hale","set":{"mp":142},"reason":"Twenty-four emergency 1-MP Arcane Needles force C-Rank Basalt Stalker pack back three paces (MP 166 -> 142/188)"}
+{"s":37,"e":"ronan_hale","set":{"mp":182,"mana_draughts":5},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drains 1 of 6 Minor Mana Draughts (5 vials remaining) restoring MP 142 -> 182/188"}

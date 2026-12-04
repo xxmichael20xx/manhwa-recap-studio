@@ -57,7 +57,9 @@
         "EP01",
         "EP02",
         "EP03",
-        "EP04"
+        "EP04",
+        "EP06",
+        "EP07"
       ]
     },
     {
@@ -86,7 +88,8 @@
         "EP01",
         "EP02",
         "EP03",
-        "EP04"
+        "EP04",
+        "EP06"
       ]
     },
     {
@@ -115,7 +118,8 @@
         "EP01",
         "EP02",
         "EP03",
-        "EP04"
+        "EP04",
+        "EP06"
       ]
     },
     {
@@ -142,7 +146,8 @@
       "hasPlate": true,
       "episodes": [
         "EP03",
-        "EP04"
+        "EP04",
+        "EP06"
       ]
     },
     {
@@ -198,7 +203,8 @@
       "episodes": [
         "EP04",
         "EP07",
-        "EP08"
+        "EP08",
+        "EP06"
       ]
     },
     {
@@ -309,7 +315,8 @@
       "hasPlate": true,
       "episodes": [
         "EP02",
-        "EP03"
+        "EP03",
+        "EP06"
       ]
     },
     {
@@ -438,6 +445,203 @@
       "episodes": [
         "EP03"
       ]
+    },
+    {
+      "id": "c_rank_basalt_stalker",
+      "name": "C-Rank Basalt Stalker",
+      "token": "@{C-Rank Basalt Stalker}",
+      "flowName": "C-Rank Basalt Stalker",
+      "kind": "creature",
+      "tier": 2,
+      "role": "EP06 Ashfall Frontier Gorge Monster",
+      "appearance": {
+        "hair": "Jagged obsidian dorsal ridges",
+        "eyes": "Glowing ember-orange eyes",
+        "physique": "1.6-meter quadrupedal dark-basalt hound-like rift beast, jagged obsidian dorsal ridges, glowing ember-orange eyes, razor slate foreclaws, zero weapons",
+        "attire": "interlocking dark-basalt hide plates with jagged obsidian dorsal ridges"
+      },
+      "dna": "1.6-meter quadrupedal dark-basalt hound-like rift beast, jagged obsidian dorsal ridges, glowing ember-orange eyes, razor slate foreclaws, zero weapons",
+      "dna_prompt_anchor": "1.6-meter quadrupedal dark-basalt hound-like rift beast, jagged obsidian dorsal ridges, glowing ember-orange eyes, razor slate foreclaws, zero weapons, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "1.6-meter quadrupedal dark-basalt hound-like rift beast, jagged obsidian dorsal ridges, glowing ember-orange eyes, razor slate foreclaws, zero weapons, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "1.6m quadrupedal dark-basalt rift hound, obsidian dorsal ridges, ember-orange eyes, slate foreclaws",
+      "negative_guard": "wingless quadrupedal basalt beast, zero weapons, zero human features",
+      "state_lexicon": {
+        "attire_damage": {
+          "cracked_basalt_shoulder": {
+            "dna_append": "deeply shattered volcanic basalt shoulder armor leaking ember-orange mana sparks while remaining quadrupedal",
+            "strip_patterns": [
+              "dark-basalt hide plates"
+            ]
+          }
+        }
+      },
+      "description": "Lv 18-19 Ashfall Frontier Gorge pack predator hunting in fast coordinated packs.",
+      "reference_plate": "20_Monster_C_Rank_Basalt_Stalker.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP06"
+      ]
+    },
+    {
+      "id": "c_rank_ash_fang_wyvern",
+      "name": "C-Rank Ash-Fang Wyvern",
+      "token": "@{C-Rank Ash-Fang Wyvern}",
+      "flowName": "C-Rank Ash-Fang Wyvern",
+      "kind": "creature",
+      "tier": 2,
+      "role": "EP06 Ashfall Frontier Gorge Monster",
+      "appearance": {
+        "hair": "Twin curved ash-white horn fangs",
+        "eyes": "Glowing crimson eyes",
+        "physique": "3.8-meter winged volcanic-scale drake boss, overlapping charcoal-basalt armor plates, glowing crimson throat vents, twin curved ash-white horn fangs, tattered charcoal leather wings, zero weapons",
+        "attire": "overlapping charcoal-basalt volcanic scales with glowing crimson throat vents"
+      },
+      "dna": "3.8-meter winged volcanic-scale drake boss, overlapping charcoal-basalt armor plates, glowing crimson throat vents, twin curved ash-white horn fangs, tattered charcoal leather wings, zero weapons",
+      "dna_prompt_anchor": "3.8-meter winged volcanic-scale drake boss, overlapping charcoal-basalt armor plates, glowing crimson throat vents, twin curved ash-white horn fangs, tattered charcoal leather wings, zero weapons, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "3.8-meter winged volcanic-scale drake boss, overlapping charcoal-basalt armor plates, glowing crimson throat vents, twin curved ash-white horn fangs, tattered charcoal leather wings, zero weapons, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "3.8m winged charcoal-basalt wyvern, crimson throat vents, twin ash-white horn fangs",
+      "negative_guard": "winged volcanic wyvern beast, zero weapons, zero human limbs",
+      "state_lexicon": {
+        "attire_damage": {
+          "shattered_wyvern_chest": {
+            "dna_append": "deeply cracked charcoal-basalt chest scales leaking bright crimson core light while wings remain intact",
+            "strip_patterns": [
+              "overlapping charcoal-basalt volcanic scales"
+            ]
+          }
+        }
+      },
+      "description": "Lv 22 Ashfall Frontier Gorge Rift Boss whose thick volcanic scales negate normal priming strikes.",
+      "reference_plate": "21_Monster_C_Rank_Ash_Fang_Wyvern.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP06"
+      ]
+    },
+    {
+      "id": "b_rank_abyssal_hound",
+      "name": "B-Rank Abyssal Hound",
+      "token": "@{B-Rank Abyssal Hound}",
+      "flowName": "B-Rank Abyssal Hound",
+      "kind": "creature",
+      "isAnimate": true,
+      "aliases": [
+        "Abyssal Hound",
+        "Abyssal Hounds",
+        "B-Rank Abyssal Hound"
+      ],
+      "dna": "1.8-meter quadrupedal obsidian-and-violet chitinous abyssal hound, glowing magenta-violet eyes, razor-edged obsidian foreclaws, zero weapons",
+      "dna_prompt_anchor": "@{B-Rank Abyssal Hound}, 1.8-meter quadrupedal obsidian-and-violet chitinous abyssal hound, glowing magenta-violet eyes, razor-edged obsidian foreclaws, zero weapons",
+      "visual_dna": "1.8-meter quadrupedal obsidian-and-violet chitinous abyssal hound, jagged glowing violet crystal dorsal spines, glowing magenta-violet eyes, razor-edged obsidian foreclaws, zero weapons, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "1.8m quadrupedal obsidian-violet abyssal hound, glowing violet crystal dorsal spines, magenta-violet eyes, obsidian foreclaws",
+      "negative_guard": "wingless quadrupedal abyssal hound, zero weapons, zero human features",
+      "default_outfit": "default",
+      "outfits": {
+        "default": "interlocking obsidian-and-violet chitinous hide plates with jagged glowing violet crystal dorsal spines"
+      },
+      "default_state": {},
+      "state_lexicon": {
+        "attire_damage": {
+          "cracked_violet_spine": {
+            "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+            "strip_patterns": [
+              "jagged glowing violet crystal dorsal spines"
+            ]
+          }
+        }
+      },
+      "description": "Lv 25-26 B-Rank Abyssal Rift pack predator hunting in fast coordinated packs.",
+      "plate": "character_vault/22_Monster_B_Rank_Abyssal_Hound.jpg",
+      "episodes": [
+        "EP07"
+      ],
+      "role": "B-Rank Rift Pack Predator",
+      "reference_plate": "22_Monster_B_Rank_Abyssal_Hound.jpg",
+      "hasPlate": true,
+      "combat_silhouette_dna": "1.8m quadrupedal obsidian-violet hound, obsidian foreclaws"
+    },
+    {
+      "id": "b_rank_void_carapace_tyrant",
+      "name": "B-Rank Void-Carapace Tyrant",
+      "token": "@{B-Rank Void-Carapace Tyrant}",
+      "flowName": "B-Rank Void-Carapace Tyrant",
+      "kind": "creature",
+      "isAnimate": true,
+      "aliases": [
+        "Void-Carapace Tyrant",
+        "B-Rank Void-Carapace Tyrant"
+      ],
+      "dna": "3.6-meter hulking bipedal obsidian-and-violet void-carapace juggernaut boss, twin curved amethyst shoulder horns, glowing violet chest core fissure, heavy armored claws gripping a single jagged void-obsidian cleaver in its right claw, bare empty left claw",
+      "dna_prompt_anchor": "@{B-Rank Void-Carapace Tyrant}, 3.6-meter hulking bipedal obsidian-and-violet void-carapace juggernaut boss, twin curved amethyst shoulder horns, glowing violet chest core fissure, heavy armored claws gripping a single jagged void-obsidian cleaver in its right claw, bare empty left claw",
+      "visual_dna": "3.6-meter hulking bipedal obsidian-and-violet void-carapace juggernaut boss, twin curved amethyst shoulder horns, glowing violet chest core fissure, heavy armored claws gripping a single jagged void-obsidian cleaver in its right claw, bare empty left claw, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "3.6m hulking bipedal obsidian-violet void-carapace boss, twin amethyst shoulder horns, single void-obsidian cleaver in right claw, bare empty left claw",
+      "negative_guard": "hulking bipedal void-carapace juggernaut boss, single void-obsidian cleaver in right claw only, bare empty left claw, zero dual weapons, zero human face",
+      "default_outfit": "default",
+      "outfits": {
+        "default": "heavy overlapping obsidian-and-violet void-carapace armor plates with glowing violet chest core fissure"
+      },
+      "default_state": {},
+      "state_lexicon": {
+        "attire_damage": {
+          "shattered_void_carapace": {
+            "dna_append": "deeply cracked obsidian-violet chest carapace leaking blinding violet core light while right claw still grips cleaver",
+            "strip_patterns": [
+              "heavy overlapping obsidian-and-violet void-carapace armor plates"
+            ]
+          }
+        }
+      },
+      "description": "Lv 29 B-Rank Abyssal Rift Boss guarding the deep breach core.",
+      "plate": "character_vault/23_Monster_B_Rank_Void_Carapace_Tyrant.jpg",
+      "episodes": [
+        "EP07"
+      ],
+      "role": "B-Rank Abyssal Rift Boss",
+      "reference_plate": "23_Monster_B_Rank_Void_Carapace_Tyrant.jpg",
+      "hasPlate": true,
+      "combat_silhouette_dna": "3.6m hulking bipedal obsidian-violet void-carapace boss, twin amethyst shoulder horns, void-obsidian cleaver in right claw, bare left claw"
+    },
+    {
+      "id": "viktor_kade",
+      "name": "Guild Captain Viktor Kade",
+      "token": "@{Guild Captain Viktor Kade}",
+      "flowName": "Guild Captain Viktor Kade",
+      "kind": "character",
+      "isAnimate": true,
+      "age": 34,
+      "aliases": [
+        "Viktor Kade",
+        "Captain Viktor Kade",
+        "Guild Captain Viktor Kade"
+      ],
+      "dna": "34-year-old tall broad-shouldered hunter guild captain, sharp-jawed face with diagonal cheek scar, slicked-back steel-grey hair, cold gold-ochre eyes, wearing a crimson-and-gunmetal plated guild coat over dark-iron brigandine and black iron-studded combat boots",
+      "dna_prompt_anchor": "@{Guild Captain Viktor Kade}, 34-year-old tall broad-shouldered hunter guild captain, sharp-jawed face with diagonal cheek scar, slicked-back steel-grey hair, cold gold-ochre eyes, wearing a crimson-and-gunmetal plated guild coat over dark-iron brigandine",
+      "visual_dna": "34-year-old tall broad-shouldered hunter guild captain, sharp-jawed face with diagonal cheek scar, slicked-back steel-grey hair, cold gold-ochre eyes, wearing a crimson-and-gunmetal plated guild coat over dark-iron brigandine and black iron-studded combat boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "default_outfit": "default",
+      "outfits": {
+        "default": "crimson-and-gunmetal plated guild coat over dark-iron brigandine armor, dark leather belt, black iron-studded combat boots"
+      },
+      "default_state": {},
+      "state_lexicon": {
+        "attire_damage": {
+          "cracked_brigandine_chest": {
+            "dna_append": "dented and split gunmetal chestplate and torn crimson left coat lapel while right shoulder plate remains intact",
+            "strip_patterns": [
+              "crimson-and-gunmetal plated guild coat over dark-iron brigandine",
+              "crimson-and-gunmetal plated guild coat"
+            ]
+          }
+        }
+      },
+      "description": "Lv 24 Iron-Vanguard Hunter Guild claim-jumper captain who seals Ashfall Frontier Gorge with crimson suppression stakes.",
+      "plate": "character_vault/24_Guild_Captain_Viktor_Kade.jpg",
+      "episodes": [
+        "EP07"
+      ],
+      "role": "Iron-Vanguard Guild Captain",
+      "reference_plate": "24_Guild_Captain_Viktor_Kade.jpg",
+      "hasPlate": true,
+      "combat_silhouette_dna": "34yo hunter captain, diagonal cheek scar, steel-grey hair, dark-iron brigandine armor"
     }
   ]
 }

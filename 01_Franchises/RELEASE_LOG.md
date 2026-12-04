@@ -1,6 +1,6 @@
 # 📜 Manhwa Recap Studio — Persistent Release & Episode Ledger
 
-> **Last Synced:** `2026-12-03 03:30` via Studio / `node studio/scripts/tracker.js`  
+> **Last Synced:** `2026-12-04 02:31` via Studio / `node studio/scripts/tracker.js`  
 > **Source of Truth:** Permanent Markdown history. Deleting local `.mp4` or `images/` files will **never** remove rows logged here.
 
 ---
@@ -88,7 +88,8 @@
 | `Series_10_Consecutive_Hit_Resonance` | `EP02` | 144 | 2026-11-25 01:05 | 2026-11-25 01:28 | `00:18:24` | **Compiled** |
 | `Series_10_Consecutive_Hit_Resonance` | `EP03` | 144 | 2026-11-25 12:45 | 2026-11-25 13:04 | `00:18:53` | **Compiled** |
 | `Series_10_Consecutive_Hit_Resonance` | `EP04` | 144 | 2026-11-25 21:24 | 2026-11-25 21:48 | `00:18:27` | **Compiled** |
-| `Series_10_Consecutive_Hit_Resonance` | `EP05` | 120 | 2026-12-03 03:09 | 2026-12-03 03:30 | `00:30:02` | **Compiled** |
+| `Series_10_Consecutive_Hit_Resonance` | `EP05` | 120 | 2026-12-03 14:06 | 2026-12-03 14:26 | `00:29:08` | **Compiled** |
+| `Series_10_Consecutive_Hit_Resonance` | `EP06` | 120 | 2026-12-04 02:05 | 2026-12-04 02:31 | `00:27:49` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP01` | 144 | 2026-11-22 14:18 | 2026-11-22 14:25 | `00:19:32` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP02` | 144 | 2026-11-22 18:21 | 2026-11-22 18:38 | `00:19:15` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP03` | 144 | 2026-11-22 19:45 | 2026-11-22 20:05 | `00:19:07` | **Compiled** |

@@ -1,0 +1,495 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Fourteen thousand boss experience floods straight through Ronan's exhausted frame in warm golden recovery light—carrying him past level twenty-one straight up to level twenty-two and healing every bruised rib completely while his left uniform sleeve stays torn!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 22 | EXP 1200/7200 | HP 310/310 | MP 244/244 | STR 27 | AGI 37 | INT 36",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Checking his floating status window beside his shoulder, Ronan verifies the surge: level twenty-two, one thousand two hundred of seven thousand two hundred experience, three hundred ten health, two hundred forty-four mana, twenty-seven strength, thirty-seven agility, and thirty-six intelligence!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 22 | HP 310/310 | MP 244/244 | TIER 3 | 4-HIT CRIT | 6S TIMER | DRAUGHTS 0",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Directly beneath his restored gauges, Tier Three Relentless Resonance glows crystal clear: every fourth hit triggers a twenty-five-times critical strike on a six-second decay timer—more than enough to carry him forward despite zero Minor Mana Draughts remaining.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Kneeling beside the faded boss embers with his dagger ready in his right hand, Ronan lifts a dense pulsing Void Boss Core worth one hundred fifty gold with his empty left hand and slips it into his pouch.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in b rank abyssal rift.",
+    "narrative_sync": "Without the Tyrant anchoring the cavern's wild rift pressure, the roaring vortex at the far end of the fractured obsidian bridge settles steadily into a glowing circular violet exit portal bound straight back upward toward Ashfall Frontier Gorge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Rising steadily back onto his combat boots beneath swirling purple portal light while wind catches his torn left uniform sleeve, Ronan wipes dark abyssal ash off his blade edge and slides the steel deep into his hip sheath, leaving both hands weaponless.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Approaching the shimmering circular exit threshold with both empty hands poised steady at his sides and sharp eyes narrowed straight ahead, Ronan knows whoever drove those imperial containment stakes down across the canyon rim is still waiting outside!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Stepping squarely into the stabilizing rift exit portal back toward Ashfall Frontier Gorge at level twenty-two with full health, full mana, zero draughts, and Tier Three Resonance unlocked, Ronan moves to break their crimson trap wide open!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Stepping cleanly out of the collapsing abyssal rift portal onto scarred volcanic basalt inside Ashfall Frontier Gorge, Ronan keeps his spell-dagger sheathed securely at his hip while swirling grey canyon ash whips fiercely across his torn left uniform sleeve.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 22 | EXP 1200/7200 | HP 310/310 | MP 244/244 | TIER 3 | DRAUGHTS 0",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "As that violet breach seals shut behind his boots, Ronan scans his floating status window: level twenty-two, one thousand two hundred of seven thousand two hundred experience, three hundred ten health, two hundred forty-four mana, zero draughts, and Tier Three Resonance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "B-Rank Abyssal Rift",
+      "Crimson Suppression Stake"
+    ],
+    "item_refs": [
+      "Crimson Suppression Stake"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in b rank abyssal rift.",
+    "narrative_sync": "Ten paces ahead across the narrow gorge exit, octagonal dark-iron containment stakes stand hammered deep into solid volcanic bedrock, glowing with carved red barrier runes that stretch an airtight energy net squarely across Ronan's sole road back to Astoria.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Vanguard Iron Greatsword",
+      "Crimson Suppression Stake"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword",
+      "Crimson Suppression Stake"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in b rank abyssal rift.",
+    "narrative_sync": "Waiting right beside that humming barrier stake with a heavy notched iron greatsword gripped in both hands, level-twenty-four Iron-Vanguard leader Viktor Kade sneers across the ash. \"Drop every abyssal core inside your pouch, freshman—this canyon is guild territory now.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Planting both boots firmly across fractured stone without yielding a single pace, Ronan draws his slender dark spell-dagger smoothly into his right hand and opens his left palm—knowing no guild patrol seals Crown canyons with imperial containment stakes by accident.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Vanguard Iron Greatsword",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in b rank abyssal rift.",
+    "narrative_sync": "Laughing harshly at the single short blade in Ronan's hand, Viktor plants his iron-studded boots wide across volcanic ash, locks both hands onto his notched greatsword hilt, and sweeps the massive iron edge downward to launch a roaring red shockwave!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "B-Rank Abyssal Rift",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in b rank abyssal rift.",
+    "narrative_sync": "That jagged crimson blast carves a deep smoking trench straight across fractured basalt stone, flinging razor rock splinters upward as Viktor charges aggressively behind his own shockwave—using sheer B-Rank reach to crush Ronan before his short blade can step inside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Vaulting cleanly over the splitting stone trench with thirty-seven agility before loose boulders trap his footing, Ronan grips his dark blade right-handed and angles sharply inside Viktor's wide swing arc—refusing to trade slow ranged blows against a heavier weapon.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Guild Captain Viktor Kade",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Mid-stride inside close range, Ronan snaps his open left palm forward and unleashes fourteen rapid one-mana Arcane Needles—spending down to two hundred thirty mana—yet Viktor's thick iron brigandine and broad blade flat turn every stray bolt harmlessly aside!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Vanguard Iron Greatsword",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in b rank abyssal rift.",
+    "narrative_sync": "Pivoting smoothly inside that spark shower with both hands locked on steel, Viktor rips a tight backhand greatsword cleave across Ronan's raised guard—grazing his left shoulder, knocking him skidding backward across gravel, and dropping his health from three hundred ten down to two hundred forty-eight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Vanguard Iron Greatsword",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in b rank abyssal rift.",
+    "narrative_sync": "Rather than charging blindly after that grazing cleave, Viktor drops his heavy greatsword tip toward the stone for one split second and fires a shrieking crimson Iron-Vanguard Guild distress flare high above the canyon walls to summon guild reinforcements!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Bracing his grazed left shoulder beside a scarred volcanic boulder while hot pain stings under his torn sleeve, Ronan tracks that crimson flare blooming overhead—knowing every wasted second pulls more Iron-Vanguard blades closer toward the sealed gorge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 22 | HP 248/310 | MP 230/244 | DRAUGHTS 0",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Glancing swiftly across his translucent status panel before surging forward again, Ronan weighs the hard numbers: level twenty-two, two hundred forty-eight of three hundred ten health, two hundred thirty of two hundred forty-four mana, and zero mana draughts remaining on his belt.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Vanguard Iron Greatsword",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in ashfall frontier gorge.",
+    "narrative_sync": "Raising his heavy iron greatsword back into a two-handed guard beneath drifting crimson flare smoke, Viktor grins coldly. \"Three seconds is all you get before your five-hit trick resets—and you cannot dent B-Rank steel before my squad arrives!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Guild Captain Viktor Kade",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Ronan wastes zero breath arguing—he surges directly inside Viktor's wide blade arc and snaps three rapid one-mana Arcane Needles from his open left palm, dropping down to two hundred twenty-seven mana as hits one, two, and three hammer the raised iron blade!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Guild Captain Viktor Kade",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Expecting a weak fourth strike to fizzle harmlessly against iron, Viktor braces carelessly—only for Ronan's Tier Three dagger slash to detonate Hit Four at full two thousand five hundred percent critical force, slamming blinding red shockwaves straight into the heavy greatsword!",
+    "locked_state_clauses": []
+  }
+]

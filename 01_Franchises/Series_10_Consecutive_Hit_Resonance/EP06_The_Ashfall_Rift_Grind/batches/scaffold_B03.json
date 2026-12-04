@@ -1,0 +1,473 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "Before Ronan can collect a single bounty core, four fresh basalt stalkers slink down from jagged ash-streaked cliffs onto the gorge floor, fanning out in a tight half-circle with glowing ember eyes locked hungrily onto his lone blade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_050",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Holding the canyon alone so every ounce of experience and bounty gold stays his, Ronan widens his stance—knowing his resonance counter survives target switches, letting him bank four hits on one beast and detonate five on another.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_051",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "As the nearest stalker bounds straight across loose scree, Ronan whips his open left palm out in a four-mana Split-Needle Volley—hammering four staggered bolts across its brow for four of five while draining mana to one hundred seventy-four!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_052",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Refusing to waste that charged fifth hit on an already staggered target, Ronan pivots sharply toward a second lunging beast mid-pounce and buries his blazing fifteen-times critical dagger arc straight across its throat in one decisive strike!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_053",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "Four hundred fifty experience chimes immediately as the second stalker bursts into drifting volcanic ash—lifting Ronan to twelve hundred total—while the three surviving pack hunters scramble swiftly up opposing basalt canyon ledges to ambush him from three separate angles!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_054",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Caught beneath three converging cliff ledges while bruised ribs throb, Ronan sweeps his open left palm wide and fires thirty-two rapid Arcane Needles—spending down to one hundred forty-two mana to knock scree loose and herd them inward!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_055",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Driven down into the narrow center chute together, the lead stalker charges low through sliding rock as Ronan snaps another four-mana Split-Needle Volley—pounding four rapid bolts into its chest and dipping his mana to one hundred thirty-eight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_056",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Sidestepping swiftly past the lead beast's snapping jaws with four stacks burning bright, Ronan twists hard into the third stalker's unguarded flank and drives his blazing fifth-hit critical slash straight down through its armored basalt shoulder with shattering force!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_057",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "The third stalker collapses into bright crimson embers for another four hundred fifty experience—pushing Ronan to one thousand six hundred fifty—yet the remaining two frontier beasts immediately sprint side by side straight forward through the settling volcanic ash cloud!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_058",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Whipping his left hand across in a sharp arc, Ronan fires twenty-four Arcane Needles across both charging beasts—stalling the outer flanker behind flying gravel while striking the lead beast four times and dropping mana to one hundred fourteen!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_059",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Lunging right behind his own sparks before the three-second timer expires, Ronan slips past the lead stalker's claws and buries his fifth-hit critical blade straight into its skull—claiming four hundred fifty more experience up to two thousand one hundred!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_060",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Down to one hundred fourteen mana with one fierce stalker still circling through ash, Ronan snatches a blue Minor Mana Draught off his belt and drains it dry—restoring his reserve to one hundred fifty-four with four vials remaining!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_061",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "Refusing to let Ronan settle his breath after downing that tonic, the fourth basalt stalker lowers its horned brow and explodes straight across the shattered volcanic floor in a furious low charge aimed right at his torn left sleeve!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_062",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Ducking tight inside the beast's wide foreclaw swipe, Ronan snaps his right-hand dagger across its jaw joint—locking four of five strictly through raw blade speed!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_063",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Pivoting hard off his back boot before its claws touch ground, Ronan drives his blazing fifth-hit critical slash straight down through the fourth stalker's basalt shoulder and spine—splitting its heavy volcanic armor apart in thunderous crimson light!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_064",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "EXP: 2,550 / 4,800 | MP: 154 | Minor Mana Draughts: 4",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "As the fourth pack beast scatters into embers, his status window flashes two thousand five hundred fifty experience out of four thousand eight hundred—plus one hundred fifty-four mana and four draughts left after wiping the whole four-beast pack alone!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_065",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "Yet this canyon ambush is not finished yet. From a smoking volcanic basalt overhang directly behind Ronan's torn left shoulder, a final lone basalt stalker creeps silently down onto four razor-clawed paws, ember eyes locking straight onto his injured ribs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_066",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Catching the sharp scrape of slate claws against loose gravel behind his boots, Ronan whips around in one tight pivot with his dagger leveled forward and bruised ribs braced, keeping his open left hand ready beside his hip.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_067",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "Snarling low over shattered volcanic stone with jagged dark dorsal ridges flaring violently upward, the final stalker springs straight across the smoking fissure gap, driving both razor slate foreclaws toward Ronan's bruised chest in one desperate all-out finishing pounce!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_068",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Ronan steps sideways half a pace and fires his mastered Split-Needle Volley from his free left palm—launching four tightly staggered Arcane Needles in less than half a second and dropping his mana reserve straight down to one hundred fifty!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_069",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "Four crisp crimson needle bolts punch straight into the airborne beast's dark brow and throat in rapid one-two-three-four drumbeats, snapping its forward lunge dead in mid-air and locking Ronan's lethal fifth-hit critical charge instantly into full readiness!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_070",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Driving low straight beneath the stalling predator with his right wrist locked solid on steel, Ronan whips his blazing fifth-hit critical slash fiercely upward through its armored basalt shoulder at full one thousand five hundred percent critical power!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_071",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "Blinding crimson resonance tears straight through the fractured basalt shoulder and splits the final stalker wide across its armored chest, bursting the last pack hunter into drifting dark ash and glowing embers for another four hundred fifty experience!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_072",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Standing tall amid settling volcanic canyon ash with his dark spell-dagger gripped steady in his right hand, Ronan sweeps a sharp watchful gaze across every jagged cliff rim—confirming the entire frontier stalking pack has finally fallen completely silent.",
+    "locked_state_clauses": []
+  }
+]

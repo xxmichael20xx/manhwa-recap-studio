@@ -1,0 +1,76 @@
+{
+  "franchise": "Series_14_Crown_Fall_Bare_Handed_Overlord",
+  "characters": [
+    {
+      "id": "cole_harker",
+      "name": "Cole Harker",
+      "token": "@{Cole Harker}",
+      "flowName": "Cole Harker",
+      "tier": 1,
+      "role": "Protagonist (Unarmed Zero-Throne Sovereign)",
+      "age": 28,
+      "dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms",
+      "dna_prompt_anchor": "@{Cole Harker}, lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms",
+      "visual_dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "28-year-old F-Rank outer-wall scavenger in Bastion 4 who bonds with the Zero-Throne Crucible and fights strictly bare-handed.",
+      "reference_plate": "01_Protagonist_Cole_Harker.jpg",
+      "hasPlate": false,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    },
+    {
+      "id": "bram_keller",
+      "name": "Bram Keller",
+      "token": "@{Bram Keller}",
+      "flowName": "Bram Keller",
+      "tier": 1,
+      "role": "Corrupt B-Rank Iron Ledger Raid Captain",
+      "age": 35,
+      "dna": "mid-30s corrupt guild raid captain, broad athletic build, slicked-back ash-blond hair, arrogant smirk, jagged scar along right jaw, dark steel-plated Iron Ledger guild coat with crimson collar trim over tactical black vest, steel-plated bracers, dark combat trousers, heavy steel-toed boots",
+      "dna_prompt_anchor": "@{Bram Keller}, mid-30s corrupt guild raid captain, broad athletic build, slicked-back ash-blond hair, arrogant smirk, jagged scar along right jaw, dark steel-plated Iron Ledger guild coat with crimson collar trim over tactical black vest, steel-plated bracers, dark combat trousers, heavy steel-toed boots",
+      "visual_dna": "mid-30s corrupt guild raid captain, broad athletic build, slicked-back ash-blond hair, arrogant smirk, jagged scar along right jaw, dark steel-plated Iron Ledger guild coat with crimson collar trim over tactical black vest, steel-plated bracers, dark combat trousers, heavy steel-toed boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Corrupt B-Rank Iron Ledger Raid Captain who shoots Cole's leg and leaves him as Rift Stalker bait before his promotion audit.",
+      "reference_plate": "02_Antagonist_Bram_Keller.jpg",
+      "hasPlate": false,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    },
+    {
+      "id": "mina_cho",
+      "name": "Mina Cho",
+      "token": "@{Mina Cho}",
+      "flowName": "Mina Cho",
+      "tier": 1,
+      "role": "Black-Market Artificer",
+      "age": 31,
+      "dna": "early-30s sharp black-market artificer woman, slender wiry build, messy tied-back dark hair, keen observant dark eyes, brass jeweler's monocle pushed onto forehead, heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots",
+      "dna_prompt_anchor": "@{Mina Cho}, early-30s sharp black-market artificer woman, slender wiry build, messy tied-back dark hair, keen observant dark eyes, brass jeweler's monocle pushed onto forehead, heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots",
+      "visual_dna": "early-30s sharp black-market artificer woman, slender wiry build, messy tied-back dark hair, keen observant dark eyes, brass jeweler's monocle pushed onto forehead, heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Sharp, transactional Black-Market Artificer in Bastion 4's Rust-Wall District who crafts rings and knuckle-bands from Rift cores.",
+      "reference_plate": "03_Ally_Mina_Cho.jpg",
+      "hasPlate": false,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    },
+    {
+      "id": "ash_hound_rift_stalker",
+      "name": "Ash-Hound Rift Stalker",
+      "token": "@{Ash-Hound Rift Stalker}",
+      "flowName": "Ash-Hound Rift Stalker",
+      "tier": 2,
+      "role": "C-Rank Rift Beast",
+      "dna": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs",
+      "dna_prompt_anchor": "@{Ash-Hound Rift Stalker}, massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs",
+      "visual_dna": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "C-Rank (3,100 CP) six-limbed obsidian-plated beast with glowing crimson rib vents.",
+      "reference_plate": "04_Creature_Ash_Hound_Rift_Stalker.jpg",
+      "hasPlate": false,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    }
+  ]
+}

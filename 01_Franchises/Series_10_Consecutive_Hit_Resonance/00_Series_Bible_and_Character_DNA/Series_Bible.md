@@ -102,6 +102,11 @@ Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutiv
 * **`@{D-Rank Amber Swarm Drone}`** — Act I (`EP03`) D-Rank Swarm Gate Pack Stalker (`Lv 10–11`); fast 1.2-meter crouched amber-and-onyx chitinous swarm stalker with glowing compound amber eyes and paired curved amber-edged obsidian scythe-claws.
 * **`@{D-Rank Obsidian Hive Sentinel}`** — Act I (`EP03`) D-Rank Swarm Hive Alpha Juggernaut (`Lv 14`); hulking 3.0-meter bronze-and-obsidian heavily plated D-Rank swarm juggernaut with glowing amber-crimson eyes, thick horned obsidian crest, and massive plated chitin shield-forelimbs.
 * **`@{Obsidian Gate Behemoth}`** — Act I (`EP04`) Sabotaged C-Rank Gate Boss (`Lv 24` Anomaly); hulking volcanic-plate quadruped with glowing crimson magma fissures and rhythmic slam shockwaves designed to zone melee duelists past `3.0s`.
+* **`@{C-Rank Basalt Stalker}`** — Act II (`EP06`) Ashfall Frontier Gorge Pack Predator (`Lv 18–19`); 1.6-meter quadrupedal dark-basalt hound-like rift beast with jagged obsidian dorsal ridges, glowing ember-orange eyes, and razor slate foreclaws.
+* **`@{C-Rank Ash-Fang Wyvern}`** — Act II (`EP06`) Ashfall Frontier Gorge Rift Boss (`Lv 22`); 3.8-meter winged volcanic-scale drake with overlapping charcoal-basalt armor plates, glowing crimson throat vents, and twin curved ash-white horn fangs.
+* **`@{B-Rank Abyssal Hound}`** — Act II (`EP07`) B-Rank Abyssal Rift Pack Predator (`Lv 25–26`); 1.8-meter quadrupedal obsidian-and-violet chitinous hound with jagged glowing violet crystal dorsal spines, glowing magenta-violet eyes, and razor-edged obsidian foreclaws.
+* **`@{B-Rank Void-Carapace Tyrant}`** — Act II (`EP07`) B-Rank Abyssal Rift Boss (`Lv 29`); towering 3.6-meter hulking bipedal obsidian-and-violet void-carapace juggernaut with twin curved amethyst shoulder horns, glowing violet chest core fissure, and a single massive jagged void-obsidian cleaver in its right claw.
+* **`@{Guild Captain Viktor Kade}`** — Act II (`EP07`) Iron-Vanguard Hunter Guild Claim-Jumper Captain (`Lv 24`); 34-year-old tall broad-shouldered veteran with a diagonal cheek scar, slicked-back steel-grey hair, and a crimson-and-gunmetal plated guild coat over dark-iron brigandine.
 
 ### Signature Props & Apparatus
 * **`@{Arcane Fang Twin Daggers}`** — Matched pair of slender dark-steel short spell-daggers with runic fullers emitting crisp crimson-gold resonance trails as 5-hit Crit stacks charge.
@@ -110,16 +115,21 @@ Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutiv
 * **`@{System HUD Panel}`** — Translucent obsidian-black holographic RPG system window frame with glowing crimson-gold resonance circuit borders and geometric corner brackets.
 * **`@{Ashworth Silver Rapier}`** — Slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller along the spine, charcoal leather-wrapped grip, and rounded silver pommel wielded by `@{Freya Ashworth}`.
 * **`@{Ashworth Rune-Buckler}`** — Compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and central raised steel boss wielded by `@{Freya Ashworth}`.
+* **`@{Spatial Blink Stone}`** — Faceted cyan-and-obsidian octagonal runestone pylon node set on a low carved silver-slate pedestal inside the Mirror-Ward Arena, pulsing with geometric spatial-displacement rings.
+* **`@{Vanguard Iron Greatsword}`** — Heavy gunmetal-and-crimson notched iron greatsword with a spiked dark-iron crossguard and dark leather-wrapped two-handed grip wielded by `@{Guild Captain Viktor Kade}`.
+* **`@{Crimson Suppression Stake}`** — 1.8-meter octagonal dark-iron imperial containment pylon stake etched with glowing crimson barrier runes and a pointed basalt-piercing tip.
 
 ### Core Zones
 * **`astoria_placement_courtyard`** (`Astoria Placement Courtyard`) — Daylight white-limestone plaza with twin runic obelisks and rowed obsidian placement golems.
 * **`astoria_dueling_amphitheater`** (`Astoria Dueling Amphitheater`) — Sunken circular granite dueling ring ringed by brass-and-quartz barrier pylons under open daylight.
+* **`mirror_ward_arena`** (`Mirror-Ward Arena`) — Closed octagonal silver-slate and mirrored-quartz dueling chamber ringed by runescribed spatial evasion pylons and elevated Student Council observation balconies, lit by cool overhead mana chandeliers and pale dawn skylight slits.
 * **`sub_basement_trial_gate_04`** (`Sub-Basement Trial Vault`) — Torch-lit subterranean stone vault housing heavy iron-collared E/D/C-Rank rift portals.
 * **`e_rank_crawler_caverns`** (`E-Rank Crawler Caverns`) — Bioluminescent subterranean limestone-and-obsidian rift cavern lit by glowing violet mana crystal veins, slick damp slate ledges, and jagged stalagmites.
 * **`astoria_quartermaster_armory`** (`Astoria Quartermaster Armory`) — Vaulted stone-and-oak Academy quartermaster hall lit by warm forge hearths and sunlit clerestory windows, lined with steel dagger racks, tonic shelves, and folded replacement uniforms.
 * **`d_rank_swarm_hive`** (`D-Rank Swarm Hive Chamber`) — Vast subterranean amber-resin and obsidian honeycomb hive cavern illuminated by glowing molten-amber brood cells, hexagonal dark-basalt pillars, and hardened chitinous floor ridges.
 * **`c_rank_magma_anomaly_chamber`** (`C-Rank Magma Anomaly Chamber`) — Cavernous subterranean obsidian-and-basalt volcanic rift chamber cracked by glowing crimson magma fissures and shattered runestone pillars.
 * **`ashfall_frontier_gorge`** (`Ashfall Frontier Gorge`) — Craggy volcanic basalt rift canyon for sabotaged/frontier boss hunts.
+* **`b_rank_abyssal_rift`** (`B-Rank Abyssal Rift`) — Subterranean deep-violet rift cavern ringed by jagged obsidian spires, crackling violet mana fissures, and shattered basalt bridge ledges.
 
 ---
 
@@ -129,7 +139,7 @@ Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutiv
 
 ```mermaid
 flowchart TD
-    Act1["Part 1 / Act I: Pure RPG Gate Grind (EP01–EP04)"] --> Act2["Part 2 / Act II: Academy Duels & Counter-Combo Tactics (EP05–EP08)"]
+    Act1["Part 1 / Act I: Pure RPG Gate Grind (EP01–EP04)"] --> Act2["Part 2 / Act II: Frontier Rift Grind & Instant-Stack Mastery (EP06–EP08)"]
     Act2 --> Act3["Part 3 / Act III: Inter-Academy Gauntlet & Tier-2 Resonance (EP09–EP12)"]
     Act3 --> Act4["Part 4 / Act IV: The Crimson Breach & A-Rank Siege (EP13–EP15)"]
     Act4 --> Act5["Part 5 / Act V: Sovereign Calamity & Resonance Zenith (EP16–EP18)"]
@@ -149,9 +159,11 @@ flowchart TD
   *Turn 1 (Gate Collar Sabotage):* A rival noble faction bribes a corrupt rift clerk to falsify the Gate Collar reading on Trial Gate 07, sealing Ronan inside an unstable **C-Rank Anomaly Chamber**.  
   *Turn 2 (Obsidian Gate Behemoth & First Crit Upgrade):* Trapped with the **Lv 24 Obsidian Gate Behemoth**, whose radial slam shockwaves knock him back every `2.2 seconds`, Ronan weaves mid-air `1-MP Arcane Needles` *while tumbling* to keep his hit counter alive past `3.0s`, unlocks his first talent upgrade (**`1,000% -> 1,500%` Critical Multiplier**), and shatters the Behemoth's magma core to force the gate open.
 
-### Part 2 / Act II: Academy Duels & Counter-Combo Tactics (`EP05 – EP08` | Target: ~120m Feature (`30m/ep` • `120 scenes/ep`))
-* **EP05–EP06 (The Buckler Parry Duel):** Top freshman duelist **Freya Ashworth** (`Lv 18`, `AGI 31`, **`Slip-Step Reflex`**) studies Ronan's Gate telemetry and uses lateral dodge bursts to force early whiffs (`4/5 -> 0/5` max once)—forcing Ronan to cover her exit angles with off-beat `1-MP Arcane Needles` and pin her into a flat buckler block where Hit #5's `1,500%` crit visibly cracks and shatters her rune-buckler.
-* **EP07–EP08 (The Council's Decoy Gambit):** Student Council Commander **Lord Julian Mercer** deploys *Mirror-Puppet Constructs* and evasion wards to force missed swings right before Hit #5; Ronan isolates real mana tethers, ascends to **Tier 3 (`Every 4th hit | 2,500% Crit | 6.0s decay`)**, and clears the ranked bracket.
+### Part 2 / Act II: Frontier Rift Grind & Instant-Stack Mastery (`EP05 – EP08` | Target: ~120m Feature (`30m/ep` • `120 scenes/ep`))
+* **EP05 (The Buckler Parry Duel):** Top freshman duelist **Freya Ashworth** (`Lv 18`, `AGI 31`, **`Slip-Step Reflex`**) studies Ronan's Gate telemetry and uses lateral dodge bursts to force early whiffs (`4/5 -> 0/5` max once)—forcing Ronan to cover her exit angles with off-beat `1-MP Arcane Needles` and pin her into a flat buckler block where Hit #5's `1,500%` crit visibly cracks and shatters her rune-buckler. Lord Julian Mercer serves a 12-hour Emergency Seeding Decree for Round Two.
+* **EP06 (The Ashfall Rift Grind & Split-Needle Volley):** Dean Isolde Mercer overrides Julian's decree using the House Sterling bribery docket and dispatches Ronan under an emergency Crown Frontier Writ to the **Ashfall Frontier Gorge** (`C-Rank` wild rift) for pure solo field-grinding. Leaving his off-hand dagger at the Armory so his left palm stays completely free for rapid casting, Ronan fights with a single right-hand `@{Arcane Fang Dagger}`. Facing fast **C-Rank Basalt Stalkers** (`Lv 18–19`) and the heavily armored **C-Rank Ash-Fang Wyvern** (`Lv 22`), Ronan invents **Split-Needle Volley**—firing 4 staggered `1-MP Arcane Needles` in a single `<0.5s` burst (`1-2-3-4` instantly) so every dagger strike lands directly on Hit #5's **`1,500%` (`15x`) Critical Strike**!
+* **EP07 (The B-Rank Abyssal Breach & Hunter Guild Ambush):** Trapped between the crimson suppression net sealing `ashfall_frontier_gorge` and the roaring B-Rank Rift Fissure, Ronan dives into the **B-Rank Abyssal Rift** (`b_rank_abyssal_rift`), chains **Split-Needle Volley** (`100%` mastery) against **B-Rank Abyssal Hounds** (`Lv 25–26`) and the **B-Rank Void-Carapace Tyrant** (`Lv 29`) to ascend to **Tier 3 Relentless Resonance (`Every 4th hit | 2,500% / 25x Crit | 6.0s decay`)**, then breaks back out to shatter the suppression stakes and crush **Guild Captain Viktor Kade**'s Iron-Vanguard claim-jumper ambush.
+* **EP08 (Deep Frontier B-Rank Breach & Imperial License):** Pushing deeper into B-Rank Frontier Rifts and turning in his Frontier Writ telemetry, Ronan consolidates Tier 3 Resonance and claims an Imperial **Tier-C Solo Rift License**.
 
 ### Part 3 / Act III: Inter-Academy Gauntlet (`EP09 – EP12` | Target: ~75–90m Feature)
 * **EP09–EP12:** Astoria enters the Tri-Academy Frontier Tournament. In mandatory 3-person brackets alongside Freya & Gideon (showcasing **party-safe** hit counting where allies never break Ronan's cycles), Ronan unlocks **Tier 4 (`Every 3rd hit | 2,500% Crit | 6.0s decay`)**, breaks `A-Rank` deflection plate, and earns an Imperial **Tier-C Solo Rift License (`250 gp` value)**.
@@ -202,7 +214,9 @@ flowchart TD
     "@{Aegis Tortoise Bulwark Ring}",
     "@{System HUD Panel}",
     "@{Ashworth Silver Rapier}",
-    "@{Ashworth Rune-Buckler}"
+    "@{Ashworth Rune-Buckler}",
+    "@{C-Rank Basalt Stalker}",
+    "@{C-Rank Ash-Fang Wyvern}"
   ],
   "vocabulary": {
     "diegeticScrolls": "wax-sealed academy dossiers/parchment evaluation ledgers",
@@ -213,6 +227,7 @@ flowchart TD
   "spatialEnclosures": {
     "astoria_placement_courtyard": "Expansive sunlit white-limestone academy courtyard flanked by slate-roofed Gothic arcades, twin runic obelisks, and rowed obsidian placement golems under a clear cobalt sky.",
     "astoria_dueling_amphitheater": "Sunken circular granite dueling arena ringed by glowing brass-and-quartz barrier pylons and tiered stone spectator galleries under open daylight.",
+    "mirror_ward_arena": "Closed octagonal silver-slate and mirrored-quartz dueling chamber ringed by runescribed spatial evasion pylons and elevated Student Council observation balconies, lit by cool overhead mana chandeliers and pale dawn skylight slits.",
     "sub_basement_trial_gate_04": "Vaulted subterranean stone chamber lit by mounted iron mana sconces, centered around a massive anchored iron-and-runestone rift gate collar pulsing with violet mist.",
     "e_rank_crawler_caverns": "Deep subterranean limestone-and-obsidian rift cavern illuminated by glowing violet mana crystal veins, slick damp slate ledges, and jagged stalagmites.",
     "astoria_quartermaster_armory": "Vaulted stone-and-oak Academy quartermaster hall lit by warm forge hearths and high sunlit clerestory windows, lined with steel dagger racks, alchemy tonic shelves, and folded midnight-blue uniforms.",
@@ -237,12 +252,14 @@ ACT_NOVELTY_LEDGER:
     - "astoria_quartermaster_armory (EP02 uniform replacement & dagger runic honing — supply hub only)"
     - "d_rank_swarm_hive (EP03 D-Rank Gate 09 Amber Swarm Hive Chamber — cleared)"
     - "c_rank_magma_anomaly_chamber (EP04 Sabotaged C-Rank Gate 07 Magma Anomaly Chamber — cleared)"
+    - "astoria_dueling_amphitheater (EP05 Freya Ashworth Buckler Parry Duel — cleared)"
   burned_antagonist_types:
     - "Arrogant Noble Vanguard Scion (Public Courtyard Duel — Gideon Sterling)"
     - "Hulking Melee Alpha Warchief (E-Rank Alpha Dire Kobold)"
     - "Violet-Crystal Cavern Pack Stalkers & Nest Boss (E-Rank Cave Crawler pack & E-Rank Broodmother Crawler)"
     - "Amber-Resin Swarm Pack Stalkers & Shield-Forelimb Hive Juggernaut (D-Rank Amber Swarm Drone pack & D-Rank Obsidian Hive Sentinel)"
     - "Volcanic Seismic Quadruped Anomaly Boss (Obsidian Gate Behemoth — Lv 24, 2.2s radial shockwave zoner)"
+    - "High-AGI Lateral Evasion Rapier-and-Buckler Duelist (Freya Ashworth — Lv 18, Slip-Step Reflex)"
   burned_tropes:
     - "Placement_Obelisk_F_Rank_Underestimation"
     - "Hexagonal_Barrier_Shatter_By_5th_Hit_Crit"
@@ -250,8 +267,9 @@ ACT_NOVELTY_LEDGER:
     - "4_Core_Expulsion_Writ_Clear_And_Notched_Blade_Rehone"
     - "Target_Switch_Safe_Swarm_Stacking_And_Bronze_Lure_Sabotage_Trace"
     - "Sabotaged_C_Rank_Gate_Shockwave_Bridging_And_Tier2_1500_Crit_Unlock"
+    - "Slip_Step_Lane_Caging_And_C_Rank_Buckler_Shatter"
   active_debts:
-    - "Lv 16 | EXP 600/4500 | HP 220/220 | MP 176/176 | STR 21 | AGI 29 | INT 28 | 6,150 sp | 0x Minor Mana Draughts | Tier 2 Relentless Resonance (Every 5th hit, 1,500% / 15x Crit, 3.0s decay)"
-    - "72-hour Ranked Dueling Bracket Challenge served by Freya Ashworth & Lord Julian Mercer (Astoria Dueling Amphitheater)"
+    - "Lv 17 | EXP 300/4800 | HP 235/235 | MP 188/188 | STR 22 | AGI 30 | INT 29 | 6,150 sp | 0x Minor Mana Draughts | Tier 2 Relentless Resonance (Every 5th hit, 1,500% / 15x Crit, 3.0s decay)"
+    - "12-hour Emergency Bracket Seeding Decree (Round Two at dawn in Mirror-Ward Arena vs. Mirror-Puppet Constructs & spatial evasion wards)"
     - "Sealed bribery docket & Gate 07 forged tampering pin held by Dean Isolde Mercer for House Sterling tribunal"
 ```

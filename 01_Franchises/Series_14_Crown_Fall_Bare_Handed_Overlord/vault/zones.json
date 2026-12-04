@@ -1,0 +1,82 @@
+{
+  "bastion_4_outer_breach_wasteland": {
+    "id": "bastion_4_outer_breach_wasteland",
+    "name": "Bastion 4 — Outer Breach Wasteland",
+    "canon": "Shattered concrete highway and ash-choked rubble outside a towering rusted steel perimeter wall beneath a crimson Rift sky.",
+    "scene_anchor": "shattered ash-choked highway rubble outside a rusted steel wall under a crimson Rift sky",
+    "compact_anchor": "shattered highway rubble outside rusted steel wall under crimson Rift sky",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, shattered concrete highway and ash-choked rubble outside a towering rusted steel perimeter wall, crimson Rift sky overhead, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_4_outer_breach_wasteland.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "bastion_4_rust_wall_district"
+    ],
+    "vantage_rule": "Wide wasteland highway perspective framing cracked asphalt, rusted perimeter wall, and crimson Rift clouds.",
+    "boundary_tags": "shattered highway, ash-choked rubble, rusted steel perimeter wall, crimson Rift sky"
+  },
+  "bastion_4_rust_wall_district": {
+    "id": "bastion_4_rust_wall_district",
+    "name": "Bastion 4 — Rust-Wall District",
+    "canon": "Cramped outer-ring slum built from corrugated steel shanties, flickering blue mana-lanterns, and heavy iron toll gates.",
+    "scene_anchor": "cramped corrugated-steel outer slum alley with flickering blue mana-lanterns and iron toll gates",
+    "compact_anchor": "corrugated-steel outer slum alley with flickering blue mana-lanterns and iron toll gates",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, cramped outer-ring slum built from corrugated steel shanties, flickering blue mana-lanterns, heavy iron toll gates, damp concrete alleyways under a crimson-tinted overcast sky, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_4_rust_wall_district.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "bastion_4_outer_breach_wasteland",
+      "iron_ledger_appraisal_hall",
+      "mina_cho_workshop"
+    ],
+    "vantage_rule": "Street-level slum alley perspective showing corrugated steel walls, iron toll gate, and flickering mana-lanterns.",
+    "boundary_tags": "corrugated steel shanties, flickering mana-lanterns, iron toll gates, wet concrete alley"
+  },
+  "iron_ledger_appraisal_hall": {
+    "id": "iron_ledger_appraisal_hall",
+    "name": "Iron Ledger Appraisal Hall",
+    "canon": "Cavernous reinforced concrete guild hall with tiered steel spectator balconies, overhead industrial floodlights, and a central steel appraisal pedestal.",
+    "scene_anchor": "cavernous concrete appraisal hall with tiered steel balconies, overhead floodlights, and central pedestal",
+    "compact_anchor": "cavernous concrete appraisal hall with tiered steel balconies and central pedestal",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, cavernous reinforced concrete guild hall interior, tiered steel spectator balconies, overhead industrial floodlights, central bolted steel appraisal pedestal, pure interior room with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/iron_ledger_appraisal_hall.jpg",
+    "elevation": "interior",
+    "lighting": "interior_concrete",
+    "adjacent": [
+      "bastion_4_rust_wall_district"
+    ],
+    "vantage_rule": "Wide interior hall perspective framing the central appraisal pedestal and tiered steel spectator balconies.",
+    "boundary_tags": "reinforced concrete hall, tiered steel balconies, industrial floodlights, central appraisal pedestal"
+  },
+  "mina_cho_workshop": {
+    "id": "mina_cho_workshop",
+    "name": "Mina Cho's Back-Alley Workshop",
+    "canon": "Cluttered subterranean artificer forge lit by cool blue mana-lamps, iron workbenches, and racks of raw monster cores, rings, and knuckle-bands.",
+    "scene_anchor": "cluttered subterranean forge lit by blue mana-lamps with iron workbenches and core racks",
+    "compact_anchor": "subterranean forge lit by blue mana-lamps with iron workbenches and core racks",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, cluttered subterranean artificer forge interior lit by cool blue mana-lamps, heavy iron workbenches, wooden wall racks holding raw monster cores and metal rings, pure interior room with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/mina_cho_workshop.jpg",
+    "elevation": "interior",
+    "lighting": "subterranean_workshop",
+    "adjacent": [
+      "bastion_4_rust_wall_district"
+    ],
+    "vantage_rule": "Eye-level subterranean workshop perspective showing iron workbench, blue mana-lamps, and wall racks.",
+    "boundary_tags": "subterranean forge, blue mana-lamps, iron workbench, monster core racks"
+  },
+  "zero_throne_crucible_void": {
+    "id": "zero_throne_crucible_void",
+    "name": "Zero-Throne Crucible Void",
+    "canon": "Infinite pitch-black reflective obsidian floor beneath a starless void, with frozen white dust motes suspended in mid-air.",
+    "scene_anchor": "infinite pitch-black reflective obsidian floor with frozen white dust motes in a dark void",
+    "compact_anchor": "infinite reflective black obsidian floor with suspended white dust in dark void",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, infinite pitch-black reflective obsidian stone floor in a boundless dark void, frozen white dust motes suspended in mid-air, subtle mirror reflections on obsidian surface, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/zero_throne_crucible_void.jpg",
+    "elevation": "ground",
+    "lighting": "obsidian_void",
+    "adjacent": [],
+    "vantage_rule": "Low-angle wide void perspective emphasizing the mirror-black obsidian floor and suspended white dust.",
+    "boundary_tags": "pitch-black obsidian floor, mirror reflection, suspended white dust, boundless void"
+  }
+}

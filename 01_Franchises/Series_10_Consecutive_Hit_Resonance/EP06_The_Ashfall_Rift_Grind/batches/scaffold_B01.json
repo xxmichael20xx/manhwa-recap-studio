@@ -1,0 +1,458 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "astoria_placement_courtyard",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in astoria placement courtyard.",
+    "narrative_sync": "Pale early morning sunlight sweeps cleanly across the wide white-limestone placement courtyard as crisp dawn shadows stretch outward from the towering twin runic obelisks, slate-roofed Gothic arcades, and silent rows of stone placement golems before the morning crowd gathers.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Dean Isolde Mercer",
+      "Ronan Hale",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in astoria placement courtyard.",
+    "narrative_sync": "Waiting at the foot of the limestone steps beside Ronan Hale and Dean Isolde Mercer, Student Council Commander Julian Mercer raises his sealed twelve-hour decree. \"Dawn has broken, freshman. Report straight to the Mirror-Ward Arena for Round Two right now.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Lord Julian Mercer",
+      "Ronan Hale",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in astoria placement courtyard.",
+    "narrative_sync": "Before Julian can lower that decree toward Ronan, Dean Mercer steps squarely forward and breaks open a heavy wax-sealed dossier holding the bribery cabal's bribery ledger and a forged Gate Seven seal—canceling his rushed twelve-hour council order under academy charter law.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Ronan Hale",
+      "Lord Julian Mercer",
+      "Astoria Placement Courtyard",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [
+      "Ashfall Frontier Gorge"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in astoria placement courtyard.",
+    "narrative_sync": "Leaving Julian stiff-jawed beside the limestone steps, Dean Mercer places an emergency Crown Frontier Writ firmly into Ronan's waiting hand. A wild C-Rank rift has torn open across the Ashfall Frontier Gorge, and she is dispatching him solo before the council schemes again.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "astoria_placement_courtyard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Dean Isolde Mercer",
+      "Astoria Placement Courtyard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria placement courtyard.",
+    "narrative_sync": "Ronan tucks the stamped Crown Frontier Writ cleanly into his belt pouch, feeling the cool dawn breeze catch the ragged torn left sleeve of his academy uniform. Thanking Dean Mercer briskly, he heads straight for the armory hall to re-equip before riding out.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Pushing through the heavy oak armory doors into warm forge light, Ronan sets his stamped Crown Frontier Writ neatly across the counter beside Quartermaster Garrett Vance's brass scales. He needs a clean intact uniform jacket and fresh mana potions before entering wild ground.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Garrett swaps out Ronan's shredded jacket for a crisp clean replacement uniform with sturdy dark leather wrist guards, then sets six corked blue Minor Mana Draughts beside the counter. Ronan leaves his off-hand dagger in Garrett's rack—choosing a single right-hand blade so his left hand stays completely free for rapid mana bursts—and pays one hundred fifty silver, bringing his purse to six thousand silver.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 17 | EXP 300/4800 | HP 235/235 | MP 188/188 | SILVER 6000",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Strapping all six blue glass vials securely along his fresh uniform belt, Ronan opens his floating status window one last time before leaving campus: level seventeen, three hundred of four thousand eight hundred experience, two hundred thirty-five health, one hundred eighty-eight mana, and six thousand silver.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [
+      "Ashfall Frontier Gorge"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ashfall frontier gorge.",
+    "narrative_sync": "Far outside the kingdom capital walls, Ashfall Frontier Gorge slices deep between jagged black volcanic cliffs scarred by glowing red rift cracks and drifting pale ash under a tense overcast sky—a harsh wild hunting ground with no spectators anywhere nearby.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Stepping alone through the jagged canyon entrance with the Crown Frontier Writ stowed inside his clean uniform jacket, Ronan plants both boots squarely across cracked volcanic stone. Out here in the wilds, every single point of experience and monster core belongs strictly to him.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Ronan draws his slender dark-steel spell-dagger smoothly into his right hand, feeling the balanced leather grip settle snug against his wrist guard as red rift light glints faintly along the carved runic blade edge before he pushes deeper down the stone pass.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Crouching briefly beside a scarred canyon boulder with his spell-dagger held ready, Ronan studies three deep fresh claw gouges carved straight into solid volcanic rock. Wild C-Rank predators out here never wait politely for clean one-on-one matches—they hunt down prey in fast, ruthless packs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 17 | EXP 300/4800 | HP 235/235 | MP 188/188",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Checking his floating status window at level seventeen with full health and one hundred eighty-eight mana, Ronan crouches beside deep fresh claw gouges scored straight into the dark volcanic slate.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Lifting his open left palm toward a nearby basalt pillar, Ronan fires four rapid mana sparks at once—only for the middle two bolts to fuse into a single heavy flash on impact.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ashfall frontier gorge.",
+    "narrative_sync": "Ahead along the winding basalt ravine, towering volcanic cliff faces pinch tightly inward into a narrow ash-strewn gorge flanked by high blind rock ledges and glowing red rift seams.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Advancing into the narrow choke-point with his dark dagger poised in his right hand, Ronan spreads his left fingers wider—forcing four distinct mana needles to hold separate trajectories.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Suddenly loose basalt gravel rattles down from the high canyon rim to Ronan's left, scattering fresh ash dust across his boots and cutting his palm test short.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "Above the jagged ledge, glowing ember-orange eyes flare through drifting volcanic ash as a low quadrupedal C-Rank Basalt Stalker bares razor slate foreclaws along the cliff edge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Dropping instantly into a low braced stance with his right-hand dagger raised, Ronan tracks three dark shapes locking onto his flanks from opposite rock ledges.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ashfall frontier gorge.",
+    "narrative_sync": "Before Ronan can fire a single practice burst down the empty trail, loose volcanic pebbles clatter sharply off the high basalt ledge straight overhead as fresh grey ash tumbles swiftly down the dark cliffside!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{C-Rank Basalt Stalker} in ashfall frontier gorge.",
+    "narrative_sync": "Three level-eighteen Basalt Stalkers vault silently down from the high ledges onto the ash-strewn stone—sleek four-legged rift predators armored in dark interlocking stone plates with jagged dorsal spikes, glowing orange eyes, and razor-sharp slate claws!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Landing in a tight triangle to box Ronan inside the narrow gorge, all three C-Rank Basalt Stalkers flatten their armored shoulders low against the basalt floor and charge straight inward from three sides at once!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Stepping inside the lead Basalt Stalker's first snapping lunge, Ronan slashes his right-hand spell-dagger cleanly across its thick stone shoulder—only for sparks to screech harmlessly off unbroken hide, dealing zero real damage while banking Hit One!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "C-Rank Basalt Stalker",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Just as expected, ordinary priming hits cannot dent dense C-Rank basalt plates, so Ronan snaps a crisp backhand steel slash across the lead beast's snout to score Hit Two before its two packmates close the gap!",
+    "locked_state_clauses": []
+  }
+]

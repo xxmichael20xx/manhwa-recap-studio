@@ -79,6 +79,25 @@
         "crit_percent": 1500,
         "decay_window_seconds": 3.0
       }
+    },
+    "EP07": {
+      "title": "The B-Rank Abyssal Breach & Hunter Guild Ambush",
+      "focus": "Split-Needle Volley mastery, Tier 3 Relentless Resonance unlock (Every 4th hit | 2,500% Crit | 6.0s decay), and shattering the Iron-Vanguard suppression ambush",
+      "start_state": {
+        "level": 18,
+        "exp": 600,
+        "exp_to_next": 5200,
+        "hp": { "current": 250, "max": 250 },
+        "mp": { "current": 198, "max": 198 },
+        "stats": { "STR": 23, "AGI": 31, "INT": 30, "unspent_points": 0 },
+        "silver": 6000,
+        "mana_draughts": 2,
+        "tier": 2,
+        "crit_every_n_hits": 5,
+        "crit_multiplier": 15.0,
+        "crit_percent": 1500,
+        "decay_window_seconds": 3.0
+      }
     }
   }
 }

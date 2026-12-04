@@ -1,0 +1,22 @@
+{"s":44,"e":"ronan_hale","set":{"mp":178},"reason":"COST_PAID: RESOURCE_BLEED as Ronan fires 4-MP Split-Needle Volley from open left palm in <0.5s (MP 182 -> 178/188)"}
+{"s":46,"e":"c_rank_basalt_stalker","set":{"attire_damage":"cracked_basalt_shoulder"},"reason":"Fifth-hit 1,500% critical strike shatters lead C-Rank Basalt Stalker shoulder armor into cracked_basalt_shoulder"}
+{"s":47,"e":"ronan_hale","set":{"exp":750},"reason":"Beat 2b C-Rank Basalt Stalker kill awards +450 EXP (300 -> 750/4800)"}
+{"s":48,"e":"c_rank_basalt_stalker","set":{"attire_damage":null},"reason":"Clears cracked_basalt_shoulder state after first Stalker dissolves into ash before undamaged 4-beast pack arrives"}
+{"s":51,"e":"ronan_hale","set":{"mp":174},"reason":"Split-Needle Volley #1 spends 4 MP priming 1-2-3-4 across Pack Stalker #1 (MP 178 -> 174/188)"}
+{"s":52,"e":"ronan_hale","set":{"exp":1200},"reason":"Target-switch fifth-hit 1,500% critical strike slays Pack Stalker #2 (+450 EXP -> 1,200/4800)"}
+{"s":54,"e":"ronan_hale","set":{"mp":142},"reason":"COST_PAID: RESOURCE_BLEED as Ronan fires 32-needle wide suppressing barrage to herd flanking Stalkers inward (MP 174 -> 142/188)"}
+{"s":55,"e":"ronan_hale","set":{"mp":138},"reason":"Split-Needle Volley #2 spends 4 MP priming 1-2-3-4 onto Pack Stalker #1 (MP 142 -> 138/188)"}
+{"s":56,"e":"c_rank_basalt_stalker","set":{"attire_damage":"cracked_basalt_shoulder"},"reason":"Target-switch fifth-hit 1,500% critical strike shatters Pack Stalker #3 basalt shoulder"}
+{"s":57,"e":"c_rank_basalt_stalker","set":{"attire_damage":null},"reason":"Pack Stalker #3 dissolves into embers before undamaged Stalkers #1 and #4 charge together"}
+{"s":57,"e":"ronan_hale","set":{"exp":1650},"reason":"Pack Stalker #3 kill awards +450 EXP (1,200 -> 1,650/4800)"}
+{"s":58,"e":"ronan_hale","set":{"mp":114},"reason":"24-needle barrage stalls Pack Stalker #4 and lands 1-2-3-4 across Pack Stalker #1 (MP 138 -> 114/188)"}
+{"s":59,"e":"ronan_hale","set":{"exp":2100},"reason":"Fifth-hit 1,500% critical strike slays Pack Stalker #1 (+450 EXP -> 2,100/4800)"}
+{"s":60,"e":"ronan_hale","set":{"mp":154,"mana_draughts":4},"reason":"COST_PAID: RESOURCE_BLEED as Ronan drinks 2nd Minor Mana Draught restoring MP 114 -> 154/188 (4 vials remaining)"}
+{"s":63,"e":"c_rank_basalt_stalker","set":{"attire_damage":"cracked_basalt_shoulder"},"reason":"Melee 4-slash prime into fifth-hit 1,500% critical strike shatters Pack Stalker #4 basalt shoulder"}
+{"s":64,"e":"c_rank_basalt_stalker","set":{"attire_damage":null},"reason":"Clears cracked_basalt_shoulder state after Pack Stalker #4 dissolves into embers"}
+{"s":64,"e":"ronan_hale","set":{"exp":2550},"reason":"Pack Stalker #4 kill completes 4-beast pack (+450 EXP -> 2,550/4800)"}
+{"s":68,"e":"ronan_hale","set":{"mp":150},"reason":"COST_PAID: RESOURCE_BLEED as Ronan fires 4-MP Split-Needle Volley against final C-Rank Basalt Stalker (MP 154 -> 150/188)"}
+{"s":70,"e":"c_rank_basalt_stalker","set":{"attire_damage":"cracked_basalt_shoulder"},"reason":"Fifth-hit 1,500% critical strike shatters final C-Rank Basalt Stalker basalt shoulder"}
+{"s":71,"e":"ronan_hale","set":{"exp":3000},"reason":"Final C-Rank Basalt Stalker kill awards +450 EXP (2,550 -> 3,000/4800)"}
+{"s":72,"e":"c_rank_basalt_stalker","set":{"attire_damage":null},"reason":"Clears cracked_basalt_shoulder state after final Stalker dissolves into ash"}
+{"s":74,"e":"ronan_hale","set":{"basalt_cores":5},"reason":"Ronan harvests 5x C-Rank Basalt Cores (150 gp value) from slain frontier pack"}

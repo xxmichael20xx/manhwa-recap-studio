@@ -76,7 +76,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in astoria dueling amphitheater.</visual_literal>
   <narrative_sync>Racing inside his ticking three-second window before the charge fades away, Ronan drives hard off his back boot in a blazing crimson-gold blur and whips his primed fifth-hit downward slash straight toward her open chest guard!</narrative_sync>
-  <action_layer>@{Ronan Hale} lunging forward in a blazing crimson-gold aura blur, gripping one single-blade @{Arcane Fang Twin Daggers} in his right hand and second dagger in left hand, dark combat tunic, leather wrist-wraps, downward strike motion lines, scuffed granite tiles, zero humans, zero warriors, zero hands.</action_layer>
+  <action_layer>@{Ronan Hale} lunging forward in a blazing crimson-gold aura blur, gripping one @{Arcane Fang Dagger} in right hand and one @{Arcane Fang Dagger} in left hand, dark combat tunic, leather wrist-wraps, downward strike motion lines, scuffed granite tiles, zero double-ended blades, zero humans, zero warriors, zero hands.</action_layer>
 </scene>
 
 <scene id="IMG_033" zone="astoria_dueling_amphitheater" tier="C" transition="adjacent">
@@ -127,7 +127,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal dynamic action plate</layout>
   <visual_literal>@{Freya Ashworth} and @{Ronan Hale} in astoria dueling amphitheater.</visual_literal>
   <narrative_sync>Ronan twists his ribs sideways barely in time to save his chest, yet the razor silver blade rips straight through his left uniform sleeve and slices a deep bleeding gash across his forearm, dropping him to one hundred seventy-eight health!</narrative_sync>
-  <action_layer>Screen left: @{Freya Ashworth} driving her @{Ashworth Silver Rapier} forward, charcoal dueling coat. Screen right: @{Ronan Hale} twisting sideways, gripping one single-blade @{Arcane Fang Twin Daggers} in his right hand, dark combat tunic with torn left uniform sleeve and bleeding forearm gash, scuffed granite arena tiles, zero humans, zero warriors, zero hands.</action_layer>
+  <action_layer>Screen left: @{Freya Ashworth} driving her @{Ashworth Silver Rapier} forward, charcoal dueling coat. Screen right: @{Ronan Hale} twisting sideways, gripping one @{Arcane Fang Dagger} in right hand and one @{Arcane Fang Dagger} in left hand, dark combat tunic with intact right sleeve, torn left uniform sleeve, and bleeding forearm gash, scuffed granite arena tiles, zero text overlays, zero location labels, zero double-ended blades, zero humans, zero warriors, zero hands.</action_layer>
 </scene>
 
 <scene id="IMG_038" zone="astoria_dueling_amphitheater" tier="C" transition="adjacent">

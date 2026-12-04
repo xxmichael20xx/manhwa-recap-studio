@@ -1,0 +1,449 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Ashfall Frontier Gorge",
+      "Crimson Suppression Stake"
+    ],
+    "item_refs": [
+      "Crimson Suppression Stake"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ashfall frontier gorge.",
+    "narrative_sync": "Six heavy iron suppression stakes driven deep into the basalt pass weave an airtight crimson barrier net across the only road out of Ashfall Gorge—while behind it, a roaring violet breach splits the cracked canyon floor wide open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Crimson Suppression Stake",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Crimson Suppression Stake",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 18 | HP 250/250 | MP 198/198 | 6,000 SILVER | 2 MANA DRAUGHTS",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Trapped between the humming barrier stakes and the churning rift behind his boots, Ronan Hale checks his floating status window: level eighteen, two hundred fifty health, one hundred ninety-eight mana, six thousand silver, and two mana draughts.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "EXP 600 / 5,200 | TIER 2 | RIFT COLLAPSE: RED TIMER",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "His glowing status panel lists six hundred of five thousand two hundred experience banked beside Tier Two Relentless Resonance—every fifth hit striking at fifteen hundred percent within three seconds—while a sharp red timer counts rapidly down toward full rift collapse.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ashfall frontier gorge.",
+    "narrative_sync": "Behind the scorched canyon clearing, jagged volcanic slabs shear downward along the widening violet abyssal chasm as thick rift mist and crackling lightning surge violently upward through drifting ash clouds toward the heavy overcast sky above.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Crimson Suppression Stake"
+    ],
+    "item_refs": [
+      "Crimson Suppression Stake"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Turning back toward the humming crimson net stretched between those anchored iron stakes with his spell-dagger still sheathed at his hip, Ronan raises his bare left palm and forms one needle of condensed mana across his fingertips.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Crimson Suppression Stake"
+    ],
+    "item_refs": [
+      "Crimson Suppression Stake"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Planting his front boot squarely onto scarred volcanic rock, Ronan snaps his bare left fingers forward and launches one solitary one-mana Arcane Needle straight toward the glowing red barrier mesh—spending down to one hundred ninety-seven mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Ashfall Frontier Gorge",
+      "Crimson Suppression Stake"
+    ],
+    "item_refs": [
+      "Crimson Suppression Stake"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ashfall frontier gorge.",
+    "narrative_sync": "That lone blue needle slams squarely against the humming crimson barrier stretched tight between two iron suppression stakes and bursts into tiny fading sparks—leaving every dense containment thread completely unbroken across the entire sealed canyon pass.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Crimson Suppression Stake"
+    ],
+    "item_refs": [
+      "Crimson Suppression Stake"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Even if a fifth-hit critical strike can shatter heavy steel shields, breaking six linked imperial suppression stakes drains too much mana and precious time while whoever laid this snare already waits on higher ground right overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Catching a sharp gleam of forged steel along the jagged upper canyon rim overlooking the glowing barrier line, Ronan narrows his eyes and snaps his gaze straight upward through drifting grey ash toward the sheer basalt cliff edge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "Ashfall Frontier Gorge",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in ashfall frontier gorge.",
+    "narrative_sync": "Standing squarely atop the high basalt canyon rim above the trapped pass waits Guild Captain Viktor Kade of the Iron-Vanguard Hunter Guild, gripping his heavy notched iron greatsword with both hands while cold amber eyes stare down.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "Ashfall Frontier Gorge",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in ashfall frontier gorge.",
+    "narrative_sync": "Leaning forward over the jagged rock edge as canyon wind whips his heavy crimson guild coat, Viktor Kade calls down through rising smoke: \"Your academy writ ends right here, freshman. Iron-Vanguard claims every breach inside this gorge.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Guild Captain Viktor Kade",
+      "Ashfall Frontier Gorge",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Locking eyes upward with Viktor Kade and his heavy greatsword on the high ledge, Ronan reads the ambush plan right away—Iron-Vanguard intends to leave him caged behind suppression stakes until starvation or falling rock finishes him off.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "Ashfall Frontier Gorge",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in ashfall frontier gorge.",
+    "narrative_sync": "\"Stay put behind that net until my salvage crew clears the gorge, and you might keep your limbs,\" Viktor Kade shouts down across the wind—shifting his heavy iron greatsword carelessly onto one armored shoulder.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Yet Viktor Kade missed one massive opening in his own trap. Those crimson suppression stakes only seal off the narrow canyon exit—leaving the roaring B-Rank chasm behind Ronan completely unguarded, packed with high-level experience and another escape route.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in b rank abyssal rift.",
+    "narrative_sync": "Right behind the scarred basalt clearing, the ragged stone rim of the glowing violet rift fissure shudders violently—its pulsing throat already pinching tighter inward as heavy boulders tear loose and drop into the roaring abyss below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "B-Rank Abyssal Rift",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in b rank abyssal rift.",
+    "narrative_sync": "Watching Ronan turn his back flat on the crimson barrier net and square his boots toward the shrinking abyssal chasm instead, Viktor Kade widens his eyes in raw disbelief and steps sharply forward to the cliff edge!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Ignoring the furious warning shout tearing straight down from the high canyon rim overhead, Ronan drives his combat boots hard across the cracked volcanic stone floor—sprinting flat-out straight toward the collapsing violet rift mouth before it seals completely shut!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Kicking off the crumbling basalt lip at full sprint with his torn left sleeve tucked tight against his ribs, Ronan throws himself headlong straight down into the blazing violet throat of the collapsing B-Rank Rift Fissure!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in b rank abyssal rift.",
+    "narrative_sync": "Moments later, one blinding surge of violet rift lightning snaps the shrinking chasm mouth shut overhead—collapsing the broken canyon seam inward into silent scorched bedrock directly behind the empty crimson barrier net across the narrow pass.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Guild Captain Viktor Kade",
+      "B-Rank Abyssal Rift",
+      "Vanguard Iron Greatsword"
+    ],
+    "item_refs": [
+      "Vanguard Iron Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Guild Captain Viktor Kade} in b rank abyssal rift.",
+    "narrative_sync": "Left glaring down at a sealed empty gorge with his notched greatsword braced across one armored shoulder, Viktor Kade grits his teeth against the bitter ash wind—the freshman he came to cage just dove straight into a live B-Rank breach.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Dropping twenty feet out of a fading violet swirl overhead, Ronan absorbs the heavy fall in a tight crouch across a shattered basalt bridge ledge—surrounded by towering subterranean obsidian spires and crackling violet mana fissures splitting the cavern floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in b rank abyssal rift.",
+    "narrative_sync": "Beneath the vast dark cavern ceiling, jagged obsidian spires pierce upward beside broken stone bridgeways lit strictly by glowing violet mana fissures—an untamed B-Rank Abyssal Rift pulsing with heavy predator pressure from every dark shadow around the chasm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Rift",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank abyssal rift.",
+    "narrative_sync": "Rising onto his boots in the cold cavern draft, Ronan draws his slender dark steel spell-dagger straight into his right hand while leaving his bare left palm completely open and ready to cast rapid needle volleys on sight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "b_rank_abyssal_rift",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Abyssal Hound",
+      "B-Rank Abyssal Rift"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Abyssal Hound} in b rank abyssal rift.",
+    "narrative_sync": "Sharp claw scrapes ring out behind a nearby obsidian spire as four hulking four-legged B-Rank Abyssal Hounds stalk onto the broken stone bridge—armored in dark interlocking plates with glowing violet crystal dorsal spines and razor obsidian foreclaws.",
+    "locked_state_clauses": []
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "franchise": "Series_14_Crown_Fall_Bare_Handed_Overlord",
+  "entities": {
+    "Cole Harker": {
+      "id": "cole_harker",
+      "token": "@{Cole Harker}",
+      "flowName": "Cole Harker",
+      "kind": "character"
+    },
+    "Bram Keller": {
+      "id": "bram_keller",
+      "token": "@{Bram Keller}",
+      "flowName": "Bram Keller",
+      "kind": "character"
+    },
+    "Mina Cho": {
+      "id": "mina_cho",
+      "token": "@{Mina Cho}",
+      "flowName": "Mina Cho",
+      "kind": "character"
+    },
+    "Ash-Hound Rift Stalker": {
+      "id": "ash_hound_rift_stalker",
+      "token": "@{Ash-Hound Rift Stalker}",
+      "flowName": "Ash-Hound Rift Stalker",
+      "kind": "creature"
+    },
+    "Cracked Iron Ring": {
+      "id": "cracked_iron_ring",
+      "token": "@{Cracked Iron Ring}",
+      "flowName": "Cracked Iron Ring",
+      "kind": "item"
+    },
+    "Runic Obsidian Knuckle-Bands": {
+      "id": "runic_obsidian_knuckle_bands",
+      "token": "@{Runic Obsidian Knuckle-Bands}",
+      "flowName": "Runic Obsidian Knuckle-Bands",
+      "kind": "item"
+    },
+    "Crimson Crescent Longsword": {
+      "id": "crimson_crescent_longsword",
+      "token": "@{Crimson Crescent Longsword}",
+      "flowName": "Crimson Crescent Longsword",
+      "kind": "item"
+    },
+    "Combat Appraisal Crystal": {
+      "id": "combat_appraisal_crystal",
+      "token": "@{Combat Appraisal Crystal}",
+      "flowName": "Combat Appraisal Crystal",
+      "kind": "item"
+    },
+    "System HUD Panel": {
+      "id": "system_hud_panel",
+      "token": "@{System HUD Panel}",
+      "flowName": "System HUD Panel",
+      "kind": "item"
+    },
+    "Bastion 4 — Outer Breach Wasteland": {
+      "id": "bastion_4_outer_breach_wasteland",
+      "token": "@{Bastion 4 — Outer Breach Wasteland}",
+      "flowName": "Bastion 4 — Outer Breach Wasteland",
+      "kind": "location"
+    },
+    "Bastion 4 — Rust-Wall District": {
+      "id": "bastion_4_rust_wall_district",
+      "token": "@{Bastion 4 — Rust-Wall District}",
+      "flowName": "Bastion 4 — Rust-Wall District",
+      "kind": "location"
+    },
+    "Iron Ledger Appraisal Hall": {
+      "id": "iron_ledger_appraisal_hall",
+      "token": "@{Iron Ledger Appraisal Hall}",
+      "flowName": "Iron Ledger Appraisal Hall",
+      "kind": "location"
+    },
+    "Mina Cho's Back-Alley Workshop": {
+      "id": "mina_cho_workshop",
+      "token": "@{Mina Cho's Back-Alley Workshop}",
+      "flowName": "Mina Cho's Back-Alley Workshop",
+      "kind": "location"
+    },
+    "Zero-Throne Crucible Void": {
+      "id": "zero_throne_crucible_void",
+      "token": "@{Zero-Throne Crucible Void}",
+      "flowName": "Zero-Throne Crucible Void",
+      "kind": "location"
+    }
+  }
+}

@@ -4,7 +4,8 @@
   "voiceId": "en-GB-RyanNeural",
   "totalDurationSeconds": 1748.136,
   "generatedCount": 120,
-  "measuredAt": "2026-12-03T04:17:47.786Z",
+  "narrativeHash": "5858dc8cbff394ca9e9ba1ae",
+  "measuredAt": "2026-12-03T06:10:38.998Z",
   "sceneDurations": {
     "IMG_001": 16.896,
     "IMG_002": 13.776,

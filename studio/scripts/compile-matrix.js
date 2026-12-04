@@ -723,6 +723,10 @@ for (let i = 0; i < sceneIds.length; i++) {
           ? `gripping ${formatProp(weaponProps[0])} in right hand (${weaponProps.slice(1).map(formatProp).join(', ')} stowed), bare left palm raised to cast`
           : `gripping one ${tokens} in right hand, bare left palm raised to cast`
       }
+      const explicitLeftOrDual = /\b(?:left\s+(?:hand|grip)|both\s+hands|dual|twin)\b/i.test(localAct)
+      if (weaponProps.length === 1 && !explicitLeftOrDual) {
+        return `gripping one ${formatProp(weaponProps[0])} in right hand, bare empty left hand`
+      }
       const isClosePortrait = /\b(?:85mm|65mm|50mm)\b/i.test(lensStr) && /\b(?:portrait|shallow-depth|close-up)\b/i.test(lensStr) && !/\b(?:weapon-clash|action)\b/i.test(lensStr)
       const waistSeparation = isClosePortrait ? ', hands spaced forward beside waist' : ''
       return weaponProps.length >= 2
@@ -1185,7 +1189,7 @@ for (let i = 0; i < sceneIds.length; i++) {
     negParts.push(
       hasDiegeticRpgUi ? (franchise.rpg_mechanics === true ? 'crisp legible English RPG HUD typography' : 'crisp legible English holographic HUD typography') : 'pure 100% textless artwork',
       'no white borders or letterbox margins',
-      'no black sidebars or text lists',
+      'no black sidebars, pillarbox bars, or text lists',
       'no speech bubbles',
       'no watermarks',
       'no photorealistic 3D CGI'

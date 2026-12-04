@@ -427,7 +427,8 @@ function hydrateFromScaffoldsAndPatches(franchiseDir, epDir) {
 
     const batchScenes = scaffold.map(scf => {
       const p = patchById.get(scf.id.toUpperCase())
-      const hudLine = scf.hud_text ? `  <hud_text>${scf.hud_text}</hud_text>\n` : ''
+      const resolvedHud = (p.hud_text || scf.hud_text || '').trim()
+      const hudLine = resolvedHud ? `  <hud_text>${resolvedHud}</hud_text>\n` : ''
       const sceneXml = `<scene id="${scf.id}" zone="${scf.zone}" tier="${scf.tier}" transition="${scf.transition}">\n` +
         `  <character_refs>${scf.character_refs.join(', ')}</character_refs>\n` +
         `  <item_refs>${scf.item_refs.join(', ')}</item_refs>\n` +
