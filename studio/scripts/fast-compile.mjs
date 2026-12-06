@@ -718,9 +718,23 @@ const getEpisodeReadiness = async (franchiseId, episodeId) => {
   const hasSrtFile = fsSync.existsSync(srtPath)
   let audioStale = false
   if (hasScript && (hasAudioFile || hasSrtFile)) {
-    const scriptMtime = fsSync.statSync(scriptPath).mtimeMs
-    if (hasAudioFile && fsSync.statSync(audioPath).mtimeMs < scriptMtime) audioStale = true
-    if (hasSrtFile && fsSync.statSync(srtPath).mtimeMs < scriptMtime) audioStale = true
+    const telemetryPath = path.join(epDir, 'audio_telemetry.json')
+    let checkedByHash = false
+    if (fsSync.existsSync(telemetryPath)) {
+      try {
+        const telemetry = JSON.parse(fsSync.readFileSync(telemetryPath, 'utf-8'))
+        if (telemetry?.narrativeHash) {
+          const currentHash = await TtsService.computeNarrativeHash(franchiseId, episodeId)
+          audioStale = telemetry.narrativeHash !== currentHash
+          checkedByHash = true
+        }
+      } catch (_) {}
+    }
+    if (!checkedByHash) {
+      const scriptMtime = fsSync.statSync(scriptPath).mtimeMs
+      if (hasAudioFile && fsSync.statSync(audioPath).mtimeMs < scriptMtime) audioStale = true
+      if (hasSrtFile && fsSync.statSync(srtPath).mtimeMs < scriptMtime) audioStale = true
+    }
   }
 
   return {
