@@ -1,6 +1,6 @@
 # 📜 Manhwa Recap Studio — Persistent Release & Episode Ledger
 
-> **Last Synced:** `2026-12-04 02:31` via Studio / `node studio/scripts/tracker.js`  
+> **Last Synced:** `2026-12-06 16:48` via `node studio/scripts/tracker.js`  
 > **Source of Truth:** Permanent Markdown history. Deleting local `.mp4` or `images/` files will **never** remove rows logged here.
 
 ---
@@ -9,6 +9,8 @@
 
 | Series | Release / Act | Episodes | Compiled At | Published Date | Runtime | Master File | Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| `Series_04_The_Billion_Year_Sovereign` | Act 6 | `EP21–EP25` | 2026-12-05 12:37 | — | `02:22:09` | `Series_04_The_Billion_Year_Sovereign_Act6_Master_20261205_1236_1080p.mp4` | — |
+| `Series_10_Consecutive_Hit_Resonance` | Act 2 | `EP05–EP08` | 2026-12-04 11:11 | — | `01:54:24` | `Series_10_Consecutive_Hit_Resonance_Act2_Master_20261204_1111_1080p.mp4` | — |
 | `Series_11_Proficiency_Multiplier_Archmage` | Act 2 | `EP05–EP08` | 2026-11-29 21:48 | — | `02:00:44` | `Series_11_Proficiency_Multiplier_Archmage_Act2_Master_20261129_2147_1080p.mp4` | — |
 | `Series_05_The_Fourth_Magius` | Act 4 | `EP11–EP14` | 2026-11-28 15:09 | — | `01:30:20` | `Series_05_The_Fourth_Magius_Act4_Master_20261128_1509_1080p.mp4` | — |
 | `Series_04_The_Billion_Year_Sovereign` | Act 5 | `EP16–EP20` | 2026-11-27 19:43 | — | `01:40:23` | `Series_04_The_Billion_Year_Sovereign_Act5_Master_20261127_1943_1080p.mp4` | — |
@@ -65,6 +67,11 @@
 | `Series_04_The_Billion_Year_Sovereign` | `EP18` | 144 | 2026-11-27 08:19 | 2026-11-27 08:27 | `00:22:03` | **Compiled** |
 | `Series_04_The_Billion_Year_Sovereign` | `EP19` | 144 | 2026-11-27 11:51 | 2026-11-27 11:58 | `00:21:10` | **Compiled** |
 | `Series_04_The_Billion_Year_Sovereign` | `EP20` | 114 | 2026-11-27 18:23 | 2026-11-27 18:45 | `00:16:58` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP21` | 120 | 2026-12-04 12:31 | 2026-12-04 12:43 | `00:29:04` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP22` | 120 | 2026-12-04 15:25 | 2026-12-04 15:38 | `00:29:47` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP23` | 120 | 2026-12-04 19:47 | 2026-12-04 19:59 | `00:26:00` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP24` | 120 | 2026-12-05 10:30 | 2026-12-05 10:44 | `00:26:22` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP25` | 119 | 2026-12-05 12:16 | 2026-12-05 12:32 | `00:30:56` | **Compiled** |
 | `Series_05_The_Fourth_Magius` | `EP01` | 336 | 2026-10-21 20:47 | 2026-10-27 12:59 | `00:48:02` | **Compiled** |
 | `Series_05_The_Fourth_Magius` | `EP02` | 288 | 2026-10-27 10:49 | 2026-10-27 12:59 | `00:38:10` | **Compiled** |
 | `Series_05_The_Fourth_Magius` | `EP03` | 336 | 2026-11-04 18:09 | 2026-11-13 12:29 | `00:39:18` | **Compiled** |
@@ -90,6 +97,8 @@
 | `Series_10_Consecutive_Hit_Resonance` | `EP04` | 144 | 2026-11-25 21:24 | 2026-11-25 21:48 | `00:18:27` | **Compiled** |
 | `Series_10_Consecutive_Hit_Resonance` | `EP05` | 120 | 2026-12-03 14:06 | 2026-12-03 14:26 | `00:29:08` | **Compiled** |
 | `Series_10_Consecutive_Hit_Resonance` | `EP06` | 120 | 2026-12-04 02:05 | 2026-12-04 02:31 | `00:27:49` | **Compiled** |
+| `Series_10_Consecutive_Hit_Resonance` | `EP07` | 120 | 2026-12-04 09:32 | 2026-12-04 10:02 | `00:28:42` | **Compiled** |
+| `Series_10_Consecutive_Hit_Resonance` | `EP08` | 120 | 2026-12-04 10:59 | 2026-12-04 11:06 | `00:28:45` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP01` | 144 | 2026-11-22 14:18 | 2026-11-22 14:25 | `00:19:32` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP02` | 144 | 2026-11-22 18:21 | 2026-11-22 18:38 | `00:19:15` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP03` | 144 | 2026-11-22 19:45 | 2026-11-22 20:05 | `00:19:07` | **Compiled** |

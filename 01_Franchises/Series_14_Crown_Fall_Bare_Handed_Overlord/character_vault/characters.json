@@ -14,7 +14,7 @@
       "visual_dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
       "description": "28-year-old F-Rank outer-wall scavenger in Bastion 4 who bonds with the Zero-Throne Crucible and fights strictly bare-handed.",
       "reference_plate": "01_Protagonist_Cole_Harker.jpg",
-      "hasPlate": false,
+      "hasPlate": true,
       "episodes": [
         "EP01_The_Broken_Crystal"
       ]
@@ -32,7 +32,7 @@
       "visual_dna": "mid-30s corrupt guild raid captain, broad athletic build, slicked-back ash-blond hair, arrogant smirk, jagged scar along right jaw, dark steel-plated Iron Ledger guild coat with crimson collar trim over tactical black vest, steel-plated bracers, dark combat trousers, heavy steel-toed boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
       "description": "Corrupt B-Rank Iron Ledger Raid Captain who shoots Cole's leg and leaves him as Rift Stalker bait before his promotion audit.",
       "reference_plate": "02_Antagonist_Bram_Keller.jpg",
-      "hasPlate": false,
+      "hasPlate": true,
       "episodes": [
         "EP01_The_Broken_Crystal"
       ]
@@ -50,7 +50,7 @@
       "visual_dna": "early-30s sharp black-market artificer woman, slender wiry build, messy tied-back dark hair, keen observant dark eyes, brass jeweler's monocle pushed onto forehead, heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
       "description": "Sharp, transactional Black-Market Artificer in Bastion 4's Rust-Wall District who crafts rings and knuckle-bands from Rift cores.",
       "reference_plate": "03_Ally_Mina_Cho.jpg",
-      "hasPlate": false,
+      "hasPlate": true,
       "episodes": [
         "EP01_The_Broken_Crystal"
       ]
@@ -67,7 +67,41 @@
       "visual_dna": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
       "description": "C-Rank (3,100 CP) six-limbed obsidian-plated beast with glowing crimson rib vents.",
       "reference_plate": "04_Creature_Ash_Hound_Rift_Stalker.jpg",
-      "hasPlate": false,
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    },
+    {
+      "id": "iron_ledger_auditors",
+      "name": "Iron Ledger Auditors",
+      "token": "@{Iron Ledger Auditors}",
+      "flowName": "Iron Ledger Auditors",
+      "tier": 3,
+      "role": "Background Mob Group",
+      "dna": "small group of distant Iron Ledger officials in dark slate-grey hooded coats with opaque black visors",
+      "dna_prompt_anchor": "@{Iron Ledger Auditors}, small group of distant Iron Ledger officials in dark slate-grey hooded coats with opaque black visors",
+      "visual_dna": "small group of distant Iron Ledger officials in dark slate-grey hooded coats with opaque black visors, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Visored Iron Ledger guild observers watching from the Appraisal Hall balconies and desk.",
+      "reference_plate": "10_Mob_Iron_Ledger_Auditors.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01_The_Broken_Crystal"
+      ]
+    },
+    {
+      "id": "rust_wall_scavengers",
+      "name": "Rust-Wall Scavengers",
+      "token": "@{Rust-Wall Scavengers}",
+      "flowName": "Rust-Wall Scavengers",
+      "tier": 3,
+      "role": "Background Mob Group",
+      "dna": "small group of distant outer-wall wanderers in tattered charcoal hooded cloaks and dark dust-goggles",
+      "dna_prompt_anchor": "@{Rust-Wall Scavengers}, small group of distant outer-wall wanderers in tattered charcoal hooded cloaks and dark dust-goggles",
+      "visual_dna": "small group of distant outer-wall wanderers in tattered charcoal hooded cloaks and dark dust-goggles, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Hooded and goggled outer-wall residents in the Rust-Wall District streets.",
+      "reference_plate": "11_Mob_Rust_Wall_Scavengers.jpg",
+      "hasPlate": true,
       "episodes": [
         "EP01_The_Broken_Crystal"
       ]

@@ -822,7 +822,7 @@
               <div class="p-3 rounded-xl bg-purple-50/60 dark:bg-purple-950/20 border border-purple-200/60 dark:border-purple-500/20 flex items-center justify-between gap-2">
                 <div class="text-[11px] text-purple-900 dark:text-purple-300 font-mono leading-tight">
                   <span class="font-bold">Flow 24-Op Cap:</span>
-                  {{ microChunkSize === 12 ? '12 scenes = Gen + Rename only (24 ops)' : '6 scenes = Gen + Rename + Collection (18 ops)' }}
+                  {{ microChunkSize === 12 ? '12 scenes = Upfront collection_id + Gen + Rename (24 ops)' : '6 scenes = Upfront collection_id + Gen + Rename (12 ops)' }}
                 </div>
                 <div class="flex items-center bg-white dark:bg-slate-900 rounded-lg p-0.5 border border-purple-200 dark:border-purple-500/30 shrink-0">
                   <button
@@ -830,14 +830,14 @@
                     class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer"
                     :class="microChunkSize === 12 ? 'bg-purple-600 text-white shadow-xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
                   >
-                    12 (Gen+Rename)
+                    12 (2×6 Waves)
                   </button>
                   <button
                     @click="setMicroChunkSize(6)"
                     class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer"
                     :class="microChunkSize === 6 ? 'bg-purple-600 text-white shadow-xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
                   >
-                    6 (Full)
+                    6 (Single Wave)
                   </button>
                 </div>
               </div>
@@ -2635,20 +2635,20 @@ const getFlowMasterInstructions = (format = '16:9', itemsScope = null) => {
   return `[SYSTEM DIRECTIVE: GLOBAL PROJECT INVARIANTS]
 
 STRICT OPERATIONAL DIRECTIVES FOR ENTIRE EPISODE (${aspectLabel}):
-0. AUTONOMOUS WAVE-OF-8 EXECUTION PROTOCOL (GENERATE BY 8 -> RENAME -> COLLECTION):
+0. AUTONOMOUS WAVE-OF-6 EXECUTION PROTOCOL (UPFRONT COLLECTION -> WAVE OF 6 -> RENAME):
 - ROLE: You are an Autonomous Batch Production Engine, NOT an interactive conversational assistant.
-- WAVE-OF-8 EXECUTION MANDATE: When provided with an XML <batch> or multiple <scene> nodes, process them automatically in consecutive waves of AT MOST 8 SCENES AT A TIME (e.g., for 24 scenes: Wave 1 = 1-8, Wave 2 = 9-16, Wave 3 = 17-24; if 8 or fewer scenes are provided, run them in a single wave). Never fire all 24 generations in one burst.
+- UPFRONT COLLECTION (2 OPS/SCENE): Always create the target collection upfront (if not present) and pass its collection_id directly into every generate_image call. Never run a separate post-wave collection-move step.
+- WAVE-OF-6 EXECUTION MANDATE: When provided with a 12-scene message or multiple <scene> nodes, process them automatically in consecutive waves of AT MOST 6 SCENES AT A TIME (e.g., for 12 scenes: Wave 1 = 1-6, Wave 2 = 7-12).
 - STRICT PER-WAVE SEQUENCE (ORDER IS MANDATORY):
-  * STEP 1 (GENERATE BY 8): Generate up to 8 scenes concurrently in the active wave.
+  * STEP 1 (GENERATE BY 6): Generate up to 6 scenes concurrently in the active wave, passing collection_id directly.
   * STEP 2 (RENAME FILES): Immediately after that wave completes, rename each generated image to match its exact filename="..." attribute (e.g., IMG_001.jpg, IMG_002.jpg) without waiting for a separate "sync" command.
-  * STEP 3 (ORGANIZE INTO COLLECTION): Create (if not present) and assign 100% of those renamed images into the specified target collection before immediately starting the next wave of 8.
 - ABSOLUTE HALT BAN (ZERO CONFIRMATION PAUSES):
   * NEVER stop between waves to ask "Should I proceed?", "How does this look?", or wait for confirmation, and never output per-scene progress narration.
-- TERMINAL CONDITION: Return your final summary ONLY AFTER 100% of the scenes across all waves have been generated, renamed, and organized into the target collection.
-- RATE LIMIT RETRY: If a scene encounters an API rate limit, pause briefly, retry it automatically, and finish its rename and collection assignment before advancing to the next wave.
+- TERMINAL CONDITION: Return your final summary ONLY AFTER 100% of the scenes across all waves have been generated and renamed inside the target collection.
+- RATE LIMIT RETRY: If a scene encounters an API rate limit, pause briefly, retry it automatically, and finish its rename before advancing to the next wave.
 
-1. FILE NAMING CONVENTION (STEP 2 AFTER EACH WAVE OF 8):
-- Rename every generation immediately after its wave of 8 completes to match the exact filename="..." attribute of the XML <scene> node (e.g., IMG_001.jpg, IMG_002.jpg) before moving to collection organization.
+1. FILE NAMING CONVENTION (STEP 2 AFTER EACH WAVE OF 6):
+- Rename every generation immediately after its wave of 6 completes to match the exact filename="..." attribute of the XML <scene> node (e.g., IMG_001.jpg, IMG_002.jpg).
 
 2. TEXT CONTROL (STRICT NARRATIVE SILENCE):
 - FORBIDDEN (NARRATIVE & COMIC OVERLAYS): Strictly zero speech bubbles, dialogue balloons, thought bubbles, narrator caption boxes, subtitles, comic sound effects (SFX/onomatopoeia), Hangul (한글), or digital watermarks/numbers.
@@ -2663,7 +2663,7 @@ STRICT OPERATIONAL DIRECTIVES FOR ENTIRE EPISODE (${aspectLabel}):
 - ANTI-MORPHING SUBJECT ISOLATION: Never merge, fuse, or transfer monster, boss, or mechanical automaton features (such as wings, claws, mechanical puppet hands, or boss weapons) onto the human protagonist. ${bossClause}
 - LITERAL ACTION FIDELITY: Depict ONLY the exact posture and action described in the <scene> prompt (${intel.nonCombatCount} non-combat/dialogue scenes vs ${intel.combatCount} combat scenes in this deck). If characters are sitting, talking, resting, or observing, NEVER hallucinate combat strikes, punches, kicks, or assassin attacks.
 ${compositionRule}
-- COLLECTION ORGANIZATION (STEP 3 AFTER EACH WAVE'S RENAME): Create (if not present) and assign each wave's renamed images strictly into the target collection specified in the prompt. Never mix with prior batches.
+- COLLECTION ORGANIZATION: Every generated image MUST already belong to the target collection via the upfront collection_id passed to generate_image. Never mix with prior batches.
 
 4. ART STYLE INVARIANT (${styleDirective.styleName}):
 - ${styleDirective.genreRule}
@@ -2675,51 +2675,14 @@ ${compositionRule}
 }
 
 const getFlowDirectiveHeader = (collectionTitle, format = '16:9', batchItems = null) => {
-  const is16x9 = format === '16:9'
   const intel = analyzeFlowContext(batchItems)
-  const styleDirective = getFranchiseArtStyleDirective(route.params.franchiseId, format)
-  const entityListStr = intel.detectedEntityTags && intel.detectedEntityTags.length > 0
-    ? intel.detectedEntityTags.join(', ')
-    : (styleDirective.exampleEntities?.length ? styleDirective.exampleEntities.join(', ') : '@{Main Protagonist}')
+  const textLine = intel.diegeticSceneTags.length > 0
+    ? `DIEGETIC TEXT WHITELIST: [${intel.diegeticSceneTags.join(', ')}] ONLY (all other scenes 100% pure textless)`
+    : `DIEGETIC TEXT WHITELIST: NONE (100% pure textless across all ${intel.totalScenes} scenes)`
 
-  const batchTextRule = intel.diegeticSceneTags.length > 0
-    ? `Strictly ZERO speech bubbles, dialogue balloons, thought bubbles, comic SFX, Hangul (한글), or comic caption boxes. Diegetic RPG UI & environmental text (${intel.diegeticTypes.join(', ')} — including legible English stat panels, HP/MP bars, floating damage numbers, inventory grids, item cards, and loot/silver notifications) MUST be rendered clearly in [${intel.diegeticSceneTags.join(', ')}]; all other scenes in "${collectionTitle}" MUST be 100% pure textless artwork.`
-    : `Zero environmental text objects exist in this batch — enforce 100% PURE TEXTLESS ILLUSTRATION across all ${intel.totalScenes} scenes in "${collectionTitle}" (zero speech bubbles, zero dialogue, zero SFX, zero Hangul, zero caption boxes, zero letters/numbers).`
-
-  const batchAntiMorphRule = intel.bossOrConstructList.length > 0
-    ? `Keep ${intel.protagonistLabel}'s human anatomy 100% separate from ${intel.bossOrConstructList.join(', ')} (never fuse boss wings, claws, or mechanical puppet hands onto ${intel.protagonistLabel}).`
-    : `Strictly one instance of ${intel.protagonistLabel} per scene; never clone the protagonist or merge features across characters.`
-
-  const isGenRenameOnly = microChunkSize.value === 12 && (!batchItems || batchItems.length <= 12)
-  const commandBanner = isGenRenameOnly
-    ? `[COMMAND: GENERATE & RENAME ONLY (MAX 12 SCENES = 24 OPS) -> SKIP COLLECTION MOVES]
-MANDATE: Generate and rename ALL ${intel.totalScenes} scenes in this single turn (12 generations + 12 renames = 24 actions max). Do NOT create or move into collections (the user manages collections manually). Rename each generated image to its exact filename="..." attribute immediately after generation.`
-    : `[COMMAND: GENERATE BY 6 -> RENAME -> ORGANIZE INTO COLLECTION]
-MANDATE: Process ALL scenes in this prompt in waves of at most 6 scenes: (1) Generate up to 6 scenes -> (2) Rename each generated image to its exact filename="..." attribute -> (3) Assign renamed images into target collection "${collectionTitle}".`
-
-  return `${commandBanner}
-
-[SYSTEM DIRECTIVE: TARGET COLLECTION "${collectionTitle}" | ${isGenRenameOnly ? 'GEN + RENAME ONLY (MAX 12)' : 'WAVE SIZE: MAX 6 SCENES | GEN + RENAME + COLLECTION'}]
-
-STRICT OPERATIONAL DIRECTIVES FOR "${collectionTitle}" (EXECUTE IN THIS ORDER):
-1. STEP 1 - GENERATE (${isGenRenameOnly ? 'UP TO 12 SCENES = 24 OPS' : 'MAX 6 SCENES PER WAVE'}): Generate 1 standalone ${is16x9 ? '16:9' : '9:16'} image per <scene> node below.
-2. STEP 2 - RENAME GENERATED FILES: Immediately rename every generated asset to match the exact filename="..." attribute of its <scene> node (e.g. IMG_001.jpg, IMG_002.jpg) without waiting for a "sync" command.
-3. STEP 3 - ${isGenRenameOnly ? 'SKIP COLLECTION MOVES: Do NOT assign or move files into collections this turn (keeps total actions <= 24).' : `ORGANIZE INTO TARGET COLLECTION: Create (if not present) and assign 100% of those renamed images into collection "${collectionTitle}". Never mix with prior batches.`}
-4. SMART TEXT CONTROL (SCENE-LOCKED):
-   - ${batchTextRule}
-   - Never render structural prompt words ("Top block", "Middle", "Bottom", "Environment") as visible caption boxes.
-5. ANATOMY & ANTI-MORPHING ISOLATION:
-   - Flawless human anatomy for character scenes: cleanly rendered hands with distinct individual fingers, clean wrist linework, natural shoulder posture. For unpopulated environment scenes, enforce zero humans, zero people, zero figures in the sky, and zero floating bystanders.
-   - ${batchAntiMorphRule}
-6. CONTEXT-AWARE CROWD & EXTRAS STAGING:
-   - ${styleDirective.crowdRule}
-7. LITERAL ACTION FIDELITY (${intel.nonCombatCount} Calm/Dialogue vs ${intel.combatCount} Combat Scenes):
-   - Depict ONLY the exact posture and action written in each <scene>. Never invent punches, kicks, or assassin attacks during dialogue, sitting, or observation scenes.
-8. ART STYLE INVARIANT (${styleDirective.styleName}):
-   - ${styleDirective.genreRule}
-   - ${styleDirective.forbiddenRule}
-9. CHARACTER ENTITY REFERENCE MAPPING:
-   - Always map @{Character Name} tags to their corresponding character entity references in this project (e.g. ${entityListStr}).`
+  return `TARGET COLLECTION: "${collectionTitle}" (create upfront if missing, pass collection_id directly into every generate_image call)
+WAVE EXECUTION: ${intel.totalScenes} scenes (process in waves of 6 -> rename each to filename="..." -> zero post-wave collection move)
+${textLine}`
 }
 
 // Helper to generate dynamic zero-padded batch codes (01, 02, ... 13)

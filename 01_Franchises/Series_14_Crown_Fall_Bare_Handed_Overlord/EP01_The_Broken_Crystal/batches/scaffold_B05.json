@@ -1,0 +1,497 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal",
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "Dead silence grips the concrete hall as glowing shards of the shattered appraisal crystal litter the steel pedestal and floor. Cole stands motionless in his bloodied trench coat, wiping a faint trickle of blood from his nose, while Bram stares back in disbelief.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Bram Keller",
+      "Cole Harker",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in iron ledger appraisal hall.",
+    "narrative_sync": "Bram stammers that the appraisal machine must have malfunctioned, pointing a trembling finger at the ruined pedestal. His voice echoes awkwardly beneath the tiered concrete balconies. Nobody in the hall laughs anymore, because a ten-thousand-cap monolith never explodes from a simple wiring glitch.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Auditors",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "Senior Iron Ledger auditors step carefully around the shattered crystal fragments and inspect the intact C-Rank monster core resting on the desk. Every official guild seal and perimeter breach log matches Cole's report, proving beyond doubt that the outer-wall runner killed the beast alone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Bram Keller",
+      "Cole Harker",
+      "Iron Ledger Auditors",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in iron ledger appraisal hall.",
+    "narrative_sync": "Bram's face drains of color as the lead auditor slams a heavy red stamp across his Senior Captain promotion sheet. His advancement is stripped on the spot in front of the entire hall, and his guild captain authority is suspended pending review.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Bram Keller",
+      "Cole Harker",
+      "Iron Ledger Appraisal Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in iron ledger appraisal hall.",
+    "narrative_sync": "The auditors order Bram to repay the stolen three hundred Mana Shard bounty plus full injury damages before he leaves the floor. Bram's jaw tightens, his fingers twitching near his longsword hilt, before he reluctantly unclips a heavy leather pouch and drops it.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole steps out of the appraisal hall into the Rust-Wall alley, pulsing his iron ring to vanish the exact Mana Shard payout into his Spatial Inventory.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Rust-Wall District",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 2 | HP 60/160 | MP 75/80 | CE 1,900",
+    "visual_literal": "NONE in bastion 4 rust wall district.",
+    "narrative_sync": "A translucent obsidian System HUD Panel flickers into view, displaying his current numbers after the appraisal clash: two thousand four hundred combat power, sixty health, seventy-five mana, and nineteen hundred Crucible Essence banked. His bruised ribs still ache beneath his coat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Bram Keller",
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District",
+      "Crimson Crescent Longsword"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in bastion 4 rust wall district.",
+    "narrative_sync": "Bram bursts through the heavy guild exit doors behind him with pure humiliation burning in his eyes. Knowing automated turrets no longer protect the outer street, he reaches straight for his sword hilt.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole stops calmly in the shadowed alley and turns to face the doorway, knowing a humiliated Martial Master never lets a public beating go unanswered outside the guild's concrete walls.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole steps out into the cramped, shadowed alleys of the Rust-Wall District, where red mana-lanterns flicker beneath the crimson Rift sky. He rolls his bruised shoulders inside his bloodied trench coat and pulls the grey athletic tape tight around his right knuckles.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Bram Keller",
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District",
+      "Crimson Crescent Longsword"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in bastion 4 rust wall district.",
+    "narrative_sync": "Bram steps out from behind a rusted steel support pillar, blocking the narrow alley exit beneath the flickering mana-lanterns. He already grips his Crimson Crescent Longsword tightly in his right hand, its red-veined steel blade humming with a sharp, furious crimson aura.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Bram Keller",
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District",
+      "Crimson Crescent Longsword"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in bastion 4 rust wall district.",
+    "narrative_sync": "Bram snarls that nobody humiliates a Martial Master in public and walks away still breathing. Without waiting for a single reply, he kicks off the cracked concrete and lunges forward, driving his crimson longsword in a lethal diagonal slash straight toward Cole's throat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Bastion 4 — Rust-Wall District",
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole does not step back or reach for a weapon. He reads the exact sword arc he already mastered inside the Crucible, slips inside the blade's dead zone, and snaps his bare left palm upward to intercept the flat of the steel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Bastion 4 — Rust-Wall District",
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Sparks burst across the alley as Cole catches the crimson longsword bare-handed, triggering zero mana penalty on a pure physical parry. A heavy shockwave ripples backward down the steel blade, jarring Bram's wrist and freezing his downward swing dead in midair.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Bastion 4 — Rust-Wall District",
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Bram's eyes widen in shock as his Rare longsword refuses to budge an inch inside Cole's taped grip. Before the captain can yank his weapon free, Cole twists his wrist outward, snapping Bram's fingers off the leather hilt and breaking his stance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Bastion 4 — Rust-Wall District",
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole pivots cleanly on his heel and drives a bare-handed palm strike straight into Bram's solar plexus using Formless Conversion. A compressed shockwave blasts out behind Bram's dark steel-plated coat, folding the Martial Master in half before he can even catch his breath.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Bram Keller",
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District",
+      "Crimson Crescent Longsword"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in bastion 4 rust wall district.",
+    "narrative_sync": "Bram crashes hard backward against a corrugated iron wall and slides unconscious onto the oil-stained pavement. His disarmed Crimson Crescent Longsword clatters loudly beside his heavy boots, its red-veined steel blade dimming rapidly across the wet concrete of the deserted Rust-Wall alleyway.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Bastion 4 — Rust-Wall District",
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword",
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole kneels beside the unconscious captain and touches the fallen Crimson Crescent Longsword, pulsing his iron ring to pull it into Spatial Inventory. He figures a Rare guild weapon should fetch enough Mana Shards for weeks of Dome Tax and hot meals.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Rust-Wall District",
+      "System HUD Panel",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "System HUD Panel",
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 2 | HP 60/160 | MP 75/80 | CE 5,400",
+    "visual_literal": "NONE in bastion 4 rust wall district.",
+    "narrative_sync": "Cole visibly winces as the System HUD Panel chimes loudlyâ€”his Spatial Inventory auto-salvages the Rare blade, crushing the priceless longsword into three thousand five hundred Crucible Essence. His total jumps to five thousand four hundred, yet he mourns the lost dinner money.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 2 | HP 60/160 | MP 75/80 | CE 5,400",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole stares at the five thousand four hundred Crucible Essence readout glowing on the System HUD Panel and lets out a tired breath. He shakes his head, accepting that the Zero-Throne Crucible refuses to let him hoard weapons even just to pawn them.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole steps over the unconscious Bram and leaves him slumped against the rusted alley wall without taking a single extra coin. He already recovered his exact stolen bounty from the audit, and his weekly Dome Tax is finally settled with plenty to spare.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Rust-Wall Scavengers",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole walks deeper into the crowded Rust-Wall District, weaving past corrugated iron shacks and hissing steam vents under the crimson sky. Outer-wall scavengers glance once at his bloodied trench coat and quietly step aside, sensing something dangerous beneath his calm, exhausted stride.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole pauses beside a flickering red mana-lantern and checks his raw, bruised knuckles through the torn grey athletic tape. His bare-handed parries held firm against a Martial Master's Rare blade, yet his battered skin is stinging and badly needs proper artificer reinforcement.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole turns down a narrow concrete steps descending beneath the rusted outer wall toward Mina Cho's back-alley workshop. Heavy iron pipes hum overhead, and the sharp scent of ozone, coal smoke, and melted monster cores drifts up from the subterranean forge below.",
+    "locked_state_clauses": []
+  }
+]

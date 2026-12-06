@@ -84,6 +84,18 @@
       "token": "@{Zero-Throne Crucible Void}",
       "flowName": "Zero-Throne Crucible Void",
       "kind": "location"
+    },
+    "Iron Ledger Auditors": {
+      "id": "iron_ledger_auditors",
+      "token": "@{Iron Ledger Auditors}",
+      "flowName": "Iron Ledger Auditors",
+      "kind": "character"
+    },
+    "Rust-Wall Scavengers": {
+      "id": "rust_wall_scavengers",
+      "token": "@{Rust-Wall Scavengers}",
+      "flowName": "Rust-Wall Scavengers",
+      "kind": "character"
     }
   }
 }

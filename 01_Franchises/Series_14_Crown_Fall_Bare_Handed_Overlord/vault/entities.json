@@ -24,7 +24,7 @@
     "default_state": {},
     "state_lexicon": {
       "attire_damage": {
-        "bloodied_trench": "intact right sleeve, blood-stained torn left trench coat sleeve and bruised knuckles"
+        "bloodied_trench": "intact right sleeve, crimson-stained torn left trench coat sleeve and bruised knuckles"
       }
     },
     "description": "28-year-old F-Rank outer-wall scavenger in Bastion 4 who bonds with the Zero-Throne Crucible and fights strictly bare-handed.",
@@ -185,19 +185,20 @@
     "kind": "item",
     "isAnimate": false,
     "placement": "stationary",
-    "scene_anchor": "tall faceted glowing cyan appraisal crystal monolith mounted on a bolted steel pedestal",
+    "scene_anchor": "towering 3-meter-tall faceted glowing cyan crystal monolith bolted to a single central steel dais, zero miniature crystals, zero duplicate pedestals",
     "aliases": [
       "Combat Appraisal Crystal",
       "appraisal crystal"
     ],
-    "dna": "tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal",
+    "dna": "towering 3-meter-tall faceted glowing cyan combat appraisal crystal monolith mounted on a single heavy bolted dark-steel dais",
     "dna_prompt_anchor": "@{Combat Appraisal Crystal}, tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, clean neutral light-gray studio background, textless artwork",
     "visual_dna": "tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, clean neutral light-gray studio background, textless artwork",
     "description": "10,000-cap mid-tier Combat Appraisal Crystal inside the Iron Ledger Appraisal Hall.",
     "plate": "character_vault/08_Item_Combat_Appraisal_Crystal.jpg",
     "episodes": [
       "EP01_The_Broken_Crystal"
-    ]
+    ],
+    "negative_guard": "zero miniature crystals, zero floating pedestals, zero duplicate pedestals"
   },
   "system_hud_panel": {
     "id": "system_hud_panel",
@@ -307,6 +308,60 @@
     "visual_dna": "infinite pitch-black reflective obsidian floor beneath a starless void, with frozen white dust motes suspended in mid-air, textless artwork",
     "description": "Mindscape spar arena of the Zero-Throne Crucible.",
     "plate": "vault/zero_throne_crucible_void.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "iron_ledger_auditors": {
+    "id": "iron_ledger_auditors",
+    "name": "Iron Ledger Auditors",
+    "token": "@{Iron Ledger Auditors}",
+    "flowName": "Iron Ledger Auditors",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Iron Ledger Auditors",
+      "Auditors"
+    ],
+    "dna": "small group of distant Iron Ledger officials in dark slate-grey hooded coats with opaque black visors",
+    "combat_silhouette_dna": "distant Iron Ledger officials in dark slate-grey hooded coats with opaque black visors",
+    "dna_prompt_anchor": "@{Iron Ledger Auditors}, small group of distant Iron Ledger officials in dark slate-grey hooded coats with opaque black visors",
+    "visual_dna": "small group of distant Iron Ledger officials in dark slate-grey hooded coats with opaque black visors, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "dark slate-grey hooded coats with opaque black visors"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Visored Iron Ledger guild observers watching from the Appraisal Hall balconies and desk.",
+    "plate": "character_vault/10_Mob_Iron_Ledger_Auditors.jpg",
+    "episodes": [
+      "EP01_The_Broken_Crystal"
+    ]
+  },
+  "rust_wall_scavengers": {
+    "id": "rust_wall_scavengers",
+    "name": "Rust-Wall Scavengers",
+    "token": "@{Rust-Wall Scavengers}",
+    "flowName": "Rust-Wall Scavengers",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Rust-Wall Scavengers",
+      "Scavengers"
+    ],
+    "dna": "small group of distant outer-wall wanderers in tattered charcoal hooded cloaks and dark dust-goggles",
+    "combat_silhouette_dna": "distant outer-wall wanderers in tattered charcoal hooded cloaks and dark dust-goggles",
+    "dna_prompt_anchor": "@{Rust-Wall Scavengers}, small group of distant outer-wall wanderers in tattered charcoal hooded cloaks and dark dust-goggles",
+    "visual_dna": "small group of distant outer-wall wanderers in tattered charcoal hooded cloaks and dark dust-goggles, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "tattered charcoal hooded cloaks and dark dust-goggles"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Hooded and goggled outer-wall residents in the Rust-Wall District streets.",
+    "plate": "character_vault/11_Mob_Rust_Wall_Scavengers.jpg",
     "episodes": [
       "EP01_The_Broken_Crystal"
     ]

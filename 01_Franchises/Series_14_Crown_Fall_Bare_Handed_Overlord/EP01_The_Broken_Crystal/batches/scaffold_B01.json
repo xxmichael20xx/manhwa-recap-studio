@@ -1,0 +1,445 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Two words burned across the crimson Rift sky above Bastion 4's ruined perimeter: DAY 730, and 3,000 EMPERORS ALIVE. For two brutal years, humanity had bled inside walled cities while outer-wall scavengers risked everything for scraps of monster meat and mana shards.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Beneath that blood-red sky, shattered concrete highways stretched past rusted scrap barricades and cratered asphalt. Out here beyond the fortress gates, guild laws meant nothing, and an F-Rank scavenger's life was worth less than a single cracked mana crystal in the dirt.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Cracked Iron Ring",
+      "Crimson Crescent Longsword"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "Crimson Crescent Longsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Cole Harker stood breathing hard beside a freshly slain Rift beast, wearing a cheap cracked iron ring on his right index finger. Approaching him across the rubble, Iron Ledger raid captain Bram Keller rested one armored hand on his crimson longsword.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Without blinking, Bram Keller scooped up the three-hundred-Shard bounty pouch from the dead monster and tucked it into his own belt. With an arrogant smirk, the B-Rank captain reminded Cole that an F-Rank porter didn't deserve half of an Iron Ledger raid payout.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Crimson Crescent Longsword"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Cole stepped forward anyway, his dark eyes steady as he demanded the share he'd earned by baiting the beast. Bram's smile vanished, and in one fluid motion the raid captain raised his crimson longsword until the razor-sharp tip hovered inches from Cole's throat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Bram Keller",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Crimson Crescent Longsword"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Before Cole could back away, Bram raised his free left hand and condensed a searing crimson mana-bolt at his fingertips. He didn't aim for Cole's heartâ€”he wanted a living distraction, so he leveled the glowing blast straight down at Cole's left knee.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "The mana-bolt punched clean through Cole's left thigh with a sickening crack, blowing a jagged hole through his canvas coat. Gravity vanished beneath him, and Cole crashed hard onto the broken asphalt as bright red blood pooled rapidly around his heavy boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Cole clamped both wrapped fists over the smoking leg wound, gritting his teeth hard enough to draw blood from his gums. Hot crimson soaked down his torn left sleeve and stained the grey gravel beneath him, turning every breath into a sharp stab.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Bram Keller",
+      "Cole Harker",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Crimson Crescent Longsword"
+    ],
+    "item_refs": [
+      "Crimson Crescent Longsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Bram Keller casually sheathed his crimson longsword and turned his back on the bleeding scavenger without a shred of guilt. He called out coldly that fresh blood would keep the real predator busy while his squad strolled safely back behind Bastion 4's reinforced outer walls.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bram Keller",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Within seconds, Bram Keller broke into a brisk sprint down the ruined concrete highway toward the distant fortress gates. He didn't look back once over his shoulder, leaving Cole stranded alone in the open killing ground with a shattered leg and zero backup.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Dragging his useless leg behind him, Cole hauled himself backward against a rusted car frame, his cracked iron ring scraping loudly against the steel. Suddenly, heavy rhythmic thuds shook the loose gravel, and a wave of suffocating heat rolled across the wasteland.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ash-Hound Rift Stalker",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ash-Hound Rift Stalker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Out of the swirling ash haze stalked a massive Ash-Hound Rift Stalker on six obsidian-plated limbs. Glowing crimson thermal vents hissed along both armored ribs as its predatory red eyes locked onto Cole's bleeding thighâ€”a C-Rank apex killer versus a crippled F-Rank scavenger.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Cornered against the scrap metal, Cole spotted a snapped scrap blade half-buried in the dirt and snatched it up in desperation. The instant cold steel touched his palm, a violent phantom tremor locked his fingers, just like every blade he'd ever touched.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "His numb fingers sprang open, and the snapped scrap blade clattered uselessly onto the bloodied gravel beside his boots. Cole couldn't hold a sword, a dagger, or even a rusted iron pipeâ€”if he was going to die here, he'd die fighting bare-handed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ash-Hound Rift Stalker",
+      "Cole Harker",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ash-Hound Rift Stalker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Smelling easy prey in the dust, the Ash-Hound Rift Stalker coiled its six armored legs and launched across the highway in a single explosive bound. Its elongated snout split wide, baring serrated fangs while razor-sharp obsidian foreclaws swept straight toward Cole's exposed throat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Refusing to flinch before the jaws, Cole twisted his hips from the ground and drove a desperate bare-knuckle cross straight into the monster's charging snout. His bruised knucklesâ€”and the cracked iron ring on his right index fingerâ€”slammed squarely against solid obsidian armor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Outer Breach Wasteland",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 outer breach wasteland.",
+    "narrative_sync": "At the exact moment of impact, the Cracked Iron Ring fractured along its dull band and drank a single drop of blood from Cole's split knuckle. A blinding cyan pulse erupted from the metal, freezing the roaring wasteland in absolute dead silence.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Bastion 4 — Outer Breach Wasteland",
+      "System HUD Panel",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "System HUD Panel",
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 1 | HP 58/100 | MP 40/40 | CE 0",
+    "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "A towering translucent System HUD Panel snapped open inches from Cole's face, flooding his vision with glowing cyan script. The Zero-Throne Crucible had finally awakened at Level 1, binding itself to the only warrior crazy enough to punch a C-Rank beast bare-handed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "zero_throne_crucible_void",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in zero throne crucible void.",
+    "narrative_sync": "Reality shattered around Cole like thin glass, yanking his consciousness out of the bloody wasteland into the Zero-Throne Crucible Void. He stood on a vast, endless obsidian floor suspended beneath swirling cyan dust, where physical time outside had completely stopped moving forward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "zero_throne_crucible_void",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Zero-Throne Crucible Void",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 1 | HP 58/100 | MP 40/40 | CE 0",
+    "visual_literal": "@{Cole Harker} in zero throne crucible void.",
+    "narrative_sync": "Inside the silent void, the System HUD Panel flashed a merciless combat directive in crisp cyan text. To return to his real body alive, Cole had to spar the Crucible's target simulation until his bare-handed synchronization reached one hundred percent full perfection.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "zero_throne_crucible_void",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ash-Hound Rift Stalker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ash-Hound Rift Stalker} in zero throne crucible void.",
+    "narrative_sync": "Twenty paces across the dark stone, swirling cyan light condensed into a glowing phantom clone of the Ash-Hound Rift Stalker. Every obsidian plate, rib vent, and lethal claw matched the real beast waiting outsideâ€”and it immediately charged without a single second's warning.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "zero_throne_crucible_void",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Ash-Hound Rift Stalker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in zero throne crucible void.",
+    "narrative_sync": "Cole planted his heavy boots and raised his wrapped fists into a tight street-boxing guard as the cyan Stalker-clone circled him slowly. Even inside the void, his phantom body carried the exact weight of his ruined leg and his harsh F-Rank limits.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "zero_throne_crucible_void",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ash-Hound Rift Stalker",
+      "Cole Harker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ash-Hound Rift Stalker} in zero throne crucible void.",
+    "narrative_sync": "The first spar lasted less than two brutal seconds. The cyan Stalker-clone blurred straight past Cole's clumsy guard, slamming its heavy obsidian shoulder into his ribs and tearing through his chest before his brain could even register the direction of the lunge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "zero_throne_crucible_void",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in zero throne crucible void.",
+    "narrative_sync": "Cole's shattered form dissolved into bright cyan sparks and instantly reassembled at the center of the obsidian floor. Gasping from the phantom agony still burning deep in his chest, he forced his fists back up as the second brutal spar immediately began.",
+    "locked_state_clauses": []
+  }
+]

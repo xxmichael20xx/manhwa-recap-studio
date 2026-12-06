@@ -20,7 +20,7 @@
     "id": "en-GB-RyanNeural"
   },
   "pacing": {
-    "max_scene_seconds": 15,
+    "max_scene_seconds": 20,
     "tts_wpm_measured": 155
   },
   "tier_distribution": {

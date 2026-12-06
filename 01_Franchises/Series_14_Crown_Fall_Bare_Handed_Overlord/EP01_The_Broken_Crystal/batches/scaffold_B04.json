@@ -1,0 +1,458 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Iron Ledger Auditors",
+      "Iron Ledger Appraisal Hall",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "With a heavy thud, Cole drops a jagged, fist-sized crimson mana core onto the auditor's oak table. Still warm and pulsing with fresh C-Rank Ash-Hound Rift Stalker energy, the harvested core leaves no doubt who actually finished the beast outside the perimeter wall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Appraisal Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in iron ledger appraisal hall.",
+    "narrative_sync": "Dead silence falls over the entire hall as Bram stares at the steaming C-Rank core on the table. Every auditor on the steel balconies leans over the railings, realizing the Senior candidate who claimed the kill never even brought back the monster's heart.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Appraisal Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "Cole points out that if Bram had actually killed the Rift Stalker, he wouldn't have left a wounded scavenger bleeding in the ash without checking the corpse. His calm, flat tone cuts sharper than any insult, leaving Bram with nowhere left to hide.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Appraisal Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in iron ledger appraisal hall.",
+    "narrative_sync": "Cornered and furious, Bram scoffs and points straight at Cole's unarmed F-Rank registry tag. He tells the auditors Cole clearly scavenged a dying beast's core, then dares the crippled nobody to touch the ten-thousand-cap crystal himself if he wants to prove otherwise.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Iron Ledger Appraisal Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "Cole looks from Bram's sneer to the glowing cyan crystal, accepting the challenge without a single word. He bites the loose end of his grey athletic hand-wrap and pulls the tape tight around his right knuckles, bracing his bruised hand for full impact.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Iron Ledger Appraisal Hall",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 2 | HP 120/160 | MP 70/80 | CE 1700 | MINDSCAPE DIVE",
+    "visual_literal": "NONE in iron ledger appraisal hall.",
+    "narrative_sync": "The real world freezes to a dead hush as the translucent obsidian System HUD Panel snaps open in mid-air. Its cyan borders lock onto the lingering trace of Bram's B-Rank Crimson Crescent sword-aura still hanging in the concrete hall, initiating a Mindscape dive.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "zero_throne_crucible_void",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in zero throne crucible void.",
+    "narrative_sync": "Cole's consciousness drops straight into the pitch-black Zero-Throne Crucible Void, where frozen white dust motes hang motionless above an infinite reflective obsidian floor. Out inside this mental abyss, three seconds of real time stretches into a brutal, unforgiving training arena with zero mercy.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "zero_throne_crucible_void",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in zero throne crucible void.",
+    "narrative_sync": "A glowing cyan shadow-clone forms across the pitch-black obsidian floor in Bram's exact sword stance. Formless Conversion immediately strips the phantom's blade away, translating every crimson slash into razor-sharp bare-palm thrusts and compressed air-cannon waves that slam straight into Cole's raised forearms.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "zero_throne_crucible_void",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in zero throne crucible void.",
+    "narrative_sync": "For three agonizing real-world seconds, Cole gets battered across the black floor through dozens of relentless spars. He doesn't smirk or cruise; he bleeds for every millisecond of footwork, fixing the hip hitch Bram missed until his own bare fists mirror the strike.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "zero_throne_crucible_void",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in zero throne crucible void.",
+    "narrative_sync": "A blinding Mind-Burn migraine spikes behind Cole's eyes, snapping his head back as a hot nosebleed spills over his lip. Downloading a full B-Rank Martial Master technique in three seconds pushes his mental focus to the edge, leaving his vision swimming in black sparks.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "zero_throne_crucible_void",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Zero-Throne Crucible Void"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in zero throne crucible void.",
+    "narrative_sync": "Fighting through the dizziness, Cole plants his back heel and drives a perfected bare-knuckle counter straight through the cyan phantom's guard. The converted Crimson Crescent fist form shatters the shadow-clone into dust, locking the complete technique into his muscle memory at last.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "zero_throne_crucible_void",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Zero-Throne Crucible Void",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 2 | HP 60/160 | MP 75/80 | CE 1900 | B-RANK PERFECTION",
+    "visual_literal": "NONE in zero throne crucible void.",
+    "narrative_sync": "The System HUD Panel flares bright gold inside the void, logging World-First Perfection on the converted B-Rank sword art. Nineteen hundred Crucible Essence surges into Cole's depleted mana channels, supercharging his body right before the Mindscape snaps him back to the hall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Cole Harker",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "Cole snaps back into the Appraisal Hall, wiping a thin trail of blood from beneath his nose as he steps up to the ten-thousand-cap crystal. Only three seconds have passed in real time, and nobody on the balconies realizes his entire arsenal just changed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in iron ledger appraisal hall.",
+    "narrative_sync": "Bram laughs under his breath and crosses his arms, watching Cole plant his heavy worn boots before the bolted steel pedestal. Seeing an unarmed F-Rank scavenger step up without a single blade makes Bram certain Cole is about to embarrass himself in public.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "Cole chambers his wrapped right fist low at his hip, pulling every ounce of his nineteen hundred Crucible Essence and perfected Crimson Crescent momentum into his bruised knuckles. No sword, no crutch, and zero wasted motionâ€”just pure condensed force coiling inside his forearm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Iron Ledger Auditors",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "The air around his bare fist shrieks like a drawn blade, twisting into a razor-sharp spiral of crimson and cyan mana. Dust shakes loose from the overhead floodlights as the perfected B-Rank shockwave tears forward without a single inch of steel to carry it.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Iron Ledger Auditors",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "Cole drives his bare fist straight into the center of the Combat Appraisal Crystal. A thunderous shockwave detonates across the concrete stage, spiderwebbing deep jagged cracks through the towering cyan monolith from its bolted steel base all the way up to its pointed crown.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in iron ledger appraisal hall.",
+    "narrative_sync": "The appraisal gauge screams past seven thousand four hundred, rockets straight through nine thousand, and flashes ten thousand eight hundred Combat Power in blinding gold. Built to cap at ten thousand, the overloaded crystal core screeches as violet sparks erupt from the pedestal.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cole Harker",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "With a deafening crack like thunder, the ten-thousand-cap Combat Appraisal Crystal explodes into thousands of glowing cyan shards. Blinding crystal dust rains down over the bolted steel pedestal as Cole stands planted in the center of the blast, untouched and completely unbowed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Auditors",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "The entire hall drops into dead, suffocating silence as Cole slowly lowers his smoking wrapped fist beside the ruined pedestal. Behind him, Bram stumbles back a full step, his face drained of color as the shattered crystal dust settles around his steel-toed boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Auditors",
+      "Iron Ledger Appraisal Hall",
+      "Combat Appraisal Crystal"
+    ],
+    "item_refs": [
+      "Combat Appraisal Crystal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "Glowing shards crunch underfoot as every guild auditor on the steel balconies freezes in total shock. They just watched an unarmed F-Rank outer-wall scavenger crush a ten-thousand-cap B-Rank appraisal monolith bare-handed, using Bram's own guild sword art far better than Bram ever could.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Appraisal Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bram Keller} in iron ledger appraisal hall.",
+    "narrative_sync": "Bram's jaw hangs open, his promotion audit lying in ruins in front of the entire Iron Ledger branch. The bait runner he shot outside Bastion 4 didn't just survive the Rift Stalkerâ€”he just outscored Bram by more than three thousand points without holding a blade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Iron Ledger Appraisal Hall",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 2 | HP 60/160 | MP 75/80 | CE 1900",
+    "visual_literal": "NONE in iron ledger appraisal hall.",
+    "narrative_sync": "High above the ruined pedestal, the System HUD Panel chimes softly for Cole's eyes only, confirming his updated Crucible Essence and survival stats. His nosebleed still stings and his Mana is half-drained, yet the Zero-Throne Crucible has officially announced him to the world.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "iron_ledger_appraisal_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Bram Keller",
+      "Iron Ledger Appraisal Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
+    "narrative_sync": "Cole wipes the dried blood from his upper lip with his sleeve and turns toward the stunned chief auditor. Keeping his voice completely level, he asks if the Iron Ledger still needs a witness signature on Bram Keller's Senior promotion paper before he leaves.",
+    "locked_state_clauses": []
+  }
+]

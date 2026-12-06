@@ -1,0 +1,13 @@
+{
+  "franchise": "Series_14_Crown_Fall_Bare_Handed_Overlord",
+  "protagonist": "Cole Harker",
+  "currency_unit": "Mana Shards",
+  "initial_state": {
+    "level": 1,
+    "hp": 100,
+    "max_hp": 100,
+    "mp": 40,
+    "max_mp": 40,
+    "ce": 0
+  }
+}

@@ -13,7 +13,7 @@
       "dna_prompt_anchor": "@{Cracked Iron Ring}, single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, textless artwork",
       "visual_dna": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, textless artwork",
       "reference_plate": "05_Item_Cracked_Iron_Ring.jpg",
-      "hasPlate": false,
+      "hasPlate": true,
       "episodes": [
         "EP01_The_Broken_Crystal"
       ]
@@ -30,7 +30,7 @@
       "dna_prompt_anchor": "@{Runic Obsidian Knuckle-Bands}, single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, textless artwork",
       "visual_dna": "single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, textless artwork",
       "reference_plate": "06_Item_Runic_Obsidian_Knuckle_Bands.jpg",
-      "hasPlate": false,
+      "hasPlate": true,
       "episodes": [
         "EP01_The_Broken_Crystal"
       ]
@@ -47,7 +47,7 @@
       "dna_prompt_anchor": "@{Crimson Crescent Longsword}, single solitary sleek dark-steel longsword with glowing crimson veins etched down the fuller and a black leather-wrapped crossguard hilt, textless artwork",
       "visual_dna": "single solitary sleek dark-steel longsword with glowing crimson veins etched down the fuller and a black leather-wrapped crossguard hilt, textless artwork",
       "reference_plate": "07_Item_Crimson_Crescent_Longsword.jpg",
-      "hasPlate": false,
+      "hasPlate": true,
       "episodes": [
         "EP01_The_Broken_Crystal"
       ]
@@ -64,7 +64,7 @@
       "dna_prompt_anchor": "@{Combat Appraisal Crystal}, tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, textless artwork",
       "visual_dna": "tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, textless artwork",
       "reference_plate": "08_Item_Combat_Appraisal_Crystal.jpg",
-      "hasPlate": false,
+      "hasPlate": true,
       "episodes": [
         "EP01_The_Broken_Crystal"
       ]
@@ -81,7 +81,7 @@
       "dna_prompt_anchor": "@{System HUD Panel}, flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
       "visual_dna": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
       "reference_plate": "09_Item_System_HUD_Panel.jpg",
-      "hasPlate": false,
+      "hasPlate": true,
       "episodes": [
         "EP01_The_Broken_Crystal"
       ]

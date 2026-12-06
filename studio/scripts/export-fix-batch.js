@@ -91,46 +91,15 @@ function extractSceneBlock(matrixText, sceneId) {
   return { sceneId, charRefs, itemRefs, hudText, promptBody, isCombat }
 }
 
-/** Build the Google Flow Wave-of-6 system directive header matching PromptMatrixView.vue. */
-function buildFlowDirectiveHeader({ collectionTitle, totalScenes, combatCount, format, refTokens, diegeticIds = [] }) {
-  const calmCount = totalScenes - combatCount
-  const styleLabel = format === '16:9'
-    ? '16:9 Full-Bleed High-Fantasy Action Manhwa'
-    : '9:16 Vertical Manhwa Webtoon'
-  const aspectRule = format === '16:9'
-    ? 'Sharp black ink linework, vibrant high-contrast 2D cel shading, horizontal 16:9 (1920x1080) single-panel full-bleed illustration.'
-    : 'Sharp black ink linework, vibrant high-contrast 2D cel shading, vertical 9:16 illustration.'
-  const refLine = refTokens.length > 0
-    ? refTokens.map(r => `@{${r}}`).join(', ')
-    : 'declared scene entity references'
-  const textControlRule = diegeticIds.length > 0
-    ? `Strictly ZERO speech bubbles, dialogue balloons, thought bubbles, comic SFX, Hangul (한글), or comic caption boxes. Diegetic RPG UI & environmental text (legible English stat panels, HP/MP bars, floating damage numbers, inventory grids, item cards, and loot/silver notifications) MUST be rendered clearly in [${diegeticIds.join(', ')}]; all other scenes MUST be 100% pure textless artwork.`
-    : `Zero environmental text objects exist in this wave — enforce 100% PURE TEXTLESS ILLUSTRATION across all ${totalScenes} scenes in "${collectionTitle}" (zero speech bubbles, zero dialogue, zero SFX, zero Hangul, zero caption boxes, zero letters/numbers).`
+/** Build lean per-message header (global rules live in Flow Agent Instructions). */
+function buildFlowDirectiveHeader({ collectionTitle, totalScenes, diegeticIds = [] }) {
+  const textLine = diegeticIds.length > 0
+    ? `DIEGETIC TEXT WHITELIST: [${diegeticIds.join(', ')}] ONLY (all other scenes 100% pure textless)`
+    : `DIEGETIC TEXT WHITELIST: NONE (100% pure textless across all ${totalScenes} scenes)`
 
-  return `[COMMAND: GENERATE BY ${FLOW_WAVE_SIZE} -> RENAME -> ORGANIZE INTO COLLECTION]
-MANDATE: Process ALL ${totalScenes} scenes in this prompt (max ${FLOW_WAVE_SIZE} scenes = <=18 ops): (1) Generate 1 standalone image per <scene> -> (2) Rename each generated image to its exact filename="..." attribute -> (3) Assign those renamed images into target collection "${collectionTitle}".
-
-[SYSTEM DIRECTIVE: TARGET COLLECTION "${collectionTitle}" | WAVE SIZE: ${totalScenes} SCENES | GENERATE BY ${FLOW_WAVE_SIZE} -> RENAME -> COLLECTION]
-
-STRICT OPERATIONAL DIRECTIVES FOR "${collectionTitle}" (EXECUTE IN THIS ORDER):
-1. STEP 1 - GENERATE (${totalScenes} SCENES): Generate 1 standalone ${format === '16:9' ? '16:9' : '9:16'} image per <scene> node below.
-2. STEP 2 - RENAME GENERATED FILES: Immediately rename every generated asset to match the exact filename="..." attribute of its <scene> node (e.g. IMG_021.jpg) without waiting for a "sync" command.
-3. STEP 3 - ORGANIZE INTO TARGET COLLECTION: Create (if not present) and assign 100% of those renamed images into collection "${collectionTitle}".
-4. SMART TEXT CONTROL (SCENE-LOCKED):
-   - ${textControlRule}
-   - Never render structural prompt words ("Top block", "Middle", "Bottom", "Environment") as visible caption boxes.
-5. ANATOMY & ANTI-MORPHING ISOLATION:
-   - Flawless human anatomy for character scenes: cleanly rendered hands with distinct individual fingers, clean wrist linework, natural shoulder posture.
-   - Maintain crisp character face, hair color, bare/gloved hand accuracy, and right-hand weapon grip fidelity matching attached reference plates.
-6. CONTEXT-AWARE CROWD & EXTRAS STAGING:
-   - Strict focus on declared character_refs only; zero unrequested background crowds or random NPCs.
-7. LITERAL ACTION FIDELITY (${calmCount} Calm/Dialogue vs ${combatCount} Combat/Duel Scenes):
-   - Depict ONLY the exact posture, grip, and action written in each <scene>.
-8. ART STYLE INVARIANT (${styleLabel}):
-   - ${aspectRule}
-   - Strictly NO 3D CGI, NO photorealism, NO Unreal/Blender shading, NO split panels, NO comic borders.
-9. CHARACTER ENTITY REFERENCE MAPPING:
-   - Always map @{Character Name} and @{Item Name} tags to their exact attached project reference plates: ${refLine}.`
+  return `TARGET COLLECTION: "${collectionTitle}" (create upfront if missing, pass collection_id directly into every generate_image call)
+WAVE EXECUTION: ${totalScenes} scenes (process in waves of ${FLOW_WAVE_SIZE} -> rename each to filename="..." -> zero post-wave collection move)
+${textLine}`
 }
 
 /** Serialize one <scene> block identically to entityMapper.js format. */
@@ -269,40 +238,32 @@ function main() {
     : path.join(os.homedir(), 'Downloads', `${epCode}_${fileSlug}_${sceneSlug}_${stamp}.md`)
   fs.mkdirSync(path.dirname(outPath), { recursive: true })
 
+  const exportChunkSize = 12
   const waveChunks = []
-  for (let i = 0; i < scenes.length; i += FLOW_WAVE_SIZE) {
-    waveChunks.push(scenes.slice(i, i + FLOW_WAVE_SIZE))
+  for (let i = 0; i < scenes.length; i += exportChunkSize) {
+    waveChunks.push(scenes.slice(i, i + exportChunkSize))
   }
 
   const diegeticRe = /\b(?:hud\s+(?:panel|window|display|banner|toasts?)|status\s+(?:panel|window|tab|readout|screen|board)|inventory\s+(?:grid|tab|panel)|item\s+inspection\s+card|multiplier\s+(?:panel|window|tab|bar|readout)|(?:mana|cooldown)\s+strip|hp\s+bar|mp\s+bar|damage\s+(?:number|popup)|level\s+up\s+(?:banner|notification)|auto-loot|spatial\s+purse\s+readout|scoreboard)\b|\[(?:status|inventory|skills|level up|added to inventory)/i
   const headingTitle = customLabel
-    ? `${customLabel} (${scenes.length} Scenes in ${waveChunks.length} Waves of <=${FLOW_WAVE_SIZE})`
+    ? `${customLabel} (${scenes.length} Scenes in ${waveChunks.length} Blocks of <=${exportChunkSize})`
     : isDiagnostic
-      ? `Diagnostic Test Plates (${scenes.length} Scenes in ${waveChunks.length} Waves of <=${FLOW_WAVE_SIZE})`
-      : `Fix & Re-Generate Waves (${scenes.length} Scenes in ${waveChunks.length} Waves of <=${FLOW_WAVE_SIZE})`
+      ? `Diagnostic Test Plates (${scenes.length} Scenes in ${waveChunks.length} Blocks of <=${exportChunkSize})`
+      : `Fix & Re-Generate Blocks (${scenes.length} Scenes in ${waveChunks.length} Blocks of <=${exportChunkSize})`
   const sections = [`# ${seriesLabel} ${epCode} — ${headingTitle}\n`]
   waveChunks.forEach((chunk, wIdx) => {
-    const waveRefs = [...new Set(chunk.flatMap(s => [...s.charRefs, ...s.itemRefs]))]
     const diegeticIds = chunk.filter(s => Boolean(s.hudText) || diegeticRe.test(s.promptBody)).map(s => s.sceneId)
     const waveHeader = buildFlowDirectiveHeader({
       collectionTitle,
       totalScenes: chunk.length,
-      combatCount: chunk.filter(s => s.isCombat).length,
-      format: franchise.format || '16:9',
-      refTokens: waveRefs,
       diegeticIds
     })
     const xmlBlocks = chunk.map(formatFlowSceneXml).join('\n\n')
-    sections.push(`## Wave ${wIdx + 1} (${chunk.map(s => s.sceneId).join(', ')})\n\n\`\`\`xml\n${waveHeader}\n\n${xmlBlocks}\n\`\`\``)
+    sections.push(`## Block ${wIdx + 1} (${chunk.map(s => s.sceneId).join(', ')})\n\n\`\`\`xml\n${waveHeader}\n\n${xmlBlocks}\n\`\`\``)
   })
 
-  if (scenes.length <= 24) {
-    const fileList = scenes.map(s => `${s.sceneId}.jpg`).join(', ')
-    sections.push(`## Optional 1-Turn Collection Move (${scenes.length} Files = ${scenes.length} Ops)\n\n\`\`\`text\n[COMMAND: MOVE TO COLLECTION ONLY (${scenes.length} FILES = ${scenes.length} OPS)]\nCreate collection "${collectionTitle}" (if not already created) and move these ${scenes.length} renamed images into "${collectionTitle}":\n${fileList}\n\`\`\``)
-  }
-
   fs.writeFileSync(outPath, sections.join('\n\n') + '\n', 'utf8')
-  console.log(`[EXPORTED] ${scenes.length} scene(s) (${waveChunks.length} wave(s) of <=${FLOW_WAVE_SIZE}) -> ${outPath}`)
+  console.log(`[EXPORTED] ${scenes.length} scene(s) (${waveChunks.length} block(s) of <=${exportChunkSize}) -> ${outPath}`)
   console.log(`  Scenes: ${scenes.map(s => s.sceneId).join(', ')}`)
 }
 

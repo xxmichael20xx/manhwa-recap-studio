@@ -1,0 +1,16 @@
+{"s":1,"e":"cole_harker","set":{"outfit":"ep01_stage1","level":1,"hp":100,"max_hp":100,"mp":40,"max_mp":40,"ce":0,"held_weapon":null},"reason":"Initial F-Rank Awakened state (320 CP) at Bastion 4 outer breach"}
+{"s":3,"e":"bram_keller","set":{"outfit":"default","held_weapon":"crimson_crescent_longsword"},"reason":"Bram Keller enters with Crimson Crescent Longsword"}
+{"s":7,"e":"cole_harker","set":{"hp":58,"attire_damage":"bloodied_trench","held_weapon":null},"reason":"Bram shoots Cole's left thigh with a mana-bolt, tearing trench sleeve"}
+{"s":12,"e":"ash_hound_rift_stalker","set":{"status":"active"},"reason":"C-Rank Ash-Hound Rift Stalker (3,100 CP) emerges from ash haze"}
+{"s":18,"e":"cole_harker","set":{"level":1,"hp":58,"max_hp":100,"mp":40,"max_mp":40,"ce":0,"held_weapon":null},"reason":"Cracked Iron Ring awakens Zero-Throne Crucible (Lv. 1)"}
+{"s":28,"e":"cole_harker","set":{"hp":24,"mp":8,"attire_damage":"bloodied_trench"},"reason":"Mind-Burn nosebleed and exhaustion after 600 void spars"}
+{"s":33,"e":"cole_harker","set":{"hp":58,"mp":35},"reason":"1,000 void spars complete at 100% Perfection; Zero-Inch Palm unlocked"}
+{"s":41,"e":"ash_hound_rift_stalker","set":{"status":"defeated"},"reason":"Ash-Hound Rift Stalker obliterated by bare-handed Zero-Inch Palm"}
+{"s":42,"e":"cole_harker","set":{"ce":1700},"reason":"Gains 1,700 Crucible Essence from C-Rank bare-handed kill"}
+{"s":43,"e":"cole_harker","set":{"level":2,"hp":120,"max_hp":160,"mp":70,"max_mp":80,"ce":1700,"attire_damage":"bloodied_trench","held_weapon":null},"reason":"Upgrades from F-Rank Awakened (320 CP) to D-Rank Martial Fighter (2,400 CP)"}
+{"s": 57, "e": "bram_keller", "set": {"held_weapon": "crimson_crescent_longsword"}, "reason": "Bram Keller draws Crimson Crescent Longsword for B-Rank promotion demonstration"}
+{"s": 67, "e": "bram_keller", "set": {"held_weapon": null}, "reason": "Bram Keller sheathes Crimson Crescent Longsword after scoring 7,400 CP"}
+{"s": 84, "e": "cole_harker", "set": {"hp": 60, "mp": 75, "ce": 1900}, "reason": "B-Rank First Perfection Mind-Burn nosebleed and Crucible Essence surge"}
+{"s": 104, "e": "bram_keller", "set": {"held_weapon": "crimson_crescent_longsword"}, "reason": "Bram Keller draws Crimson Crescent Longsword outside Appraisal Hall"}
+{"s": 115, "e": "bram_keller", "set": {"held_weapon": null, "weapon_state": "disarmed"}}
+{"s": 115, "e": "cole_harker", "set": {"ce": 5400}}

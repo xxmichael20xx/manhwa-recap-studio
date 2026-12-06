@@ -1,0 +1,145 @@
+{
+  "episodeId": "EP01_The_Broken_Crystal",
+  "franchiseId": "Series_14_Crown_Fall_Bare_Handed_Overlord",
+  "generatedAt": "2026-12-06T09:38:14.575Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "crimson_rift_sky",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "cole_harker": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "bram_keller": "dark steel-plated Iron Ledger guild coat with crimson collar trim over tactical black vest, steel-plated bracers, dark combat trousers, heavy steel-toed boots",
+    "ash_hound_rift_stalker": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "iron_ledger_auditors": "dark slate-grey hooded coats with opaque black visors",
+    "rust_wall_scavengers": "tattered charcoal hooded cloaks and dark dust-goggles",
+    "mina_cho": "heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots"
+  },
+  "held_props": {
+    "cracked_iron_ring": {
+      "canonical_name": "Cracked Iron Ring",
+      "container": null,
+      "visual_form": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "runic_obsidian_knuckle_bands": {
+      "canonical_name": "Runic Obsidian Knuckle-Bands",
+      "container": null,
+      "visual_form": "single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, textless artwork",
+      "notes": "Locked across all episode scenes: Runic Obsidian Knuckle-Bands."
+    },
+    "crimson_crescent_longsword": {
+      "canonical_name": "Crimson Crescent Longsword",
+      "container": null,
+      "visual_form": "single solitary sleek dark-steel longsword with glowing crimson veins etched down the fuller and a black leather-wrapped crossguard hilt, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "combat_appraisal_crystal": {
+      "canonical_name": "Combat Appraisal Crystal",
+      "container": null,
+      "visual_form": "tall faceted glowing cyan combat appraisal crystal monolith mounted on a heavy bolted dark-steel pedestal, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_005",
+      "to_scene": "IMG_006",
+      "holder_id": "bram_keller",
+      "prop_token": "@{Crimson Crescent Longsword}"
+    },
+    {
+      "from_scene": "IMG_016",
+      "to_scene": "IMG_018",
+      "holder_id": "cole_harker",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_045",
+      "to_scene": "IMG_046",
+      "holder_id": "cole_harker",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_057",
+      "to_scene": "IMG_062",
+      "holder_id": "bram_keller",
+      "prop_token": "@{Crimson Crescent Longsword}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_073",
+      "holder_id": "cole_harker",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_109",
+      "to_scene": "IMG_112",
+      "holder_id": "cole_harker",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_107",
+      "to_scene": "IMG_114",
+      "holder_id": "bram_keller",
+      "prop_token": "@{Crimson Crescent Longsword}"
+    },
+    {
+      "from_scene": "IMG_114",
+      "to_scene": "IMG_115",
+      "holder_id": "cole_harker",
+      "prop_token": "@{Cracked Iron Ring}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 7,
+        "to_scene": 27,
+        "state": "bloodied_trench",
+        "dna_append": "intact right sleeve, crimson-stained torn left trench coat sleeve and bruised knuckles",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 28,
+        "to_scene": 42,
+        "state": "bloodied_trench",
+        "dna_append": "intact right sleeve, crimson-stained torn left trench coat sleeve and bruised knuckles",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 43,
+        "to_scene": 144,
+        "state": "bloodied_trench",
+        "dna_append": "intact right sleeve, crimson-stained torn left trench coat sleeve and bruised knuckles",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

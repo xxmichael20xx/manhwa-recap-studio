@@ -232,6 +232,8 @@ Because the Zero Throne runs on **Pure Origin Mana**, reaching **Bone-Forging + 
 * **`@{Bram Keller}`:** Mid-30s corrupt B-Rank **Martial Master** & Iron Ledger Raid Captain. Slicked-back ash-blond hair, scarred jaw, dark steel-plated guild coat, wields **`@{Crimson Crescent Longsword}`** (*Rare* longsword, *Crimson Crescent Sword Art*, Mastery 75%, `7,400 CP`).
 * **`@{Mina Cho}`:** Early-30s sharp, transactional Black-Market Artificer in Bastion 4. Messy tied-back dark hair, oil-stained leather apron over dark clothes, brass jeweler's monocle pushed onto forehead. Trades Rift cores for rings, knuckle-bands, and Emperor intel.
 * **`@{Ash-Hound Rift Stalker}`:** C-Rank (`3,100 CP`, Martial Warrior equivalent) six-limbed obsidian-plated beast with glowing crimson vents along its ribs and razor foreclaws.
+* **`@{Iron Ledger Auditors}`:** Small group of faceless Iron Ledger guild officials in dark slate-grey hooded coats with opaque black visors (far-background/balcony mob).
+* **`@{Rust-Wall Scavengers}`:** Small group of distant outer-wall wanderers in tattered charcoal hooded cloaks and dark dust-goggles (far-background street mob).
 
 ### Core Items (Strictly Rings & Gauntlets for Cole)
 * **`@{Cracked Iron Ring}`** (*Common*): Plain dented iron band worn on Cole's right index finger (`ep01_stage1`), subtle pulse when opening Spatial Inventory.
