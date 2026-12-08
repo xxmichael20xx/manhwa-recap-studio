@@ -146,7 +146,7 @@
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in mina cho workshop.",
-    "narrative_sync": "Cole simply opens his palm, pulses his iron ring, and counts out the exact Mana Shards onto her steel benchâ€”paid fairly to the penny. Mina Cho blinks in surprise at the clean payment, then sweeps the shards away with a rare smirk.",
+    "narrative_sync": "Cole simply opens his palm, pulses his iron ring, and counts out the exact Mana Shards onto her steel bench—paid fairly to the penny. Mina Cho blinks in surprise at the clean payment, then sweeps the shards away with a rare smirk.",
     "locked_state_clauses": []
   },
   {
@@ -368,17 +368,16 @@
   {
     "id": "IMG_141",
     "zone": "bastion_4_rust_wall_district",
-    "tier": "B",
+    "tier": "A",
     "transition": "adjacent",
-    "stage": "solo",
+    "stage": "establishing",
     "character_refs": [
-      "Cole Harker",
       "Bastion 4 — Rust-Wall District"
     ],
     "item_refs": [],
-    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
-    "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
+    "visual_literal": "none in bastion 4 rust wall district.",
     "narrative_sync": "The glowing street mana-board stamps a bold seventy-two-hour kill-or-capture contract across the entire Rust-Wall District, offering five thousand Mana Shards for the unarmed anomaly. Anyone who brings Cole in alive or dead earns instant permanent inner-wall citizenship and full iron guild protection.",
     "locked_state_clauses": []
   },
@@ -396,7 +395,7 @@
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in bastion 4 rust wall district.",
-    "narrative_sync": "Cole pulls his bloodied trench coat collar higher, keeping his scarred face half-shadowed beneath the flickering red mana-lanterns. He realizes the Nine-Blade Covenant will not waste time sending weak street thugsâ€”they will dispatch elite guild hunters to trap his bare hands soon.",
+    "narrative_sync": "Cole pulls his bloodied trench coat collar higher, keeping his scarred face half-shadowed beneath the flickering red mana-lanterns. He realizes the Nine-Blade Covenant will not waste time sending weak street thugs—they will dispatch elite guild hunters to trap his bare hands soon.",
     "locked_state_clauses": []
   },
   {

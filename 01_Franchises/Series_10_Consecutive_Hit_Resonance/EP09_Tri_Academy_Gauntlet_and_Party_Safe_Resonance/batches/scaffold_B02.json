@@ -1,0 +1,521 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in tri academy frontier colosseum.",
+    "narrative_sync": "Under crisp overcast daylight, the grand circular basalt Tri-Academy Frontier Colosseum opens wide before packed high stone spectator tiers. Glowing brass-and-quartz barrier pylons ring the wide combat floor beneath three towering indigo, crimson, and gold academy house banners.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Tri-Academy Frontier Colosseum",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Stepping out from the stone tunnel onto cold basalt, Ronan feels those three spent mana points refill completely to full two hundred eighty-four. Beside him on the stones, Freya tightens her buckler straps while Gideon flexes his emerald ring hand.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in tri academy frontier colosseum.",
+    "narrative_sync": "High along the upper stone observation balcony overlooking the overcast arena, Dean Isolde Mercer watches Astoria's trio take position below. Beside her, Chief Examiner Bramwell Cole frowns darkly down at the freshly unsealed matchup slate in his hands.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in tri academy frontier colosseum.",
+    "narrative_sync": "Bramwell Cole jabs one finger straight onto the inked bracket sheet with a sharp muttered curse. \"This draw wasn't random luck at all. Someone rigged the bracket seeding order so Astoria hits Ironspire's top frontline squad right away.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in tri academy frontier colosseum.",
+    "narrative_sync": "Standing smoothly beside the ceremonial brass bell rail, Student Council Commander Lord Julian Mercer smirks coldly down toward the basalt floor. He folds the official tournament bracket scroll neat and projects his voice clear across the echoing colosseum.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in tri academy frontier colosseum.",
+    "narrative_sync": "\"Round One bracket match is locked!\" Julian announces boldly across the crowded stone spectator tiers. \"Royal Astoria faces Ironspire Academy's top vanguard squad inside a live B-Rank rift beast match right now!\" Every gaze locks onto the floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Commander Kaelen Vance",
+      "Ironspire Vanguard Cadets",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Kaelen Vance} in tri academy frontier colosseum.",
+    "narrative_sync": "Heavy iron boots thunder out of the opposite stone gate as level-thirty Commander Kaelen Vance marches onto the basalt floor. Wearing dark charcoal and crimson half-plate armor, he hoists a massive tower shield flanked by two Ironspire cadets.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Commander Kaelen Vance",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Kaelen Vance} in tri academy frontier colosseum.",
+    "narrative_sync": "Beneath cropped dark-iron hair and a diagonal chin scar, Kaelen slams his towering rectangular shield hard onto cracked basalt stone. Cold amber eyes lock straight onto Ronan. Those heavy hexagonal silver-steel plates carry near A-Rank defensive stopping power.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Kaelen Vance",
+      "Ironspire Vanguard Cadets",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Kaelen Vance} in tri academy frontier colosseum.",
+    "narrative_sync": "Kaelen taps one armored gauntlet sharply against his ironclad shield face while his two charcoal-tunicked Ironspire flankers fan outward wide. \"Drop the rift beasts first for clear points, cadets. Then trap Astoria's dagger user straight behind my wall.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Across the center stone line, Ronan draws his dark spell-dagger right-handed while Freya draws her silver rapier beside her charcoal buckler. \"Watch their two flank cadets first,\" Ronan warns fast. \"Kaelen's heavy tower shield blocks ordinary strikes cold.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in tri academy frontier colosseum.",
+    "narrative_sync": "Gideon steps half a pace forward on Ronan's left, raising his emerald ring hand as glowing green hexagonal barrier facets shimmer outward. \"Then don't waste strikes on his steel yet! Keep stacking your fourth-hit burst on whatever charges out!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in tri academy frontier colosseum.",
+    "narrative_sync": "With a heavy metallic clang echoing under the overcast sky, thick iron rift-gate grates slam straight down along opposite arena pits. Swirling crimson rift light erupts sharply upward across cracked basalt stones just seconds before the opening horn!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "B-Rank Iron-Maw Rift Hound",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Iron-Maw Rift Hound} in tri academy frontier colosseum.",
+    "narrative_sync": "From the swirling crimson deployment pits burst two level-twenty-six Iron-Maw Rift Hounds. Hulking gunmetal beasts bristle with jagged steel jaws and thick iron dorsal spine plates. Glowing orange-red eyes lock onto both squads as the opening horn sounds!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in tri academy frontier colosseum.",
+    "narrative_sync": "High along the stone balcony, Dean Mercer stiffens sharply beside Bramwell Cole as two B-Rank armored rift hounds prowl the ring together. Julian merely tucks both hands behind his dark coat, watching Astoria's freshmen trio get squeezed from both sides.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Kaelen Vance",
+      "Ironspire Vanguard Cadets",
+      "B-Rank Iron-Maw Rift Hound",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Kaelen Vance} in tri academy frontier colosseum.",
+    "narrative_sync": "Roaring as the brass horn fades, Kaelen hoists his towering ironclad shield and charges left toward the nearest armored hound. Meanwhile, both Ironspire flank cadets sprint wide right across the arena to cut Astoria's trio apart across the floor!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "B-Rank Iron-Maw Rift Hound",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Both Iron-Maw Rift Hounds sprint straight into full charge across cracked basalt as the opening horn dies away. Gripping his dark spell-dagger tightly right-handed with six mana draughts ready on his belt, Ronan lunges forward beside Freya and Gideon!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "Ironspire Vanguard Cadets",
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in tri academy frontier colosseum.",
+    "narrative_sync": "Twin crimson spellbolts scream straight off the Ironspire flankers' palms and slam into Gideon's flaring emerald hex-barrier! Holding his spell-dagger right-handed at level twenty-five, Ronan sprints past the bright sparks with three hundred fifty-five health and two hundred eighty-four mana ready.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "B-Rank Iron-Maw Rift Hound",
+      "Commander Kaelen Vance",
+      "Tri-Academy Frontier Colosseum",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in tri academy frontier colosseum.",
+    "narrative_sync": "Blur-stepping laterally with Slip-Step Reflex, Freya cuts cleanly across the first armored hound's flank to draw its snapping jaws wide. Behind the beast, Kaelen Vance plants his towering iron bastion shield firmly across the center lane!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "Ironspire Vanguard Cadets",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in tri academy frontier colosseum.",
+    "narrative_sync": "Gideon steps firmly across the left flank and thrusts his emerald signet ring outward toward the barrage. A broad green hexagonal wall snaps open in mid-air, catching both incoming cadet spellbolts in bright emerald sparks before either flanker advances.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in tri academy frontier colosseum.",
+    "narrative_sync": "Gideon braces both boots squarely on scarred stone behind his glowing green hexagonal barrier. \"I have both Ironspire flankers locked down right here, Ronan! Tear those armored beasts apart now, and let us see if your combo survives real allies!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "B-Rank Iron-Maw Rift Hound",
+      "Tri-Academy Frontier Colosseum",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in tri academy frontier colosseum.",
+    "narrative_sync": "Along the opposite flank, the lead Iron-Maw hound snaps heavy iron jaws straight toward Ronan's blind side. Freya triggers her Slip-Step Reflex in a blinding silver flash, cutting straight across the beast's path with her rapier and rune-buckler raised.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "B-Rank Iron-Maw Rift Hound",
+      "Tri-Academy Frontier Colosseum",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in tri academy frontier colosseum.",
+    "narrative_sync": "Ducking tightly beneath its wild snap, Freya whips her slender silver rapier across the first hound's armored flank. Bright ice-blue sparks erupt off dark iron hide, staggering the snarling beast off balance and leaving a wide opening for Ronan.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Iron-Maw Rift Hound",
+      "Freya Ashworth",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Ordinary fighters would freeze the instant an ally strikes first and muddles their attack chain. Ronan holds his spell-dagger poised right-handed, flares his free left fingers wide, and snaps off a crisp Split-Needle Volley inside half a second.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Iron-Maw Rift Hound",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Three rapid one-mana needles slam across the first hound's iron jaw—hit one, hit two, hit three—spending down to two hundred eighty-one mana. Freya's earlier rapier strike never broke or diluted Ronan's resonance counter for even a single instant!",
+    "locked_state_clauses": []
+  }
+]

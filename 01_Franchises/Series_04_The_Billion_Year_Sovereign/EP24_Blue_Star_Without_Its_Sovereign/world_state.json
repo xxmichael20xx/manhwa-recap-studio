@@ -1,0 +1,237 @@
+{
+  "episodeId": "EP24_Blue_Star_Without_Its_Sovereign",
+  "franchiseId": "Series_04_The_Billion_Year_Sovereign",
+  "generatedAt": "2026-12-04T12:40:07.839Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "daylight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "wang_bao": "clean signature standard attire",
+    "jiang_qingxue": "clean signature standard attire",
+    "han_feng": "clean signature standard attire",
+    "marshal_lei_gang": "clean signature standard attire",
+    "ye_xingchen": "clean signature standard attire",
+    "grandmaster_shen": "clean signature standard attire",
+    "tribunal_marble_sentinel": "seamless white-marble body segments veined with thin glowing silver seams",
+    "lu_chen": "clean signature standard attire"
+  },
+  "held_props": {
+    "heavenly_dao_simulator_hud": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes.",
+      "notes": "Locked across all episode scenes: Heavenly Dao Simulator Interface."
+    },
+    "bureau_alloy_longsword": {
+      "canonical_name": "Bureau Tactical Alloy Longsword",
+      "container": null,
+      "visual_form": "Straight dark gunmetal-silver steel double-edged tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard",
+      "notes": "Locked across all episode scenes: Bureau Tactical Alloy Longsword."
+    },
+    "bureau_recon_drone": {
+      "canonical_name": "Bureau Recon Drone",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ascension_summons_token": {
+      "canonical_name": "Ascension Summons Token",
+      "container": null,
+      "visual_form": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "tribunal_equalisation_bell": {
+      "canonical_name": "Tribunal Equalisation Bell",
+      "container": null,
+      "visual_form": "single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "white_marble_ascension_stairway": {
+      "canonical_name": "White-Marble Ascension Stairway",
+      "container": null,
+      "visual_form": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "samsara_reset_pylon": {
+      "canonical_name": "Samsara Reset Pylon",
+      "container": null,
+      "visual_form": "single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "heavenly_dao_simulator_interface": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "bureau_tactical_alloy_longsword": {
+      "canonical_name": "Bureau Tactical Alloy Longsword",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_027",
+      "to_scene": "IMG_030",
+      "holder_id": "han_feng",
+      "prop_token": "@{Bureau Tactical Alloy Longsword}"
+    },
+    {
+      "from_scene": "IMG_035",
+      "to_scene": "IMG_036",
+      "holder_id": "han_feng",
+      "prop_token": "@{Bureau Tactical Alloy Longsword}"
+    },
+    {
+      "from_scene": "IMG_041",
+      "to_scene": "IMG_042",
+      "holder_id": "han_feng",
+      "prop_token": "@{Bureau Tactical Alloy Longsword}"
+    },
+    {
+      "from_scene": "IMG_086",
+      "to_scene": "IMG_088",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_095",
+      "to_scene": "IMG_096",
+      "holder_id": "han_feng",
+      "prop_token": "@{Bureau Tactical Alloy Longsword}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "ye_xingchen",
+        "from_scene": 44,
+        "to_scene": 120,
+        "state": "torn_left_shoulder_bleeding",
+        "dna_append": "torn jagged left combat jacket shoulder with crimson cut, intact right sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 51,
+        "to_scene": 79,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 80,
+        "to_scene": 80,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 81,
+        "to_scene": 81,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 82,
+        "to_scene": 109,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 110,
+        "to_scene": 118,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 119,
+        "to_scene": 120,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      }
+    ],
+    "posture_locks": [
+      {
+        "entity_id": "jiang_qingxue",
+        "from_scene": 2,
+        "to_scene": 11,
+        "state": "kneeling",
+        "dna_append": "kneeling directly on the ground floor",
+        "strip_patterns": [
+          "proud upright posture with raised chin",
+          "proud upright posture",
+          "standing tall",
+          "standing command",
+          "upright posture"
+        ],
+        "force_grounded_camera": true
+      },
+      {
+        "entity_id": "jiang_qingxue",
+        "from_scene": 46,
+        "to_scene": 92,
+        "state": "kneeling",
+        "dna_append": "kneeling directly on the ground floor",
+        "strip_patterns": [
+          "proud upright posture with raised chin",
+          "proud upright posture",
+          "standing tall",
+          "standing command",
+          "upright posture"
+        ],
+        "force_grounded_camera": true
+      },
+      {
+        "entity_id": "wang_bao",
+        "from_scene": 98,
+        "to_scene": 120,
+        "state": "cowering_floor",
+        "dna_append": "collapsed low on the ground floor",
+        "strip_patterns": [
+          "proud upright posture with raised chin",
+          "proud upright posture",
+          "standing tall",
+          "standing command",
+          "upright posture"
+        ],
+        "force_grounded_camera": true
+      }
+    ],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

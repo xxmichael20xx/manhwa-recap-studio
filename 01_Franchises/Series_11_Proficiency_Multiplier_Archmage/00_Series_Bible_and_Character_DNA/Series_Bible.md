@@ -19,7 +19,7 @@
 3. **Solo Grinding Bias:** Evan conducts spell-lattice research, endurance casting, and dungeon-trial clearances **solo by default**. Rare temporary alliances occur only when explicitly mandated by Academy tournament rules or high-tier containment protocols.
 4. **Zero Causal Skips (Meridian & Relic Grounding):** Every major institutional reaction—solar relics igniting across the Imperial Capital, Classroom 1-F's dark-ward shattering, and the 9th-Circle Tower Master teleporting straight into the room—is explicitly grounded in pre-established Imperial architecture and ley-line infrastructure.
 5. **Immediate Talent-Failure Lore:** The Academy's `Null / Locked` assessment is explained immediately through technical grading mechanics rather than arbitrary cruelty.
-6. **Grounded Math (`00_Engine/05` Compliant):** Zero `100,000 EXP` inflation or 1-cast instant godhood. Progression runs on a fixed `8x` flat EXP and Spell-Proficiency multiplier paired with genuine mana cost, casting fatigue, and `00_Engine/05` metallic currency and level caps.
+6. **Grounded Math (`00_Engine/05` Compliant):** Zero 1-cast instant godhood. Progression runs on the escalating `2.5x -> 3.5x -> 20x -> 50x -> 100x -> 150x -> 200x` EXP, Spell-Proficiency, and Auto-Loot multiplier ladder paired with genuine mana cost, casting fatigue, and `00_Engine/05` metallic currency and level caps.
 7. **Normal-IQ World (~70% Calculating / ~30% Plausible Initial Bias):** Instructors, noble rivals, Ministry auditors, and the Tower Master act with rational self-interest, scholarly scrutiny, and real counter-magic—zero cartoon-dumb villains.
 
 ---
@@ -74,9 +74,9 @@ All arithmetic strictly enforces `00_Engine/05_Universal_Arithmetic_and_Economy_
   * **Tier 1 (`2.5x` — Awakening Start):** `0 / 5,000` EXP (`1` Ash Dire Wolf = `25 -> 63 EXP`; `1` cast = `+2.5` Mastery; `1x -> 3x` Auto-Loot).
   * **Tier 2 (`3.5x` — 1st-Class Quota):** Unlocks at **`5,000` Total EXP + `250` Spell Casts** (`EP02`).
   * **Tier 3 (`20x` — 2nd-Class Limiter Break):** Unlocks upon clearing the **`Lv. 10` Solo Advancement Trial (`EP03`)** — triggering explosive `20x` EXP, `20x` Mastery, and `20x` Loot Drops.
-  * **Tier 4 (`50x` — 3rd-Class Break, `Lv. 40`):** Unlocks at `3rd-Class` Advancement (`50,000` EXP + `1,500` Casts).
-  * **Tier 5 (`100x` — 4th-Class Break, `Lv. 100`):** Unlocks at `4th-Class` Advancement (`250,000` EXP + `5,000` Casts).
-  * **Tier 6 (`150x` — 5th-Class Sovereign, `Lv. 150`):** Unlocks at `5th-Class` Advancement (`1,000,000` EXP + `15,000` Casts).
+  * **Tier 4 (`50x` — Spire Quota Break, `EP05`):** Unlocks at `1,500` Casts (`EP05`).
+  * **Tier 5 (`100x` — 3rd-Class Break, `Lv. 40` / `EP08`):** Unlocks at `3rd-Class` Advancement (`250,000` EXP + `5,000` Casts, unlocked in `EP08`).
+  * **Tier 6 (`150x` — 4th-Class Sovereign Break, `Lv. 100` / `EP17`):** Unlocks at `4th-Class` Sovereign Advancement + `15,000` Casts (Act IV climax).
   * **Tier 7 (`200x` — `Lv. 200` World Anchor Pinnacle):** Unlocks during the `Lv. 200` Ascension Quest.
 * **Hunter & Talent Ranks (`F -> S`):** `F-Rank` (Apprentice/Common) -> `E-Rank` -> `D-Rank` -> `C-Rank` -> `B-Rank` -> `A-Rank` -> `S-Rank` (Guild Ace / Prodigy). Talent Rank sets standard base growth speed—which is why `F-Rank` gets mocked publicly.
 * **Adventurer / Guild License Ranks (`F -> S`):** `F-Rank` (Iron Tag — Novice Wilds only) -> `E-Rank` (Copper) -> `D-Rank` (Silver) -> `C-Rank` (Gold — Solo Gate Permit unlocked) -> `B-Rank` (Platinum) -> `A-Rank` (Vanguard) -> `S-Rank` (Imperial Sovereign Badge).
@@ -136,14 +136,13 @@ All arithmetic strictly enforces `00_Engine/05_Universal_Arithmetic_and_Economy_
 
 ---
 
-## 🗺️ Master Multi-Episode Arc Roadmap (18 Episodes / 5 Discrete Acts)
+## 🗺️ Master Multi-Episode Arc Roadmap (18 Episodes / 4 Discrete Acts)
 
 ```mermaid
 flowchart TD
     Act1["Part 1 / Act I: The Colosseum, 20x Limiter Break & College Trial (EP01–EP04)"] --> Act2["Part 2 / Act II: The C-Rank Imperial Spire & 50x Quota (EP05–EP08)"]
-    Act2 --> Act3["Part 3 / Act III: The Rift Calibration & Core Recoil (EP08–EP10)"]
-    Act3 --> Act4["Part 4 / Act IV: The Arcane Congress & Counter-Wards (EP11–EP14)"]
-    Act4 --> Act5["Part 5 / Act V: The Ninth Circle & Meridian Horizon (EP15–EP18)"]
+    Act2 --> Act3["Part 3 / Act III: The Ash-Glass Syndicate & Tri-Empire Congress (EP09–EP12)"]
+    Act3 --> Act4["Part 4 / Act IV: The Abyssal Crack & Ninth-Circle Horizon (EP13–EP18)"]
 ```
 
 ### Act I: The Colosseum, `2.5x` Quota System & Novice Gate (EP01 – EP04)
@@ -175,36 +174,39 @@ flowchart TD
 | EP04 | novice_beast_forest_gate (Rift arena), grand_awakening_colosseum | Noble cadet squads + Rift wolves | Trial bracket, noble humiliation, permit reward | C-Rank Solo Gate Permit earned |
 | EP05 | c_rank_spire_obsidian_hall, imperial_rift_spire_plaza | Cinder-Core Gargoyles; Lv.26 Obsidian Spire Sentinel | Floor race vs Selena, 50x quota break, Floor 2 solo clear | Floor 3 B-Rank Breach cliffhanger |
 | EP06 | b_rank_spire_breach_sanctum, imperial_rift_spire_plaza | Crimson Rift Stalkers; Lv.38 Abyssal Spire Warden | Breach-core solo, cracked staff → Obsidian Core Archstaff forge, Ministry audit | Bandaged left forearm; Krell audit + 72h lockdown threat; siphon below Floor 4; 48h clock; Lv.32; 1,400 casts to 100x |
+| EP07 | spire_floor_four_lower_strata, meridian_siphon_chamber | Siphon Vein Crawlers; Meridian-Warped Gargoyles; Lv.39 Meridian Siphon Custodian | Siphon-fed mutation descent, hidden subterranean siphon array discovery, Syndicate glyph clue | Siphon Custodian downed; Syndicate glyphs traced; Lv.36; 4,820 casts (180 casts to 100x) |
+| EP08 | spire_floor_four_lower_strata, academy_hunter_archive, imperial_rift_spire_plaza | Meridian-Warped Gargoyles; Lv.40 Abyssal Spire Warden (Floor 4 Guardian) | 5,000-cast 100x multiplier break, Lv.40→42 3rd-Class Archmage advancement, Krell cover-up exposure with Cedric | Lv.42 3rd-Class Archmage; 100x active; Obsidian Core Archstaff; C-Rank Solo Gate Permit + Cedric's Ash-Glass Rift ley-line coordinates |
+| EP09 | ash_glass_rift_canyon, ash_glass_stone_alcove | Ash-Glass Rift Hounds; Lv.45 Ash-Glass Rift Warden | Recoil fracture (right forearm mana-burn), overnight grimoire coolant-loop re-engineering in stone alcove, Solar Corona Lance Lv.10 evolution | Lv.46 3rd-Class Archmage; 5,142 casts; right forearm bandaged; Syndicate Meridian Compass seized; 15:00 Purge Protocol countdown |
+| EP10 | ash_glass_rift_canyon, syndicate_siphon_vault, imperial_rift_spire_plaza, academy_hunter_archive | Syndicate Ward Enforcers; Director Marcus Voss; Lv.50 Purge Detonation Golem | Subterranean vault assault, Origin flare lens-shatter, Dual-Vent Coolant Loop 4th-Circle climax, B-Rank Furnace Core & Syndicate Siphon Ledger delivery | Lv.48 3rd-Class Archmage; 5,192 casts; 100x active; HP 1980/1980, MP 3520/3520; B-Rank Core & Ledger delivered; Continental Arcane Congress tribunal summons from foreign 6th-Circle Tri-Empire scholars |
+| EP11 | academy_hunter_archive, continental_arcane_congress_hall, imperial_rift_spire_plaza | Archscholar Vaelen Dusk; Magus Theron Kael (6th-Circle Lv.55); Null-Resonance Obelisk | Public Congress tribunal, 12-node Harmonic Prism Inversion shattering Null-Resonance Obelisk, Krell covert dispatch | Lv.49 3rd-Class Archmage; 5,240 casts; 100x active; HP 2060/2060, MP 3680/3680; Harmonic Prism Inversion Lv.1 unlocked; Article Nine 48h Frozen Treatise Seven-Layer Solo Gauntlet invoked; Abyssal hairline fissures beneath Spire Plaza |
+| EP12 | imperial_rift_spire_plaza, frozen_treatise_trial_spire, seventh_layer_apex_sanctum | Prism Mirror Automatons; Frost-Alloy Siege Sentinels; Lv.58 Seventh-Circle Archon Construct | Article Nine 7-Layer Solo Gauntlet, sequential 1–5 Circle Origin mastery, Krell defection on Abyssal crack alert | Lv.51 3rd-Class Archmage; 5,340 casts; 100x active; HP 2220/2220, MP 4000/4000; INT 115 (+34) / AGI 24 (+10) / VIT 21 (+8); Five-Circle Origin Solar Lattice Lv.1 unlocked; S-Class Abyssal Crack erupting beneath Solaria |
 
-> **EP07+ Banned Repeats:** no new floor-race vs Selena, no second staff-crack → reforge, no Ministry audit scene that only repeats EP06.
+> **EP12+ Banned Repeats:** no subterranean bunker/rift descent, no null-resonance obelisk duel repeat, no forearm-recoil bandage repeat, no staff-crack/reforge, no floor-race vs Selena, no detonation countdown bomb clock. EP12 shifts cleanly into the daylight-lit frost-marble `@{Frozen Treatise Trial Spire}` and `@{Seventh Layer Apex Sanctum}` for the sequential 1-Circle through 5-Circle Origin gauntlet while bridging into Act IV's Abyssal Crack beneath Solaria.
 
-### Act III: The Rift Calibration & Core Recoil (EP09 – EP10)
-* **EP08: Solo Entry Into the Ash-Glass Rift**  
-  Fresh off `3rd-Class` Advancement (`Lv.41+`, `100x` Multiplier), Evan buys a solo `250 gp` Rift License using harvested C-Rank bounties and enters the C-Rank *Ash-Glass Rift* alone to push his 3-Circle spells (`1,200 Prof. EXP` cap) under genuine monster pressure.
+### Act III: The Ash-Glass Syndicate & Tri-Empire Congress (EP09 – EP12)
 * **EP09: Recoil Fracture & Circuit Re-Engineering**  
-  Over-pushing a 4-Circle Origin evolution against an armored Rift Warden tears Evan's outer mana channels. Forced to retreat to a fortified stone alcove inside the rift, he spends a tense night re-deriving a safer coolant loop in his grimoire before returning to finish the Warden solo.
+  Entering the C-Rank *Ash-Glass Rift* solo fresh off `3rd-Class` Advancement (`Lv.42`, `100x` Multiplier), Evan over-pushes a 4-Circle Origin evolution against an armored Rift Warden and tears his outer mana channels. Forced to retreat to a fortified stone alcove inside the rift, he spends a tense night re-deriving a safer coolant loop in his grimoire before returning to finish the Warden solo (`Lv.46`).
 * **EP10: The Siphon Syndicate & The B-Rank Core**  
-  Evan tracks the meridian siphon back to a rogue Guild faction operating beneath the rift's lower stratum, outmaneuvering their trap wards with Origin-tier illumination flares and delivering an intact B-Rank Core (`100–150 gp`) plus irrefutable evidence to Cedric and Selena.
-
-### Act IV: The Continental Arcane Congress & Counter-Wards (EP11 – EP14)
+  Evan tracks the meridian siphon back to a rogue Guild faction operating beneath the rift's lower stratum, outmaneuvering their trap wards with Origin-tier illumination flares and delivering an intact B-Rank Core (`100–150 gp`) plus irrefutable evidence to Cedric and Selena (`Lv.48`), drawing an immediate Continental Arcane Congress summons.
 * **EP11: The Tri-Empire Symposium**  
-  Representing the Royal Academy openly as an Origin Specialist (`Lv 32–38`), Evan faces foreign 6th-Circle scholars who attempt to dissect and nullify his non-upgradable multiplier using ancient anti-resonance artifacts.
-* **EP12: The Frozen Treatise & Solo Spire Trial**  
-  Challenged to clear the Congress's Seven-Layer Gauntlet without team support, Evan adapts 1-Circle through 5-Circle Origin variants sequentially, proving that fundamental spell geometry mastered to Origin Tier rivals raw 7th-Circle output.
-* **EP13: Krell's Defection & The Abyssal Crack**  
-  Ministry Auditor Krell reveals his harsh regulations were driven by classified intelligence: the First Solar Meridian's seals are weakening toward an A-Rank/S-Rank Abyssal tear beneath the Capital.
-* **EP14: Rebuilding the Capital Solar Grid**  
-  Working on opposite wings of the underground grid while holding his own sector solo, Evan uses his Origin-tier *Solar Sovereign Domain* to weld fractured Sun-Quartz relays before the Capital's outer wall collapses.
+  Representing the Royal Academy openly as a `Lv.48` 3rd-Class Origin Archmage (`5,192 casts`, `100x` active — forearm healed overnight), Evan answers the Continental Arcane Congress summons alongside `@{Archmagister Cedric Thorne}` and `@{Lady Selena Hart}`, confronting Tri-Empire 6th-Circle inquisitor `@{Archscholar Vaelen Dusk}` and duelist `@{Magus Theron Kael}`, who deploy `@{Null-Resonance Obelisk}` and `@{Congress Tribunal Decree}` inside `@{Continental Arcane Congress Hall}` before `@{Tri-Empire Delegates}` and `@{Solarian Academy Scholars}` to dissect and nullify his non-upgradable multiplier under international treaty (`Lv.49`).
+* **EP12: The Frozen Treatise & Solo Spire Trial (`EP12_The_Frozen_Treatise_and_Solo_Spire_Trial`)**  
+  Challenged under Article Nine's 48-hour Frozen Treatise (`@{Congress Tribunal Decree}`) to clear the Congress's Seven-Layer Solo Gauntlet inside `@{Frozen Treatise Trial Spire}` and `@{Seventh Layer Apex Sanctum}` anchored by `@{Seven-Seal Verdict Monolith}` without team support, `@{Evan Mercer (Combat Plate)}` (`Lv.49` -> `Lv.51`) adapts 1-Circle through 5-Circle Origin variants sequentially against `@{Prism Mirror Automaton}`s, `@{Frost-Alloy Siege Sentinel}`s, and the 7th-Circle-calibrated `@{Seventh-Circle Archon Construct}` before `@{Archscholar Vaelen Dusk}`, `@{Archmagister Cedric Thorne}`, `@{Lady Selena Hart}`, and `@{Magister Victor Krell}`, proving that fundamental spell geometry mastered to Origin Tier rivals raw 7th-Circle output, exposing the first Abyssal meridian tremor beneath the Spire (`EP13` bridge), and closing Part 3 at `>= 2h` compiled runtime (`~122m+`).
 
-### Act V: The Ninth Circle & The Meridian Horizon (EP15 – EP18)
-* **EP15: The A-Rank Goliath Solo Hunt**  
-  Needing high-tier combat EXP (`60,000–150,000 EXP/lvl` at `Lv 51+`) to survive 7th-Circle resonance, Evan enters an isolated frontier collapse zone solo to hunt an A-Rank Goliath (`25,000 EXP x 8 = 200,000 EXP`), earning the endurance and core density required for higher circles.
-* **EP16: Forbidden Script Decoding**  
-  With Cedric's unlocked 9th-Circle archives, Evan takes an ancient damaged *Solar Annihilation* fragment—classified "forbidden" because its unfinished mana-loops burn casters alive—and uses his `8x` proficiency grind to map every safe stabilization node.
-* **EP17: The Abyssal Hollow Breach**  
-  The Abyssal Hollow Archon ruptures the lower meridian beneath the Royal Academy. While Cedric and Selena hold the upper Capital evacuation perimeter, Evan descends solo into the core chamber to sever the breach's anchor pylons.
-* **EP18: Dawn Over the First Meridian**  
-  Maxing the reconstructed Forbidden Solar Matrix to Origin Tier at the cost of near-total mana exhaustion, Evan seals the Hollow breach cleanly in full view of the Capital's sunlit towers, standing openly beside Cedric as the Solarian Empire's youngest recognized Origin Archmage.
+### Act IV: The Abyssal Crack, `100x -> 150x` Surge & Ninth-Circle Horizon (EP13 – EP18)
+> **Act IV Progression Mandate (`rpg_state_ledger.json` Enforced):** Restore full `Base (+Gear)` attribute panels (`INT / AGI / VIT`) in every episode HUD starting `EP13` (`INT 115 (+34) = 149 eff`), and put the `100x` Multiplier back at center stage through high-density Abyssal swarm clears (`Lv.51 -> Lv.115` and `5,340 -> 15,000+` casts).
+* **EP13: Krell's Defection & The Abyssal Crack (`Lv.51 -> Lv.62`, `~6,500` Casts)**  
+  Ministry Auditor Krell reveals his harsh regulations were driven by classified intelligence: the First Solar Meridian's seals are fracturing toward an A/S-Rank Abyssal tear beneath the Capital. Holding the lower breach tunnel solo against swarming Abyssal Rift Crawlers, Evan unleashes his `100x` Multiplier (`+11` levels, `100x` Abyssal core auto-loot, full `INT/AGI/VIT` stat allocation HUD).
+* **EP14: Rebuilding the Capital Solar Grid (`Lv.62 -> Lv.74`, `~8,200` Casts)**  
+  Working on opposite wings of the underground grid while holding his own sector solo, Evan clears multi-sector breach waves (`100x` EXP/mastery surge) and evolves his 6th-Circle Origin *Solar Sovereign Domain* to weld fractured Sun-Quartz relays before the Capital's outer wall collapses.
+* **EP15: The A-Rank Goliath Solo Hunt (`Lv.74 -> Lv.88`, `~10,500` Casts)**  
+  Needing high-tier combat EXP and core density to survive 7th-Circle resonance, Evan enters an isolated frontier collapse zone solo to hunt an A-Rank Abyssal Goliath and its escort horde (`100x` EXP & boss-core drop surge), forging higher-tier relay gear and pushing toward the `Lv.100` 4th-Class wall.
+* **EP16: Forbidden Script Decoding & 4th-Class Sovereign (`Lv.88 -> Lv.100`, `12,000+` Casts)**  
+  With Cedric's unlocked 9th-Circle archives, Evan takes an ancient damaged *Solar Annihilation* fragment—classified "forbidden" because its unfinished mana-loops burn casters alive—and uses his `100x` proficiency grind in live breach combat to map every safe stabilization node, shattering the `Lv.100` cap to advance into **4th-Class Origin Sovereign**.
+* **EP17: The Abyssal Hollow Breach & `150x` Awakening (`Lv.100 -> Lv.108`, `15,000+` Casts)**  
+  The Abyssal Hollow Archon ruptures the lower meridian beneath the Royal Academy. While Cedric and Selena hold the upper Capital evacuation perimeter, Evan descends solo into the core chamber to sever the breach's anchor pylons, crossing **`15,000` casts** mid-battle to unlock the **`150x` Multiplier**.
+* **EP18: Dawn Over the First Meridian (`Lv.108 -> Lv.115`)**  
+  Maxing the reconstructed Forbidden Solar Matrix to Origin Tier at `150x` proficiency at the cost of near-total mana exhaustion, Evan seals the Hollow breach cleanly in full view of the Capital's sunlit towers, standing openly beside Cedric as the Solarian Empire's youngest recognized Origin Sovereign.
 
 ---
 
@@ -252,3 +254,26 @@ flowchart TD
   }
 }
 STUDIO_BIBLE_DIRECTIVES_END -->
+
+---
+
+## EP10+ Visual QA Prevention Rules (Series 11 Isolated)
+- **Armor Shards vs. Treasure Chests:** Never write `"chest debris"` in `<action_layer>` for shattered armor; use `"breastplate armor shards"` + `"zero wooden boxes, zero treasure chests"` to prevent RPG treasure-chest hallucinations.
+- **Multi-Level Jump `<hud_text>` Format:** Write `LEVEL UP! LV <NEW> (+N FROM <OLD>)` instead of `LV <OLD> -> LV <NEW>` so `heal-matrix.js` preserves the prior level cleanly without overwriting it.
+- **HUD Title-Bar Guard:** Append `borderless header and zero panel title label` to HUD `<action_layer>` prompts to block literal `"System HUD Panel"` meta-text leaks.
+- **Beam Origin Lock:** In staff-beam combat plates, explicitly anchor the beam start point to the horizontally leveled crown tip of `@{Obsidian Core Archstaff}` aimed directly at the target.
+
+## EP11+ Visual QA Prevention Rules (Series 11 Isolated)
+- **Single-Arm Bandage Isolation (`mana_burn_right_forearm`):** Whenever Evan carries a single-forearm injury state, explicitly include `intact left sleeve and black bracer, right forearm bandaged only, zero left-arm bandage` in `<action_layer>` to block symmetrical dual-arm bandage cloning.
+- **Tabletop Prop Reference Lock:** Any close-up where a character interacts with a named tome/relic resting on a table MUST bind that prop in `PROPS:` (`01_Episode_Script.md`) and `<item_refs>` (e.g., `@{Syndicate Siphon Ledger}`) so Google Flow never substitutes a generic brown/tan book.
+- **Bare Dungeon Stone Floor Guard:** In dark subterranean bunkers/vaults with red rune floor tiles, append `bare cracked black-basalt stone floor (zero carpets, zero rugs, zero tapestries)` when kneeling or looking down to prevent ornate Persian-rug hallucinations.
+- **Flat Front-Facing HUD Lock:** Append `flat front-facing rectangular @{System HUD Panel} with straight borders and zero tilt` to HUD beats so stat windows stay orthogonal and legible without overlapping torsos.
+- **Ensemble Height Parity & Non-Clone Gallery Guard:** In multi-character archive scenes with `@{Lady Selena Hart}` and `@{Solarian Academy Scholars}`, lock Selena's 18-year-old shoulder-height proportion against Cedric/Evan (`zero child scale, zero miniature proportions`) and specify dark/brown/black hair on background gallery scholars (`zero silver-haired scholars`).
+- **Single-Staff Off-Hand Lock:** Whenever Evan switches `@{Obsidian Core Archstaff}` to his non-dominant hand (e.g., injured right forearm), explicitly specify `ONE single @{Obsidian Core Archstaff} strictly in left hand with completely empty open right hand (zero second staff, zero dual staffs)` to prevent dual-staff cloning.
+
+## EP12+ Visual QA Prevention Rules (Series 11 Isolated)
+- **HUD-Only Establishing Framing vs. Literal Object Hallucinations:** Never pair an unpopulated HUD-only scene containing words like `GAUNTLET`, `CROWN`, `SHIELD`, or `BLADE` in `<hud_text>` with `50mm close-up macro product still-life framing` (which triggers literal physical objects on pedestals). Use `24mm wide angle establishing framing` over an empty blurred background + negative guards (`zero metal gloves, zero gauntlets, zero stone pedestals, zero objects on plinths`).
+- **Scroll Textlessness & Rolled-Closed Lock:** Whenever an official scroll/treatise (`@{Congress Tribunal Decree}` or future scrolls) is raised or unrolled toward the camera, explicitly lock `strictly rolled closed scroll` or `clean blank unprinted parchment (zero printed words, zero English text, zero gibberish letters, zero scroll titles)` so Flow never burns misspelled prop names onto the parchment.
+- **Bare-Handed Duelist Weapon Negative Guard:** Whenever an armored opponent has `held_weapon: "none"` (e.g., ward duelists or bare-handed casters), explicitly specify `strictly bare empty hands and bare leather waist belt (zero swords, zero waist blades, zero staffs, zero handheld weapons)` in combat `<action_layer>` to block hallucinated swords or cloned staffs.
+- **Grounded Monolith & Post-Destruction Rubble Verb Lock:** For tall stationary monoliths/pillars, lock `ONE single heavy monolithic <prop> planted solidly flush onto its stepped granite base on the floor (strictly grounded monolith, zero floating crystal, zero duplicate pillars)`. After destruction (`lifecycle: destroyed`), NEVER write `"stands silent"` or `"stands fractured"` — explicitly state `flat toppled shattered black-stone rubble chunks lying broken across the floor (strictly flat toppled rubble, zero standing monolith, zero upright pillar)`.
+- **Archstaff Single-Crown & Floor-Tap Orientation Lock:** When Evan taps or plants the butt of `@{Obsidian Core Archstaff}` on the floor, explicitly keep its wide twin-pronged obsidian crescent crown and crystal core visible above his shoulder (`strictly archstaff with single twin-pronged crescent crown and visible crystal core, zero spear, zero spearhead, zero double-headed staff, zero hollow empty crown`).

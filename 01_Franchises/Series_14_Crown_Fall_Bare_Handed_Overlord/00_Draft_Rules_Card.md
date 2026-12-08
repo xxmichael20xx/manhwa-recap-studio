@@ -6,11 +6,11 @@
 > **RPG Contract:** `rpg_mechanics: true` -> HUD scenes MUST include `<hud_text>` matching `state_events.jsonl` (`LV`/`HP`/`MP`).
 
 ## 1. Approved Vault Tokens (Use ONLY These in CAST / PROPS / action_layer)
-- **Characters (5):** @{Cole Harker}, @{Bram Keller}, @{Mina Cho}, @{Iron Ledger Auditors}, @{Rust-Wall Scavengers}
-- **Creatures (1):** @{Ash-Hound Rift Stalker}
-- **Handheld Items (3):** @{Cracked Iron Ring} (owner: cole_harker), @{Runic Obsidian Knuckle-Bands} (owner: cole_harker), @{Crimson Crescent Longsword} (owner: bram_keller)
+- **Characters (9):** @{Cole Harker}, @{Obsidian-Banded Cole}, @{Bram Keller}, @{Mina Cho}, @{Iron Ledger Auditors}, @{Rust-Wall Scavengers}, @{Soren Vance}, @{Darius Voss}, @{Warden Garrett Hale}
+- **Creatures (2):** @{Ash-Hound Rift Stalker}, @{Cinder-Horn Lesser Emperor}
+- **Handheld Items (8):** @{Cracked Iron Ring} (owner: cole_harker), @{Runic Obsidian Knuckle-Bands} (owner: cole_harker), @{Crimson Crescent Longsword} (owner: bram_keller), @{Gale-Piercer Recurve Bow} (owner: soren_vance), @{Binding Curse Katana} (owner: darius_voss), @{Molten Sovereign Cleaver} (owner: cinder_horn_lesser_emperor), @{Mythic Crown Shard} (owner: cole_harker_ep02), @{Ashen Crown Breach Beacon} (owner: cole_harker_ep02)
 - **Stationary Props (2):** @{Combat Appraisal Crystal}, @{System HUD Panel}
-- **Zones (5):** `bastion_4_outer_breach_wasteland` (crimson_rift_sky), `bastion_4_rust_wall_district` (crimson_rift_sky), `iron_ledger_appraisal_hall` (interior_concrete), `mina_cho_workshop` (subterranean_workshop), `zero_throne_crucible_void` (obsidian_void)
+- **Zones (8):** `bastion_4_outer_breach_wasteland` (crimson_rift_sky), `bastion_4_rust_wall_district` (crimson_rift_sky), `iron_ledger_appraisal_hall` (interior_concrete), `mina_cho_workshop` (subterranean_workshop), `zero_throne_crucible_void` (obsidian_void), `bastion_4_collapsed_freight_yard` (crimson_rift_sky), `zero_throne_crucible_fractured_pillar` (obsidian_void), `bastion_4_breached_wall_plaza` (crimson_rift_sky)
 
 ## 2. Strictly Banned Action-Layer Words (Prevent Re-Audits)
 - **Unvaulted Creatures (G09):** Zero bare nouns (wolf, wolves, tiger, tigers, serpent, serpents, snake, snakes, parrot, parrots, chicken, chickens, toad, toads, frog, frogs, peacock, peacocks, monkey, monkeys, ape, apes, hound, hounds, pig, pigs, boar, boars, rat, rats, crow, crows, lion, lions, bear, scorpion, scorpions, chimera, wyrm, leviathan) — always use `@{Entity Name}`.

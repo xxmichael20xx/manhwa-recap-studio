@@ -1,0 +1,276 @@
+{
+  "episodeId": "EP10_The_Siphon_Syndicate_and_B_Rank_Core",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-12-08T03:25:14.749Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots",
+    "syndicate_ward_enforcer": "hooded charcoal-and-obsidian combat mantle, blackened-iron lower-face respirator mask, amber-slit visor goggles, dark crimson-trimmed leather breastplate, brass rune-etched forearm bracers, dark fitted trousers, and steel-toed leather boots",
+    "director_marcus_voss": "tailored charcoal-and-crimson Syndicate longcoat with high armored collar, blackened-brass conduit clasps, dark slate trousers, dark leather gauntlets, and heavy black leather boots",
+    "purge_detonation_golem": "heavy riveted blackened-iron and cracked-obsidian automaton chassis with brass shoulder bands and caged crimson chest core",
+    "imperial_rift_hunters": "weathered charcoal leather combat cloaks, steel-plated pauldrons, and slate tunics",
+    "archmagister_cedric_thorne": "layered midnight-blue and gold astral vestments with high gold-embroidered collar, meridian astrolabe brooch, and dark tailored trousers",
+    "selena_hart": "tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings",
+    "solarian_academy_scholars": "tailored dark-navy and gold-trimmed academic robes with crisp ivory collars"
+  },
+  "held_props": {
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "obsidian_core_archstaff": {
+      "canonical_name": "Obsidian Core Archstaff",
+      "container": null,
+      "visual_form": "single sleek forged black-obsidian archstaff with gilded bronze meridian inlays along the shaft and a twin-pronged obsidian-crescent crown cradling a faceted glowing crimson-amber core, centered vertically on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "syndicate_meridian_compass": {
+      "canonical_name": "Syndicate Meridian Compass",
+      "container": null,
+      "visual_form": "single palm-sized octagonal blackened-brass ley-line tracking compass with riveted dark-iron rim and a glowing crimson-amber crystal needle suspended inside a dark glass housing, centered on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "meridian_siphon_array": {
+      "canonical_name": "Meridian Siphon Array",
+      "container": null,
+      "visual_form": "ring of six tall black-iron pylons etched with faint angular black-iron Syndicate glyph carvings, linked by taut black-iron chains to a cracked central sun-quartz conduit crystal mounted on a squat basalt plinth, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "syndicate_siphon_ledger": {
+      "canonical_name": "Syndicate Siphon Ledger",
+      "container": null,
+      "visual_form": "single heavy dark-obsidian leather-bound Syndicate cipher ledger reinforced with blackened-brass corner guards, an embossed inverted-meridian iron crest on the cover, and a glowing crimson crystal lock clasp, centered on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "b_rank_furnace_core": {
+      "canonical_name": "B-Rank Furnace Core",
+      "container": null,
+      "visual_form": "single fist-sized multifaceted crimson-and-molten-amber crystalline B-Rank monster core veined with hairline radiant gold fracture lines and dark obsidian mineral inclusions, centered on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_003",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Syndicate Meridian Compass}"
+    },
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_004",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_008",
+      "to_scene": "IMG_020",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_023",
+      "to_scene": "IMG_031",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_024",
+      "to_scene": "IMG_031",
+      "holder_id": "director_marcus_voss",
+      "prop_token": "@{Syndicate Siphon Ledger}"
+    },
+    {
+      "from_scene": "IMG_040",
+      "to_scene": "IMG_041",
+      "holder_id": "director_marcus_voss",
+      "prop_token": "@{Syndicate Siphon Ledger}"
+    },
+    {
+      "from_scene": "IMG_034",
+      "to_scene": "IMG_048",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_050",
+      "to_scene": "IMG_059",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_061",
+      "to_scene": "IMG_070",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_077",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_080",
+      "to_scene": "IMG_081",
+      "holder_id": "director_marcus_voss",
+      "prop_token": "@{Syndicate Siphon Ledger}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_086",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_091",
+      "to_scene": "IMG_093",
+      "holder_id": "director_marcus_voss",
+      "prop_token": "@{Syndicate Siphon Ledger}"
+    },
+    {
+      "from_scene": "IMG_088",
+      "to_scene": "IMG_096",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_094",
+      "to_scene": "IMG_096",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Syndicate Siphon Ledger}"
+    },
+    {
+      "from_scene": "IMG_098",
+      "to_scene": "IMG_102",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_098",
+      "to_scene": "IMG_103",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Syndicate Siphon Ledger}"
+    },
+    {
+      "from_scene": "IMG_106",
+      "to_scene": "IMG_108",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{B-Rank Furnace Core}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 1,
+        "to_scene": 39,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 40,
+        "to_scene": 40,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 41,
+        "to_scene": 57,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 58,
+        "to_scene": 79,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 80,
+        "to_scene": 80,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 81,
+        "to_scene": 119,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 120,
+        "to_scene": 120,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "meridian_siphon_array",
+        "from_scene": 74,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

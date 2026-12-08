@@ -1,0 +1,44 @@
+{"s":1,"e":"evan_mercer_combat_plate","set":{"held_weapon":"obsidian_core_archstaff","attire_damage":"none","LV":42,"lv":42,"level":42,"HP":"1420/1420","hp":1420,"max_hp":1420,"MP":"2550/2550","mp":2550,"max_mp":2550,"casts":5002,"multiplier":"100x","class":"3rd-Class Archmage"}}
+{"s":3,"e":"evan_mercer_combat_plate","set":{"held_item":"c_rank_solo_gate_permit"}}
+{"s":4,"e":"evan_mercer_combat_plate","set":{"held_item":"none"}}
+{"s":10,"e":"evan_mercer_combat_plate","set":{"casts":5006,"MP":"2310/2550","mp":2310,"max_mp":2550}}
+{"s":12,"e":"evan_mercer_combat_plate","set":{"casts":5012,"MP":"2020/2550","mp":2020,"max_mp":2550}}
+{"s":13,"e":"evan_mercer_combat_plate","set":{"casts":5018,"MP":"1760/2550","mp":1760,"max_mp":2550}}
+{"s":15,"e":"evan_mercer_combat_plate","set":{"casts":5024,"MP":"1540/2550","mp":1540,"max_mp":2550}}
+{"s":17,"e":"evan_mercer_combat_plate","set":{"LV":43,"lv":43,"level":43,"HP":"1500/1500","hp":1500,"max_hp":1500,"MP":"2700/2700","mp":2700,"max_mp":2700,"casts":5024,"multiplier":"100x"}}
+{"s":22,"e":"ash_glass_rift_warden","set":{"held_weapon":"none"}}
+{"s":24,"e":"evan_mercer_combat_plate","set":{"casts":5026,"MP":"2520/2700","mp":2520,"max_mp":2700}}
+{"s":27,"e":"evan_mercer_combat_plate","set":{"casts":5030,"MP":"2240/2700","mp":2240,"max_mp":2700}}
+{"s":30,"e":"evan_mercer_combat_plate","set":{"HP":"1340/1500","hp":1340,"max_hp":1500,"casts":5032,"MP":"2040/2700","mp":2040,"max_mp":2700,"attire_damage":"none"}}
+{"s":35,"e":"evan_mercer_combat_plate","set":{"casts":5035,"MP":"1840/2700","mp":1840,"max_mp":2700}}
+{"s":38,"e":"evan_mercer_combat_plate","set":{"casts":5038,"MP":"1680/2700","mp":1680,"max_mp":2700}}
+{"s":40,"e":"evan_mercer_combat_plate","set":{"held_weapon":"obsidian_core_archstaff","attire_damage":"none","LV":43,"lv":43,"level":43,"HP":"1340/1500","hp":1340,"max_hp":1500,"MP":"1680/2700","mp":1680,"max_mp":2700,"casts":5038,"multiplier":"100x"}}
+{"s":41,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"1340/1500","MP":"1680/2700","lv":43,"hp":1340,"mp":1680,"casts":5038,"multiplier":"100x","held_weapon":"obsidian_core_archstaff","attire_damage":"none","max_hp":1500,"max_mp":2700},"reason":"Chunk 2 entry state facing charging Ash-Glass Rift Warden in ash_glass_rift_canyon"}
+{"s":41,"e":"ash_glass_rift_warden","set":{"lifecycle":"active","held_weapon":"none"}}
+{"s":42,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"1340/1500","MP":"960/2700","lv":43,"hp":1340,"mp":960,"casts":5039,"max_hp":1500,"max_mp":2700},"reason":"Evan fires unstabilized 4th-Circle Solar Corona Lance"}
+{"s":44,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"780/1500","MP":"420/2700","lv":43,"hp":780,"mp":420,"casts":5039,"attire_damage":"mana_burn_right_forearm","max_hp":1500,"max_mp":2700},"reason":"Uncooled 100x 4th-Circle recoil tears right sleeve and sears mana-burn veins across Evan's right forearm"}
+{"s":48,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"680/1500","MP":"420/2700","lv":43,"hp":680,"mp":420,"casts":5039,"attire_damage":"mana_burn_right_forearm","max_hp":1500,"max_mp":2700},"reason":"Warden slams canyon floor and hurls Evan across jagged ash-glass rubble"}
+{"s":51,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"680/1500","MP":"360/2700","lv":43,"hp":680,"mp":360,"casts":5040,"max_hp":1500,"max_mp":2700},"reason":"Evan triggers blinding Illumination Flare at Warden visor"}
+{"s":54,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"680/1500","MP":"300/2700","lv":43,"hp":680,"mp":300,"casts":5041,"max_hp":1500,"max_mp":2700},"reason":"Evan seals cliff fissure with summoned basalt stone barrier"}
+{"s":57,"e":"evan_mercer_combat_plate","set":{"held_weapon":"none"},"reason":"Evan rests inside ash_glass_stone_alcove and sets staff aside to tend injured forearm"}
+{"s":59,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"680/1500","MP":"1850/2700","lv":43,"hp":680,"mp":1850,"casts":5041,"max_hp":1500,"max_mp":2700},"reason":"Evan burns his last two High Mana Potions inside the stone alcove"}
+{"s":60,"e":"evan_mercer_combat_plate","set":{"held_item":"arcane_circuit_grimoire"},"reason":"Evan draws and opens Arcane Circuit Grimoire to analyze 4th-Circle fault"}
+{"s":69,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"840/1500","MP":"1780/2700","lv":43,"hp":840,"mp":1780,"casts":5050,"max_hp":1500,"max_mp":2700},"reason":"First successful Dual-Vent Coolant Loop micro-cast with zero wrist recoil"}
+{"s":71,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"940/1500","MP":"1920/2700","lv":43,"hp":940,"mp":1920,"casts":5065,"max_hp":1500,"max_mp":2700},"reason":"Overnight micro-cast grinding with potion mana regeneration"}
+{"s":74,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"1050/1500","MP":"2180/2700","lv":43,"hp":1050,"mp":2180,"casts":5082,"max_hp":1500,"max_mp":2700},"reason":"Continued overnight recovery and Dual-Vent Coolant Loop compression drills"}
+{"s":75,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"1180/1500","MP":"2450/2700","lv":43,"hp":1180,"mp":2450,"casts":5095,"max_hp":1500,"max_mp":2700},"reason":"54th alcove micro-cast stabilizes Solar Corona Lance at 4th-Circle Mastery Lv.5"}
+{"s":78,"e":"evan_mercer_combat_plate","set":{"held_item":"none","held_weapon":"obsidian_core_archstaff"},"reason":"At first light, Evan stows Arcane Circuit Grimoire and lifts Obsidian Core Archstaff"}
+{"s":80,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"1180/1500","MP":"2450/2700","lv":43,"hp":1180,"mp":2450,"casts":5095,"multiplier":"100x","held_item":"none","held_weapon":"obsidian_core_archstaff","attire_damage":"mana_burn_right_forearm","max_hp":1500,"max_mp":2700},"reason":"Chunk 2 exit state poised at fissure threshold at dawn for Warden rematch"}
+{"s":81,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"1180/1500","MP":"2450/2700","casts":5095,"multiplier":"100x","held_weapon":"obsidian_core_archstaff","attire_damage":"mana_burn_right_forearm","zone":"ash_glass_rift_canyon","lv":43,"hp":1180,"max_hp":1500,"mp":2450,"max_mp":2700}}
+{"s":83,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"1180/1500","MP":"2420/2700","casts":5096,"multiplier":"100x","lv":43,"hp":1180,"max_hp":1500,"mp":2420,"max_mp":2700}}
+{"s":84,"e":"ash_glass_rift_warden","set":{"lifecycle":"active","held_weapon":"none"}}
+{"s":85,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"1180/1500","MP":"2300/2700","casts":5101,"multiplier":"100x","lv":43,"hp":1180,"max_hp":1500,"mp":2300,"max_mp":2700}}
+{"s":87,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"1180/1500","MP":"2120/2700","casts":5112,"multiplier":"100x","lv":43,"hp":1180,"max_hp":1500,"mp":2120,"max_mp":2700}}
+{"s":90,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"800/1500","MP":"1960/2700","casts":5127,"multiplier":"100x","lv":43,"hp":800,"max_hp":1500,"mp":1960,"max_mp":2700}}
+{"s":97,"e":"evan_mercer_combat_plate","set":{"LV":43,"HP":"800/1500","MP":"960/2700","casts":5142,"multiplier":"100x","lv":43,"hp":800,"max_hp":1500,"mp":960,"max_mp":2700}}
+{"s":107,"e":"ash_glass_rift_warden","set":{"lifecycle":"destroyed"}}
+{"s":107,"e":"evan_mercer_combat_plate","set":{"LV":46,"HP":"1120/1820","MP":"1460/3200","casts":5142,"multiplier":"100x","lv":46,"hp":1120,"max_hp":1820,"mp":1460,"max_mp":3200}}
+{"s":108,"e":"evan_mercer_combat_plate","set":{"LV":46,"HP":"1120/1820","MP":"1460/3200","casts":5142,"multiplier":"100x","evolved_skill":"Solar Corona Lance Lv.10","lv":46,"hp":1120,"max_hp":1820,"mp":1460,"max_mp":3200}}
+{"s":113,"e":"evan_mercer_combat_plate","set":{"held_item":"syndicate_meridian_compass"}}
+{"s":117,"e":"evan_mercer_combat_plate","set":{"LV":46,"HP":"1120/1820","MP":"1460/3200","casts":5142,"multiplier":"100x","alert":"WARNING: SYNDICATE PURGE PROTOCOL - 15 MINUTES TO LEY-LINE DETONATION","lv":46,"hp":1120,"max_hp":1820,"mp":1460,"max_mp":3200}}
+{"s":120,"e":"evan_mercer_combat_plate","set":{"LV":46,"HP":"1120/1820","MP":"1460/3200","casts":5142,"multiplier":"100x","held_weapon":"obsidian_core_archstaff","held_item":"syndicate_meridian_compass","attire_damage":"mana_burn_right_forearm","zone":"ash_glass_rift_canyon","lv":46,"hp":1120,"max_hp":1820,"mp":1460,"max_mp":3200}}

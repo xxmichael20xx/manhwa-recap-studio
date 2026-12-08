@@ -1,0 +1,24 @@
+{"s":81,"e":"lu_chen","set":{"held_weapon":"tribunal_equalisation_bell","attire_damage":"torn_left_sleeve_thin_bleeding_cut_left_cheek","posture":"gripping_stance"},"reason":"Chunk 3 entry: Lu Chen grips rim of Tribunal Equalisation Bell face-to-face with Shi Hong on Floor Two"}
+{"s":81,"e":"tribunal_equalisation_bell","set":{"lifecycle":"active"},"reason":"Tribunal Equalisation Bell active in Floor Two clash"}
+{"s":82,"e":"tribunal_warden_shi_hong","set":{"held_weapon":"tribunal_equalisation_bell","posture":"combat_strike"},"reason":"Shi Hong clamps palm onto Tribunal Equalisation Bell top handle, channeling illegal Stratum-3 pressure"}
+{"s":83,"e":"lu_chen","set":{"attire_damage":"torn_left_sleeve_cheek_cut_bleeding_left_wrist","posture":"bracing_stance"},"reason":"COST_PAID PHYSICAL_SETBACK: Rigged Stratum-3 recoil tears Lu Chen's left wrist skin and jars his bruised ribs"}
+{"s":86,"e":"lu_chen","set":{"posture":"combat_strike"},"reason":"DECISIVE_STRIKE: Lu Chen drives pure Stratum-1 counter-pulse into Tribunal Equalisation Bell inner seal"}
+{"s":87,"e":"tribunal_warden_shi_hong","set":{"held_weapon":"none","posture":"knocked_back"},"reason":"Shattered Stratum-3 seal blasts Shi Hong's hand off the bell handle and hurls him backward"}
+{"s":90,"e":"tribunal_warden_shi_hong","set":{"aura":"shaken_halo"},"reason":"Tribunal law strips Shi Hong's presiding seal; his triple silver halo flickers and fractures"}
+{"s":91,"e":"tribunal_warden_shi_hong","set":{"posture":"kneeling_on_floor"},"reason":"Crushed by Tribunal backlash, Shi Hong drops heavily onto one knee on the marble dais"}
+{"s":92,"e":"lu_chen","set":{"held_weapon":"none","posture":"standing_calm"},"reason":"Lu Chen lowers the quieted Tribunal Equalisation Bell onto the white marble beside Shi Hong"}
+{"s":92,"e":"tribunal_equalisation_bell","set":{"lifecycle":"dormant"},"reason":"Tribunal Equalisation Bell quieted on Floor Two marble floor"}
+{"s":94,"e":"lu_chen","set":{"held_weapon":"ascension_summons_token"},"reason":"Lu Chen draws cracked Ascension Summons Token; Tribunal light mends fracture and stamps second star"}
+{"s":94,"e":"ascension_summons_token","set":{"lifecycle":"active"},"reason":"Ascension Summons Token mended and upgraded to Tier II"}
+{"s":95,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes [ASCENSION TIER II: STRATUM 2 UNLOCKED]"}
+{"s":96,"e":"lu_chen","set":{"attire_damage":"torn_left_sleeve_thin_bleeding_cut_left_cheek"},"reason":"Stratum-2 energy surge seals the torn skin on Lu Chen's left wrist"}
+{"s":100,"e":"tribunal_marble_sentinel","set":{"posture":"standing"},"reason":"Two Tribunal Marble Sentinels descend to flank and escort the disgraced Shi Hong"}
+{"s":104,"e":"lu_chen","set":{"held_weapon":"none","posture":"walking_relaxed"},"reason":"Lu Chen stows Ascension Summons Token and steps toward the Floor Two exit threshold"}
+{"s":104,"e":"ascension_summons_token","set":{"lifecycle":"dormant"},"reason":"Ascension Summons Token stowed before Floor Three ascent"}
+{"s":105,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes crimson [SAMSARA RESET PYLONS IGNITED | JIANGNAN DRAINING | 97 DAYS]"}
+{"s":109,"e":"samsara_reset_pylon","set":{"lifecycle":"erupting"},"reason":"Both Samsara Reset Pylons in Jiangnan Transit Plaza erupt in blinding silver-crimson beams"}
+{"s":111,"e":"jiang_qingxue","set":{"posture":"kneeling_on_floor"},"reason":"Jiang Qingxue drops to one knee on concrete plaza as silver-crimson vortex drains her spirit energy"}
+{"s":112,"e":"han_feng","set":{"posture":"standing_braced"},"reason":"Commander Han Feng braces wide against the roaring drain vortex"}
+{"s":113,"e":"wang_bao","set":{"posture":"standing_calm"},"reason":"Wang Bao stands weirdly unaffected amidst the violent silver-crimson drain in Jiangnan Transit Plaza"}
+{"s":118,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface displays [FLOOR 3 SUMMONS: NINTH STRATUM AUTHORITY | SAMSARA RESET: 97 DAYS]"}
+{"s":120,"e":"lu_chen","set":{"posture":"walking_determined","held_weapon":"none"},"reason":"Open-wound ending: Lu Chen steps boldly onto the white-marble stairs toward Floor Three"}

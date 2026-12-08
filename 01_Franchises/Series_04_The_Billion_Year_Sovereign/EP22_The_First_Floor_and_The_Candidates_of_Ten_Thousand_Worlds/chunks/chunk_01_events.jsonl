@@ -1,0 +1,17 @@
+{"s":0,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","aura":"none","posture":"walking_relaxed","held_weapon":"ascension_summons_token","attire_damage":"thin_bleeding_cut_left_cheek"},"reason":"EP22 seed: Lu Chen enters Higher-Dimension Ascension Tribunal Floor 1 threshold with left cheek cut from EP21 and Ascension Summons Token in right hand"}
+{"s":0,"e":"tribunal_herald_wen_jue","set":{"outfit":"pearl_tribunal_robe","posture":"standing_serene","held_weapon":"tribunal_equalisation_bell"},"reason":"EP22 seed: Tribunal Herald Wen Jue presides at Floor 1 perimeter with Tribunal Equalisation Bell"}
+{"s":0,"e":"mu_liuli","set":{"outfit":"azure_tide_robe","posture":"standing_poised","held_weapon":"none"},"reason":"EP22 seed: Mu Liuli of Azure Tide World enters Floor 1 elimination pool"}
+{"s":0,"e":"zhan_kuo","set":{"outfit":"iron_bone_vest","posture":"standing_brawler","held_weapon":"none"},"reason":"EP22 seed: Zhan Kuo of Iron Bone World enters Floor 1 elimination pool"}
+{"s":0,"e":"ascension_summons_token","set":{"lifecycle":"active"},"reason":"EP22 seed: Ascension Summons Token active in Lu Chen right hand"}
+{"s":0,"e":"tribunal_equalisation_bell","set":{"lifecycle":"active"},"reason":"EP22 seed: Tribunal Equalisation Bell held in Wen Jue right hand"}
+{"s":0,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"EP22 seed: Heavenly Dao Simulator Interface cloaked at Floor 1 entry"}
+{"s":3,"e":"lu_chen","set":{"held_weapon":"none","posture":"walking_relaxed"},"reason":"Lu Chen stows Ascension Summons Token inside his hoodie pocket before crossing onto Floor 1"}
+{"s":3,"e":"ascension_summons_token","set":{"lifecycle":"dormant"},"reason":"Ascension Summons Token stowed away inside Lu Chen hoodie pocket"}
+{"s":5,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen halts inside the outer silver ring of Floor One Arena"}
+{"s":19,"e":"mu_liuli","set":{"posture":"combat_stance"},"reason":"Mu Liuli shifts into a fluid martial palm stance watching the confrontation"}
+{"s":21,"e":"tribunal_herald_wen_jue","set":{"posture":"standing_calm"},"reason":"Wen Jue snaps wrist to toll the Tribunal Equalisation Bell"}
+{"s":23,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes EQUAL FOOTING LOCK: STRATUM 1 | SEALED ARCHIVE: LOCKED"}
+{"s":24,"e":"lu_chen","set":{"posture":"combat_ready"},"reason":"Lu Chen draws bare hands from hoodie pockets into balanced combat readiness"}
+{"s":25,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Heavenly Dao Simulator Interface fades as Floor 1 melee begins"}
+{"s":26,"e":"zhan_kuo","set":{"posture":"charging_strike"},"reason":"Zhan Kuo drops low and charges across white marble toward Lu Chen"}
+{"s":37,"e":"zhan_kuo","set":{"posture":"knocked_back"},"reason":"Lu Chen redirects Zhan Kuo's lunge, launching the Iron Bone fighter off-balance onto the white marble floor"}

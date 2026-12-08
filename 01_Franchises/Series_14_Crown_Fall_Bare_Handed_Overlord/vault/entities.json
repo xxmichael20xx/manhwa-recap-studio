@@ -18,19 +18,55 @@
     "default_outfit": "ep01_stage1",
     "outfits": {
       "ep01_stage1": "dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms",
-      "ep02_stage2": "dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps reinforced with matte black runic obsidian knuckle-bands",
+      "ep02_stage2": "dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps reinforced with matte black runic obsidian fist-guards",
       "arc3_stage3": "dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek ivory-bone and obsidian fingerless forearm gauntlets"
     },
     "default_state": {},
     "state_lexicon": {
       "attire_damage": {
-        "bloodied_trench": "intact right sleeve, crimson-stained torn left trench coat sleeve and bruised knuckles"
+        "bloodied_trench": "intact right sleeve, crimson-stained torn left trench coat sleeve and bruised knuckles",
+        "grazed_trench": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "emperor_battered": "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
       }
     },
     "description": "28-year-old F-Rank outer-wall scavenger in Bastion 4 who bonds with the Zero-Throne Crucible and fights strictly bare-handed.",
     "plate": "character_vault/01_Protagonist_Cole_Harker.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP02_The_Weapon_Trap"
+    ]
+  },
+  "cole_harker_ep02": {
+    "id": "cole_harker_ep02",
+    "name": "Obsidian-Banded Cole",
+    "token": "@{Obsidian-Banded Cole}",
+    "flowName": "Obsidian-Banded Cole",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 28,
+    "aliases": [
+      "Obsidian-Banded Cole"
+    ],
+    "dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, calm grounded expression",
+    "combat_silhouette_dna": "lean-muscular 28-year-old man, short messy black hair, left cheekbone scar, dark charcoal trench coat, grey wraps with matte-black cyan-runed knuckle-guards",
+    "dna_prompt_anchor": "@{Obsidian-Banded Cole}, lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists",
+    "visual_dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "ep02_stage2",
+    "outfits": {
+      "ep02_stage2": "dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists"
+    },
+    "default_state": {},
+    "state_lexicon": {
+      "attire_damage": {
+        "grazed_trench": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "emperor_battered": "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+      }
+    },
+    "description": "Episode 2+ wardrobe variant of Cole Harker wearing Mina Cho's identical matte-black Runic Obsidian Knuckle-Bands on both fists.",
+    "plate": "character_vault/16_Protagonist_Cole_Harker_Knuckle_Bands.jpg",
+    "episodes": [
+      "EP02_The_Weapon_Trap",
+      "EP03_First_Throne_Down"
     ]
   },
   "bram_keller": {
@@ -87,7 +123,9 @@
     "description": "Sharp, transactional Black-Market Artificer in Bastion 4's Rust-Wall District who crafts rings and knuckle-bands from Rift cores.",
     "plate": "character_vault/03_Ally_Mina_Cho.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP02_The_Weapon_Trap",
+      "EP03_First_Throne_Down"
     ]
   },
   "ash_hound_rift_stalker": {
@@ -101,11 +139,11 @@
       "Ash-Hound Rift Stalker",
       "Rift Stalker"
     ],
-    "dna": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs",
-    "dna_prompt_anchor": "@{Ash-Hound Rift Stalker}, massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
-    "visual_dna": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
-    "negative_guard": "zero human anatomy, zero weapons, zero armor saddles",
-    "description": "C-Rank (3,100 CP) six-limbed obsidian-plated beast with glowing crimson rib vents that ambushes Cole outside Bastion 4.",
+    "dna": "massive quadrupedal four-legged obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs",
+    "dna_prompt_anchor": "@{Ash-Hound Rift Stalker}, massive quadrupedal four-legged obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "visual_dna": "massive quadrupedal four-legged obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "negative_guard": "zero human anatomy, zero weapons, zero armor saddles, exactly four legs, zero extra limbs",
+    "description": "C-Rank (3,100 CP) quadrupedal four-legged obsidian-plated beast with glowing crimson rib vents that ambushes Cole outside Bastion 4.",
     "plate": "character_vault/04_Creature_Ash_Hound_Rift_Stalker.jpg",
     "episodes": [
       "EP01_The_Broken_Crystal"
@@ -130,7 +168,9 @@
     "description": "Plain dented iron band worn on Cole's right index finger acting as his Spatial Inventory conduit.",
     "plate": "character_vault/05_Item_Cracked_Iron_Ring.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP02_The_Weapon_Trap",
+      "EP03_First_Throne_Down"
     ]
   },
   "runic_obsidian_knuckle_bands": {
@@ -152,7 +192,9 @@
     "description": "Matte black stone knuckle-wraps etched with faint cyan runic lines forged by Mina Cho in Episode 2.",
     "plate": "character_vault/06_Item_Runic_Obsidian_Knuckle_Bands.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP02_The_Weapon_Trap",
+      "EP03_First_Throne_Down"
     ]
   },
   "crimson_crescent_longsword": {
@@ -219,7 +261,9 @@
     "description": "Cole Harker's Zero-Throne Crucible holographic interface frame.",
     "plate": "character_vault/09_Item_System_HUD_Panel.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP02_The_Weapon_Trap",
+      "EP03_First_Throne_Down"
     ]
   },
   "bastion_4_outer_breach_wasteland": {
@@ -237,7 +281,8 @@
     "description": "Shattered highway and ash-choked rubble outside Bastion 4's rusted perimeter wall.",
     "plate": "vault/bastion_4_outer_breach_wasteland.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP03_First_Throne_Down"
     ]
   },
   "bastion_4_rust_wall_district": {
@@ -255,7 +300,9 @@
     "description": "Poorest outer-ring slum inside Bastion 4 pressed against the Rift perimeter.",
     "plate": "vault/bastion_4_rust_wall_district.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP02_The_Weapon_Trap",
+      "EP03_First_Throne_Down"
     ]
   },
   "iron_ledger_appraisal_hall": {
@@ -291,7 +338,9 @@
     "description": "Mina Cho's subterranean black-market artificer workshop in the Rust-Wall District.",
     "plate": "vault/mina_cho_workshop.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP02_The_Weapon_Trap",
+      "EP03_First_Throne_Down"
     ]
   },
   "zero_throne_crucible_void": {
@@ -309,7 +358,8 @@
     "description": "Mindscape spar arena of the Zero-Throne Crucible.",
     "plate": "vault/zero_throne_crucible_void.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP02_The_Weapon_Trap"
     ]
   },
   "iron_ledger_auditors": {
@@ -336,7 +386,8 @@
     "description": "Visored Iron Ledger guild observers watching from the Appraisal Hall balconies and desk.",
     "plate": "character_vault/10_Mob_Iron_Ledger_Auditors.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP03_First_Throne_Down"
     ]
   },
   "rust_wall_scavengers": {
@@ -363,7 +414,287 @@
     "description": "Hooded and goggled outer-wall residents in the Rust-Wall District streets.",
     "plate": "character_vault/11_Mob_Rust_Wall_Scavengers.jpg",
     "episodes": [
-      "EP01_The_Broken_Crystal"
+      "EP01_The_Broken_Crystal",
+      "EP02_The_Weapon_Trap",
+      "EP03_First_Throne_Down"
+    ]
+  },
+  "soren_vance": {
+    "id": "soren_vance",
+    "name": "Soren Vance",
+    "token": "@{Soren Vance}",
+    "flowName": "Soren Vance",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 29,
+    "aliases": [
+      "Soren",
+      "Soren Vance",
+      "Vance"
+    ],
+    "dna": "late-20s Nine-Blade Covenant Martial Master archer, lean wiry athletic build, cold narrow grey eyes, swept-back silver-streaked black hair tied in a short low tail, sharp angular jawline",
+    "combat_silhouette_dna": "late-20s man, swept-back silver-streaked black hair in short low tail, deep navy-and-silver Nine-Blade Covenant long sniper coat with high asymmetric collar, dark leather archery bracer on left forearm",
+    "dna_prompt_anchor": "@{Soren Vance}, late-20s Nine-Blade Covenant Martial Master archer, lean wiry athletic build, cold narrow grey eyes, swept-back silver-streaked black hair tied in a short low tail, deep navy-and-silver Nine-Blade Covenant long sniper coat with high asymmetric collar, dark leather archery bracer on left forearm, fitted charcoal tactical trousers, dark combat boots",
+    "visual_dna": "late-20s Nine-Blade Covenant Martial Master archer, lean wiry athletic build, cold narrow grey eyes, swept-back silver-streaked black hair tied in a short low tail, deep navy-and-silver Nine-Blade Covenant long sniper coat with high asymmetric collar, dark leather archery bracer on left forearm, fitted charcoal tactical trousers, dark combat boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "deep navy-and-silver Nine-Blade Covenant long sniper coat with high asymmetric collar, dark leather archery bracer on left forearm, fitted charcoal tactical trousers, dark combat boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Nine-Blade Covenant B-Rank Martial Master Archer dispatched to ambush Cole Harker from the freight-yard crane catwalks.",
+    "plate": "character_vault/12_Antagonist_Soren_Vance.jpg",
+    "episodes": [
+      "EP02_The_Weapon_Trap"
+    ]
+  },
+  "darius_voss": {
+    "id": "darius_voss",
+    "name": "Darius Voss",
+    "token": "@{Darius Voss}",
+    "flowName": "Darius Voss",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 34,
+    "aliases": [
+      "Darius",
+      "Darius Voss",
+      "Voss"
+    ],
+    "dna": "mid-30s Nine-Blade Covenant Cursed-Blade Enforcer, broad imposing muscular build, close-cropped dark hair, vertical scar across left brow, cold predatory gaze",
+    "combat_silhouette_dna": "mid-30s broad muscular man, close-cropped dark hair, left brow scar, dark obsidian-plated Nine-Blade Covenant sleeveless armor vest over charcoal compression sleeves, heavy dark steel gauntlets",
+    "dna_prompt_anchor": "@{Darius Voss}, mid-30s Nine-Blade Covenant Cursed-Blade Enforcer, broad imposing muscular build, close-cropped dark hair, vertical scar across left brow, cold predatory gaze, dark obsidian-plated Nine-Blade Covenant sleeveless armor vest over charcoal compression sleeves, heavy dark steel gauntlets, dark reinforced combat trousers, armored boots",
+    "visual_dna": "mid-30s Nine-Blade Covenant Cursed-Blade Enforcer, broad imposing muscular build, close-cropped dark hair, vertical scar across left brow, cold predatory gaze, dark obsidian-plated Nine-Blade Covenant sleeveless armor vest over charcoal compression sleeves, heavy dark steel gauntlets, dark reinforced combat trousers, armored boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "dark obsidian-plated Nine-Blade Covenant sleeveless armor vest over charcoal compression sleeves, heavy dark steel gauntlets, dark reinforced combat trousers, armored boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Nine-Blade Covenant B-Rank Cursed-Blade Enforcer sent to force a binding weapon into Cole Harker's bare hands.",
+    "plate": "character_vault/13_Antagonist_Darius_Voss.jpg",
+    "episodes": [
+      "EP02_The_Weapon_Trap"
+    ]
+  },
+  "gale_piercer_recurve_bow": {
+    "id": "gale_piercer_recurve_bow",
+    "name": "Gale-Piercer Recurve Bow",
+    "token": "@{Gale-Piercer Recurve Bow}",
+    "flowName": "Gale-Piercer Recurve Bow",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "soren_vance",
+    "aliases": [
+      "Gale-Piercer Recurve Bow",
+      "recurve bow"
+    ],
+    "dna": "single solitary sleek silver-and-obsidian composite recurve warbow with glowing pale-white wind-rune limbs and taut pale energy bowstring",
+    "dna_prompt_anchor": "@{Gale-Piercer Recurve Bow}, single solitary sleek silver-and-obsidian composite recurve warbow with glowing pale-white wind-rune limbs and taut pale energy bowstring, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary sleek silver-and-obsidian composite recurve warbow with glowing pale-white wind-rune limbs and taut pale energy bowstring, clean neutral light-gray studio background, textless artwork",
+    "description": "Soren Vance's Rare B-Rank wind-channeled composite recurve bow.",
+    "plate": "character_vault/14_Item_Gale_Piercer_Recurve_Bow.jpg",
+    "episodes": [
+      "EP02_The_Weapon_Trap"
+    ]
+  },
+  "binding_curse_katana": {
+    "id": "binding_curse_katana",
+    "name": "Binding Curse Katana",
+    "token": "@{Binding Curse Katana}",
+    "flowName": "Binding Curse Katana",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "darius_voss",
+    "aliases": [
+      "Binding Curse Katana",
+      "cursed blade",
+      "cursed katana"
+    ],
+    "dna": "single solitary jagged dark-obsidian odachi katana with pulsing violet curse-chain runes etched along the flat of the blade and a black cord-wrapped hilt",
+    "dna_prompt_anchor": "@{Binding Curse Katana}, single solitary jagged dark-obsidian odachi katana with pulsing violet curse-chain runes etched along the flat of the blade and a black cord-wrapped hilt, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary jagged dark-obsidian odachi katana with pulsing violet curse-chain runes etched along the flat of the blade and a black cord-wrapped hilt, clean neutral light-gray studio background, textless artwork",
+    "description": "Darius Voss's Rare B-Rank cursed blade designed to lock onto a target's grip and choke mana output.",
+    "plate": "character_vault/15_Item_Binding_Curse_Katana.jpg",
+    "episodes": [
+      "EP02_The_Weapon_Trap"
+    ]
+  },
+  "bastion_4_collapsed_freight_yard": {
+    "id": "bastion_4_collapsed_freight_yard",
+    "name": "Bastion 4 — Collapsed Freight Yard",
+    "token": "@{Bastion 4 — Collapsed Freight Yard}",
+    "flowName": "Bastion 4 — Collapsed Freight Yard",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "rusted steel shipping containers, broken concrete loading dock, and overhead crane catwalks under a crimson Rift sky",
+    "dna": "abandoned industrial freight yard of rusted steel shipping containers, cracked concrete loading docks, and elevated steel gantry crane catwalks beneath a crimson Rift sky",
+    "dna_prompt_anchor": "@{Bastion 4 — Collapsed Freight Yard}, abandoned industrial freight yard of rusted steel shipping containers, cracked concrete loading docks, and elevated steel gantry crane catwalks beneath a crimson Rift sky, textless artwork",
+    "visual_dna": "abandoned industrial freight yard of rusted steel shipping containers, cracked concrete loading docks, and elevated steel gantry crane catwalks beneath a crimson Rift sky, textless artwork",
+    "description": "Collapsed industrial freight yard bordering Bastion 4's Rust-Wall District where the Nine-Blade Covenant springs the weapon trap.",
+    "plate": "vault/bastion_4_collapsed_freight_yard.jpg",
+    "episodes": [
+      "EP02_The_Weapon_Trap"
+    ]
+  },
+  "zero_throne_crucible_fractured_pillar": {
+    "id": "zero_throne_crucible_fractured_pillar",
+    "name": "Zero-Throne Crucible — Fractured Pillar",
+    "token": "@{Zero-Throne Crucible — Fractured Pillar}",
+    "flowName": "Zero-Throne Crucible — Fractured Pillar",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "pitch-black reflective obsidian floor surrounding a colossal shattered obsidian pillar with glowing gold fault-lines in a dark void",
+    "dna": "infinite pitch-black reflective obsidian floor surrounding a colossal suspended shattered obsidian pillar laced with glowing gold fault-lines and floating cyan dust motes in a starless dark void",
+    "dna_prompt_anchor": "@{Zero-Throne Crucible — Fractured Pillar}, infinite pitch-black reflective obsidian floor surrounding a colossal suspended shattered obsidian pillar laced with glowing gold fault-lines and floating cyan dust motes in a starless dark void, textless artwork",
+    "visual_dna": "infinite pitch-black reflective obsidian floor surrounding a colossal suspended shattered obsidian pillar laced with glowing gold fault-lines and floating cyan dust motes in a starless dark void, textless artwork",
+    "description": "Upgraded Lv. 2 Mindscape arena of the Zero-Throne Crucible unlocking Weak-Point Overlay and the 6-Element Toggle.",
+    "plate": "vault/zero_throne_crucible_fractured_pillar.jpg",
+    "episodes": [
+      "EP02_The_Weapon_Trap",
+      "EP03_First_Throne_Down"
+    ]
+  },
+  "cinder_horn_lesser_emperor": {
+    "id": "cinder_horn_lesser_emperor",
+    "name": "Cinder-Horn Lesser Emperor",
+    "token": "@{Cinder-Horn Lesser Emperor}",
+    "flowName": "Cinder-Horn Lesser Emperor",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Cinder-Horn Lesser Emperor",
+      "Lesser Emperor",
+      "Cinder-Horn"
+    ],
+    "dna": "towering 3.5-meter bipedal horned volcanic-obsidian Rift sovereign beast, massive jagged curved charcoal horns crowning a bestial armored skull, glowing amber-crimson eyes, fissured black basalt carapace armor laced with molten magma veins across broad shoulders and chest, tattered ash-black war mantle, two heavy clawed arms, two powerful digitigrade basalt-plated legs",
+    "combat_silhouette_dna": "towering 3.5-meter bipedal horned volcanic-obsidian Rift beast, curved charcoal horns, fissured basalt armor glowing with molten magma veins, tattered ash-black war mantle, two clawed arms",
+    "dna_prompt_anchor": "@{Cinder-Horn Lesser Emperor}, towering 3.5-meter bipedal horned volcanic-obsidian Rift sovereign beast, massive jagged curved charcoal horns crowning a bestial armored skull, glowing amber-crimson eyes, fissured black basalt carapace armor laced with molten magma veins across broad shoulders and chest, tattered ash-black war mantle, two heavy clawed arms, two powerful digitigrade basalt-plated legs",
+    "visual_dna": "towering 3.5-meter bipedal horned volcanic-obsidian Rift sovereign beast, massive jagged curved charcoal horns crowning a bestial armored skull, glowing amber-crimson eyes, fissured black basalt carapace armor laced with molten magma veins across broad shoulders and chest, tattered ash-black war mantle, two heavy clawed arms, two powerful digitigrade basalt-plated legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "negative_guard": "zero human anatomy, zero extra limbs, zero dual weapons, zero wings, zero tails",
+    "description": "Weakened border-zone Lesser Emperor lured by the Ashen Crown breach beacon to smash through Bastion 4's outer perimeter wall.",
+    "plate": "character_vault/17_Creature_Cinder_Horn_Lesser_Emperor.jpg",
+    "episodes": [
+      "EP03_First_Throne_Down"
+    ]
+  },
+  "warden_garrett_hale": {
+    "id": "warden_garrett_hale",
+    "name": "Warden Garrett Hale",
+    "token": "@{Warden Garrett Hale}",
+    "flowName": "Warden Garrett Hale",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 46,
+    "aliases": [
+      "Warden Hale",
+      "Garrett Hale",
+      "Warden Garrett Hale"
+    ],
+    "dna": "mid-40s corrupt Iron Ledger Bastion 4 Wall Commander, broad upright imposing build, close-cropped steel-grey hair, sharp weathered angular face, cold calculating grey eyes, tight grim mouth",
+    "combat_silhouette_dna": "mid-40s broad man, cropped steel-grey hair, heavy dark iron-grey armored Iron Ledger command greatcoat with crimson-edged steel shoulder pauldrons and high collar, dark steel gauntlets",
+    "dna_prompt_anchor": "@{Warden Garrett Hale}, mid-40s corrupt Iron Ledger Bastion 4 Wall Commander, broad upright imposing build, close-cropped steel-grey hair, sharp weathered angular face, cold calculating grey eyes, heavy dark iron-grey armored Iron Ledger command greatcoat with crimson-edged steel shoulder pauldrons and high collar, dark steel gauntlets, reinforced dark trousers, heavy steel boots",
+    "visual_dna": "mid-40s corrupt Iron Ledger Bastion 4 Wall Commander, broad upright imposing build, close-cropped steel-grey hair, sharp weathered angular face, cold calculating grey eyes, heavy dark iron-grey armored Iron Ledger command greatcoat with crimson-edged steel shoulder pauldrons and high collar, dark steel gauntlets, reinforced dark trousers, heavy steel boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "heavy dark iron-grey armored Iron Ledger command greatcoat with crimson-edged steel shoulder pauldrons and high collar, dark steel gauntlets, reinforced dark trousers, heavy steel boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Iron Ledger Bastion 4 Wall Commander and secret Ashen Crown collaborator who seals the inner floodgates to sacrifice the Rust-Wall District.",
+    "plate": "character_vault/18_Antagonist_Warden_Garrett_Hale.jpg",
+    "episodes": [
+      "EP03_First_Throne_Down"
+    ]
+  },
+  "molten_sovereign_cleaver": {
+    "id": "molten_sovereign_cleaver",
+    "name": "Molten Sovereign Cleaver",
+    "token": "@{Molten Sovereign Cleaver}",
+    "flowName": "Molten Sovereign Cleaver",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "cinder_horn_lesser_emperor",
+    "aliases": [
+      "Molten Sovereign Cleaver",
+      "sovereign cleaver",
+      "volcanic cleaver"
+    ],
+    "dna": "single solitary massive jagged volcanic-obsidian greatsword cleaver with glowing molten-crimson magma fissures running along the thick notched blade and a heavy dark-iron wrapped pommel hilt",
+    "dna_prompt_anchor": "@{Molten Sovereign Cleaver}, single solitary massive jagged volcanic-obsidian greatsword cleaver with glowing molten-crimson magma fissures running along the thick notched blade and a heavy dark-iron wrapped pommel hilt, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary massive jagged volcanic-obsidian greatsword cleaver with glowing molten-crimson magma fissures running along the thick notched blade and a heavy dark-iron wrapped pommel hilt, clean neutral light-gray studio background, textless artwork",
+    "description": "The Cinder-Horn Lesser Emperor's heavy volcanic-obsidian war cleaver wielded single-handedly in its right claw.",
+    "plate": "character_vault/19_Item_Molten_Sovereign_Cleaver.jpg",
+    "episodes": [
+      "EP03_First_Throne_Down"
+    ]
+  },
+  "mythic_crown_shard": {
+    "id": "mythic_crown_shard",
+    "name": "Mythic Crown Shard",
+    "token": "@{Mythic Crown Shard}",
+    "flowName": "Mythic Crown Shard",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "cole_harker_ep02",
+    "aliases": [
+      "Mythic Crown Shard",
+      "Crown Shard"
+    ],
+    "dna": "single solitary palm-sized jagged crimson-and-gold crystalline crown fragment with a dark obsidian core and hairline radiant pale-gold energy veins",
+    "dna_prompt_anchor": "@{Mythic Crown Shard}, single solitary palm-sized jagged crimson-and-gold crystalline crown fragment with a dark obsidian core and hairline radiant pale-gold energy veins, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary palm-sized jagged crimson-and-gold crystalline crown fragment with a dark obsidian core and hairline radiant pale-gold energy veins, clean neutral light-gray studio background, textless artwork",
+    "description": "Mythic Emperor drop left behind when Cole Harker crushes the Cinder-Horn Lesser Emperor bare-handed.",
+    "plate": "character_vault/20_Item_Mythic_Crown_Shard.jpg",
+    "episodes": [
+      "EP03_First_Throne_Down"
+    ]
+  },
+  "ashen_crown_breach_beacon": {
+    "id": "ashen_crown_breach_beacon",
+    "name": "Ashen Crown Breach Beacon",
+    "token": "@{Ashen Crown Breach Beacon}",
+    "flowName": "Ashen Crown Breach Beacon",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "cole_harker_ep02",
+    "aliases": [
+      "Ashen Crown Breach Beacon",
+      "breach beacon",
+      "collar beacon"
+    ],
+    "dna": "single solitary scorched matte-black metallic collar clasp etched with an inverted seven-point crown sigil and a fissured pulsing crimson-violet crystal relay core",
+    "dna_prompt_anchor": "@{Ashen Crown Breach Beacon}, single solitary scorched matte-black metallic collar clasp etched with an inverted seven-point crown sigil and a fissured pulsing crimson-violet crystal relay core, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary scorched matte-black metallic collar clasp etched with an inverted seven-point crown sigil and a fissured pulsing crimson-violet crystal relay core, clean neutral light-gray studio background, textless artwork",
+    "description": "Scorched Ashen Crown traitor relay pried from Soren Vance's collar that lured the Cinder-Horn Lesser Emperor to Bastion 4.",
+    "plate": "character_vault/21_Item_Ashen_Crown_Breach_Beacon.jpg",
+    "episodes": [
+      "EP03_First_Throne_Down"
+    ]
+  },
+  "bastion_4_breached_wall_plaza": {
+    "id": "bastion_4_breached_wall_plaza",
+    "name": "Bastion 4 — Breached Wall Plaza",
+    "token": "@{Bastion 4 — Breached Wall Plaza}",
+    "flowName": "Bastion 4 — Breached Wall Plaza",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "shattered concrete defense plaza between Bastion 4's blasted outer steel wall and sealed inner floodgate under a crimson Rift sky",
+    "dna": "shattered reinforced-concrete defense plaza between Bastion 4's blasted-open outer steel perimeter wall and the towering sealed Iron Ledger inner floodgate, strewn with twisted smoking girders, masonry craters, and flashing red hazard beacons under a tearing crimson Rift sky",
+    "dna_prompt_anchor": "@{Bastion 4 — Breached Wall Plaza}, shattered reinforced-concrete defense plaza between Bastion 4's blasted-open outer steel perimeter wall and the towering sealed Iron Ledger inner floodgate, strewn with twisted smoking girders, masonry craters, and flashing red hazard beacons under a tearing crimson Rift sky, textless artwork",
+    "visual_dna": "shattered reinforced-concrete defense plaza between Bastion 4's blasted-open outer steel perimeter wall and the towering sealed Iron Ledger inner floodgate, strewn with twisted smoking girders, masonry craters, and flashing red hazard beacons under a tearing crimson Rift sky, textless artwork",
+    "description": "Shattered killing ground between Bastion 4's exploded outer perimeter wall and the sealed inner floodgate where Cole faces the Cinder-Horn Lesser Emperor.",
+    "plate": "vault/bastion_4_breached_wall_plaza.jpg",
+    "episodes": [
+      "EP03_First_Throne_Down"
     ]
   }
 }

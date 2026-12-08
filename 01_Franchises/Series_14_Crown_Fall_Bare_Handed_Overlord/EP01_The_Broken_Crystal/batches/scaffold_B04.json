@@ -272,7 +272,7 @@
     "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
-    "narrative_sync": "Cole chambers his wrapped right fist low at his hip, pulling every ounce of his nineteen hundred Crucible Essence and perfected Crimson Crescent momentum into his bruised knuckles. No sword, no crutch, and zero wasted motionâ€”just pure condensed force coiling inside his forearm.",
+    "narrative_sync": "Cole chambers his wrapped right fist low at his hip, pulling every ounce of his nineteen hundred Crucible Essence and perfected Crimson Crescent momentum into his bruised knuckles. No sword, no crutch, and zero wasted motion—just pure condensed force coiling inside his forearm.",
     "locked_state_clauses": []
   },
   {
@@ -366,12 +366,9 @@
       "Cole Harker",
       "Bram Keller",
       "Iron Ledger Auditors",
-      "Iron Ledger Appraisal Hall",
-      "Combat Appraisal Crystal"
+      "Iron Ledger Appraisal Hall"
     ],
-    "item_refs": [
-      "Combat Appraisal Crystal"
-    ],
+    "item_refs": [],
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
@@ -388,12 +385,9 @@
       "Cole Harker",
       "Bram Keller",
       "Iron Ledger Auditors",
-      "Iron Ledger Appraisal Hall",
-      "Combat Appraisal Crystal"
+      "Iron Ledger Appraisal Hall"
     ],
-    "item_refs": [
-      "Combat Appraisal Crystal"
-    ],
+    "item_refs": [],
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
@@ -415,7 +409,7 @@
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Bram Keller} in iron ledger appraisal hall.",
-    "narrative_sync": "Bram's jaw hangs open, his promotion audit lying in ruins in front of the entire Iron Ledger branch. The bait runner he shot outside Bastion 4 didn't just survive the Rift Stalkerâ€”he just outscored Bram by more than three thousand points without holding a blade.",
+    "narrative_sync": "Bram's jaw hangs open, his promotion audit lying in ruins in front of the entire Iron Ledger branch. The bait runner he shot outside Bastion 4 didn't just survive the Rift Stalker—he just outscored Bram by more than three thousand points without holding a blade.",
     "locked_state_clauses": []
   },
   {

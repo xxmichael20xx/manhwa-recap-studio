@@ -92,7 +92,7 @@
   <lens>35mm medium two-shot framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in mina cho workshop.</visual_literal>
-  <narrative_sync>Cole simply opens his palm, pulses his iron ring, and counts out the exact Mana Shards onto her steel benchâ€”paid fairly to the penny. Mina Cho blinks in surprise at the clean payment, then sweeps the shards away with a rare smirk.</narrative_sync>
+  <narrative_sync>Cole simply opens his palm, pulses his iron ring, and counts out the exact Mana Shards onto her steel bench—paid fairly to the penny. Mina Cho blinks in surprise at the clean payment, then sweeps the shards away with a rare smirk.</narrative_sync>
   <action_layer>@{Cole Harker}, wearing @{Cracked Iron Ring} on his right index finger and his bloodied trench coat, holds his bare open left palm above the steel workbench over a neat stack of luminous blue mana shards, while @{Mina Cho} looks down at the shards in wide-eyed surprise.</action_layer>
   <prompt>
   </prompt>
@@ -214,7 +214,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 rust wall district.</visual_literal>
   <narrative_sync>Cole dismisses the System HUD Panel with a flick of his fingers and walks out onto the elevated metal catwalks of the Rust-Wall District. Ahead, dozens of outer-wall scavengers have stopped dead beneath a towering street mana-board crackling loudly with emergency static.</narrative_sync>
-  <action_layer>Wide establishing view of elevated rusted metal catwalks in the Rust-Wall District leading toward a towering street mana-board crackling with bright static under crimson evening light, completely unpopulated, zero humans, zero characters.</action_layer>
+  <action_layer>Completely empty unpopulated wide establishing view of elevated rusted metal catwalks in the Rust-Wall District leading toward a towering street mana-board crackling with bright static under crimson evening light, deserted walkway, zero humans, zero characters, zero standing figures.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -222,11 +222,11 @@
 <scene id="IMG_139" zone="bastion_4_rust_wall_district" tier="B" transition="adjacent">
   <character_refs>Cole Harker, Bastion 4 — Rust-Wall District</character_refs>
   <item_refs></item_refs>
-  <lens>24mm wide angle establishing framing</lens>
+  <lens>24mm upward sky-tilt hero framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 rust wall district.</visual_literal>
   <narrative_sync>Cole slows his stride as the burning crimson sky counter shifts overhead to Day 729, casting harsh red light across the rusted steel district. Scavengers murmur nervously below the massive street mana-board as an urgent guild priority siren echoes down the alleyways.</narrative_sync>
-  <action_layer>Wide upward establishing view of the burning crimson sky counter displaying Day 729 overhead, casting harsh red light across rusted corrugated steel rooftops and the massive street mana-board below, completely unpopulated, zero humans, zero characters.</action_layer>
+  <action_layer>Low upward angle past @{Cole Harker} slowing his stride in the left foreground in his bloodied trench coat, looking upward at the burning crimson sky counter displaying crisp bold capital DAY 729 overhead (sharp capital D, zero typos), casting harsh red light across rusted corrugated steel rooftops and the massive street mana-board below.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -243,14 +243,14 @@
   </prompt>
 </scene>
 
-<scene id="IMG_141" zone="bastion_4_rust_wall_district" tier="B" transition="adjacent">
-  <character_refs>Cole Harker, Bastion 4 — Rust-Wall District</character_refs>
+<scene id="IMG_141" zone="bastion_4_rust_wall_district" tier="A" transition="adjacent">
+  <character_refs>Bastion 4 — Rust-Wall District</character_refs>
   <item_refs></item_refs>
   <lens>24mm wide angle establishing framing</lens>
-  <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
-  <visual_literal>@{Cole Harker} in bastion 4 rust wall district.</visual_literal>
+  <layout>Tier A: Single-panel full-bleed horizontal cinematic plate</layout>
+  <visual_literal>none in bastion 4 rust wall district.</visual_literal>
   <narrative_sync>The glowing street mana-board stamps a bold seventy-two-hour kill-or-capture contract across the entire Rust-Wall District, offering five thousand Mana Shards for the unarmed anomaly. Anyone who brings Cole in alive or dead earns instant permanent inner-wall citizenship and full iron guild protection.</narrative_sync>
-  <action_layer>Wide establishing view of the massive street mana-board projecting a bold crimson seventy-two-hour bounty contract hologram over an empty Rust-Wall District street, completely unpopulated, zero humans, zero characters.</action_layer>
+  <action_layer>Completely empty unpopulated wide establishing view of the massive street mana-board projecting a bold crimson seventy-two-hour bounty contract hologram over a deserted Rust-Wall District alley, empty street, zero humans, zero characters, zero standing figures.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -261,7 +261,7 @@
   <lens>50mm close-up solo framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 rust wall district.</visual_literal>
-  <narrative_sync>Cole pulls his bloodied trench coat collar higher, keeping his scarred face half-shadowed beneath the flickering red mana-lanterns. He realizes the Nine-Blade Covenant will not waste time sending weak street thugsâ€”they will dispatch elite guild hunters to trap his bare hands soon.</narrative_sync>
+  <narrative_sync>Cole pulls his bloodied trench coat collar higher, keeping his scarred face half-shadowed beneath the flickering red mana-lanterns. He realizes the Nine-Blade Covenant will not waste time sending weak street thugs—they will dispatch elite guild hunters to trap his bare hands soon.</narrative_sync>
   <action_layer>@{Cole Harker} pulls the collar of his bloodied trench coat higher with his bare right hand, keeping his scarred face half-shadowed beneath flickering red mana-lanterns, completely unarmed.</action_layer>
   <prompt>
   </prompt>

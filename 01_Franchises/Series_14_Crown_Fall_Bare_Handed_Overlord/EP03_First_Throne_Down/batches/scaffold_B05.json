@@ -1,0 +1,473 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Harsh crimson Rift light floods back across the shattered defense plaza milliseconds before the blade lands on his skull. Mind-Burn blood still streaks Cole's bruised chin while scorching blast wind whips the jagged scorched tear across his battered trench coat shoulder.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Just three feet above Cole's dark hair, the towering volcanic warlord whips its massive greatsword cleaver straight downward toward the concrete. Glowing magma fissures whistle loudly through smoky plaza air, built to split steel girders and bone alike.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Refusing to flinch beneath that falling magma shadow, Cole hooks his thumb and pulls his grey athletic hand-wrap tight beneath his right obsidian knuckle-band. Both heavy worn boots sink deep into cracked plaza pavement as he braces his entire frame.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Dropping sustainable Physical Mode completely for the first time against a sovereign, Cole flips his Level Two Crucible toggle straight into Earth Magical Mode. Heavy earthen mana pours through his bone-forged channels down both wrapped forearms toward his obsidian knuckle-bands at full burn.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Cracked grey stone plating locks instantly across both fists, grey wraps, and obsidian knuckle-bands in jagged armored plates. Both empty hands become dense earthen gauntlets built specifically to absorb crushing sovereign impact head-on without yielding a single inch.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Warden Garrett Hale",
+      "Iron Ledger Auditors",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Warden Garrett Hale} in bastion 4 breached wall plaza.",
+    "narrative_sync": "High atop the sealed inner floodgate parapet, Warden Garrett Hale looks down over the breached plaza beside visored Iron Ledger Auditors watching the slaughter. Seeing that towering cleaver drop straight toward Cole's solitary frame below, Hale waits coldly for the outer runner to die.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Bright gold Weak-Point Overlay lines flare sharply along the cleaver's flat as Cole pivots his left hip and steps straight inside the monstrous downward arc. Every fraction of a second earned across six hundred brutal void spars locks right into place.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Catching the exact stiff hitch in the Emperor's right elbow, Cole coils his stone-plated left forearm tight beneath the roaring magma blade. Instead of dodging clear to buy breathing room, he lets the full sovereign steel drop straight onto his timing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Cole drives his Earth-plated left forearm violently upward into the flat of the massive cleaver, knocking the sovereign blade sharply off-axis across the plaza. Blinding magma sparks tear across cracked concrete while his mana plunges from one hundred forty down to ninety-five.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Staggered backward off-balance by a tiny human's arm, the three-and-a-half-meter warlord wrenches its heavy right claw wide while the diverted cleaver tip carves a smoking trench across concrete slabs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Instead of backing out of range to recover his breath after that brutal clash, Cole surges straight forward along the blade's flank. Weak-Point Overlay illuminates three bright gold fracture seams running right up the thick notched spine of the volcanic cleaver.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "First bone-forged Earth blow. Twisting hard through his waist and shoulders, Cole whips a brutal stone-plated right hook straight onto the lead gold fault-line, cracking volcanic crust loose off the heavy blade spine.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Snarling through blazing amber eyes, the towering Lesser Emperor jerks its massive right claw backward to pull the cleaver clear while whipping its empty left claw fiercely toward Cole's battered ribs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Ducking tight beneath those sweeping obsidian talons by a single desperate inch, Cole pivots straight inside the beast's wide reach and stays locked beside the fractured volcanic blade spine.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Second bone-forged Earth blow. Driving violently upward off his front heel, Cole buries a thunderous stone-plated left uppercut straight into that exact same glowing spine seam, splitting bright white-hot fractures outward across dark stone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Warden Garrett Hale",
+      "Iron Ledger Auditors",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Warden Garrett Hale} in bastion 4 breached wall plaza.",
+    "narrative_sync": "High on the sealed floodgate parapet, Warden Garrett Hale grips the iron railing hard while Iron Ledger Auditors lean forward over the wall beside him. Every eye stares down in stunned disbelief as an outer-wall scavenger batters an Emperor's weapon across the plaza.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Enraged by stinging shockwaves racing up its clawed arm, the towering Lesser Emperor swings its fractured volcanic greatsword back up to shoulder height for a furious crushing sweep across the rubble.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Third bone-forged Earth blow. Before that wide sweep gathers speed, Cole surges straight inside and hammers a crushing downward stone-plated fist onto the cleaver's blinking central gold fault-line at full force.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Warden Garrett Hale",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Warden Garrett Hale} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Above the smoky plaza craters, Warden Garrett Hale's cold composure cracks wide open in sudden shock as the deafening snap of splitting volcanic stone booms straight up the sealed floodgate wall from Cole's fight below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Blinding gold fracture light tears wide across the thick notched blade, spilling glowing molten magma onto broken asphalt as the giant volcanic greatsword finally buckles violently under Cole's relentless three-blow assault.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Stepping completely inside the stunned warlord's extended right arm, Cole clamps both Earth-plated obsidian knuckle-bands onto opposite edges of that blazing fracture seam across the massive volcanic cleaver.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Twisting his hips violently in opposing directions, Cole snaps the massive volcanic greatsword straight in half empty-handed. Blinding magma sparks erupt violently between his stone-plated fists as the blade breaks apart in mid-air.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Both severed greatsword halves crash heavily into smoking concrete craters across the shattered plaza floor. Stripped of its only weapon, the towering Lesser Emperor staggers backward with an empty right claw hanging loose.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Fractured grey stone flakes crumble rapidly off Cole's smoking knuckle-bands as he exhales hot steam into the smoky plaza air and resets his tight guard. Without that volcanic cleaver in its grip, the warlord's cracked basalt chest stands completely wide open right before him.",
+    "locked_state_clauses": []
+  }
+]

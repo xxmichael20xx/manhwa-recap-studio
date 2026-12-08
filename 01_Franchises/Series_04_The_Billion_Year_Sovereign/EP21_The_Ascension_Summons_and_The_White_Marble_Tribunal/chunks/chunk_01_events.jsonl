@@ -1,0 +1,25 @@
+{"s":0,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","aura":"none","posture":"standing_calm","held_weapon":"none"},"reason":"EP21 seed: Lu Chen in Dorm 402 at noon after EP20"}
+{"s":0,"e":"marshal_lei_gang","set":{"outfit":"marshal_coat","posture":"standing_command","held_weapon":"none"},"reason":"EP21 seed: Marshal Lei Gang inside Defense Council War Room"}
+{"s":0,"e":"jiang_qingxue","set":{"outfit":"white_trench","posture":"observing_sky_plaza","held_weapon":"celestial_star_astrolabe"},"reason":"EP21 seed: Jiang Qingxue in sunlit Jiangnan plaza with Celestial Star Astrolabe"}
+{"s":0,"e":"ye_xingchen","set":{"outfit":"charcoal_bespoke_suit","posture":"standing_poised","held_weapon":"none"},"reason":"EP21 seed: Ye Xingchen in sunlit Jiangnan plaza"}
+{"s":0,"e":"han_feng","set":{"outfit":"tactical_uniform","posture":"standing_command","held_weapon":"none"},"reason":"EP21 seed: Commander Han Feng unarmed"}
+{"s":0,"e":"grandmaster_shen","set":{"outfit":"martial_duster","posture":"standing_calm","held_weapon":"none"},"reason":"EP21 seed: Grandmaster Shen unarmed"}
+{"s":0,"e":"wang_bao","set":{"outfit":"red_plain_tee","posture":"standing_animated","held_weapon":"none"},"reason":"EP21 seed: Wang Bao on Qindu stadium perimeter"}
+{"s":0,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"EP21 seed: Heavenly Dao Simulator Interface active displaying 100-day trial countdown"}
+{"s":0,"e":"heaven_earth_golden_stele","set":{"lifecycle":"active"},"reason":"EP21 seed: Heaven-Earth Golden Stele active in noon troposphere"}
+{"s":0,"e":"primordial_sovereign_decree_seal","set":{"lifecycle":"radiant"},"reason":"EP21 seed: Primordial Sovereign Decree Seal active"}
+{"s":4,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Simulator Interface closes as scene cuts to Higher-Dimension Ascension Tribunal"}
+{"s":7,"e":"marshal_lei_gang","set":{"posture":"pointing_hologram"},"reason":"Marshal Lei Gang inspects higher-orbit gravity mass on war room display"}
+{"s":10,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang orders Qindu University and Jiangnan alerts"}
+{"s":18,"e":"white_marble_ascension_stairway","set":{"lifecycle":"active"},"reason":"White-Marble Ascension Stairway unfolds from Tribunal toward Qindu"}
+{"s":21,"e":"jiang_qingxue","set":{"posture":"standing_aloof"},"reason":"Jiang Qingxue holds Qindu stadium perimeter"}
+{"s":24,"e":"wang_bao","set":{"posture":"gripping_stance"},"reason":"Wang Bao reacts to stairway descent at Qindu stadium"}
+{"s":25,"e":"tribunal_herald_wen_jue","set":{"lifecycle":"active","outfit":"pearl_tribunal_robe","posture":"standing_serene","held_weapon":"tribunal_equalisation_bell"},"reason":"Tribunal Herald Wen Jue descends stairway carrying Equalisation Bell and Summons Token"}
+{"s":25,"e":"tribunal_equalisation_bell","set":{"lifecycle":"active"},"reason":"Tribunal Equalisation Bell active in Wen Jue right hand"}
+{"s":25,"e":"ascension_summons_token","set":{"lifecycle":"active"},"reason":"Ascension Summons Token active in Wen Jue left hand"}
+{"s":27,"e":"tribunal_marble_sentinel","set":{"lifecycle":"active","outfit":"default","posture":"standing","held_weapon":"none"},"reason":"Two Tribunal Marble Sentinels descend behind Wen Jue"}
+{"s":33,"e":"grandmaster_shen","set":{"posture":"martial_aura_stance"},"reason":"Grandmaster Shen assumes martial stance on stadium perimeter"}
+{"s":33,"e":"jiang_qingxue","set":{"posture":"lotus_channelling"},"reason":"Jiang Qingxue channels cyan frost mist on stadium perimeter"}
+{"s":36,"e":"wang_bao","set":{"posture":"standing_animated"},"reason":"Wang Bao spots Lu Chen arriving on stadium track"}
+{"s":37,"e":"lu_chen","set":{"posture":"walking_relaxed"},"reason":"Lu Chen walks onto sunlit Qindu stadium track"}
+{"s":40,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen halts facing Wen Jue and both Marble Sentinels, uninjured, bell silent"}

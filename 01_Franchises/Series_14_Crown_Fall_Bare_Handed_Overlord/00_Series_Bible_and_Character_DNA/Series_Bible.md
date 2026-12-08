@@ -135,7 +135,7 @@ Because the Zero Throne runs on **Pure Origin Mana**, reaching **Bone-Forging + 
 | :--- | :--- | :--- |
 | **Fire** | Molten ember trails & heat haze off knuckles | High burn burst; melts ice/organic armor |
 | **Wind** | Translucent razor-white air rings around wrists | Long-range vacuum blades & speed boosts |
-| **Earth** | Cracked slate-grey stone plating over fists | Guard-breaking heavy impact & shock defense |
+| **Earth** | Orbiting slate-grey stone grit & jagged earthen shock-aura around wrapped fists *(EP04+: keep wraps/gauntlets 100% visible, zero solid rock forearm armor)* | Guard-breaking heavy impact & shock defense |
 | **Water** | Pressurized cobalt mist & spiral impact jets | Piercing pressure blasts & deflecting flame |
 | **Lightning** | Sharp electric-blue arcs snapping across knuckles | Instant blitz strikes & nerve paralysis |
 | **Light** | Blinding pale-gold radiant flash on impact | Purging Abyssal/Emperor corruption & illusions |
@@ -218,6 +218,14 @@ Because the Zero Throne runs on **Pure Origin Mana**, reaching **Bone-Forging + 
 * **Real World:** Gritty apocalyptic palette—ash-grey ruined concrete, rusted steel walls, crimson Rift sky with burning sky counters, vibrant kinetic/elemental impact shockwaves.
 * **Mindscape Crucible (`@{Zero-Throne Crucible Void}`):** Pitch-black reflective obsidian floor, frozen white dust suspended in mid-air, glowing **cyan wireframe/shadow-clone** of the attacker holding their weapon while Cole spars bare-handed—snapping straight back to full color the millisecond the counter hits `100% PERFECTED`.
 
+### EP04+ Google Flow Visual Locks (Acts 2–4 — Series 14 Isolated)
+1. **Pure Cyan Wireframe Mindscape Clones:** Every Act 2–4 boss/rival spar inside the Crucible MUST use a `mindscape_clone` state override stripping solid color/material DNA (`basalt`, `molten`, `crimson`, `steel`) so the clone renders 100% translucent glowing cyan wireframe with zero solid-color bleed.
+2. **External Elemental Aura Only (Zero Gauntlet Replacement):** Keep Cole's locked wraps/gauntlets 100% visible during all 6 Elemental Magical Modes—describe elements strictly as external translucent energy/auras orbiting his fists, never solid stone armor replacing sleeves.
+3. **Symmetric Battle Wear (`EP04+`):** Use symmetric/center-anchored damage (`singed coat hem, torn lapels, ash-streaked henley, bruised left cheekbone`) instead of single-shoulder tears that flip sides between profile and front-facing camera angles.
+4. **Anti-Static Zone Camera Rule:** Cap consecutive same-angle shots on any bound zone plate at `<= 2` scenes; alternate tight `50mm/85mm` portraits, reverse angles, low-angle debris foregrounds, and over-shoulder horizon shots.
+5. **Geometry-First Small Props & Explicit Weapon Shatters:** Describe small drops/relays by pure geometry (`jagged crimson crystal prism`, `thumb-sized hexagonal metal relay badge`, avoiding `"crown"`/`"collar"` shape drift); on bare-handed weapon shatters, explicitly write `"two large severed blade halves tumbling apart in midair"`.
+6. **Strict Vertical Elevation Separation:** Never place high-wall/parapet observers and ground-level fighters in a flat horizontal `left third / right third` ensemble frame; use over-shoulder high-angle looking down or separate reverse-shot cuts.
+
 ### Three Fight Gears (Preventing Hour-2 Fatigue)
 1. **Fodder / Street Thugs:** Raw physical strength only—*no* Mindscape dive (keeps the void special).
 2. **Guild Rivals / Elites:** Quick 1–3s Mindscape Copy + Formless Conversion recoil.
@@ -229,11 +237,16 @@ Because the Zero Throne runs on **Pure Origin Mana**, reaching **Bone-Forging + 
 
 ### Core Characters & Monsters
 * **`@{Cole Harker}`:** 28-year-old lone-wolf scavenger (see Visual DNA above). Starts F-Rank **Awakened** (`320 CP`), upgrades to high D-Rank **Martial Fighter** (`~2,400 base CP`) in Ep 1.
+* **`@{Obsidian-Banded Cole}`** *(EP02+)*: Cole Harker's locked Episode 2+ character model wearing identical matte-black **`@{Runic Obsidian Knuckle-Bands}`** etched with faint cyan hairline runes over grey hand-wraps on both fists.
 * **`@{Bram Keller}`:** Mid-30s corrupt B-Rank **Martial Master** & Iron Ledger Raid Captain. Slicked-back ash-blond hair, scarred jaw, dark steel-plated guild coat, wields **`@{Crimson Crescent Longsword}`** (*Rare* longsword, *Crimson Crescent Sword Art*, Mastery 75%, `7,400 CP`).
 * **`@{Mina Cho}`:** Early-30s sharp, transactional Black-Market Artificer in Bastion 4. Messy tied-back dark hair, oil-stained leather apron over dark clothes, brass jeweler's monocle pushed onto forehead. Trades Rift cores for rings, knuckle-bands, and Emperor intel.
-* **`@{Ash-Hound Rift Stalker}`:** C-Rank (`3,100 CP`, Martial Warrior equivalent) six-limbed obsidian-plated beast with glowing crimson vents along its ribs and razor foreclaws.
+* **`@{Ash-Hound Rift Stalker}`:** C-Rank (`3,100 CP`, Martial Warrior equivalent) quadrupedal four-legged obsidian-plated beast with glowing crimson vents along its ribs and razor foreclaws.
 * **`@{Iron Ledger Auditors}`:** Small group of faceless Iron Ledger guild officials in dark slate-grey hooded coats with opaque black visors (far-background/balcony mob).
 * **`@{Rust-Wall Scavengers}`:** Small group of distant outer-wall wanderers in tattered charcoal hooded cloaks and dark dust-goggles (far-background street mob).
+* **`@{Soren Vance}`** *(EP02)*: Late-20s Nine-Blade Covenant B-Rank **Martial Master Archer**. Swept-back silver-streaked black hair in a short low tail, deep navy-and-silver long sniper coat with high asymmetric collar, wields **`@{Gale-Piercer Recurve Bow}`** (*Rare* wind-channeled recurve bow).
+* **`@{Darius Voss}`** *(EP02)*: Mid-30s Nine-Blade Covenant B-Rank **Cursed-Blade Enforcer**. Broad muscular build, close-cropped dark hair, vertical scar across left brow, dark obsidian-plated sleeveless armor vest over charcoal sleeves, wields **`@{Binding Curse Katana}`** (*Rare* cursed odachi).
+* **`@{Cinder-Horn Lesser Emperor}`** *(EP03)*: Weakened border-zone **Lesser Emperor** (`kind: "creature"`). Towering 3.5-meter bipedal horned volcanic-obsidian Rift warlord beast with curved charcoal horns, cracked basalt armor laced with molten magma veins, tattered ash-black war mantle, wielding a single **`@{Molten Sovereign Cleaver}`** in its right claw.
+* **`@{Warden Garrett Hale}`** *(EP03)*: Cold mid-40s Iron Ledger Bastion 4 Wall Commander & secret Ashen Crown collaborator. Cropped steel-grey hair, heavy dark iron-grey armored command greatcoat with crimson-edged steel pauldrons, seals the inner floodgates to sacrifice the Rust-Wall District.
 
 ### Core Items (Strictly Rings & Gauntlets for Cole)
 * **`@{Cracked Iron Ring}`** (*Common*): Plain dented iron band worn on Cole's right index finger (`ep01_stage1`), subtle pulse when opening Spatial Inventory.
@@ -242,6 +255,11 @@ Because the Zero Throne runs on **Pure Origin Mana**, reaching **Bone-Forging + 
 * **`@{Crimson Crescent Longsword}`** (*Rare*): Bram Keller's red-veined B-Rank longsword.
 * **`@{Combat Appraisal Crystal}`:** Stationary `10,000-cap` mid-tier glowing cyan crystal monolith on a steel pedestal inside the Iron Ledger Appraisal Hall.
 * **`@{System HUD Panel}`:** Flat front-facing translucent obsidian-black holographic Zero-Throne Crucible interface frame with glowing cyan/gold circuit borders.
+* **`@{Gale-Piercer Recurve Bow}`** (*Rare*, EP02): Soren Vance's sleek silver-and-obsidian composite recurve warbow with glowing pale-white wind-rune limbs.
+* **`@{Binding Curse Katana}`** (*Rare*, EP02): Darius Voss's jagged dark-obsidian odachi katana etched with pulsing violet curse-chain runes.
+* **`@{Molten Sovereign Cleaver}`** (*Epic*, EP03): The Cinder-Horn Lesser Emperor's massive jagged volcanic-obsidian greatsword cleaver with glowing molten-crimson magma fissures.
+* **`@{Mythic Crown Shard}`** (*Mythic*, EP03): Palm-sized jagged crimson-and-gold crystalline crown fragment dropped when Cole crushes his first Lesser Emperor.
+* **`@{Ashen Crown Breach Beacon}`** (*Rare*, EP03): Scorched matte-black metallic collar clasp etched with an inverted seven-point crown sigil and cracked crimson-violet crystal core.
 
 ### Core Zones
 * **`@{Bastion 4 — Outer Breach Wasteland}`:** Shattered highway and ash-choked rubble outside the rusted perimeter wall under the glowing crimson sky counters.
@@ -249,6 +267,9 @@ Because the Zero Throne runs on **Pure Origin Mana**, reaching **Bone-Forging + 
 * **`@{Iron Ledger Appraisal Hall}`:** Cavernous reinforced concrete hall with a glowing `10,000-cap` mid-tier Combat Appraisal Crystal pedestal and tiered spectator balconies.
 * **`@{Mina Cho's Back-Alley Workshop}`:** Cluttered subterranean forge lit by blue mana-lamps, racks of raw cores, rings, and gauntlets.
 * **`@{Zero-Throne Crucible Void}`:** Infinite pitch-black reflective obsidian floor with suspended white dust and cyan shadow-clone spar arena.
+* **`@{Bastion 4 — Collapsed Freight Yard}`** *(EP02)*: Abandoned rusted shipping containers, cracked concrete loading docks, and overhead steel crane catwalks beneath a crimson Rift sky.
+* **`@{Zero-Throne Crucible — Fractured Pillar}`** *(EP02)*: Upgraded Lv. 2 obsidian void arena featuring a colossal suspended shattered obsidian pillar laced with glowing gold fault-lines.
+* **`@{Bastion 4 — Breached Wall Plaza}`** *(EP03)*: Shattered reinforced-concrete defense plaza between Bastion 4's blasted-open outer steel perimeter wall and the towering sealed Iron Ledger inner floodgate under a tearing crimson Rift sky.
 
 ---
 
@@ -271,14 +292,30 @@ Because the Zero Throne runs on **Pure Origin Mana**, reaching **Bone-Forging + 
 
 Each Act maps directly to one 6-month **Sky Barrier** drop and runs **2–2.5 hours minimum**, giving you four clean episodic Parts (~8–10 hours total) that can bundle into **4.5-hour Dual-Part Mega-Cuts** (`Parts 1–2` and `Parts 3–4`) or an **8+ hour `(Complete Story)`** marathon.
 
-| Act / Part | Target Runtime | Countdown Window | Crucible Scaling | Core Arc & Ending Cliffhanger |
-| :--- | :---: | :--- | :---: | :--- |
-| **Act 1 (Part 1)** | 2–2.5 hrs | `Day 730` -> `Day 540` | Lv. 1 -> Lv. 3 | Bastion 4 betrayal, broken crystal, Nine-Blade weapon ambush (Bone-Forging + Lv. 2 6-Element unlock), first Lesser Emperor kill & sky broadcast. **Cliffhanger:** *Phase 2 Barrier Drop — 300 Regional Monarchs unsealed.* |
-| **Act 2 (Part 2)** | 2–2.5 hrs | `Day 540` -> `Day 360` | Lv. 3 -> Lv. 4 | Cross-Bastion Monarch hunts, clashes with rare **Dual-Element Clan Rivals**, **Skill Fusion** & 100% Pure Shard market crash, exposing the Ashen Crown collaborators, 5 Crown Shards collected. **Cliffhanger:** *Phase 3 Barrier Drop — 30 Calamity Lords unsealed.* |
-| **Act 3 (Part 3)** | 2–2.5 hrs | `Day 360` -> `Day 180` | Lv. 4 -> Lv. 5 | Mega-Bastions falling, brutal 30–60s Survival-Timer Calamity fights, maxing **Sovereign Body** & All 6 Elements (**Peak Advanced**) + first Calamity Lord slain to unlock **Lv. 5 (Domain Pull)**. **Cliffhanger:** *The 3 Apex Emperors realize the Zero Throne woke up and descend.* |
-| **Act 4 (Part 4)** | 2–2.5 hrs | `Day 180` -> `Day 0` | Lv. 5 Finale | Final war against the Ashen Crown traitors and the 3 Apex Emperors, dragging them physically into the obsidian Crucible to crush the last thrones bare-handed and claim #1 before `00:00:00`. |
+### Act 1: Bastion 4 Awakening & First Emperor Slain (EP01–EP03)
+- **Window & Scaling:** `Day 730` -> `Day 540` | Crucible `Lv. 1 -> Lv. 3` | Target: `2–2.5 hrs`
+- **Core Arc:** Bastion 4 betrayal, broken crystal, Nine-Blade weapon ambush (Bone-Forging + Lv. 2 6-Element unlock), first Lesser Emperor kill & sky broadcast. **Cliffhanger:** *Phase 2 Barrier Drop — 300 Regional Monarchs unsealed.*
+
+### Act 2: Regional Monarchs & The Ashen Crown (EP04–EP06)
+- **Window & Scaling:** `Day 540` -> `Day 360` | Crucible `Lv. 3 -> Lv. 4` | Target: `2–2.5 hrs`
+- **Core Arc:** Cross-Bastion Monarch hunts, clashes with rare **Dual-Element Clan Rivals**, **Skill Fusion** & 100% Pure Shard market crash, exposing the Ashen Crown collaborators, 5 Crown Shards collected. **Cliffhanger:** *Phase 3 Barrier Drop — 30 Calamity Lords unsealed.*
+
+### Act 3: Calamity Lords & Sovereign Body (EP07–EP09)
+- **Window & Scaling:** `Day 360` -> `Day 180` | Crucible `Lv. 4 -> Lv. 5` | Target: `2–2.5 hrs`
+- **Core Arc:** Mega-Bastions falling, brutal 30–60s Survival-Timer Calamity fights, maxing **Sovereign Body** & All 6 Elements (**Peak Advanced**) + first Calamity Lord slain to unlock **Lv. 5 (Domain Pull)**. **Cliffhanger:** *The 3 Apex Emperors realize the Zero Throne woke up and descend.*
+
+### Act 4: The Final Throne (EP10–EP12)
+- **Window & Scaling:** `Day 180` -> `Day 0` | Crucible `Lv. 5 Finale` | Target: `2–2.5 hrs`
+- **Core Arc:** Final war against the Ashen Crown traitors and the 3 Apex Emperors, dragging them physically into the obsidian Crucible to crush the last thrones bare-handed and claim #1 before `00:00:00`.
 
 ---
 
 ## ACT_NOVELTY_LEDGER
 - **Act 1 (`EP01–EP03`):** Awakening of Zero-Throne Crucible (`Lv. 1 -> Lv. 3`), Bastion 4 betrayal, Appraisal Crystal shatter, Nine-Blade weapon-trap counter, first Lesser Emperor slain.
+
+---
+
+## 9. Series-Isolated Visual QA Prevention Locks (EP04 Onward)
+- **Mindscape Wireframe Override:** In all `@{Zero-Throne Crucible — Fractured Pillar}` sparring scenes, explicitly write `rendered exclusively as a translucent hollow glowing cyan-blue holographic wireframe lattice (zero solid black basalt, zero orange magma glow, zero opaque armor, zero duplicate ghost silhouette)` so reference plates never pull the phantom back to solid color.
+- **Crown Shard Scale Lock:** Always pair `@{Mythic Crown Shard}` with `single small palm-sized jagged triangular crimson-gold crystal shard fragment (zero full circular headband, zero complete royal crown)` so bench/tabletop scenes never inflate it into a medieval crown.
+- **Anti-Copy-Paste Camera Rotation (`>2` Frames Rule):** Never place more than 2 consecutive scenes in `@{Mina Cho's Back-Alley Workshop}`, `@{Bastion 4 — Rust-Wall District}`, or `@{Bastion 4 — Outer Breach Wasteland}` on the same front-facing lens; rotate through angled 3/4, tight over-shoulder, extreme low-angle ground-level, upward sky-tilt, and rear tracking angles.

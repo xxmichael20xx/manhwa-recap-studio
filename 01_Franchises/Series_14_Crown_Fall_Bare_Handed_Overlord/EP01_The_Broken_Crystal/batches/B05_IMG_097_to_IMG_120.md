@@ -27,25 +27,25 @@
 </scene>
 
 <scene id="IMG_099" zone="iron_ledger_appraisal_hall" tier="B" transition="adjacent">
-  <character_refs>Cole Harker, Bram Keller, Iron Ledger Auditors, Iron Ledger Appraisal Hall, Combat Appraisal Crystal</character_refs>
-  <item_refs>Combat Appraisal Crystal</item_refs>
+  <character_refs>Cole Harker, Bram Keller, Iron Ledger Auditors, Iron Ledger Appraisal Hall</character_refs>
+  <item_refs></item_refs>
   <lens>28mm wide multi-character ensemble framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in iron ledger appraisal hall.</visual_literal>
   <narrative_sync>Senior Iron Ledger auditors step carefully around the shattered crystal fragments and inspect the intact C-Rank monster core resting on the desk. Every official guild seal and perimeter breach log matches Cole's report, proving beyond doubt that the outer-wall runner killed the beast alone.</narrative_sync>
-  <action_layer>@{Cole Harker} in his crimson-stained torn left trench coat sleeve standing on the far left, @{Bram Keller} pale at center, and @{Iron Ledger Auditors} inspecting the desk and documents on the far right amid scattered cyan shards.</action_layer>
+  <action_layer>@{Cole Harker} in his crimson-stained torn left trench coat sleeve standing on the far left beside a completely empty bare steel pedestal with zero standing crystal monolith (only broken cyan rubble shards scattered across the floor), @{Bram Keller} pale at center, and @{Iron Ledger Auditors} inspecting the desk and documents on the far right.</action_layer>
   <prompt>
   </prompt>
 </scene>
 
 <scene id="IMG_100" zone="iron_ledger_appraisal_hall" tier="B" transition="adjacent">
-  <character_refs>Bram Keller, Cole Harker, Iron Ledger Auditors, Iron Ledger Appraisal Hall, Combat Appraisal Crystal</character_refs>
-  <item_refs>Combat Appraisal Crystal</item_refs>
-  <lens>28mm wide multi-character ensemble framing</lens>
+  <character_refs>Bram Keller, Cole Harker, Iron Ledger Auditors, Iron Ledger Appraisal Hall</character_refs>
+  <item_refs></item_refs>
+  <lens>35mm angled multi-character ensemble framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Bram Keller} in iron ledger appraisal hall.</visual_literal>
   <narrative_sync>Bram's face drains of color as the lead auditor slams a heavy red stamp across his Senior Captain promotion sheet. His advancement is stripped on the spot in front of the entire hall, and his guild captain authority is suspended pending review.</narrative_sync>
-  <action_layer>@{Cole Harker} in his crimson-stained torn left trench coat sleeve standing on the far left, @{Bram Keller} pale at center, and @{Iron Ledger Auditors} inspecting the desk and documents on the far right amid scattered cyan shards.</action_layer>
+  <action_layer>Angled medium-wide view across the appraisal hall floor littered with broken cyan crystal dust around a completely empty bare steel pedestal (zero standing crystal monolith); @{Cole Harker} in his crimson-stained torn left trench coat sleeve speaking calmly on the left, @{Bram Keller} glaring stiffly at center-right, and @{Iron Ledger Auditors} recording notes at the far right desk.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -178,7 +178,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 rust wall district.</visual_literal>
   <narrative_sync>Bram's eyes widen in shock as his Rare longsword refuses to budge an inch inside Cole's taped grip. Before the captain can yank his weapon free, Cole twists his wrist outward, snapping Bram's fingers off the leather hilt and breaking his stance.</narrative_sync>
-  <action_layer>@{Cole Harker} in his torn coat wearing @{Cracked Iron Ring} on the left twisting his wrist outward to pry the hilt free; @{Bram Keller} on the right losing his grip on @{Crimson Crescent Longsword} in right hand.</action_layer>
+  <action_layer>@{Cole Harker} in his torn coat wearing @{Cracked Iron Ring} on the left gripping @{Bram Keller}'s armored right wrist bare-handed and twisting it outward (zero hand on sword hilt, Cole never grips any weapon); @{Bram Keller} on the right grimacing as his fingers pry loose from @{Crimson Crescent Longsword}.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -190,7 +190,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 rust wall district.</visual_literal>
   <narrative_sync>Cole pivots cleanly on his heel and drives a bare-handed palm strike straight into Bram's solar plexus using Formless Conversion. A compressed shockwave blasts out behind Bram's dark steel-plated coat, folding the Martial Master in half before he can even catch his breath.</narrative_sync>
-  <action_layer>@{Cole Harker} in his torn coat on the left, wearing @{Cracked Iron Ring} and driving a bare-handed right palm strike into @{Bram Keller} on the right, who folds backward holding @{Crimson Crescent Longsword} in right hand.</action_layer>
+  <action_layer>@{Cole Harker} in his torn coat on the left, wearing @{Cracked Iron Ring} and driving a bare-handed right palm strike into @{Bram Keller} on the right, who folds backward holding @{Crimson Crescent Longsword} in right hand, pure borderless artwork, zero corner labels, zero UI boxes.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -225,7 +225,7 @@
   <lens>50mm close-up macro product still-life framing</lens>
   <layout>Tier A: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>NONE in bastion 4 rust wall district.</visual_literal>
-  <narrative_sync>Cole visibly winces as the System HUD Panel chimes loudlyâ€”his Spatial Inventory auto-salvages the Rare blade, crushing the priceless longsword into three thousand five hundred Crucible Essence. His total jumps to five thousand four hundred, yet he mourns the lost dinner money.</narrative_sync>
+  <narrative_sync>Cole visibly winces as the System HUD Panel chimes loudly—his Spatial Inventory auto-salvages the Rare blade, crushing the priceless longsword into three thousand five hundred Crucible Essence. His total jumps to five thousand four hundred, yet he mourns the lost dinner money.</narrative_sync>
   <action_layer>@{System HUD Panel} glows brightly beside @{Cracked Iron Ring} in the shadowed alley with zero sword present, completely unpopulated, zero humans, zero characters.</action_layer>
   <hud_text>LV 2 | HP 60/160 | MP 75/80 | CE 5,400</hud_text>
   <prompt>

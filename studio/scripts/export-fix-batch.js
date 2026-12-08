@@ -120,30 +120,98 @@ function formatFlowSceneXml(scene) {
   return `${openTag}\n# Filename: ${filename}\n${scene.promptBody}\n</scene>`
 }
 
-/** Auto-select 12 diagnostic plates (10 hardest combat/prop/creature/damage + 2 HUD scenes = 2 Waves of 6). */
-function selectDiagnosticSceneIds(matrixText, limit = 12) {
+/** Auto-select dynamic per-batch stratified diagnostic plates (3 per 24-scene batch, rounded to Wave-of-6 multiple, floor 12 / cap 30). */
+function selectDiagnosticSceneIds(matrixText, explicitLimit = null) {
   const allMatches = [...matrixText.matchAll(/<scene\s+id="(IMG_\d+)"([\s\S]*?)<\/scene>/gi)]
-  const scored = []
+  const items = []
   for (const m of allMatches) {
     const id = m[1].toUpperCase()
     const parsed = extractSceneBlock(matrixText, id)
     if (!parsed) continue
     const block = m[0]
+    const zoneMatch = block.match(/\bzone="([^"]+)"/i)
+    const zone = zoneMatch ? zoneMatch[1] : ''
+    const lensMatch = block.match(/<lens>([\s\S]*?)<\/lens>/i)
+    const lens = lensMatch ? lensMatch[1].trim() : ''
     const isHud = Boolean(parsed.hudText) || /System HUD Panel/i.test(block)
+    const isEstablishing = /establishing/i.test(lens) || (parsed.charRefs.length <= 1 && parsed.itemRefs.length === 0 && /completely unpopulated/i.test(block))
+    const isMindscapeOrVfx = /void|crucible|wireframe|hologram|lightning|electric-blue|stone plating|earthen|molten ember|aura/i.test(block)
+    const isEnsemble = parsed.charRefs.length >= 3 && !isHud
+    const isPropFocus = !isHud && parsed.itemRefs.length > 0
+    const isPortraitDamage = !isHud && !parsed.isCombat && /50mm|portrait|close-up/i.test(lens) && /tear|bruise|scar|battered|scorched|trickle/i.test(block)
     let score = 0
     if (parsed.isCombat) score += 4
     if (parsed.itemRefs.length > 0) score += 3
     if (parsed.charRefs.length >= 2) score += 2
-    if (/\b(?:torn|scar|crack|shatter|damaged|crater|rubble|creature|beast|wolf|boss|monster|fang|claw)\b/i.test(block)) score += 2
-    scored.push({ id, isHud, score, num: parseInt(id.replace(/\D/g, ''), 10) })
+    if (/\b(?:torn|scar|crack|shatter|damaged|crater|rubble|creature|beast|wolf|boss|monster|fang|claw|disarmed|severed)\b/i.test(block)) score += 2
+    items.push({
+      id,
+      num: parseInt(id.replace(/\D/g, ''), 10),
+      zone,
+      itemKey: parsed.itemRefs.join('|'),
+      isHud,
+      isEstablishing,
+      isMindscapeOrVfx,
+      isEnsemble,
+      isPropFocus,
+      isPortraitDamage,
+      isCombat: parsed.isCombat,
+      score
+    })
   }
-  const hudPick = scored.filter(s => s.isHud).slice(0, 2)
-  const used = new Set(hudPick.map(s => s.id))
-  const hardPick = scored
-    .filter(s => !used.has(s.id))
-    .sort((a, b) => b.score - a.score || a.num - b.num)
-    .slice(0, Math.max(0, limit - hudPick.length))
-  return [...hardPick, ...hudPick].sort((a, b) => a.num - b.num).map(s => s.id)
+  items.sort((a, b) => a.num - b.num)
+  const batchCount = Math.max(1, Math.ceil(items.length / 24))
+  const limit = explicitLimit || Math.min(30, Math.max(12, Math.ceil((batchCount * 3) / FLOW_WAVE_SIZE) * FLOW_WAVE_SIZE))
+
+  const picked = []
+  const used = new Set()
+  const addPick = candidate => {
+    if (!candidate || used.has(candidate.id) || picked.length >= limit) return false
+    used.add(candidate.id)
+    picked.push(candidate)
+    return true
+  }
+
+  // Guarantee per-batch coverage across EVERY 24-scene batch (3 diverse archetypes per batch)
+  const perBatch = Math.max(1, Math.floor(limit / batchCount))
+  for (let b = 0; b < batchCount; b++) {
+    const batchItems = items.slice(b * 24, (b + 1) * 24)
+    if (batchItems.length === 0) continue
+    let batchAdded = 0
+    const pickBest = pred => {
+      if (batchAdded >= perBatch || picked.length >= limit) return false
+      const cand = batchItems
+        .filter(s => !used.has(s.id) && pred(s))
+        .sort((a, b2) => b2.score - a.score || a.num - b2.num)[0]
+      if (addPick(cand)) {
+        batchAdded++
+        return true
+      }
+      return false
+    }
+    // Priority archetypes within each batch: (1) HUD or distinct prop, (2) Mindscape/VFX or ensemble, (3) hardest combat/portrait/establishing
+    if (b === 0 || b === batchCount - 1) pickBest(s => s.isHud)
+    pickBest(s => s.isMindscapeOrVfx && !s.isHud)
+    pickBest(s => s.isEnsemble)
+    pickBest(s => s.isPropFocus)
+    pickBest(s => s.isCombat)
+    pickBest(s => s.isPortraitDamage)
+    pickBest(s => s.isEstablishing)
+    while (batchAdded < perBatch && picked.length < limit) {
+      if (!pickBest(() => true)) break
+    }
+  }
+
+  // Fill any remaining Wave-of-6 rounding slots with highest-scoring unpicked scenes spread across the episode
+  if (picked.length < limit) {
+    const remaining = items.filter(s => !used.has(s.id)).sort((a, b) => b.score - a.score || a.num - b.num)
+    for (const s of remaining) {
+      if (picked.length >= limit) break
+      addPick(s)
+    }
+  }
+
+  return picked.sort((a, b) => a.num - b.num).map(s => s.id)
 }
 
 function main() {
@@ -196,7 +264,7 @@ function main() {
   const matrixText = fs.readFileSync(matrixPath, 'utf8')
   const targetIds = sceneSpec
     ? parseTargetSceneIds(sceneSpec)
-    : selectDiagnosticSceneIds(matrixText, 12)
+    : selectDiagnosticSceneIds(matrixText)
   if (targetIds.length === 0) {
     console.error('[ERROR] No valid scene IDs parsed.')
     process.exit(1)

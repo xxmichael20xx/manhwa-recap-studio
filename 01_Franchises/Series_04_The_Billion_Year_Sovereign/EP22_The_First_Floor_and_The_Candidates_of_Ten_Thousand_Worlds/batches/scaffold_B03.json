@@ -1,0 +1,471 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Commander Han Feng",
+      "Jiangnan Transit Plaza Morning",
+      "Tactical Spirit Spectrometer"
+    ],
+    "item_refs": [
+      "Tactical Spirit Spectrometer"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Stepping beside the armored barrier, Commander Han Feng draws his olive-drab spirit spectrometer and snaps its silver toggles toward the crossroadsâ€”only to stiffen in cold shock as the glowing orange vacuum tube gutters sharply downward instead of flaring!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_050",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Tactical Spirit Spectrometer"
+    ],
+    "item_refs": [
+      "Tactical Spirit Spectrometer"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Across the spectrometer's off-white analog dial, the needle pins hard backward against zero! Every previous calamity pushed that sensor past breaking, yet right now the gauge tracks ambient spirit energy draining steadily out of Jiangnan toward that white pylon.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_051",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Tactical Spirit Spectrometer",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Tactical Spirit Spectrometer",
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "\"It isn't broadcasting coordinatesâ€”it's bleeding our city's awakened spiritual veins dry,\" Han Feng snaps darkly, holding the military spectrometer steady while Grandmaster Shen narrows grim amber eyes toward the distant spire and Wang Bao stiffens pale-faced beside the rail.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_052",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Jiangnan Transit Plaza Morning",
+      "Celestial Star Astrolabe",
+      "Tactical Spirit Spectrometer",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Celestial Star Astrolabe",
+      "Tactical Spirit Spectrometer",
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Stepping swiftly forward beside Han Feng's raised dark sensor box, Jiang Qingxue lifts her Celestial Star Astrolabe cleanly into bright daylightâ€”and freezes as its rotating silver rings lock rigid mid-turn, flashing sharp red warning lines straight back from the pylon!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_053",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Jiangnan Transit Plaza Morning",
+      "Celestial Star Astrolabe"
+    ],
+    "item_refs": [
+      "Celestial Star Astrolabe"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "\"Hold every strike!\" Qingxue orders sharply, lowering her frozen brass astrolabe an inch while thin frost mist coils tight around her palm. \"That pylon isn't an outer-realm invasion wedgeâ€”it is bound straight into the Tribunal's ninety-nine-day reset law!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_054",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Wang Bao",
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Jiangnan Transit Plaza Morning",
+      "Celestial Star Astrolabe",
+      "Tactical Spirit Spectrometer"
+    ],
+    "item_refs": [
+      "Celestial Star Astrolabe",
+      "Tactical Spirit Spectrometer"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Beside Qingxue's glowing astrolabe and Han Feng's humming spectrometer, Grandmaster Shen eases slowly back from his forward guard while Wang Bao stares outward in shock: \"Waitâ€”you mean we have to stand back and watch that pillar drain Jiangnan untouched?!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_055",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Celestial Star Astrolabe",
+      "Tactical Spirit Spectrometer",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Celestial Star Astrolabe",
+      "Tactical Spirit Spectrometer",
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "\"Attacking that spire risks shattering the contract and accelerating the ninety-nine-day reset ahead of schedule,\" Qingxue replies quietly, keeping her astrolabe steady as Han Feng lowers his silent spectrometer beside Shen. \"Only Lu Chen upstairs can shut it down.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_056",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Standing silent flank watch on either side of the humming white-marble spireâ€”one guardian unblemished, the other still scarred deeply across its chestâ€”both Tribunal Marble Sentinels lock Jiangnan's central intersection behind cold higher-dimension authority as the planetary drain ticks steadily onward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_057",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Jiang Qingxue",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in bureau.command room.",
+    "narrative_sync": "Minutes later inside the subterranean Defense Council war room, Han Feng and Jiang Qingxue stand beside the curved glass console with their field devices safely stowed away, cool cyan hologram rings lighting Grandmaster Shen's grave expression across the steel chamber.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_058",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Commander Han Feng",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in bureau.command room.",
+    "narrative_sync": "Bracing both gloved hands firmly along the cold steel console rail, Han Feng locks down Jiangnan's outer grid: \"Evacuate five kilometers around Transit Plaza and raise triple armored cordons immediatelyâ€”nobody fires even a single warning round near that marble spire.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_059",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Commander Han Feng",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in bureau.command room.",
+    "narrative_sync": "Grandmaster Shen nods decisively beside the glowing orbital chart, amber eyes steady beneath crisp white ceiling strips. \"Every martial guild patrol answers directly to your channel, Han Feng. We seal every avenue tight and keep panic off the streets.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_060",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in bureau.command room.",
+    "narrative_sync": "Standing straight beside the tactical table while pale frost mist gathers lightly along her open palm, Jiang Qingxue lifts cold ice-blue eyes straight toward the glowing planetary display tracking Earth's silent ninety-nine-day countdown far above the noon clouds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_061",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in bureau.command room.",
+    "narrative_sync": "\"Even without our sovereign shield, Blue Star will not crumble,\" Qingxue vows evenly before Han Feng and Grandmaster Shen. \"We will hold every city and leyline intact down here until Lu Chen tears his way straight through the Trial.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_062",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor one.",
+    "narrative_sync": "Far above Blue Star's blue stratosphere inside pure white starlight haze, reality cuts back to Floor One of the Higher-Dimension Ascension Tribunalâ€”a vast circular sunken white-marble combat arena ringed by twelve towering featureless marble pillars and glowing silver boundary lines.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_063",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Mu Liuli",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Inside the quiet marble ring, Equal Footing locks every candidate's power strictly to Stratum Oneâ€”leaving Lu Chen, the thin drying cut still visible along his left cheek, squared off between two apex fighters from ten thousand competing worlds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_064",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Shaking off his earlier stagger near the outer silver line, towering Zhan Kuo plants iron-toed boots wide across white marble and slams both cloth-wrapped fists together with a heavy ring, bronze forearms gleaming under fierce amber eyes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_065",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "\"Stop treating Iron Bone fighters lightly!\" Zhan Kuo bellows across the ring, lunging forward low in a thunderous charge with his heavy wrapped right fist cocked tightly behind one riveted gunmetal shoulder plate toward Lu Chen's ribs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_066",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Driving straight in with a furious iron-fist barrage at Stratum One pace, Zhan Kuo unleashes rapid overlapping hooksâ€”while Lu Chen slips his left heel half a step sideways, letting the lead bronze knuckles whistle cleanly past his hoodie!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_067",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Compressed wind explodes outward off Zhan Kuo's missed cross-hook, splitting fine silver-lit fractures straight across the white-marble tiles behind Lu Chenâ€”yet Earth's sovereign holds completely upright inside close range, reading every shifting muscle along Zhan Kuo's bare bronze forearms.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_068",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mu Liuli",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor one.",
+    "narrative_sync": "That split-second gap snaps shut as Mu Liuli glides smoothly in from the opposite flank! Stepping lightly across the stone in deep-blue martial boots, the Azure Tide fighter whips both sheer azure sleeves outward, gathering rushing deep-blue tide rings!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_069",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mu Liuli",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor one.",
+    "narrative_sync": "Mu Liuli snaps her right palm forward in a sweeping crescent of pressurized azure water-tide energy, hurling a curved surging wave straight across Lu Chen's open back flank to cut off every retreat route toward the center ring!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_070",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Caught squarely inside a tight Stratum-One pincerâ€”Zhan Kuo's hammering iron left punch surging from the front while Mu Liuli's sweeping water-tide arc closes fast from behindâ€”Lu Chen narrows calm golden-flecked eyes without raising a single shred of defensive aura!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_071",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Pivoting cleanly onto one white sneaker toe, Lu Chen drops smoothly beneath Zhan Kuo's whistling bronze elbow by the exact breadth of one thread, using pure Dao footwork to angle straight out of the tightening crossfire pocket.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_072",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Lu Chen's razor-thin low slip leaves only empty air inside the pincer centerâ€”so Mu Liuli's sweeping azure water-tide arc slams squarely into Zhan Kuo's outstretched iron forearm, bursting swirling white steam straight across the cracked white-marble floor!",
+    "locked_state_clauses": []
+  }
+]

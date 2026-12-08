@@ -14,6 +14,7 @@ description: High-CTR 16:9 YouTube thumbnail and badge engine. Enforces 3 Master
 ## 2. Episode 1 Master Thumbnail Generation (3 Mandatory 16:9 Archetypes)
 When generating thumbnails for Episode 1 (or upon explicit override):
 1. **Mandatory Vault Reference Plate Binding:** Never use generic text face descriptions. Pass `ImagePaths` pointing directly to `character_vault/` plates for the Protagonist, Antagonist, and Boss.
+   - **Google Flow Copy-Paste Deck:** Always emit a ready-to-paste XML `<scene>` Markdown deck (`Downloads/<Series>_PartX_Thumbnails_Deck.md` + `UserFacing: true` Artifact card) with `TARGET COLLECTION`, `character_refs="..."`, `item_ref="..."`, and exact `@{Entity Name}` tokens for all 3 High-CTR archetypes.
 2. **The 3 Visual Storytelling Variants (`1920x1080`, `<2MB` MozJPEG, 100% Textless Base Artwork):**
    - **Variant A (`01_Thumbnail_Concept_A.jpg` — Split Transformation):** Left 45% humble underdog in shadows vs. Right 55% awakened Sovereign with signature mana runes and shattered relic.
    - **Variant B (`01_Thumbnail_Concept_B.jpg` — Proctor/Scion Panic):** Foreground low-angle close-up on horrified antagonist/examiner in cold sweat as testing crystal/weapon shatters; background unbothered protagonist.

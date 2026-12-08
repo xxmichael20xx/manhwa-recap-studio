@@ -1,6 +1,6 @@
 # 📜 Manhwa Recap Studio — Persistent Release & Episode Ledger
 
-> **Last Synced:** `2026-12-06 16:48` via `node studio/scripts/tracker.js`  
+> **Last Synced:** `2026-12-09 01:03` via `node studio/scripts/tracker.js`  
 > **Source of Truth:** Permanent Markdown history. Deleting local `.mp4` or `images/` files will **never** remove rows logged here.
 
 ---
@@ -9,6 +9,8 @@
 
 | Series | Release / Act | Episodes | Compiled At | Published Date | Runtime | Master File | Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| `Series_11_Proficiency_Multiplier_Archmage` | Act 3 | `EP09–EP12` | 2026-12-09 00:28 | — | `02:04:19` | `Series_11_Proficiency_Multiplier_Archmage_Act3_Master_20261209_0027_1080p.mp4` | — |
+| `Series_14_Crown_Fall_Bare_Handed_Overlord` | Act 1 | `EP01–EP03` | 2026-12-07 01:32 | — | `02:02:10` | `Series_14_Crown_Fall_Bare_Handed_Overlord_Act1_Master_20261207_0130_1080p.mp4` | — |
 | `Series_04_The_Billion_Year_Sovereign` | Act 6 | `EP21–EP25` | 2026-12-05 12:37 | — | `02:22:09` | `Series_04_The_Billion_Year_Sovereign_Act6_Master_20261205_1236_1080p.mp4` | — |
 | `Series_10_Consecutive_Hit_Resonance` | Act 2 | `EP05–EP08` | 2026-12-04 11:11 | — | `01:54:24` | `Series_10_Consecutive_Hit_Resonance_Act2_Master_20261204_1111_1080p.mp4` | — |
 | `Series_11_Proficiency_Multiplier_Archmage` | Act 2 | `EP05–EP08` | 2026-11-29 21:48 | — | `02:00:44` | `Series_11_Proficiency_Multiplier_Archmage_Act2_Master_20261129_2147_1080p.mp4` | — |
@@ -107,3 +109,10 @@
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP06` | 144 | 2026-11-29 16:40 | 2026-11-29 17:06 | `00:30:40` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP07` | 181 | 2026-11-29 18:52 | 2026-11-29 19:02 | `00:29:35` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP08` | 152 | 2026-11-29 21:15 | 2026-11-29 21:25 | `00:30:14` | **Compiled** |
+| `Series_11_Proficiency_Multiplier_Archmage` | `EP09` | 120 | 2026-12-07 14:20 | 2026-12-07 14:22 | `00:28:53` | **Compiled** |
+| `Series_11_Proficiency_Multiplier_Archmage` | `EP10` | 120 | 2026-12-08 12:39 | 2026-12-08 12:47 | `00:29:59` | **Compiled** |
+| `Series_11_Proficiency_Multiplier_Archmage` | `EP11` | 120 | 2026-12-08 16:11 | 2026-12-08 16:19 | `00:32:17` | **Compiled** |
+| `Series_11_Proficiency_Multiplier_Archmage` | `EP12` | 120 | 2026-12-08 23:50 | 2026-12-09 00:04 | `00:33:09` | **Compiled** |
+| `Series_14_Crown_Fall_Bare_Handed_Overlord` | `EP01` | 144 | 2026-12-07 01:09 | 2026-12-07 01:12 | `00:37:18` | **Compiled** |
+| `Series_14_Crown_Fall_Bare_Handed_Overlord` | `EP02` | 144 | 2026-12-07 01:24 | 2026-12-07 01:26 | `00:36:55` | **Compiled** |
+| `Series_14_Crown_Fall_Bare_Handed_Overlord` | `EP03` | 192 | 2026-12-07 00:49 | 2026-12-07 00:53 | `00:47:57` | **Compiled** |

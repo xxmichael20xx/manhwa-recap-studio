@@ -644,6 +644,17 @@ for (let i = 0; i < sceneIds.length; i++) {
         : (propEnt?.dna || propEnt?.visual_dna || propEnt?.description || canonicalName)
       ).replace(/^@\{[^}]+\},\s*/, '').trim().replace(/\.$/, '')
       const propOverride = PromptDnaCompiler.applyPropTimelineOverride(rawPropDna, propIdKey, sceneNum, activeTimelineOverrides)
+      const propDmgState = entityStates[propIdKey]?.attire_damage
+      const propAttireLex = propEnt?.state_lexicon?.attire_damage
+      if (propDmgState && propAttireLex) {
+        const dmgKeys = Array.isArray(propDmgState) ? propDmgState : [propDmgState]
+        for (const dk of dmgKeys) {
+          const appendStr = propAttireLex[dk]?.dna_append
+          if (appendStr && !propOverride.dna.toLowerCase().includes(appendStr.toLowerCase())) {
+            propOverride.dna = propOverride.dna ? `${propOverride.dna}, ${appendStr}` : appendStr
+          }
+        }
+      }
       if (propOverride.layer4Append) {
         sheathedLayer4Appends.push({ token: canonicalToken, append: propOverride.layer4Append })
       }
@@ -685,6 +696,7 @@ for (let i = 0; i < sceneIds.length; i++) {
 
   const heldWeaponProps = handheldProps
     .filter(hp => WEAPON_NAME_REGEX.test(hp.name))
+  const emittedPropDnaTokens = new Set()
 
   const buildWeaponGripClause = (weaponProps, actText = '', includeAnchor = false, lensStr = '') => {
     const formatProp = hp => includeAnchor && hp.overriddenDna
@@ -811,7 +823,7 @@ for (let i = 0; i < sceneIds.length; i++) {
   }
 
   const boundHandheldTokens = new Set()
-  const isRingOrWearable = name => /\b(?:ring|signet|amulet|pendant|bracelet|necklace|circlet|crown|medallion|brooch|pin|badge|crest|insignia)\b/i.test(name)
+  const isRingOrWearable = name => /\b(?:ring|signet|amulet|pendant|bracelet|necklace|circlet|crown|medallion|brooch|pin|badge|crest|insignia|knuckle-?bands?|gauntlets?|vambraces?|gloves?|hand-?wraps?|bracers?)\b/i.test(name)
 
   for (const cToken of activeCast) {
     const cleanName = cToken.replace(/[@{}]/g, '').trim()
@@ -834,12 +846,16 @@ for (let i = 0; i < sceneIds.length; i++) {
           }
         }
         const entHeld = entityStates[ent.id]?.held_weapon
+        const seenOwnedToks = new Set()
         const ownedProps = handheldProps.filter(hp => {
-          const holderTok = propHolderMap.get(hp.token)
+          if (seenOwnedToks.has(hp.token)) return false
+          const holderTok = hp.inlineOwner ? matchCastMember(hp.inlineOwner) : propHolderMap.get(hp.token)
           if (!holderTok) return false
           const holderClean = holderTok.replace(/^@\{?|\}?$/g, '').trim().toLowerCase()
           const holderEnt = findVaultEntity(holderClean)
-          return holderClean === cleanName.toLowerCase() || (holderEnt && holderEnt.id === ent.id)
+          const isMatch = holderClean === cleanName.toLowerCase() || (holderEnt && holderEnt.id === ent.id)
+          if (isMatch) seenOwnedToks.add(hp.token)
+          return isMatch
         })
         const ownedWeapons = ownedProps.filter(hp => heldWeaponProps.includes(hp))
         const ownedNonWeapons = ownedProps.filter(hp => !heldWeaponProps.includes(hp))
@@ -861,7 +877,9 @@ for (let i = 0; i < sceneIds.length; i++) {
                   new RegExp(`(?:@\\{${hpEsc}\\}|${hpEsc})[^.?!]{0,30}\\b(?:in\\s+(?:his|her)\\s+(?:right|left|raised)?\\s*(?:hand|palm))\\b`, 'i').test(actionText)
                 )
                 const verb = isRingOrWearable(hp.name) && !isWearableHold ? 'wearing' : 'holding'
-                return hp.overriddenDna ? `${verb} ${hp.token} (${hp.overriddenDna})` : `${verb} ${hp.token}`
+                const showDna = hp.overriddenDna && !emittedPropDnaTokens.has(hp.token)
+                if (showDna) emittedPropDnaTokens.add(hp.token)
+                return showDna ? `${verb} ${hp.token} (${hp.overriddenDna})` : `${verb} ${hp.token}`
               })
               block += `, ${clauses.join(', ')}`
             }
@@ -1116,6 +1134,14 @@ for (let i = 0; i < sceneIds.length; i++) {
       .map(e => {
         let ng = typeof e.negative_guard === 'string' ? e.negative_guard.trim().replace(/\.$/, '') : ''
         if (!ng) return ''
+        if (activeCast.length > 0) {
+          ng = ng
+            .replace(/,?\s*\b(?:completely\s+unpopulated|zero\s+humans?|zero\s+hands?|zero\s+people|zero\s+characters?)\b/gi, '')
+            .replace(/,\s*,+/g, ',')
+            .replace(/^,\s*|,\s*$/g, '')
+            .trim()
+          if (!ng) return ''
+        }
         if (entityStates[e.id]?.weapon_state === 'disarmed') {
           ng = ng
             .replace(/,?\s*\bsingle\s+(?:[a-z-]+\s+)*(?:cleaver|weapon|blade|sword|axe|dagger)s?\s+only\b/gi, '')
@@ -1146,9 +1172,7 @@ for (let i = 0; i < sceneIds.length; i++) {
     } else {
       negParts.push('clean hand linework', 'distinct fingers', 'crisp pupils', 'uncloned characters')
       if (franchise.format === '16:9') negParts.push('single borderless full-bleed edge-to-edge scene filling entire 16:9 canvas')
-      if (activeCast.length >= 2 || heldWeaponProps.length > 0) {
-        negParts.push('natural two-armed human anatomy with connected wrists and shoulders')
-      }
+      negParts.push('natural two-armed human anatomy with connected wrists and shoulders')
       if (isActorGrounded) negParts.push('zero elevated seating, zero chairs, grounded directly on floor')
       if (isCombatBeat && hasCreatureActor && hasHumanActor) {
         negParts.push('opposing combat standoff across open space')

@@ -1,0 +1,417 @@
+{
+  "episodeId": "EP09_Tri_Academy_Gauntlet_and_Party_Safe_Resonance",
+  "franchiseId": "Series_10_Consecutive_Hit_Resonance",
+  "generatedAt": "2026-12-08T19:38:29.681Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_overcast",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "ronan_hale": "fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dark leather waist belt, polished black combat boots",
+    "garrett_vance": "heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots",
+    "freya_ashworth": "tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots",
+    "gideon_sterling": "tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots",
+    "isolde_mercer": "deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash",
+    "bramwell_cole": "tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots",
+    "julian_mercer": "ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots",
+    "commander_kaelen_vance": "heavy charcoal-and-crimson Ironspire Academy half-plate armor over charcoal gambeson with crimson shoulder trim, dark leather belt, armored heavy sleeves, dark armored greaves",
+    "ironspire_vanguard_cadets": "matching charcoal-and-crimson Ironspire Academy combat tunics with dark-iron shoulder pauldrons, slate tactical trousers, dark leather bracers, polished black combat boots",
+    "b_rank_iron_maw_rift_hound": "interlocking gunmetal-and-obsidian iron dorsal plates"
+  },
+  "held_props": {
+    "arcane_fang_dagger": {
+      "canonical_name": "Arcane Fang Dagger",
+      "container": null,
+      "visual_form": "ONE solitary compact 25cm dark-obsidian symmetrical double-edged spell-dagger with glowing crimson-red blade edges, glowing gold rune-inscribed central fuller, curved dark-iron crossguard, black leather-wrapped grip, and rounded dark-iron pommel, single item only, sharp black ink linework, textless artwork, clean neutral light-gray studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_tortoise_bulwark_ring": {
+      "canonical_name": "Aegis Tortoise Bulwark Ring",
+      "container": null,
+      "visual_form": "single slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes, solitary single ring only, zero turnaround sheets, zero multiple views, zero duplicate rings, zero floating oversized rings, zero gauntlets, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, sharp black ink linework, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashworth_silver_rapier": {
+      "canonical_name": "Ashworth Silver Rapier",
+      "container": null,
+      "visual_form": "ONE solitary slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller along the spine, charcoal leather-wrapped grip, and rounded silver pommel, single item only, zero duplicate swords, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashworth_rune_buckler": {
+      "canonical_name": "Ashworth Rune-Buckler",
+      "container": null,
+      "visual_form": "ONE solitary compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and central raised steel boss, single item only, zero duplicate shields, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "imperial_tier_c_solo_rift_license": {
+      "canonical_name": "Imperial Tier-C Solo Rift License",
+      "container": null,
+      "visual_form": "ONE solitary rectangular brushed-gold-and-obsidian imperial metal crest plaque embossed with a winged sword-and-rift geometric emblem and crimson wax seal border, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_ironclad_bastion_shield": {
+      "canonical_name": "Aegis Ironclad Bastion Shield",
+      "container": null,
+      "visual_form": "ONE solitary towering rectangular dark-iron-and-crimson heavy tower shield inlaid with hexagonal silver-steel deflection plates and subtle glowing ochre-gold rune rivets along the reinforced steel rim, single object centered upright on clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_006",
+      "to_scene": "IMG_007",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_009",
+      "to_scene": "IMG_012",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_009",
+      "to_scene": "IMG_012",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_015",
+      "to_scene": "IMG_016",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_015",
+      "to_scene": "IMG_016",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_015",
+      "to_scene": "IMG_019",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_018",
+      "to_scene": "IMG_019",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_018",
+      "to_scene": "IMG_019",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_015",
+      "to_scene": "IMG_022",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_021",
+      "to_scene": "IMG_024",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_022",
+      "to_scene": "IMG_024",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_031",
+      "to_scene": "IMG_033",
+      "holder_id": "commander_kaelen_vance",
+      "prop_token": "@{Aegis Ironclad Bastion Shield}"
+    },
+    {
+      "from_scene": "IMG_034",
+      "to_scene": "IMG_035",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_034",
+      "to_scene": "IMG_035",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_034",
+      "to_scene": "IMG_035",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_034",
+      "to_scene": "IMG_035",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_040",
+      "to_scene": "IMG_041",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_040",
+      "to_scene": "IMG_041",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_043",
+      "to_scene": "IMG_044",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_045",
+      "to_scene": "IMG_047",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_045",
+      "to_scene": "IMG_047",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_047",
+      "to_scene": "IMG_053",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_056",
+      "to_scene": "IMG_062",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_059",
+      "to_scene": "IMG_062",
+      "holder_id": "commander_kaelen_vance",
+      "prop_token": "@{Aegis Ironclad Bastion Shield}"
+    },
+    {
+      "from_scene": "IMG_063",
+      "to_scene": "IMG_065",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_067",
+      "to_scene": "IMG_068",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_066",
+      "to_scene": "IMG_071",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_073",
+      "to_scene": "IMG_077",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_080",
+      "holder_id": "commander_kaelen_vance",
+      "prop_token": "@{Aegis Ironclad Bastion Shield}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_082",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_081",
+      "to_scene": "IMG_082",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_081",
+      "to_scene": "IMG_082",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_081",
+      "to_scene": "IMG_085",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_086",
+      "to_scene": "IMG_087",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_086",
+      "to_scene": "IMG_087",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_086",
+      "to_scene": "IMG_087",
+      "holder_id": "commander_kaelen_vance",
+      "prop_token": "@{Aegis Ironclad Bastion Shield}"
+    },
+    {
+      "from_scene": "IMG_093",
+      "to_scene": "IMG_104",
+      "holder_id": "commander_kaelen_vance",
+      "prop_token": "@{Aegis Ironclad Bastion Shield}"
+    },
+    {
+      "from_scene": "IMG_088",
+      "to_scene": "IMG_108",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_107",
+      "to_scene": "IMG_108",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_107",
+      "to_scene": "IMG_108",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_107",
+      "to_scene": "IMG_108",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 1,
+        "to_scene": 3,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "b_rank_iron_maw_rift_hound",
+        "from_scene": 54,
+        "to_scene": 57,
+        "state": "shattered_iron_jaw",
+        "dna_append": "Hit #4 (2,500% Crit) shatters Hound #2 steel jaw plating into shattered_iron_jaw",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 70,
+        "to_scene": 79,
+        "state": "right_shoulder_slash",
+        "dna_append": "wearer's own torn jagged right shoulder sleeve and intact left sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 80,
+        "to_scene": 80,
+        "state": "right_shoulder_slash",
+        "dna_append": "wearer's own torn jagged right shoulder sleeve and intact left sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 81,
+        "to_scene": 120,
+        "state": "right_shoulder_slash",
+        "dna_append": "wearer's own torn jagged right shoulder sleeve and intact left sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [
+      {
+        "entity_id": "commander_kaelen_vance",
+        "from_scene": 105,
+        "to_scene": 120,
+        "state": "collapsed_ground",
+        "dna_append": "collapsed low on the ground floor",
+        "strip_patterns": [
+          "proud upright posture with raised chin",
+          "proud upright posture",
+          "standing tall",
+          "standing command",
+          "upright posture"
+        ],
+        "force_grounded_camera": true
+      }
+    ],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "aegis_ironclad_bastion_shield",
+        "from_scene": 105,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

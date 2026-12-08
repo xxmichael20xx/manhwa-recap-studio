@@ -217,6 +217,33 @@
     - **Role:** Faceted crimson-and-gold celestial jade core crystal that shatters upon Xuan Ming's death to transmit Blue Star's exact spatial coordinates to the Three-Thousand-Star Celestial Court.
     - **DNA Prompt:** `@{Astral Soul Beacon}, single elongated diamond-faceted crimson-and-gold celestial jade core crystal with hair-thin golden constellation filigree and glowing scarlet inner starlight pulse, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16`
 
+37. **Higher-Dimension Antagonist: Tribunal Herald Wen Jue (审庭使·闻绝)** — *EP21*
+    - **Role:** First Herald of the Higher-Dimension Ascension Tribunal; descends the `@{White-Marble Ascension Stairway}` onto Qindu to deliver the Ascension Summons and enforce the Equal Footing Law with his `@{Tribunal Equalisation Bell}`.
+    - **Cultivation Base:** Ascension Tier II — Stratum 1 (Ascension Initiate; 1 Stratum = 1,000,000,000 Years of condensed Dao)
+    - **DNA Prompt:** `@{Tribunal Herald Wen Jue}, 35-year-old tall serene higher-dimension tribunal herald, lean upright build, close-cropped snow-white hair, pale silver-grey eyes with faint white halo rings around the irises, smooth expressionless calm face, seamless pearl-white high-collared tribunal robe with fine brushed-silver geometric seam lines, wide flowing white sleeves, slim silver-white waist sash, white cloth boots, thin floating silver halo ring behind head, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16`
+
+38. **Tribunal Construct: Tribunal Marble Sentinel (审庭石卫)** — *EP21* (`"kind": "creature"`)
+    - **Role:** Faceless six-metre white-marble guardian constructs escorting the Herald; two remain stationed over Qindu after Lu Chen ascends.
+    - **Cultivation Base:** Ascension Tier II — Stratum 1 (Construct Enforcer)
+    - **DNA Prompt:** `@{Tribunal Marble Sentinel}, towering 6-metre faceless humanoid white-marble guardian construct, smooth featureless oval marble head with single vertical glowing silver slit, broad squared marble shoulders, segmented white-marble limbs veined with thin glowing silver seams, two bare three-fingered marble fists, zero weapons, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16`
+
+39. **Trial Relics, Monolith & Zones (EP21):**
+    - `@{Ascension Summons Token}` (`placement: "handheld"`, `owner: lu_chen`): single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base.
+    - `@{Tribunal Equalisation Bell}` (`placement: "handheld"`, `owner: tribunal_herald_wen_jue`): single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper.
+    - `@{White-Marble Ascension Stairway}` (`placement: "stationary"`): endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air.
+    - `@{Higher-Dimension Ascension Tribunal}` (`sky.ascension_tribunal`): endless rows of massive featureless white-marble pillars on a seamless white-marble floor floating above Earth's curved blue stratosphere in pure white starlight haze — silver accents only, zero gold (visually distinct from the gilded `@{Astral Throne Citadel}`).
+    - `@{Qindu Collegiate Stadium Daylight}` (`stadium.clean_arena_daylight`): Qindu athletic stadium at bright noon — red track, green turf, brushed-steel proctor podium, metal bleachers, floodlights switched off.
+
+40. **Floor 1 Rival Candidates, Reset Pylon & Arena (EP22):**
+    - `@{Mu Liuli}` (`kind: "character"`): 24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, sleeveless fitted deep-azure high-collared martial tunic with pale seafoam-cyan trim, long flowing sheer azure water-silk forearm sleeves, pleated dark-navy split martial skirt over black combat leggings, dark-blue soft-soled martial boots.
+    - `@{Zhan Kuo}` (`kind: "character"`): 28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, faint metallic bronze-iron sheen along forearms, sleeveless dark-iron reinforced martial vest with riveted gunmetal shoulder plates, bare muscular arms wrapped in charcoal cloth wrist bindings, heavy slate-grey combat trousers, iron-toed black leather boots.
+    - `@{Samsara Reset Pylon}` (`placement: "stationary"`): single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire.
+    - `@{Tribunal Floor One Arena}` (`sky.tribunal_floor_one`): vast circular sunken white-marble combat arena inside the Higher-Dimension Ascension Tribunal, concentric thin glowing silver-white boundary rings etched into seamless white-marble floor, twelve towering featureless white-marble pillars ringing the perimeter, pure white starlight haze overhead, zero gold.
+
+41. **Floor 2 Tribunal Warden & Judicial Dais (EP23):**
+    - `@{Tribunal Warden Shi Hong}` (`kind: "character"`): 42-year-old tall austere higher-dimension tribunal warden (Tier III — Stratum 3), angular sharp jawline, swept-back iron-silver hair to nape, cold piercing pale-silver eyes with twin concentric white halo rings, severe unyielding expression, heavy slate-white high-collared Tribunal Warden coat-robe with structured silver-trimmed pauldrons, layered platinum-silver chest sash with three horizontal Stratum-bar inlays, wide cuffed sleeves, dark-silver belted waist, white-and-silver tribunal boots, triple-ringed silver halo floating behind head.
+    - `@{Tribunal Floor Two Dais}` (`sky.tribunal_floor_two`): elevated terraced white-marble judicial dais inside the Higher-Dimension Ascension Tribunal, three wide stepped marble tiers rising toward a silver-rimmed central adjudicator platform, flanked by curved tiered white-marble spectator galleries and tall featureless white-marble pillars in pure white starlight haze, zero gold.
+
 ---
 
 ## 🎭 The Identity Engine: The Double-Blind System
@@ -249,7 +276,7 @@
 * **Episode 03 (Upcoming — Climax of Arc 1):** *The Campus Lockdown & The Impostor Sovereign*
   * Fallout on Qindu University track: Han Feng's fried spectrometer data and Jiang Qingxue's astrolabe trace confirm Rank #1 was physically on campus when the Stele chimed. A rogue prodigy claims to be 'Xiao Yao's' disciple to extort the university, leading to a decisive campus face-slap that concludes Arc 1.
 
-### 📦 Arc 2: The Global Manhunt & The Jiangnan Syndicate War (Episodes 4–7 / Feature Mega-Cut EP04)
+### 📦 Arc 2: The Global Manhunt & The Jiangnan Syndicate War (Episode 04 / Feature Mega-Cut EP04)
 * **Episode 04 (Arc 2 Grand Omnibus Feature — 24 Batches / 576 Scenes):** *The Jiangnan Syndicate War & The Fall of the Gu Zaibatsu*  
   * **Act I (Batches 01–04):** Morning after the campus lockdown. Lu Chen and Wang Bao need $50,000 credits for spirit-laboratory tuition. Lu Chen pulls an introductory beginner @{Primordial Dust-Cleansing Qi Pill} from his idle simulator inventory. Jiang Qingxue searches campus with her astrolabe.
   * **Act II (Batches 05–09):** Downtown at the Jiangnan Celestial Pavilion, Master Yan discovers the pill's 100% primordial purity. A frantic bidding war between oligarchs and Jiang Qingxue reaches an astronomical 6 Billion credits.
@@ -285,7 +312,7 @@
 
 ---
 
-## 🌌 Season 2 Narrative Arcs (Episodes 16–20)
+## 🌌 Season 2 Narrative Arcs (Episodes 16–25)
 
 ### 📦 Arc 5: The Astral Invasion & The Three-Thousand-Star Court (Episodes 16–20)
 * **Why the Outer Realm Invades Now:**  
@@ -298,6 +325,35 @@
   * Three Outer-Realm Star-Generals (`600M–750M Years`) breach the lunar perimeter. Blue Star's united cultivators hold the lower line while Lu Chen intercepts the flagship formation.
 * **Episode 19–20 (Arc 5 Climax):** *The Celestial Court Arbiter & The Billion-Year Reckoning*
   * A 900-Million-Year Court Arbiter descends to purge Blue Star; Lu Chen unleashes 100% of his One-Billion-Year Primordial Authority across the void, turning the hunters into prey.
+  * **EP20 Cliffhanger (Canon Lock — `EP20 IMG_095–114`):** With the `@{Heaven-Earth Golden Stele}` etched `[BLUE STAR SOVEREIGNTY SEALED — ETERNAL PEACE]`, Lu Chen's simulator flashes `[WARNING: OUTER-REALM SEAL DETECTED BY HIGHER-DIMENSION ASCENSION TRIBUNAL]`, featureless white-marble Tribunal pillars take shape above Earth's stratosphere, the simulator unlocks `[ASCENSION TIER II: UNLOCKED]`, and issues `[HIGHER REALM ASCENSION TRIAL — 100 DAYS REMAINING]`. Lu Chen: *"I'm ready for the next floor."*
+
+### 📦 Arc 6: The Higher-Dimension Ascension Trial (Episodes 21–25 / Season 2 Part 2 — Discrete Act)
+* **Release Cadence:** Discrete Act upload (`(Part 1)` / `(Part 2)` / `(Complete)` with `PART X` badges, `Covers Episodes 21 - 25`). Per-episode `.srt` runtime floor: **`120 mins / 5 episodes = 24m`**. Format stays locked to **`9:16` (`1080x1920`)** and the Modern 2025 Urban Cultivation style.
+* **Why the Tribunal Summons Now:**  
+  The `@{Primordial Sovereign Decree Seal}` Lu Chen stamped across Blue Star in EP20 is, by Higher-Dimension law, an *unauthorised sovereignty seal*. The **Higher-Dimension Ascension Tribunal**—the adjudicating court above every Outer Realm, including the fallen Three-Thousand-Star Court—governs any world whose apex reaches the Tier I ceiling of 1,000,000,000 Years. *Heavenly Dao: Infinite Samsara* was the Tribunal's own candidate-incubation engine; Lu Chen maxing Tier I and sealing a world triggers a mandatory Ascension Trial.
+* **The Samsara Reset Law (Arc Stakes):**  
+  A world whose apex refuses or fails the Trial is *returned to Samsara*: the Tribunal rewinds it to its pre-convergence mortal baseline—every citizen's cultivation years, the tenfold planetary expansion, and every awakened leyline erased. Jiang Qingxue, Ye Xingchen, Commander Han Feng, Grandmaster Shen, Marshal Lei Gang, and Wang Bao all stand to lose everything they became since EP01.
+* **Ascension Tier Scale (Dao Strata — World-Native Readouts, Zero RPG Stats):**
+  * **Tier I — Mortal-Realm Apex:** up to `1,000,000,000 Years` (Lu Chen = Tier I absolute peak; every Arc 1–5 invariant still holds below this ceiling).
+  * **Tier II — Ascension Initiate:** measured in **Dao Strata** (`1 Stratum = 1,000,000,000 Years` of condensed Dao). Tribunal Heralds & Marble Sentinels: **Stratum 1**.
+  * **Tier III — Tribunal Warden:** Strata 3–5.
+  * **Tier IV — Tribunal Chief Justice:** Stratum 9.
+  * **Lu Chen's Sealed Tier II Archive:** the simulator kept idling beyond Tier I in a sealed archive (`EP20 IMG_108`). Each Trial floor Lu Chen clears releases exactly **one Stratum** from that archive—his comprehension is already complete, but his usable output climbs floor by floor.
+* **The Equal Footing Law (Core Arc Mechanic):** Inside Tribunal jurisdiction, every toll of the examiner's `@{Tribunal Equalisation Bell}` locks every cultivator in range to the examiner's own Stratum. Raw years stop deciding fights; **one billion years of Dao comprehension, reading, and technique** decide them instead. Lu Chen stays the apex mind on every floor—but for the first time he can be touched.
+* **Episode 21 (Arc 6 Premiere):** *The Ascension Summons & The White-Marble Tribunal*
+  * **Beat 1 — 100 Days (Cold Open):** Noon in `dorm.402_daylight`; the `[HIGHER REALM ASCENSION TRIAL — 100 DAYS REMAINING]` countdown ticks on the `@{Heavenly Dao Simulator Interface}`. Featureless white-marble pillars hang visibly above Earth's daylight sky; Marshal Lei Gang's bunker sensors read a stationary higher-orbit gravity mass.
+  * **Beat 2 — The Descent:** The `@{White-Marble Ascension Stairway}` lowers from the `@{Higher-Dimension Ascension Tribunal}` onto the turf of `@{Qindu Collegiate Stadium Daylight}`. `@{Tribunal Herald Wen Jue}` descends flanked by two `@{Tribunal Marble Sentinel}` constructs while Commander Han Feng, Grandmaster Shen, Jiang Qingxue, and Wang Bao hold the stadium perimeter.
+  * **Beat 3 — The Summons & The Stakes:** Wen Jue presents the `@{Ascension Summons Token}` and recites the Samsara Reset Law. One toll of the `@{Tribunal Equalisation Bell}` demonstrates the cost: Jiang Qingxue's frost mist dies in her palm and Han Feng's talisman goes dark—every cultivator in the stadium is locked to Stratum-equal footing, Lu Chen included.
+  * **Beat 4 — The Equal-Footing Test:** Wen Jue tests the candidate. Denied raw output, Lu Chen reads the bell's toll rhythm, turns a Marble Sentinel's marble fist into its twin's chest, and takes the **first wound of the series**—a thin cut across his left cheek—before pinching the bell's silver clapper still between two fingers. Global satellites broadcast the blood.
+  * **Beat 5 — Open Wound (Hook):** Wen Jue kneels: *"Candidate accepted."* The Summons Token binds to Lu Chen; the golden Decree Seal light over Blue Star dims—his sovereign authority over Earth is **suspended** while he is under Tribunal jurisdiction. Lu Chen climbs the Stairway into the white light; two Marble Sentinels stay stationed over Qindu. Final readout: `[ASCENSION TRIAL — FLOOR 1 OPEN | SAMSARA RESET: 99 DAYS]`.
+* **Episode 22:** *The First Floor & The Candidates of Ten Thousand Worlds*
+  * Inside the Tribunal, Lu Chen meets rival apex candidates from other worlds (Mu Liuli of the Azure Tide World; Zhan Kuo of the Iron Bone World). Floor 1 is a Stratum-1 elimination melee under Equal Footing; Lu Chen clears it with technique alone and releases **Stratum 1** from his archive. On Earth, the stationed Sentinels begin erecting the first Samsara Reset pylon.
+* **Episode 23:** *The Warden of the Third Stratum & The Broken Equal Footing*
+  * Tribunal Warden Shi Hong (Strata 3) rigs the floor—ringing the bell at Stratum 3 while Lu Chen holds only Stratum 1–2. Cost: Lu Chen's hoodie sleeve is torn and the Summons Token cracks. He wins by exposing the Warden's rigged toll before the candidates of ten thousand worlds.
+* **Episode 24:** *Blue Star Without Its Sovereign*
+  * The Samsara Reset pylons ignite across Jiangnan; cultivation begins draining city-wide. Jiang Qingxue (as acting regent), Ye Xingchen, Han Feng, Shen, and Lei Gang hold Blue Star without Lu Chen's authority; Wang Bao's 65-year body becomes the anchor no pylon can drain. Lu Chen sees it all through the Tribunal floor and chooses to climb faster rather than descend.
+* **Episode 25 (Arc 6 Climax):** *The Ninth Stratum & The Overruled Samsara*
+  * Tribunal Chief Justice Yuan Heng (Stratum 9) personally adjudicates the final floor. Lu Chen releases the full sealed archive, rings the Equalisation Bell back against the Chief Justice, overrules the Samsara Reset, and claims the White-Marble Ascension Stairway for Blue Star—opening the Season 3 hook of the realm *above* the Tribunal that authored the Heavenly Dao itself.
 
 ---
 
@@ -310,6 +366,11 @@
 | **Arc 3 (EP05–09)** | Jiangnan Transit Plaza / Convenience Store | Nether Behemoths (5M), Asura Blood Sovereign (450M) | Convenience store grocery bag exorcism; Hooded Sovereign legend | Crust tempered; Project Samsara & Ye Xingchen |
 | **Arc 4 (EP10–15)** | Troposphere / Jiangnan Plaza Morning | Ye Xingchen (480M) & Starfall Fleet | Identity cloak dropped; single word "Kneel"; Global Coronation | Unsealed planetary beacon alerts Outer Realm |
 | **Arc 5 (EP16)** | `sky.astral_breach` / `troposphere.stele_daylight` | `@{Vanguard Envoy Xuan Ming}` (520M) | Outer-Realm Harvester Ark & 520M Gravity Seal shattered | Dying `@{Astral Soul Beacon}` transmits Earth's coordinates to Three-Thousand-Star Court |
+| **Arc 5 (EP17–20)** | `sky.astral_throne_citadel` / `jiangnan.transit_plaza_daylight` / `dorm.402_daylight` | Star-Generals (600M–750M), `@{Celestial Court Arbiter Tai Cang}` (900M), `@{Three-Thousand-Star Emperor}` (999,999,999) | Throne Gate siege; Emperor broken; Stele etched `BLUE STAR SOVEREIGNTY SEALED` | Decree Seal flagged by Higher-Dimension Ascension Tribunal; `100 DAYS REMAINING` |
+| **Arc 6 (EP21)** | `stadium.clean_arena_daylight` / `sky.ascension_tribunal` | `@{Tribunal Herald Wen Jue}` (Tier II Stratum 1), `@{Tribunal Marble Sentinel}` ×2 | Equal Footing Law bell-lock; first wound of the series (left-cheek cut); bell clapper pinched still | Samsara Reset Law (99 days); Lu Chen's Earth authority suspended; two Sentinels stationed over Qindu |
+| **Arc 6 (EP22)** | `sky.tribunal_floor_one` / `jiangnan.transit_plaza_daylight` | `@{Mu Liuli}` (Azure Tide), `@{Zhan Kuo}` (Iron Bone) | Stratum-1 Floor 1 melee cleared with pure technique; Stratum 1 released; first two `@{Samsara Reset Pylon}` monoliths deployed | Samsara Reset (98 days); second pylon descending over Jiangnan; Floor 2 Warden waiting beyond mist |
+| **Arc 6 (EP23) [DRAFT]** | `sky.tribunal_floor_two` / `jiangnan.transit_plaza_daylight` | `@{Tribunal Warden Shi Hong}` (Tier III Stratum 3) | Warden rigs `@{Tribunal Equalisation Bell}` to Stratum 3 vs Lu Chen's Stratum 1–2; exposed before candidates of ten thousand worlds | `@{Ascension Summons Token}` cracked; left hoodie sleeve torn; Samsara pylons draining Jiangnan |
+| **Arc 6 (EP24) [DRAFT]** | `jiangnan.transit_plaza_daylight` / `sky.tribunal_floor_three` | `@{Tribunal Marble Sentinel}` ×3 (Floor 3 + Earth) | `@{Wang Bao}`'s 65-year body acts as dead-zone anchor jamming primary `@{Samsara Reset Pylon}`; `@{Lu Chen}` unlocks Stratum 3 while rejecting emergency descent | Secondary pylon orbital overdrive (`95 DAYS`); `@{Ye Xingchen}` left shoulder wounded; Lu Chen bruised ribs + torn left sleeve; Chief Justice Yuan Heng Floor 4 & 5 summons |
 
 
 ---
@@ -362,7 +423,12 @@
     "campus.perimeter_gate_daylight": "North campus perimeter security cordon of Qindu University in bright morning daylight, reinforced tungsten security barricades, Threat Bureau armored tactical command carriers, modern university brick-and-glass gatehouse under clear sunlit morning sky.",
     "starfall.penthouse_daylight": "Panoramic penthouse executive suite atop Starfall Tower in bright morning daylight, polished dark obsidian marble floors, floor-to-ceiling panoramic glass overlooking sunlit Jiangnan metropolis skyline, sleek executive furnishings and blank holographic radar terminals.",
     "jiangnan.transit_plaza_daylight": "Wide modern 2025 Jiangnan Central Transit Plaza intersection in bright morning daylight, clean multi-lane asphalt highway beneath curving elevated steel overpasses and glass pedestrian skybridge framed by contemporary flat-topped glass skyscrapers under clear sunlit sky.",
-    "sky.astral_breach": "High sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline, crisp high-key daylight contrast with crackling astral energy fissures."
+    "sky.astral_breach": "High sunlit upper troposphere split by a jagged glowing violet-and-gold cosmic spatial rift above bright white cumulus clouds and distant modern Blue Star metropolis skyline, crisp high-key daylight contrast with crackling astral energy fissures.",
+    "sky.ascension_tribunal": "Colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold.",
+    "sky.tribunal_floor_one": "Vast circular sunken white-marble combat arena inside the Higher-Dimension Ascension Tribunal, concentric thin glowing silver-white boundary rings etched into seamless white-marble floor, twelve towering featureless white-marble pillars ringing the perimeter, pure white starlight haze overhead, zero gold.",
+    "sky.tribunal_floor_two": "Elevated terraced white-marble judicial dais inside the Higher-Dimension Ascension Tribunal, three wide stepped marble tiers rising toward a silver-rimmed central adjudicator platform, flanked by curved tiered white-marble spectator galleries and tall featureless white-marble pillars in pure white starlight haze, zero gold.",
+    "sky.tribunal_floor_three": "High translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal, vast polished silver-veined white-marble floor acting as a clear scrying lens overlooking distant sunlit Blue Star below, ringed by twelve towering featureless white-marble pillars and thin silver-white resonance rings in pure white starlight haze, zero gold.",
+    "stadium.clean_arena_daylight": "Modern 2025 Qindu University athletic stadium in bright noon daylight, red synthetic running track surrounding clean green athletic turf, elevated brushed-steel proctor podium with lectern, tiered metal spectator bleachers, tall LED floodlight towers switched off under clear sunlit sky."
   }
 }
 STUDIO_BIBLE_DIRECTIVES_END -->

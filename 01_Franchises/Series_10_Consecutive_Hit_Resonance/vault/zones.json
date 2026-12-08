@@ -163,5 +163,56 @@
     "vantage_rule": "Subterranean abyssal rift perspective showing jagged obsidian spires, crackling deep-violet mana fissures, and shattered basalt bridge ledges.",
     "boundary_tags": "subterranean abyssal rift cavern, jagged obsidian spires, deep-violet mana fissures, basalt ledges",
     "compact_anchor": "subterranean abyssal rift cavern, obsidian spires, deep-violet mana fissures"
+  },
+  "b_rank_crystal_rift_depths": {
+    "id": "b_rank_crystal_rift_depths",
+    "name": "B-Rank Crystal Rift Depths",
+    "canon": "Deep subterranean B-Rank crystal rift cavern lined with towering jagged obsidian pillars, glowing violet-indigo crystal veins overhead, and fractured basalt bridge platforms.",
+    "scene_anchor": "subterranean B-Rank crystal rift cavern, jagged obsidian pillars, glowing violet-indigo crystal veins",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, deep subterranean B-Rank crystal rift cavern lined with towering jagged obsidian pillars, glowing violet-indigo crystal veins overhead, and fractured basalt bridge platforms, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/b_rank_crystal_rift_depths.jpg",
+    "elevation": "interior",
+    "lighting": "subterranean_crystal_cavern",
+    "adjacent": [
+      "b_rank_abyssal_rift",
+      "ashfall_frontier_gorge"
+    ],
+    "vantage_rule": "Subterranean crystal cavern perspective showing towering jagged obsidian pillars, glowing violet-indigo crystal veins overhead, and fractured basalt bridge platforms.",
+    "boundary_tags": "subterranean crystal rift cavern, jagged obsidian pillars, violet-indigo crystal veins, basalt bridge platforms",
+    "compact_anchor": "subterranean crystal rift cavern, obsidian pillars, violet-indigo crystal veins"
+  },
+  "imperial_frontier_registry": {
+    "id": "imperial_frontier_registry",
+    "name": "Imperial Frontier Registry",
+    "canon": "Grand high-ceilinged Imperial Frontier Registry hall with polished dark marble floor, brass-trimmed stone tribunal counters, and tall arched clerestory windows framing Astoria's distant sunlit spires.",
+    "scene_anchor": "grand marble Imperial Frontier Registry hall, brass-trimmed stone counters, arched windows framing spires",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, grand high-ceilinged Imperial Frontier Registry hall with polished dark marble floor, brass-trimmed stone tribunal counters, and tall arched clerestory windows framing distant sunlit spires, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/imperial_frontier_registry.jpg",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "astoria_placement_courtyard"
+    ],
+    "window_vantage": "tall arched clerestory windows framing Astoria's distant sunlit spires",
+    "vantage_rule": "Grand interior registry hall perspective showing polished dark marble floor, brass-trimmed stone counters, and tall arched windows framing Astoria's distant sunlit spires.",
+    "boundary_tags": "Imperial Frontier Registry hall, dark marble floor, brass-trimmed stone counters, tall arched clerestory windows",
+    "compact_anchor": "Imperial Frontier Registry hall, dark marble floor, brass counters, arched windows"
+  },
+  "tri_academy_frontier_colosseum": {
+    "id": "tri_academy_frontier_colosseum",
+    "name": "Tri-Academy Frontier Colosseum",
+    "canon": "Grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight.",
+    "scene_anchor": "open-air basalt Tri-Academy Colosseum arena, glowing barrier pylons, stepped stone tiers, indigo-crimson-gold banners",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/tri_academy_frontier_colosseum.jpg",
+    "elevation": "exterior",
+    "lighting": "day_overcast",
+    "adjacent": [
+      "imperial_frontier_registry",
+      "astoria_placement_courtyard"
+    ],
+    "vantage_rule": "Open-air circular tournament arena perspective showing cracked basalt floor, brass-and-quartz barrier pylons, stepped stone spectator tiers, and tall indigo/crimson/gold banners.",
+    "boundary_tags": "Tri-Academy Frontier Colosseum, circular basalt arena, brass-and-quartz barrier pylons, stepped spectator tiers",
+    "compact_anchor": "Tri-Academy Frontier Colosseum, basalt arena, barrier pylons, spectator tiers"
   }
 }

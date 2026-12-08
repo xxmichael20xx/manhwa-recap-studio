@@ -1,0 +1,279 @@
+{
+  "episodeId": "EP02_The_Weapon_Trap",
+  "franchiseId": "Series_14_Crown_Fall_Bare_Handed_Overlord",
+  "generatedAt": "2026-12-06T17:15:36.023Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "subterranean_workshop",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "cole_harker": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, worn grey athletic hand-wraps on both fists and forearms, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "mina_cho": "heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots",
+    "cole_harker_ep02": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "rust_wall_scavengers": "tattered charcoal hooded cloaks and dark dust-goggles",
+    "soren_vance": "deep navy-and-silver Nine-Blade Covenant long sniper coat with high asymmetric collar, dark leather archery bracer on left forearm, fitted charcoal tactical trousers, dark combat boots",
+    "darius_voss": "dark obsidian-plated Nine-Blade Covenant sleeveless armor vest over charcoal compression sleeves, heavy dark steel gauntlets, dark reinforced combat trousers, armored boots"
+  },
+  "held_props": {
+    "cracked_iron_ring": {
+      "canonical_name": "Cracked Iron Ring",
+      "container": null,
+      "visual_form": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "runic_obsidian_knuckle_bands": {
+      "canonical_name": "Runic Obsidian Knuckle-Bands",
+      "container": null,
+      "visual_form": "single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "gale_piercer_recurve_bow": {
+      "canonical_name": "Gale-Piercer Recurve Bow",
+      "container": null,
+      "visual_form": "single solitary sleek silver-and-obsidian composite recurve warbow with glowing pale-white wind-rune limbs and taut pale energy bowstring, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "binding_curse_katana": {
+      "canonical_name": "Binding Curse Katana",
+      "container": null,
+      "visual_form": "single solitary jagged dark-obsidian odachi katana with pulsing violet curse-chain runes etched along the flat of the blade and a black cord-wrapped hilt, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_028",
+      "to_scene": "IMG_029",
+      "holder_id": "soren_vance",
+      "prop_token": "@{Gale-Piercer Recurve Bow}"
+    },
+    {
+      "from_scene": "IMG_034",
+      "to_scene": "IMG_037",
+      "holder_id": "darius_voss",
+      "prop_token": "@{Binding Curse Katana}"
+    },
+    {
+      "from_scene": "IMG_039",
+      "to_scene": "IMG_041",
+      "holder_id": "darius_voss",
+      "prop_token": "@{Binding Curse Katana}"
+    },
+    {
+      "from_scene": "IMG_044",
+      "to_scene": "IMG_045",
+      "holder_id": "darius_voss",
+      "prop_token": "@{Binding Curse Katana}"
+    },
+    {
+      "from_scene": "IMG_047",
+      "to_scene": "IMG_049",
+      "holder_id": "darius_voss",
+      "prop_token": "@{Binding Curse Katana}"
+    },
+    {
+      "from_scene": "IMG_048",
+      "to_scene": "IMG_050",
+      "holder_id": "soren_vance",
+      "prop_token": "@{Gale-Piercer Recurve Bow}"
+    },
+    {
+      "from_scene": "IMG_052",
+      "to_scene": "IMG_056",
+      "holder_id": "darius_voss",
+      "prop_token": "@{Binding Curse Katana}"
+    },
+    {
+      "from_scene": "IMG_059",
+      "to_scene": "IMG_063",
+      "holder_id": "darius_voss",
+      "prop_token": "@{Binding Curse Katana}"
+    },
+    {
+      "from_scene": "IMG_066",
+      "to_scene": "IMG_070",
+      "holder_id": "darius_voss",
+      "prop_token": "@{Binding Curse Katana}"
+    },
+    {
+      "from_scene": "IMG_074",
+      "to_scene": "IMG_075",
+      "holder_id": "cole_harker",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_077",
+      "to_scene": "IMG_078",
+      "holder_id": "soren_vance",
+      "prop_token": "@{Gale-Piercer Recurve Bow}"
+    },
+    {
+      "from_scene": "IMG_098",
+      "to_scene": "IMG_100",
+      "holder_id": "soren_vance",
+      "prop_token": "@{Gale-Piercer Recurve Bow}"
+    },
+    {
+      "from_scene": "IMG_108",
+      "to_scene": "IMG_109",
+      "holder_id": "soren_vance",
+      "prop_token": "@{Gale-Piercer Recurve Bow}"
+    },
+    {
+      "from_scene": "IMG_111",
+      "to_scene": "IMG_121",
+      "holder_id": "soren_vance",
+      "prop_token": "@{Gale-Piercer Recurve Bow}"
+    },
+    {
+      "from_scene": "IMG_129",
+      "to_scene": "IMG_130",
+      "holder_id": "cole_harker_ep02",
+      "prop_token": "@{Cracked Iron Ring}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 31,
+        "to_scene": 48,
+        "state": "grazed_trench",
+        "dna_append": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 31,
+        "to_scene": 48,
+        "state": "grazed_trench",
+        "dna_append": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 49,
+        "to_scene": 92,
+        "state": "grazed_trench",
+        "dna_append": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 49,
+        "to_scene": 92,
+        "state": "grazed_trench",
+        "dna_append": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 93,
+        "to_scene": 96,
+        "state": "grazed_trench",
+        "dna_append": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 93,
+        "to_scene": 96,
+        "state": "grazed_trench",
+        "dna_append": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 97,
+        "to_scene": 144,
+        "state": "grazed_trench",
+        "dna_append": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 97,
+        "to_scene": 144,
+        "state": "grazed_trench",
+        "dna_append": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "binding_curse_katana",
+        "from_scene": 71,
+        "to_scene": 144,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "gale_piercer_recurve_bow",
+        "from_scene": 122,
+        "to_scene": 144,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

@@ -66,7 +66,10 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP22",
+        "EP23",
+        "EP24"
       ],
       "dna": "20-year-old East Asian male university student, messy soft raven-black hair, deep calm obsidian eyes with microscopic golden starlight flecks, deadpan bored expression",
       "outfits": {
@@ -172,7 +175,10 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP22",
+        "EP23",
+        "EP24"
       ],
       "dna": "20-year-old chubby East Asian male university student, round friendly face, messy spiky dark hair, expressive panicked dark eyes",
       "outfits": {
@@ -284,7 +290,10 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP22",
+        "EP23",
+        "EP24"
       ],
       "dna": "21-year-old ethereal East Asian woman, long flowing silk-black hair with frosted silver tips, sharp ice-blue phoenix eyes, graceful cold aloof expression",
       "outfits": {
@@ -343,7 +352,10 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP22",
+        "EP23",
+        "EP24"
       ],
       "dna": "42-year-old weathered military commander, short grizzled dark hair, tired stern eyes with heavy dark circles, sharp tactical scar on left cheek",
       "outfits": {
@@ -415,7 +427,9 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP23",
+        "EP24"
       ],
       "dna": "28-year-old imposing aristocratic East Asian male cultivator, long waist-length jet-black hair with silver streaks swept back, regal golden eyes full of cold disdain, imperial dominating aura, swirling purple cosmic starlight halo floating behind shoulders",
       "outfits": {
@@ -708,7 +722,10 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP22",
+        "EP23",
+        "EP24"
       ],
       "dna": "translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes"
     },
@@ -1135,7 +1152,9 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP23",
+        "EP24"
       ]
     },
     {
@@ -1182,7 +1201,10 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP22",
+        "EP23",
+        "EP24"
       ]
     },
     {
@@ -1325,6 +1347,126 @@
           }
         }
       }
+    },
+    {
+      "id": "tribunal_herald_wen_jue",
+      "name": "Tribunal Herald Wen Jue",
+      "token": "@{Tribunal Herald Wen Jue}",
+      "flowName": "Tribunal Herald Wen Jue",
+      "tier": 1,
+      "role": "First Herald of the Higher-Dimension Ascension Tribunal",
+      "category": "antagonist",
+      "age": 35,
+      "appearance": {
+        "dna": "35-year-old tall serene higher-dimension herald, lean upright build, close-cropped snow-white hair, pale silver-grey eyes with faint white halo rings around the irises, smooth expressionless calm face",
+        "attire": "seamless pearl-white high-collared tribunal robe with fine brushed-silver geometric seam lines, wide flowing white sleeves, slim silver-white waist sash, white cloth boots, thin floating silver halo ring behind head"
+      },
+      "dna_prompt_anchor": "@{Tribunal Herald Wen Jue}, 35-year-old tall serene higher-dimension herald, lean upright build, close-cropped snow-white hair, pale silver-grey eyes with faint white halo rings around the irises, smooth expressionless calm face, seamless pearl-white high-collared tribunal robe with fine brushed-silver geometric seam lines, wide flowing white sleeves, slim silver-white waist sash, white cloth boots, thin floating silver halo ring behind head, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "dna": "35-year-old tall serene higher-dimension herald, lean upright build, close-cropped snow-white hair, pale silver-grey eyes with faint white halo rings around the irises, smooth expressionless calm face",
+      "visual_dna": "35-year-old tall serene higher-dimension herald, lean upright build, close-cropped snow-white hair, pale silver-grey eyes with faint white halo rings around the irises, smooth expressionless calm face, seamless pearl-white high-collared tribunal robe with fine brushed-silver geometric seam lines, wide flowing white sleeves, slim silver-white waist sash, white cloth boots, thin floating silver halo ring behind head",
+      "description": "First Herald of the Higher-Dimension Ascension Tribunal (Tier II, Stratum 1).",
+      "reference_plate": "69_Antagonist_Tribunal_Herald_Wen_Jue.jpg",
+      "outfits": {
+        "pearl_tribunal_robe": "seamless pearl-white high-collared tribunal robe with fine brushed-silver geometric seam lines, wide flowing white sleeves, slim silver-white waist sash, white cloth boots, thin floating silver halo ring behind head"
+      },
+      "default_outfit": "pearl_tribunal_robe",
+      "default_state": {
+        "posture": "standing_serene"
+      },
+      "episodes": [
+        "EP21",
+        "EP22"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "tribunal_marble_sentinel",
+      "name": "Tribunal Marble Sentinel",
+      "token": "@{Tribunal Marble Sentinel}",
+      "flowName": "Tribunal Marble Sentinel",
+      "kind": "creature",
+      "tier": 2,
+      "role": "Tribunal guardian construct",
+      "category": "creature",
+      "appearance": {
+        "dna": "towering 6-metre faceless humanoid white-marble guardian construct, smooth featureless oval marble head with single vertical glowing silver slit, broad squared marble shoulders, segmented white-marble limbs veined with thin glowing silver seams, two bare three-fingered marble fists, zero weapons",
+        "attire": "seamless white-marble body segments veined with thin glowing silver seams"
+      },
+      "dna_prompt_anchor": "@{Tribunal Marble Sentinel}, towering 6-metre faceless humanoid white-marble guardian construct, smooth featureless oval marble head with single vertical glowing silver slit, broad squared marble shoulders, segmented white-marble limbs veined with thin glowing silver seams, two bare three-fingered marble fists, zero weapons, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "dna": "towering 6-metre faceless humanoid white-marble guardian construct, smooth featureless oval marble head with single vertical glowing silver slit, broad squared marble shoulders, segmented white-marble limbs veined with thin glowing silver seams, two bare three-fingered marble fists, zero weapons",
+      "visual_dna": "towering 6-metre faceless humanoid white-marble guardian construct, smooth featureless oval marble head with single vertical glowing silver slit, broad squared marble shoulders, segmented white-marble limbs veined with thin glowing silver seams, two bare three-fingered marble fists, zero weapons",
+      "description": "Faceless six-metre white-marble Tribunal guardian construct (Stratum 1 enforcer).",
+      "reference_plate": "70_Creature_Tribunal_Marble_Sentinel.jpg",
+      "outfits": {
+        "default": "seamless white-marble body segments veined with thin glowing silver seams"
+      },
+      "default_outfit": "default",
+      "default_state": {
+        "posture": "standing"
+      },
+      "episodes": [
+        "EP21",
+        "EP22",
+        "EP23",
+        "EP24"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "mu_liuli",
+      "name": "Mu Liuli",
+      "token": "@{Mu Liuli}",
+      "flowName": "Mu Liuli",
+      "tier": 2,
+      "role": "Rival Apex Candidate (Azure Tide World — Floor 1)",
+      "category": "antagonist",
+      "age": 24,
+      "dna": "24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair tied in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, calm composed expression",
+      "visual_dna": "24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair tied in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, calm composed expression, sleeveless fitted deep-azure high-collared martial tunic with pale seafoam-cyan trim, long flowing sheer azure water-silk forearm sleeves, pleated dark-navy split martial skirt over fitted black combat leggings, dark-blue soft-soled martial boots",
+      "dna_prompt_anchor": "@{Mu Liuli}, 24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair tied in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, calm composed expression, sleeveless fitted deep-azure high-collared martial tunic with pale seafoam-cyan trim, long flowing sheer azure water-silk forearm sleeves, pleated dark-navy split martial skirt over fitted black combat leggings, dark-blue soft-soled martial boots, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "reference_plate": "76_Rival_Mu_Liuli.jpg",
+      "episodes": [
+        "EP22",
+        "EP23"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "zhan_kuo",
+      "name": "Zhan Kuo",
+      "token": "@{Zhan Kuo}",
+      "flowName": "Zhan Kuo",
+      "tier": 2,
+      "role": "Rival Apex Candidate (Iron Bone World — Floor 1)",
+      "category": "antagonist",
+      "age": 28,
+      "dna": "28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, fierce confident grin, faint metallic bronze-iron sheen along forearms",
+      "visual_dna": "28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, fierce confident grin, faint metallic bronze-iron sheen along forearms, sleeveless dark-iron reinforced martial vest with riveted gunmetal shoulder plates, bare muscular arms wrapped in charcoal cloth wrist bindings, heavy slate-grey combat trousers tucked into iron-toed black leather boots",
+      "dna_prompt_anchor": "@{Zhan Kuo}, 28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, fierce confident grin, faint metallic bronze-iron sheen along forearms, sleeveless dark-iron reinforced martial vest with riveted gunmetal shoulder plates, bare muscular arms wrapped in charcoal cloth wrist bindings, heavy slate-grey combat trousers tucked into iron-toed black leather boots, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "reference_plate": "77_Rival_Zhan_Kuo.jpg",
+      "episodes": [
+        "EP22",
+        "EP23"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "tribunal_warden_shi_hong",
+      "name": "Tribunal Warden Shi Hong",
+      "token": "@{Tribunal Warden Shi Hong}",
+      "flowName": "Tribunal Warden Shi Hong",
+      "tier": 3,
+      "role": "Tier III Tribunal Warden (Stratum 3 — Floor 2)",
+      "category": "antagonist",
+      "age": 42,
+      "dna": "42-year-old tall austere higher-dimension judicial warden, angular sharp jawline, swept-back iron-silver hair to nape, cold piercing pale-silver eyes with twin concentric white halo rings, severe unyielding expression",
+      "visual_dna": "42-year-old tall austere higher-dimension judicial warden, angular sharp jawline, swept-back iron-silver hair to nape, cold piercing pale-silver eyes with twin concentric white halo rings, severe unyielding expression, heavy slate-white high-collared Tribunal Warden coat-robe with structured silver-trimmed pauldrons, layered platinum-silver chest sash with three horizontal Stratum-bar inlays, wide cuffed sleeves, dark-silver belted waist, white-and-silver tribunal boots, triple-ringed silver halo floating behind head",
+      "dna_prompt_anchor": "@{Tribunal Warden Shi Hong}, 42-year-old tall austere higher-dimension judicial warden, angular sharp jawline, swept-back iron-silver hair to nape, cold piercing pale-silver eyes with twin concentric white halo rings, severe unyielding expression, heavy slate-white high-collared Tribunal Warden coat-robe with structured silver-trimmed pauldrons, layered platinum-silver chest sash with three horizontal Stratum-bar inlays, wide cuffed sleeves, dark-silver belted waist, white-and-silver tribunal boots, triple-ringed silver halo floating behind head, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "reference_plate": "80_Antagonist_Tribunal_Warden_Shi_Hong.jpg",
+      "episodes": [
+        "EP23"
+      ],
+      "hasPlate": true
     }
   ]
 }

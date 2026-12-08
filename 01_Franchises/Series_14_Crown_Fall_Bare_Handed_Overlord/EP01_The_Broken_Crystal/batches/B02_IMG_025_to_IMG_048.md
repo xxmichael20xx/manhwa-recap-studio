@@ -57,7 +57,7 @@
   <lens>35mm medium dynamic combat framing</lens>
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in zero throne crucible void.</visual_literal>
-  <narrative_sync>Ignoring the warm blood dripping steadily off his chin, Cole dropped his center of gravity and breathed through the pounding pain. He wasn't guessing his dodges anymoreâ€”he could read the glowing thermal vents along the beast's ribs like an open countdown clock.</narrative_sync>
+  <narrative_sync>Ignoring the warm blood dripping steadily off his chin, Cole dropped his center of gravity and breathed through the pounding pain. He wasn't guessing his dodges anymore—he could read the glowing thermal vents along the beast's ribs like an open countdown clock.</narrative_sync>
   <action_layer>@{Cole Harker} in the left foreground, facing right in a low martial crouch in his bloodied trench coat with torn sleeve, left thigh wound, and crimson nosebleed streak, unarmed with bare fists poised; @{Ash-Hound Rift Stalker} across open ground on the far right, glowing cyan thermal vents flaring along its dark obsidian carapace; opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture, zero held weapons.</action_layer>
   <prompt>
   </prompt>
@@ -105,7 +105,7 @@
   <lens>35mm medium single-character shot</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in zero throne crucible void.</visual_literal>
-  <narrative_sync>The cyan clone exploded into a shower of bright motes as the System HUD Panel chimed loudly across the silent void. One thousand brutal spars completeâ€”Cole's combat synchronization locked at one hundred percent Perfection, and the Crucible's first true reward finally unlocked.</narrative_sync>
+  <narrative_sync>The cyan clone exploded into a shower of bright motes as the System HUD Panel chimed loudly across the silent void. One thousand brutal spars complete—Cole's combat synchronization locked at one hundred percent Perfection, and the Crucible's first true reward finally unlocked.</narrative_sync>
   <action_layer>@{Cole Harker} standing alone in the obsidian void in his bloodied trench coat with torn sleeve and left thigh wound, unarmed with bare hands lowered, bright cyan motes drifting across the dark air while @{System HUD Panel} glows crisply beside him.</action_layer>
   <hud_text>LV 1 | HP 58/100 | MP 35/40 | CE 0 | SYNC 100%</hud_text>
   <prompt>
@@ -130,7 +130,7 @@
   <lens>50mm close-up macro product still-life framing</lens>
   <layout>Tier A: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>NONE in zero throne crucible void.</visual_literal>
-  <narrative_sync>A crisp golden-cyan prompt flared across the System HUD Panel, etching the Zero-Inch Palm technique directly into Cole's bare-handed muscle memory. No blade, no mana gun, and no guild blessingâ€”just pure, condensed impact delivered straight into a target from zero distance.</narrative_sync>
+  <narrative_sync>A crisp golden-cyan prompt flared across the System HUD Panel, etching the Zero-Inch Palm technique directly into Cole's bare-handed muscle memory. No blade, no mana gun, and no guild blessing—just pure, condensed impact delivered straight into a target from zero distance.</narrative_sync>
   <action_layer>@{System HUD Panel} floating in crisp golden-cyan light inside the dark obsidian void, completely unpopulated, zero humans, zero characters, zero hands, zero strides.</action_layer>
   <hud_text>LV 1 | HP 58/100 | MP 35/40 | CE 0 | ZERO-INCH PALM</hud_text>
   <prompt>
@@ -191,7 +191,7 @@
   <lens>35mm medium dynamic combat framing</lens>
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 outer breach wasteland.</visual_literal>
-  <narrative_sync>Dropping his shoulder, Cole slapped his open right palm flat against the center of the beast's obsidian brow. There was no windup and no wasted motion at allâ€”just a violent twist of his hips driving a bare-handed Zero-Inch Palm straight through bone.</narrative_sync>
+  <narrative_sync>Dropping his shoulder, Cole slapped his open right palm flat against the center of the beast's obsidian brow. There was no windup and no wasted motion at all—just a violent twist of his hips driving a bare-handed Zero-Inch Palm straight through bone.</narrative_sync>
   <action_layer>@{Cole Harker} in his torn coat with left thigh wound on the left third, driving a bare open right palm into @{Ash-Hound Rift Stalker} on the right; opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.</action_layer>
   <prompt>
   </prompt>
@@ -254,7 +254,7 @@
   <lens>35mm high-angle perspective looking down</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 outer breach wasteland.</visual_literal>
-  <narrative_sync>Kneeling beside the ruined carcass, Cole plunged his bare hand into the smoking chest cavity and pried out a fist-sized C-Rank mana core. Crimson light pulsed steadily inside the jagged crystalâ€”worth far more on the market than Bram Keller's stolen three-hundred-Shard bounty.</narrative_sync>
+  <narrative_sync>Kneeling beside the ruined carcass, Cole plunged his bare hand into the smoking chest cavity and pried out a fist-sized C-Rank mana core. Crimson light pulsed steadily inside the jagged crystal—worth far more on the market than Bram Keller's stolen three-hundred-Shard bounty.</narrative_sync>
   <action_layer>@{Cole Harker} kneeling grounded directly on floor beside a shattered obsidian-shelled carcass on the wasteland asphalt in his bloodied trench coat with torn sleeve, unarmed, wearing @{Cracked Iron Ring} on right index finger, lifting a jagged glowing crimson mana core in his bare right hand, zero elevated seating, zero chairs, zero held weapons.</action_layer>
   <prompt>
   </prompt>
@@ -278,7 +278,7 @@
   <lens>35mm medium single-character shot</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 outer breach wasteland.</visual_literal>
-  <narrative_sync>Cole pushed himself upright in his bloodied trench coat, rolling his bruised shoulders as the crimson Rift wind whipped past his scarred cheek. Down the ruined highway, the towering concrete walls of Bastion 4 waitedâ€”and so did corrupt guild captain Bram Keller.</narrative_sync>
+  <narrative_sync>Cole pushed himself upright in his bloodied trench coat, rolling his bruised shoulders as the crimson Rift wind whipped past his scarred cheek. Down the ruined highway, the towering concrete walls of Bastion 4 waited—and so did corrupt guild captain Bram Keller.</narrative_sync>
   <action_layer>@{Cole Harker} standing upright alone on the ruined highway in his bloodied trench coat with torn sleeve, unarmed with bruised bare hands at his sides, rolling his shoulders as crimson rift wind sweeps ash past his scarred cheek toward the distant concrete walls of Bastion 4, zero held weapons.</action_layer>
   <prompt>
   </prompt>
@@ -290,7 +290,7 @@
   <lens>24mm wide angle establishing framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 outer breach wasteland.</visual_literal>
-  <narrative_sync>Limping steadily down the shattered asphalt beneath the burning red sky, Cole Harker didn't look like a desperate outer-wall scavenger anymore. He was heading straight back into Bastion 4 to collect every last Shardâ€”and every single drop of bloodâ€”Bram Keller owed him.</narrative_sync>
+  <narrative_sync>Limping steadily down the shattered asphalt beneath the burning red sky, Cole Harker didn't look like a desperate outer-wall scavenger anymore. He was heading straight back into Bastion 4 to collect every last Shard—and every single drop of blood—Bram Keller owed him.</narrative_sync>
   <action_layer>Shattered asphalt highway stretching across the ash-choked wasteland toward the towering concrete walls of Bastion 4 beneath the burning crimson rift sky, completely unpopulated, zero humans, zero characters, zero hands, zero strides.</action_layer>
   <prompt>
   </prompt>

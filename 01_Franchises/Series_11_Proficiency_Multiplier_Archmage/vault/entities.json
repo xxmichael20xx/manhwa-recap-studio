@@ -12,6 +12,7 @@
       "Evan Mercer"
     ],
     "dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm neutral expression, upright standing posture with arms relaxed at sides",
+    "combat_silhouette_dna": "slender young manhwa mage, messy jet-black hair, sapphire-blue eyes, tailored charcoal-black Academy blazer with silver lapel trim over crisp white open-collar shirt",
     "dna_prompt_anchor": "@{Evan Mercer}",
     "visual_dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm neutral expression, upright standing pose with arms relaxed at sides, sleek tailored charcoal-black Academy blazer with subtle silver lapel trim, open-collar crisp white dress shirt, dark slacks, polished black boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, 2D RPG manhwa cel-shading",
     "default_outfit": "default",
@@ -40,6 +41,7 @@
       "Holt"
     ],
     "dna": "disciplined former frontier battle-mage examiner, athletic upright build, short swept ash-brown hair, sharp steely hazel eyes, faint jawline scar",
+    "combat_silhouette_dna": "athletic battle-mage examiner, short swept ash-brown hair, steely hazel eyes, jawline scar, charcoal-and-silver Academy instructor long coat over dark tunic",
     "dna_prompt_anchor": "@{Instructor Gareth Holt}",
     "visual_dna": "disciplined 4th-Circle battle-mage examiner, athletic upright build, short swept ash-brown hair, sharp steely hazel eyes, faint jawline scar, tailored charcoal-and-silver Academy instructor long coat over dark tunic, silver shoulder trim, dark leather belt, polished dark boots, sharp black ink linework, 2D arcane manhwa cel-shading",
     "default_outfit": "default",
@@ -89,6 +91,7 @@
       "Evan"
     ],
     "dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm composed expression, upright standing posture with arms relaxed at sides",
+    "combat_silhouette_dna": "slender young manhwa mage, messy jet-black hair, sapphire-blue eyes, matte-obsidian chestplate and pauldrons with cyan rune seams over midnight-navy high-collar trench coat",
     "dna_prompt_anchor": "@{Evan Mercer (Combat Plate)}",
     "visual_dna": "young noble manhwa mage student, slender athletic build, messy jet-black hair, piercing sapphire-blue eyes, calm composed expression, upright standing pose with arms relaxed at sides, sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, 2D RPG manhwa cel-shading",
     "default_outfit": "default",
@@ -98,13 +101,17 @@
     "default_state": {},
     "state_lexicon": {
       "attire_damage": {
-        "torn_left_sleeve": "intact right sleeve, torn jagged left jacket sleeve"
+        "torn_left_sleeve": "intact right sleeve, torn jagged left jacket sleeve",
+        "mana_burn_right_forearm": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins"
       }
     },
     "description": "Evan Mercer equipped in starter Black Iron Battle Armor purchased at the Hunter Gear Emporium for solo Dungeon Gate hunting.",
     "plate": "character_vault/01b_Evan_Mercer_Combat_Plate.jpg",
     "episodes": [
-      "EP01_The_Socketless_Constant_and_Classroom_1F"
+      "EP01_The_Socketless_Constant_and_Classroom_1F",
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core",
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
     ]
   },
   "selena_hart": {
@@ -121,6 +128,7 @@
       "Selena"
     ],
     "dna": "18-year-old S-Rank academy prodigy, long flowing silver-white hair tied at the side with a black silk ribbon, sharp violet eyes, poised noble expression",
+    "combat_silhouette_dna": "young noble academy prodigy, long silver-white hair with black silk side ribbon, violet eyes, black-and-gold Royal Academy blazer with white shirt and dark bow tie",
     "dna_prompt_anchor": "@{Lady Selena Hart}",
     "visual_dna": "18-year-old S-Rank academy prodigy, long flowing silver-white hair tied at the side with a black silk ribbon, sharp violet eyes, poised noble expression, tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings, sharp black ink linework, 2D RPG manhwa cel-shading",
     "default_outfit": "default",
@@ -132,7 +140,10 @@
     "description": "S-Rank top academy prodigy who invites Evan to team up at the Gate and later discovers the 50-crater aftermath of his solo hunt.",
     "plate": "character_vault/08_Selena_Hart.jpg",
     "episodes": [
-      "EP01_The_Socketless_Constant_and_Classroom_1F"
+      "EP01_The_Socketless_Constant_and_Classroom_1F",
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core",
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
     ]
   },
   "ash_dire_wolf": {
@@ -284,7 +295,9 @@
     "description": "Academy archive library where Evan researches monster-matched Mana-Cost and Cooldown-Reduction drops.",
     "plate": "vault/academy_hunter_archive.jpg",
     "episodes": [
-      "EP01_The_Socketless_Constant_and_Classroom_1F"
+      "EP01_The_Socketless_Constant_and_Classroom_1F",
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core",
+      "EP11_The_Tri_Empire_Symposium"
     ]
   },
   "system_hud_panel": {
@@ -304,7 +317,10 @@
     "plate": "character_vault/12_Item_System_HUD_Panel.jpg",
     "hasPlate": false,
     "episodes": [
-      "EP01_The_Socketless_Constant_and_Classroom_1F"
+      "EP01_The_Socketless_Constant_and_Classroom_1F",
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core",
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
     ],
     "placement": "stationary",
     "scene_anchor": "flat front-facing translucent obsidian-black holographic window with amber-gold circuit borders"
@@ -322,6 +338,7 @@
       "Tower Master Cedric"
     ],
     "dna": "tall 58-year-old 9th-Circle Tower Master with silver-streaked neatly trimmed beard, sharp amber eyes, and composed scholarly authority, wearing layered midnight-blue and gold astral vestments with a meridian astrolabe brooch and high gold-embroidered collar",
+    "combat_silhouette_dna": "tall 58-year-old Tower Master, silver-streaked beard, amber eyes, layered midnight-blue and gold astral vestments with high gold-embroidered collar and astrolabe brooch",
     "dna_prompt_anchor": "@{Archmagister Cedric Thorne}, tall 58-year-old 9th-Circle Tower Master with silver-streaked beard, sharp amber eyes, layered midnight-blue and gold astral vestments, meridian astrolabe brooch",
     "visual_dna": "tall 58-year-old 9th-Circle Tower Master with silver-streaked neatly trimmed beard, sharp amber eyes, wearing layered midnight-blue and gold astral vestments with a meridian astrolabe brooch, textless artwork",
     "outfits": {
@@ -330,7 +347,10 @@
     "description": "9th-Circle Sovereign of the High Spire Magic Tower who sponsors Evan Mercer's open solo research against Ministry interference.",
     "plate": "character_vault/03_Archmagister_Cedric_Thorne.jpg",
     "episodes": [
-      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota",
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core",
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
     ]
   },
   "magister_victor_krell": {
@@ -346,6 +366,7 @@
       "Auditor Krell"
     ],
     "dna": "tall lean 44-year-old 6th-Circle Ministry Auditor with slicked-back charcoal hair, cold steel-gray eyes behind thin gold-rimmed spectacles, wearing immaculate obsidian-and-ash bureaucratic robes with silver-trimmed shoulder lapels and dark leather gloves",
+    "combat_silhouette_dna": "tall lean Ministry Auditor, slicked-back charcoal hair, gold-rimmed spectacles, obsidian-and-ash bureaucratic robes with silver shoulder lapels and dark leather gloves",
     "dna_prompt_anchor": "@{Magister Victor Krell}, 44-year-old 6th-Circle Ministry Auditor, slicked-back charcoal hair, gold-rimmed spectacles, immaculate obsidian-and-ash bureaucratic robes with silver lapels",
     "visual_dna": "tall lean 44-year-old 6th-Circle Ministry Auditor with slicked-back charcoal hair, thin gold-rimmed spectacles, wearing immaculate obsidian-and-ash bureaucratic robes with silver-trimmed lapels and dark leather gloves, textless artwork",
     "outfits": {
@@ -355,7 +376,9 @@
     "plate": "character_vault/04_Magister_Victor_Krell.jpg",
     "hasPlate": false,
     "episodes": [
-      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota",
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
     ]
   },
   "obsidian_spire_sentinel": {
@@ -476,7 +499,9 @@
     "plate": "character_vault/imperial_rift_spire_plaza.jpg",
     "hasPlate": false,
     "episodes": [
-      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota"
+      "EP05_The_Imperial_Spire_and_Fifty_Times_Quota",
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
     ]
   },
   "c_rank_spire_obsidian_hall": {
@@ -596,7 +621,10 @@
     "plate": "character_vault/19_Item_Obsidian_Core_Archstaff.jpg",
     "hasPlate": false,
     "episodes": [
-      "EP06_Floor_Three_Spire_Breach_and_Obsidian_Core_Upgrade"
+      "EP06_Floor_Three_Spire_Breach_and_Obsidian_Core_Upgrade",
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core",
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
     ]
   },
   "spire_floor_four_lower_strata": {
@@ -693,7 +721,8 @@
     "visual_dna": "ring of six tall black-iron pylons etched with faint angular black-iron Syndicate glyph carvings, linked by taut black-iron chains to a cracked central sun-quartz conduit crystal mounted on a squat basalt plinth, textless artwork",
     "hasPlate": false,
     "episodes": [
-      "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly"
+      "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly",
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core"
     ]
   },
   "meridian_warped_gargoyle": {
@@ -745,6 +774,695 @@
     "hasPlate": false,
     "episodes": [
       "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly"
+    ]
+  },
+  "ash_glass_rift_canyon": {
+    "id": "ash_glass_rift_canyon",
+    "name": "Ash-Glass Rift Canyon",
+    "token": "@{Ash-Glass Rift Canyon}",
+    "flowName": "Ash-Glass Rift Canyon",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Ash-Glass Rift Canyon",
+      "Ash-Glass Rift",
+      "Glass Canyon"
+    ],
+    "dna": "vast jagged volcanic-glass canyon inside the C-Rank Ash-Glass Rift, towering translucent dark-amber obsidian cliffs, wind-carved ash-glass spires, pale gray volcanic ash floor streaked with glowing amber ley-line seams beneath a hazy pale-gold rift sky",
+    "scene_anchor": "jagged dark-amber volcanic-glass canyon with ash-glass spires and glowing amber floor seams",
+    "dna_prompt_anchor": "@{Ash-Glass Rift Canyon}",
+    "visual_dna": "vast jagged volcanic-glass canyon inside the C-Rank Ash-Glass Rift, towering translucent dark-amber obsidian cliffs, wind-carved ash-glass spires, pale gray volcanic ash floor streaked with glowing amber ley-line seams beneath a hazy pale-gold rift sky, textless artwork",
+    "description": "Primary exterior volcanic-glass canyon inside the C-Rank Ash-Glass Rift where Evan pushes into 4th-Circle spells and battles the Ash-Glass Rift Warden.",
+    "plate": "character_vault/ash_glass_rift_canyon.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP09_Ash_Glass_Rift_and_Recoil_Fracture",
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core"
+    ]
+  },
+  "ash_glass_stone_alcove": {
+    "id": "ash_glass_stone_alcove",
+    "name": "Ash-Glass Stone Alcove",
+    "token": "@{Ash-Glass Stone Alcove}",
+    "flowName": "Ash-Glass Stone Alcove",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Ash-Glass Stone Alcove",
+      "Fortified Stone Alcove",
+      "Stone Alcove"
+    ],
+    "dna": "narrow fortified natural volcanic-basalt shelter recessed into a canyon wall, rough dark-stone walls veined with faint glowing amber crystal seams, ash-dusted rock floor, low jagged basalt ceiling overhang, and a narrow vertical fissure opening toward dark rift cliffs",
+    "scene_anchor": "narrow fortified basalt canyon shelter with faint amber crystal seams and jagged overhang",
+    "dna_prompt_anchor": "@{Ash-Glass Stone Alcove}",
+    "visual_dna": "narrow fortified natural volcanic-basalt shelter recessed into a canyon wall, rough dark-stone walls veined with faint glowing amber crystal seams, ash-dusted rock floor, low jagged basalt ceiling overhang, and a narrow vertical fissure opening toward dark rift cliffs, textless artwork",
+    "description": "Fortified natural stone alcove inside the Ash-Glass Rift where injured Evan retreats overnight to re-engineer his 4th-Circle coolant loop.",
+    "plate": "character_vault/ash_glass_stone_alcove.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP09_Ash_Glass_Rift_and_Recoil_Fracture"
+    ]
+  },
+  "ash_glass_rift_hound": {
+    "id": "ash_glass_rift_hound",
+    "name": "Ash-Glass Rift Hound",
+    "token": "@{Ash-Glass Rift Hound}",
+    "flowName": "Ash-Glass Rift Hound",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Ash-Glass Rift Hound",
+      "Glass Hound",
+      "Rift Hound"
+    ],
+    "dna": "gaunt six-foot volcanic-obsidian quadruped rift-hound with jagged translucent amber-glass spines jutting along its shoulders and back, glowing amber eyes, cracked ash-black stone hide, and four bare obsidian-glass clawed limbs with zero weapons",
+    "combat_silhouette_dna": "gaunt obsidian quadruped rift-hound, jagged translucent amber-glass back spines, glowing amber eyes, cracked ash-black hide, bare clawed limbs",
+    "dna_prompt_anchor": "@{Ash-Glass Rift Hound}, gaunt six-foot obsidian quadruped rift-hound, jagged amber-glass back spines, glowing amber eyes, cracked ash-black hide, bare clawed limbs",
+    "visual_dna": "gaunt six-foot volcanic-obsidian quadruped rift-hound with jagged translucent amber-glass spines jutting along its shoulders and back, glowing amber eyes, cracked ash-black stone hide, and four bare obsidian-glass clawed limbs with zero weapons, textless artwork",
+    "outfits": {
+      "default": "natural cracked ash-black volcanic hide with jagged translucent amber-glass spine plates"
+    },
+    "negative_guard": "zero weapons, zero armor plates, zero collars, zero riders, zero saddles",
+    "description": "Lv.43-45 Ash-Glass Rift pack predator mutated by the subterranean meridian convergence.",
+    "plate": "character_vault/24_Monster_Ash_Glass_Rift_Hound.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP09_Ash_Glass_Rift_and_Recoil_Fracture"
+    ]
+  },
+  "ash_glass_rift_warden": {
+    "id": "ash_glass_rift_warden",
+    "name": "Ash-Glass Rift Warden",
+    "token": "@{Ash-Glass Rift Warden}",
+    "flowName": "Ash-Glass Rift Warden",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Ash-Glass Rift Warden",
+      "Armored Rift Warden",
+      "Rift Warden"
+    ],
+    "dna": "towering eleven-foot heavily armored obsidian-and-ash-glass juggernaut construct with layered translucent amber-glass pauldrons, a recessed blinding-gold furnace core inside its chest plate, a ridged visorless glass-plate helm with a single horizontal amber eye-slit, one massive fused obsidian-glass tower shield mounted on its left forearm, and a bare armored obsidian right fist with zero handheld weapons",
+    "combat_silhouette_dna": "towering eleven-foot obsidian-glass juggernaut, amber-glass pauldrons, gold chest furnace core, visorless amber-slit helm, fused left-arm glass tower shield, bare right fist",
+    "dna_prompt_anchor": "@{Ash-Glass Rift Warden}, towering eleven-foot obsidian-and-ash-glass juggernaut, amber-glass pauldrons, recessed gold chest furnace core, visorless helm with amber eye-slit, fused left-arm glass tower shield, bare armored right fist",
+    "visual_dna": "towering eleven-foot heavily armored obsidian-and-ash-glass juggernaut construct with layered translucent amber-glass pauldrons, a recessed blinding-gold furnace core inside its chest plate, a ridged visorless glass-plate helm with a single horizontal amber eye-slit, one massive fused obsidian-glass tower shield mounted on its left forearm, and a bare armored obsidian right fist with zero handheld weapons, textless artwork",
+    "outfits": {
+      "default": "heavy articulated obsidian-and-ash-glass juggernaut plating with amber-glass pauldrons and fused left-forearm glass tower shield"
+    },
+    "negative_guard": "zero swords, zero spears, zero axes, zero hammers, zero weapons in right fist, zero cloaks",
+    "description": "Lv.48 B-Rank Syndicate-forged armored Rift Warden guarding the Ash-Glass Rift canyon convergence.",
+    "plate": "character_vault/25_Monster_Ash_Glass_Rift_Warden.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP09_Ash_Glass_Rift_and_Recoil_Fracture"
+    ]
+  },
+  "arcane_circuit_grimoire": {
+    "id": "arcane_circuit_grimoire",
+    "name": "Arcane Circuit Grimoire",
+    "token": "@{Arcane Circuit Grimoire}",
+    "flowName": "Arcane Circuit Grimoire",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "evan_mercer_combat_plate",
+    "aliases": [
+      "Arcane Circuit Grimoire",
+      "Circuit Grimoire",
+      "grimoire"
+    ],
+    "dna": "heavy dark-leather arcane grimoire with riveted brass corner guards, embossed geometric gold circuit inlay on the cover, and thick cream parchment pages",
+    "dna_prompt_anchor": "@{Arcane Circuit Grimoire}, heavy dark-leather grimoire with riveted brass corner guards and embossed gold geometric cover inlay",
+    "visual_dna": "single heavy dark-leather arcane grimoire with riveted brass corner guards, embossed geometric gold circuit inlay on the cover, and thick cream parchment pages, centered on clean neutral light-gray studio background, textless artwork",
+    "description": "Evan Mercer's personal spell-circuit research grimoire used in the Stone Alcove to derive his 4th-Circle meridian coolant loop.",
+    "plate": "character_vault/26_Item_Arcane_Circuit_Grimoire.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP09_Ash_Glass_Rift_and_Recoil_Fracture",
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "syndicate_meridian_compass": {
+    "id": "syndicate_meridian_compass",
+    "name": "Syndicate Meridian Compass",
+    "token": "@{Syndicate Meridian Compass}",
+    "flowName": "Syndicate Meridian Compass",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "evan_mercer_combat_plate",
+    "aliases": [
+      "Syndicate Meridian Compass",
+      "Meridian Compass",
+      "Syndicate Compass"
+    ],
+    "dna": "palm-sized octagonal blackened-brass ley-line tracking compass with riveted dark-iron rim and a glowing crimson-amber crystal needle suspended inside a dark glass housing",
+    "dna_prompt_anchor": "@{Syndicate Meridian Compass}, octagonal blackened-brass compass with glowing crimson-amber crystal needle inside dark glass housing",
+    "visual_dna": "single palm-sized octagonal blackened-brass ley-line tracking compass with riveted dark-iron rim and a glowing crimson-amber crystal needle suspended inside a dark glass housing, centered on clean neutral light-gray studio background, textless artwork",
+    "description": "Syndicate ley-line beacon compass salvaged from the shattered Ash-Glass Rift Warden, pointing directly toward the rogue faction's lower-stratum vault for EP10.",
+    "plate": "character_vault/27_Item_Syndicate_Meridian_Compass.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP09_Ash_Glass_Rift_and_Recoil_Fracture",
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core"
+    ]
+  },
+  "director_marcus_voss": {
+    "id": "director_marcus_voss",
+    "name": "Director Marcus Voss",
+    "token": "@{Director Marcus Voss}",
+    "flowName": "Director Marcus Voss",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Director Marcus Voss",
+      "Marcus Voss",
+      "Director Voss"
+    ],
+    "dna": "tall sharp-featured 47-year-old rogue Guild Siphon Syndicate commander with slicked-back iron-gray hair, a thin diagonal scar across his left jawline, piercing amber-crimson eyes, a brass-rimmed arcane ocular lens over his right eye, wearing a tailored charcoal-and-crimson Syndicate longcoat with high armored collar, blackened-brass conduit clasps across the chest, dark slate trousers, dark leather gauntlets, and heavy black leather boots",
+    "combat_silhouette_dna": "tall rogue Syndicate commander, slicked-back iron-gray hair, left jaw scar, right-eye brass ocular lens, charcoal-and-crimson Syndicate longcoat with brass chest clasps, dark leather gauntlets",
+    "dna_prompt_anchor": "@{Director Marcus Voss}, 47-year-old rogue Syndicate commander, slicked-back iron-gray hair, left jaw scar, right-eye brass ocular lens, charcoal-and-crimson Syndicate longcoat with blackened-brass chest clasps",
+    "visual_dna": "tall sharp-featured 47-year-old rogue Guild Siphon Syndicate commander with slicked-back iron-gray hair, thin diagonal scar across his left jawline, piercing amber-crimson eyes, brass-rimmed arcane ocular lens over his right eye, wearing a tailored charcoal-and-crimson Syndicate longcoat with high armored collar, blackened-brass conduit clasps, dark slate trousers, dark leather gauntlets, and heavy black leather boots, textless artwork",
+    "outfits": {
+      "default": "tailored charcoal-and-crimson Syndicate longcoat with high armored collar, blackened-brass conduit clasps, dark slate trousers, dark leather gauntlets, and heavy black leather boots"
+    },
+    "description": "5th-Circle rogue Guild Siphon Syndicate commander operating the subterranean meridian-siphon and purge detonation facility beneath the Ash-Glass Rift.",
+    "plate": "character_vault/28_Antagonist_Director_Marcus_Voss.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core"
+    ]
+  },
+  "syndicate_ward_enforcer": {
+    "id": "syndicate_ward_enforcer",
+    "name": "Syndicate Ward Enforcer",
+    "token": "@{Syndicate Ward Enforcer}",
+    "flowName": "Syndicate Ward Enforcer",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Syndicate Ward Enforcer",
+      "Syndicate Enforcer",
+      "Ward Enforcer"
+    ],
+    "dna": "lean disciplined rogue Guild Syndicate trap-mage wearing a hooded charcoal-and-obsidian combat mantle, blackened-iron lower-face respirator mask, glowing amber-slit visor goggles, dark crimson-trimmed leather breastplate over a slate tunic, brass rune-etched forearm bracers, dark fitted trousers, and steel-toed leather boots",
+    "combat_silhouette_dna": "hooded charcoal-obsidian Syndicate trap-mage, blackened-iron lower-face mask, amber-slit visor goggles, crimson-trimmed dark leather breastplate, brass rune bracers",
+    "dna_prompt_anchor": "@{Syndicate Ward Enforcer}, hooded charcoal-obsidian Syndicate trap-mage, blackened-iron lower-face mask, amber-slit visor goggles, crimson-trimmed leather breastplate, brass rune bracers",
+    "visual_dna": "lean disciplined rogue Guild Syndicate trap-mage wearing a hooded charcoal-and-obsidian combat mantle, blackened-iron lower-face respirator mask, glowing amber-slit visor goggles, dark crimson-trimmed leather breastplate over a slate tunic, brass rune-etched forearm bracers, dark fitted trousers, and steel-toed leather boots, textless artwork",
+    "outfits": {
+      "default": "hooded charcoal-and-obsidian combat mantle, blackened-iron lower-face respirator mask, amber-slit visor goggles, dark crimson-trimmed leather breastplate, brass rune-etched forearm bracers, dark fitted trousers, and steel-toed leather boots"
+    },
+    "description": "Uniform rogue Guild Syndicate trap-mage guarding the subterranean ward corridors beneath the Ash-Glass Rift.",
+    "plate": "character_vault/29_Antagonist_Syndicate_Ward_Enforcer.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core"
+    ]
+  },
+  "purge_detonation_golem": {
+    "id": "purge_detonation_golem",
+    "name": "Purge Detonation Golem",
+    "token": "@{Purge Detonation Golem}",
+    "flowName": "Purge Detonation Golem",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Purge Detonation Golem",
+      "Detonation Golem",
+      "Purge Golem"
+    ],
+    "dna": "towering twelve-foot blackened-iron and cracked-obsidian Syndicate siege automaton with broad riveted brass-banded shoulder plates, a plated hexagonal head featuring a single glowing crimson optical slit, an exposed caged crimson-amber detonation reactor core pulsing inside its iron ribcage, a single heavy blackened-iron rune halberd gripped in its right mechanical claw, and a bare heavy articulated iron left claw with zero second weapon",
+    "combat_silhouette_dna": "twelve-foot blackened-iron obsidian Syndicate golem, brass-banded shoulders, crimson-slit hexagonal head, caged crimson chest reactor core, single iron rune halberd in right claw, bare left claw",
+    "dna_prompt_anchor": "@{Purge Detonation Golem}, twelve-foot blackened-iron obsidian automaton, brass-banded shoulders, crimson-slit hexagonal head, caged crimson chest core, single iron rune halberd in right claw, bare left claw",
+    "visual_dna": "towering twelve-foot blackened-iron and cracked-obsidian Syndicate siege automaton with broad riveted brass-banded shoulder plates, a plated hexagonal head featuring a single glowing crimson optical slit, an exposed caged crimson-amber detonation reactor core pulsing inside its iron ribcage, a single heavy blackened-iron rune halberd gripped in its right mechanical claw, and a bare heavy articulated iron left claw with zero second weapon, textless artwork",
+    "outfits": {
+      "default": "heavy riveted blackened-iron and cracked-obsidian automaton chassis with brass shoulder bands and caged crimson chest core"
+    },
+    "negative_guard": "zero human face, zero second weapon, zero left-hand weapon, zero shields, zero wings, zero tails, zero cloaks",
+    "description": "Lv.50 B-Rank Syndicate detonation-core guardian automaton deployed inside the subterranean Syndicate Siphon Vault.",
+    "plate": "character_vault/30_Monster_Purge_Detonation_Golem.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core"
+    ]
+  },
+  "b_rank_furnace_core": {
+    "id": "b_rank_furnace_core",
+    "name": "B-Rank Furnace Core",
+    "token": "@{B-Rank Furnace Core}",
+    "flowName": "B-Rank Furnace Core",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "evan_mercer_combat_plate",
+    "aliases": [
+      "B-Rank Furnace Core",
+      "B-Rank Core",
+      "Furnace Core"
+    ],
+    "dna": "fist-sized multifaceted crimson-and-molten-amber crystalline B-Rank monster core veined with hairline radiant gold fracture lines and dark obsidian mineral inclusions",
+    "dna_prompt_anchor": "@{B-Rank Furnace Core}, fist-sized multifaceted crimson-amber crystalline B-Rank monster core with gold fracture veins and obsidian flecks",
+    "visual_dna": "single fist-sized multifaceted crimson-and-molten-amber crystalline B-Rank monster core veined with hairline radiant gold fracture lines and dark obsidian mineral inclusions, centered on clean neutral light-gray studio background, textless artwork",
+    "description": "Intact B-Rank Furnace Core (100-150 gp) harvested from the Ash-Glass Rift Warden and delivered as proof to Cedric and Selena.",
+    "plate": "character_vault/31_Item_B_Rank_Furnace_Core.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core"
+    ]
+  },
+  "syndicate_siphon_ledger": {
+    "id": "syndicate_siphon_ledger",
+    "name": "Syndicate Siphon Ledger",
+    "token": "@{Syndicate Siphon Ledger}",
+    "flowName": "Syndicate Siphon Ledger",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "evan_mercer_combat_plate",
+    "aliases": [
+      "Syndicate Siphon Ledger",
+      "Syndicate Ledger",
+      "Siphon Ledger"
+    ],
+    "dna": "heavy dark-obsidian leather-bound Syndicate cipher ledger reinforced with blackened-brass corner guards, an embossed inverted-meridian iron crest on the cover, and a glowing crimson crystal lock clasp",
+    "dna_prompt_anchor": "@{Syndicate Siphon Ledger}, dark-obsidian leather cipher ledger with blackened-brass corner guards, inverted-meridian iron crest, and crimson crystal clasp",
+    "visual_dna": "single heavy dark-obsidian leather-bound Syndicate cipher ledger reinforced with blackened-brass corner guards, an embossed inverted-meridian iron crest on the cover, and a glowing crimson crystal lock clasp, centered on clean neutral light-gray studio background, textless artwork",
+    "description": "Encrypted rogue-Guild Syndicate meridian-siphon ledger seized from Director Marcus Voss as irrefutable evidence for Cedric and Selena.",
+    "plate": "character_vault/32_Item_Syndicate_Siphon_Ledger.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core",
+      "EP11_The_Tri_Empire_Symposium"
+    ]
+  },
+  "syndicate_siphon_vault": {
+    "id": "syndicate_siphon_vault",
+    "name": "Syndicate Siphon Vault",
+    "token": "@{Syndicate Siphon Vault}",
+    "flowName": "Syndicate Siphon Vault",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Syndicate Siphon Vault",
+      "Siphon Vault",
+      "Syndicate Vault"
+    ],
+    "dna": "vast subterranean rogue-Guild Syndicate command bunker carved beneath the Ash-Glass Rift, riveted black-basalt blast corridors, recessed crimson trap-ward rune floor tiles, heavy overhead brass meridian-siphon pipes, and a central sunken obsidian detonation core pit pulsing with unstable red-amber energy",
+    "scene_anchor": "subterranean black-basalt Syndicate vault with crimson trap-ward floor tiles, brass ley-conduits, and detonation core pit",
+    "dna_prompt_anchor": "@{Syndicate Siphon Vault}",
+    "visual_dna": "vast subterranean rogue-Guild Syndicate command bunker carved beneath the Ash-Glass Rift, riveted black-basalt blast corridors, recessed crimson trap-ward rune floor tiles, heavy overhead brass meridian-siphon pipes, and a central sunken obsidian detonation core pit pulsing with unstable red-amber energy, textless artwork",
+    "description": "Subterranean rogue-Guild Syndicate command bunker and detonation core chamber beneath the Ash-Glass Rift.",
+    "plate": "character_vault/syndicate_siphon_vault.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core"
+    ]
+  },
+  "solarian_academy_scholars": {
+    "id": "solarian_academy_scholars",
+    "name": "Solarian Academy Scholars",
+    "token": "@{Solarian Academy Scholars}",
+    "flowName": "Solarian Academy Scholars",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Solarian Academy Scholars",
+      "Academy Scholars",
+      "Solarian Scholars"
+    ],
+    "dna": "small group of distant Royal Arcanum Academy scholars and senior cadets in tailored dark-navy and gold-trimmed academic robes with crisp ivory collars",
+    "combat_silhouette_dna": "distant Royal Arcanum Academy scholars in dark-navy and gold-trimmed academic robes",
+    "dna_prompt_anchor": "@{Solarian Academy Scholars}, small group of distant Royal Arcanum Academy scholars and senior cadets in tailored dark-navy and gold-trimmed academic robes",
+    "visual_dna": "small group of distant Royal Arcanum Academy scholars and senior cadets in tailored dark-navy and gold-trimmed academic robes with crisp ivory collars, clean neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "tailored dark-navy and gold-trimmed academic robes with crisp ivory collars"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Background Academy scholars and senior cadets observing from archive galleries, courtyards, and Congress halls.",
+    "plate": "character_vault/33_Mob_Solarian_Academy_Scholars.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core",
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "imperial_rift_hunters": {
+    "id": "imperial_rift_hunters",
+    "name": "Imperial Rift Hunters",
+    "token": "@{Imperial Rift Hunters}",
+    "flowName": "Imperial Rift Hunters",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Imperial Rift Hunters",
+      "Rift Hunters",
+      "Solarian Hunters"
+    ],
+    "dna": "small group of distant licensed Solarian guild hunters in weathered charcoal leather combat cloaks, steel-plated pauldrons, and slate tunics",
+    "combat_silhouette_dna": "distant Solarian guild hunters in charcoal leather combat cloaks and steel pauldrons",
+    "dna_prompt_anchor": "@{Imperial Rift Hunters}, small group of distant licensed Solarian guild hunters in weathered charcoal leather combat cloaks and steel-plated pauldrons",
+    "visual_dna": "small group of distant licensed Solarian guild hunters in weathered charcoal leather combat cloaks, steel-plated pauldrons, and slate tunics, clean neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "weathered charcoal leather combat cloaks, steel-plated pauldrons, and slate tunics"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Background licensed Solarian guild hunters gathered around the Imperial Rift Spire Plaza and rift gate perimeters.",
+    "plate": "character_vault/34_Mob_Imperial_Rift_Hunters.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP10_The_Siphon_Syndicate_and_B_Rank_Core"
+    ]
+  },
+  "archscholar_vaelen_dusk": {
+    "id": "archscholar_vaelen_dusk",
+    "name": "Archscholar Vaelen Dusk",
+    "token": "@{Archscholar Vaelen Dusk}",
+    "flowName": "Archscholar Vaelen Dusk",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Archscholar Vaelen Dusk",
+      "Vaelen Dusk",
+      "Archscholar Vaelen",
+      "Vaelen"
+    ],
+    "dna": "tall sharp-featured 52-year-old Tri-Empire 6th-Circle high inquisitor mage with sleek swept-back raven-black hair streaked steel-gray at the temples, clean-shaven angular aristocratic face, piercing pale frost-blue eyes, wearing a high-collared deep-indigo and pale-silver Tri-Empire inquisitor longcoat with twin silver-filigree astral clasps, crisp frost-white ascot, tailored dark-indigo trousers, and polished black leather boots",
+    "combat_silhouette_dna": "sharp-featured Tri-Empire inquisitor with swept-back raven-black hair streaked gray at temples, frost-blue eyes, high-collared deep-indigo and pale-silver inquisitor longcoat with silver astral clasps",
+    "dna_prompt_anchor": "@{Archscholar Vaelen Dusk}, tall sharp-featured 52-year-old Tri-Empire high inquisitor with swept-back raven-black hair streaked steel-gray at temples, pale frost-blue eyes, high-collared deep-indigo and pale-silver Tri-Empire inquisitor longcoat",
+    "visual_dna": "tall sharp-featured 52-year-old Tri-Empire 6th-Circle high inquisitor mage with sleek swept-back raven-black hair streaked steel-gray at the temples, clean-shaven angular aristocratic face, piercing pale frost-blue eyes, wearing a high-collared deep-indigo and pale-silver Tri-Empire inquisitor longcoat with twin silver-filigree astral clasps, crisp frost-white ascot, tailored dark-indigo trousers, and polished black leather boots, clean neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "high-collared deep-indigo and pale-silver Tri-Empire inquisitor longcoat with twin silver-filigree astral clasps, crisp frost-white ascot, tailored dark-indigo trousers, and polished black leather boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Lead 6th-Circle Tri-Empire high inquisitor chairing the Continental Arcane Congress petition to seize and dissect Evan's multiplier.",
+    "plate": "character_vault/35_Antagonist_Archscholar_Vaelen_Dusk.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "magus_theron_kael": {
+    "id": "magus_theron_kael",
+    "name": "Magus Theron Kael",
+    "token": "@{Magus Theron Kael}",
+    "flowName": "Magus Theron Kael",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Magus Theron Kael",
+      "Theron Kael",
+      "Magus Theron",
+      "Theron"
+    ],
+    "dna": "broad-shouldered 34-year-old Tri-Empire 6th-Circle ward duelist with close-cropped dark-bronze hair, sharp amber eyes, resolute squared jaw, wearing a tailored slate-and-burnished-bronze armored duelist surcoat over a dark-teal quilted tunic, riveted bronze shoulder pauldrons etched with recessed pale-blue null-runes, dark leather bracers, fitted charcoal trousers, and bronze-trimmed combat boots",
+    "combat_silhouette_dna": "broad-shouldered Tri-Empire duelist with short dark-bronze hair, sharp amber eyes, slate-and-burnished-bronze armored surcoat with riveted null-rune pauldrons and dark leather bracers",
+    "dna_prompt_anchor": "@{Magus Theron Kael}, broad-shouldered 34-year-old Tri-Empire ward duelist with short dark-bronze hair, sharp amber eyes, slate-and-burnished-bronze armored surcoat with riveted bronze null-rune pauldrons",
+    "visual_dna": "broad-shouldered 34-year-old Tri-Empire 6th-Circle ward duelist with close-cropped dark-bronze hair, sharp amber eyes, resolute squared jaw, wearing a tailored slate-and-burnished-bronze armored duelist surcoat over a dark-teal quilted tunic, riveted bronze shoulder pauldrons etched with recessed pale-blue null-runes, dark leather bracers, fitted charcoal trousers, and bronze-trimmed combat boots, clean neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "slate-and-burnished-bronze armored duelist surcoat over a dark-teal quilted tunic, riveted bronze shoulder pauldrons etched with recessed pale-blue null-runes, dark leather bracers, fitted charcoal trousers, and bronze-trimmed combat boots"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "6th-Circle Tri-Empire ward duelist and counter-magic enforcer deployed onto the Congress obsidian dais to test and suppress Evan beneath the Null-Resonance Obelisk.",
+    "plate": "character_vault/36_Antagonist_Magus_Theron_Kael.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "tri_empire_delegates": {
+    "id": "tri_empire_delegates",
+    "name": "Tri-Empire Delegates",
+    "token": "@{Tri-Empire Delegates}",
+    "flowName": "Tri-Empire Delegates",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Tri-Empire Delegates",
+      "Foreign Delegates",
+      "Congress Delegates"
+    ],
+    "dna": "small group of distant foreign Tri-Empire scholar delegates with dark brown and black hair wearing tailored deep-cobalt and frost-silver trimmed symposium robes with high silver collars",
+    "combat_silhouette_dna": "distant Tri-Empire delegates with dark brown and black hair in deep-cobalt and frost-silver trimmed symposium robes",
+    "dna_prompt_anchor": "@{Tri-Empire Delegates}, small group of distant foreign Tri-Empire delegates with dark brown and black hair in deep-cobalt and frost-silver trimmed symposium robes",
+    "visual_dna": "small group of distant foreign Tri-Empire scholar delegates with dark brown and black hair wearing tailored deep-cobalt and frost-silver trimmed symposium robes with high silver collars, clean neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "tailored deep-cobalt and frost-silver trimmed symposium robes with high silver collars"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Background Tri-Empire scholar delegates seated in the foreign tiers of the Continental Arcane Congress Hall.",
+    "plate": "character_vault/37_Mob_Tri_Empire_Delegates.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "null_resonance_obelisk": {
+    "id": "null_resonance_obelisk",
+    "name": "Null-Resonance Obelisk",
+    "token": "@{Null-Resonance Obelisk}",
+    "flowName": "Null-Resonance Obelisk",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Null-Resonance Obelisk",
+      "Anti-Resonance Obelisk",
+      "Null Obelisk"
+    ],
+    "dna": "single solitary tall tapered octagonal black-steel and frosted-quartz Tri-Empire anti-resonance obelisk inlaid with recessed silver geometric dampening runes and a ringed dark-silver apex collar resting on a compact stepped dark-granite base, centered on clean neutral light-gray studio background, textless artwork",
+    "scene_anchor": "tall tapered black-steel and frosted-quartz obelisk inlaid with recessed silver null-resonance runes",
+    "dna_prompt_anchor": "@{Null-Resonance Obelisk}, single solitary tall tapered octagonal black-steel and frosted-quartz obelisk inlaid with recessed silver dampening runes on stepped dark-granite base",
+    "visual_dna": "single solitary tall tapered octagonal black-steel and frosted-quartz Tri-Empire anti-resonance obelisk inlaid with recessed silver geometric dampening runes and a ringed dark-silver apex collar resting on a compact stepped dark-granite base, centered cleanly on a neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "description": "Ancient Tri-Empire anti-resonance dampening monolith positioned on the Congress duel dais to suppress and dissect anomalous arcane multipliers.",
+    "plate": "character_vault/38_Item_Null_Resonance_Obelisk.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP11_The_Tri_Empire_Symposium"
+    ]
+  },
+  "congress_tribunal_decree": {
+    "id": "congress_tribunal_decree",
+    "name": "Congress Tribunal Decree",
+    "token": "@{Congress Tribunal Decree}",
+    "flowName": "Congress Tribunal Decree",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "archscholar_vaelen_dusk",
+    "aliases": [
+      "Congress Tribunal Decree",
+      "Tribunal Decree",
+      "Treaty Decree"
+    ],
+    "dna": "single solitary heavy rolled ivory-vellum Continental Arcane Congress treaty scroll with dark-silver metal scroll finials, bound by a deep-indigo silk ribbon and an embossed octagonal silver wax tribunal seal, angled cleanly on a neutral light-gray studio background, textless artwork",
+    "scene_anchor": "heavy rolled ivory-vellum treaty scroll bound with indigo ribbon and embossed silver Congress seal",
+    "dna_prompt_anchor": "@{Congress Tribunal Decree}, single solitary heavy rolled ivory-vellum treaty scroll with dark-silver finials, deep-indigo ribbon, and octagonal silver wax seal",
+    "visual_dna": "single solitary heavy rolled ivory-vellum Continental Arcane Congress treaty scroll with dark-silver metal scroll finials, bound by a deep-indigo silk ribbon and an embossed octagonal silver wax tribunal seal, angled cleanly on a neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "description": "Official Continental Arcane Congress seizure warrant and international arcane treaty scroll carried by Archscholar Vaelen Dusk.",
+    "plate": "character_vault/39_Item_Congress_Tribunal_Decree.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "continental_arcane_congress_hall": {
+    "id": "continental_arcane_congress_hall",
+    "name": "Continental Arcane Congress Hall",
+    "token": "@{Continental Arcane Congress Hall}",
+    "flowName": "Continental Arcane Congress Hall",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Continental Arcane Congress Hall",
+      "Arcane Congress Hall",
+      "Congress Hall"
+    ],
+    "dna": "grand sunlit domed white-marble and gilded-bronze international arcane symposium amphitheater in Solaria, soaring clerestory daylight dome, towering fluted marble columns draped with indigo Tri-Empire and crimson-gold Solarian banners, tiered semicircular stone scholar galleries, and a sunken central octagonal obsidian duel dais inscribed with geometric silver-gold boundary lines",
+    "scene_anchor": "grand sunlit domed white-marble arcane congress amphitheater with tiered galleries and sunken obsidian duel dais",
+    "dna_prompt_anchor": "@{Continental Arcane Congress Hall}",
+    "visual_dna": "grand sunlit domed white-marble and gilded-bronze international arcane symposium amphitheater in Solaria, soaring clerestory daylight dome, towering fluted marble columns, tiered semicircular stone scholar galleries, sunken central octagonal obsidian duel dais inscribed with geometric silver-gold boundary lines, textless artwork",
+    "description": "Grand domed Solarian amphitheater hosting the Tri-Empire Continental Arcane Congress tribunal and live counter-ward duel.",
+    "plate": "character_vault/continental_arcane_congress_hall.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP11_The_Tri_Empire_Symposium",
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "prism_mirror_automaton": {
+    "id": "prism_mirror_automaton",
+    "name": "Prism Mirror Automaton",
+    "token": "@{Prism Mirror Automaton}",
+    "flowName": "Prism Mirror Automaton",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Prism Mirror Automaton",
+      "Prism Automaton",
+      "Mirror Automaton"
+    ],
+    "dna": "sleek seven-foot articulated frost-silver and faceted-quartz Tri-Empire arcane mirror automaton with angular silver-plated shoulders, a triangular faceted prism head glowing with a single pale-blue optical facet, mirrored crystal chest plates, slender jointed silver legs, and two bare silver-jointed claw hands with zero handheld weapons",
+    "combat_silhouette_dna": "seven-foot frost-silver faceted-quartz mirror automaton, triangular glowing pale-blue prism head, mirrored crystal chest plates, bare silver-jointed claw hands",
+    "dna_prompt_anchor": "@{Prism Mirror Automaton}, seven-foot frost-silver and faceted-quartz mirror automaton, triangular pale-blue prism head, mirrored crystal chest plates, bare silver-jointed claw hands",
+    "visual_dna": "sleek seven-foot articulated frost-silver and faceted-quartz Tri-Empire arcane mirror automaton with angular silver-plated shoulders, a triangular faceted prism head glowing with a single pale-blue optical facet, mirrored crystal chest plates, slender jointed silver legs, and two bare silver-jointed claw hands with zero handheld weapons, clean neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "articulated frost-silver alloy chassis with faceted mirrored quartz chest and shoulder plates"
+    },
+    "negative_guard": "zero swords, zero staffs, zero shields, zero spears, zero handheld weapons, zero human face, zero cloaks",
+    "description": "Layers 1-4 Tri-Empire arcane refraction automaton (Lv.48-50) designed to deflect linear spell beams inside the Frozen Treatise Trial Spire.",
+    "plate": "character_vault/40_Monster_Prism_Mirror_Automaton.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "frost_alloy_siege_sentinel": {
+    "id": "frost_alloy_siege_sentinel",
+    "name": "Frost-Alloy Siege Sentinel",
+    "token": "@{Frost-Alloy Siege Sentinel}",
+    "flowName": "Frost-Alloy Siege Sentinel",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Frost-Alloy Siege Sentinel",
+      "Frost Siege Sentinel",
+      "Siege Sentinel"
+    ],
+    "dna": "towering ten-foot heavy white-steel and frost-blue crystalline Tri-Empire gauntlet sentinel with broad layered polygonal frost-alloy pauldrons, a crested faceless silver helm with a glowing horizontal cyan visor slit, a recessed spinning silver gyroscope core in its chest, one massive frost-steel kite tower shield fused to its right forearm, and a bare armored frost-steel left fist with zero weapon in left hand",
+    "combat_silhouette_dna": "ten-foot white-steel frost-alloy sentinel, polygonal pauldrons, crested faceless cyan-slit helm, silver chest gyroscope core, fused right-arm frost-steel kite shield, bare left fist",
+    "dna_prompt_anchor": "@{Frost-Alloy Siege Sentinel}, ten-foot white-steel frost-alloy sentinel, crested faceless cyan-slit helm, spinning silver chest core, fused right-arm frost-steel tower shield, bare armored left fist",
+    "visual_dna": "towering ten-foot heavy white-steel and frost-blue crystalline Tri-Empire gauntlet sentinel with broad layered polygonal frost-alloy pauldrons, a crested faceless silver helm with a glowing horizontal cyan visor slit, a recessed spinning silver gyroscope core in its chest, one massive frost-steel kite tower shield fused to its right forearm, and a bare armored frost-steel left fist with zero weapon in left hand, clean neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "heavy white-steel and frost-blue crystalline armor plating with polygonal pauldrons and fused right-forearm frost-steel kite shield"
+    },
+    "negative_guard": "zero swords, zero spears, zero hammers, zero halberds, zero weapons in left fist, zero second shield, zero human face, zero cloaks",
+    "description": "Layers 5-6 Tri-Empire high-pressure siege sentinel (Lv.52-54) engineered to crush 4th-Circle casters through attrition.",
+    "plate": "character_vault/41_Monster_Frost_Alloy_Siege_Sentinel.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "seventh_circle_archon_construct": {
+    "id": "seventh_circle_archon_construct",
+    "name": "Seventh-Circle Archon Construct",
+    "token": "@{Seventh-Circle Archon Construct}",
+    "flowName": "Seventh-Circle Archon Construct",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Seventh-Circle Archon Construct",
+      "Archon Construct",
+      "Seventh-Circle Archon"
+    ],
+    "dna": "colossal twelve-foot regal platinum-and-indigo Tri-Empire apex arcane archon construct with sweeping sculpted platinum wing-fins locked cleanly along its back, a crowned faceless white-gold helm with three vertical glowing frost-blue eye slits, an intricate seven-ring concentric astral core embedded inside its armored chest, a single tall silver-and-sapphire crystalline halberd-scepter gripped in its left armored gauntlet, and a bare open armored right gauntlet with zero second weapon",
+    "combat_silhouette_dna": "twelve-foot platinum-and-indigo apex archon construct, sculpted platinum wing-fins, crowned faceless three-slit helm, seven-ring astral chest core, single sapphire halberd-scepter in left gauntlet, bare right gauntlet",
+    "dna_prompt_anchor": "@{Seventh-Circle Archon Construct}, twelve-foot platinum-and-indigo apex archon construct, platinum wing-fins, crowned faceless three-slit helm, seven-ring chest core, single silver-sapphire halberd-scepter in left gauntlet, bare right gauntlet",
+    "visual_dna": "colossal twelve-foot regal platinum-and-indigo Tri-Empire apex arcane archon construct with sweeping sculpted platinum wing-fins locked cleanly along its back, a crowned faceless white-gold helm with three vertical glowing frost-blue eye slits, an intricate seven-ring concentric astral core embedded inside its armored chest, a single tall silver-and-sapphire crystalline halberd-scepter gripped in its left armored gauntlet, and a bare open armored right gauntlet with zero second weapon, clean neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "regal platinum-and-indigo armored archon chassis with sculpted platinum back wing-fins and seven-ring chest core"
+    },
+    "negative_guard": "zero second weapon, zero right-hand weapon, zero shields, zero human face, zero flesh, zero cloth capes",
+    "description": "Layer 7 Tri-Empire 7th-Circle-calibrated apex boss construct (Lv.58) anchoring the Seventh Layer Apex Sanctum.",
+    "plate": "character_vault/42_Monster_Seventh_Circle_Archon_Construct.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "seven_seal_verdict_monolith": {
+    "id": "seven_seal_verdict_monolith",
+    "name": "Seven-Seal Verdict Monolith",
+    "token": "@{Seven-Seal Verdict Monolith}",
+    "flowName": "Seven-Seal Verdict Monolith",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Seven-Seal Verdict Monolith",
+      "Verdict Monolith",
+      "Seven-Seal Monolith"
+    ],
+    "dna": "single solitary tall hexagonal white-marble and polished-silver Tri-Empire trial monolith mounted flush onto a compact stepped silver-trimmed marble plinth, inlaid vertically from bottom to top with seven dormant circular faceted frost-blue crystal layer seals",
+    "scene_anchor": "tall hexagonal white-marble and silver trial monolith with seven vertical frost-blue crystal layer seals on a marble plinth",
+    "dna_prompt_anchor": "@{Seven-Seal Verdict Monolith}, tall hexagonal white-marble and polished-silver trial monolith with seven vertical frost-blue crystal layer seals on a stepped marble plinth",
+    "visual_dna": "single solitary tall hexagonal white-marble and polished-silver Tri-Empire trial monolith mounted flush onto a compact stepped silver-trimmed marble plinth, inlaid vertically from bottom to top with seven dormant circular faceted frost-blue crystal layer seals, centered cleanly on a neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+    "description": "Continental Arcane Congress trial verdict monolith tracking Evan's sequential clearance of Layers 1 through 7 and anchoring the Article Nine Frozen Treatise embargo.",
+    "plate": "character_vault/43_Item_Seven_Seal_Verdict_Monolith.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "frozen_treatise_trial_spire": {
+    "id": "frozen_treatise_trial_spire",
+    "name": "Frozen Treatise Trial Spire",
+    "token": "@{Frozen Treatise Trial Spire}",
+    "flowName": "Frozen Treatise Trial Spire",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Frozen Treatise Trial Spire",
+      "Trial Spire",
+      "Gauntlet Spire"
+    ],
+    "dna": "towering cylindrical frost-marble and silver-runed Tri-Empire arcane trial tower interior in Solaria, concentric stepped pale-slate circular combat rings, floating ice-blue crystalline prism baffles etched with geometric suppression matrices, tall frosted-glass clerestory windows overlooking sunlit Solaria spires, and crisp crystalline daylight",
+    "scene_anchor": "cylindrical frost-marble trial spire hall with circular combat rings, floating ice-blue prism baffles, and clerestory windows",
+    "dna_prompt_anchor": "@{Frozen Treatise Trial Spire}",
+    "visual_dna": "towering cylindrical frost-marble and silver-runed Tri-Empire arcane trial tower interior in Solaria, concentric stepped pale-slate circular combat rings, floating ice-blue crystalline prism baffles etched with geometric suppression matrices, tall frosted-glass clerestory windows overlooking sunlit Solaria spires, crisp crystalline daylight, textless artwork",
+    "description": "Layers 1-6 solo combat gauntlet interior inside the Tri-Empire Frozen Treatise Trial Spire.",
+    "plate": "character_vault/frozen_treatise_trial_spire.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
+    ]
+  },
+  "seventh_layer_apex_sanctum": {
+    "id": "seventh_layer_apex_sanctum",
+    "name": "Seventh Layer Apex Sanctum",
+    "token": "@{Seventh Layer Apex Sanctum}",
+    "flowName": "Seventh Layer Apex Sanctum",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "aliases": [
+      "Seventh Layer Apex Sanctum",
+      "Apex Sanctum",
+      "Seventh Layer"
+    ],
+    "dna": "high domed summit chamber atop the Frozen Treatise Trial Spire, open circular white-marble and polished-silver astrolabe arena ringed by seven tall frosted-quartz resonance pillars, soaring vaulted skylight dome framing crisp cobalt daylight sky, recessed seven-circle concentric silver floor array, and a raised crystalline Tribunal Observation Balcony along the upper rim",
+    "scene_anchor": "domed white-marble summit arena ringed by seven frosted-quartz pillars beneath a sunlit skylight dome",
+    "dna_prompt_anchor": "@{Seventh Layer Apex Sanctum}",
+    "visual_dna": "high domed summit chamber atop the Frozen Treatise Trial Spire, open circular white-marble and polished-silver astrolabe arena ringed by seven tall frosted-quartz resonance pillars, soaring vaulted skylight dome framing crisp cobalt daylight sky, recessed seven-circle concentric silver floor array, raised crystalline Tribunal Observation Balcony along the upper rim, textless artwork",
+    "description": "Layer 7 summit boss arena atop the Frozen Treatise Trial Spire where Evan faces the Seventh-Circle Archon Construct before the Congress.",
+    "plate": "character_vault/seventh_layer_apex_sanctum.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial"
     ]
   }
 }

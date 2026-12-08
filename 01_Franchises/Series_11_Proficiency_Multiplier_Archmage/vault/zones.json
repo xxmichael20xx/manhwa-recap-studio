@@ -12,7 +12,8 @@
       "grand_awakening_colosseum"
     ],
     "vantage_rule": "Shop counter eye-level perspective showing oak counters, weapon racks, and forged-steel plate pedestals.",
-    "boundary_tags": "oak counters, glass potion shelves, forged-steel plate stands, glowing weapon racks"
+    "boundary_tags": "oak counters, glass potion shelves, forged-steel plate stands, glowing weapon racks",
+    "compact_anchor": "lantern-lit fantasy gear shop with oak counters, potion shelves, and weapon racks"
   },
   "novice_beast_forest_gate": {
     "id": "novice_beast_forest_gate",
@@ -28,7 +29,8 @@
       "grand_awakening_colosseum"
     ],
     "vantage_rule": "Ground-level woodland clearing perspective framed by towering trees and mossy granite ruins.",
-    "boundary_tags": "ancient woodland clearing, gnarled trees, mossy granite ruins, glowing blue mana-mist"
+    "boundary_tags": "ancient woodland clearing, gnarled trees, mossy granite ruins, glowing blue mana-mist",
+    "compact_anchor": "sunlit woodland dungeon clearing with gnarled trees, mossy ruins, and blue rift mist"
   },
   "grand_awakening_colosseum": {
     "id": "grand_awakening_colosseum",
@@ -44,7 +46,8 @@
       "academy_hunter_archive"
     ],
     "vantage_rule": "Wide open-air stadium arena perspective showing tiered marble seating, open sky, and central Awakening Dais.",
-    "boundary_tags": "open-air marble colosseum, tiered stadium seating, clear blue sky, central Awakening Dais"
+    "boundary_tags": "open-air marble colosseum, tiered stadium seating, clear blue sky, central Awakening Dais",
+    "compact_anchor": "open-air white-marble colosseum with tiered seating and central granite Awakening Dais"
   },
   "academy_hunter_archive": {
     "id": "academy_hunter_archive",
@@ -57,10 +60,12 @@
     "adjacent": [
       "grand_awakening_colosseum",
       "hunter_gear_emporium",
-      "novice_beast_forest_gate"
+      "novice_beast_forest_gate",
+      "continental_arcane_congress_hall"
     ],
     "vantage_rule": "Eye-level library aisle and reading table perspective with tall sunlit arched windows.",
-    "boundary_tags": "mahogany bookshelves, monster-core ledgers, reading tables, tall arched windows"
+    "boundary_tags": "mahogany bookshelves, monster-core ledgers, reading tables, tall arched windows",
+    "compact_anchor": "sunlit mahogany archive library with monster-core ledgers and tall arched windows"
   },
   "imperial_rift_spire_plaza": {
     "id": "imperial_rift_spire_plaza",
@@ -73,10 +78,12 @@
     "lighting": "day_sunlit",
     "adjacent": [
       "academy_hunter_archive",
-      "c_rank_spire_obsidian_hall"
+      "c_rank_spire_obsidian_hall",
+      "frozen_treatise_trial_spire"
     ],
     "vantage_rule": "Low-angle wide concourse perspective framing the towering obsidian spire and glowing C-Rank portal archway.",
-    "boundary_tags": "limestone concourse, towering obsidian spire, sun-quartz ribs, amber-violet C-Rank portal"
+    "boundary_tags": "limestone concourse, towering obsidian spire, sun-quartz ribs, amber-violet C-Rank portal",
+    "compact_anchor": "sunlit limestone plaza before towering obsidian spire with amber-violet C-Rank portal"
   },
   "c_rank_spire_obsidian_hall": {
     "id": "c_rank_spire_obsidian_hall",
@@ -91,7 +98,8 @@
       "imperial_rift_spire_plaza"
     ],
     "vantage_rule": "Wide interior chamber perspective showing golden meridian pillars, amber wall veins, and basalt combat floor.",
-    "boundary_tags": "obsidian stone walls, golden meridian pillars, amber mana veins, cracked basalt floor"
+    "boundary_tags": "obsidian stone walls, golden meridian pillars, amber mana veins, cracked basalt floor",
+    "compact_anchor": "interior obsidian spire hall with golden meridian pillars and amber wall veins"
   },
   "b_rank_spire_breach_sanctum": {
     "id": "b_rank_spire_breach_sanctum",
@@ -107,7 +115,8 @@
       "imperial_rift_spire_plaza"
     ],
     "vantage_rule": "Wide interior breach-chamber perspective framing shattered obsidian walkways, fractured basalt pillars, and crimson-violet rift fissures.",
-    "boundary_tags": "obsidian bridge walkways, crimson-violet rift chasm, fractured basalt pillars, amber-crimson meridian veins"
+    "boundary_tags": "obsidian bridge walkways, crimson-violet rift chasm, fractured basalt pillars, amber-crimson meridian veins",
+    "compact_anchor": "interior obsidian breach chamber with crimson-violet rift chasm and fractured basalt pillars"
   },
   "spire_floor_four_lower_strata": {
     "id": "spire_floor_four_lower_strata",
@@ -123,6 +132,7 @@
     "vantage_rule": "Vertical-depth interior perspective down the spiral shaft framing obsidian ramps, amber crystal growths, and flickering meridian veins.",
     "boundary_tags": "obsidian spiral ramps, hollow basalt shaft, amber meridian crystal growths, flickering amber-gold veins",
     "scene_anchor": "interior obsidian spiral descent shaft with flickering amber meridian veins and crystal growths",
+    "compact_anchor": "obsidian spiral descent shaft with amber crystal growths and flickering meridian veins",
     "plate": "vault/spire_floor_four_lower_strata.jpg"
   },
   "meridian_siphon_chamber": {
@@ -138,6 +148,112 @@
     "vantage_rule": "Wide circular-vault perspective framing converging golden meridian lines, the sunken central pit, and collapsed basalt columns.",
     "boundary_tags": "circular basalt vault, converging golden meridian lines, sunken central pit, collapsed basalt columns",
     "scene_anchor": "subterranean circular basalt vault with converging golden meridian lines and sunken central pit",
+    "compact_anchor": "subterranean circular basalt vault with converging golden meridian lines and sunken pit",
     "plate": "vault/meridian_siphon_chamber.jpg"
+  },
+  "ash_glass_rift_canyon": {
+    "id": "ash_glass_rift_canyon",
+    "name": "Ash-Glass Rift Canyon",
+    "canon": "Vast jagged volcanic-glass canyon inside the C-Rank Ash-Glass Rift: towering translucent dark-amber obsidian cliffs, wind-carved ash-glass spires, pale gray volcanic ash floor streaked with glowing amber ley-line seams beneath a hazy pale-gold rift sky.",
+    "scene_anchor": "jagged dark-amber volcanic-glass canyon with ash-glass spires and glowing amber floor seams",
+    "compact_anchor": "jagged dark-amber volcanic-glass canyon with ash-glass spires and glowing amber seams",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, vast jagged volcanic-glass canyon inside an arcane rift, towering translucent dark-amber obsidian cliffs, wind-carved ash-glass spires, pale gray volcanic ash floor streaked with glowing amber ley-line seams beneath a hazy pale-gold rift sky, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/ash_glass_rift_canyon.jpg",
+    "elevation": "ground",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "imperial_rift_spire_plaza",
+      "ash_glass_stone_alcove",
+      "syndicate_siphon_vault"
+    ],
+    "vantage_rule": "Wide canyon-floor perspective framing towering translucent dark-amber obsidian cliffs, ash-glass spires, and glowing amber ley-line seams.",
+    "boundary_tags": "dark-amber obsidian cliffs, ash-glass spires, volcanic ash floor, glowing amber ley-line seams"
+  },
+  "ash_glass_stone_alcove": {
+    "id": "ash_glass_stone_alcove",
+    "name": "Ash-Glass Stone Alcove",
+    "canon": "Narrow fortified natural volcanic-basalt shelter recessed into a canyon wall: rough dark-stone walls veined with faint glowing amber crystal seams, ash-dusted rock floor, low jagged basalt ceiling overhang, and a narrow vertical fissure opening toward dark rift cliffs.",
+    "scene_anchor": "narrow fortified basalt canyon shelter with faint amber crystal seams and jagged overhang",
+    "compact_anchor": "narrow fortified basalt canyon shelter with amber crystal seams and jagged overhang",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, narrow fortified natural volcanic-basalt shelter recessed into a canyon wall, rough dark-stone walls veined with faint glowing amber crystal seams, ash-dusted rock floor, low jagged basalt ceiling overhang, narrow vertical fissure opening toward dark rift cliffs, pure interior shelter with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/ash_glass_stone_alcove.jpg",
+    "elevation": "interior",
+    "lighting": "subterranean_meridian_glow",
+    "adjacent": [
+      "ash_glass_rift_canyon"
+    ],
+    "vantage_rule": "Tight interior rock-shelter perspective showing rough basalt walls, faint amber crystal seams, and the narrow fissure opening.",
+    "boundary_tags": "fortified basalt alcove, rough dark-stone walls, faint amber crystal seams, narrow vertical fissure"
+  },
+  "syndicate_siphon_vault": {
+    "id": "syndicate_siphon_vault",
+    "name": "Syndicate Siphon Vault",
+    "canon": "Vast subterranean rogue-Guild Syndicate command bunker carved beneath the Ash-Glass Rift: riveted black-basalt blast corridors, recessed crimson trap-ward rune floor tiles, heavy overhead brass meridian-siphon pipes, and a central sunken obsidian detonation core pit pulsing with unstable red-amber energy.",
+    "scene_anchor": "subterranean black-basalt Syndicate vault with crimson trap-ward floor tiles, brass ley-conduits, and detonation core pit",
+    "compact_anchor": "subterranean basalt Syndicate bunker with crimson trap-ward tiles, brass pipes, and detonation pit",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, vast subterranean rogue-Guild Syndicate command bunker carved beneath a volcanic-glass rift, riveted black-basalt blast corridors, recessed crimson trap-ward rune floor tiles, heavy overhead brass meridian-siphon pipes, central sunken obsidian detonation core pit pulsing with unstable red-amber energy, dim subterranean amber and crimson glow with zero daylight, pure interior environment with zero characters, 100% textless artwork, sharp black ink linework, high fantasy RPG manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/syndicate_siphon_vault.jpg",
+    "elevation": "subterranean",
+    "lighting": "subterranean_meridian_glow",
+    "adjacent": [
+      "ash_glass_rift_canyon"
+    ],
+    "vantage_rule": "Wide subterranean bunker perspective framing riveted basalt corridors, crimson trap-ward floor tiles, brass conduit pipes, and the sunken detonation core pit.",
+    "boundary_tags": "riveted black-basalt bunker, crimson trap-ward floor tiles, overhead brass siphon pipes, sunken obsidian detonation pit"
+  },
+  "continental_arcane_congress_hall": {
+    "id": "continental_arcane_congress_hall",
+    "name": "Continental Arcane Congress Hall",
+    "canon": "Grand sunlit domed white-marble and gilded-bronze international arcane symposium amphitheater in Solaria: soaring clerestory daylight dome, towering fluted marble columns draped with indigo Tri-Empire and crimson-gold Solarian banners, tiered semicircular stone scholar galleries, and a sunken central octagonal obsidian duel dais inscribed with geometric silver-gold boundary lines.",
+    "scene_anchor": "grand sunlit domed white-marble arcane congress amphitheater with tiered galleries and sunken obsidian duel dais",
+    "compact_anchor": "sunlit domed white-marble arcane congress hall with tiered galleries and sunken obsidian duel dais",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, grand sunlit domed white-marble and gilded-bronze international arcane symposium amphitheater, soaring clerestory daylight dome streaming crisp sunlight shafts, towering fluted marble columns, tiered semicircular stone scholar galleries, sunken central octagonal obsidian duel dais inscribed with geometric silver-gold boundary lines, pure interior architecture with zero characters, zero humans, 100% textless artwork, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/continental_arcane_congress_hall.jpg",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "academy_hunter_archive",
+      "imperial_rift_spire_plaza",
+      "grand_awakening_colosseum",
+      "frozen_treatise_trial_spire",
+      "seventh_layer_apex_sanctum"
+    ],
+    "vantage_rule": "Wide grand-amphitheater perspective framing the sunlit clerestory dome, tiered stone scholar galleries, and sunken octagonal obsidian duel dais.",
+    "boundary_tags": "domed white-marble amphitheater, sunlit clerestory dome, tiered scholar galleries, sunken octagonal obsidian duel dais"
+  },
+  "frozen_treatise_trial_spire": {
+    "id": "frozen_treatise_trial_spire",
+    "name": "Frozen Treatise Trial Spire",
+    "canon": "Towering cylindrical frost-marble and silver-runed Tri-Empire arcane trial tower interior in Solaria: concentric stepped pale-slate circular combat rings, floating ice-blue crystalline prism baffles etched with geometric suppression matrices, tall frosted-glass clerestory windows overlooking sunlit Solaria spires, and crisp crystalline daylight.",
+    "scene_anchor": "cylindrical frost-marble trial spire hall with circular combat rings, floating ice-blue prism baffles, and clerestory windows",
+    "compact_anchor": "frost-marble trial spire hall with circular combat rings and floating ice-blue prism baffles",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, towering cylindrical frost-marble and silver-runed Tri-Empire arcane trial tower interior, concentric stepped pale-slate circular combat rings, floating ice-blue crystalline prism baffles etched with geometric suppression matrices, tall frosted-glass clerestory windows overlooking sunlit Solaria spires, crisp crystalline daylight, pure interior architecture with zero characters, zero humans, 100% textless artwork, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/frozen_treatise_trial_spire.jpg",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "continental_arcane_congress_hall",
+      "imperial_rift_spire_plaza",
+      "seventh_layer_apex_sanctum"
+    ],
+    "vantage_rule": "Wide cylindrical arena perspective framing stepped pale-slate combat rings, floating ice-blue prism baffles, and tall sunlit clerestory windows.",
+    "boundary_tags": "cylindrical frost-marble hall, stepped circular combat rings, floating ice-blue prism baffles, sunlit clerestory windows"
+  },
+  "seventh_layer_apex_sanctum": {
+    "id": "seventh_layer_apex_sanctum",
+    "name": "Seventh Layer Apex Sanctum",
+    "canon": "High domed summit chamber atop the Frozen Treatise Trial Spire: open circular white-marble and polished-silver astrolabe arena ringed by seven tall frosted-quartz resonance pillars, soaring vaulted skylight dome framing crisp cobalt daylight sky, recessed seven-circle concentric silver floor array, and a raised crystalline Tribunal Observation Balcony along the upper rim.",
+    "scene_anchor": "domed white-marble summit arena ringed by seven frosted-quartz pillars beneath a sunlit skylight dome",
+    "compact_anchor": "domed white-marble summit arena with seven frosted-quartz pillars and crystal observation balcony",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, high domed summit chamber atop a frost-marble arcane trial tower, open circular white-marble and polished-silver astrolabe arena ringed by seven tall frosted-quartz resonance pillars, soaring vaulted skylight dome framing crisp cobalt daylight sky, recessed seven-circle concentric silver floor array, raised crystalline observation balcony along the upper rim, pure interior architecture with zero characters, zero humans, 100% textless artwork, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/seventh_layer_apex_sanctum.jpg",
+    "elevation": "interior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "frozen_treatise_trial_spire",
+      "continental_arcane_congress_hall"
+    ],
+    "vantage_rule": "Wide summit-sanctum perspective framing the seven frosted-quartz pillars, concentric silver astrolabe floor array, sunlit skylight dome, and upper crystal observation balcony.",
+    "boundary_tags": "domed white-marble summit arena, seven frosted-quartz pillars, concentric silver floor array, crystal observation balcony"
   }
 }

@@ -1,0 +1,59 @@
+{"s":1,"e":"han_feng","set":{"posture":"standing_command"},"reason":"Han Feng standing in command"}
+{"s":2,"e":"jiang_qingxue","set":{"posture":"kneeling"},"reason":"Drained by twin Samsara Reset Pylon beams"}
+{"s":12,"e":"jiang_qingxue","set":{"posture":"standing_aloof"},"reason":"Jiang Qingxue rises to assume acting regent command"}
+{"s":22,"e":"wang_bao","set":{"posture":"gripping_stance"},"reason":"Wang Bao braces himself to advance into the primary pylon"}
+{"s":27,"e":"han_feng","set":{"held_weapon":"bureau_alloy_longsword","posture":"standing_command"},"reason":"Commander Han Feng draws his Bureau Tactical Alloy Longsword"}
+{"s":29,"e":"han_feng","set":{"posture":"standing_command"},"reason":"Han Feng engages the Tribunal Marble Sentinels alongside Ye Xingchen"}
+{"s":39,"e":"grandmaster_shen","set":{"posture":"martial_aura_stance"},"reason":"Grandmaster Shen raises golden barrier on eastern flank"}
+{"s":41,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"bureau_alloy_longsword"},"reason":"Han Feng braces his Bureau Tactical Alloy Longsword against the Tribunal Marble Sentinel strike"}
+{"s":41,"e":"tribunal_marble_sentinel","set":{"posture":"standing"},"reason":"Tribunal Marble Sentinel sweeps stone gauntlet across Jiangnan Transit Plaza"}
+{"s":43,"e":"ye_xingchen","set":{"posture":"standing_poised","held_weapon":"bureau_alloy_longsword"},"reason":"Ye Xingchen lunges with Bureau Tactical Alloy Longsword toward sentinel knee"}
+{"s":44,"e":"ye_xingchen","set":{"posture":"standing_poised","held_weapon":"none","attire_damage":"torn_left_shoulder_bleeding"},"reason":"Ye Xingchen is knocked into concrete pillar, dropping longsword with torn bleeding left shoulder"}
+{"s":45,"e":"jiang_qingxue","set":{"posture":"standing_aloof"},"reason":"Jiang Qingxue thrusts palms forward to project frost barrier"}
+{"s":46,"e":"jiang_qingxue","set":{"posture":"kneeling"},"reason":"Jiang Qingxue drops to one knee bleeding beneath sentinel barrage"}
+{"s":46,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"bureau_alloy_longsword"},"reason":"Han Feng guard shatters and he is thrown back against plaza steps"}
+{"s":48,"e":"wang_bao","set":{"posture":"standing_animated"},"reason":"Wang Bao sprints across plaza rubble toward primary Samsara Reset Pylon"}
+{"s":49,"e":"wang_bao","set":{"posture":"standing_animated"},"reason":"Wang Bao plants boots at pylon rim and delivers twin-palm qi strike"}
+{"s":50,"e":"samsara_reset_pylon","set":{"lifecycle":"flickering_damaged"},"reason":"Primary Samsara Reset Pylon fractures and beam flickers"}
+{"s":51,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","posture":"standing_calm","held_weapon":"none","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"Lu Chen enters Tribunal Floor Three Sanctum with EP23 torn left sleeve and cheek cut"}
+{"s":55,"e":"lu_chen","set":{"posture":"relaxed_hands_in_pockets"},"reason":"Lu Chen clenches fists as he watches Blue Star defenders bleed below"}
+{"s":56,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface projects emergency descent option"}
+{"s":61,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"dismissed"},"reason":"Lu Chen swipes away emergency descent prompt"}
+{"s":62,"e":"lu_chen","set":{"posture":"relaxed_hands_in_pockets"},"reason":"Lu Chen plants boots wide on white marble before breaking Stratum-2 seal"}
+{"s":64,"e":"lu_chen","set":{"posture":"relaxed_hands_in_pockets"},"reason":"Lu Chen braces against Ninth-Stratum gravity after fracturing Stratum-2 seal"}
+{"s":66,"e":"tribunal_equalisation_bell","set":{"lifecycle":"active"},"reason":"Tribunal Equalisation Bell tolls above Floor Three"}
+{"s":67,"e":"tribunal_marble_sentinel","set":{"posture":"standing"},"reason":"Twin Floor Three Tribunal Marble Sentinels descend onto sanctum floor"}
+{"s":69,"e":"lu_chen","set":{"posture":"relaxed_hands_in_pockets","held_weapon":"none"},"reason":"Lu Chen wipes blood from lip and drops into bare-handed martial stance"}
+{"s":73,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen kicks off marble and twists backward in mid-air"}
+{"s":76,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen drops low and delivers crescent kick to sentinel chin"}
+{"s":78,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"bureau_alloy_longsword"},"reason":"Han Feng drags himself upright on plaza pavement"}
+{"s":80,"e":"lu_chen","set":{"posture":"standing_calm","held_weapon":"none","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"Chunk 2 exit: Lu Chen locked in high-speed bare-handed martial combat on Floor Three"}
+{"s":81,"e":"lu_chen","set":{"eyes":"starlight_flecks","posture":"standing_calm","held_weapon":"none","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"Chunk 03 entry: Lu Chen faces two Floor Three Tribunal Marble Sentinels with torn left sleeve and thin left cheek cut"}
+{"s":81,"e":"tribunal_marble_sentinel","set":{"posture":"standing"},"reason":"Two Floor Three Tribunal Marble Sentinels engage Lu Chen on Floor Three"}
+{"s":82,"e":"lu_chen","set":{"posture":"standing_calm","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"COST_PAID PHYSICAL_SETBACK: Marble shockwave grazes Lu Chen's bruised ribs between twin sentinel halberds"}
+{"s":84,"e":"tribunal_marble_sentinel","set":{"posture":"cracked_kneeling"},"reason":"Lu Chen shatters first Floor Three Tribunal Marble Sentinel"}
+{"s":85,"e":"tribunal_marble_sentinel","set":{"posture":"standing_cracked_chest"},"reason":"Lu Chen shatters second Floor Three Tribunal Marble Sentinel with pure technique"}
+{"s":86,"e":"lu_chen","set":{"held_weapon":"ascension_summons_token","posture":"standing_calm"},"reason":"Lu Chen draws Ascension Summons Token on Floor Three"}
+{"s":86,"e":"ascension_summons_token","set":{"lifecycle":"active"},"reason":"Ascension Summons Token drawn to unlock Stratum 3"}
+{"s":89,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes [ASCENSION TIER II: STRATUM 3 UNLOCKED | EARTH LEYLINE STABILISING]"}
+{"s":90,"e":"lu_chen","set":{"held_weapon":"none","posture":"standing_calm"},"reason":"Lu Chen stows Ascension Summons Token with empty hands"}
+{"s":90,"e":"ascension_summons_token","set":{"lifecycle":"dormant"},"reason":"Ascension Summons Token stowed after Stratum 3 unlock"}
+{"s":90,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Cut away to Jiangnan Transit Plaza; HUD cloaked"}
+{"s":91,"e":"tribunal_marble_sentinel","set":{"posture":"standing_cracked_chest"},"reason":"Golden Stratum 3 tremor weakens Earth Tribunal Marble Sentinel in Jiangnan Transit Plaza"}
+{"s":93,"e":"jiang_qingxue","set":{"posture":"lotus_channelling","held_weapon":"none"},"reason":"Jiang Qingxue freezes Earth Tribunal Marble Sentinel legs to concrete plaza"}
+{"s":94,"e":"ye_xingchen","set":{"posture":"standing_poised","held_weapon":"none"},"reason":"Ye Xingchen strikes Earth sentinel chest fissure"}
+{"s":94,"e":"grandmaster_shen","set":{"posture":"martial_aura_stance","held_weapon":"none"},"reason":"Grandmaster Shen drives martial qi strike into Earth sentinel chest fissure"}
+{"s":95,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"bureau_alloy_longsword"},"reason":"Commander Han Feng draws Bureau Tactical Alloy Longsword and pierces Earth sentinel core"}
+{"s":95,"e":"bureau_alloy_longsword","set":{"lifecycle":"active"},"reason":"Bureau Tactical Alloy Longsword active in Commander Han Feng's hands"}
+{"s":97,"e":"grandmaster_shen","set":{"posture":"standing_calm"},"reason":"Grandmaster Shen lowers guard to support Wang Bao"}
+{"s":98,"e":"wang_bao","set":{"posture":"cowering_floor","held_weapon":"none"},"reason":"Jiang Qingxue locks Wang Bao in frost restraints against primary Samsara Reset Pylon"}
+{"s":99,"e":"samsara_reset_pylon","set":{"lifecycle":"dormant"},"reason":"Primary Samsara Reset Pylon city-wide drain halted"}
+{"s":99,"e":"han_feng","set":{"posture":"standing_command"},"reason":"Han Feng lowers guard to support Wang Bao"}
+{"s":101,"e":"marshal_lei_gang","set":{"posture":"standing_command","held_weapon":"none"},"reason":"Marshal Lei Gang confirms Jiangnan leyline stabilization in Bureau Command Room"}
+{"s":103,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"bureau_alloy_longsword"},"reason":"Commander Han Feng lowers Bureau Tactical Alloy Longsword beside restrained Wang Bao"}
+{"s":106,"e":"samsara_reset_pylon","set":{"lifecycle":"erupting"},"reason":"Secondary Samsara Reset Pylon shifts into orbital overdrive"}
+{"s":108,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang watches orbital telemetry spike crimson in Bureau Command Room"}
+{"s":110,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes [FLOOR 4 & 5: CHIEF JUSTICE YUAN HENG SUMMONS | SAMSARA RESET: 95 DAYS]"}
+{"s":110,"e":"lu_chen","set":{"posture":"standing_calm","held_weapon":"none","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"Lu Chen receives 95-day countdown and Floor 4 & 5 summons beneath Ninth-Stratum seal"}
+{"s":119,"e":"lu_chen","set":{"posture":"ascending_stairway","held_weapon":"none","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"Open-wound ending: Lu Chen steps bare-handed onto White-Marble Ascension Stairway toward Floor 4 and 5"}
+{"s":119,"e":"white_marble_ascension_stairway","set":{"lifecycle":"active"},"reason":"White-Marble Ascension Stairway illuminated for final climb"}

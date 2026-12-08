@@ -1,0 +1,490 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Imperial Rift Spire Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in imperial rift spire plaza.",
+    "narrative_sync": "Above the sunlit limestone concourse, the red Ministry quarantine seal around the spire gate snaps off into calm gold—triggering the tower's loud copper clearance bell across Solaria to announce an unauthorized solo breach clear!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Hunters",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Imperial Rift Hunters} in imperial rift spire plaza.",
+    "narrative_sync": "A gathered ring of licensed Imperial Rift Hunters in steel pauldrons freezes in stunned silence around the limestone steps as the copper bell tolls—staring at a lone Third-Class Archmage walking out of a sealed breach clutching a Syndicate cipher ledger!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Hunters",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in imperial rift spire plaza.",
+    "narrative_sync": "A scarred senior Rift Hunter steps straight across the limestone steps demanding Evan surrender the crimson-clasped ledger under Guild salvage law—until Evan releases a razor-sharp pulse of level forty-eight third-class mana pressure across the concourse!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Hunters",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Imperial Rift Hunters} in imperial rift spire plaza.",
+    "narrative_sync": "The senior hunter jerks his hand back and yields the lane immediately under that crushing third-class pressure—while high on the spire parapet, a Ministry watchman fires a silver courier flare streaking straight toward the Capital!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Hunters",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Imperial Rift Hunters} in imperial rift spire plaza.",
+    "narrative_sync": "Behind Evan's retreating back on the limestone steps, two veteran Rift Hunters break formation and sprint straight toward the Guild dispatch desk to report the cleared breach—ensuring every noble faction in Solaria hears about him before sundown.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in imperial rift spire plaza.",
+    "narrative_sync": "Crossing the sunlit plaza edge toward the high Academy gates, Evan glances down at the glowing crimson crystal clasp sealing the Syndicate cipher ledger—knowing whatever sits locked inside those heavy pages reaches far higher than one rogue bunker.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in academy hunter archive.",
+    "narrative_sync": "Stepping inside the sunlit Academy Hunter Archive with his staff safely stowed and his mana restored to full, Evan approaches the central mahogany table where Cedric and Selena wait, while distant Academy scholars lean along the upper gallery railings.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "academy_hunter_archive",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in academy hunter archive.",
+    "narrative_sync": "Bright afternoon sunlight streams through the tall arched windows of the two-story stone and mahogany archive, framing Solaria's distant spire towers outside while leather monster-core ledgers line the dark shelves around the quiet reading hall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in academy hunter archive.",
+    "narrative_sync": "Evan steps up to the illuminated reading table and sets the heavy black leather Syndicate Siphon Ledger squarely before Archmagister Cedric Thorne and Lady Selena Hart. High in the upper gallery, watching Academy scholars lean forward over the carved rail.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Academy Hunter Archive",
+      "B-Rank Furnace Core"
+    ],
+    "item_refs": [
+      "B-Rank Furnace Core"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in academy hunter archive.",
+    "narrative_sync": "Next, Evan reaches into his spatial storage and draws his prize into his bandaged right hand. Lifting the blazing crimson crystal core above the dark mahogany surface, he prepares to lay down the intact rank-B heart harvested from the Rift Warden.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "academy_hunter_archive",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Academy Hunter Archive",
+      "B-Rank Furnace Core"
+    ],
+    "item_refs": [
+      "B-Rank Furnace Core"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in academy hunter archive.",
+    "narrative_sync": "Resting untouched on the sunlit mahogany table beside the closed ledger, the fist-sized crimson and molten amber B-Rank Furnace Core pulses with flawless golden hairline veins—a pristine boss monster heart worth well over a hundred gold sovereigns on the market!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Academy Hunter Archive",
+      "B-Rank Furnace Core"
+    ],
+    "item_refs": [
+      "B-Rank Furnace Core"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lady Selena Hart} in academy hunter archive.",
+    "narrative_sync": "Holding the crystal core steady over the table as Selena leans close to verify its pure golden veins, Evan sees her violet eyes widen. She confirms straight out that this intact rank-B heart is completely genuine—and almost impossible solo.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in academy hunter archive.",
+    "narrative_sync": "Evan settles the intact core safely onto a dark velvet tray and slides the Syndicate Siphon Ledger directly into Cedric's reach. Sharp murmurs break out among the distant Academy scholars along the upper gallery rail as the Tower Master studies the crest.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Archmagister Cedric Thorne",
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in academy hunter archive.",
+    "narrative_sync": "Archmagister Cedric Thorne speaks a sharp ninth-circle unsealing word and presses two fingers straight onto the glowing crimson crystal clasp. With a crisp metallic snap, the heavy Syndicate cipher lock releases smoothly across the quiet archive reading table.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "academy_hunter_archive",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in academy hunter archive.",
+    "narrative_sync": "Heavy parchment pages fall open inside the unclasped Syndicate Siphon Ledger across the dark mahogany wood. Stamped clearly beneath the stolen Solarian ley-line supply charts sit bold crimson wax crests bearing unmistakable jagged foreign Tri-Empire counter-ward seals!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in academy hunter archive.",
+    "narrative_sync": "Archmagister Cedric Thorne freezes motionless over the open pages, every trace of scholarly calm draining from his face as his amber eyes lock onto those Tri-Empire seals. Beside him, Selena stiffens while the upper-gallery scholars fall dead silent.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in academy hunter archive.",
+    "narrative_sync": "Standing across the reading table with his bandaged right arm held steady at his side, Evan studies the foreign counter-ward stamps coldly. Those weren't common Solarian smugglers digging beneath the Ash-Glass Rift—rival foreign powers funded the entire siphon network.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in academy hunter archive.",
+    "narrative_sync": "Cedric snaps the heavy ledger shut as Selena turns sharply toward Evan in growing alarm. Before the Tower Master can order the archive doors sealed, a piercing silver resonance tone rings straight across the sunlit reading table!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "academy_hunter_archive",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in academy hunter archive.",
+    "narrative_sync": "Right beside the closed Syndicate ledger on the polished mahogany wood, a glowing silver imperial tribunal summons ignites out of thin air! Razor-sharp silver runes unroll swiftly across a floating decree stamped with the official Continental Arcane Congress crest.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lady Selena Hart} in academy hunter archive.",
+    "narrative_sync": "Selena reads the blazing silver lines aloud in raw shock: the imperial tribunal decree summons Evan Mercer by full name to appear before the Continental Arcane Congress immediately! High in the upper gallery, the watching Academy scholars gasp in unison.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in academy hunter archive.",
+    "narrative_sync": "Cedric's jaw locks hard as he reads the bottom clause aloud: foreign sixth-circle scholars from the Tri-Empire have filed an official petition to seize and dissect Evan's unregistered multiplier relic at the Congress under international arcane treaty!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "academy_hunter_archive",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in academy hunter archive.",
+    "narrative_sync": "Beyond the tall arched windows of the sunlit archive library, Solaria's towering white spires stand bright against the clear afternoon sky—yet inside the reading hall, every quiet shadow feels tight as foreign sixth-circle rivals close in.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Academy Hunter Archive",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV: 48 | 3rd-Class Archmage | HP: 1980/1980 | MP: 3520/3520 | Casts: 5,192 | Multiplier: 100x",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in academy hunter archive.",
+    "narrative_sync": "Cold obsidian light flickers once at the edge of Evan's sight: Level forty-eight Third-Class Archmage, five thousand one hundred ninety-two casts, one hundred times multiplier, health and mana full—and zero chance foreign scholars ever tear his magic apart!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in academy hunter archive.",
+    "narrative_sync": "With his bandaged right forearm steady beside the delivered B-Rank core and Syndicate ledger, Evan locks his sharp blue gaze straight onto the blazing silver tribunal summons as Cedric, Selena, and the stunned scholars watch—ready to confront the Congress!",
+    "locked_state_clauses": []
+  }
+]

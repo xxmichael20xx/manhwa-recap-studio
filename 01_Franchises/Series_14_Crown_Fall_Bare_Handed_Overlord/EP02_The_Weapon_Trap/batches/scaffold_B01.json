@@ -1,0 +1,433 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Cole Harker",
+      "Mina Cho",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in mina cho workshop.",
+    "narrative_sync": "By Day 724, with three thousand Emperors still alive, five quiet days had passed since the guild bounty hit the streets. Beneath the Rust-Wall District, Cole Harker pushed open the workshop steel door, wearing a fresh dark charcoal trench coat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Cole Harker",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in mina cho workshop.",
+    "narrative_sync": "Mina Cho lowered the brass monocle from her forehead as cool blue forge lamps caught the clean fabric of Cole's new coat. Wiping ash from her heavy leather apron, she tilted her chin toward the quenched basin where his custom order waited.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cole Harker",
+      "Mina Cho",
+      "Mina Cho's Back-Alley Workshop",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cole Harker} in mina cho workshop.",
+    "narrative_sync": "Without wasting words, Cole lifted his right hand and pulsed the cracked iron ring on his index finger. The intact C-Rank Rift Stalker core and an exact stack of glowing Mana Shards materialized neatly across Mina Cho's scarred iron workbench.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Cole Harker",
+      "Mina Cho's Back-Alley Workshop",
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in mina cho workshop.",
+    "narrative_sync": "Mina Cho checked the dense crimson core under her workbench lamp, satisfied that Cole paid every last shard to the penny. Reaching onto a heavy slate tray, she lifted a fresh pair of matte black knuckle-bands and slid them toward him.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "mina_cho_workshop",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Mina Cho's Back-Alley Workshop",
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in mina cho workshop.",
+    "narrative_sync": "Forged from tempered Rift obsidian and dense monster leather, the Rare Runic Obsidian Knuckle-Bands gleamed quietly on the steel bench. Faint cyan hairline runes traced across each matte black knuckle guard, leaving the lower palm and fingertips open for bare-handed gripping.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in mina cho workshop.",
+    "narrative_sync": "Cole pulled his grey athletic hand-wraps tight around both forearms and strapped the matte black obsidian knuckle-bands securely over his fists. The runic stone settled snugly over his knuckles with zero stiff bulk, humming softly as his mana brushed the edges.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in mina cho workshop.",
+    "narrative_sync": "Stepping clear of the iron workbench, Cole snapped a crisp jab and cross through the workshop air. Unlike held steel that choked his flow, these fingerless knuckle-bands conducted his strength cleanly with zero penalty, packing real weight behind every bare-handed strike.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in mina cho workshop.",
+    "narrative_sync": "Cole rolled his shoulders and lowered his fists, knowing good armor alone wouldn't keep him breathing against Nine-Blade Covenant hunters. With five thousand four hundred Crucible Essence sitting unused since smashing Bram's longsword, it was finally time to shatter his ceiling.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "mina_cho_workshop",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Mina Cho's Back-Alley Workshop",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 2 | HP 160/160 | MP 80/80 | CE 5400",
+    "visual_literal": "NONE in mina cho workshop.",
+    "narrative_sync": "The translucent System HUD Panel snapped open in front of him, displaying his D-Rank Martial Fighter tally at two thousand four hundred combat power. With five thousand four hundred Crucible Essence banked, Cole pushed three thousand five hundred straight into rank advancement.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in mina cho workshop.",
+    "narrative_sync": "Fierce heat flooded Cole's chest and tore cleanly through his channels with zero blockage. His muscles hardened and dense mana washed through his frame, driving his Bone-Forging stage all the way up to eighty percent while sweat beaded along his jaw.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "mina_cho_workshop",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Mina Cho's Back-Alley Workshop",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 3 | HP 220/220 | MP 110/110 | CE 1900 | BONE-FORGING 80%",
+    "visual_literal": "NONE in mina cho workshop.",
+    "narrative_sync": "The glowing Crucible readout chimed and locked his breakthrough: Level 3 C-Rank Martial Warrior, four thousand two hundred combat power, Bone-Forging at eighty percent, and nineteen hundred Crucible Essence remaining. His max health and mana climbed sharply across every bar.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in mina cho workshop.",
+    "narrative_sync": "Across the room, Mina Cho froze with a pair of tongs halfway to her tool rack as the sharp pressure ripple brushed past her boots. Her keen dark eyes narrowed over Cole's frame, catching the unmistakable jump from Martial Fighter to Martial Warrior.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in mina cho workshop.",
+    "narrative_sync": "Mina set her tongs down hard and warned Cole that bad news had just leaked straight out of the Iron Ledger Appraisal Hall. Guild clerks had matched his fighting record, spreading word across Bastion 4 about his eighty-percent penalty with held weapons.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in mina cho workshop.",
+    "narrative_sync": "Worse, Mina told him the Nine-Blade Covenant didn't brush off the rumor as guild gossip. Furious over losing face in front of the appraisal balconies, their upper council posted a live kill-contract on Cole and dispatched real hunters to test that flaw.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in mina cho workshop.",
+    "narrative_sync": "Cole didn't look rattled, though his jaw tightened as he realized what was coming next. If the Nine-Blade Covenant believed his strength collapsed the moment a blade touched his grip, they wouldn't send thugs—they'd send specialists to trap his bare hands.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in mina cho workshop.",
+    "narrative_sync": "Mina tossed him one extra roll of fresh grey athletic tape from beneath her bench and told him to watch every rooftop outside. She wasn't a fighter, and she refused to scrub Nine-Blade guild blood off her cellar steps today.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in mina cho workshop.",
+    "narrative_sync": "Cole cinches the grey wrap snug below his matte-black right knuckle-band as a loud metallic scrape rattles the cellar bulkhead directly overhead. He freezes with eyes locked on the ceiling—Nine-Blade Covenant scouts have already traced him straight to the alley above.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in mina cho workshop.",
+    "narrative_sync": "Mina Cho slaps the shutter lock bar into place and points Cole toward the back alley exit with a sharp warning that his face is already pinned on the Iron Ledger bounty board. Waiting even one minute down here turns her forge into a kill-box.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 rust wall district.",
+    "narrative_sync": "Outside beneath the crimson Rift sky, a fresh Nine-Blade kill-order notice flutters pinned to an iron toll post with a steel throwing needle while shop shutters slam shut along the alley. Every outer-wall resident knows a guild purge is starting right now.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole steps out of the stairwell into the dead-silent alleyway and instantly catches the twin glint of steel sights tracking him from the rusted eaves above. The Nine-Blade Covenant isn't hunting quietly—they are actively funneling him out of the crowded market lanes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Rust-Wall Scavengers",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "A handful of Rust-Wall scavengers lingered near the corner toll gate, hooded in tattered cloaks and dust-goggles. The second they recognized Cole's scarred cheek from the live guild bounty board, they backed hastily into side doorways without making a sound.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole kept his eyes steady and noticed faint metallic reflections flickering across three high tin rooftops down the alley. The Nine-Blade Covenant scouts weren't trying to hide their trail anymore—they were herding him away from the crowded central avenues.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Rust-Wall Scavengers",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "Refusing to let stray attacks rip through occupied shanties or trace back toward Mina Cho's forge, Cole changed direction at the toll gate. The remaining scavengers ducked behind stacked scrap crates as he strode briskly toward the deserted outer perimeter road.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "Breaking into a hard sprint past the rusted perimeter toll gate, Cole deliberately pulls the rooftop pursuers away from Mina's district and straight toward the empty freight yard. Behind him, iron gate bars slam down as guild spotters seal off his retreat.",
+    "locked_state_clauses": []
+  }
+]

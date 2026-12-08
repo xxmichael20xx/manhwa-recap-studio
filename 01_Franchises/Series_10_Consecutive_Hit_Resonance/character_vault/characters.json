@@ -47,7 +47,8 @@
               "torn jagged left uniform sleeve slashed open above wrist",
               "torn left sleeve"
             ]
-          }
+          },
+          "right_shoulder_slash": "wearer's own torn jagged right shoulder sleeve and intact left sleeve"
         }
       },
       "description": "Scholarship cadet at Royal Astoria Academy graded F-Rank by the 1-second Obsidian Placement Golem before unleashing every-5th-hit 1,000% (10x) upgradable critical bursts in solo RPG Trial Gates.",
@@ -59,8 +60,10 @@
         "EP03",
         "EP04",
         "EP06",
-        "EP07"
-      ]
+        "EP07",
+        "EP08"
+      ],
+      "combat_silhouette_dna": "tousled jet-black hair, sharp dark-grey eyes, fitted midnight-blue Astoria Academy combat uniform jacket, reinforced dark leather wrist guards"
     },
     {
       "id": "gideon_sterling",
@@ -90,7 +93,8 @@
         "EP03",
         "EP04",
         "EP06"
-      ]
+      ],
+      "combat_silhouette_dna": "swept platinum-blond hair, arrogant amber eyes, white-and-gold noble vanguard academy coat with embossed shoulder trim"
     },
     {
       "id": "bramwell_cole",
@@ -119,8 +123,10 @@
         "EP02",
         "EP03",
         "EP04",
-        "EP06"
-      ]
+        "EP06",
+        "EP08"
+      ],
+      "combat_silhouette_dna": "stern silver-streaked dark hair, amber-gold eyes, sharp goatee, charcoal-and-gold Imperial Examiner battlemage longcoat"
     },
     {
       "id": "isolde_mercer",
@@ -147,8 +153,10 @@
       "episodes": [
         "EP03",
         "EP04",
-        "EP06"
-      ]
+        "EP06",
+        "EP08"
+      ],
+      "combat_silhouette_dna": "long silver-streaked midnight-blue hair, sharp violet eyes, deep navy-and-gold Archmage Dean mantle"
     },
     {
       "id": "freya_ashworth",
@@ -176,7 +184,8 @@
         "EP04",
         "EP05",
         "EP06"
-      ]
+      ],
+      "combat_silhouette_dna": "sleek waist-length silver-white hair, sharp ice-blue eyes, tailored charcoal-and-silver duelist academy coat"
     },
     {
       "id": "julian_mercer",
@@ -205,7 +214,8 @@
         "EP07",
         "EP08",
         "EP06"
-      ]
+      ],
+      "combat_silhouette_dna": "neatly parted obsidian-black hair, cold slate-grey eyes, crisp ivory-and-crimson Student Council Commander tailcoat"
     },
     {
       "id": "e_rank_alpha_dire_kobold",
@@ -317,7 +327,8 @@
         "EP02",
         "EP03",
         "EP06"
-      ]
+      ],
+      "combat_silhouette_dna": "short salt-and-pepper hair, clipped grey-streaked beard, hazel eyes, left eyebrow scar, heavy dark-brown leather smithing apron over slate tunic"
     },
     {
       "id": "e_rank_cave_crawler",
@@ -553,7 +564,8 @@
       "description": "Lv 25-26 B-Rank Abyssal Rift pack predator hunting in fast coordinated packs.",
       "plate": "character_vault/22_Monster_B_Rank_Abyssal_Hound.jpg",
       "episodes": [
-        "EP07"
+        "EP07",
+        "EP08"
       ],
       "role": "B-Rank Rift Pack Predator",
       "reference_plate": "22_Monster_B_Rank_Abyssal_Hound.jpg",
@@ -642,6 +654,178 @@
       "reference_plate": "24_Guild_Captain_Viktor_Kade.jpg",
       "hasPlate": true,
       "combat_silhouette_dna": "34yo hunter captain, diagonal cheek scar, steel-grey hair, dark-iron brigandine armor"
+    },
+    {
+      "id": "vice_commander_dorian_creed",
+      "name": "Vice-Commander Dorian Creed",
+      "token": "@{Vice-Commander Dorian Creed}",
+      "flowName": "Vice-Commander Dorian Creed",
+      "kind": "character",
+      "isAnimate": true,
+      "age": 38,
+      "aliases": [
+        "Dorian Creed",
+        "Vice-Commander Dorian Creed",
+        "Vice-Commander Creed"
+      ],
+      "dna": "38-year-old tall guild vice-commander, jagged right-brow scar, silver-streaked slate hair, steel-grey eyes",
+      "dna_prompt_anchor": "@{Vice-Commander Dorian Creed}, 38-year-old tall hunter guild vice-commander, jagged right-brow scar, silver-streaked slate hair, steel-grey eyes, slate-and-crimson commander cloak over gunmetal brigandine plate",
+      "visual_dna": "38-year-old tall hunter guild vice-commander, gaunt sharp-cheekboned face with jagged vertical scar across right brow, weathered silver-streaked slate hair swept back, piercing steel-grey eyes, wearing a long slate-and-crimson Iron-Vanguard commander cloak over gunmetal brigandine plate, dark leather waist belt, and heavy black iron-greave boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "default_outfit": "default",
+      "outfits": {
+        "default": "slate-and-crimson Iron-Vanguard commander cloak over gunmetal brigandine plate, black iron-greave boots"
+      },
+      "default_state": {},
+      "state_lexicon": {
+        "attire_damage": {
+          "split_pauldrons": {
+            "dna_append": "cracked left gunmetal shoulder plate and torn crimson left cloak hem while right shoulder plate remains intact",
+            "strip_patterns": []
+          }
+        }
+      },
+      "description": "Lv 28 Iron-Vanguard Hunter Guild Vice-Commander leading the B-Rank pursuit cordon outside Ashfall Frontier Gorge.",
+      "plate": "character_vault/27_Vice_Commander_Dorian_Creed.jpg",
+      "episodes": [
+        "EP08"
+      ],
+      "combat_silhouette_dna": "38yo vice-commander, right-brow scar, silver-slate hair, slate-crimson cloak, gunmetal brigandine",
+      "role": "Iron-Vanguard Guild Vice-Commander",
+      "reference_plate": "27_Vice_Commander_Dorian_Creed.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "b_rank_void_crystal_warden",
+      "name": "B-Rank Void-Crystal Warden",
+      "token": "@{B-Rank Void-Crystal Warden}",
+      "flowName": "B-Rank Void-Crystal Warden",
+      "kind": "creature",
+      "isAnimate": true,
+      "aliases": [
+        "Void-Crystal Warden",
+        "B-Rank Void-Crystal Warden"
+      ],
+      "dna": "3.2-meter towering bipedal obsidian-and-indigo crystal crystal guardian, jagged glowing violet crystal shoulder spires, sharp faceted obsidian skull crest, cracked glowing indigo chest core, and heavy four-fingered clawed stone gauntlets with bare empty claws",
+      "dna_prompt_anchor": "@{B-Rank Void-Crystal Warden}, 3.2-meter towering bipedal obsidian-and-indigo crystal crystal guardian, jagged glowing violet crystal shoulder spires, sharp faceted obsidian skull crest, cracked glowing indigo chest core, and heavy four-fingered clawed stone gauntlets with bare empty claws",
+      "visual_dna": "3.2-meter towering bipedal obsidian-and-indigo crystal crystal guardian, jagged glowing violet crystal shoulder spires, sharp faceted obsidian skull crest, cracked glowing indigo chest core, and heavy four-fingered clawed stone gauntlets with bare empty claws, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "3.2m bipedal obsidian-indigo crystal crystal guardian, jagged violet crystal shoulder spires, bare empty clawed hands",
+      "negative_guard": "bipedal obsidian crystal crystal guardian only, bare empty four-fingered claws, zero handheld weapons, zero swords, zero human face",
+      "default_outfit": "default",
+      "outfits": {
+        "default": "interlocking obsidian-stone torso plates with jagged glowing violet crystal shoulder spires and glowing indigo chest core"
+      },
+      "default_state": {},
+      "state_lexicon": {
+        "attire_damage": {
+          "fractured_crystal_core": {
+            "dna_append": "deeply fractured indigo chest core leaking blinding violet crystal light and shattered left shoulder spire while right shoulder spire remains intact",
+            "strip_patterns": [
+              "interlocking obsidian-stone torso plates"
+            ]
+          }
+        }
+      },
+      "description": "Lv 31 B-Rank Crystal Rift Depths boss sentinel guarding the deep frontier breach core.",
+      "plate": "character_vault/29_Monster_B_Rank_Void_Crystal_Warden.jpg",
+      "episodes": [
+        "EP08"
+      ],
+      "combat_silhouette_dna": "3.2m bipedal obsidian crystal guardian, violet shoulder spires, indigo chest core, bare empty claws",
+      "role": "B-Rank Crystal Rift Boss",
+      "reference_plate": "29_Monster_B_Rank_Void_Crystal_Warden.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "commander_kaelen_vance",
+      "name": "Commander Kaelen Vance",
+      "token": "@{Commander Kaelen Vance}",
+      "flowName": "Commander Kaelen Vance",
+      "kind": "character",
+      "isAnimate": true,
+      "aliases": [
+        "Commander Kaelen Vance",
+        "Kaelen Vance",
+        "Kaelen"
+      ],
+      "dna": "21-year-old Ironspire Academy frontline Captain, tall broad-shouldered athletic knight build, cropped dark-iron hair, sharp ochre-gold eyes, short diagonal scar on chin, disciplined stern expression",
+      "dna_prompt_anchor": "@{Commander Kaelen Vance}, 21-year-old Ironspire Academy frontline Captain, tall broad-shouldered athletic knight build, cropped dark-iron hair, sharp ochre-gold eyes, short diagonal scar on chin, disciplined stern expression, heavy charcoal-and-crimson Ironspire Academy half-plate armor over charcoal gambeson with crimson shoulder trim, dark leather belt, armored heavy sleeves",
+      "visual_dna": "21-year-old Ironspire Academy frontline Captain, tall broad-shouldered athletic knight build, cropped dark-iron hair, sharp ochre-gold eyes, short diagonal scar on chin, disciplined stern expression, heavy charcoal-and-crimson Ironspire Academy half-plate armor over charcoal gambeson with crimson shoulder trim, dark leather belt, armored heavy sleeves, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "cropped dark-iron hair, ochre-gold eyes, chin scar, heavy charcoal-and-crimson Ironspire half-plate armor",
+      "combat_silhouette_dna": "21yo frontline captain, cropped dark-iron hair, chin scar, charcoal-crimson half-plate armor",
+      "outfits": {
+        "default": "heavy charcoal-and-crimson Ironspire Academy half-plate armor over charcoal gambeson with crimson shoulder trim, dark leather belt, armored heavy sleeves, dark armored greaves"
+      },
+      "description": "Lv 30 Ironspire Academy frontline Captain leading the rival 3-person bracket squad in the Tri-Academy Frontier Tournament.",
+      "plate": "character_vault/31_Commander_Kaelen_Vance.jpg",
+      "episodes": [
+        "EP09"
+      ],
+      "tier": 2,
+      "role": "Ironspire Academy Vanguard Captain (Lv 30)",
+      "age": 21,
+      "reference_plate": "31_Commander_Kaelen_Vance.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "ironspire_vanguard_cadets",
+      "name": "Ironspire Vanguard Cadets",
+      "token": "@{Ironspire Vanguard Cadets}",
+      "flowName": "Ironspire Vanguard Cadets",
+      "kind": "character",
+      "isAnimate": true,
+      "aliases": [
+        "Ironspire Vanguard Cadets",
+        "Ironspire Cadets",
+        "Vanguard Cadets"
+      ],
+      "dna": "pair of two young adult Ironspire Academy frontline flanker cadets, athletic builds, dark brown and charcoal short hair, focused battle-ready expressions",
+      "dna_prompt_anchor": "@{Ironspire frontline Cadets}, pair of two young adult Ironspire Academy frontline flanker cadets, matching charcoal-and-crimson Ironspire Academy combat tunics with dark-iron shoulder pauldrons, slate tactical trousers, dark leather bracers, polished black combat boots",
+      "visual_dna": "pair of two young adult Ironspire Academy frontline flanker cadets standing side by side, matching charcoal-and-crimson Ironspire Academy combat tunics with dark-iron shoulder pauldrons, slate tactical trousers, dark leather bracers, polished black combat boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "two Ironspire cadets in charcoal-and-crimson combat tunics with dark-iron pauldrons",
+      "combat_silhouette_dna": "pair of Ironspire cadets, charcoal-crimson tunics, dark-iron shoulder pauldrons",
+      "outfits": {
+        "default": "matching charcoal-and-crimson Ironspire Academy combat tunics with dark-iron shoulder pauldrons, slate tactical trousers, dark leather bracers, polished black combat boots"
+      },
+      "description": "Ironspire Academy flanker cadets partnering with Commander Kaelen Vance in the Tri-Academy 3-person bracket.",
+      "plate": "character_vault/33_Mob_Ironspire_Vanguard_Cadets.jpg",
+      "episodes": [
+        "EP09"
+      ],
+      "tier": 3,
+      "role": "Ironspire Academy Flanker Cadets",
+      "reference_plate": "33_Mob_Ironspire_Vanguard_Cadets.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "b_rank_iron_maw_rift_hound",
+      "name": "B-Rank Iron-Maw Rift Hound",
+      "token": "@{B-Rank Iron-Maw Rift Hound}",
+      "flowName": "B-Rank Iron-Maw Rift Hound",
+      "kind": "creature",
+      "isAnimate": true,
+      "aliases": [
+        "B-Rank Iron-Maw Rift Hound",
+        "Iron-Maw Rift Hound",
+        "Iron-Maw Hound"
+      ],
+      "dna": "menacing quadrupedal 1.9-meter gunmetal-and-obsidian armored rift hound beast, angular steel-plated wolf-like snout and jagged iron jaws, glowing crimson-gold eyes, thick interlocking dark-iron dorsal spine plates, razor slate claws",
+      "dna_prompt_anchor": "@{B-Rank Iron-Maw Rift Hound}, quadrupedal 1.9-meter gunmetal-and-obsidian armored rift hound beast, angular steel-plated snout and jagged iron jaws, glowing crimson-gold eyes, interlocking dark-iron dorsal spine plates, four armored legs",
+      "visual_dna": "menacing quadrupedal 1.9-meter gunmetal-and-obsidian armored rift hound beast, angular steel-plated wolf-like snout and jagged iron jaws, glowing crimson-gold eyes, thick interlocking dark-iron dorsal spine plates and razor slate claws, four muscular armored legs, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "quadrupedal gunmetal-and-obsidian armored rift hound, steel-plated jaws, glowing crimson-gold eyes, iron dorsal plates",
+      "combat_silhouette_dna": "1.9m quadrupedal gunmetal armored rift hound, steel jaws, crimson-gold eyes, iron dorsal spines",
+      "negative_guard": "quadrupedal beast only, zero humans, zero handheld weapons, zero collars",
+      "description": "Armored B-Rank rift hound deployed inside the Tri-Academy live-rift tournament bracket.",
+      "plate": "character_vault/34_Monster_B_Rank_Iron_Maw_Rift_Hound.jpg",
+      "episodes": [
+        "EP09"
+      ],
+      "tier": 2,
+      "role": "B-Rank Tournament Rift Beast",
+      "reference_plate": "34_Monster_B_Rank_Iron_Maw_Rift_Hound.jpg",
+      "hasPlate": true,
+      "outfits": {
+        "default": "interlocking gunmetal-and-obsidian iron dorsal plates"
+      }
     }
   ]
 }

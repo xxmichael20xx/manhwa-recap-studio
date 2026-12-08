@@ -269,8 +269,9 @@ function runDramaAndActionGates(plates, matrixScenes, prevEpZones, ledger) {
     }
 
     const currentDamage = (p.damageState || '').trim()
+    const isUnpopulated = (p.cast && p.cast.length === 0) || /^(?:ESTABLISHING|PROP)$/i.test(p.beat || '')
     const isResetAllowed = /\b(?:heal|healed|repair|repaired|restored|cleared|bandaged|clean|cleaned|stowed)\b/i.test(`${p.text || ''} ${p.rawComment || ''}`)
-    if (p.zone === lastZone && lastDamageState && !currentDamage && !isResetAllowed) {
+    if (!isUnpopulated && p.zone === lastZone && lastDamageState && !currentDamage && !isResetAllowed) {
       errors.push({ id: 'D-08', scene: p.imgTag, msg: `[D-08] DAMAGE_STATE Dropped at ${p.imgTag} (${p.beat}): Previous damage ("${lastDamageState}") vanished in the same ZONE ("${p.zone}").` })
     }
     if (currentDamage) {

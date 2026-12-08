@@ -1,0 +1,486 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Imperial Rift Spire Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in imperial rift spire plaza.",
+    "narrative_sync": "Early dawn light washes across the wide white limestone plaza outside Solaria's walls. Towering over the quiet concourse, the obsidian and sun-quartz spire casts a sharp shadow beside the swirling amber portal of the Ash-Glass Rift before morning patrols stir.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 42 | 3rd-Class Archmage | HP 1420/1420 | MP 2550/2550 | 100x | Casts 5002",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in imperial rift spire plaza.",
+    "narrative_sync": "Evan Mercer stands before the glowing gate with his obsidian staff gripped in his right hand. His private status window glows at dawn: level forty-two, third-class Archmage, fourteen hundred twenty health, two thousand five hundred fifty mana, hundred-times multiplier, five thousand and two casts.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "C-Rank Solo Gate Permit"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "C-Rank Solo Gate Permit"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in imperial rift spire plaza.",
+    "narrative_sync": "He raises his gilded solo gate permit to clear the portal ward seal, thinking back to Cedric's urgent warning. Three deep ley lines cross beneath the Ash-Glass canyon ahead, feeding the rift's monsters until even ordinary spawns hit far above normal C-Rank limits.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in imperial rift spire plaza.",
+    "narrative_sync": "Evan tucks the stamped pass back inside his coat and steps straight into the bright amber archway alone. No backup squads, no Ministry watchdogs trailing his boots—just open rift pressure waiting on the far side to test his third-circle limits.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Ash-Glass Rift Canyon"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ash glass rift canyon.",
+    "narrative_sync": "Beyond the portal opens the Ash-Glass Rift canyon, a jagged basin of dark translucent cliffs and wind-carved glass spires beneath a hazy pale gold sky. Thin glowing amber seams snake across the gray volcanic ash floor like buried veins of fire.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Evan steps off the portal rim onto the powdery ash, feeling dense, prickly mana press hard against his chest armor. Every breath down here carries the sharp metallic bite of hot glass and stirred ley-line heat rising straight through the canyon floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "He follows the brightest glowing floor seam deeper between the glass cliffs, keeping his staff held ready. Even the loose gray dust hums steadily beneath his boots, proving Cedric's survey coordinates point straight toward whatever hidden machine is draining the rift.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Hound",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Three gaunt Ash-Glass Rift Hounds burst out from behind the jagged spires, fanning wide across the ash with low snarls. Razor-edged amber glass spikes jut along their cracked stone backs—mutated level forty-three to forty-five predators swollen on stolen ley-line power.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Hound",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "The lead hound lunges low across the gray dust, obsidian claws slashing straight toward Evan's ribs. Evan slides half a step clear and snaps three spinning gold spell rings around his staff crown to gauge his third-circle casting speed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Hound",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "A tight third-circle Solar Fang Lance shoots from his staff tip, grazing the hound's shoulder before detonating behind it. The blast rips twin smoking craters into the volcanic ash and scatters hot glass splinters across the narrow trail.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Hound",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Snarling with rage, the other two hounds bound up flanking glass ridges and shake loose a storm of glowing amber spine needles down at Evan. That sudden high-ground crossfire forces him to drop his attack stance mid-breath.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Hound",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Evan plants both boots and twists his staff overhead to snap up a solid blue Aegis Ward dome. Dozens of barbed glass needles smash against the glowing magic shell, bursting into bright orange sparks inches above his head.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Hound",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Dropping the shield, Evan sweeps his archstaff sideways to fire Twin Arcane Arc across the flanking ledges. Two wide crescents of razor-sharp blue mana slice clean through the brittle glass ridge beneath both perched beasts.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Hound",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Both hounds tumble down with the broken ridge onto the open ash right beside their pack leader. Gripping his staff tightly with both hands, Evan stacks three blazing gold spell circles around the crown as his mana drops past thirty percent spent.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Hound",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Three rapid Solar Fang Lances fire in tight sequence from the staff tip, punching straight through each beast's stone chest before any hound can scramble upright. Blinding gold fire blooms across the narrow ash canyon.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Hound",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "All three Ash-Glass Rift Hounds crash lifelessly into the smoking craters, their cracked hides breaking apart into drifting motes of orange light. Within seconds, the canyon falls quiet again over their fading remains.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 43 | HP 1500/1500 | MP 2700/2700 | 100x | Casts 5024",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Auto-loot snaps on immediately, pulling glowing rift cores and glass fangs straight into Evan's bag. His status window chimes aloud: level forty-three reached, health topped at one thousand five hundred, mana refilled to two thousand seven hundred, total casts five thousand twenty-four.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 43 | HP 1500/1500 | MP 2700/2700 | Solar Corona Lance [LOCKED]",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "More important, the hundred-times multiplier has shoved Evan's third-circle mastery bar right up against the fourth-circle lock. The hidden Solar Corona Lance slot pulses faintly in his window, waiting for one fierce battle to crack it open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Evan lowers his staff and follows the widening amber floor seams into a sunken central basin ringed by jagged cliffs. Here, bright golden veins braid together beneath the ash like a pounding underground heart.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "One step past the basin's stone rim, Evan's boot snaps an iron ward wire hidden under the gray dust. A harsh red Syndicate ring flares beneath his soles, sending a sharp alarm pulse drumming straight down through the bedrock.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Ash-Glass Rift Canyon"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ash glass rift canyon.",
+    "narrative_sync": "Across the sunken basin, the volcanic ash heaves upward in a sudden spray of red sparks. Heavy stone plates and ancient hinges grind loudly beneath the ground as a hidden boss mechanism wakes up.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ash-Glass Rift Warden",
+      "Ash-Glass Rift Canyon"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ash-Glass Rift Warden} in ash glass rift canyon.",
+    "narrative_sync": "Out of the splitting ash rises the Ash-Glass Rift Warden, an eleven-foot Syndicate-built juggernaut of dark stone and amber glass. A blinding gold furnace core roars inside its chest plate behind a massive left-arm glass tower shield and a heavy armored right fist.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Warden",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Evan plants his boots and raises his archstaff as the giant's narrow amber eye-slit locks dead onto him. Level forty-eight, true B-Rank boss strength—built on an entirely different scale from the Spire guardian he fought earlier.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Warden",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Evan strikes first to test the construct's guard, whipping his staff across his body to launch Twin Arcane Arc. Two spinning crescents of pale-blue mana streak across the basin toward the Warden's broad stone shoulders.",
+    "locked_state_clauses": []
+  }
+]

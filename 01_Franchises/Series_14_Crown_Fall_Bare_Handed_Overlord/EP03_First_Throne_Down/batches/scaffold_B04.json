@@ -1,0 +1,482 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "cut",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Beneath the colossal shattered obsidian pillar streaked with glowing gold fault-lines, Cole stands at sixty percent download across from the towering cyan shadow-clone. Gripping a massive volcanic greatsword in its right claw, the phantom warlord coils into another lethal strike while frozen white dust hangs silent.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in zero throne crucible fractured pillar.",
+    "narrative_sync": "The three-and-a-half-meter phantom drops its heavy volcanic cleaver straight toward Cole's bruised collarbone at blinding speed. Frozen white dust motes scatter wildly across the void as monstrous sovereign pressure slams downward toward the dark reflective stone floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Cole whips both wrapped forearms violently upward to deflect the flat side of that descending cleaver before steel reaches flesh. Even with Level Five forged bones, monstrous sovereign weight smashes straight through his raised guard and launches him backward across the arena.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Skidding hard across the pitch-black reflective obsidian floor inside his torn trench coat, Cole spits out a mouthful of crimson blood onto the glass. Bruised along his cheekbone and aching deep through his battered ribs, he forces his worn boots straight back under him for another round.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Nothing comes easy inside the Level Two void—only blood, broken timing, and relentless repetition through hundreds of brutal spars. By loop two hundred, Cole stops meeting the cleaver head-on and studies the glowing gold Weak-Point Overlay lines across the phantom's hunched frame.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Closing the distance across the obsidian floor in two thunderous strides, the cyan shadow-clone whips its notched volcanic cleaver horizontally across waist height. Blinding blue blade arcs shear wide across the stone to erase Cole's footing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Mid-lunge inside the horizontal blade's shadow, Cole drives his right obsidian knuckle-band toward the phantom's cracked ribs only for its empty left claw to snap across and bat his fist violently aside. Sparks scatter across the black void floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Crashing spine-first onto the cold dark obsidian glass, Cole takes another blinding phantom cleave straight across his chest that resets the simulation instantly. At seventy-four percent download, every wasted half-inch of footwork burns deeper into his exhausted nerves and muscles.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Loop four hundred breaks the wall by fractions of a second under punishing repetition. Through hundreds of brutal phantom deaths, Cole finally isolates the subtle hitch where the Emperor's right elbow locks rigid a split second before its massive overhead cleaver drops.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Towering underneath the fractured gold-veined pillar, the cyan warlord arches its broad basalt shoulders backward to wind up another heavy overhead strike. That locked right elbow flashes bright gold straight across Cole's upgraded vision.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Reading that rigid right-elbow hitch immediately, Cole steps directly inside the lethal blade radius half a heartbeat early. He snaps his left forearm sideways into the monster's descending wrist before full sovereign weight can build behind the falling volcanic steel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Deflected an inch off course, the giant cleaver crashes harmlessly beside Cole's boots on the dark obsidian stone. For the first time in four hundred rounds, he stays upright inside the Emperor's guard to map the second strike.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Still one tiny centimeter slow on the follow-up pivot, Cole catches the phantom's upward reverse cleave across his right forearm and ribs. Violent cyan shockwaves blast him skidding ten paces backward across the mirror-dark floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Every joint throbs from five hundred relentless spars against sovereign force, yet the download bar steadily climbs past eighty-eight percent. Cole wipes hot sweat off his bruised cheekbone and pushes himself upright, realizing the weaponless counter is finally locking inside his muscle memory.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Coiling low beneath the glowing gold pillar with both obsidian knuckle-bands raised tight in front of his chin, Cole rushes straight back toward the resetting cyan clone. Only ten percent stands between him and full perfection, right when his exhausted mind hits its breaking point.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Emperor-tier Mind-Burn detonates directly behind Cole's eyes like a white-hot iron spike driven deep into bone. A blinding migraine tears violently across his temples and sends thick blood spilling from his nose, ripping fifty mana straight out of his dwindling reserves.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Cole crashes heavily onto one knee across the reflective obsidian floor, clamping one obsidian-banded hand tight against his pounding forehead to stay conscious. Half his field of vision goes pitch black while warm crimson blood drips rapidly down his chin onto his coat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Zero-Throne Crucible — Fractured Pillar",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 5 | HP 145/320 | MP 140/220 | CE 0",
+    "visual_literal": "NONE in zero throne crucible fractured pillar.",
+    "narrative_sync": "Red warning bars flash violently across the translucent System HUD Panel hovering above the reflective void floor. Technique download sits stalled at ninety-two percent while severe mental backlash bleeds Cole's mana down from one hundred ninety to one hundred forty out of two hundred twenty.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Towering directly above Cole's kneeling silhouette beneath the colossal shattered pillar, the cyan shadow-clone locks both broad shoulders and hoists its massive volcanic cleaver overhead. One downward cleave right now will shatter the ninety-two percent dive and leave Cole broken outside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Refusing to drop out inches short of the finish line, Cole grits his bloodstained teeth through the migraine and triggers Formless Conversion. The Crucible strips that giant cleaver right out of the copied strike, converting its downward arc into an empty-handed palm-and-elbow shatter.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "As the massive cleaver plummets straight down toward his skull, Cole explodes upward off his knee and drives an open-palm Formless intercept straight into the clone's descending forearm. Sovereign momentum stalls dead in mid-air above his shoulder.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Pivoting straight inside that stalled overhead swing, Cole twists his hips hard and slams a devastating weaponless elbow smash square into the clone's glowing chest seam. Both the cyan phantom and its massive blade explode apart into radiant blue dust across the void.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Zero-Throne Crucible — Fractured Pillar",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 5 | HP 145/320 | MP 140/220 | CE 0 | 100% PERFECTED",
+    "visual_literal": "NONE in zero throne crucible fractured pillar.",
+    "narrative_sync": "The System HUD Panel erupts in blinding gold across the dark void, locking one hundred percent perfection on the Lesser Emperor's combat form. Cole's health stands at one hundred forty-five and mana holds at one hundred forty, while his empty hands own that timing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Dragging one grey-wrapped wrist across his bloodied upper lip, Cole watches blinding gold cracks split the pitch-black obsidian floor beneath his heavy boots. In one sharp blink, frozen time unlocks completely and snaps reality straight back to full vivid color outside.",
+    "locked_state_clauses": []
+  }
+]

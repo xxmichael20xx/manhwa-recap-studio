@@ -1,0 +1,525 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Director Marcus Voss",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Director Marcus Voss} in syndicate siphon vault.",
+    "narrative_sync": "Voss leans against the iron rail, studying Evan Mercer through his brass lens without a trace of panic. \"The third-class mage who broke our Floor Four siphon and our Rift Warden,\" Voss says evenly. \"Right on schedule, with nine minutes thirty seconds left.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Director Marcus Voss",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Evan keeps his archstaff leveled up at Director Marcus Voss, locking onto the crimson-clasped cipher ledger under his arm. \"You rigged three Imperial ley lines into a detonation pit just to wipe your tracks,\" Evan shoots back. \"Blow this rift and Solaria's outer spire wards fracture.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Director Marcus Voss",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Director Marcus Voss} in syndicate siphon vault.",
+    "narrative_sync": "Voss taps the crimson crystal clasp on the Syndicate Siphon Ledger with one gloved finger, his voice cold and entirely practical. \"Which is why none of our Imperial buyers will ever stand trial,\" Voss replies. \"Once this cavern collapses into ash, the Ministry finds nothing.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Director Marcus Voss",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Talking won't stop a fifth-circle mercenary commander. Evan whips his obsidian archstaff across his chest to fire Twin Arcane Arc upward—launching two spinning crescents of bright blue mana straight toward Voss's right hand before he can pull the gallery lockdown switch!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Director Marcus Voss",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Director Marcus Voss} in syndicate siphon vault.",
+    "narrative_sync": "Without shifting a boot, Director Marcus Voss snaps two gloved fingers upward. A dense fifth-circle crimson ward barrier flashes across the upper rail, shattering both of Evan's blue crescents into harmless sparks against the thick red pane.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Director Marcus Voss",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Director Marcus Voss} in syndicate siphon vault.",
+    "narrative_sync": "Before Evan can wind up a fourth-circle pierce, Voss slams his free right gauntlet down onto the upper brass relay lever! Thick blackened-iron blast doors drop like guillotines around every gallery tunnel, sealing Evan Mercer inside the detonation chamber.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Director Marcus Voss",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Director Marcus Voss} in syndicate siphon vault.",
+    "narrative_sync": "Protected behind reinforced upper ward rails, Director Marcus Voss clutches his Syndicate Siphon Ledger while red alarm pressure spikes across the pit below. \"Survive a true B-Rank siege guardian first, Mercer—let's see your hidden overclock trick break level fifty iron.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "syndicate_siphon_vault",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Syndicate Siphon Vault"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in syndicate siphon vault.",
+    "narrative_sync": "Deep inside the sunken detonation core pit, heavy iron mooring clamps snap wide open in a roaring blast of red-amber steam! Massive gears grind beneath the stone as towering iron shoulders surge upward out of the boiling pit.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Purge Detonation Golem} in syndicate siphon vault.",
+    "narrative_sync": "Out of the molten-red pit climbs the Purge Detonation Golem—a twelve-foot blackened-iron and obsidian siege automaton. A caged crimson furnace core roars inside its heavy ribcage beneath a hexagonal crimson-slit head, while its massive right claw grips a single blackened-iron rune halberd!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 46 | HP 1040/1820 | MP 1200/3200 | TARGET: PURGE DETONATION GOLEM (B-RANK) | PURGE 07:45",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Evan's dark status window flashes a harsh crimson boss tag over the giant Purge Detonation Golem: Level fifty B-Rank Siege Automaton! Every heartbeat inside that caged furnace core surges the pit's purge countdown straight toward seven minutes forty-five seconds remaining!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Purge Detonation Golem} in syndicate siphon vault.",
+    "narrative_sync": "The twelve-foot Purge Detonation Golem plants one heavy iron foot onto the pit's basalt lip and swings its massive iron rune halberd back in its right claw. Jagged red runes flare fiercely down the towering axe-blade as the colossus twists forward!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Purge Detonation Golem} in syndicate siphon vault.",
+    "narrative_sync": "The iron rune halberd sweeps horizontally through the lower gallery—carving a deep smoking trench across the basalt tiles and shearing the upper half clean off a thick stone column in an explosive spray of red sparks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Braced low beside the smoking floor trench with blue coolant rings spinning around his archstaff crown, Evan fires two probing third-circle Solar Fang Lances straight toward the Purge Detonation Golem's caged chest core!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Purge Detonation Golem} in syndicate siphon vault.",
+    "narrative_sync": "Both golden lances explode squarely across the Purge Detonation Golem's iron ribcage, blackening its outer bars with thick soot. Yet the caged crimson detonation furnace inside doesn't even flicker—the level fifty core absorbs that third-circle heat and roars brighter!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Ordinary third-circle strikes will only feed its furnace! Evan plants the flat base of his obsidian archstaff firmly onto the cracked stone and spins three rapid coolant-vent compression rings, dropping to one thousand eighty mana across five thousand one hundred fifty-six total casts.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Director Marcus Voss",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "With the iron blast doors sealed tight, Director Marcus Voss watches from the upper gallery clutching the Syndicate Siphon Ledger while the towering Purge Detonation Golem hefts its single iron rune halberd before the boiling pit—leaving Evan Mercer seven minutes forty-five seconds to shatter level fifty steel!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Director Marcus Voss",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger",
+      "Meridian Siphon Array"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger",
+      "Meridian Siphon Array"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Down inside the scarred detonation pit beside the sliced basalt pillar and smoking trench, Evan grips his obsidian staff facing the scorched twelve-foot Purge Golem. Above the rim, Director Voss clutches his cipher ledger while masked Syndicate enforcers feed red shield beams into the pit.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 46 | HP: 1040/1820 | MP: 1080/3200 | CASTS: 5156 | MULTIPLIER: 100X | PURGE COUNTDOWN: 07:45",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Evan glances sideways at his dark status window before moving. Level forty-six, one thousand forty health, one thousand eighty mana, and five thousand one hundred fifty-six casts—while seven minutes and forty-five seconds tick down toward total underground ruin.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Testing the towering construct's reaction speed, Evan whips his obsidian staff across and launches two fast Solar Fang Bolts. Twin streaks of golden fire tear straight across the dim chamber toward the narrow red slit in the golem's iron helm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Purge Detonation Golem} in syndicate siphon vault.",
+    "narrative_sync": "The level-fifty Purge Golem pivots smoothly across the gouged basalt tiles without flinching. Keeping its heavy iron left claw unarmed and tucked low, it draws its single long iron rune halberd wide in its right claw for a sweeping strike.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Evan flashes backward on a quick wind burst as the heavy halberd blade tears past his chestplate! The iron weapon shears straight through a second thick black basalt pillar beside him, blasting heavy stone slabs and gray dust across the sunken pit.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Braced behind the fresh pillar rubble with three spinning gold rings locked onto his archstaff crown, Evan thrusts his weapon forward and fires a blazing Solar Fang Lance dead center toward the golem's caged chest furnace.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "A thick curved red magic shell snaps out from the golem's iron ribcage and catches the golden lance dead on! Crimson runes ripple smoothly outward, eating Evan's entire third-circle blast without leaving even a fresh scratch across the metal armor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Purge Detonation Golem",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Meridian Siphon Array"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Meridian Siphon Array"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Evan narrows his eyes as bright red power lines pulse back through the dim haze above the golem's shoulders. That towering shield isn't running on the automaton's own furnace—something up on the vault rim is pumping barriers into it nonstop.",
+    "locked_state_clauses": []
+  }
+]

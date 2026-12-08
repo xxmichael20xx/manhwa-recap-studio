@@ -9,6 +9,12 @@ const __dirname = path.dirname(__filename)
 const projectRoot = path.resolve(__dirname, '../../../')
 const franchisesDir = path.resolve(projectRoot, '01_Franchises')
 const releaseLogFile = path.join(franchisesDir, 'RELEASE_LOG.md')
+const trackerFile = path.join(franchisesDir, 'STUDIO_TRACKER.md')
+
+const extractSeriesNumber = (str = '') => {
+  const m = String(str).match(/Series[\s_]+0*(\d+)/i)
+  return m ? Number(m[1]) : null
+}
 
 const cleanCell = (val) => (val || '').replace(/[*`]/g, '').trim()
 
@@ -240,6 +246,92 @@ export class ReleaseLogService {
     if (!logData?.episodes) return null
     const epCode = normalizeEpCode(episodeId)
     return logData.episodes.get(`${franchiseId}::${epCode}`) || null
+  }
+
+  static async loadTrackerMeta() {
+    const bySeriesNum = new Map()
+    try {
+      const content = await fs.readFile(trackerFile, 'utf-8')
+
+      // Active Production Priority Queue rows
+      for (const cells of parseMarkdownSectionRows(content, '## 🔥 Active Production Priority Queue')) {
+        if (cells.length < 9) continue
+        const seriesNum = extractSeriesNumber(cleanCell(cells[1]))
+        if (seriesNum === null) continue
+        const lastUploadRaw = cleanCell(cells[7])
+        const lastUploadDate = lastUploadRaw && !['Never', '—', 'N/A'].includes(lastUploadRaw) ? lastUploadRaw : null
+        bySeriesNum.set(seriesNum, {
+          status: 'ACTIVE',
+          lastUploadDate
+        })
+      }
+
+      // Completed & Archived Franchises rows
+      for (const cells of parseMarkdownSectionRows(content, '## 🗄️ Completed & Archived Franchises')) {
+        if (cells.length < 3) continue
+        const seriesNum = extractSeriesNumber(cleanCell(cells[0]))
+        if (seriesNum === null) continue
+        const statusCell = cleanCell(cells[2]).toUpperCase()
+        let status = 'DROPPED'
+        if (statusCell.includes('COMPLETED')) status = 'COMPLETED'
+        else if (statusCell.includes('PLANNING')) status = 'PLANNING'
+        else if (statusCell.includes('PAUSED')) status = 'PAUSED'
+        else if (statusCell.includes('DROPPED')) status = 'DROPPED'
+        const prev = bySeriesNum.get(seriesNum) || {}
+        bySeriesNum.set(seriesNum, {
+          ...prev,
+          status
+        })
+      }
+    } catch (_) {
+      // STUDIO_TRACKER.md may not exist yet
+    }
+    return bySeriesNum
+  }
+
+  static getSeriesTrackerSummary(logData, trackerMeta, franchiseId) {
+    const seriesNum = extractSeriesNumber(franchiseId)
+    const meta = seriesNum !== null ? trackerMeta?.get(seriesNum) : null
+    const status = meta?.status || 'ACTIVE'
+
+    let latestDateStr = meta?.lastUploadDate || null
+    let latestDt = parseDateValue(latestDateStr)
+
+    if (logData?.releases) {
+      for (const rel of logData.releases.values()) {
+        if (rel.seriesDir !== franchiseId) continue
+        const candidateStr = rel.publishedAt && rel.publishedAt !== '—' ? rel.publishedAt : rel.compiledAt
+        const candidateDt = parseDateValue(candidateStr)
+        if (candidateDt && (!latestDt || candidateDt.getTime() > latestDt.getTime())) {
+          latestDt = candidateDt
+          latestDateStr = candidateStr
+        }
+      }
+    }
+
+    const daysSinceUpload = latestDt
+      ? Math.max(0, Number(((Date.now() - latestDt.getTime()) / (1000 * 60 * 60 * 24)).toFixed(1)))
+      : null
+
+    let urgency = 'never'
+    if (status !== 'ACTIVE') {
+      urgency = 'archived'
+    } else if (daysSinceUpload === null) {
+      urgency = 'never'
+    } else if (daysSinceUpload >= 7) {
+      urgency = 'overdue'
+    } else if (daysSinceUpload >= 5) {
+      urgency = 'nearly_overdue'
+    } else {
+      urgency = 'up_to_date'
+    }
+
+    return {
+      status,
+      lastUploadDate: latestDateStr,
+      daysSinceUpload,
+      urgency
+    }
   }
 
   static async recordEpisodeCompile({ franchiseId, episodeId, videoPath = null, scenes = null, runtime = null, status = 'Compiled' }) {

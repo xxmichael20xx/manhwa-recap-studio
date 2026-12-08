@@ -16,7 +16,27 @@
       "reference_plate": "01_Protagonist_Cole_Harker.jpg",
       "hasPlate": true,
       "episodes": [
-        "EP01_The_Broken_Crystal"
+        "EP01_The_Broken_Crystal",
+        "EP02_The_Weapon_Trap"
+      ]
+    },
+    {
+      "id": "cole_harker_ep02",
+      "name": "Obsidian-Banded Cole",
+      "token": "@{Obsidian-Banded Cole}",
+      "flowName": "Obsidian-Banded Cole",
+      "tier": 1,
+      "role": "Protagonist (EP02+ Runic Obsidian Knuckle-Bands Variant)",
+      "age": 28,
+      "dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists",
+      "dna_prompt_anchor": "@{Obsidian-Banded Cole}, lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists",
+      "visual_dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Episode 2+ wardrobe variant of Cole Harker wearing Mina Cho's identical matte-black Runic Obsidian Knuckle-Bands on both fists.",
+      "reference_plate": "16_Protagonist_Cole_Harker_Knuckle_Bands.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP02_The_Weapon_Trap",
+        "EP03_First_Throne_Down"
       ]
     },
     {
@@ -52,7 +72,9 @@
       "reference_plate": "03_Ally_Mina_Cho.jpg",
       "hasPlate": true,
       "episodes": [
-        "EP01_The_Broken_Crystal"
+        "EP01_The_Broken_Crystal",
+        "EP02_The_Weapon_Trap",
+        "EP03_First_Throne_Down"
       ]
     },
     {
@@ -62,10 +84,10 @@
       "flowName": "Ash-Hound Rift Stalker",
       "tier": 2,
       "role": "C-Rank Rift Beast",
-      "dna": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs",
-      "dna_prompt_anchor": "@{Ash-Hound Rift Stalker}, massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs",
-      "visual_dna": "massive six-limbed obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
-      "description": "C-Rank (3,100 CP) six-limbed obsidian-plated beast with glowing crimson rib vents.",
+      "dna": "massive quadrupedal four-legged obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs",
+      "dna_prompt_anchor": "@{Ash-Hound Rift Stalker}, massive quadrupedal four-legged obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs",
+      "visual_dna": "massive quadrupedal four-legged obsidian-plated wolf-like Rift beast, jagged black carapace armor, glowing crimson thermal vents along both ribs, razor-sharp obsidian foreclaws, glowing red predatory eyes, elongated snout with bared fangs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "C-Rank (3,100 CP) quadrupedal four-legged obsidian-plated beast with glowing crimson rib vents.",
       "reference_plate": "04_Creature_Ash_Hound_Rift_Stalker.jpg",
       "hasPlate": true,
       "episodes": [
@@ -86,7 +108,8 @@
       "reference_plate": "10_Mob_Iron_Ledger_Auditors.jpg",
       "hasPlate": true,
       "episodes": [
-        "EP01_The_Broken_Crystal"
+        "EP01_The_Broken_Crystal",
+        "EP03_First_Throne_Down"
       ]
     },
     {
@@ -103,7 +126,80 @@
       "reference_plate": "11_Mob_Rust_Wall_Scavengers.jpg",
       "hasPlate": true,
       "episodes": [
-        "EP01_The_Broken_Crystal"
+        "EP01_The_Broken_Crystal",
+        "EP02_The_Weapon_Trap",
+        "EP03_First_Throne_Down"
+      ]
+    },
+    {
+      "id": "soren_vance",
+      "name": "Soren Vance",
+      "token": "@{Soren Vance}",
+      "flowName": "Soren Vance",
+      "tier": 1,
+      "role": "Nine-Blade Covenant Martial Master Archer",
+      "age": 29,
+      "dna": "late-20s Nine-Blade Covenant Martial Master archer, lean wiry athletic build, cold narrow grey eyes, swept-back silver-streaked black hair tied in a short low tail, deep navy-and-silver Nine-Blade Covenant long sniper coat with high asymmetric collar, dark leather archery bracer on left forearm, fitted charcoal tactical trousers, dark combat boots",
+      "dna_prompt_anchor": "@{Soren Vance}, late-20s Nine-Blade Covenant Martial Master archer, lean wiry athletic build, cold narrow grey eyes, swept-back silver-streaked black hair tied in a short low tail, deep navy-and-silver Nine-Blade Covenant long sniper coat with high asymmetric collar, dark leather archery bracer on left forearm, fitted charcoal tactical trousers, dark combat boots",
+      "visual_dna": "late-20s Nine-Blade Covenant Martial Master archer, lean wiry athletic build, cold narrow grey eyes, swept-back silver-streaked black hair tied in a short low tail, deep navy-and-silver Nine-Blade Covenant long sniper coat with high asymmetric collar, dark leather archery bracer on left forearm, fitted charcoal tactical trousers, dark combat boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Nine-Blade Covenant B-Rank Martial Master Archer dispatched to ambush Cole Harker from the freight-yard crane catwalks.",
+      "reference_plate": "12_Antagonist_Soren_Vance.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP02_The_Weapon_Trap"
+      ]
+    },
+    {
+      "id": "darius_voss",
+      "name": "Darius Voss",
+      "token": "@{Darius Voss}",
+      "flowName": "Darius Voss",
+      "tier": 1,
+      "role": "Nine-Blade Covenant Cursed-Blade Enforcer",
+      "age": 34,
+      "dna": "mid-30s Nine-Blade Covenant Cursed-Blade Enforcer, broad imposing muscular build, close-cropped dark hair, vertical scar across left brow, cold predatory gaze, dark obsidian-plated Nine-Blade Covenant sleeveless armor vest over charcoal compression sleeves, heavy dark steel gauntlets, dark reinforced combat trousers, armored boots",
+      "dna_prompt_anchor": "@{Darius Voss}, mid-30s Nine-Blade Covenant Cursed-Blade Enforcer, broad imposing muscular build, close-cropped dark hair, vertical scar across left brow, cold predatory gaze, dark obsidian-plated Nine-Blade Covenant sleeveless armor vest over charcoal compression sleeves, heavy dark steel gauntlets, dark reinforced combat trousers, armored boots",
+      "visual_dna": "mid-30s Nine-Blade Covenant Cursed-Blade Enforcer, broad imposing muscular build, close-cropped dark hair, vertical scar across left brow, cold predatory gaze, dark obsidian-plated Nine-Blade Covenant sleeveless armor vest over charcoal compression sleeves, heavy dark steel gauntlets, dark reinforced combat trousers, armored boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Nine-Blade Covenant B-Rank Cursed-Blade Enforcer sent to force a binding weapon into Cole Harker's bare hands.",
+      "reference_plate": "13_Antagonist_Darius_Voss.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP02_The_Weapon_Trap"
+      ]
+    },
+    {
+      "id": "cinder_horn_lesser_emperor",
+      "name": "Cinder-Horn Lesser Emperor",
+      "token": "@{Cinder-Horn Lesser Emperor}",
+      "flowName": "Cinder-Horn Lesser Emperor",
+      "tier": 1,
+      "role": "Lesser Emperor Rift Boss",
+      "dna": "towering 3.5-meter bipedal horned volcanic-obsidian Rift sovereign beast, massive jagged curved charcoal horns crowning a bestial armored skull, glowing amber-crimson eyes, fissured black basalt carapace armor laced with molten magma veins across broad shoulders and chest, tattered ash-black war mantle, two heavy clawed arms, two powerful digitigrade basalt-plated legs",
+      "dna_prompt_anchor": "@{Cinder-Horn Lesser Emperor}, towering 3.5-meter bipedal horned volcanic-obsidian Rift sovereign beast, massive jagged curved charcoal horns crowning a bestial armored skull, glowing amber-crimson eyes, fissured black basalt carapace armor laced with molten magma veins across broad shoulders and chest, tattered ash-black war mantle, two heavy clawed arms, two powerful digitigrade basalt-plated legs",
+      "visual_dna": "towering 3.5-meter bipedal horned volcanic-obsidian Rift sovereign beast, massive jagged curved charcoal horns crowning a bestial armored skull, glowing amber-crimson eyes, fissured black basalt carapace armor laced with molten magma veins across broad shoulders and chest, tattered ash-black war mantle, two heavy clawed arms, two powerful digitigrade basalt-plated legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Weakened border-zone Lesser Emperor lured by the Ashen Crown breach beacon to smash through Bastion 4's outer perimeter wall.",
+      "reference_plate": "17_Creature_Cinder_Horn_Lesser_Emperor.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP03_First_Throne_Down"
+      ]
+    },
+    {
+      "id": "warden_garrett_hale",
+      "name": "Warden Garrett Hale",
+      "token": "@{Warden Garrett Hale}",
+      "flowName": "Warden Garrett Hale",
+      "tier": 1,
+      "role": "Iron Ledger Bastion 4 Wall Commander (Ashen Crown Collaborator)",
+      "age": 46,
+      "dna": "mid-40s corrupt Iron Ledger Bastion 4 Wall Commander, broad upright imposing build, close-cropped steel-grey hair, sharp weathered angular face, cold calculating grey eyes, heavy dark iron-grey armored Iron Ledger command greatcoat with crimson-edged steel shoulder pauldrons and high collar, dark steel gauntlets, reinforced dark trousers, heavy steel boots",
+      "dna_prompt_anchor": "@{Warden Garrett Hale}, mid-40s corrupt Iron Ledger Bastion 4 Wall Commander, broad upright imposing build, close-cropped steel-grey hair, sharp weathered angular face, cold calculating grey eyes, heavy dark iron-grey armored Iron Ledger command greatcoat with crimson-edged steel shoulder pauldrons and high collar, dark steel gauntlets, reinforced dark trousers, heavy steel boots",
+      "visual_dna": "mid-40s corrupt Iron Ledger Bastion 4 Wall Commander, broad upright imposing build, close-cropped steel-grey hair, sharp weathered angular face, cold calculating grey eyes, heavy dark iron-grey armored Iron Ledger command greatcoat with crimson-edged steel shoulder pauldrons and high collar, dark steel gauntlets, reinforced dark trousers, heavy steel boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Iron Ledger Bastion 4 Wall Commander and secret Ashen Crown collaborator who seals the inner floodgates to sacrifice the Rust-Wall District.",
+      "reference_plate": "18_Antagonist_Warden_Garrett_Hale.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP03_First_Throne_Down"
       ]
     }
   ]

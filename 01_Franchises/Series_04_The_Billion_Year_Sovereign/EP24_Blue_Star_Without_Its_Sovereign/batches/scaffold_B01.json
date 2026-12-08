@@ -1,0 +1,476 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Twin Samsara Reset Pylons roar to full power across Jiangnan Transit Plaza, blasting blinding silver-crimson beams straight into the midday clouds as violent shockwaves shatter surrounding shopfront glass and buckle the cracked concrete beneath the city's central square.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Dropped heavily to one knee on the trembling pavement, Jiang Qingxue braces one hand hard against the concrete while pale ribbons of her frost energy tear violently upward from her chest into the nearest spinning marble monolith.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Commander Han Feng",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Beside her, Commander Han Feng digs both boots deep into the broken asphalt, clenching his teeth against the howling gale as bright streams of spirit power bleed straight out of his chest toward the nearest spinning spire above.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Yet just five paces away, Wang Bao stands completely untouched inside the raging energy storm, the deadly silver-crimson currents splitting cleanly around his chubby frame without pulling a single spark of spiritual power from his entire body.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Han Feng",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Catching sight of Wang Bao standing completely unharmed inside the open vortex, Han Feng widens his eyes in sheer disbelief and bellows over the deafening roar for Wang Bao to duck behind the nearest concrete barricade immediately.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Qingxue forces her head up through the blinding concrete dust, staring hard at Wang Bao in stunned silence as the roaring drain waves wash harmlessly past his sneakers without leaving a single burn mark or draining his strength.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Defense Council War Room",
+      "Bureau Recon Drone"
+    ],
+    "item_refs": [
+      "Bureau Recon Drone"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "Miles away inside the Defence Council War Room, Marshal Lei Gang leans grimly over the glowing central tactical table, studying the chaotic live plaza feed relayed straight from an unmanned recon unit circling above the shattered square.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Bureau Recon Drone",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Bureau Recon Drone",
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "High above Jiangnan Transit Plaza, the sleek Bureau Recon Drone battles fierce crosswinds and flying concrete debris, locking its optical lenses onto the twin spinning pylons as Earth's planetary energy bleed accelerates violently with every passing second.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Defense Council War Room",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "[SAMSARA RESET: 97 DAYS | JIANGNAN DRAIN ACTIVE]",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "Watching the global countdown display flash ninety-seven days remaining before total planetary collapse, Lei Gang slams his fist onto the steel console and orders every regional reserve unit to seal the city's outer cordons at all costs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "campus.perimeter_gate_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "North Campus Perimeter Gate Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in campus.perimeter gate daylight.",
+    "narrative_sync": "Across town at the North Campus Perimeter Gate, heavy steel roadblocks and armoured barriers seal off the quiet university avenue under bright noon sunlight while distant emergency sirens echo steadily across the air from the besieged transit plaza.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Ye Xingchen",
+      "Grandmaster Shen",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Back at the plaza's outer barricade, Ye Xingchen and Grandmaster Shen surge forward through the swirling dust cloud, immediately bracing their shoulders against the suffocating gravity and relentless spirit drain radiating outward from the twin marble monoliths.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Ye Xingchen",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Pushing herself upright despite her steadily draining strength, Jiang Qingxue steps cleanly in front of the shaken defenders, her cold voice cutting sharply through the howling wind as she claims acting command while Lu Chen fights above.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ye Xingchen",
+      "Jiang Qingxue",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Ye Xingchen narrows his eyes at the sudden shift in command authority, yet one glance at the trembling spires convinces the proud corporate oligarch that arguing over rank right now will get every defender on this square killed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Jiang Qingxue",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Grandmaster Shen gestures sharply toward the centre of the roaring vortex, pointing out that every high-realm warrior on the square is bleeding spirit power while Wang Bao hasn't lost a single drop.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Qingxue locks her gaze onto Wang Bao and orders him straight toward the primary pylon's glowing core—with a modest sixty-five-year baseline, he sits below the Tribunal's drain line and can jam the spire from inside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Tribunal Marble Sentinel",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "As the nearest Tribunal Marble Sentinel charges toward Wang Bao, Jiang Qingxue raises a jagged glacial frost wall across the asphalt.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Han Feng",
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning",
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "item_refs": [
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Commander Han Feng surges in from the flank and drives his Bureau Tactical Alloy Longsword across the sentinel's stone wrist, carving a sharp spark-showering gouge that knocks the giant half a pace off balance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ye Xingchen",
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "From the elevated overpass, Ye Xingchen drops in a streak of violet starlight and slams a concentrated palm strike into the second sentinel's shoulder, pinning the titan away from the central lane.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Jiang Qingxue",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Grandmaster Shen plants both boots at the edge of Qingxue's frost line and sweeps a golden palm arc through the air, shattering a volley of falling marble rubble before it can crush the outer barricade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Seeing both guardians pinned by the four apex defenders, Wang Bao swallows hard and sprints straight down the open asphalt lane toward the primary Samsara Reset Pylon's blinding silver-crimson base.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Defense Council War Room",
+      "Bureau Recon Drone"
+    ],
+    "item_refs": [
+      "Bureau Recon Drone"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "Inside the subterranean Defense Council war room, Marshal Lei Gang leans over the glowing console as a Bureau Recon Drone feed shows the primary pylon's energy rings flaring violently to intercept Wang Bao's approach.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Wang Bao",
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Remembering Lu Chen fighting completely alone somewhere far above the clouds, Wang Bao clenches both fists tightly at his sides, forces down his mounting terror, and nods sharply to show he is ready to move right now.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Before the team can take a single step forward, two towering Tribunal Marble Sentinels shift out from the base of the twin spires, sealing off every direct avenue toward the primary pylon's glowing resonance ring.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "One sentinel stands completely pristine and unblemished while its scarred twin bears a deep, jagged chest fissure from earlier clashes, both silent stone guardians locking onto the human defenders with cold, unyielding, merciless precision.",
+    "locked_state_clauses": []
+  }
+]

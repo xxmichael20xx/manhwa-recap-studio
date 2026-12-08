@@ -124,6 +124,17 @@ let currentLighting = initialExteriorLighting || 'bright_morning_sunlight'
 let currentShiftStart = sceneIds[0] || 'IMG_001'
 let detectedExteriorCue = false
 
+// Mask registered character/entity proper names & aliases so surnames like "Vaelen Dusk" or "Lady Dawn" never trigger lighting shifts
+const entityProperNames = Object.values(entities)
+  .flatMap(e => [e.name, ...(Array.isArray(e.aliases) ? e.aliases : [])])
+  .map(n => String(n || '').trim().toLowerCase())
+  .filter(n => n.length >= 3)
+  .sort((a, b) => b.length - a.length)
+const escapeRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+const entityNameMaskRe = entityProperNames.length
+  ? new RegExp(`\\b(?:${entityProperNames.map(escapeRe).join('|')})\\b`, 'gi')
+  : null
+
 for (let i = 0; i < sceneIds.length; i++) {
   const sId = sceneIds[i]
   const h = scriptHeaders.get(sId)
@@ -134,7 +145,7 @@ for (let i = 0; i < sceneIds.length; i++) {
   }
 
   const clause = scriptClauses.get(sId) || ''
-  const cLower = clause.toLowerCase()
+  const cLower = entityNameMaskRe ? clause.toLowerCase().replace(entityNameMaskRe, ' ') : clause.toLowerCase()
 
   let detected = null
   if (/(?<!before\s)(?<!at\s)(?<!until\s)(?<!till\s)(?<!survive\s)(?<!by\s)\b(?:morning\s+sunlight|early\s+morning|sunrise|dawn|breakfast|waking\s+up)\b/i.test(cLower)) {

@@ -1,0 +1,448 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Lu Chen",
+      "Zhan Kuo",
+      "Mu Liuli",
+      "Tribunal Floor One Arena",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in sky.tribunal floor one.",
+    "narrative_sync": "As the dark glass window fades from sight and Wen Jue lowers his ringing jade hand bell back to his side, the Herald delivers the start decree cleanly across the silent marble ring: \"Floor One elimination meleeâ€”begin!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Barely has the final syllable cleared Wen Jue's lips before Zhan Kuo drops low into an explosive fighting crouch, broad iron-plated shoulders coiling tight behind his wrapped right fist to claim the easiest elimination first.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Heavy iron boots drive hard off the seamless white marble with a ringing crack, launching Zhan Kuo's massive muscled frame straight across the silver circle like a living siege hammer aimed squarely at Lu Chen!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor one.",
+    "narrative_sync": "Watching from the western edge of the silver ring with sheer azure sleeves poised ready, Mu Liuli narrows her sharp cerulean eyes, startled by how explosively Zhan Kuo crosses the white marble despite the heavy Stratum-One restraint.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Closing the twenty-metre gap in half a heartbeat, Zhan Kuo twists his hips hard and drives a straight cloth-wrapped right punch straight toward Lu Chen's collarboneâ€”no wasted flash, only pure bone-crushing weight meant to knock him flying out of bounds!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Stripped of raw cultivation pressure to vaporise the punch, Lu Chen tilts his chin half an inch sideways and slides cleanly off his left sneaker, letting those whistling wrapped knuckles graze right past the edge of his charcoal hood.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "That missed straight punch tears through open air right beside Lu Chen's ear, blasting a crisp burst of compressed white wind backward across the marble floor and snapping the loose charcoal sleeve tight against Lu Chen's forearm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Refusing to let his target slip free, Zhan Kuo stamps his heavy front boot down to brake his surge and whips his bare left forearm horizontally in a brutal closing hook to trap Lu Chen inside arm's reach!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Denied every extra realm above Stratum One, Lu Chen locks his golden-flecked eyes onto the tiny dip in Zhan Kuo's broad shoulderâ€”reading one billion years of hard-won Dao battle rhythm to pinpoint the exact inch where the fighter's balance tips forward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Rather than jumping safely backward out of range, Lu Chen steps straight inside the tight curve of Zhan Kuo's swinging left arm, closing chest-to-shoulder before that iron-wrapped forearm hook can gather even half its turning strength.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Pivoting deftly on his front heel right inside Zhan Kuo's open guard, Lu Chen lays one bare open palm lightly against the inner hinge of the giant's extended wrist, guiding the runaway lunge instead of meeting iron head-on.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Dropping his centre of mass in one fluid turn of hip and shoulder, Lu Chen redirects Zhan Kuo's own charging momentum straight downward past his flank, turning every ounce of the fighter's ferocious speed against his footing!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Wrenched clean off both heavy iron boots before he can brake a single stride, Zhan Kuo pitches helplessly forward through open white air above the ring floor, his loud confident grin snapping instantly into wide-eyed shock!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Zhan Kuo crashes awkwardly onto the white marble on one knee and scraping palm, his heavy boots skidding three full lengths across the smooth stone floor before halting just short of the glowing outer boundary ring!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mu Liuli",
+      "Lu Chen",
+      "Zhan Kuo",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor one.",
+    "narrative_sync": "Watching closely from across the marble ring with sheer azure sleeves stirred by the trailing wind, Mu Liuli narrows her cerulean eyes in sharp respectâ€”not a flicker of raw spiritual pressure had left Lu Chen, yet the Iron Bone giant lay humbled.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Mu Liuli",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Standing composed in his charcoal hoodie with the thin drying cut across his left cheek and bare hands poised loosely at his sides, Lu Chen locks eyes with Mu Liuli while Zhan Kuo scrambles awkwardly off-balance across the white marble floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "Down on sunlit Qindu Collegiate Stadium, scarred grass and torn running lanes stretch beneath empty steel bleachers as both six-meter marble sentinelsâ€”one unmarked, one split by its jagged chest fissureâ€”suddenly flare bright silver along their seamless stone limbs!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "Silent white light pulses down both vertical head slits as the two towering guardians lift smoothly off the scarred turf on still air, clearing the floodlight towers and banking south toward Jiangnan's central skyline without a single tremor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Across Jiangnan Transit Plaza Morning in clear daylight, empty multi-lane asphalt lies hushed beneath curving elevated steel overpasses, glass skybridges, and towering modern skyscrapersâ€”completely evacuated under emergency lockdown since Earth's golden sovereignty shield dimmed across the upper sky.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Two massive white shadows descend cleanly between the surrounding glass towers onto the plaza's central crossroads, where the unmarked construct and its chest-scarred twin plant heavy marble boots squarely across the quiet intersection without cracking the concrete below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Raising bare three-fingered marble palms high above the empty asphalt, both silent constructs weave sharp silver runes straight downward into the roadbedâ€”drawing an eight-meter hexagonal spire of seamless white marble steadily upward out of folded white starlight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "With a deep low resonant hum vibrating hard across every nearby tower window, the towering white-marble Samsara Reset Pylon locks firmly upright into the asphalt center while three thin silver-white resonance rings drift steadily into orbit around its spire.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Vertical silver circuit lines ignite smoothly down all six faceted faces of the marble pylon, sweeping an invisible pulsing wave outward across the transit intersection as the monument begins quietly pulling ambient spirit energy out of Jiangnan's streets!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Jiang Qingxue",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon",
+      "Celestial Star Astrolabe"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon",
+      "Celestial Star Astrolabe"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Reaching the northern perimeter security barricade beneath the elevated steel overpass, Commander Han Feng, Grandmaster Shen, Jiang Qingxue gripping her brass astrolabe, and Wang Bao pull up shortâ€”staring down the cleared avenue toward that humming eight-meter white marble spire!",
+    "locked_state_clauses": []
+  }
+]

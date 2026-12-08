@@ -1000,7 +1000,7 @@ export class AntiSlopValidator {
         }
       }
       if (rogueHypotheticalRegex.test(promptForDummyGuard)) {
-        const isCombatOrTrainingZone = /(?:training|barracks|arena|armory|trench|fortress|battlefield|pass|sanctum|coliseum|dungeon)/i.test(scene.zone || '')
+        const isCombatOrTrainingZone = /(?:training|barracks|arena|armory|trench|fortress|battlefield|pass|sanctum|coliseum|colosseum|dungeon)/i.test(scene.zone || '')
         if (!isCombatOrTrainingZone) {
           g09Fails.push(`${scene.id} (Hypothetical set-piece bleed: Action layer or prompt describes rogue armor/training dummy in non-combat zone "${scene.zone}")`);
         }
@@ -1035,7 +1035,7 @@ export class AntiSlopValidator {
     // G10: Pending Stubs & Dynamic Unregistered Entity Blocker
     const g10Fails = []
     const dynamicActorHits = new Map() // nounStem -> Set<sceneId> (auto-detects ANY recurring unvaulted actor/mob noun >= 2 scenes)
-    const dynamicActorIgnore = new Set(['bubbles', 'foam', 'water', 'mist', 'stone', 'stones', 'beams', 'windows', 'doors', 'walls', 'steps', 'step', 'tiles', 'branches', 'leaves', 'clouds', 'sparks', 'flames', 'arrows', 'bolts', 'crates', 'barrels', 'scrolls', 'books', 'plates', 'cups', 'trees', 'flowers', 'rocks', 'shadows', 'ripples', 'waves', 'droplets', 'pebbles', 'ropes', 'chains', 'gates', 'pipes', 'channels', 'white', 'black', 'gold', 'silver', 'blue', 'green', 'red', 'brown', 'purple', 'crimson', 'amber', 'violet', 'indigo', 'emerald', 'obsidian', 'straight', 'glowing', 'gleaming', 'chitinous', 'core', 'cores', 'crystal', 'crystals', 'ray', 'rays', 'needle', 'needles', 'vial', 'vials', 'draught', 'draughts', 'blade', 'blades', 'finger', 'fingers', 'hand', 'hands', 'foot', 'feet', 'inch', 'inches', 'yard', 'yards', 'meter', 'meters', 'hour', 'hours', 'minute', 'minutes', 'second', 'seconds', 'layer', 'layers', 'pane', 'panes', 'gallon', 'gallons', 'drop', 'drops', 'pace', 'paces', 'apart', 'clear', 'wide', 'away', 'forward', 'backward', 'across', 'behind', 'ahead'])
+    const dynamicActorIgnore = new Set(['bubbles', 'foam', 'water', 'mist', 'stone', 'stones', 'beams', 'windows', 'doors', 'walls', 'steps', 'step', 'tiles', 'branches', 'leaves', 'clouds', 'sparks', 'flames', 'arrows', 'bolts', 'crates', 'barrels', 'scrolls', 'books', 'plates', 'cups', 'trees', 'flowers', 'rocks', 'shadows', 'ripples', 'waves', 'droplets', 'pebbles', 'ropes', 'chains', 'gates', 'pipes', 'channels', 'white', 'black', 'gold', 'silver', 'blue', 'green', 'red', 'brown', 'purple', 'crimson', 'amber', 'violet', 'indigo', 'emerald', 'obsidian', 'straight', 'glowing', 'gleaming', 'chitinous', 'core', 'cores', 'crystal', 'crystals', 'ray', 'rays', 'needle', 'needles', 'vial', 'vials', 'draught', 'draughts', 'blade', 'blades', 'finger', 'fingers', 'hand', 'hands', 'sleeve', 'sleeves', 'foot', 'feet', 'inch', 'inches', 'yard', 'yards', 'meter', 'meters', 'hour', 'hours', 'minute', 'minutes', 'second', 'seconds', 'layer', 'layers', 'pane', 'panes', 'gallon', 'gallons', 'drop', 'drops', 'pace', 'paces', 'apart', 'clear', 'wide', 'away', 'forward', 'backward', 'across', 'behind', 'ahead'])
     const stopwordsLower = new Set([...UNIVERSAL_LEXICONS.commonCapitalizedStopwords].map(w => w.toLowerCase()));
     ['spatial', 'enclosure', 'high', 'street', 'of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'as', 'into', 'energy', 'spike', 'fleet', 'dragon', 'black', 'core', 'golden', 'saint', 'realm', 'primordial', 'cultivation', 'dao', 'samsara', 'infinite', 'syndicate', 'capital', 'fleet', 'members', 'state', 'denial', 'billion', 'years', 'qindu', 'starfall', 'hover', 'sedan', 'gu', 'heavenly', 'sovereign'].forEach(w => stopwordsLower.add(w));
 
@@ -2158,9 +2158,20 @@ export class AntiSlopValidator {
         }
 
         // 2. Full normalized action duplication check (> 2 times in a 24-scene batch)
-        const strippedActors = coreAction
+        // Strip canonical attire_damage phrases so writers never invent drifting synonyms (e.g. torn/scuffed/weathered coat)
+        let actionForNovelty = coreAction
+        for (const ent of Object.values(entities || {})) {
+          for (const dmgVal of Object.values(ent?.state_lexicon?.attire_damage || {})) {
+            const dmgText = typeof dmgVal === 'string' ? dmgVal : dmgVal?.dna_append
+            if (dmgText && dmgText.length > 6) {
+              actionForNovelty = actionForNovelty.split(dmgText).join(' ')
+            }
+          }
+        }
+        const strippedActors = actionForNovelty
           .replace(CAMERA_PREFIX_REGEX, '')
           .replace(/@\{[^}]+\}/g, '')
+          .replace(/\b(?:wearer'?s\s+own|intact\s+right\s+sleeve|crimson-stained\s+torn\s+left\s+trench(?:\s+coat)?\s+sleeve|zero\s+damage\s+on\s+right\s+arm|bloodied\s+trench\s+coat)\b/gi, ' ')
           .replace(/\b(?:10-year-old|11-year-old|13-year-old)\b/gi, '')
           .replace(/\b(?:and|the|with|in|on|at|by|to|for|of|from|into|onto|over|under|beside|around|along|across|through)\b/gi, ' ')
         const normalized = strippedActors.toLowerCase().replace(/[^a-z0-9]/g, '')

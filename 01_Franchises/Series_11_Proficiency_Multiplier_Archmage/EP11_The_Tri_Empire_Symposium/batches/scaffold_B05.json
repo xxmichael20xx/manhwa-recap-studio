@@ -1,0 +1,510 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Kicking off the cracked obsidian tiles on one razor-fast wind-propulsion step, Evan drops to three hundred sixty mana. He surges straight across the smoking dais before Theron can draw breath to raise a fresh ward!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Evan plants his front boot right along the gilded Congress duel line. He levels his blazing obsidian staff tip cleanly inches from Theron Kael's jaw. Roaring golden fire holds perfectly checked!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magus Theron Kael} in continental arcane congress hall.",
+    "narrative_sync": "Breathing hard on one knee beneath that blazing staff crown, disciplined Theron Kael holds Evan's steady gaze. He lowers both smoking bracered arms to his sides. Before the entire hall, Theron cleanly concedes the Congress duel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Tri-Empire Delegates",
+      "Solarian Academy Scholars",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tri-Empire Delegates} in continental arcane congress hall.",
+    "narrative_sync": "Around the soaring marble tiers, foreign Tri-Empire delegates bolt upright in stunned silence. Solarian Academy scholars erupt into thunderous cheers. Every eye locks onto Evan standing anchored alone at the heart of the scorched dais!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LEVEL UP! LV 49 (+1 FROM 48) | HP 2060/2060 | MP 3680/3680 | CASTS 5240 | 100x ACTIVE",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Evan's private system window flashes bright gold: Level forty-eight jumps cleanly to Level forty-nine! Warm light closes his cheek cut, refilling two thousand sixty health and three thousand six hundred eighty mana at five thousand two hundred forty casts. Harmonic Prism Inversion Level one unlocks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archmagister Cedric Thorne",
+      "Evan Mercer (Combat Plate)",
+      "Tri-Empire Delegates",
+      "Solarian Academy Scholars",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in continental arcane congress hall.",
+    "narrative_sync": "Stepping straight to the Solarian balcony rail with commanding presence, Archmagister Cedric Thorne addresses the entire Congress. Evan won purely on arcane skill with zero hidden relic. Cedric declares the Tri-Empire confiscation petition completely void!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Continental Arcane Congress Hall",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in continental arcane congress hall.",
+    "narrative_sync": "Before the Solarian cheers even peak, a loud metallic snap rings off the split black obelisk beside the dais! Its sunken granite base slams an emergency tribunal breach-lock shut, flashing an automatic silver continental anomaly alert straight up toward the judge's podium!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lady Selena Hart",
+      "Archmagister Cedric Thorne",
+      "Archscholar Vaelen Dusk",
+      "Continental Arcane Congress Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lady Selena Hart} in continental arcane congress hall.",
+    "narrative_sync": "Selena spots the silver anomaly ring flaring straight onto Vaelen's marble podium and grabs Cedric's sleeve in sharp alarm! Shattering the suppression monolith didn't end Vaelen's legal trap—it just tripped the tribunal's hidden backup clause!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "Stepping sharply to the edge of the tribunal podium, Vaelen Dusk slams his palm straight onto the marble rail. He points down at the split pillar. A chilling, triumphant smile slices every Solarian cheer dead!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "Vaelen's icy voice cuts straight across the stunned hall as he commends Evan for proving no hidden relic powered his spells in open Congress. Yet smashing a Continental suppression pillar and downing a sixth-circle duelist without artifacts just handed the tribunal a sharper blade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archscholar Vaelen Dusk",
+      "Archmagister Cedric Thorne",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Down on the cracked obsidian dais, Evan tightens his right-hand grip around his blazing obsidian staff while Cedric stiffens beside the upper rail. Slowly, Vaelen draws the heavy ivory treaty scroll bound in indigo silk and silver wax—a decree nobody in Solaria wanted opened today.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "With cold precision, Archscholar Vaelen Dusk snaps the embossed silver wax seal straight off the Congress Tribunal Decree! Shattering the black obelisk in open Congress just stripped away every shred of quiet cover—reclassifying this victory as a Continental Strategic Anomaly!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Imperial Rift Spire Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in imperial rift spire plaza.",
+    "narrative_sync": "Unrolling the blazing silver scroll, Vaelen invokes Article Nine: the Frozen Treatise. If Solaria shelters an unranked mage who broke a Tri-Empire pillar, continental law locks every Solarian rift gate. The great obsidian spire portal seals under full embargo by sunrise!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Tri-Empire Delegates",
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "Holding the glowing silver decree high above the sunlit amphitheater, Vaelen lays down the law. Any mage who beats a sixth-circle champion without a relic triggers mandatory emergency testing by the full Congress. Every academy exemption vanishes on the spot!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "Vaelen reads the iron terms straight toward Cedric Thorne and Evan with chilling calm. Within forty-eight hours, Evan must enter the Seven-Layer Solo Congress Gauntlet completely alone. Zero Tower Master aid, zero allies, and zero backup against seven escalating kill chambers!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in continental arcane congress hall.",
+    "narrative_sync": "His knuckles white with restraint, Cedric Thorne descends the stone steps with Selena to the lower dais rim beside Evan. Grimly, Cedric accepts the legal trap built from Solaria's own founding charter. Even a ninth-circle Tower Master cannot defy Article Nine without sparking a border war.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tri-Empire Delegates",
+      "Archscholar Vaelen Dusk",
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tri-Empire Delegates} in continental arcane congress hall.",
+    "narrative_sync": "Across the upper cobalt galleries, foreign Tri-Empire delegates raise their silver voting seals in rigid unison. They lock Article Nine into binding treaty record before the arena smoke even clears. Evan stands anchored center dais with a deadly forty-eight-hour clock already ticking down.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Magister Victor Krell",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Continental Arcane Congress Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magister Victor Krell} in continental arcane congress hall.",
+    "narrative_sync": "Yet over on the Solarian Ministry bench, Magister Victor Krell does not smile at the foreign trap. Abandoning every trace of the arrest warrant he chased earlier, the grim auditor rises silently. He strides swiftly down the marble steps straight to Cedric's side at the lower dais rim!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Magister Victor Krell",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Continental Arcane Congress Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magister Victor Krell} in continental arcane congress hall.",
+    "narrative_sync": "Krell pauses shoulder-to-shoulder beside the low stone dais wall where foreign eyes cannot catch the swift handoff. He presses a dark sealed Ministry dispatch straight into Cedric's waiting palm. His expression is dead serious as every petty political feud vanishes in one heartbeat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Magister Victor Krell",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magister Victor Krell} in continental arcane congress hall.",
+    "narrative_sync": "Leaning low across the stone dais rim beside Evan, Krell keeps his voice hushed so only Cedric, Selena, and Evan hear. He drops a far worse hidden crisis. The shattered obelisk's base sensors just flagged a violent Abyssal tremor cracking open beneath Solaria's First Solar Meridian!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Imperial Rift Spire Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in imperial rift spire plaza.",
+    "narrative_sync": "Outside across the sunlit limestone spire plaza, faint pulsing amber hairline cracks ripple quietly across the stone. They tremble right beneath Solaria's towering obsidian monument and shimmering portal. Something massive and violent is already waking deep beneath the capital.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Continental Arcane Congress Hall",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 49 | HP 2060/2060 | MP 3680/3680 | CASTS 5240 | 100x ACTIVE | GAUNTLET 48:00:00",
+    "visual_literal": "NONE in continental arcane congress hall.",
+    "narrative_sync": "The private dark system window flashes crisp golden warning lines. Level forty-nine, two thousand sixty health, three thousand six hundred eighty mana, five thousand two hundred forty casts, one hundred times active. Forty-eight hours to the Seven-Layer Solo Gauntlet!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Magus Theron Kael",
+      "Tri-Empire Delegates",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "High at the upper podium, Vaelen Dusk stands coldly gripping the unsealed treaty scroll. Beside him wait recovered Theron Kael and the watching Tri-Empire gallery. Together, they are already plotting a seven-layer kill box built to break Solaria's anomaly for good.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Magister Victor Krell",
+      "Archscholar Vaelen Dusk",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Evan stands firm at the cracked dais, gripping his blazing obsidian staff right-handed. Behind him at the rim, Cedric, Selena, and Krell brace together. Evan locks sharp eyes onto Vaelen Dusk. Forty-eight hours before Solaria tears open!",
+    "locked_state_clauses": []
+  }
+]

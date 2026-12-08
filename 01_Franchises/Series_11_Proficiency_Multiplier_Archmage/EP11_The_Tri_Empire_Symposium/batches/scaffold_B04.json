@@ -1,0 +1,533 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magus Theron Kael} in continental arcane congress hall.",
+    "narrative_sync": "Theron Kael reads the danger immediately. Every heartbeat Evan keeps testing, Evan cracks another layer of the dampening field! Dropping low into a firm stance, Theron slams both palms together as six bright pale-blue rune lines race across the obsidian stone!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magus Theron Kael} in continental arcane congress hall.",
+    "narrative_sync": "Six towering walls of icy silver crystal erupt from the dark stone and seal tight overhead! Theron's sixth-circle Hexagonal Null-Cage locks around Evan, immediately closing inward to crush his space!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Boxed inside the shrinking crystal prison, Evan doesn't panic or waste mana slamming the thick center panes. His sapphire eyes trace the bright vertical seam lines where Theron's sixth-circle cage links straight into the black obelisk's silver pulse.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Sighting three tight fifteen-degree angles along his darkened obsidian staff, Evan weaves three staggered low-circle golden prism-arcs right in front of his chestplate. He holds his breath for a fraction of a second—waiting for the black obelisk's silver runes to blink dark!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Evan snaps all three golden prism-arcs outward inside the shrinking prison! Instead of fizzling against the walls, the angled low-circle ribbons ricochet corner to corner along the cage's icy silver seams. Their stacked force slams straight onto two stressed crystal joints!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Two thunderous glass cracks echo across the hall as both icy silver facets split open into flying shards! Theron shields his face, stunned that basic low-circle geometry just tore open a sixth-circle cage!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Evan steps steadily through the torn cage gap as icy silver crystal shards crunch under his boots. Blood still streaks his cheek and his chestplate bears a jagged seam crack. Across the dais, Theron Kael shifts onto the defensive as the momentum flips!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 48 | HP 1140/1980 | MP 1120/3520 | CASTS 5224 | 100x ACTIVE",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Evan's private window locks crisp gold: eleven hundred forty health, eleven hundred twenty mana, five thousand two hundred twenty-four casts. The obelisk's blind-spot timing is mapped! Raising his darkened staff, Evan prepares to turn their monument against them.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Blood stings Evan's left cheek and his cracked obsidian chestplate aches against his ribs, yet his focus stays razor sharp. Dropping low behind the fractured null-cage, he drives the butt of his dimmed obsidian staff straight into a floor seam.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Instead of forcing another heavy spell against the black obelisk's crushing silver fog, Evan channels rapid first-circle light sparks straight down his staff shaft. Three tiny golden prism anchors snap onto the scorched obsidian stone beside his boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magus Theron Kael} in continental arcane congress hall.",
+    "narrative_sync": "Across the sunken octagonal dais, Theron Kael brushes the broken shards of his fractured null-cage aside and eyes those cheap first-circle lights suspiciously. He tightens his armored battle stance while calmly measuring how quickly Evan's mana pool is bleeding out.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Evan pivots hard along the sunken octagonal rim. He drives his dimmed obsidian staff down at sharp measured angles to stamp three more glowing golden prism nodes across the stone. Theron Kael cannot cut off his flanking angle in time.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Breathing hard through the sharp ache in his bruised ribs, Evan drives his dimmed staff straight down. He stamps the tenth golden prism node beside the obelisk's granite base. Nine tiny glowing anchors already ring the stone, too small for the pillar to crush!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 48 | HP 1140/1980 | MP 640/3520 | CASTS 5236 | 100x ACTIVE",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Evan's private system window flickers beside his vision as he plants the eleventh and twelfth prism anchors. Five thousand two hundred thirty-six casts log in gold. Mana drops sharply from one thousand one hundred twenty down to six hundred forty!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magus Theron Kael} in continental arcane congress hall.",
+    "narrative_sync": "Razor-thin golden threads suddenly link all twelve points around the arena. Theron Kael stiffens in sharp alarm. Evan never built an attack spell at all—he built a curved mirror web timed straight to the obelisk's own reset pulse!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magus Theron Kael} in continental arcane congress hall.",
+    "narrative_sync": "Refusing to let the golden web snap shut, Theron Kael surges forward across the scorched obsidian tiles. He locks both bronze-bracered arms out front as bright pale runes flare down his pauldrons. A massive sixth-circle Absolute Null-Lance forms!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "High at the tribunal podium, Archscholar Vaelen Dusk spots the glowing golden ring forming below. He slams one palm straight onto the silver control rail. The black obelisk surges to maximum silver output to drown the entire duel dais!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magus Theron Kael} in continental arcane congress hall.",
+    "narrative_sync": "Blinding silver suppression waves roar down from the obelisk's crown. At the exact same heartbeat, Theron drives his raging sixth-circle Absolute Null-Lance straight down the center seam. He aims to crush Evan and shatter his golden web in one blow!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Right as the silver wave peaks, Evan braces his boots on the cracked seam. He raises his obsidian staff right-handed and snaps the twelfth golden vertex shut. Mana drops to four hundred eighty at five thousand two hundred thirty-eight casts!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "All twelve golden prism mirrors flare blinding white in sync. They catch both the obelisk's crushing silver surge and Theron's icy silver lance. In a flash, the web folds their combined fury straight back down the center seam!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magus Theron Kael} in continental arcane congress hall.",
+    "narrative_sync": "The inverted gold-and-silver shockwave slams dead center into Theron Kael's sixth-circle frost barrier. His prized defensive shield blows into thousands of flying crystalline shards across the sunken arena!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Continental Arcane Congress Hall",
+      "Null-Resonance Obelisk"
+    ],
+    "item_refs": [
+      "Null-Resonance Obelisk"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in continental arcane congress hall.",
+    "narrative_sync": "Whipping sideways off the shattered shield, the reflected backlash hammers straight into the black obelisk. A violent jagged fracture tears all the way down its frosted-quartz shaft. Every silver rune sparks out dead!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magus Theron Kael",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magus Theron Kael} in continental arcane congress hall.",
+    "narrative_sync": "Stripped of his sixth-circle shield, Theron Kael gets hurled sliding across the scorched obsidian tiles. He crashes hard onto one knee. His riveted bronze pauldrons sit cracked wide and trailing sharp gray smoke!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "The dead obelisk's choking frost-violet fog collapses in a heartbeat. Freed from its crushing weight, the crimson-amber core inside Evan's obsidian staff roars back to blazing golden life across the sunlit dais!",
+    "locked_state_clauses": []
+  }
+]

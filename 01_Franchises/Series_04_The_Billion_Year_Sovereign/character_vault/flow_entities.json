@@ -131,6 +131,48 @@
       "name": "Dormitory Room 402 Daylight",
       "kind": "location",
       "plate": "68_Location_Dormitory_Room_402_Daylight.jpg"
-    }
+    },
+    "Tribunal Herald Wen Jue": {
+      "name": "Tribunal Herald Wen Jue",
+      "kind": "character",
+      "plate": "69_Antagonist_Tribunal_Herald_Wen_Jue.jpg"
+    },
+    "Tribunal Marble Sentinel": {
+      "name": "Tribunal Marble Sentinel",
+      "kind": "creature",
+      "plate": "70_Creature_Tribunal_Marble_Sentinel.jpg"
+    },
+    "Ascension Summons Token": {
+      "name": "Ascension Summons Token",
+      "kind": "item",
+      "plate": "71_Prop_Ascension_Summons_Token.jpg"
+    },
+    "Tribunal Equalisation Bell": {
+      "name": "Tribunal Equalisation Bell",
+      "kind": "item",
+      "plate": "72_Prop_Tribunal_Equalisation_Bell.jpg"
+    },
+    "White-Marble Ascension Stairway": {
+      "name": "White-Marble Ascension Stairway",
+      "kind": "item",
+      "plate": "73_Prop_White_Marble_Ascension_Stairway.jpg"
+    },
+    "Higher-Dimension Ascension Tribunal": {
+      "name": "Higher-Dimension Ascension Tribunal",
+      "kind": "location",
+      "plate": "74_Location_Sky_Ascension_Tribunal.jpg"
+    },
+    "Qindu Collegiate Stadium Daylight": {
+      "name": "Qindu Collegiate Stadium Daylight",
+      "kind": "location",
+      "plate": "75_Location_Qindu_Collegiate_Stadium_Daylight.jpg"
+    },
+    "Mu Liuli": "@{Mu Liuli}",
+    "Zhan Kuo": "@{Zhan Kuo}",
+    "Samsara Reset Pylon": "@{Samsara Reset Pylon}",
+    "Tribunal Floor One Arena": "@{Tribunal Floor One Arena}",
+    "Tribunal Warden Shi Hong": "@{Tribunal Warden Shi Hong}",
+    "Tribunal Floor Two Dais": "@{Tribunal Floor Two Dais}",
+    "Tribunal Floor Three Sanctum": "@{Tribunal Floor Three Sanctum}"
   }
 }

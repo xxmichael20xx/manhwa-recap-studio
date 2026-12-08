@@ -1,0 +1,33 @@
+{"s":1,"e":"cole_harker","set":{"outfit":"ep01_stage1","level":2,"hp":160,"max_hp":160,"mp":80,"max_mp":80,"ce":5400,"attire_damage":"none","held_weapon":null},"reason":"Entry state on Day 724 entering Mina Cho\u0027s workshop wearing a fresh dark charcoal trench coat, holding 5,400 CE at D-Rank Martial Fighter (2,400 CP)"}
+{"s":6,"e":"cole_harker","set":{"outfit":"ep02_stage2"},"reason":"Cole straps Rare Runic Obsidian Knuckle-Bands over his athletic hand-wraps"}
+{"e":"cole_harker_ep02","s":6,"reason":"Cole straps Rare Runic Obsidian Knuckle-Bands over his athletic hand-wraps","set":{"outfit":"ep02_stage2"}}
+{"s":10,"e":"cole_harker","set":{"level":3,"hp":220,"max_hp":220,"mp":110,"max_mp":110,"ce":1900},"reason":"Spends 3,500 CE to advance from D-Rank Martial Fighter (2,400 CP) to C-Rank Martial Warrior (4,200 CP) and push Bone-Forging to 80%"}
+{"s":28,"e":"soren_vance","set":{"outfit":"default","held_weapon":"gale_piercer_recurve_bow"},"reason":"Soren Vance draws Gale-Piercer Recurve Bow from overhead freight-yard crane catwalk"}
+{"s":31,"e":"cole_harker","set":{"hp":175,"mp":102,"attire_damage":"grazed_trench"},"reason":"Soren Vance\u0027s wind arrow shrapnel grazes Cole\u0027s wearer\u0027s own right shoulder, tearing coat shoulder and scuffing obsidian knuckle-bands"}
+{"e":"cole_harker_ep02","s":31,"reason":"Soren Vance\u0027s wind arrow shrapnel grazes Cole\u0027s wearer\u0027s own right shoulder, tearing coat shoulder and scuffing obsidian knuckle-bands","set":{"attire_damage":"grazed_trench"}}
+{"s":34,"e":"darius_voss","set":{"outfit":"default","held_weapon":"binding_curse_katana"},"reason":"Darius Voss drops onto loading dock wielding Binding Curse Katana"}
+{"s":45,"e":"cole_harker","set":{"mp":95},"reason":"Cole channels bare-handed guard shockwave to deflect Darius Voss\u0027s overhead Binding Curse Katana strike"}
+{"s":49,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"grazed_trench","level":3,"hp":175,"max_hp":220,"mp":95,"max_mp":110,"ce":1900,"held_weapon":null},"reason":"Chunk 2 entry state: Cole (C-Rank Martial Warrior, 4,200 CP) pinned in Bastion 4 Collapsed Freight Yard"}
+{"e":"cole_harker_ep02","s":49,"reason":"Chunk 2 entry state: Cole (C-Rank Martial Warrior, 4,200 CP) pinned in Bastion 4 Collapsed Freight Yard","set":{"attire_damage":"grazed_trench","outfit":"ep02_stage2"}}
+{"s":49,"e":"soren_vance","set":{"outfit":"default","held_weapon":"gale_piercer_recurve_bow"},"reason":"Soren Vance holds high catwalk vantage with Gale-Piercer Recurve Bow"}
+{"s":49,"e":"darius_voss","set":{"outfit":"default","held_weapon":"binding_curse_katana"},"reason":"Darius Voss advances across concrete dock with Binding Curse Katana"}
+{"s":55,"e":"cole_harker","set":{"mp":30},"reason":"COST_PAID: RESOURCE_BLEED — Violet curse-chains latch onto Cole\u0027s wrist, choking mana output down to 30/110"}
+{"s":71,"e":"binding_curse_katana","set":{"lifecycle":"shattered"},"reason":"Cole\u0027s bare-handed scissor-torque strike shatters Binding Curse Katana in two"}
+{"s":72,"e":"darius_voss","set":{"held_weapon":null,"weapon_state":"disarmed","status":"defeated"},"reason":"Darius Voss blasted unconscious through rusted shipping container wall"}
+{"s":75,"e":"cole_harker","set":{"ce":11100},"reason":"Spatial Inventory crushes shattered Rare blade (+4,200 CE) plus B-Rank defeat (+3,500 CE) and First Perfection (+1,500 CE) = 11,100 CE"}
+{"s":82,"e":"cole_harker","set":{"hp":90},"reason":"COST_PAID: PHYSICAL_SETBACK — Soren Vance\u0027s Gale-Piercer Barrage shreds cover and batters Cole\u0027s HP down to 90/220"}
+{"s":86,"e":"cole_harker","set":{"ce":10000},"reason":"Spends 1,100 CE to complete Bone-Forging physique stage"}
+{"s":89,"e":"cole_harker","set":{"ce":0},"reason":"Spends 10,000 CE to unlock Zero-Throne Crucible Lv. 2 (Fractured Pillar)"}
+{"s":93,"e":"cole_harker","set":{"level":4,"hp":160,"max_hp":260,"mp":140,"max_mp":160,"ce":0,"attire_damage":"grazed_trench","held_weapon":null},"reason":"Crucible Lv. 2 online (6,800 CP): unlocks Weak-Point Overlay and Physical/Magical 6-Element Toggle"}
+{"e":"cole_harker_ep02","s":93,"reason":"Crucible Lv. 2 online (6,800 CP): unlocks Weak-Point Overlay and Physical/Magical 6-Element Toggle","set":{"attire_damage":"grazed_trench"}}
+{"s":97,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"grazed_trench","level":4,"hp":160,"max_hp":260,"mp":140,"max_mp":160,"ce":0,"held_weapon":null},"reason":"Entry state snapping from Crucible Lv. 2 Fractured Pillar back into freight yard (6,800 CP)"}
+{"e":"cole_harker_ep02","s":97,"reason":"Entry state snapping from Crucible Lv. 2 Fractured Pillar back into freight yard (6,800 CP)","set":{"attire_damage":"grazed_trench","outfit":"ep02_stage2"}}
+{"s":97,"e":"soren_vance","set":{"outfit":"default","held_weapon":"gale_piercer_recurve_bow"},"reason":"Soren Vance holds Gale-Piercer Recurve Bow on overhead crane catwalk"}
+{"s":104,"e":"cole_harker","set":{"mp":120},"reason":"Two-second Crucible Lv. 2 Void download and Mind-Burn strain drain MP to 120/160"}
+{"s":107,"e":"cole_harker","set":{"mp":85},"reason":"Toggling Magical Mode (Wind) around Runic Obsidian Knuckle-Bands drains MP to 85/160"}
+{"s":110,"e":"cole_harker","set":{"mp":55},"reason":"Compressed air-cannon jab shockwave consumes heavy Wind channel mana (MP 55/160)"}
+{"s":116,"e":"cole_harker","set":{"mp":35},"reason":"Final Wind dash inside Soren\u0027s bowstring arc drops MP to critical 35/160"}
+{"s":122,"e":"soren_vance","set":{"held_weapon":null,"weapon_state":"disarmed"},"reason":"Cole snaps Gale-Piercer Recurve Bow in half bare-handed, disarming Soren"}
+{"s":122,"e":"gale_piercer_recurve_bow","set":{"lifecycle":"destroyed"},"reason":"Gale-Piercer Recurve Bow snapped cleanly in half"}
+{"s":123,"e":"soren_vance","set":{"status":"defeated"},"reason":"Cole knocks B-Rank Soren Vance unconscious while shattering his collar breach beacon"}
+{"s":125,"e":"cole_harker","set":{"ce":8500},"reason":"B-Rank defeat, Gale-Piercer Shot perfection, and Rare bow auto-salvage yield 8,500 CE"}

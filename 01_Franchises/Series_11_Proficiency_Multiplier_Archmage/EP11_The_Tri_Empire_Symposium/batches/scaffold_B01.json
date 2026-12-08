@@ -1,0 +1,502 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "academy_hunter_archive",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger",
+      "Arcane Circuit Grimoire"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger",
+      "Arcane Circuit Grimoire"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in academy hunter archive.",
+    "narrative_sync": "Morning sunlight cuts across the Academy archive table. Yesterday's locked Syndicate ledger rests beside Evan's worn spellbook. Between them burns a fresh imperial seal ordering Evan to stand trial before the Continental Arcane Congress within the hour!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Academy Hunter Archive",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 48 | HP 1980/1980 | MP 3520/3520 | CASTS 5192 | 100x ACTIVE",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in academy hunter archive.",
+    "narrative_sync": "Evan flexes his healed right forearm beside the table. Zero bandages remain overnight. His dark window confirms: Level forty-eight, nineteen hundred eighty health, thirty-five hundred twenty mana, five thousand one hundred ninety-two casts, hundred-times active.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in academy hunter archive.",
+    "narrative_sync": "Across the reading table, Archmagister Cedric slams his knuckles firmly atop the locked Syndicate ledger while Lady Selena locks sharp eyes onto Evan. Yesterday's silver tribunal summons wasn't a routine review. Foreign sixth-circle inquisitor Vaelen Dusk just sprang an international ambush overnight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lady Selena Hart} in academy hunter archive.",
+    "narrative_sync": "Selena taps the crimson lock clasp urgently, cutting straight to why the Tri-Empire moved before dawn. Instead of letting Solaria present the captured Syndicate proof cleanly at an imperial council, foreign envoys filed an emergency counter-indictment to strike first!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "academy_hunter_archive",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger",
+      "Arcane Circuit Grimoire"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger",
+      "Arcane Circuit Grimoire"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in academy hunter archive.",
+    "narrative_sync": "Between the locked dark leather cover and Evan's worn spellbook, the entire political battlefield sits in plain sight. Inside those encrypted Syndicate pages hide foreign counter-ward stamps tying the raid to outside backers. That proof should have put the Tri-Empire on trial, not Solaria.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in academy hunter archive.",
+    "narrative_sync": "Instead, Cedric warns Evan, foreign sixth-circle inquisitor Vaelen Dusk flipped those exact counter-ward stamps on their head. He isn't here to investigate the Siphon Syndicate—he's accusing Solaria of hiding an illegal, unregistered multiplier artifact inside Evan's hands.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Academy Hunter Archive",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lady Selena Hart} in academy hunter archive.",
+    "narrative_sync": "Selena leans forward over the ledger, laying out the real bite behind Vaelen's move. Under the Continental Arcane Treaty, any unregistered relic that multiplies spell output triggers mandatory international confiscation. Vaelen wants legal rights to strip Evan's power in public.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lady Selena Hart} in academy hunter archive.",
+    "narrative_sync": "Still, Selena glances up at Archmagister Cedric and points out one immediate legal escape hatch before they commit. As a ninth-circle Archmagister, Cedric holds full crown authority to invoke Royal Academy sanctuary right now and freeze the tribunal hearing for months.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in academy hunter archive.",
+    "narrative_sync": "Cedric holds Evan's gaze without sugarcoating the cost. Invoking ninth-circle sanctuary buys breathing room on paper, yes. Yet hiding a student behind closed academy walls convinces every foreign envoy in the capital that the accusation is true.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Academy Hunter Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in academy hunter archive.",
+    "narrative_sync": "Evan doesn't hesitate for even a second. He refuses to hide. Skipping the Congress hands the Tri-Empire legal cover to seal Solaria's rift borders. They would bury the Syndicate proof before anyone ever hears the truth.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "academy_hunter_archive",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Academy Hunter Archive",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in academy hunter archive.",
+    "narrative_sync": "Stepping over to the oak weapon stand, Evan wraps his right hand firmly around his obsidian staff. The cool dark shaft locks steady against his healed forearm, ready to answer whatever sixth-circle pressure waits inside the marble hall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in imperial rift spire plaza.",
+    "narrative_sync": "Stepping out across the bright white-limestone plaza toward the Congress dome, Evan grips his obsidian staff steady right-handed. He passes the heavy Syndicate ledger straight to Cedric. If the inquisitor tries seizing his gear inside, that proof stays safe.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in imperial rift spire plaza.",
+    "narrative_sync": "Cedric gives a crisp nod in the morning sun. He tucks the Syndicate ledger under his archive seal so no treaty warrant can pry it loose. Now Evan's left hand stays completely free, carrying only his obsidian staff ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Imperial Rift Spire Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in imperial rift spire plaza.",
+    "narrative_sync": "Outside along the sunlit limestone plaza beneath Solaria's towering spire, fresh indigo Tri-Empire tribunal banners already line the Congress approach. Foreign inquisitors sealed the hearing perimeter before Solaria's own delegation even reached the doors!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Continental Arcane Congress Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in continental arcane congress hall.",
+    "narrative_sync": "Inside the sunlit domed Continental Arcane Congress Hall, soaring white marble columns ring a sunken octagonal obsidian duel dais. Cut straight into the stone slabs beside that dais sit fresh bronze floor-winch seams. Something heavy is waiting underneath!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "The bronze doors swing open. Evan strides down the sunlit aisle gripping his obsidian staff beside Cedric and Selena. Halfway down, foreign voices shout a formal disarmament challenge demanding he surrender his staff at the threshold!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Tri-Empire Delegates",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tri-Empire Delegates} in continental arcane congress hall.",
+    "narrative_sync": "Up along the left stone rail, foreign Tri-Empire delegates rise together citing treaty hearing rules to strip Evan's weapon before testimony starts. Evan holds his ground and refuses coldly, citing Solarian Archmage duel-gear immunity straight back in their faces!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Solarian Academy Scholars",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in continental arcane congress hall.",
+    "narrative_sync": "Archmagister Cedric steps forward backed by roaring Solarian Academy scholars, hammering Royal Academy duel-gear precedent straight onto the record. Caught out on Solarian charter law, the foreign delegates sit back down hard—letting Evan keep his obsidian staff on the floor!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Magister Victor Krell",
+      "Archmagister Cedric Thorne",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magister Victor Krell} in continental arcane congress hall.",
+    "narrative_sync": "Before Cedric can press that edge into an immediate adjournment, Magister Victor Krell leans sharply over the Solarian Ministry rail. He blocks the motion coldly. Under Imperial protocol, Krell rules that the foreign seizure petition proceeds to live floor review right now!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Continental Arcane Congress Hall",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in continental arcane congress hall.",
+    "narrative_sync": "Stopping at the stone rail overlooking the sunken obsidian floor, Evan sweeps a sharp glance across the amphitheater beside Cedric and Selena. Right beside the dais edge, his eyes catch fresh bronze seams cut into the marble slabs—hidden floor winches.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "Opposite them on the raised tribunal podium, Archscholar Vaelen Dusk steps smoothly into the bright center shaft. Holding the heavy ivory treaty scroll bound in silver wax, the sixth-circle Tri-Empire inquisitor surveys the entire amphitheater with calm, practiced control.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Evan Mercer (Combat Plate)",
+      "Tri-Empire Delegates",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "Vaelen Dusk raises the sealed treaty scroll and calls the Continental Arcane Congress to order. His voice carries effortlessly through the sunlit marble dome—no anger, no bluster, just a razor-sharp legal indictment aimed straight at Evan Mercer's chest.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "Reading directly from the sealed decree, Vaelen lays out the cold official timeline for every delegate to hear. An academy novice rated lowest rank only months ago cleared a B-Rank Syndicate detonation core solo. He did it at Level forty-eight without guild support.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Tri-Empire Delegates",
+      "Solarian Academy Scholars",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "Vaelen sweeps his gaze across both tiers of listening scholars. No natural training curve leaps that far that fast. Under continental law, that leaves only one rational conclusion: Evan Mercer wields a forbidden, soul-bound multiplier artifact hidden by Solaria.",
+    "locked_state_clauses": []
+  }
+]

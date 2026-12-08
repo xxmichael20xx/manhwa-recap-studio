@@ -110,7 +110,7 @@
     "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Bram Keller} in bastion 4 outer breach wasteland.",
-    "narrative_sync": "Before Cole could back away, Bram raised his free left hand and condensed a searing crimson mana-bolt at his fingertips. He didn't aim for Cole's heartâ€”he wanted a living distraction, so he leveled the glowing blast straight down at Cole's left knee.",
+    "narrative_sync": "Before Cole could back away, Bram raised his free left hand and condensed a searing crimson mana-bolt at his fingertips. He didn't aim for Cole's heart—he wanted a living distraction, so he leveled the glowing blast straight down at Cole's left knee.",
     "locked_state_clauses": []
   },
   {
@@ -219,7 +219,7 @@
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Ash-Hound Rift Stalker} in bastion 4 outer breach wasteland.",
-    "narrative_sync": "Out of the swirling ash haze stalked a massive Ash-Hound Rift Stalker on six obsidian-plated limbs. Glowing crimson thermal vents hissed along both armored ribs as its predatory red eyes locked onto Cole's bleeding thighâ€”a C-Rank apex killer versus a crippled F-Rank scavenger.",
+    "narrative_sync": "Out of the swirling ash haze stalked a massive Ash-Hound Rift Stalker on four obsidian-plated legs. Glowing crimson thermal vents hissed along both armored ribs as its predatory red eyes locked onto Cole's bleeding thigh—a C-Rank apex killer versus a crippled F-Rank scavenger.",
     "locked_state_clauses": []
   },
   {
@@ -253,7 +253,7 @@
     "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
-    "narrative_sync": "His numb fingers sprang open, and the snapped scrap blade clattered uselessly onto the bloodied gravel beside his boots. Cole couldn't hold a sword, a dagger, or even a rusted iron pipeâ€”if he was going to die here, he'd die fighting bare-handed.",
+    "narrative_sync": "His numb fingers sprang open, and the snapped scrap blade clattered uselessly onto the bloodied gravel beside his boots. Cole couldn't hold a sword, a dagger, or even a rusted iron pipe—if he was going to die here, he'd die fighting bare-handed.",
     "locked_state_clauses": []
   },
   {
@@ -291,7 +291,7 @@
     "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
-    "narrative_sync": "Refusing to flinch before the jaws, Cole twisted his hips from the ground and drove a desperate bare-knuckle cross straight into the monster's charging snout. His bruised knucklesâ€”and the cracked iron ring on his right index fingerâ€”slammed squarely against solid obsidian armor.",
+    "narrative_sync": "Refusing to flinch before the jaws, Cole twisted his hips from the ground and drove a desperate bare-knuckle cross straight into the monster's charging snout. His bruised knuckles—and the cracked iron ring on his right index finger—slammed squarely against solid obsidian armor.",
     "locked_state_clauses": []
   },
   {
@@ -386,7 +386,7 @@
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Ash-Hound Rift Stalker} in zero throne crucible void.",
-    "narrative_sync": "Twenty paces across the dark stone, swirling cyan light condensed into a glowing phantom clone of the Ash-Hound Rift Stalker. Every obsidian plate, rib vent, and lethal claw matched the real beast waiting outsideâ€”and it immediately charged without a single second's warning.",
+    "narrative_sync": "Twenty paces across the dark stone, swirling cyan light condensed into a glowing phantom clone of the Ash-Hound Rift Stalker. Every obsidian plate, rib vent, and lethal claw matched the real beast waiting outside—and it immediately charged without a single second's warning.",
     "locked_state_clauses": []
   },
   {

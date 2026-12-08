@@ -1,0 +1,188 @@
+{
+  "episodeId": "EP09_Ash_Glass_Rift_and_Recoil_Fracture",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-12-07T06:13:38.970Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots",
+    "ash_glass_rift_hound": "natural cracked ash-black volcanic hide with jagged translucent amber-glass spine plates",
+    "ash_glass_rift_warden": "heavy articulated obsidian-and-ash-glass juggernaut plating with amber-glass pauldrons and fused left-forearm glass tower shield"
+  },
+  "held_props": {
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "obsidian_core_archstaff": {
+      "canonical_name": "Obsidian Core Archstaff",
+      "container": null,
+      "visual_form": "single sleek forged black-obsidian archstaff with gilded bronze meridian inlays along the shaft and a twin-pronged obsidian-crescent crown cradling a faceted glowing crimson-amber core, centered vertically on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "c_rank_solo_gate_permit": {
+      "canonical_name": "C-Rank Solo Gate Permit",
+      "container": null,
+      "visual_form": "single rectangular gilded bronze-and-ivory Imperial metal pass plate engraved with a glowing amber meridian crest, centered on neutral studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "arcane_circuit_grimoire": {
+      "canonical_name": "Arcane Circuit Grimoire",
+      "container": null,
+      "visual_form": "single heavy dark-leather arcane grimoire with riveted brass corner guards, embossed geometric gold circuit inlay on the cover, and thick cream parchment pages, centered on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "syndicate_meridian_compass": {
+      "canonical_name": "Syndicate Meridian Compass",
+      "container": null,
+      "visual_form": "single palm-sized octagonal blackened-brass ley-line tracking compass with riveted dark-iron rim and a glowing crimson-amber crystal needle suspended inside a dark glass housing, centered on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_004",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_006",
+      "to_scene": "IMG_020",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_023",
+      "to_scene": "IMG_055",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_060",
+      "to_scene": "IMG_077",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Arcane Circuit Grimoire}"
+    },
+    {
+      "from_scene": "IMG_078",
+      "to_scene": "IMG_081",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_085",
+      "to_scene": "IMG_091",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_094",
+      "to_scene": "IMG_104",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_107",
+      "to_scene": "IMG_110",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_112",
+      "to_scene": "IMG_114",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_113",
+      "to_scene": "IMG_114",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Syndicate Meridian Compass}"
+    },
+    {
+      "from_scene": "IMG_119",
+      "to_scene": "IMG_120",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_119",
+      "to_scene": "IMG_120",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Syndicate Meridian Compass}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 44,
+        "to_scene": 47,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 48,
+        "to_scene": 79,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 80,
+        "to_scene": 80,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 81,
+        "to_scene": 119,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 120,
+        "to_scene": 120,
+        "state": "mana_burn_right_forearm",
+        "dna_append": "intact left sleeve and bracer, scorched frayed right sleeve with bandaged right forearm showing faint amber mana-burn veins",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

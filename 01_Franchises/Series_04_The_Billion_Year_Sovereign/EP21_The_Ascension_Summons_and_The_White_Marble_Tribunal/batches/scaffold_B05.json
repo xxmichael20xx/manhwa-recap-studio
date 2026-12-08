@@ -1,0 +1,467 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Touching down light as a shadow on the scarred turf, Lu Chen stepped straight inside Wen Jue's silent left blind spot, slipping clean past the bell's downward sweep before the swinging silver striker could touch the white-jade rim!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "With the herald's wide white sleeve still driving downward at full speed, Lu Chen raised his empty right hand inside Wen Jue's guard and slid two steady fingers straight up inside the hollow mouth of the descending bell!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Two fingers clamped shut around the cold silver clapper a single hairsbreadth from the jade wall, pinching the Tribunal's sacred equalisation bell dead still before even one whisper of chime could escape into the noon air!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Every lingering silver shockwave rippling across the red track snapped flat and vanished in one heartbeat, dropping the entire stadium into stunned, breathless noon silence with not even a gust of wind stirring the torn grass.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "Mere inches behind Lu Chen's back, both six-meter marble guardians froze solid in mid-lunge as the bright silver seams along their stone limbs dimmed back into quiet rock, halted instantly the moment their master's bell went dead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Holding the halted silver clapper effortlessly between two fingers while fresh crimson blood traced down his left cheek, Lu Chen met Wen Jue's pale silver-ringed eyes evenly: \"Same strength on paper. Your wrist still came half a breath too slow.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in stadium.clean arena daylight.",
+    "narrative_sync": "Releasing his steady grip cleanly, Lu Chen stepped half a pace back as Wen Jue lowered his silenced hand bell, folded both wide white sleeves neatly across his chest, and dropped smoothly onto one knee across the turf: \"Candidate accepted.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Ascension Summons Token",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in stadium.clean arena daylight.",
+    "narrative_sync": "Rising slowly to his feet while raising the slim white-jade summons tablet between two fingers, Wen Jue spoke plainly: \"Your ninety-nine-day reset countdown begins the instant you climb these steps. Fail Floor One, and Blue Star's entire timeline rewinds back to zero.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Ascension Summons Token",
+      "Tribunal Equalisation Bell",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Tribunal Equalisation Bell",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Pale silver light flared from the tablet's carved open-eye emblem as the summons token lifted cleanly off Wen Jue's palm and locked straight into Lu Chen's right hand, binding Blue Star's sovereign directly under Higher-Dimension Tribunal law!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "troposphere.stele_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Troposphere Morning Sky Horizon",
+      "Primordial Sovereign Decree Seal"
+    ],
+    "item_refs": [
+      "Primordial Sovereign Decree Seal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in troposphere.stele daylight.",
+    "narrative_sync": "Miles above Earth's bright noon clouds in the upper sky, the towering golden stele shuddered heavily from base to crown—and the brilliant golden decree seal blazing atop its massive stone shaft dimmed swiftly down into cold, lifeless dormant bronze!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "troposphere.stele_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Troposphere Morning Sky Horizon"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in troposphere.stele daylight.",
+    "narrative_sync": "Across every continent and ocean far below, the invisible sovereign shield that had warded off outer realms went completely dark: for as long as Lu Chen stood bound under Tribunal trial, his sovereign authority over Earth was suspended!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in stadium.clean arena daylight.",
+    "narrative_sync": "Down beside the sunlit stadium bleachers, Commander Han Feng stared down at his flickering tactical wrist scanner while Grandmaster Shen snapped his gaze skyward in sudden alarm: \"The Golden Stele's protective pressure just dropped straight off every planetary grid!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Turning calmly toward the red running track with the crimson cut still drying along his left cheek and the silver-framed summons tablet glowing quietly in his hand, Lu Chen walked straight over to his closest allies.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "\"My seal over Earth stays suspended while I climb and fight upstairs,\" Lu Chen told Jiang Qingxue, Wang Bao, and Commander Han Feng steadily. \"Keep the global coalition united and guard Blue Star well until I clear those floors.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in stadium.clean arena daylight.",
+    "narrative_sync": "Jiang Qingxue tightened both hands firmly around her brass astrolabe, her cool dark eyes burning with fierce resolve as she gave one sharp nod: \"We won't let a single city fall. Just come back before the sky rewinds.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in stadium.clean arena daylight.",
+    "narrative_sync": "Beside her, Wang Bao slammed one heavy fist into his open palm while Commander Han Feng snapped a razor-sharp military salute across the track: \"Go climb, Chen! Nobody sets foot in Qindu while we're still standing!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight",
+      "Ascension Summons Token",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Turning squarely toward the floating white-marble steps that climbed straight up through bright noon clouds, Lu Chen gripped the silver-framed summons tablet tightly in his right hand and stepped firmly onto the lowest hovering slab!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight",
+      "White-Marble Ascension Stairway",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway",
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in stadium.clean arena daylight.",
+    "narrative_sync": "Wen Jue stepped silently onto the rising white-marble stairway right behind him with his silenced hand bell tucked smoothly at his side, leaving his towering stone guardians behind inside the quiet athletic stadium far below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "Across the scarred athletic stadium grass, both six-meter marble sentinels—one unmarked and one cracked deep across its chest—turned outward in silent lockstep to stand permanent watch over Qindu's empty bleachers as living enforcers of the ninety-nine-day reset!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal",
+      "Ascension Summons Token",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "White-Marble Ascension Stairway",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "Ascending high past Earth's sunlit cloud layer along the endless floating white steps, Lu Chen stepped straight through blinding silver starlight and planted his white sneakers firmly onto the seamless marble floor of the Higher-Dimension Ascension Tribunal!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.ascension tribunal.",
+    "narrative_sync": "Endless colonnades of colossal silver-veined white-marble pillars stretched across a boundless white floor floating high above Blue Star's curved blue horizon—stark, quiet, and coldly stripped of every earthly law Lu Chen had ever ruled.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "ASCENSION TRIAL — FLOOR 1 OPEN | SAMSARA RESET: 99 DAYS",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "Standing completely alone beneath those colossal white pillars with dried crimson blood still marking his left cheek, Lu Chen lifted his steady gaze as his familiar dark-glass simulator window materialized sharply in open air right in front of him!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "ASCENSION TRIAL — FLOOR 1 OPEN | SAMSARA RESET: 99 DAYS",
+    "visual_literal": "NONE in sky.ascension tribunal.",
+    "narrative_sync": "Crisp silver and crimson characters locked firmly across the dark floating display frame for the entire higher realm to witness: `[ASCENSION TRIAL — FLOOR 1 OPEN | SAMSARA RESET: 99 DAYS]`—and the clock had officially started ticking!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "ASCENSION TRIAL — FLOOR 1 OPEN | SAMSARA RESET: 99 DAYS",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "Letting one quiet, steady breath leave his chest as his sealed second-tier archive hummed ready to unlock floor by floor, Blue Star's One-Billion-Year Sovereign stepped straight forward into the cold white light of Floor One!",
+    "locked_state_clauses": []
+  }
+]

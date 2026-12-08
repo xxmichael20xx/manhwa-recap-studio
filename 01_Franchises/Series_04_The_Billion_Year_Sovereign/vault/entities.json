@@ -72,6 +72,15 @@
         },
         "releasing_micro_aura": {
           "phrase": "standing completely still mid-stride gazing coldly forward while releasing faint golden aura"
+        },
+        "combat_ready": {
+          "phrase": "poised upright in balanced martial readiness with bare hands raised"
+        },
+        "pinching_bell_clapper": {
+          "phrase": "stepping inside close range and pinching the silver bell clapper dead still between two fingers of right hand"
+        },
+        "ascending_stairway": {
+          "phrase": "striding steadily upward along the floating white-marble steps"
         }
       },
       "attire_damage": {
@@ -79,6 +88,16 @@
           "dna_append": "oversized charcoal-black streetwear pullover hoodie with frayed singed cuffs covering wrists, dark casual utility trousers, minimalist white sneakers",
           "strip_patterns": [
             "clean oversized charcoal-black streetwear pullover hoodie with loose sleeves covering wrists, dark casual utility trousers, minimalist white sneakers"
+          ]
+        },
+        "thin_bleeding_cut_left_cheek": {
+          "dna_append": "thin crimson cut on left cheek",
+          "strip_patterns": []
+        },
+        "torn_left_sleeve_and_cheek_cut": {
+          "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+          "strip_patterns": [
+            "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
           ]
         }
       }
@@ -94,9 +113,14 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
+      "EP10",
+      "EP22",
+      "EP23",
+      "EP24"
     ],
-    "scene_anchor": "20-year-old student in oversized charcoal-black hoodie, dark utility trousers, white sneakers"
+    "scene_anchor": "20-year-old student in oversized charcoal-black hoodie, dark utility trousers, white sneakers",
+    "name": "Lu Chen",
+    "flowName": "Lu Chen"
   },
   "wang_bao": {
     "id": "wang_bao",
@@ -148,8 +172,13 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
-    ]
+      "EP10",
+      "EP22",
+      "EP23",
+      "EP24"
+    ],
+    "name": "Wang Bao",
+    "flowName": "Wang Bao"
   },
   "gu_tianyu": {
     "id": "gu_tianyu",
@@ -186,7 +215,9 @@
       "EP02",
       "EP03",
       "EP04"
-    ]
+    ],
+    "name": "Gu Tianyu",
+    "flowName": "Gu Tianyu"
   },
   "jiang_qingxue": {
     "id": "jiang_qingxue",
@@ -236,9 +267,14 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
+      "EP10",
+      "EP22",
+      "EP23",
+      "EP24"
     ],
-    "scene_anchor": "21-year-old woman with long flowing silk-black hair with frosted silver tips, ice-blue eyes, white designer trench coat over pale cyan dress"
+    "scene_anchor": "21-year-old woman with long flowing silk-black hair with frosted silver tips, ice-blue eyes, white designer trench coat over pale cyan dress",
+    "name": "Jiang Qingxue",
+    "flowName": "Jiang Qingxue"
   },
   "han_feng": {
     "id": "han_feng",
@@ -302,9 +338,14 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
+      "EP10",
+      "EP22",
+      "EP23",
+      "EP24"
     ],
-    "scene_anchor": "42-year-old commander with short grizzled dark hair, left-cheek scar, olive-drab trench coat over black armored vest, fingerless tactical gloves"
+    "scene_anchor": "42-year-old commander with short grizzled dark hair, left-cheek scar, olive-drab trench coat over black armored vest, fingerless tactical gloves",
+    "name": "Commander Han Feng",
+    "flowName": "Commander Han Feng"
   },
   "ye_xingchen": {
     "id": "ye_xingchen",
@@ -320,7 +361,7 @@
     "default_outfit": "charcoal_bespoke_suit",
     "outfits": {
       "charcoal_bespoke_suit": "tailored charcoal bespoke three-piece suit adorned with celestial star-charts, dark leather dress shoes",
-      "star_academy_blazer": "midnight-blue academy uniform blazer with silver lapel embroidery over white collared shirt"
+      "star_academy_blazer": "deep-indigo academy uniform blazer with silver lapel embroidery over white collared shirt"
     },
     "default_state": {
       "posture": "standing_poised"
@@ -336,6 +377,12 @@
         "stunned_recoil": {
           "phrase": "stepping back stiffly in cold disbelief with widened golden eyes"
         }
+      },
+      "attire_damage": {
+        "torn_left_shoulder_bleeding": {
+          "dna_append": "torn jagged left combat jacket shoulder with crimson cut, intact right sleeve",
+          "strip_patterns": []
+        }
       }
     },
     "plate": "06_Rival_Ye_Xingchen.jpg",
@@ -347,9 +394,13 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
+      "EP10",
+      "EP23",
+      "EP24"
     ],
-    "scene_anchor": "28-year-old aristocrat with long waist-length jet-black hair with silver streaks, golden eyes, charcoal bespoke three-piece suit"
+    "scene_anchor": "28-year-old aristocrat with long waist-length jet-black hair with silver streaks, golden eyes, charcoal bespoke three-piece suit",
+    "name": "Ye Xingchen",
+    "flowName": "Ye Xingchen"
   },
   "asura_blood_sovereign": {
     "id": "asura_blood_sovereign",
@@ -401,7 +452,9 @@
       "EP08",
       "EP09"
     ],
-    "dna_prompt_anchor": "8-foot muscular demonic humanoid, four arms with upper bone-spiked dark-obsidian rune gauntlets and lower bare scarred crimson-grey muscle, wild fiery orange-red flame hair, two glowing red eyes, forehead diamond mark, fanged grimace, bare scarred chest"
+    "dna_prompt_anchor": "8-foot muscular demonic humanoid, four arms with upper bone-spiked dark-obsidian rune gauntlets and lower bare scarred crimson-grey muscle, wild fiery orange-red flame hair, two glowing red eyes, forehead diamond mark, fanged grimace, bare scarred chest",
+    "name": "Asura Blood Sovereign",
+    "flowName": "Asura Blood Sovereign"
   },
   "gu_biao": {
     "id": "gu_biao",
@@ -434,7 +487,9 @@
       "EP02",
       "EP03",
       "EP04"
-    ]
+    ],
+    "name": "Chief Enforcer Gu Biao",
+    "flowName": "Chief Enforcer Gu Biao"
   },
   "mo_yufeng": {
     "id": "mo_yufeng",
@@ -486,7 +541,9 @@
       "EP02",
       "EP03",
       "EP04"
-    ]
+    ],
+    "name": "Mo Yufeng",
+    "flowName": "Mo Yufeng"
   },
   "chairman_gu": {
     "id": "chairman_gu",
@@ -520,7 +577,9 @@
     "plate": "19_Antagonist_Chairman_Gu.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Chairman Gu",
+    "flowName": "Chairman Gu"
   },
   "elder_gu_yan": {
     "id": "elder_gu_yan",
@@ -560,7 +619,9 @@
     "plate": "20_Antagonist_Elder_Gu_Yan.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Elder Gu Yan",
+    "flowName": "Elder Gu Yan"
   },
   "grand_auctioneer_yan": {
     "id": "grand_auctioneer_yan",
@@ -595,7 +656,9 @@
     "plate": "21_Supporting_Grand_Auctioneer_Yan.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Grand Auctioneer Yan",
+    "flowName": "Grand Auctioneer Yan"
   },
   "spectral_blood_serpent": {
     "id": "spectral_blood_serpent",
@@ -614,7 +677,9 @@
     "plate": "23_Artifact_Nine_Serpent_Formation.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Spectral Blood Serpent",
+    "flowName": "Spectral Blood Serpent"
   },
   "gu_tianyu_spirit_dao": {
     "id": "gu_tianyu_spirit_dao",
@@ -641,7 +706,9 @@
       "EP02",
       "EP03",
       "EP04"
-    ]
+    ],
+    "name": "Gu Syndicate Custom Spirit Blade",
+    "flowName": "Gu Syndicate Custom Spirit Blade"
   },
   "tactical_spirit_spectrometer": {
     "id": "tactical_spirit_spectrometer",
@@ -675,7 +742,9 @@
       "EP09",
       "EP10"
     ],
-    "scene_anchor": "olive-drab and brushed-brass handheld sensor box with analog dial gauge and orange vacuum tube"
+    "scene_anchor": "olive-drab and brushed-brass handheld sensor box with analog dial gauge and orange vacuum tube",
+    "name": "Tactical Spirit Spectrometer",
+    "flowName": "Tactical Spirit Spectrometer"
   },
   "heavenly_dao_simulator_hud": {
     "id": "heavenly_dao_simulator_hud",
@@ -707,8 +776,13 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
-    ]
+      "EP10",
+      "EP22",
+      "EP23",
+      "EP24"
+    ],
+    "name": "Heavenly Dao Simulator Interface",
+    "flowName": "Heavenly Dao Simulator Interface"
   },
   "heaven_earth_golden_stele": {
     "id": "heaven_earth_golden_stele",
@@ -733,7 +807,9 @@
       "EP03",
       "EP04",
       "EP10"
-    ]
+    ],
+    "name": "Heaven-Earth Golden Stele",
+    "flowName": "Heaven-Earth Golden Stele"
   },
   "celestial_star_astrolabe": {
     "id": "celestial_star_astrolabe",
@@ -764,7 +840,9 @@
       "EP09",
       "EP10"
     ],
-    "scene_anchor": "spherical brass-and-silver armillary astrolabe with rotating cyan starlight gimbal rings"
+    "scene_anchor": "spherical brass-and-silver armillary astrolabe with rotating cyan starlight gimbal rings",
+    "name": "Celestial Star Astrolabe",
+    "flowName": "Celestial Star Astrolabe"
   },
   "forged_primordial_token": {
     "id": "forged_primordial_token",
@@ -787,7 +865,9 @@
     "episodes": [
       "EP03",
       "EP04"
-    ]
+    ],
+    "name": "Forged Primordial Token",
+    "flowName": "Forged Primordial Token"
   },
   "crimson_hover_sedan": {
     "id": "crimson_hover_sedan",
@@ -811,7 +891,9 @@
     "episodes": [
       "EP03",
       "EP04"
-    ]
+    ],
+    "name": "Crimson Hover-Sedan",
+    "flowName": "Crimson Hover-Sedan"
   },
   "blood_ignition_spirit_pill": {
     "id": "blood_ignition_spirit_pill",
@@ -834,7 +916,9 @@
     "episodes": [
       "EP03",
       "EP04"
-    ]
+    ],
+    "name": "Blood-Ignition Spirit Pill",
+    "flowName": "Blood-Ignition Spirit Pill"
   },
   "primordial_dust_cleansing_pill": {
     "id": "primordial_dust_cleansing_pill",
@@ -856,7 +940,9 @@
     "plate": "22_Item_Primordial_Dust_Cleansing_Pill.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Primordial Dust-Cleansing Qi Pill",
+    "flowName": "Primordial Dust-Cleansing Qi Pill"
   },
   "nine_serpent_blood_slaughter_formation": {
     "id": "nine_serpent_blood_slaughter_formation",
@@ -880,7 +966,8 @@
     "episodes": [
       "EP04"
     ],
-    "name": "Nine-Serpent Slaughter Formation"
+    "name": "Nine-Serpent Slaughter Formation",
+    "flowName": "Nine-Serpent Slaughter Formation"
   },
   "dormitory_room_402": {
     "id": "dormitory_room_402",
@@ -908,7 +995,8 @@
       "EP09",
       "EP10"
     ],
-    "name": "Dormitory Room 402"
+    "name": "Dormitory Room 402",
+    "flowName": "Dormitory Room 402"
   },
   "campus_pathway": {
     "id": "campus_pathway",
@@ -930,7 +1018,9 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "name": "Qindu University Campus Pathway",
+    "flowName": "Qindu University Campus Pathway"
   },
   "celestial_auction_hall": {
     "id": "celestial_auction_hall",
@@ -947,7 +1037,9 @@
     "plate": "27_Location_Celestial_Auction_Hall.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Jiangnan Celestial Pavilion Auction Hall",
+    "flowName": "Jiangnan Celestial Pavilion Auction Hall"
   },
   "celestial_vip_suite": {
     "id": "celestial_vip_suite",
@@ -964,7 +1056,9 @@
     "plate": "28_Location_Celestial_VIP_Suite.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Celestial Pavilion Top-Floor VIP Suite",
+    "flowName": "Celestial Pavilion Top-Floor VIP Suite"
   },
   "gu_obsidian_boardroom": {
     "id": "gu_obsidian_boardroom",
@@ -981,7 +1075,9 @@
     "plate": "29_Location_Gu_Obsidian_Boardroom.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Gu Syndicate Obsidian Tower Boardroom",
+    "flowName": "Gu Syndicate Obsidian Tower Boardroom"
   },
   "gu_obsidian_plaza": {
     "id": "gu_obsidian_plaza",
@@ -998,7 +1094,9 @@
     "plate": "30_Location_Gu_Obsidian_Plaza.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Gu Syndicate Obsidian Tower Entrance Plaza",
+    "flowName": "Gu Syndicate Obsidian Tower Entrance Plaza"
   },
   "collegiate_formation_cordon": {
     "id": "collegiate_formation_cordon",
@@ -1022,7 +1120,8 @@
       "EP08",
       "EP09"
     ],
-    "name": "Collegiate Defensive Formation Cordon"
+    "name": "Collegiate Defensive Formation Cordon",
+    "flowName": "Collegiate Defensive Formation Cordon"
   },
   "street_breakfast_stall": {
     "id": "street_breakfast_stall",
@@ -1039,7 +1138,9 @@
     "plate": "32_Location_Street_Breakfast_Stall.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "East Campus Steaming Noodle Stall",
+    "flowName": "East Campus Steaming Noodle Stall"
   },
   "campus_perimeter_gate": {
     "id": "campus_perimeter_gate",
@@ -1063,7 +1164,8 @@
       "EP09",
       "EP10"
     ],
-    "name": "North Campus Perimeter Gate Cordon"
+    "name": "North Campus Perimeter Gate Cordon",
+    "flowName": "North Campus Perimeter Gate Cordon"
   },
   "troposphere_stele": {
     "id": "troposphere_stele",
@@ -1088,7 +1190,8 @@
       "EP09",
       "EP10"
     ],
-    "name": "High Troposphere Stele Horizon"
+    "name": "High Troposphere Stele Horizon",
+    "flowName": "High Troposphere Stele Horizon"
   },
   "starfall_penthouse": {
     "id": "starfall_penthouse",
@@ -1109,7 +1212,9 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "name": "Starfall Terrace Executive Penthouse",
+    "flowName": "Starfall Terrace Executive Penthouse"
   },
   "qindu_collegiate_stadium": {
     "id": "qindu_collegiate_stadium",
@@ -1126,7 +1231,9 @@
     "plate": "17_Location_Qindu_Collegiate_Stadium.jpg",
     "episodes": [
       "EP04"
-    ]
+    ],
+    "name": "Qindu Collegiate Stadium",
+    "flowName": "Qindu Collegiate Stadium"
   },
   "dean_of_qindu_university": {
     "id": "dean_of_qindu_university",
@@ -1160,7 +1267,9 @@
       "EP03",
       "EP04",
       "EP10"
-    ]
+    ],
+    "name": "Dean of Qindu University",
+    "flowName": "Dean of Qindu University"
   },
   "nether_behemoth": {
     "id": "nether_behemoth",
@@ -1199,7 +1308,8 @@
       "EP07",
       "EP08",
       "EP09"
-    ]
+    ],
+    "flowName": "Nether Behemoth"
   },
   "void_vanguard_beast": {
     "id": "void_vanguard_beast",
@@ -1239,7 +1349,8 @@
       "EP07",
       "EP08",
       "EP09"
-    ]
+    ],
+    "flowName": "Void Vanguard Beast"
   },
   "aluminium_baseball_bat": {
     "id": "aluminium_baseball_bat",
@@ -1262,7 +1373,8 @@
     "plate": "37_Prop_Aluminium_Baseball_Bat.jpg",
     "episodes": [
       "EP06"
-    ]
+    ],
+    "flowName": "Aluminium Baseball Bat"
   },
   "dark_charcoal_tea_mug": {
     "id": "dark_charcoal_tea_mug",
@@ -1288,7 +1400,8 @@
       "EP07",
       "EP08",
       "EP09"
-    ]
+    ],
+    "flowName": "Dark Charcoal Ceramic Tea Mug"
   },
   "bureau_alloy_longsword": {
     "id": "bureau_alloy_longsword",
@@ -1315,8 +1428,10 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
-    ]
+      "EP10",
+      "EP24"
+    ],
+    "flowName": "Bureau Tactical Alloy Longsword"
   },
   "marshal_lei_gang": {
     "id": "marshal_lei_gang",
@@ -1357,9 +1472,12 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
+      "EP10",
+      "EP23",
+      "EP24"
     ],
-    "scene_anchor": "48-year-old commander with short silver-streaked black hair, dark charcoal-navy double-breasted trench coat with gold epaulettes"
+    "scene_anchor": "48-year-old commander with short silver-streaked black hair, dark charcoal-navy double-breasted trench coat with gold epaulettes",
+    "flowName": "Marshal Lei Gang"
   },
   "grandmaster_shen": {
     "id": "grandmaster_shen",
@@ -1403,9 +1521,13 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
+      "EP10",
+      "EP22",
+      "EP23",
+      "EP24"
     ],
-    "scene_anchor": "45-year-old clean-shaven grandmaster with long silver-white low ponytail, midnight-navy gold-trim duster over black zip-turtleneck"
+    "scene_anchor": "45-year-old clean-shaven grandmaster with long silver-white low ponytail, midnight-navy gold-trim duster over black zip-turtleneck",
+    "flowName": "Grandmaster Shen"
   },
   "aegis_hover_tank": {
     "id": "aegis_hover_tank",
@@ -1431,7 +1553,8 @@
     "episodes": [
       "EP08"
     ],
-    "state_lexicon": {}
+    "state_lexicon": {},
+    "flowName": "Aegis Tactical Hover-Tank"
   },
   "bureau_recon_drone": {
     "id": "bureau_recon_drone",
@@ -1456,8 +1579,10 @@
     "episodes": [
       "EP08",
       "EP09",
-      "EP10"
-    ]
+      "EP10",
+      "EP24"
+    ],
+    "flowName": "Bureau Recon Drone"
   },
   "convenience_grocery_bag": {
     "id": "convenience_grocery_bag",
@@ -1482,7 +1607,8 @@
     "plate": "44_Prop_Convenience_Grocery_Bag.jpg",
     "episodes": [
       "EP09"
-    ]
+    ],
+    "flowName": "Convenience Store Grocery Bag"
   },
   "jiangnan_transit_plaza": {
     "id": "jiangnan_transit_plaza",
@@ -1503,7 +1629,8 @@
       "EP08",
       "EP09",
       "EP10"
-    ]
+    ],
+    "flowName": "Jiangnan Central Transit Plaza"
   },
   "bureau_command_room": {
     "id": "bureau_command_room",
@@ -1523,8 +1650,10 @@
       "EP07",
       "EP08",
       "EP09",
-      "EP10"
-    ]
+      "EP10",
+      "EP24"
+    ],
+    "flowName": "Defense Council War Room"
   },
   "street_convenience_store": {
     "id": "street_convenience_store",
@@ -1542,7 +1671,8 @@
     "plate": "47_Location_Convenience_Store.jpg",
     "episodes": [
       "EP09"
-    ]
+    ],
+    "flowName": "Corner Convenience Store Front"
   },
   "split_tactical_spirit_spectrometer": {
     "id": "split_tactical_spirit_spectrometer",
@@ -1564,7 +1694,9 @@
     "plate": "48_Prop_Split_Tactical_Spirit_Spectrometer.jpg",
     "episodes": [
       "EP10"
-    ]
+    ],
+    "name": "Split Tactical Spirit Spectrometer",
+    "flowName": "Split Tactical Spirit Spectrometer"
   },
   "troposphere_sky_daylight": {
     "id": "troposphere_sky_daylight",
@@ -1582,7 +1714,8 @@
     "plate": "49_Location_Troposphere_Sky_Daylight.jpg",
     "episodes": [
       "EP10"
-    ]
+    ],
+    "flowName": "Troposphere Morning Sky Horizon"
   },
   "campus_perimeter_gate_daylight": {
     "id": "campus_perimeter_gate_daylight",
@@ -1599,8 +1732,10 @@
     "dna": "North campus perimeter security cordon of Qindu University in bright morning daylight, reinforced tungsten security barricades, Threat Bureau armored tactical command carriers, modern university brick-and-glass gatehouse under clear sunlit morning sky",
     "plate": "50_Location_Campus_Perimeter_Gate_Daylight.jpg",
     "episodes": [
-      "EP10"
-    ]
+      "EP10",
+      "EP24"
+    ],
+    "flowName": "North Campus Perimeter Gate Daylight"
   },
   "starfall_penthouse_daylight": {
     "id": "starfall_penthouse_daylight",
@@ -1617,8 +1752,10 @@
     "dna": "Panoramic penthouse executive suite atop Starfall Tower in bright morning daylight, polished dark obsidian marble floors, floor-to-ceiling panoramic glass overlooking sunlit Jiangnan metropolis skyline, sleek executive furnishings and blank holographic radar terminals",
     "plate": "51_Location_Starfall_Penthouse_Daylight.jpg",
     "episodes": [
-      "EP10"
-    ]
+      "EP10",
+      "EP24"
+    ],
+    "flowName": "Starfall Penthouse Suite Daylight"
   },
   "jiangnan_transit_plaza_daylight": {
     "id": "jiangnan_transit_plaza_daylight",
@@ -1635,8 +1772,11 @@
     "dna": "Wide modern 2025 Jiangnan Central Transit Plaza intersection in bright morning daylight, clean multi-lane asphalt highway beneath curving elevated steel overpasses and glass pedestrian skybridge framed by contemporary flat-topped glass skyscrapers under clear sunlit sky",
     "plate": "52_Location_Jiangnan_Transit_Plaza_Daylight.jpg",
     "episodes": [
-      "EP10"
-    ]
+      "EP10",
+      "EP23",
+      "EP24"
+    ],
+    "flowName": "Jiangnan Transit Plaza Morning"
   },
   "starfall_telemetry_relay_core": {
     "id": "starfall_telemetry_relay_core",
@@ -1666,7 +1806,8 @@
     "episodes": [
       "EP11"
     ],
-    "scene_anchor": "tall octagonal matte obsidian-black telemetry monolith with brushed-gold gimbal rings and violet prism"
+    "scene_anchor": "tall octagonal matte obsidian-black telemetry monolith with brushed-gold gimbal rings and violet prism",
+    "flowName": "Starfall Telemetry Relay Core"
   },
   "starfall_constellation_gunship": {
     "id": "starfall_constellation_gunship",
@@ -1695,7 +1836,8 @@
     "plate": "54_Vehicle_Starfall_Constellation_Gunship.jpg",
     "episodes": [
       "EP12"
-    ]
+    ],
+    "flowName": "Starfall Constellation Gunship"
   },
   "celestial_constellation_siege_pylon": {
     "id": "celestial_constellation_siege_pylon",
@@ -1727,7 +1869,8 @@
       "EP13"
     ],
     "scene_anchor": "split hexagonal matte obsidian-black war-obelisk etched with purple star-charts around a violet core",
-    "state_lexicon": {}
+    "state_lexicon": {},
+    "flowName": "Celestial Constellation Siege Pylon"
   },
   "shattered_constellation_crown": {
     "id": "shattered_constellation_crown",
@@ -1756,7 +1899,8 @@
     "plate": "56_Prop_Shattered_Constellation_Crown.jpg",
     "episodes": [
       "EP14"
-    ]
+    ],
+    "flowName": "Shattered Constellation Crown"
   },
   "primordial_sovereign_decree_seal": {
     "id": "primordial_sovereign_decree_seal",
@@ -1784,7 +1928,8 @@
     "plate": "57_Prop_Primordial_Sovereign_Decree_Seal.jpg",
     "episodes": [
       "EP15"
-    ]
+    ],
+    "flowName": "Primordial Sovereign Decree Seal"
   },
   "vanguard_envoy_xuan_ming": {
     "id": "vanguard_envoy_xuan_ming",
@@ -1824,7 +1969,8 @@
     "plate": "58_Antagonist_Vanguard_Envoy_Xuan_Ming.jpg",
     "episodes": [
       "EP16"
-    ]
+    ],
+    "flowName": "Vanguard Envoy Xuan Ming"
   },
   "astral_harvester_ark": {
     "id": "astral_harvester_ark",
@@ -1852,7 +1998,8 @@
     "plate": "59_Prop_Astral_Harvester_Ark.jpg",
     "episodes": [
       "EP16"
-    ]
+    ],
+    "flowName": "Astral Harvester Ark"
   },
   "astral_gravity_seal": {
     "id": "astral_gravity_seal",
@@ -1880,7 +2027,8 @@
     "plate": "60_Prop_Astral_Gravity_Seal.jpg",
     "episodes": [
       "EP16"
-    ]
+    ],
+    "flowName": "Astral Gravity Seal"
   },
   "astral_soul_beacon": {
     "id": "astral_soul_beacon",
@@ -1909,7 +2057,8 @@
     "plate": "61_Prop_Astral_Soul_Beacon.jpg",
     "episodes": [
       "EP16"
-    ]
+    ],
+    "flowName": "Astral Soul Beacon"
   },
   "sky_astral_breach": {
     "id": "sky_astral_breach",
@@ -1930,7 +2079,8 @@
     "plate": "62_Location_Sky_Astral_Breach.jpg",
     "episodes": [
       "EP16"
-    ]
+    ],
+    "flowName": "Astral Sky Breach"
   },
   "star_general_xuan_hai": {
     "id": "star_general_xuan_hai",
@@ -1969,7 +2119,8 @@
     "plate": "63_Antagonist_Star_General_Xuan_Hai.jpg",
     "episodes": [
       "EP18"
-    ]
+    ],
+    "flowName": "Star-General Xuan Hai"
   },
   "arbiter_tai_cang": {
     "id": "arbiter_tai_cang",
@@ -2015,7 +2166,8 @@
     "episodes": [
       "EP19",
       "EP20"
-    ]
+    ],
+    "flowName": "Celestial Court Arbiter Tai Cang"
   },
   "three_thousand_star_emperor": {
     "id": "three_thousand_star_emperor",
@@ -2158,6 +2310,570 @@
     "plate": "68_Location_Dormitory_Room_402_Daylight.jpg",
     "episodes": [
       "EP20"
+    ]
+  },
+  "tribunal_herald_wen_jue": {
+    "id": "tribunal_herald_wen_jue",
+    "name": "Tribunal Herald Wen Jue",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Tribunal Herald Wen Jue}",
+    "flowName": "Tribunal Herald Wen Jue",
+    "aliases": [
+      "Tribunal Herald Wen Jue",
+      "Wen Jue",
+      "Tribunal Herald",
+      "Ascension Herald"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "description": "First Herald of the Higher-Dimension Ascension Tribunal (Tier II Ascension Initiate, Stratum 1); descends the White-Marble Ascension Stairway onto Qindu to deliver the Ascension Summons and enforce the Equal Footing Law.",
+    "dna": "35-year-old tall serene higher-dimension herald, lean upright build, close-cropped snow-white hair, pale silver-grey eyes with faint white halo rings around the irises, smooth expressionless calm face",
+    "dna_prompt_anchor": "@{Tribunal Herald Wen Jue}, 35-year-old tall serene higher-dimension herald, lean upright build, close-cropped snow-white hair, pale silver-grey eyes with faint white halo rings around the irises, smooth expressionless calm face, seamless pearl-white high-collared tribunal robe with fine brushed-silver geometric seam lines, wide flowing white sleeves, slim silver-white waist sash, white cloth boots, thin floating silver halo ring behind head, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "visual_dna": "35-year-old tall serene higher-dimension herald, lean upright build, close-cropped snow-white hair, pale silver-grey eyes with faint white halo rings around the irises, smooth expressionless calm face, seamless pearl-white high-collared tribunal robe with fine brushed-silver geometric seam lines, wide flowing white sleeves, slim silver-white waist sash, white cloth boots, thin floating silver halo ring behind head",
+    "default_outfit": "pearl_tribunal_robe",
+    "outfits": {
+      "pearl_tribunal_robe": "seamless pearl-white high-collared tribunal robe with fine brushed-silver geometric seam lines, wide flowing white sleeves, slim silver-white waist sash, white cloth boots, thin floating silver halo ring behind head"
+    },
+    "default_state": {
+      "posture": "standing_serene"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing_serene": {
+          "phrase": "standing perfectly upright with serene expressionless face and wide white sleeves hanging still"
+        },
+        "kneeling_bowed": {
+          "phrase": "lowered onto one knee on the ground with head bowed in formal tribunal acknowledgement"
+        },
+        "kneeling_acceptance": {
+          "phrase": "kneeling respectfully on both knees on the ground with head bowed"
+        },
+        "standing_calm": {
+          "phrase": "standing perfectly upright with serene expressionless face and wide white sleeves hanging still"
+        }
+      },
+      "attire_damage": {
+        "torn_right_sleeve": {
+          "dna_append": "intact left white sleeve, torn jagged right white sleeve hem, thin silver halo ring flickering",
+          "strip_patterns": [
+            "wide flowing white sleeves"
+          ]
+        }
+      }
+    },
+    "plate": "69_Antagonist_Tribunal_Herald_Wen_Jue.jpg",
+    "episodes": [
+      "EP21",
+      "EP22"
+    ]
+  },
+  "tribunal_marble_sentinel": {
+    "id": "tribunal_marble_sentinel",
+    "name": "Tribunal Marble Sentinel",
+    "kind": "creature",
+    "isAnimate": true,
+    "token": "@{Tribunal Marble Sentinel}",
+    "flowName": "Tribunal Marble Sentinel",
+    "aliases": [
+      "Tribunal Marble Sentinel",
+      "Tribunal Marble Sentinels",
+      "Marble Sentinel",
+      "Marble Sentinels"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Faceless six-metre white-marble guardian construct of the Higher-Dimension Ascension Tribunal (Stratum 1 enforcer); escorts the Herald and stays stationed over Qindu after Lu Chen ascends.",
+    "dna": "towering 6-metre faceless humanoid white-marble guardian construct, smooth featureless oval marble head with single vertical glowing silver slit, broad squared marble shoulders, segmented white-marble limbs veined with thin glowing silver seams, two bare three-fingered marble fists, zero weapons",
+    "dna_prompt_anchor": "@{Tribunal Marble Sentinel}, towering 6-metre faceless humanoid white-marble guardian construct, smooth featureless oval marble head with single vertical glowing silver slit, broad squared marble shoulders, segmented white-marble limbs veined with thin glowing silver seams, two bare three-fingered marble fists, zero weapons, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "visual_dna": "towering 6-metre faceless humanoid white-marble guardian construct, smooth featureless oval marble head with single vertical glowing silver slit, broad squared marble shoulders, segmented white-marble limbs veined with thin glowing silver seams, two bare three-fingered marble fists, zero weapons",
+    "scene_anchor": "faceless 6-metre white-marble construct, silver slit head, silver-veined limbs, bare three-fingered fists",
+    "negative_guard": "zero weapons, zero halberds, zero swords, zero face, zero mouth, zero wings, zero armour plates, zero gold trim",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "seamless white-marble body segments veined with thin glowing silver seams"
+    },
+    "default_state": {
+      "posture": "standing"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing": {
+          "phrase": "standing motionless upright with bare marble fists lowered at sides"
+        },
+        "cracked_kneeling": {
+          "phrase": "dropped onto one marble knee with deep fractures splitting its chest"
+        },
+        "stationed_guard_over_qindu": {
+          "phrase": "standing motionless on guard over the stadium turf with bare marble fists lowered"
+        },
+        "standing_cracked_chest": {
+          "phrase": "standing upright on the turf with a jagged cracked white-marble chest fissure and bare marble fists lowered"
+        }
+      }
+    },
+    "plate": "70_Creature_Tribunal_Marble_Sentinel.jpg",
+    "episodes": [
+      "EP21",
+      "EP22",
+      "EP23",
+      "EP24"
+    ]
+  },
+  "ascension_summons_token": {
+    "id": "ascension_summons_token",
+    "name": "Ascension Summons Token",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "lu_chen",
+    "token": "@{Ascension Summons Token}",
+    "flowName": "Ascension Summons Token",
+    "aliases": [
+      "Ascension Summons Token",
+      "Summons Token",
+      "jade summons token"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Tribunal candidacy tablet delivered by Wen Jue; binds Lu Chen to the 100-day Ascension Trial and displays the Samsara Reset countdown when activated.",
+    "dna": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+    "scene_anchor": "slim white-jade tablet token with silver frame and carved open-eye emblem",
+    "dna_prompt_anchor": "@{Ascension Summons Token}, single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+    "lifecycle": [
+      "active",
+      "dormant"
+    ],
+    "default_lifecycle": "active",
+    "plate": "71_Prop_Ascension_Summons_Token.jpg",
+    "episodes": [
+      "EP21",
+      "EP22",
+      "EP23",
+      "EP24"
+    ],
+    "state_lexicon": {
+      "attire_damage": {
+        "cracked_token": {
+          "dna_append": "hairline diagonal fracture crack across the white-jade face with faint silver-white light leaking from the fissure",
+          "strip_patterns": []
+        }
+      }
+    }
+  },
+  "tribunal_equalisation_bell": {
+    "id": "tribunal_equalisation_bell",
+    "name": "Tribunal Equalisation Bell",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "tribunal_herald_wen_jue",
+    "token": "@{Tribunal Equalisation Bell}",
+    "flowName": "Tribunal Equalisation Bell",
+    "aliases": [
+      "Tribunal Equalisation Bell",
+      "Equalisation Bell"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Wen Jue's signature hand bell; each toll enforces the Tribunal's Equal Footing Law, locking every cultivator in range to the examiner's stratum.",
+    "dna": "single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper",
+    "scene_anchor": "small white-jade hand bell with silver handle and balance-scale glyph band",
+    "dna_prompt_anchor": "@{Tribunal Equalisation Bell}, single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper",
+    "lifecycle": [
+      "active",
+      "silenced"
+    ],
+    "default_lifecycle": "active",
+    "state_lexicon": {
+      "silenced": {
+        "dna_append": "silver clapper pinched still between two fingers, bell motionless",
+        "strip_patterns": [],
+        "forbidden_terms": []
+      }
+    },
+    "plate": "72_Prop_Tribunal_Equalisation_Bell.jpg",
+    "episodes": [
+      "EP21",
+      "EP22",
+      "EP23",
+      "EP24"
+    ]
+  },
+  "white_marble_ascension_stairway": {
+    "id": "white_marble_ascension_stairway",
+    "name": "White-Marble Ascension Stairway",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "token": "@{White-Marble Ascension Stairway}",
+    "flowName": "White-Marble Ascension Stairway",
+    "aliases": [
+      "White-Marble Ascension Stairway",
+      "Ascension Stairway",
+      "marble stairway"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Endless floating white-marble stairway the Tribunal lowers from the stratosphere onto Qindu stadium turf; Lu Chen's route into the Ascension Trial.",
+    "dna": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+    "scene_anchor": "endless floating white-marble stairway with silver-trimmed steps rising into white sky light",
+    "dna_prompt_anchor": "@{White-Marble Ascension Stairway}, endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air, isolated on clean neutral pale studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+    "lifecycle": [
+      "active",
+      "withdrawn"
+    ],
+    "default_lifecycle": "active",
+    "plate": "73_Prop_White_Marble_Ascension_Stairway.jpg",
+    "episodes": [
+      "EP21",
+      "EP24"
+    ]
+  },
+  "sky_ascension_tribunal": {
+    "id": "sky_ascension_tribunal",
+    "name": "Higher-Dimension Ascension Tribunal",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Higher-Dimension Ascension Tribunal}",
+    "flowName": "Higher-Dimension Ascension Tribunal",
+    "aliases": [
+      "Higher-Dimension Ascension Tribunal",
+      "sky.ascension_tribunal",
+      "Ascension Tribunal",
+      "Higher-Dimension Tribunal"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Adjudicating court of the Higher Dimension floating above Earth's stratosphere; endless featureless white-marble pillars in pure white light.",
+    "dna": "colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold",
+    "scene_anchor": "featureless white-marble pillar colonnade floating above Earth's curved blue stratosphere in white light",
+    "dna_prompt_anchor": "@{Higher-Dimension Ascension Tribunal}, colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold",
+    "plate": "74_Location_Sky_Ascension_Tribunal.jpg",
+    "episodes": [
+      "EP21",
+      "EP22",
+      "EP23",
+      "EP24"
+    ]
+  },
+  "qindu_collegiate_stadium_daylight": {
+    "id": "qindu_collegiate_stadium_daylight",
+    "name": "Qindu Collegiate Stadium Daylight",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Qindu Collegiate Stadium Daylight}",
+    "flowName": "Qindu Collegiate Stadium Daylight",
+    "aliases": [
+      "Qindu Collegiate Stadium Daylight",
+      "stadium.clean_arena_daylight",
+      "Qindu Stadium Daylight"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Qindu University athletic stadium at bright noon; landing site of the White-Marble Ascension Stairway in EP21.",
+    "dna": "Modern 2025 Qindu University athletic stadium in bright noon daylight, red synthetic running track surrounding clean green athletic turf, elevated brushed-steel proctor podium with lectern, tiered metal spectator bleachers, tall LED floodlight towers switched off under clear sunlit sky",
+    "scene_anchor": "sunlit Qindu stadium with red running track, green turf, steel podium and metal bleachers",
+    "dna_prompt_anchor": "@{Qindu Collegiate Stadium Daylight}, modern 2025 Qindu University athletic stadium in bright noon daylight, red synthetic running track surrounding clean green athletic turf, elevated brushed-steel proctor podium with lectern, tiered metal spectator bleachers, tall LED floodlight towers switched off under clear sunlit sky, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "Modern 2025 Qindu University athletic stadium in bright noon daylight, red synthetic running track surrounding clean green athletic turf, elevated brushed-steel proctor podium with lectern, tiered metal spectator bleachers, tall LED floodlight towers switched off under clear sunlit sky",
+    "plate": "75_Location_Qindu_Collegiate_Stadium_Daylight.jpg",
+    "episodes": [
+      "EP21",
+      "EP22"
+    ]
+  },
+  "mu_liuli": {
+    "id": "mu_liuli",
+    "name": "Mu Liuli",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Mu Liuli}",
+    "flowName": "Mu Liuli",
+    "aliases": [
+      "Mu Liuli",
+      "Azure Tide Candidate"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "description": "Rival apex candidate from the Azure Tide World competing on Floor 1 of the Higher-Dimension Ascension Tribunal; water and tide Dao specialist.",
+    "dna": "24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair tied in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, calm composed expression",
+    "dna_prompt_anchor": "@{Mu Liuli}, 24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair tied in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, calm composed expression, sleeveless fitted deep-azure high-collared martial tunic with pale seafoam-cyan trim, long flowing sheer azure water-silk forearm sleeves, pleated dark-navy split martial skirt over fitted black combat leggings, dark-blue soft-soled martial boots, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "visual_dna": "24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair tied in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, calm composed expression, sleeveless fitted deep-azure high-collared martial tunic with pale seafoam-cyan trim, long flowing sheer azure water-silk forearm sleeves, pleated dark-navy split martial skirt over fitted black combat leggings, dark-blue soft-soled martial boots",
+    "default_outfit": "azure_tide_robe",
+    "outfits": {
+      "azure_tide_robe": "sleeveless fitted deep-azure high-collared martial tunic with pale seafoam-cyan trim, long flowing sheer azure water-silk forearm sleeves, pleated dark-navy split martial skirt over fitted black combat leggings, dark-blue soft-soled martial boots"
+    },
+    "default_state": {
+      "posture": "standing_poised"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing_poised": {
+          "phrase": "standing upright with calm poised balance and flowing sheer azure sleeves resting at sides"
+        },
+        "combat_stance": {
+          "phrase": "stepping lightly into a fluid martial palm stance with sheer azure sleeves sweeping behind wrists"
+        },
+        "kneeling_winded": {
+          "phrase": "dropped onto one knee on the white-marble floor with one hand steadying against the stone"
+        }
+      }
+    },
+    "plate": "76_Rival_Mu_Liuli.jpg",
+    "episodes": [
+      "EP22",
+      "EP23"
+    ]
+  },
+  "zhan_kuo": {
+    "id": "zhan_kuo",
+    "name": "Zhan Kuo",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Zhan Kuo}",
+    "flowName": "Zhan Kuo",
+    "aliases": [
+      "Zhan Kuo",
+      "Iron Bone Candidate"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "description": "Rival apex candidate from the Iron Bone World competing on Floor 1 of the Higher-Dimension Ascension Tribunal; bare-fisted body-refining powerhouse.",
+    "dna": "28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, fierce confident grin, faint metallic bronze-iron sheen along forearms",
+    "dna_prompt_anchor": "@{Zhan Kuo}, 28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, fierce confident grin, faint metallic bronze-iron sheen along forearms, sleeveless dark-iron reinforced martial vest with riveted gunmetal shoulder plates, bare muscular arms wrapped in charcoal cloth wrist bindings, heavy slate-grey combat trousers tucked into iron-toed black leather boots, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "visual_dna": "28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, fierce confident grin, faint metallic bronze-iron sheen along forearms, sleeveless dark-iron reinforced martial vest with riveted gunmetal shoulder plates, bare muscular arms wrapped in charcoal cloth wrist bindings, heavy slate-grey combat trousers tucked into iron-toed black leather boots",
+    "default_outfit": "iron_bone_vest",
+    "outfits": {
+      "iron_bone_vest": "sleeveless dark-iron reinforced martial vest with riveted gunmetal shoulder plates, bare muscular arms wrapped in charcoal cloth wrist bindings, heavy slate-grey combat trousers tucked into iron-toed black leather boots"
+    },
+    "default_state": {
+      "posture": "standing_brawler"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing_brawler": {
+          "phrase": "standing wide-stanced with heavy wrapped fists clenched at sides and fierce confident grin"
+        },
+        "charging_strike": {
+          "phrase": "lunging forward low with heavy wrapped right fist cocked back for a thunderous strike"
+        },
+        "knocked_back": {
+          "phrase": "skidding backward across the white-marble floor in a low braced crouch"
+        }
+      }
+    },
+    "plate": "77_Rival_Zhan_Kuo.jpg",
+    "episodes": [
+      "EP22",
+      "EP23"
+    ]
+  },
+  "samsara_reset_pylon": {
+    "id": "samsara_reset_pylon",
+    "name": "Samsara Reset Pylon",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "token": "@{Samsara Reset Pylon}",
+    "flowName": "Samsara Reset Pylon",
+    "aliases": [
+      "Samsara Reset Pylon",
+      "Reset Pylon"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Slender 8-metre white-marble hexagonal monolith pylon erected on Blue Star by the stationed Tribunal Marble Sentinels to anchor the 99-day Samsara Reset.",
+    "dna": "single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background",
+    "dna_prompt_anchor": "@{Samsara Reset Pylon}, single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background",
+    "scene_anchor": "slender 8-metre white-marble hexagonal monolith pylon ringed with three thin glowing silver-white bands",
+    "negative_guard": "zero humans, zero hands, zero gold trim, zero dark stone, zero readable text",
+    "plate": "78_Prop_Samsara_Reset_Pylon.jpg",
+    "episodes": [
+      "EP22",
+      "EP23",
+      "EP24"
+    ]
+  },
+  "sky_tribunal_floor_one": {
+    "id": "sky_tribunal_floor_one",
+    "name": "Tribunal Floor One Arena",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tribunal Floor One Arena}",
+    "flowName": "Tribunal Floor One Arena",
+    "aliases": [
+      "Tribunal Floor One Arena",
+      "sky.tribunal_floor_one",
+      "Floor One Arena"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Vast circular sunken white-marble combat arena on Floor 1 of the Higher-Dimension Ascension Tribunal where Stratum-1 elimination melees occur.",
+    "dna": "vast circular sunken white-marble combat arena inside the Higher-Dimension Ascension Tribunal, concentric thin glowing silver-white boundary rings etched into seamless white-marble floor, twelve towering featureless white-marble pillars ringing the perimeter, pure white starlight haze overhead, zero gold",
+    "dna_prompt_anchor": "@{Tribunal Floor One Arena}, vast circular sunken white-marble combat arena inside the Higher-Dimension Ascension Tribunal, concentric thin glowing silver-white boundary rings etched into seamless white-marble floor, twelve towering featureless white-marble pillars ringing the perimeter, pure white starlight haze overhead, zero gold, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "vast circular sunken white-marble combat arena inside the Higher-Dimension Ascension Tribunal, concentric thin glowing silver-white boundary rings etched into seamless white-marble floor, twelve towering featureless white-marble pillars ringing the perimeter, pure white starlight haze overhead, zero gold",
+    "scene_anchor": "circular sunken white-marble combat ring bordered by twelve featureless white pillars in white starlight haze",
+    "plate": "79_Location_Tribunal_Floor_One_Arena.jpg",
+    "episodes": [
+      "EP22"
+    ]
+  },
+  "tribunal_warden_shi_hong": {
+    "id": "tribunal_warden_shi_hong",
+    "name": "Tribunal Warden Shi Hong",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Tribunal Warden Shi Hong}",
+    "flowName": "Tribunal Warden Shi Hong",
+    "aliases": [
+      "Tribunal Warden Shi Hong",
+      "Warden Shi Hong",
+      "Shi Hong",
+      "Tribunal Warden"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "description": "Tier III Tribunal Warden of the Third Stratum presiding over Floor 2 of the Higher-Dimension Ascension Tribunal; rigs the Equalisation Bell to Stratum 3.",
+    "dna": "42-year-old tall austere higher-dimension judicial warden, angular sharp jawline, swept-back iron-silver hair to nape, cold piercing pale-silver eyes with twin concentric white halo rings, severe unyielding expression",
+    "dna_prompt_anchor": "@{Tribunal Warden Shi Hong}, 42-year-old tall austere higher-dimension judicial warden, angular sharp jawline, swept-back iron-silver hair to nape, cold piercing pale-silver eyes with twin concentric white halo rings, severe unyielding expression, heavy slate-white high-collared Tribunal Warden coat-robe with structured silver-trimmed pauldrons, layered platinum-silver chest sash with three horizontal Stratum-bar inlays, wide cuffed sleeves, dark-silver belted waist, white-and-silver tribunal boots, triple-ringed silver halo floating behind head, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "visual_dna": "42-year-old tall austere higher-dimension judicial warden, angular sharp jawline, swept-back iron-silver hair to nape, cold piercing pale-silver eyes with twin concentric white halo rings, severe unyielding expression, heavy slate-white high-collared Tribunal Warden coat-robe with structured silver-trimmed pauldrons, layered platinum-silver chest sash with three horizontal Stratum-bar inlays, wide cuffed sleeves, dark-silver belted waist, white-and-silver tribunal boots, triple-ringed silver halo floating behind head",
+    "default_outfit": "warden_slate_robe",
+    "outfits": {
+      "warden_slate_robe": "heavy slate-white high-collared Tribunal Warden coat-robe with structured silver-trimmed pauldrons, layered platinum-silver chest sash with three horizontal Stratum-bar inlays, wide cuffed sleeves, dark-silver belted waist, white-and-silver tribunal boots, triple-ringed silver halo floating behind head"
+    },
+    "default_state": {
+      "posture": "standing_imperious"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing_imperious": {
+          "phrase": "standing tall and rigid on the dais with severe unyielding gaze and wide cuffed sleeves hanging still"
+        },
+        "striking_bell": {
+          "phrase": "raising right hand to strike the Tribunal Equalisation Bell with cold judicial authority"
+        },
+        "staggered_exposed": {
+          "phrase": "recoiling a half-step backward with narrowed pale-silver eyes as the triple silver halo flickers"
+        }
+      },
+      "attire_damage": {
+        "shaken_halo": {
+          "dna_append": "triple-ringed silver halo flickering unevenly behind head, slate-white collar slightly rumpled",
+          "strip_patterns": [
+            "triple-ringed silver halo floating behind head"
+          ]
+        }
+      }
+    },
+    "plate": "80_Antagonist_Tribunal_Warden_Shi_Hong.jpg",
+    "episodes": [
+      "EP23"
+    ]
+  },
+  "sky_tribunal_floor_two": {
+    "id": "sky_tribunal_floor_two",
+    "name": "Tribunal Floor Two Dais",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tribunal Floor Two Dais}",
+    "flowName": "Tribunal Floor Two Dais",
+    "aliases": [
+      "Tribunal Floor Two Dais",
+      "sky.tribunal_floor_two",
+      "Floor Two Dais",
+      "Floor Two Arena"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Elevated terraced white-marble judicial dais and spectator gallery on Floor 2 of the Higher-Dimension Ascension Tribunal where Warden Shi Hong presides.",
+    "dna": "elevated terraced white-marble judicial dais inside the Higher-Dimension Ascension Tribunal, three wide stepped marble tiers rising toward a silver-rimmed central adjudicator platform, flanked by curved tiered white-marble spectator galleries and tall featureless white-marble pillars in pure white starlight haze, zero gold",
+    "dna_prompt_anchor": "@{Tribunal Floor Two Dais}, elevated terraced white-marble judicial dais inside the Higher-Dimension Ascension Tribunal, three wide stepped marble tiers rising toward a silver-rimmed central adjudicator platform, flanked by curved tiered white-marble spectator galleries and tall featureless white-marble pillars in pure white starlight haze, zero gold, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "elevated terraced white-marble judicial dais inside the Higher-Dimension Ascension Tribunal, three wide stepped marble tiers rising toward a silver-rimmed central adjudicator platform, flanked by curved tiered white-marble spectator galleries and tall featureless white-marble pillars in pure white starlight haze, zero gold",
+    "scene_anchor": "elevated terraced white-marble judicial dais with tiered gallery pillars in pure white starlight haze",
+    "plate": "81_Location_Tribunal_Floor_Two_Dais.jpg",
+    "episodes": [
+      "EP23"
+    ]
+  },
+  "sky_tribunal_floor_three": {
+    "id": "sky_tribunal_floor_three",
+    "name": "Tribunal Floor Three Sanctum",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tribunal Floor Three Sanctum}",
+    "flowName": "Tribunal Floor Three Sanctum",
+    "aliases": [
+      "Tribunal Floor Three Sanctum",
+      "sky.tribunal_floor_three",
+      "Floor Three Sanctum",
+      "Floor Three"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "Translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal overlooking Blue Star.",
+    "dna": "high translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal, vast polished silver-veined white-marble floor acting as a clear scrying lens overlooking distant sunlit Blue Star below, ringed by twelve towering featureless white-marble pillars and thin silver-white resonance rings in pure white starlight haze, zero gold",
+    "dna_prompt_anchor": "@{Tribunal Floor Three Sanctum}, high translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal, vast polished silver-veined white-marble floor acting as a clear scrying lens overlooking distant sunlit Blue Star below, ringed by twelve towering featureless white-marble pillars and thin silver-white resonance rings in pure white starlight haze, zero gold, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "high translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal, vast polished silver-veined white-marble floor acting as a clear scrying lens overlooking distant sunlit Blue Star below, ringed by twelve towering featureless white-marble pillars and thin silver-white resonance rings in pure white starlight haze, zero gold",
+    "scene_anchor": "translucent white-marble sanctum floor overlooking Blue Star ringed by twelve white-marble pillars in starlight haze",
+    "plate": "82_Location_Tribunal_Floor_Three_Sanctum.jpg",
+    "episodes": [
+      "EP24"
+    ]
+  },
+  "chief_justice_yuan_heng": {
+    "id": "chief_justice_yuan_heng",
+    "name": "Chief Justice Yuan Heng",
+    "kind": "character",
+    "isAnimate": true,
+    "token": "@{Chief Justice Yuan Heng}",
+    "flowName": "Chief Justice Yuan Heng",
+    "aliases": [
+      "Chief Justice Yuan Heng",
+      "Yuan Heng",
+      "Chief Justice"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "description": "Higher-Dimension Ascension Tribunal Chief Justice presiding over Floor Four and Floor Five.",
+    "dna": "tall imposing middle-aged man with sharp silver-streaked black hair swept back, cold pale-silver eyes, wearing a long high-collared pure white-and-slate-silver judicial coat with crisp silver-white geometric trim and heavy slate-grey inner robes, zero gold, zero crowns",
+    "dna_prompt_anchor": "@{Chief Justice Yuan Heng}, tall imposing middle-aged man with sharp silver-streaked black hair swept back, cold pale-silver eyes, wearing a long high-collared pure white-and-slate-silver judicial coat with crisp silver-white geometric trim and heavy slate-grey inner robes, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "tall imposing middle-aged man with sharp silver-streaked black hair swept back, cold pale-silver eyes, wearing a long high-collared pure white-and-slate-silver judicial coat with crisp silver-white geometric trim and heavy slate-grey inner robes, zero gold, zero crowns",
+    "outfits": {
+      "default": "long high-collared pure white-and-slate-silver judicial coat with crisp silver-white geometric trim and heavy slate-grey inner robes"
+    },
+    "plate": "83_Chief_Justice_Yuan_Heng.jpg",
+    "episodes": [
+      "EP25"
+    ]
+  },
+  "sky_tribunal_floor_four": {
+    "id": "sky_tribunal_floor_four",
+    "name": "Tribunal Floor Four Court",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tribunal Floor Four Court}",
+    "flowName": "Tribunal Floor Four Court",
+    "aliases": [
+      "Tribunal Floor Four Court",
+      "sky.tribunal_floor_four",
+      "Floor Four Court",
+      "Floor Four"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "description": "High-altitude white-marble judicial court on Floor Four of the Higher-Dimension Ascension Tribunal.",
+    "dna": "vast circular white-marble judicial court suspended in high-altitude white starlight mist on Floor Four of the Higher-Dimension Ascension Tribunal, tiered slate-silver judgment dais at the far end, tall featureless white-marble monoliths framing an open sky abyss, crisp daylight-white illumination, zero gold",
+    "dna_prompt_anchor": "@{Tribunal Floor Four Court}, vast circular white-marble judicial court suspended in high-altitude white starlight mist on Floor Four of the Higher-Dimension Ascension Tribunal, tiered slate-silver judgment dais at the far end, tall featureless white-marble monoliths framing an open sky abyss, crisp daylight-white illumination, zero gold, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "visual_dna": "vast circular white-marble judicial court suspended in high-altitude white starlight mist on Floor Four of the Higher-Dimension Ascension Tribunal, tiered slate-silver judgment dais at the far end, tall featureless white-marble monoliths framing an open sky abyss, crisp daylight-white illumination, zero gold",
+    "scene_anchor": "circular white-marble judicial court with tiered slate-silver judgment dais and tall white-marble monoliths in starlight mist",
+    "plate": "84_Location_Tribunal_Floor_Four_Court.jpg",
+    "episodes": [
+      "EP25"
     ]
   }
 }

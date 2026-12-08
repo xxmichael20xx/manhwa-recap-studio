@@ -88,7 +88,7 @@
     "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in zero throne crucible void.",
-    "narrative_sync": "Ignoring the warm blood dripping steadily off his chin, Cole dropped his center of gravity and breathed through the pounding pain. He wasn't guessing his dodges anymoreâ€”he could read the glowing thermal vents along the beast's ribs like an open countdown clock.",
+    "narrative_sync": "Ignoring the warm blood dripping steadily off his chin, Cole dropped his center of gravity and breathed through the pounding pain. He wasn't guessing his dodges anymore—he could read the glowing thermal vents along the beast's ribs like an open countdown clock.",
     "locked_state_clauses": []
   },
   {
@@ -162,7 +162,7 @@
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "LV 1 | HP 58/100 | MP 35/40 | CE 0 | SYNC 100%",
     "visual_literal": "@{Cole Harker} in zero throne crucible void.",
-    "narrative_sync": "The cyan clone exploded into a shower of bright motes as the System HUD Panel chimed loudly across the silent void. One thousand brutal spars completeâ€”Cole's combat synchronization locked at one hundred percent Perfection, and the Crucible's first true reward finally unlocked.",
+    "narrative_sync": "The cyan clone exploded into a shower of bright motes as the System HUD Panel chimed loudly across the silent void. One thousand brutal spars complete—Cole's combat synchronization locked at one hundred percent Perfection, and the Crucible's first true reward finally unlocked.",
     "locked_state_clauses": []
   },
   {
@@ -198,7 +198,7 @@
     "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "LV 1 | HP 58/100 | MP 35/40 | CE 0 | ZERO-INCH PALM",
     "visual_literal": "NONE in zero throne crucible void.",
-    "narrative_sync": "A crisp golden-cyan prompt flared across the System HUD Panel, etching the Zero-Inch Palm technique directly into Cole's bare-handed muscle memory. No blade, no mana gun, and no guild blessingâ€”just pure, condensed impact delivered straight into a target from zero distance.",
+    "narrative_sync": "A crisp golden-cyan prompt flared across the System HUD Panel, etching the Zero-Inch Palm technique directly into Cole's bare-handed muscle memory. No blade, no mana gun, and no guild blessing—just pure, condensed impact delivered straight into a target from zero distance.",
     "locked_state_clauses": []
   },
   {
@@ -286,7 +286,7 @@
     "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
-    "narrative_sync": "Dropping his shoulder, Cole slapped his open right palm flat against the center of the beast's obsidian brow. There was no windup and no wasted motion at allâ€”just a violent twist of his hips driving a bare-handed Zero-Inch Palm straight through bone.",
+    "narrative_sync": "Dropping his shoulder, Cole slapped his open right palm flat against the center of the beast's obsidian brow. There was no windup and no wasted motion at all—just a violent twist of his hips driving a bare-handed Zero-Inch Palm straight through bone.",
     "locked_state_clauses": []
   },
   {
@@ -382,7 +382,7 @@
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
-    "narrative_sync": "Kneeling beside the ruined carcass, Cole plunged his bare hand into the smoking chest cavity and pried out a fist-sized C-Rank mana core. Crimson light pulsed steadily inside the jagged crystalâ€”worth far more on the market than Bram Keller's stolen three-hundred-Shard bounty.",
+    "narrative_sync": "Kneeling beside the ruined carcass, Cole plunged his bare hand into the smoking chest cavity and pried out a fist-sized C-Rank mana core. Crimson light pulsed steadily inside the jagged crystal—worth far more on the market than Bram Keller's stolen three-hundred-Shard bounty.",
     "locked_state_clauses": []
   },
   {
@@ -419,7 +419,7 @@
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
-    "narrative_sync": "Cole pushed himself upright in his bloodied trench coat, rolling his bruised shoulders as the crimson Rift wind whipped past his scarred cheek. Down the ruined highway, the towering concrete walls of Bastion 4 waitedâ€”and so did corrupt guild captain Bram Keller.",
+    "narrative_sync": "Cole pushed himself upright in his bloodied trench coat, rolling his bruised shoulders as the crimson Rift wind whipped past his scarred cheek. Down the ruined highway, the towering concrete walls of Bastion 4 waited—and so did corrupt guild captain Bram Keller.",
     "locked_state_clauses": []
   },
   {
@@ -436,7 +436,7 @@
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in bastion 4 outer breach wasteland.",
-    "narrative_sync": "Limping steadily down the shattered asphalt beneath the burning red sky, Cole Harker didn't look like a desperate outer-wall scavenger anymore. He was heading straight back into Bastion 4 to collect every last Shardâ€”and every single drop of bloodâ€”Bram Keller owed him.",
+    "narrative_sync": "Limping steadily down the shattered asphalt beneath the burning red sky, Cole Harker didn't look like a desperate outer-wall scavenger anymore. He was heading straight back into Bastion 4 to collect every last Shard—and every single drop of blood—Bram Keller owed him.",
     "locked_state_clauses": []
   }
 ]

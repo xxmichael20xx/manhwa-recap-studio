@@ -1,0 +1,16 @@
+{"s":81,"e":"evan_mercer_combat_plate","set":{"LV":46,"lv":46,"level":46,"HP":"590/1820","hp":590,"max_hp":1820,"MP":"860/3200","mp":860,"max_mp":3200,"casts":5184,"multiplier":"100x","class":"3rd-Class Archmage","held_weapon":"obsidian_core_archstaff","attire_damage":"mana_burn_right_forearm","zone":"syndicate_siphon_vault"}}
+{"s":81,"e":"purge_detonation_golem","set":{"lifecycle":"active","held_weapon":"none"}}
+{"s":81,"e":"director_marcus_voss","set":{"lifecycle":"active","held_weapon":"none"}}
+{"s":82,"e":"evan_mercer_combat_plate","set":{"LV":46,"lv":46,"level":46,"HP":"590/1820","hp":590,"max_hp":1820,"MP":"260/3200","mp":260,"max_mp":3200,"casts":5185,"multiplier":"100x"}}
+{"s":87,"e":"purge_detonation_golem","set":{"lifecycle":"destroyed"}}
+{"s":89,"e":"evan_mercer_combat_plate","set":{"LV":48,"lv":48,"level":48,"HP":"1980/1980","hp":1980,"max_hp":1980,"MP":"3520/3520","mp":3520,"max_mp":3520,"casts":5185,"multiplier":"100x","class":"3rd-Class Archmage"}}
+{"s":91,"e":"director_marcus_voss","set":{"held_item":"syndicate_siphon_ledger"}}
+{"s":92,"e":"evan_mercer_combat_plate","set":{"LV":48,"lv":48,"level":48,"HP":"1980/1980","hp":1980,"max_hp":1980,"MP":"3260/3520","mp":3260,"max_mp":3520,"casts":5188,"multiplier":"100x"}}
+{"s":93,"e":"evan_mercer_combat_plate","set":{"LV":48,"lv":48,"level":48,"HP":"1980/1980","hp":1980,"max_hp":1980,"MP":"3080/3520","mp":3080,"max_mp":3520,"casts":5191,"multiplier":"100x"}}
+{"s":94,"e":"director_marcus_voss","set":{"held_item":"none"}}
+{"s":94,"e":"evan_mercer_combat_plate","set":{"LV":48,"lv":48,"level":48,"HP":"1980/1980","hp":1980,"max_hp":1980,"MP":"2980/3520","mp":2980,"max_mp":3520,"casts":5192,"multiplier":"100x","held_item":"syndicate_siphon_ledger"}}
+{"s":96,"e":"evan_mercer_combat_plate","set":{"LV":48,"lv":48,"level":48,"HP":"1980/1980","hp":1980,"max_hp":1980,"MP":"3280/3520","mp":3280,"max_mp":3520,"casts":5192,"multiplier":"100x","held_weapon":"obsidian_core_archstaff","held_item":"syndicate_siphon_ledger","zone":"imperial_rift_spire_plaza"}}
+{"s":103,"e":"evan_mercer_combat_plate","set":{"LV":48,"lv":48,"level":48,"HP":"1980/1980","hp":1980,"max_hp":1980,"MP":"3520/3520","mp":3520,"max_mp":3520,"casts":5192,"multiplier":"100x","held_weapon":"none","held_item":"syndicate_siphon_ledger","zone":"academy_hunter_archive"}}
+{"s":106,"e":"evan_mercer_combat_plate","set":{"held_item":"b_rank_furnace_core"}}
+{"s":109,"e":"evan_mercer_combat_plate","set":{"held_item":"none","delivered_items":["b_rank_furnace_core","syndicate_siphon_ledger"]}}
+{"s":120,"e":"evan_mercer_combat_plate","set":{"LV":48,"lv":48,"level":48,"HP":"1980/1980","hp":1980,"max_hp":1980,"MP":"3520/3520","mp":3520,"max_mp":3520,"casts":5192,"multiplier":"100x","class":"3rd-Class Archmage","held_weapon":"none","held_item":"none","delivered_items":["b_rank_furnace_core","syndicate_siphon_ledger"],"attire_damage":"mana_burn_right_forearm","zone":"academy_hunter_archive"}}

@@ -107,6 +107,11 @@ Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutiv
 * **`@{B-Rank Abyssal Hound}`** — Act II (`EP07`) B-Rank Abyssal Rift Pack Predator (`Lv 25–26`); 1.8-meter quadrupedal obsidian-and-violet chitinous hound with jagged glowing violet crystal dorsal spines, glowing magenta-violet eyes, and razor-edged obsidian foreclaws.
 * **`@{B-Rank Void-Carapace Tyrant}`** — Act II (`EP07`) B-Rank Abyssal Rift Boss (`Lv 29`); towering 3.6-meter hulking bipedal obsidian-and-violet void-carapace juggernaut with twin curved amethyst shoulder horns, glowing violet chest core fissure, and a single massive jagged void-obsidian cleaver in its right claw.
 * **`@{Guild Captain Viktor Kade}`** — Act II (`EP07`) Iron-Vanguard Hunter Guild Claim-Jumper Captain (`Lv 24`); 34-year-old tall broad-shouldered veteran with a diagonal cheek scar, slicked-back steel-grey hair, and a crimson-and-gunmetal plated guild coat over dark-iron brigandine.
+* **`@{Vice-Commander Dorian Creed}`** — Act II (`EP08`) Iron-Vanguard Hunter Guild Pursuit Vice-Commander (`Lv 28`); 38-year-old tall muscular veteran with a jagged vertical scar across his right brow, silver-streaked slate hair, and a slate-and-crimson commander cloak over gunmetal half-plate armor.
+* **`@{B-Rank Void-Crystal Warden}`** — Act II (`EP08`) Deep Frontier B-Rank Crystal Rift Boss (`Lv 31`); towering 3.2-meter bipedal obsidian-and-indigo crystal sentinel beast with jagged glowing violet crystal shoulder spires, cracked glowing indigo chest core, and bare empty four-fingered clawed stone gauntlets.
+* **`@{Commander Kaelen Vance}`** — Act III (`EP09`) Ironspire Academy Vanguard Captain (`Lv 30`); 21-year-old tall broad-shouldered knight with cropped dark-iron hair, sharp amber eyes, short diagonal chin scar, wearing heavy charcoal-and-crimson Ironspire Academy half-plate armor over dark-steel gambeson.
+* **`@{Ironspire Vanguard Cadets}`** — Act III (`EP09`) pair of Ironspire Academy flanker cadets in matching charcoal-and-crimson combat tunics and dark-iron pauldrons.
+* **`@{B-Rank Iron-Maw Rift Hound}`** — Act III (`EP09`) 1.9-meter quadrupedal gunmetal-and-obsidian armored rift hound beast with steel-plated jaws, glowing amber-crimson eyes, and interlocking dark-iron dorsal spine plates.
 
 ### Signature Props & Apparatus
 * **`@{Arcane Fang Twin Daggers}`** — Matched pair of slender dark-steel short spell-daggers with runic fullers emitting crisp crimson-gold resonance trails as 5-hit Crit stacks charge.
@@ -118,6 +123,9 @@ Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutiv
 * **`@{Spatial Blink Stone}`** — Faceted cyan-and-obsidian octagonal runestone pylon node set on a low carved silver-slate pedestal inside the Mirror-Ward Arena, pulsing with geometric spatial-displacement rings.
 * **`@{Vanguard Iron Greatsword}`** — Heavy gunmetal-and-crimson notched iron greatsword with a spiked dark-iron crossguard and dark leather-wrapped two-handed grip wielded by `@{Guild Captain Viktor Kade}`.
 * **`@{Crimson Suppression Stake}`** — 1.8-meter octagonal dark-iron imperial containment pylon stake etched with glowing crimson barrier runes and a pointed basalt-piercing tip.
+* **`@{Vanguard Siege Halberd}`** — Heavy gunmetal-and-crimson polearm siege halberd with crescent axe blade, needle-sharp top spike, and dark iron-bound shaft wielded by `@{Vice-Commander Dorian Creed}`.
+* **`@{Imperial Tier-C Solo Rift License}`** — Rectangular brushed-gold-and-obsidian imperial metal crest plaque embossed with a winged sword-and-rift emblem awarded to `@{Ronan Hale}` upon turning in his Frontier Writ telemetry.
+* **`@{Aegis Ironclad Bastion Shield}`** — Towering rectangular dark-iron-and-crimson heavy tower shield inlaid with hexagonal silver-steel deflection plates and glowing amber rune rivets wielded by `@{Commander Kaelen Vance}`.
 
 ### Core Zones
 * **`astoria_placement_courtyard`** (`Astoria Placement Courtyard`) — Daylight white-limestone plaza with twin runic obelisks and rowed obsidian placement golems.
@@ -130,6 +138,9 @@ Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutiv
 * **`c_rank_magma_anomaly_chamber`** (`C-Rank Magma Anomaly Chamber`) — Cavernous subterranean obsidian-and-basalt volcanic rift chamber cracked by glowing crimson magma fissures and shattered runestone pillars.
 * **`ashfall_frontier_gorge`** (`Ashfall Frontier Gorge`) — Craggy volcanic basalt rift canyon for sabotaged/frontier boss hunts.
 * **`b_rank_abyssal_rift`** (`B-Rank Abyssal Rift`) — Subterranean deep-violet rift cavern ringed by jagged obsidian spires, crackling violet mana fissures, and shattered basalt bridge ledges.
+* **`b_rank_crystal_rift_depths`** (`B-Rank Crystal Rift Depths`) — Deep subterranean B-Rank crystal rift cavern lined with towering jagged obsidian pillars, glowing violet-indigo crystal veins overhead, and fractured basalt bridge platforms.
+* **`imperial_frontier_registry`** (`Imperial Frontier Registry`) — Grand high-ceilinged marble-and-brass Imperial Frontier Registry hall with stone tribunal counters and tall arched clerestory windows framing Astoria's distant sunlit spires.
+* **`tri_academy_frontier_colosseum`** (`Tri-Academy Frontier Colosseum`) — Grand open-air circular basalt-and-limestone tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic academy banners in indigo, crimson, and gold under crisp overcast daylight.
 
 ---
 
@@ -165,8 +176,11 @@ flowchart TD
 * **EP07 (The B-Rank Abyssal Breach & Hunter Guild Ambush):** Trapped between the crimson suppression net sealing `ashfall_frontier_gorge` and the roaring B-Rank Rift Fissure, Ronan dives into the **B-Rank Abyssal Rift** (`b_rank_abyssal_rift`), chains **Split-Needle Volley** (`100%` mastery) against **B-Rank Abyssal Hounds** (`Lv 25–26`) and the **B-Rank Void-Carapace Tyrant** (`Lv 29`) to ascend to **Tier 3 Relentless Resonance (`Every 4th hit | 2,500% / 25x Crit | 6.0s decay`)**, then breaks back out to shatter the suppression stakes and crush **Guild Captain Viktor Kade**'s Iron-Vanguard claim-jumper ambush.
 * **EP08 (Deep Frontier B-Rank Breach & Imperial License):** Pushing deeper into B-Rank Frontier Rifts and turning in his Frontier Writ telemetry, Ronan consolidates Tier 3 Resonance and claims an Imperial **Tier-C Solo Rift License**.
 
-### Part 3 / Act III: Inter-Academy Gauntlet (`EP09 – EP12` | Target: ~75–90m Feature)
-* **EP09–EP12:** Astoria enters the Tri-Academy Frontier Tournament. In mandatory 3-person brackets alongside Freya & Gideon (showcasing **party-safe** hit counting where allies never break Ronan's cycles), Ronan unlocks **Tier 4 (`Every 3rd hit | 2,500% Crit | 6.0s decay`)**, breaks `A-Rank` deflection plate, and earns an Imperial **Tier-C Solo Rift License (`250 gp` value)**.
+### Part 3 / Act III: Inter-Academy Gauntlet (`EP09 – EP12` | Target: `>= 120m` Feature (`30m/ep` • `120 scenes/ep`))
+* **EP09 (Tri-Academy Gauntlet Opening & Party-Safe Resonance — `Lv.25 -> Lv.28`):** Astoria deploys its mandatory 3-person bracket team (**Ronan Hale**, **Freya Ashworth**, **Gideon Sterling**) into the **Tri-Academy Frontier Colosseum** against Ironspire Academy's A-Rank-backed vanguard squad (`@{Commander Kaelen Vance}`, `Lv.30` tower-shield captain + `@{Aegis Ironclad Bastion Shield}`, `B/A-Rank` deflection plate). Proving **`Relentless Resonance` is 100% party-safe**, Freya and Gideon pin flanking casters without breaking Ronan's `4-hit` counter while Ronan banks Split-Needle Volley hits across summoned rift hounds and drops `2,500%` (`25x`) Crits straight onto Kaelen's bastion plate.
+* **EP10 (Mirror-Construct Quarterfinal & Rift Trap — `Lv.28 -> Lv.31`):** Rival academy tacticians deploy illusionary mirror-decoys and blinking wards inside a live B-Rank arena sector to force empty-air whiffs; Ronan maps real contact telemetry via `1-MP Arcane Needles` and shatters the arena anchor.
+* **EP11 (Semifinal Live Rift Gauntlet & Tier 4 Unlock — `Lv.31 -> Lv.34`):** Trapped in a synchronized multi-boss B/A-Rank Rift Gauntlet where rival squads collapse, Ronan pushes his Split-Needle Volley cadence to its physiological peak and unlocks **Tier 4 Relentless Resonance (`Every 3rd hit | 2,500% (25x) Crit | 6.0s decay`)**.
+* **EP12 (Tri-Academy Finals & Tier-B Solo Rift License — `Lv.34 -> Lv.38`):** Using **Tier 4 (`Every 3rd hit`)** Crits to shatter `A-Rank` deflection plate in front of Imperial examiners, Astoria claims the Tri-Academy Gauntlet crown and Ronan earns an **Imperial Tier-B Solo Rift License (`1,000 gp` value)** ahead of Act IV's A-Rank Crimson Breach.
 
 ### Part 4 / Act IV: The Crimson Breach & A-Rank Siege (`EP13 – EP15` | Target: ~70–85m Feature)
 * **EP13–EP15:** An unscheduled **A-Rank Crimson Breach** erupts in the **Ashfall Frontier Gorge**. While Guild regiments hold the perimeter cordon, Ronan solo-flanks a `Lv 58` **Ash-Drake Goliath** (`25,000 EXP` class), chaining rapid **Tier 4 (`Every 3rd hit | 2,500% Crit | 6.0s decay`)** bursts to neutralize the breach core before city walls fall.
@@ -253,6 +267,8 @@ ACT_NOVELTY_LEDGER:
     - "d_rank_swarm_hive (EP03 D-Rank Gate 09 Amber Swarm Hive Chamber — cleared)"
     - "c_rank_magma_anomaly_chamber (EP04 Sabotaged C-Rank Gate 07 Magma Anomaly Chamber — cleared)"
     - "astoria_dueling_amphitheater (EP05 Freya Ashworth Buckler Parry Duel — cleared)"
+    - "b_rank_crystal_rift_depths (EP08 Deep Frontier B-Rank Crystal Rift Depths — cleared)"
+    - "imperial_frontier_registry (EP08 Imperial Frontier Registry Tribunal & Tier-C License Ceremony — hub)"
   burned_antagonist_types:
     - "Arrogant Noble Vanguard Scion (Public Courtyard Duel — Gideon Sterling)"
     - "Hulking Melee Alpha Warchief (E-Rank Alpha Dire Kobold)"
@@ -260,6 +276,7 @@ ACT_NOVELTY_LEDGER:
     - "Amber-Resin Swarm Pack Stalkers & Shield-Forelimb Hive Juggernaut (D-Rank Amber Swarm Drone pack & D-Rank Obsidian Hive Sentinel)"
     - "Volcanic Seismic Quadruped Anomaly Boss (Obsidian Gate Behemoth — Lv 24, 2.2s radial shockwave zoner)"
     - "High-AGI Lateral Evasion Rapier-and-Buckler Duelist (Freya Ashworth — Lv 18, Slip-Step Reflex)"
+    - "Polearm-Wielding Hunter Guild Pursuit Vice-Commander & Obsidian Crystal Sentinel Boss (Vice-Commander Dorian Creed Lv 28 & B-Rank Void-Crystal Warden Lv 31)"
   burned_tropes:
     - "Placement_Obelisk_F_Rank_Underestimation"
     - "Hexagonal_Barrier_Shatter_By_5th_Hit_Crit"
@@ -268,8 +285,16 @@ ACT_NOVELTY_LEDGER:
     - "Target_Switch_Safe_Swarm_Stacking_And_Bronze_Lure_Sabotage_Trace"
     - "Sabotaged_C_Rank_Gate_Shockwave_Bridging_And_Tier2_1500_Crit_Unlock"
     - "Slip_Step_Lane_Caging_And_C_Rank_Buckler_Shatter"
+    - "Siege_Halberd_Cordon_Break_And_Void_Crystal_Warden_Core_Shatter"
   active_debts:
-    - "Lv 17 | EXP 300/4800 | HP 235/235 | MP 188/188 | STR 22 | AGI 30 | INT 29 | 6,150 sp | 0x Minor Mana Draughts | Tier 2 Relentless Resonance (Every 5th hit, 1,500% / 15x Crit, 3.0s decay)"
-    - "12-hour Emergency Bracket Seeding Decree (Round Two at dawn in Mirror-Ward Arena vs. Mirror-Puppet Constructs & spatial evasion wards)"
-    - "Sealed bribery docket & Gate 07 forged tampering pin held by Dean Isolde Mercer for House Sterling tribunal"
+    - "Lv 25 | EXP 1,400/9,000 | HP 355/355 | MP 284/284 | STR 30 | AGI 42 | INT 40 | 6,000 sp + Imperial Tier-C Solo Rift License (250 gp) | Tier 3 Relentless Resonance (Every 4th hit, 2,500% / 25x Crit, 6.0s decay)"
+    - "48-hour Tri-Academy Frontier Tournament 3-Person Gauntlet Summons (Ronan, Freya, Gideon vs. rival academies' A-Rank-backed prodigies — Act III)"
+    - "Iron-Vanguard Guild ambush docket (Viktor Kade & Dorian Creed) logged for Imperial tribunal arrest"
 ```
+
+---
+
+## 🛡️ EP10+ Visual QA Prevention Rules (Series 10 Isolated)
+- **Arcane Fang Dagger 1:1 Silhouette Lock:** Always keep `arcane_fang_dagger.scene_anchor` locked verbatim to `09_Item_Arcane_Fang_Twin_Daggers.jpg` (`compact 25cm dark-obsidian double-edged dagger with glowing crimson blade edges, gold rune fuller, curved dark-iron crossguard, black leather grip`), and lock Ronan's left hand explicitly empty (`zero second dagger, zero weapon in left hand, compact short dagger only, zero longsword`) to prevent dual-dagger cloning or generic knife/longsword drift.
+- **Freya Single-Rapier Buckler Isolation:** In Freya combat frames, explicitly lock `ONE single @{Ashworth Silver Rapier} strictly in right hand only; left forearm holds ONLY circular @{Ashworth Rune-Buckler} with zero blade attached to buckler and zero second rapier`.
+- **3+ Cast Textless Label Shield:** On non-HUD multi-character ensemble scenes (`CAST.length >= 3`), append `pure 100% textless scene, zero nameplates, zero character caption boxes, zero labels` to block Flow from rendering white character-sheet bio boxes.

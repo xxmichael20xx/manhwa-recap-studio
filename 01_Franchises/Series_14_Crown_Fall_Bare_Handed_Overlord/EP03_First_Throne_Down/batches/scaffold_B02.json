@@ -1,0 +1,488 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Breached Wall Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 160/260 | MP 35/160 | CE 8500",
+    "visual_literal": "NONE in bastion 4 breached wall plaza.",
+    "narrative_sync": "A translucent System HUD Panel snaps open in front of Cole, flashing cold red warning bars against the smoke. At Level Four with six thousand eight hundred combat power and thirty-five mana, one clean molten cleave will burn him straight to ash.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Even weakened by Earth's planetary barrier, the Lesser Emperor radiates pressure heavy enough to crack asphalt under Cole's boots. Fighting a Sovereign warlord at Martial Warrior speed means his stamina burns dry long before the Crucible copies one move.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 160/260 | MP 35/160 | CE 8500",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Cole checks the Crucible Essence counter glowing on the translucent panel: eight thousand five hundred points banked since the freight yard ambush. Crossing into B-Rank Martial Master costs ten thousand flat, leaving him fifteen hundred points short right now.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "A deep grinding roar shakes loose grit off the wall as the Lesser Emperor kicks forward with terrifying ground-eating speed. Its massive molten cleaver sweeps backward behind its right shoulder, ready to erase the narrow gap in two pounding strides.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "With zero time left to trade salvage to Mina later, Cole lifts his right hand toward his chest and pulses the cracked iron ring on his index finger. Inside his hidden Spatial Inventory, dozens of stockpiled common Rift cores sit waiting.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Cole closes the storage tray and triggers a full salvage pulse directly inside the iron ring's pocket space. Sharp cyan sparks snap around his index finger as dozens of scavenged monster cores compress inward under crushing Crucible pressure.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Cracked Iron Ring",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 160/260 | MP 35/160 | CE 10000",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Every remaining Rift core inside Spatial Inventory shatters into pure light, pouring fifteen hundred fresh Crucible Essence straight into his pool. The translucent panel chimes sharply beside Cole's cheekbone as the glowing tally jumps cleanly to ten thousand flat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Twenty feet out, the Cinder-Horn Lesser Emperor drops its basalt shoulder and whips a blazing horizontal cleave straight toward Cole's ribs. Superheated air ripples off the jagged magma edge, closing faster than a wounded Martial Warrior can ever hope to dodge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 160/260 | MP 35/160 | CE 10000",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Refusing to hold a single point back, Cole slams all ten thousand Crucible Essence straight into Martial Rank advancement. The translucent panel flares blinding gold across the smoke as the ceiling between Martial Warrior and Martial Master cracks wide open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "A sharp golden-cyan shockwave blasts outward from Cole's boots, scattering ash across the scarred concrete. Bone-Forged power tears smoothly through all twelve mana channels with zero blockage, vaulting him straight into B-Rank Martial Master at eleven thousand two hundred combat power.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Breached Wall Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 5 | HP 320/320 | MP 220/220 | CE 0",
+    "visual_literal": "NONE in bastion 4 breached wall plaza.",
+    "narrative_sync": "The System HUD Panel locks his new status in bright gold: Level Five Martial Master, Crucible Essence spent to zero, health fully restored to three hundred twenty, and mana expanded to two hundred twenty. Exhaustion vanishes cleanly from every muscle and bone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Fresh Level Five power pulses cleanly through Cole's obsidian knuckle-bands while the roaring volcanic blade sweeps inches toward his chest. With every nerve firing at Martial Master speed, that blinding molten arc suddenly reads clear and sharp enough to track.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Dropping his chest low over his knees, Cole ducks cleanly beneath the whistling volcanic steel while red sparks hiss past his black hair. Even empty-handed, his reinforced leg bones coil tightly like steel bridge springs ready to snap back.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Missing by half an inch, the Cinder-Horn Lesser Emperor snaps its horned skull down in sudden rage as its horizontal swing tears through empty air. Startled that a lone human slipped its opening strike, the giant wrenches its right claw skyward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Raising its massive right arm vertically above its curved horns, the Lesser Emperor plants both powerful legs and heaves the volcanic cleaver downward. Liquid fire blazes along the broad jagged edge as it tries to crush Cole straight through the pavement.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Reading the wind pressure before the falling blade drops, Cole drives hard off his front heel and vaults sideways out of the impact line. Heavy Martial Master speed clears him past the descending edge by two solid yards.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "The volcanic cleaver buries itself into the plaza concrete with an ear-splitting thunderclap, splitting the defense apron cleanly in half. A twenty-yard trench rips open beneath glowing magma spray while Cole skids across loose stone to keep his balance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Warden Garrett Hale",
+      "Iron Ledger Auditors",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Warden Garrett Hale} in bastion 4 breached wall plaza.",
+    "narrative_sync": "High on the floodgate parapet, Warden Hale and his hooded auditors lean forward against the rail, stunned to see the scavenger still standing upright beside the smoking trench below. Nobody from the outer slums should possess speed to dodge an Emperor twice.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Steady amid the swirling ash, Cole flicks his Crucible Level Two sight online, flooding his dark eyes with sharp pale-gold clarity. Instantly, Weak-Point Overlay lights up thin gold fault-lines straight across the smoke-filled battleground ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Through Cole's upgraded eyes, bright gold fracture seams ignite across the Lesser Emperor's cracked basalt chest armor and along the notched spine of its molten cleaver. Even Sovereign armor carries fragile seams shaken loose during its violent fall through Earth's barrier.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Even at Level Five, raw Martial Master power still trails a Lesser Emperor by miles, so Cole locks onto the giant's stance to feed his copy engine. Unlike quick warrior arts, mapping an Emperor style demands thirty full seconds of live survival.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 5 | HP 320/320 | MP 220/220 | CE 0",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "A bright cyan progress bar opens along Cole's peripheral sight as the System HUD Panel triggers the thirty-second Emperor Mindscape download timer. Zero percent ticks straight to ten percent the moment the giant wrenches its heavy blade back out of concrete.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Molten embers erupt skyward as the Cinder-Horn Lesser Emperor rips its jagged blade free from the split concrete, hurling glowing stone chunks behind it. Its narrow amber eyes fix straight onto Cole's chest with sharp, cold intent.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza",
+      "Molten Sovereign Cleaver"
+    ],
+    "item_refs": [
+      "Molten Sovereign Cleaver"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "With the download bar creeping past twenty percent and his mana holding steady at two hundred twenty, Cole drops onto the balls of his boots. Thirty seconds inside an Emperor's swing arc is an eternity, and every breath must be bought clean.",
+    "locked_state_clauses": []
+  }
+]

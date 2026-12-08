@@ -1,0 +1,432 @@
+[
+  {
+    "id": "IMG_169",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho",
+      "Mina Cho's Back-Alley Workshop",
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in mina cho workshop.",
+    "narrative_sync": "Cole lifts his right hand beneath the cool blue lamp and pulses the cracked iron ring on his finger. A palm-sized jagged crimson and gold Mythic Crown Shard drops solidly onto her iron workbench, bathing the forge in radiant gold.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_170",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in mina cho workshop.",
+    "narrative_sync": "Mina Cho pulls her brass jeweler's monocle over one eye, leans down over the glowing crystal fragment, and freezes instantly. With trembling fingers she drops the brass monocle against her oil-stained apron, stunned by an authentic Mythic Emperor drop.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_171",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in mina cho workshop.",
+    "narrative_sync": "Leaning closer over the glowing fragment, Mina traces an armor blueprint across her scarred bench for future ivory-bone fingerless gauntlets. She tells Cole an Emperor drop holds enough power to forge ivory-bone forearm vambraces that withstand Tier-Three mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_172",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho",
+      "Mina Cho's Back-Alley Workshop",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in mina cho workshop.",
+    "narrative_sync": "Cole leans beside the gauntlet sketch, comparing his battered obsidian fist-guards against the planned ivory-bone plates that leave fingers free. Mina promises to finalize the forging design once he brings back high-grade Rift bone plates worthy of that shard.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_173",
+    "zone": "mina_cho_workshop",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho's Back-Alley Workshop",
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in mina cho workshop.",
+    "narrative_sync": "Once Mina records the shard's crystalline pattern, Cole pulses his cracked iron ring and locks the Mythic Crown Shard back into storage. Leaving an Emperor trophy exposed on an open bench invites desperate thieves straight into her shop.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_174",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "Counting out exact Mana Shards onto her iron bench, Cole steps up into the empty ash-dusted Rust-Wall alley so he won't shatter her lamps. Standing clear, he pours twenty-four thousand Crucible Essence straight into Marrow-Forging and all six elemental channels.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_175",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Rust-Wall District",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 6 | HP 380/380 | MP 280/280 | CE 26000",
+    "visual_literal": "NONE in bastion 4 rust wall district.",
+    "narrative_sync": "The translucent System HUD Panel blazes bright gold, locking Level 6 physique with three hundred eighty health, two hundred eighty mana, and twenty-six thousand Crucible Essence remaining. Every physique and elemental gate for Zero-Throne Crucible Level 3 Sovereign Arena now sits primed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_176",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "Deep inside Cole's arms and chest, searing heat pours through his marrow cavities and reinforces every bone with zero blockage. His torn trench coat hangs over denser muscle as every drop of fatigue from the Emperor fight vanishes completely.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_177",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "Clenching both fists beneath the flickering blue street lanterns, Cole cycles thin wisps of ember flame, slate stone, water mist, and electric arcs across his runic knuckle-bands. Maxing all six channels to Peak Basic puts heavy elemental bite behind every strike.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_178",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mina Cho",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mina Cho} in bastion 4 rust wall district.",
+    "narrative_sync": "From the top of her subterranean iron doorway, Mina Cho grips the steel frame as Cole's sudden Level 6 aura rolls down the narrow alley. Even without an appraisal crystal, she recognizes Marrow-Forged bone density and tells him to stay sharp.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_179",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Mina Cho",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "Cole glances back at Mina and warns her that Warden Hale's hidden Ashen Crown backers won't stay idle long after a public exposure. He tells her to bolt the steel shutters tight while he scouts past the outer breach.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_180",
+    "zone": "bastion_4_rust_wall_district",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Rust-Wall District"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 rust wall district.",
+    "narrative_sync": "Listening to Mina's heavy iron deadbolts slide shut behind him, Cole strides down the corrugated-steel slum lane toward the blasted perimeter wall alone. With twenty-six thousand Crucible Essence ready and Marrow-Forging complete, worse trouble already builds outside the wall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_181",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Stepping out through Bastion 4's blasted outer perimeter breach, Cole plants his boots on the shattered concrete highway amid drifting ash. Behind his scorched coat stands the torn rusted wall, while empty cracked asphalt stretches out beneath the crimson sky.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_182",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Shading his dark eyes, Cole scans the distant collapsed highway overpasses for any sign of lingering ambushers. Instead of stray raiders, sharp static prickles across his scarred cheek from miles beyond the ruined road as red clouds thicken overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_183",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Far down the shattered wasteland highway, a bright crimson and violet cipher flare streaks above a distant broken ridge before dissolving into smoke. That unmistakable traitor signal frequency matches the scorched Ashen Crown beacon Cole pried off the sniper.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_184",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Cole's jaw tightens as he watches that fading violet flare drift above the distant ridge. Warden Hale's Ashen Crown handlers did not scatter after losing one Lesser Emperor. Instead, they fired an escalation relay straight into the outer wasteland beyond Bastion 4.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_185",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Before Cole can trace that signal ridge any farther, every breath of wind dies completely across the ash-choked wasteland. Loose concrete gravel begins rattling violently beneath his heavy worn boots as crushing pressure pins the air dead still across the highway.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_186",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Overhead above Bastion 4's rusted perimeter wall, the crimson Rift sky tears straight across from horizon to horizon in blinding white fractures. Giant burning sky letters warp violently across the storm clouds as Earth's first six-month barrier hits zero.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_187",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 outer breach wasteland.",
+    "narrative_sync": "A deafening planetary chime shakes every stone across the wasteland as the burning sky counters snap forward to Phase Two Barrier Drop. High across every continental horizon, golden planetary seal rings shatter apart simultaneously into showers of blinding falling sparks.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_188",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Through hundreds of splitting crimson cloud rifts across the distant wasteland skyline, towering pillars of red and violet warlord pressure erupt skyward at once. Three hundred Regional Monarchs have just unsealed across Earth's continental sectors, dwarfing every Lesser Emperor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_189",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Dropping half a step back against a cracked concrete slab, Cole braces both boots as waves of suffocating pressure slam into Bastion 4. Every newly unsealed Regional Monarch knows one human name etched across the Global Survival Board: Cole Harker.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_190",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Far across the ash-choked wasteland horizon, swirling crimson storm fronts bend inward straight toward Bastion 4's blasted outer perimeter wall. Coupled with the Ashen Crown cipher flares along the ridge, humanity's brief grace period just ended in blood and fire.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_191",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Alone on the cracked wasteland highway beneath the tearing red sky, Cole refuses to retreat back behind Bastion 4's floodgates. His torn trench coat snaps violently in the scorching gale while the approaching Monarch storm rattles loose rubble around his boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_192",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Fixing his tired dark eyes on the blazing crimson storm ahead, Cole catches the loose grey wrap below his obsidian knuckle-bands and pulls it tight. Three hundred Regional Monarchs are awake, and the target on his back just lit the entire world.",
+    "locked_state_clauses": []
+  }
+]

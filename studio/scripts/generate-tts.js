@@ -49,12 +49,14 @@ try {
     sceneDurations[sKey] = Number(((f.durationMs || 0) / 1000).toFixed(3))
   }
   const telemetryPath = path.join(epDir, 'audio_telemetry.json')
+  const narrativeHash = await TtsService.computeNarrativeHash(franchiseId, episodeId)
   fs.writeFileSync(telemetryPath, JSON.stringify({
     franchiseId,
     episodeId,
     voiceId: result.voice || voice,
     totalDurationSeconds: Number(((result.totalDurationMs || 0) / 1000).toFixed(3)),
     generatedCount: result.generatedCount,
+    narrativeHash,
     measuredAt: new Date().toISOString(),
     sceneDurations
   }, null, 2), 'utf-8')

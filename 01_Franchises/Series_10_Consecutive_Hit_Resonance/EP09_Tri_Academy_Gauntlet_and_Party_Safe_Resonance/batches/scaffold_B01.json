@@ -1,0 +1,549 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in astoria quartermaster armory.",
+    "narrative_sync": "Warm forge hearths glow across the vaulted stone and oak armory while clear daylight pours down through high clerestory windows. Forty-eight hours tick down on the emergency Tri-Academy summons. Every single minute before Round One counts twice right now.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory",
+      "Imperial Tier-C Solo Rift License"
+    ],
+    "item_refs": [
+      "Imperial Tier-C Solo Rift License"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "With his torn left uniform sleeve hanging frayed above his wrist, Ronan lays his gold Tier-C Solo License onto the oak counter. Quartermaster Garrett Vance lets out a low whistle, eyeing violet crystal dust still clinging to Ronan's boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Garrett reads the stamped tournament voucher once and turns briskly toward the tall oak racks without asking for silver. Astoria's tournament charter covers full team resupply. He pulls down folded navy cloth and six corked blue mana bottles.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Garrett slides the crisp replacement navy jacket and six Minor Mana Draughts across the scarred oak counter. Ronan swaps out his shredded uniform, straps reinforced dark leather wrist guards over intact silver cuffs, and tucks his gold license away.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 25 | HP 355/355 | MP 284/284 | STR 30 | AGI 42 | INT 40 | TIER 3",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Locking all six Minor Mana Draughts along his fresh waist belt, Ronan opens his floating dark status window beside his shoulder. Level twenty-five, three hundred fifty-five health, two hundred eighty-four mana, and Tier Three Resonance glow bright and steady.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria quartermaster armory.",
+    "narrative_sync": "Heavy oak armory doors swing wide behind Ronan as Freya Ashworth and Gideon Sterling stride inside together. Freya carries her silver rapier beside a newly forged charcoal buckler. Gideon steps close beside her with his emerald signet ring gleaming.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in astoria quartermaster armory.",
+    "narrative_sync": "Gideon halts three paces away, studying Ronan with sharp tactical focus as the emerald signet gleams on his left hand. \"We have forty-eight hours, Hale. If my vanguard strikes reset your four-hit counter, Ironspire will crush us in minutes.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan turns steadily away from the tonic shelf and holds Gideon's angry stare without blinking once. Adjusting his snug leather wrist guards, he keeps both hands loose at his sides while gauging his two forced tournament bracket partners.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Astoria Quartermaster Armory",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in astoria quartermaster armory.",
+    "narrative_sync": "Gideon scoffs louder as Freya steps right up beside him in the stone aisle between weapon racks. \"Three-person matches wreck solo combo fighters! Whenever my shield slams or Freya lunges, your four-hit streak snaps straight back down to zero.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Freya Ashworth",
+      "Astoria Quartermaster Armory",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria quartermaster armory.",
+    "narrative_sync": "Freya raises her replacement charcoal rune-buckler an inch, her sharp ice-blue eyes locked squarely onto Ronan's face. Having felt his shattering critical blast back in the amphitheater, she refuses to step out onto the tournament floor guessing blind.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria quartermaster armory.",
+    "narrative_sync": "\"Is Gideon telling the truth?\" Freya asks bluntly, tapping the flat of her silver rapier against her buckler rim. \"Answer straight right now before we step onto those stones. Do allied hits or switching targets break your hit count?\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Gideon Sterling",
+      "Freya Ashworth",
+      "Astoria Quartermaster Armory",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "From behind the oak counter, Garrett leans forward onto both elbows with a gruff snort across the hall. \"Keep trading insults right here and Ironspire's vanguard captain won't even break a sweat sweeping all three of you out.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 25 | HP 355/355 | MP 284/284 | STR 30 | AGI 42 | INT 40 | TIER 3",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan lifts his bare left hand and summons his dark status window straight into the warm air between them. Rather than wasting breath arguing with stubborn nobles, he lets the glowing red-and-gold numbers prove every single rule outright.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Astoria Quartermaster Armory",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 25 | HP 355/355 | MP 284/284 | STR 30 | AGI 42 | INT 40 | TIER 3",
+    "visual_literal": "NONE in astoria quartermaster armory.",
+    "narrative_sync": "The dark floating window hovers steadily inside glowing red-and-gold borders. It lists level twenty-five, three hundred fifty-five health, two hundred eighty-four mana, thirty strength, forty-two agility, and forty intelligence. Underneath glows Tier Three party-safe fourth-hit crit power in crisp gold.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan draws his dark spell-dagger right-handed while holding his bare left palm completely open toward them. \"Watch close instead. Raise your green shield right here beside me, Gideon. Freya, cut straight across it right after my second bolt strikes.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in astoria quartermaster armory.",
+    "narrative_sync": "Gideon scowls skeptically yet steps out into the open stone aisle and thrusts his left fist squarely forward. His emerald signet ring flares instantly, casting a solid translucent green six-sided barrier wall straight across the front of his broad shoulder.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Arcane Fang Dagger",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan snaps two bare fingers forward and fires two fast one-mana Arcane Needles straight into the green shield. Both light arcane bolts ping harmlessly right against Gideon's barrier. Two glowing crimson-and-gold resonance rings lock instantly around Ronan's dark blade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria quartermaster armory.",
+    "narrative_sync": "Without losing a heartbeat, Freya lunges neatly into the gap and drives a crisp silver rapier thrust straight into Gideon's green shield. Steel chimes loudly against glowing green barrier facets, sending bright emerald sparks skating across dark stone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Freya's eyes widen as Ronan's glowing stack rings don't even flicker once. Shifting aim straight onto her raised buckler, Ronan snaps a third one-mana needle. It pings off her steel rim and locks stack three right on cue.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan lowers his poised dagger before a fourth strike can detonate twenty-five hundred percent power inside the armory. Three glowing crimson-gold rings pulse steadily around his steel blade. Allied attacks and target switches never break his resonance chain.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in astoria quartermaster armory.",
+    "narrative_sync": "Gideon drops his fading green barrier and stares stiffly at those three bright resonance rings fading off Ronan's blade. His smug sneer vanishes on the spot. Ronan never needed solo rift isolation just to guard his four-hit count.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria quartermaster armory.",
+    "narrative_sync": "Freya lowers her silver rapier beside her new buckler with a crisp nod of genuine tactical respect. \"Target switches stick and allied blades never reset it. Let Gideon pin flanks while I herd enemies onto your fourth-hit lane.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan slides his dark spell-dagger into his hip sheath while Freya sheaths her silver rapier beside her strapped buckler. \"Then stay clear of my blade edge once three stacks lock. Let's march straight out toward the colosseum right now.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Garrett gives one firm nod behind the oak counter as all three cadets push through the heavy oak doors. \"Stay sharp on those stones. Rival academies bring ruthless gear, and Lord Julian didn't force this bracket by chance.\"",
+    "locked_state_clauses": []
+  }
+]

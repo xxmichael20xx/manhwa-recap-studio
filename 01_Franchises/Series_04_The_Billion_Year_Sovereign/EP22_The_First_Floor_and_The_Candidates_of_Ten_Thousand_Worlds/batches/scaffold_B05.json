@@ -1,0 +1,448 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Even locked down to equal Stratum-One force, one billion years of surgical precision punched straight through Zhan Kuo's bronze-sheened guard, knocking the towering fighter skidding helplessly backward away from Lu Chen across wet marble in a flying wake of pale stone dust!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Zhan Kuo",
+      "Mu Liuli",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "Zhan Kuo crashed heavily down onto one knee right against the glowing silver outer ring boundary beside kneeling Mu Liuliâ€”while Lu Chen stood completely unbroken at ring centre, his torn left sleeve swaying lightly inside the settling mist.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Lu Chen",
+      "Zhan Kuo",
+      "Mu Liuli",
+      "Tribunal Floor One Arena",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in sky.tribunal floor one.",
+    "narrative_sync": "Stepping calmly out from beside the twelve white pillars with his silver-rimmed hand bell resting silent at his side, Tribunal Herald Wen Jue lifted one steady hand above Lu Chenâ€”dissolving the heavy equal-footing lock while Zhan Kuo and Mu Liuli stayed grounded below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Lu Chen",
+      "Tribunal Floor One Arena",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in sky.tribunal floor one.",
+    "narrative_sync": "Even with a drying red cut tracing down Lu Chen's left cheek and one tattered sleeve fluttering open, the Tribunal herald Wen Jue bowed his snow-white head once in crisp judgement: \"Floor One cleared. Blue Star's candidate passes under Stratum One.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Zhan Kuo",
+      "Mu Liuli",
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor one.",
+    "narrative_sync": "Along the outer silver boundary ring, Zhan Kuo stared silently down at his trembling wrapped knuckles while Mu Liuli pushed herself slowly back onto her bootsâ€”neither proud challenger offering a single word of excuse after losing squarely to Lu Chen on equal terms.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "sky.tribunal_floor_one",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor One Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor one.",
+    "narrative_sync": "As the sunken white-marble combat ring sealed smoothly back into flat unbroken stone behind his heels, Lu Chen stepped upward onto the main Tribunal level, already feeling the first locked barrier inside his sealed archive crack wide open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in sky.ascension tribunal.",
+    "narrative_sync": "Out across the boundless upper concourse of the Higher-Dimension Ascension Tribunal, endless colonnades of massive featureless white-marble pillars stretched silently above Earth's curved blue horizon beneath drifting silver resonance rings with zero gilded ornament in sight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "Standing alone beneath those colossal white columns with his torn left hoodie sleeve hanging open, Lu Chen halted mid-stride as his familiar translucent dark-glass simulator window snapped cleanly open in mid-air right before his calm dark eyes!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "[FLOOR 1 CLEARED — ARCHIVE RELEASED: STRATUM 1 UNLOCKED]",
+    "visual_literal": "NONE in sky.ascension tribunal.",
+    "narrative_sync": "Spinning celestial gold compass rings framed the dark floating display window against the bright white marble concourse as sharp, luminous characters locked cleanly into view for the higher realm to witness: [FLOOR 1 CLEARED â€” ARCHIVE RELEASED: STRATUM 1 UNLOCKED].",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "The instant that inner seal snapped open, one billion years of densely condensed second-tier Stratum-One Dao burst out of the unlocked archive and rushed like liquid starlight straight into every waiting meridian inside Lu Chen's body!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "A subtle shimmering halo of golden-violet primordial starlight bloomed softly around Lu Chen's shoulders as his vessel absorbed that pure higher-dimension lawâ€”condensed power so utterly staggering that one single quiet breath outweighed an entire mortal realm far below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "Slowly closing his bare right hand into a crisp fist as the golden-violet halo settled inward, Lu Chen felt every lingering bone-deep ache inside his jarred right forearm vanish completely under his newly awakened Stratum-One physique.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in sky.ascension tribunal.",
+    "narrative_sync": "Stepping smoothly out from between the towering white-marble pillars with his silent silver hand bell tucked beside his robe, Tribunal Herald Wen Jue inclined his chin calmly toward Lu Chen: \"Floor One merely counts as warm-up. Floor Two breaks candidates.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Herald Wen Jue",
+      "Higher-Dimension Ascension Tribunal",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "\"Then save your breath for Floor Two,\" Lu Chen answered evenly beside Wen Jueâ€”before a sharp, unnatural silver flare rising far down across Blue Star's sunlit continent snapped both gazes straight toward the open Tribunal edge!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "Stepping straight up to the sheer marble terrace edge overlooking Earth's curved blue horizon far below, Lu Chen narrowed his golden-flecked eyes downwardâ€”watching an ominous white-silver beacon flare vividly across the sunlit district of Jiangnan!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Down in the centre of sunlit Jiangnan Transit Plaza beneath silent glass towers and elevated steel overpasses, the eight-metre hexagonal white-marble Samsara Reset Pylon hummed fiercely as three orbiting silver rings flared brighter around its upper spire!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Behind the empty plaza barricades in crisp daylight, Jiang Qingxue raised one arm beside Commander Han Feng to shield her eyes from the harsh silver glare, watching the humming monolith visibly pull stray spirit energy out of every city street!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Worse still, high above the city's sunlit steel overpasses, a massive second shadow tore downward through clear morning cloudsâ€”as a second eight-metre white-marble Samsara Reset Pylon dropped silently toward Jiangnan's northern skyline to double the planetary countdown drain!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Standing motionless right beside the first pulsing monolith across the empty sunlit intersection, a faceless six-metre Tribunal Marble Sentinel kept both bare marble fists lowered cleanly at its sides, locking down the square under silent Tribunal enforcement.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "High above Earth in the silent white-marble colonnade, Lu Chen pulled his steady gaze back from the draining continent below with his jaw locked hardâ€”knowing every single wasted hour upstairs meant another Blue Star district bleeding out.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "Turning squarely toward the sealed silver threshold ahead where cold white mist coiled between twin pillars, Lu Chen felt a crushing higher-tier aura waiting beyond Floor Twoâ€”the looming shadow of a Tribunal Warden already standing watch over the gate!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "Halting one pace from the mist-wrapped Floor Two threshold with the dried crimson cut on his left cheek and his torn charcoal sleeve hanging open, Lu Chen lifted his chin as his dark-glass simulator frame snapped open right before him!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "[FLOOR 2 THRESHOLD: WARDEN AUTHORITY DETECTED | SAMSARA RESET: 98 DAYS]",
+    "visual_literal": "NONE in sky.ascension tribunal.",
+    "narrative_sync": "Stark crimson and silver characters ignited brightly across the hovering dark frame above the mist, locking both colliding crises together in crisp white light for Blue Star's sovereign to read: [FLOOR 2 THRESHOLD: WARDEN AUTHORITY DETECTED | SAMSARA RESET: 98 DAYS].",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.ascension tribunal.",
+    "narrative_sync": "Ninety-eight days left for Blue Star, a second reset pillar dropping over Jiangnan, and a higher-tier Tribunal Warden waiting behind the white mistâ€”yet with one billion years of Stratum-One Dao surging through his veins, Lu Chen stepped toward Floor Two!",
+    "locked_state_clauses": []
+  }
+]

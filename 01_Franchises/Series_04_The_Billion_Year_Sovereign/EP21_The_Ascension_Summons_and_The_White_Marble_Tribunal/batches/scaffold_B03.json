@@ -1,0 +1,435 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Ascension Summons Token",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in stadium.clean arena daylight.",
+    "narrative_sync": "\"Then the Samsara Reset Law executes immediately,\" Wen Jue replies without a flicker of emotion across his face. \"Blue Star rewinds straight back to its pre-convergence mortal baseline. Every awakened leyline and every tenfold planetary expansion vanishes completely overnight.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_050",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in stadium.clean arena daylight.",
+    "narrative_sync": "Above the bright green athletic turf, thin silver resonance rings drift steadily around the floating marble stairway, casting cold weight across Qindu University. Under the Samsara Reset Law, every single cultivator across Earth loses every shred of power earned since Day One.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_051",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in stadium.clean arena daylight.",
+    "narrative_sync": "Beside the metal bleachers, Grandmaster Shen stiffens while Han Feng's jaw locks hard in sudden realization. Decades of martial sacrifice, Qingxue's glacial breakthroughs, and even Wang Bao's hard-won sixty-five years of cultivation would all be erased as if nothing ever awakened.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_052",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in stadium.clean arena daylight.",
+    "narrative_sync": "Wang Bao swallows hard, gripping the hem of his red shirt with wide, panicked eyes. \"Wait—rewind everything?\" he whispers tightly under his breath, staring out toward the track. \"Every rift war and disaster we survived gets wiped completely clean?!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_053",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Ascension Summons Token",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Lu Chen's gaze turns noticeably colder across the sunlit stadium turf. He had only just driven the Three-Thousand-Star Court out of Blue Star's sky, only for a higher tribunal to hold the entire planet hostage in broad noon daylight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_054",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell",
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in stadium.clean arena daylight.",
+    "narrative_sync": "\"Yet the Tribunal never accepts an unqualified candidate,\" Wen Jue adds evenly, lifting his right hand higher into the noon glare. Suspended from its slender brushed silver handle, the small white jade hand bell gleams faintly above the grass.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_055",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in stadium.clean arena daylight.",
+    "narrative_sync": "Fine balance-scale glyphs circle the flared white jade rim while the slender silver clapper hangs dead still inside. \"First,\" Wen Jue declares smoothly across the track, \"you must endure the Tribunal's Equal Footing Law right here on Earth.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_056",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in stadium.clean arena daylight.",
+    "narrative_sync": "With one measured flick of his wrist, Wen Jue rings the white jade hand bell once. A single clear, silver chime rolls outward across Qindu stadium—quiet enough to barely stir the grass, yet heavy enough to freeze every breath.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_057",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in stadium.clean arena daylight.",
+    "narrative_sync": "Translucent silver soundwaves expand in razor-sharp concentric rings across the entire sunlit arena, sweeping past the red running track, the steel proctor podium, and every tall floodlight pylon. Everywhere that silver wave passes, spiritual pressure drops instantly flat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_058",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in stadium.clean arena daylight.",
+    "narrative_sync": "At the stadium perimeter, Jiang Qingxue lifts her right palm in instinctive guard—and watches in cold shock as swirling cyan frost mist dies out instantly in her hand. Her spiritual circulation collapses down beneath an invisible silver ceiling.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_059",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in stadium.clean arena daylight.",
+    "narrative_sync": "Beside her, Han Feng's glowing tactical aura snaps completely dark, forcing the veteran officer straight into an empty-handed defensive guard. Every cultivator inside Qindu stadium feels their supreme power ceiling slam down onto an unfamiliar iron floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_060",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Out on the center track, Lu Chen's eyebrows lift by a fraction of an inch. For the very first time since Earth's awakening, his one-billion-year output locks behind an invisible silver seal, compressed straight down to Stratum One.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_061",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "[EQUAL FOOTING LOCK: STRATUM 1]",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Before his eyes, the dark glass Simulator window flashes a crisp silver alert: `[EQUAL FOOTING LOCK: STRATUM 1]`. Under Tribunal law, raw cultivation years stop deciding survival—everyone inside the ring fights strictly at the examiner's exact stratum.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_062",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight",
+      "Tribunal Equalisation Bell",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell",
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in stadium.clean arena daylight.",
+    "narrative_sync": "\"Equal Footing established,\" Wen Jue announces calmly, tucking the jade summons token neatly inside his wide white sleeve while keeping the silver bell raised. \"Now show me whether your billion years hold genuine skill. Sentinels, test him.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_063",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "Twin six-meter white marble sentinels lunge forward simultaneously from opposite flanks, bright silver slits blazing down their smooth oval faces. Heavy stone boots shatter the red running track as they close on Lu Chen in a pincer rush.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_064",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Denied overwhelming Tier One pressure, Lu Chen draws both bare hands out of his hoodie pockets and settles lightly onto the balls of his feet. One billion years of combat reading locks onto every shifting marble shoulder joint.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_065",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "The left Sentinel coils its broad squared shoulders back and drives a massive three-fingered marble fist forward in a straight-line thrust, splitting the bright midday air directly toward Lu Chen's chest with crushing Stratum One power!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_066",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Rather than meeting brute stone head-on, Lu Chen pivots cleanly inside the giant wrist's reach, letting the sweeping marble knuckles graze past his dark charcoal sleeve by half an inch without disturbing a single fabric thread.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_067",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "That missed marble fist slams straight down into the stadium turf behind Lu Chen, gouging a smoking three-meter crater into the bright green grass and scattering heavy clods of torn sod across the red running lane!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_068",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "Before the dirt settles, the second Sentinel sweeps down from Lu Chen's right blind spot while the first swings its opposite arm horizontally, sealing every ordinary escape angle in a synchronized marble cross-strike across the grass!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_069",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Lu Chen steps straight inside the pocket instead of retreating backward, planting his left heel beside the first Sentinel's stone ankle and slapping one open bare palm onto the inside of its swinging marble forearm!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_070",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in stadium.clean arena daylight.",
+    "narrative_sync": "Using exact leverage against the silver-veined elbow joint instead of brute force, Lu Chen ducks beneath the second construct's sweeping fist and turns the first Sentinel's unstoppable blow sideways across its own heavy axis!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_071",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "Boom! The first Sentinel's massive marble fist buries itself squarely into its twin's white marble chest, blasting deep silver-lit fractures straight across the twin construct's torso and dropping it hard onto one stone knee!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_072",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in stadium.clean arena daylight.",
+    "narrative_sync": "At the stadium edge, Han Feng and Grandmaster Shen stare across the turf in stunned disbelief while Wang Bao pumps a fist into the air. Even locked to Stratum One, Lu Chen had turned their own war-construct against itself.",
+    "locked_state_clauses": []
+  }
+]

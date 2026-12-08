@@ -7,7 +7,7 @@ description: Universal franchise initialization engine. Enforces format governan
 
 ## 0. Mandatory Gemini Pro High Model Assignment Gate
 - **Lead World Architect Invariant (`Model: "pro"`):** The core creative and architectural phases of `/series`—including premise formulation, high-concept hooks, `Series_Bible.md` authoring, 18-episode multi-arc roadmaps, power systems, and 4-field Character/Prop DNA schemas—MUST be executed by **Gemini Pro High**.
-- **Gemini Flash Delegation:** Directory scaffolding, JSON serialization, asset copying, and deterministic CLI validation (`audit-vault.js`) may be delegated to Gemini Flash or deterministic scripts.
+- **Medium/Flash Tier Delegation:** Directory scaffolding, JSON serialization, asset copying, and deterministic CLI validation (`audit-vault.js`) MUST be executed on `Medium` (`gemini-4-hydrogen-medium` / `gemini-3.8-flash-medium`) or deterministic scripts (never generic `Model: "flash"`).
 
 ## 1. Format Governance & Per-Act Release Architecture Gate (`ask_question`)
 0. **Series Backlog Lookup:** When the operator asks for available series ideas or wants another series, read `01_Franchises/SERIES_IDEAS_BACKLOG.md` (cross-checked against `01_Franchises/`) and display only `AVAILABLE` ideas (excluding `IN PRODUCTION`, `COMPLETED`, or `DROPPED`). When an idea `#1–#30` is selected, read its full entry (`Visual Anchor`, `Core Cheat Mechanic`, `Minute 0–3 Hook`, `Minute 8–15 First-Act Payoff`) from `assets/recap_runic_30_fantasy_story_blueprints.md` as the seed for `Series_Bible.md`, then update its status in `SERIES_IDEAS_BACKLOG.md` to `IN PRODUCTION (Series_XX)`.
@@ -27,4 +27,5 @@ Proactively execute or invoke `studio/scripts/init-franchise.js` to scaffold `01
 4. **Master YouTube Package (`YouTube_Locked_Package.md`):** Scaffold machine-parseable locked base title (`**Base Locked Title (XX chars):**\n```text\nTitle\n```\n`, $\le 84$ chars), `(Episode {{EPISODE_RANGE}})` cadence template ($\le 100$ chars), Episode 1 description template, and thumbnail concepts compatible with `lock-launch.js`.
 5. **Atomic Vault JSON & Reference Plate Mapping:**
    - Populate `character_vault/characters.json`, `items.json`, and `vault/zones.json` using pure `@{Entity Name}` tokens (ZERO UUIDs) and 4-field DNA (`dna`, `dna_prompt_anchor`, `visual_dna`, `description`).
+   - Register every zone from `vault/zones.json` as `"kind": "location"` in `vault/entities.json` and `character_vault/flow_entities.json` during initial Stage 1 setup so location plates never require manual re-registration later.
    - Run `node studio/scripts/audit-vault.js <franchiseId>` to verify disk integrity. Conclude with the **Operator Action & Testing Guide**.

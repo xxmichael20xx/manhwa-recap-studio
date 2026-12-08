@@ -1,0 +1,234 @@
+{
+  "episodeId": "EP11_The_Tri_Empire_Symposium",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-12-08T06:18:29.885Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "evan_mercer_combat_plate": "sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots",
+    "archmagister_cedric_thorne": "layered midnight-blue and gold astral vestments with high gold-embroidered collar, meridian astrolabe brooch, and dark tailored trousers",
+    "selena_hart": "tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings",
+    "tri_empire_delegates": "tailored deep-cobalt and frost-silver trimmed symposium robes with high silver collars",
+    "solarian_academy_scholars": "tailored dark-navy and gold-trimmed academic robes with crisp ivory collars",
+    "magister_victor_krell": "immaculate obsidian-and-ash bureaucratic robes with silver-trimmed shoulder lapels, gold-rimmed spectacles, dark leather gloves, and black leather boots",
+    "archscholar_vaelen_dusk": "high-collared deep-indigo and pale-silver Tri-Empire inquisitor longcoat with twin silver-filigree astral clasps, crisp frost-white ascot, tailored dark-indigo trousers, and polished black leather boots",
+    "magus_theron_kael": "slate-and-burnished-bronze armored duelist surcoat over a dark-teal quilted tunic, riveted bronze shoulder pauldrons etched with recessed pale-blue null-runes, dark leather bracers, fitted charcoal trousers, and bronze-trimmed combat boots"
+  },
+  "held_props": {
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "syndicate_siphon_ledger": {
+      "canonical_name": "Syndicate Siphon Ledger",
+      "container": null,
+      "visual_form": "single heavy dark-obsidian leather-bound Syndicate cipher ledger reinforced with blackened-brass corner guards, an embossed inverted-meridian iron crest on the cover, and a glowing crimson crystal lock clasp, centered on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "arcane_circuit_grimoire": {
+      "canonical_name": "Arcane Circuit Grimoire",
+      "container": null,
+      "visual_form": "single heavy dark-leather arcane grimoire with riveted brass corner guards, embossed geometric gold circuit inlay on the cover, and thick cream parchment pages, centered on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "obsidian_core_archstaff": {
+      "canonical_name": "Obsidian Core Archstaff",
+      "container": null,
+      "visual_form": "single sleek forged black-obsidian archstaff with gilded bronze meridian inlays along the shaft and a twin-pronged obsidian-crescent crown cradling a faceted glowing crimson-amber core, centered vertically on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "congress_tribunal_decree": {
+      "canonical_name": "Congress Tribunal Decree",
+      "container": null,
+      "visual_form": "single solitary heavy rolled ivory-vellum Continental Arcane Congress treaty scroll with dark-silver metal scroll finials, bound by a deep-indigo silk ribbon and an embossed octagonal silver wax tribunal seal, angled cleanly on a neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "null_resonance_obelisk": {
+      "canonical_name": "Null-Resonance Obelisk",
+      "container": null,
+      "visual_form": "single solitary tall tapered octagonal black-steel and frosted-quartz Tri-Empire anti-resonance obelisk inlaid with recessed silver geometric dampening runes and a ringed dark-silver apex collar resting on a compact stepped dark-granite base, centered cleanly on a neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_003",
+      "to_scene": "IMG_004",
+      "holder_id": "archmagister_cedric_thorne",
+      "prop_token": "@{Syndicate Siphon Ledger}"
+    },
+    {
+      "from_scene": "IMG_006",
+      "to_scene": "IMG_007",
+      "holder_id": "archmagister_cedric_thorne",
+      "prop_token": "@{Syndicate Siphon Ledger}"
+    },
+    {
+      "from_scene": "IMG_011",
+      "to_scene": "IMG_013",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_016",
+      "to_scene": "IMG_020",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_025",
+      "to_scene": "IMG_026",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_021",
+      "to_scene": "IMG_027",
+      "holder_id": "archscholar_vaelen_dusk",
+      "prop_token": "@{Congress Tribunal Decree}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_031",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_031",
+      "to_scene": "IMG_032",
+      "holder_id": "archscholar_vaelen_dusk",
+      "prop_token": "@{Congress Tribunal Decree}"
+    },
+    {
+      "from_scene": "IMG_033",
+      "to_scene": "IMG_034",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_037",
+      "to_scene": "IMG_046",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_048",
+      "to_scene": "IMG_050",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_052",
+      "to_scene": "IMG_053",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_055",
+      "to_scene": "IMG_060",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_062",
+      "to_scene": "IMG_068",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_071",
+      "to_scene": "IMG_093",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_095",
+      "to_scene": "IMG_102",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_105",
+      "to_scene": "IMG_107",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_107",
+      "to_scene": "IMG_108",
+      "holder_id": "archscholar_vaelen_dusk",
+      "prop_token": "@{Congress Tribunal Decree}"
+    },
+    {
+      "from_scene": "IMG_110",
+      "to_scene": "IMG_111",
+      "holder_id": "archscholar_vaelen_dusk",
+      "prop_token": "@{Congress Tribunal Decree}"
+    },
+    {
+      "from_scene": "IMG_110",
+      "to_scene": "IMG_113",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_119",
+      "to_scene": "IMG_120",
+      "holder_id": "archscholar_vaelen_dusk",
+      "prop_token": "@{Congress Tribunal Decree}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "null_resonance_obelisk",
+        "from_scene": 94,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "null_resonance_obelisk",
+        "from_scene": 120,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

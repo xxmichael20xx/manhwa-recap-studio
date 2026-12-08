@@ -68,7 +68,7 @@
   <lens>35mm medium single-character shot</lens>
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Bram Keller} in bastion 4 outer breach wasteland.</visual_literal>
-  <narrative_sync>Before Cole could back away, Bram raised his free left hand and condensed a searing crimson mana-bolt at his fingertips. He didn't aim for Cole's heartâ€”he wanted a living distraction, so he leveled the glowing blast straight down at Cole's left knee.</narrative_sync>
+  <narrative_sync>Before Cole could back away, Bram raised his free left hand and condensed a searing crimson mana-bolt at his fingertips. He didn't aim for Cole's heart—he wanted a living distraction, so he leveled the glowing blast straight down at Cole's left knee.</narrative_sync>
   <action_layer>@{Bram Keller} holding @{Crimson Crescent Longsword} in right hand, raising his bare open left hand and condensing a searing crimson mana-bolt at his left fingertips aimed downward</action_layer>
   <prompt>
   </prompt>
@@ -140,7 +140,7 @@
   <lens>35mm medium single-character shot</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ash-Hound Rift Stalker} in bastion 4 outer breach wasteland.</visual_literal>
-  <narrative_sync>Out of the swirling ash haze stalked a massive Ash-Hound Rift Stalker on six obsidian-plated limbs. Glowing crimson thermal vents hissed along both armored ribs as its predatory red eyes locked onto Cole's bleeding thighâ€”a C-Rank apex killer versus a crippled F-Rank scavenger.</narrative_sync>
+  <narrative_sync>Out of the swirling ash haze stalked a massive Ash-Hound Rift Stalker on four obsidian-plated legs. Glowing crimson thermal vents hissed along both armored ribs as its predatory red eyes locked onto Cole's bleeding thigh—a C-Rank apex killer versus a crippled F-Rank scavenger.</narrative_sync>
   <action_layer>@{Ash-Hound Rift Stalker} stalking out of swirling ash haze on obsidian carapace, glowing crimson thermal vents hissing along both obsidian carapace, predatory red eyes locked forward</action_layer>
   <prompt>
   </prompt>
@@ -164,7 +164,7 @@
   <lens>35mm high-angle perspective looking down</lens>
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 outer breach wasteland.</visual_literal>
-  <narrative_sync>His numb fingers sprang open, and the snapped scrap blade clattered uselessly onto the bloodied gravel beside his boots. Cole couldn't hold a sword, a dagger, or even a rusted iron pipeâ€”if he was going to die here, he'd die fighting bare-handed.</narrative_sync>
+  <narrative_sync>His numb fingers sprang open, and the snapped scrap blade clattered uselessly onto the bloodied gravel beside his boots. Cole couldn't hold a sword, a dagger, or even a rusted iron pipe—if he was going to die here, he'd die fighting bare-handed.</narrative_sync>
   <action_layer>@{Cole Harker} in his crimson-stained torn left trench coat sleeve, intact right sleeve, and left thigh wound, grounded directly on floor against rusted scrap metal, his numb bare fingers sprung open as a snapped scrap blade lies untouched on the bloodied gravel beside his boots, zero held weapons, zero elevated seating, zero chairs, zero armchairs</action_layer>
   <prompt>
   </prompt>
@@ -188,7 +188,7 @@
   <lens>35mm medium single-character shot</lens>
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 outer breach wasteland.</visual_literal>
-  <narrative_sync>Refusing to flinch before the jaws, Cole twisted his hips from the ground and drove a desperate bare-knuckle cross straight into the monster's charging snout. His bruised knucklesâ€”and the cracked iron ring on his right index fingerâ€”slammed squarely against solid obsidian armor.</narrative_sync>
+  <narrative_sync>Refusing to flinch before the jaws, Cole twisted his hips from the ground and drove a desperate bare-knuckle cross straight into the monster's charging snout. His bruised knuckles—and the cracked iron ring on his right index finger—slammed squarely against solid obsidian armor.</narrative_sync>
   <action_layer>@{Cole Harker} in his crimson-stained torn left trench coat sleeve, intact right sleeve, and left thigh wound, twisting his hips from the ground, driving a bare-wrapped fists right cross punch forward, wearing @{Cracked Iron Ring} on right index finger as his bruised wrapped fists slam forward in impact</action_layer>
   <prompt>
   </prompt>
@@ -250,7 +250,7 @@
   <lens>35mm medium single-character shot</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ash-Hound Rift Stalker} in zero throne crucible void.</visual_literal>
-  <narrative_sync>Twenty paces across the dark stone, swirling cyan light condensed into a glowing phantom clone of the Ash-Hound Rift Stalker. Every obsidian plate, rib vent, and lethal claw matched the real beast waiting outsideâ€”and it immediately charged without a single second's warning.</narrative_sync>
+  <narrative_sync>Twenty paces across the dark stone, swirling cyan light condensed into a glowing phantom clone of the Ash-Hound Rift Stalker. Every obsidian plate, rib vent, and lethal claw matched the real beast waiting outside—and it immediately charged without a single second's warning.</narrative_sync>
   <action_layer>@{Ash-Hound Rift Stalker} glowing with cyan wireframe phantom aura mid-charge across the reflective black obsidian floor on obsidian carapace, bared fangs, predatory glowing eyes.</action_layer>
   <prompt>
   </prompt>

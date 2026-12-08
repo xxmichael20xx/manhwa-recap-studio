@@ -1,0 +1,419 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "dorm.402_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Dormitory Room 402 Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "HIGHER REALM ASCENSION TRIAL — 100 DAYS REMAINING",
+    "visual_literal": "NONE in dorm.402 daylight.",
+    "narrative_sync": "Harsh noon sunlight pours across Dormitory Room 402 as the translucent dark-glass interface snaps open unprompted above the desk, flashing urgent crimson letters straight into the quiet room: `[HIGHER REALM ASCENSION TRIAL — 100 DAYS REMAINING]`, locking an inescapable countdown onto Earth!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "dorm.402_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Dormitory Room 402 Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "HIGHER REALM ASCENSION TRIAL — 100 DAYS REMAINING",
+    "visual_literal": "@{Lu Chen} in dorm.402 daylight.",
+    "narrative_sync": "Standing beside his study desk in silence, Lu Chen locks his calm dark eyes onto those glowing crimson digits while microscopic golden starlight flecks pulse awake, reading the unlocked trial archive hovering above his one-billion-year mortal ceiling.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "dorm.402_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Dormitory Room 402 Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "SAMSARA RESET LAW: REFUSE OR FAIL TRIAL -> PRE-CONVERGENCE BASELINE",
+    "visual_literal": "NONE in dorm.402 daylight.",
+    "narrative_sync": "Across the dark glass frame, stark golden lines spell out the Samsara Reset Law in full: refuse or fail the Tribunal's trial, and Earth rewinds straight back to its pre-convergence mortal baseline, erasing every cultivator's years and every awakened leyline!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.ascension tribunal.",
+    "narrative_sync": "High above Blue Star's curved blue horizon inside blinding white starlight haze, endless rows of colossal featureless white-marble pillars lock motionless into high orbit, encircled by thin silver resonance rings with zero gold ornament anywhere in sight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "dorm.402_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Dormitory Room 402 Daylight",
+      "Primordial Sovereign Decree Seal"
+    ],
+    "item_refs": [
+      "Primordial Sovereign Decree Seal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in dorm.402 daylight.",
+    "narrative_sync": "Beside the sunlit dorm window, Lu Chen raises his right palm as his octagonal Sovereign Decree Seal spins slowly above open air—the very Earth-sovereignty seal that flagged this higher court sitting far above the Three-Thousand-Star Emperor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "troposphere.stele_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Troposphere Morning Sky Horizon"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in troposphere.stele daylight.",
+    "narrative_sync": "Across Qindu's bright noon skyline, the towering Heaven-Earth Golden Stele hums with deep resonant tension as faint silver-white shock ripples sweep downward from upper orbit, quietly testing every freshly anchored leyline running through Blue Star's crust.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "Far underground inside the Defense Council war room, holographic globe grids flare stark blinding white as Marshal Lei Gang leans hard over his steel console rail, staring down at an orbital gravity reading far off every known chart.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "\"That isn't an Astral Harvester Ark—there is no spatial tear in the sky at all!\" Lei Gang barks toward his glowing tactical display. \"A solid marble structure is hanging stationary above the stratosphere, pinning every defense satellite!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "sky.ascension_tribunal",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in sky.ascension tribunal.",
+    "narrative_sync": "Across the seamless white-marble floor floating high above Earth's noon clouds, those colossal featureless colonnades remain dead silent, casting cold higher-dimension authority down across every planetary grid without firing a single energy beam or warning shot.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "Straightening his dark navy trench coat with both fists clenched tightly at his sides, Marshal Lei Gang snaps his next emergency order across the command bunker: \"Put Qindu University and Jiangnan Transit Plaza on immediate lockdown standby!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Out across sunlit Jiangnan Transit Plaza, Jiang Qingxue holds her spinning brass Celestial Star Astrolabe steady before her white trench coat as its cyan crystal core locks rigid, pointing straight upward past the bright noon clouds!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Beside her on the wide asphalt plaza, Ye Xingchen narrows cold golden eyes toward the blinding white glare hanging above Earth's sky: \"Even the Three-Thousand-Star Emperor carried mortal pride. Whatever sits up there treats worlds like courtroom files.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "\"My astrolabe detects zero invasion malice or slaughter intent, yet every planetary leyline is already pinned under audit,\" Qingxue answers evenly beside Xingchen, watching the delicate silver needles lock hard toward Qindu's northern campus skyline.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.ascension tribunal.",
+    "narrative_sync": "Above the blue stratosphere, the central marble floor of the Higher-Dimension Ascension Tribunal parts open along one razor-clean seam of pure white light, revealing an endless straight descent path aimed squarely toward Qindu's collegiate district!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "\"Look at Qindu's sky!\" Xingchen warns sharply as a pale silver-white beam pierces straight down through noon clouds toward the university campus. \"The Tribunal isn't waiting a hundred days—they're sending a herald straight down to meet him!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Gripping her brass astrolabe firmly in her left hand, Qingxue turns crisply toward the glass pedestrian skywalk beside Xingchen: \"Then we race to Qindu's stadium and hold the perimeter before their envoy touches Earth's ground!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "dorm.402_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Dormitory Room 402 Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in dorm.402 daylight.",
+    "narrative_sync": "Back inside sunlit Dormitory Room 402, Lu Chen glimpses that distant silver-white shaft descending over the campus arena through his window, lets his Decree Seal fade smoothly out of sight, and turns toward the dorm exit.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "sky.ascension_tribunal",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Higher-Dimension Ascension Tribunal",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.ascension tribunal.",
+    "narrative_sync": "Out of the blinding white light above Earth, broad seamless rectangular steps of pure white marble edged with brushed silver begin unfolding downward in one unbroken diagonal line, each massive step hovering separately on open daylight air!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Herald Wen Jue",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Herald Wen Jue} in stadium.clean arena daylight.",
+    "narrative_sync": "Down at Qindu Collegiate Stadium under bright noon sunlight, the red synthetic running track encircles spotless green athletic turf beneath switched-off floodlight towers and empty metal bleachers, cleared completely of students before the Tribunal's descent.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in stadium.clean arena daylight.",
+    "narrative_sync": "Without shaking a single blade of grass or raising dust across the field, the endless White-Marble Ascension Stairway settles softly onto center turf, rising in one razor-straight silver-trimmed diagonal up into pure white sky light!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Qindu Collegiate Stadium Daylight",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in stadium.clean arena daylight.",
+    "narrative_sync": "Along the red running track beside the brushed-steel proctor podium, Commander Han Feng, Grandmaster Shen, Jiang Qingxue, and Wang Bao lock down the stadium perimeter, facing those hovering white-marble steps in tense defensive readiness.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Qindu Collegiate Stadium Daylight",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in stadium.clean arena daylight.",
+    "narrative_sync": "\"My eighteen million years feel paper-thin just standing near those steps,\" Han Feng mutters through gritted teeth beside Grandmaster Shen, his scarred cheek tight beneath the noon glare. \"No gunfire or missile could scratch that stone.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Qindu Collegiate Stadium Daylight",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in stadium.clean arena daylight.",
+    "narrative_sync": "Narrowing piercing amber eyes up the endless diagonal steps, Grandmaster Shen raises one steady hand in warning beside Qingxue: \"Hold formation tight along the track! Someone is already walking down from the top of that stairway!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in stadium.clean arena daylight.",
+    "narrative_sync": "Beside Han Feng's olive trench coat, Wang Bao braces both fists stiffly with eyes wide in utter disbelief: \"Wait—Brother Chen just shattered an outer-realm emperor five minutes ago! Who climbs down out of white daylight next?!\"",
+    "locked_state_clauses": []
+  }
+]

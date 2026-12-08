@@ -1,0 +1,512 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Imperial Rift Spire Plaza",
+      "Seven-Seal Verdict Monolith"
+    ],
+    "item_refs": [
+      "Seven-Seal Verdict Monolith"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in imperial rift spire plaza.",
+    "narrative_sync": "Dawn light hits Solaria's limestone plaza to find the towering obsidian spire bound in indigo frost-chains. Under Article Nine, foreign inquisitors locked the portal archway overnight. Beside the sealed threshold stands the white-marble verdict monolith, all seven crystal seals dark and waiting.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Evan Mercer (Combat Plate)",
+      "Tri-Empire Delegates",
+      "Imperial Rift Spire Plaza",
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff",
+      "Seven-Seal Verdict Monolith"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree",
+      "Obsidian Core Archstaff",
+      "Seven-Seal Verdict Monolith"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in imperial rift spire plaza.",
+    "narrative_sync": "At the sunlit spire steps, Archscholar Vaelen Dusk raises the rolled tribunal decree before watching Tri-Empire delegates. Until Evan clears all seven trial spire layers completely alone within forty-eight hours, every Solarian rift border remains frozen shut under international treaty law.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Magister Victor Krell",
+      "Solarian Academy Scholars",
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in imperial rift spire plaza.",
+    "narrative_sync": "Along the marble rail behind Evan, Archmagister Cedric Thorne, Lady Selena Hart, Victor Krell, and tense Academy scholars hold their ground. Cedric reminds Evan of the strict solo clause: zero ninth-circle aid, zero party heals, and zero rescues once the doors lock.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "continental_arcane_congress_hall",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Magus Theron Kael",
+      "Tri-Empire Delegates",
+      "Magister Victor Krell",
+      "Continental Arcane Congress Hall",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in continental arcane congress hall.",
+    "narrative_sync": "Up at the sunlit Congress viewing rail overlooking the trial shaft, Vaelen Dusk confers with recovered Magus Theron Kael while Victor Krell listens sharply nearby. Vaelen declares the seven-layer gauntlet built to strip low-circle shortcuts down to dust through pure arcane attrition.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "C",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Imperial Rift Spire Plaza",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 49 | HP 2060/2060 | MP 3680/3680 | CASTS 5240 | 100x ACTIVE",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in imperial rift spire plaza.",
+    "narrative_sync": "Stopping at the frost-chained spire doorway, Evan checks his dark window. Level forty-nine, two thousand sixty health, three thousand six hundred eighty mana, five thousand two hundred forty casts, one hundred times active. Gripping his obsidian staff right-handed, he steps inside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Frozen Treatise Trial Spire",
+      "Seven-Seal Verdict Monolith"
+    ],
+    "item_refs": [
+      "Seven-Seal Verdict Monolith"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in frozen treatise trial spire.",
+    "narrative_sync": "Heavy silver-runed doors boom shut behind Evan inside the towering frost-marble Trial Spire. Concentric pale-slate combat rings surround a sunlit circular floor where floating ice-blue crystal prism baffles drift beneath tall clerestory windows overlooking Solaria's distant spires. Every escape path is sealed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Heavy frost-marble shutters slam across the upper alcoves as Evan steps onto center ring. Instantly, twelve floating ice-blue prism baffles drop twenty feet downward around him. Their angled quartz faces lock into a rotating ring that boxes him dead center!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff",
+      "Arcane Circuit Grimoire"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Arcane Circuit Grimoire"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Snapping open his leather grimoire in his left hand, Evan flicks a tiny golden test spark off his obsidian staff toward the nearest hovering crystal baffle. He needs live bounce proof right now before the first guardian even wakes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff",
+      "Arcane Circuit Grimoire"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Arcane Circuit Grimoire"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Crack! The tiny spark whips straight back off the crystal face and scorches the slate inches beside Evan's boot as a silver barrier seals the outer rim. One test confirms Vaelen's trap: every straight spell turns suicidal inside this cage.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Evan snaps his grimoire shut and stows it securely inside his coat, leaving his left hand free and his right locked tight around his obsidian staff. High along the frost-marble balcony ledges, pale-blue summoning rings flare awake with a sharp metallic hum.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Frozen Treatise Trial Spire",
+      "Seven-Seal Verdict Monolith"
+    ],
+    "item_refs": [
+      "Seven-Seal Verdict Monolith"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in frozen treatise trial spire.",
+    "narrative_sync": "Across the outer ring, the grounded Seven-Seal Verdict Monolith vibrates hard atop its stepped marble plinth. Its lowest circular crystal seal flashes bright ice-blue to arm Layer One. Crisp silver activation lines race straight across the pale-slate combat floor toward center ring.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Prism Mirror Automaton} in frozen treatise trial spire.",
+    "narrative_sync": "Two sleek seven-foot Prism Mirror Automatons drop from the upper frost-marble ledges onto the slate ahead of Evan. Level forty-eight constructs with triangular glowing prism heads, mirrored quartz chests, and empty silver-jointed claw hands lock straight onto him with zero wasted motion.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Evan wastes zero seconds testing Layer One's response speed. Leveling his obsidian staff right-handed at the lead mirror construct, he fires a sharp first-circle solar lance. That deliberate probe shot tests how fast the mirrored quartz chest plate bends incoming magic.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Prism Mirror Automaton} in frozen treatise trial spire.",
+    "narrative_sync": "The blazing golden lance strikes dead center on the lead construct's faceted crystal chest. Instead of cracking the armor, its angled quartz mirror catches the solar bolt without flinching. It whips the beam sideways straight into a hovering ice-blue baffle overhead!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Evan pivots hard left across the stepped slate as his own ricocheted lance scorches the stone right behind his heels. Immediately, both mirror constructs rush forward from twin flanks, empty silver-jointed claw hands lunging to pin him straight beneath the hovering baffles.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Dropping low behind his leveled obsidian staff, Evan whips two quick first-circle solar bolts toward the lead construct's lower knee hinges. He needs hard confirmation right now on whether those exposed silver joints share the same mirrored bounce glaze as its torso.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Prism Mirror Automaton} in frozen treatise trial spire.",
+    "narrative_sync": "Already perched atop the raised outer slate ring, the flanking mirror construct sweeps both silver claw hands wide. Two heavy ice-blue prism baffles slide directly across Evan's center sightlines, slamming shut every open firing lane in one ruthless tactical pinch!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Refusing to get boxed against the outer marble wall, Evan plants his boots and drives a compressed first-circle solar lance straight through the shrinking baffle gap. If he punches past the lead construct's shoulder right now, he breaks their pincer wide open!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Prism Mirror Automaton} in frozen treatise trial spire.",
+    "narrative_sync": "Too fast—the lead construct twists its mirrored quartz chest at the last split-second! Evan's own solar lance whips straight back across the ring. It scorches his right shoulder plate and burns five hundred twenty mana against his emergency shield!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 49 | HP 2060/2060 | MP 3160/3680 | CASTS 5246 | 100x ACTIVE",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Smoke curls off Evan's scuffed right shoulder plate as his dark window flashes three thousand one hundred sixty mana remaining. Trading straight beams inside a mirror chamber drains his pool dry. His eyes narrow—time to break their rules with geometry.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Instead of firing straight at those quartz mirrors again, Evan sweeps his obsidian staff low across the slate ring. Six tiny glowing golden first-circle prism nodes snap open around both charging constructs—locking an Origin-tier micro-prism net around them in half a heartbeat!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "Every tiny golden node feeds straight into Evan's hundred-times mastery engine as he weaves prism inversion across the live net. Rather than striking the front mirrors head-on, razor-thin golden solar threads bend sideways around the quartz armor straight toward the machines' unprotected backs!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in frozen treatise trial spire.",
+    "narrative_sync": "At peak collapse, the six-node golden micro-prism net bites straight through both machines' unmirrored inner silver joints! Blinding golden fissures split their crystal frames from behind, blowing the Layer One pair wide open across the stunned frost-marble ring!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "frozen_treatise_trial_spire",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Prism Mirror Automaton",
+      "Frozen Treatise Trial Spire",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Prism Mirror Automaton} in frozen treatise trial spire.",
+    "narrative_sync": "Zero breather follows the shatter! Two fresh Layer Two mirror constructs dive out of the crystal smoke straight at Evan's chest. Caught mid-recovery, he forces two hundred sixty extra mana into his fading golden net, scorching his grip just to keep it alive!",
+    "locked_state_clauses": []
+  }
+]

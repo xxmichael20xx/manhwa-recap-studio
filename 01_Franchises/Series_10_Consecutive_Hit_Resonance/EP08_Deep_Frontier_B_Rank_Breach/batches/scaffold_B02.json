@@ -1,0 +1,464 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Vice-Commander Dorian Creed",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger",
+      "Vanguard Siege Halberd"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Vanguard Siege Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Hit Four erupts in blinding crimson and gold shockwaves! That twenty-five-times strike tears straight through Dorian's defense and shatters his left gunmetal pauldron wide open!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Vice-Commander Dorian Creed",
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Vice-Commander Dorian Creed} in ashfall frontier gorge.",
+    "narrative_sync": "Violent fourth-hit force rips the heavy steel halberd spinning out of Dorian's numbed grip across stone, hurling the Vice-Commander staggering backward into swirling ash!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Vice-Commander Dorian Creed",
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Vice-Commander Dorian Creed} in ashfall frontier gorge.",
+    "narrative_sync": "Skidding several strides back across volcanic gravel while thick grey smoke curls off his shattered left shoulder plate and torn cloak hem, Dorian stares down at his empty trembling gauntlets in fierce shock—a battered academy freshman just broke level twenty-eight plate in four clean hits.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Vice-Commander Dorian Creed",
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Vice-Commander Dorian Creed} in ashfall frontier gorge.",
+    "narrative_sync": "Refusing to surrender the canyon pass, Dorian snaps one scarred gauntlet fiercely skyward as heavy rolling dust clouds churn rapidly closer down the outer ridge behind him. \"Seal the entire gorge mouth right now! Crush every open trail forward and do not let that academy freshman reach the road!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Ashfall Frontier Gorge"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ashfall frontier gorge.",
+    "narrative_sync": "High along the scorched upper volcanic canyon rim, massive billowing dust clouds and bright crimson signal flares pour swiftly downward across the entire main frontier approach—choking off the sole surface road back toward Royal Astoria behind thick swirling walls of rolling grey volcanic ash.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Holding his stance beside fractured iron iron with one hundred sixty-eight health and barely one hundred twenty-one mana remaining, Ronan makes the smart tactical call right away: defeating Dorian alone is possible, yet colliding head-on with a fresh reinforcement cordon on empty reserves is suicide.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Sweeping his sharp dark gaze swiftly away from the choked exit pass toward the scarred lower canyon flank behind Viktor's shattered suppression perimeter, Ronan spots an unsealed glowing purple fissure pulsing steadily beneath tilted basalt slabs—a deeper breach Dorian's pursuit cordon missed completely.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Ignoring Dorian's furious shout tearing across the smoky bottleneck as heavy armored boots pound rapidly nearer down the upper slope, Ronan plants his lead boot firmly onto scarred volcanic stone and sprints flat-out toward that unsealed glowing fissure behind the broken perimeter.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "ashfall_frontier_gorge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Ashfall Frontier Gorge",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in ashfall frontier gorge.",
+    "narrative_sync": "Vaulting cleanly off the crumbling canyon lip at full sprint with his dark spell-dagger gripped firmly in his right hand and his torn left sleeve whipping behind his bruised ribs, Ronan dives straight down through the pulsing fissure ahead of closing blades.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Dropping swiftly onto a fractured basalt bridge platform deep inside a vast subterranean crystal cavern, Ronan absorbs the heavy fall in a tight crouch—surrounded closely by towering jagged obsidian pillars and glowing indigo crystal veins arching high across the vast dark cavern ceiling overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Rising steadily onto his boots while distant shouts fade far above the steep rocky throat behind him, Ronan slides his dark spell-dagger cleanly back into its waist sheath and inspects the narrow slanted crystal archway guarding his sole entrance tunnel back upward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Spotting a deeply cracked basalt keystone wedged tightly across the upper frame of that narrow crystal throat, Ronan pivots smoothly off his plant foot and drives a sharp reinforced combat boot kick straight into the fractured stone seam without burning any mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in b rank crystal rift depths.",
+    "narrative_sync": "With one sharp echoing stone crack, heavy jagged obsidian slabs and thick glowing purple crystal clusters slide tightly downward across the narrow entrance seam—wedging the steep rocky fissure pass completely shut from floor to ceiling against any surface pursuit down from the gorge above.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in b rank crystal rift depths.",
+    "narrative_sync": "Beyond that sealed crystal choke, deep subterranean quiet settles swiftly across the untouched lower B-Rank Crystal Rift Depths—countless towering obsidian columns rise beneath glowing indigo crystal veins while fractured basalt bridge platforms wind steadily onward into uncharted monster territory ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 22 | HP 168/310 | MP 150/244 | TIER 3 ACTIVE",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Leaning his shoulders briefly against a cold obsidian pillar to catch his breath in rare quiet, Ronan watches his floating dark status panel tick cleanly upward as natural recovery lifts his mana from one hundred twenty-one back up to one hundred fifty out of two hundred forty-four.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 22 | EXP 1,200/7,200 | HP 168/310 | MP 150/244",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Holding steady at level twenty-two with one hundred sixty-eight of three hundred ten health, one hundred fifty mana, and zero potions remaining beside his torn left uniform sleeve, Ronan pushes firmly off the dark obsidian pillar—fixing his sharp gaze down the deep crystal rift ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in b rank crystal rift depths.",
+    "narrative_sync": "Deep inside the B-Rank crystal rift depths, towering jagged obsidian spires and dark stone pillars rise beneath glowing violet crystal veins overhead, linking fractured basalt bridge platforms across a yawning subterranean chasm where heavier monster pressure hums far stronger than the outer breach he left behind.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Crouched beside a jagged crystal pillar with his dagger still sheathed securely at his hip, Ronan feels cold cavern drafts bite through his torn left uniform sleeve—checking his aching ribs at one hundred sixty-eight health and one hundred fifty mana as sharp claw scrapes echo closer.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Rising steadily onto his boots with both shoulders squared along the narrow stone ledge, Ronan draws his slender dark steel dagger straight into his right hand while keeping his left palm open and ready—tracking three swift shadows darting between glowing violet crystal columns straight ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "B-Rank Abyssal Hound",
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Abyssal Hound} in b rank crystal rift depths.",
+    "narrative_sync": "Three heavily armored Abyssal Hounds stalk out from behind the jagged crystal columns onto the narrow basalt bridge—two agile level-twenty-five flankers fanning wide across both stone edges around a bulkier level-twenty-six armored pack leader whose bright violet dorsal spikes flare straight toward Ronan's raised blade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "As the two level-twenty-five flankers split left and right to pincer his torn side, Ronan surges diagonally toward the nearer crystal column to keep every foe in front.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Sweeping his open left fingertips across the narrowing stone gap, Ronan snaps three rapid one-mana Arcane Needles straight across the flanking hounds—spending down to one hundred forty-seven mana to bank hits one, two, and three inside six seconds!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Abyssal Hound",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Pivoting cleanly off the staggered flanker onto its charging packmate, Ronan drives Hit Four downward—detonating twenty-five hundred percent critical power straight through its glowing violet dorsal spine!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Abyssal Hound",
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Abyssal Hound} in b rank crystal rift depths.",
+    "narrative_sync": "Blinding crimson light bursts outward through shattered dorsal plates as the slain hound scatters into drifting purple embers, pouring eighteen hundred experience straight into Ronan's gauge—pushing him up to three thousand out of seven thousand two hundred while the surviving pair snarls backward across fractured stone.",
+    "locked_state_clauses": []
+  }
+]

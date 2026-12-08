@@ -53,16 +53,16 @@ After clashing with Level-5 noble vanguard Gideon Sterling, Ronan takes his rapi
 🔥 Series: My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks
 🎬 Release: Part 1 — Act 1 Feature (Covers Episodes 01 - 04)
 ⏱️ FULL EPISODE RUNTIME & TIMELINE:
-• Full Runtime: 75.4 Minutes (1:15:21)
-• Episode Bounds: 00:00 - 1:15:21
+• Full Runtime: 114.4 Minutes (1:54:24)
+• Episode Bounds: 00:00 - 1:54:24
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ⏱️ CHAPTER TIMESTAMPS:
-00:00 - Episode 01: The F Rank Obelisk and The First E Rank Gate (19m 37s)
-19:37 - Episode 02: Deep E Rank Gate Grind Lv3 to Lv8 (18m 24s)
-38:01 - Episode 03: The D Rank Swarm Gate (18m 53s)
-56:54 - Episode 04: Sabotaged C Rank Gate and Obsidian Behemoth (18m 27s)
-1:15:21 - Act 1 Climax & Cliffhanger
+00:00 - Episode 05: The Buckler Parry Duel (29m 08s)
+29:08 - Episode 06: The Ashfall Rift Grind (27m 49s)
+56:56 - Episode 07: The B Rank Abyssal Breach (28m 42s)
+1:25:39 - Episode 08: Deep Frontier B Rank Breach (28m 45s)
+1:54:24 - Act 2 Climax & Cliffhanger
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 💬 COMMUNITY QUESTION:

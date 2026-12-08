@@ -65,41 +65,44 @@
         >
           <div class="space-y-4">
             <div class="flex items-start justify-between gap-2">
-              <span class="text-xs font-mono px-2.5 py-1 rounded bg-purple-50 dark:bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-500/30 uppercase font-bold">
-                {{ item.format || (item.bibleDirectives?.format?.includes('16:9') ? 'Format 2: 16:9 Landscape' : 'Format 1: 9:16 Webtoon') }}
-              </span>
-              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">{{ item.episodes.length }} Episode{{ item.episodes.length > 1 ? 's' : '' }}</span>
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="text-xs font-mono px-2.5 py-1 rounded bg-purple-50 dark:bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-500/30 uppercase font-bold">
+                  {{ item.format || (item.bibleDirectives?.format?.includes('16:9') ? 'Format 2: 16:9 Landscape' : 'Format 1: 9:16 Webtoon') }}
+                </span>
+                <span
+                  v-if="item.tracker?.status === 'DROPPED'"
+                  class="text-xs font-mono px-2.5 py-1 rounded bg-rose-50 dark:bg-rose-500/10 text-rose-700 dark:text-rose-400 border border-rose-200 dark:border-rose-500/30 uppercase font-bold"
+                >
+                  Dropped
+                </span>
+                <span
+                  v-else-if="item.tracker?.status === 'COMPLETED'"
+                  class="text-xs font-mono px-2.5 py-1 rounded bg-sky-50 dark:bg-sky-500/10 text-sky-700 dark:text-sky-400 border border-sky-200 dark:border-sky-500/30 uppercase font-bold"
+                >
+                  Completed
+                </span>
+              </div>
+              <span class="text-xs font-mono text-slate-500 dark:text-slate-400 shrink-0">{{ item.episodes.length }} Episode{{ item.episodes.length === 1 ? '' : 's' }}</span>
             </div>
 
             <div>
               <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">
-                {{ item.name }}
+                {{ formatSeriesTitle(item) }}
               </h3>
               <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">
                 {{ item.characterAnchor || 'Universal character prompt seed configured.' }}
               </p>
             </div>
 
-            <!-- Episodes List Mini -->
-            <div class="space-y-2 pt-2 border-t border-slate-100 dark:border-slate-800">
-              <div 
-                v-for="ep in item.episodes" 
-                :key="ep.id"
-                class="flex items-center justify-between text-xs bg-slate-50 dark:bg-slate-950/60 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800"
+            <!-- Tracker Upload Cadence Badge -->
+            <div v-if="item.tracker" class="flex flex-wrap items-center gap-2 pt-1">
+              <span
+                class="inline-flex items-center space-x-1.5 text-[11px] font-mono px-2.5 py-1 rounded-lg border font-semibold"
+                :class="getUploadBadgeClass(item.tracker)"
               >
-                <div class="flex items-center space-x-2">
-                  <PlayCircle class="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
-                  <span class="font-medium text-slate-900 dark:text-slate-100 truncate max-w-[140px]">{{ ep.name }}</span>
-                </div>
-                <div class="flex items-center space-x-2 font-mono text-[10px]">
-                  <span v-if="ep.audioDurationFormatted" class="text-purple-700 dark:text-purple-400 bg-purple-50 dark:bg-purple-500/10 px-1.5 py-0.5 rounded border border-purple-200 dark:border-purple-500/20 font-semibold">
-                    ⏱️ {{ ep.audioDurationFormatted }}
-                  </span>
-                  <span v-else-if="ep.audioCount > 0" class="text-purple-600 dark:text-purple-400 font-semibold">
-                    {{ ep.audioCount }} VO
-                  </span>
-                </div>
-              </div>
+                <Clock class="w-3 h-3 shrink-0" />
+                <span>{{ formatUploadLabel(item.tracker) }}</span>
+              </span>
             </div>
           </div>
 
@@ -120,10 +123,47 @@
 
 <script setup>
 import { ref, onMounted } from 'vue'
-import { Film, ArrowRight, PlayCircle } from 'lucide-vue-next'
+import { Film, ArrowRight, Clock } from 'lucide-vue-next'
 
 const franchises = ref([])
 const loading = ref(true)
+
+const formatSeriesTitle = (item) => {
+  const match = String(item.id || '').match(/^Series_0*(\d+)/i)
+  if (!match) return item.name
+  const seriesNum = Number(match[1])
+  if (new RegExp(`^Series\\s+0*${seriesNum}\\b`, 'i').test(item.name || '')) {
+    return item.name
+  }
+  return `Series ${seriesNum} - ${item.name}`
+}
+
+const getUploadBadgeClass = (tracker) => {
+  if (!tracker) return 'bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
+  if (tracker.urgency === 'up_to_date') {
+    return 'bg-emerald-50 dark:bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border-emerald-200 dark:border-emerald-500/30'
+  }
+  if (tracker.urgency === 'nearly_overdue') {
+    return 'bg-orange-50 dark:bg-orange-500/10 text-orange-700 dark:text-orange-400 border-orange-200 dark:border-orange-500/30'
+  }
+  if (tracker.urgency === 'overdue') {
+    return 'bg-red-50 dark:bg-red-500/10 text-red-700 dark:text-red-400 border-red-200 dark:border-red-500/30'
+  }
+  return 'bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
+}
+
+const formatUploadLabel = (tracker) => {
+  if (!tracker?.lastUploadDate) return 'Last upload: Never'
+  const dateOnly = String(tracker.lastUploadDate).split(' ')[0]
+  const dt = new Date(`${dateOnly}T12:00:00`)
+  const prettyDate = isNaN(dt.getTime())
+    ? dateOnly
+    : dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+  if (tracker.status !== 'ACTIVE' || tracker.daysSinceUpload === null || tracker.daysSinceUpload === undefined) {
+    return `Last upload: ${prettyDate}`
+  }
+  return `Last upload: ${prettyDate} (${tracker.daysSinceUpload}d ago)`
+}
 
 const fetchFranchises = async () => {
   try {

@@ -1,0 +1,247 @@
+{
+  "episodeId": "EP23_The_Warden_of_the_Third_Stratum_and_The_Broken_Equal_Footing",
+  "franchiseId": "Series_04_The_Billion_Year_Sovereign",
+  "generatedAt": "2026-12-04T10:20:40.900Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "daylight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "lu_chen": "clean signature standard attire",
+    "mu_liuli": "24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair tied in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, calm composed expression, sleeveless fitted deep-azure high-collared martial tunic with pale seafoam-cyan trim, long flowing sheer azure water-silk forearm sleeves, pleated dark-navy split martial skirt over fitted black combat leggings, dark-blue soft-soled martial boots",
+    "zhan_kuo": "28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, fierce confident grin, faint metallic bronze-iron sheen along forearms, sleeveless dark-iron reinforced martial vest with riveted gunmetal shoulder plates, bare muscular arms wrapped in charcoal cloth wrist bindings, heavy slate-grey combat trousers tucked into iron-toed black leather boots",
+    "tribunal_warden_shi_hong": "42-year-old tall austere higher-dimension judicial warden, angular sharp jawline, swept-back iron-silver hair to nape, cold piercing pale-silver eyes with twin concentric white halo rings, severe unyielding expression, heavy slate-white high-collared Tribunal Warden coat-robe with structured silver-trimmed pauldrons, layered platinum-silver chest sash with three horizontal Stratum-bar inlays, wide cuffed sleeves, dark-silver belted waist, white-and-silver tribunal boots, triple-ringed silver halo floating behind head",
+    "jiang_qingxue": "clean signature standard attire",
+    "han_feng": "clean signature standard attire",
+    "tribunal_marble_sentinel": "seamless white-marble body segments veined with thin glowing silver seams",
+    "ye_xingchen": "clean signature standard attire",
+    "grandmaster_shen": "clean signature standard attire",
+    "wang_bao": "clean signature standard attire"
+  },
+  "held_props": {
+    "heavenly_dao_simulator_hud": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes.",
+      "notes": "Locked across all episode scenes: Heavenly Dao Simulator Interface."
+    },
+    "ascension_summons_token": {
+      "canonical_name": "Ascension Summons Token",
+      "container": null,
+      "visual_form": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "tribunal_equalisation_bell": {
+      "canonical_name": "Tribunal Equalisation Bell",
+      "container": null,
+      "visual_form": "single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "white_marble_ascension_stairway": {
+      "canonical_name": "White-Marble Ascension Stairway",
+      "container": null,
+      "visual_form": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "sky_ascension_tribunal": {
+      "canonical_name": "Higher-Dimension Ascension Tribunal",
+      "container": null,
+      "visual_form": "colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold",
+      "notes": "Locked across all episode scenes: Higher-Dimension Ascension Tribunal."
+    },
+    "samsara_reset_pylon": {
+      "canonical_name": "Samsara Reset Pylon",
+      "container": null,
+      "visual_form": "single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "higher_dimension_ascension_tribunal": {
+      "canonical_name": "Higher-Dimension Ascension Tribunal",
+      "container": null,
+      "visual_form": "colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "heavenly_dao_simulator_interface": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_007",
+      "to_scene": "IMG_009",
+      "holder_id": "tribunal_warden_shi_hong",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_017",
+      "to_scene": "IMG_020",
+      "holder_id": "tribunal_warden_shi_hong",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_028",
+      "to_scene": "IMG_030",
+      "holder_id": "tribunal_warden_shi_hong",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_033",
+      "to_scene": "IMG_040",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_039",
+      "to_scene": "IMG_044",
+      "holder_id": "tribunal_warden_shi_hong",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_046",
+      "to_scene": "IMG_047",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_050",
+      "to_scene": "IMG_051",
+      "holder_id": "tribunal_warden_shi_hong",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_055",
+      "to_scene": "IMG_056",
+      "holder_id": "tribunal_warden_shi_hong",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_059",
+      "to_scene": "IMG_060",
+      "holder_id": "tribunal_warden_shi_hong",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_069",
+      "to_scene": "IMG_076",
+      "holder_id": "tribunal_warden_shi_hong",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_078",
+      "to_scene": "IMG_079",
+      "holder_id": "tribunal_warden_shi_hong",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_080",
+      "to_scene": "IMG_081",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_083",
+      "to_scene": "IMG_084",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_086",
+      "to_scene": "IMG_088",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 41,
+        "to_scene": 44,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 45,
+        "to_scene": 80,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "ascension_summons_token",
+        "from_scene": 46,
+        "to_scene": 120,
+        "state": "cracked_token",
+        "dna_append": "hairline diagonal fracture crack across the white-jade face with faint silver-white light leaking from the fissure",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 81,
+        "to_scene": 82,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 83,
+        "to_scene": 95,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 96,
+        "to_scene": 120,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      }
+    ],
+    "posture_locks": [
+      {
+        "entity_id": "jiang_qingxue",
+        "from_scene": 111,
+        "to_scene": 120,
+        "state": "kneeling",
+        "dna_append": "kneeling directly on the ground floor",
+        "strip_patterns": [
+          "proud upright posture with raised chin",
+          "proud upright posture",
+          "standing tall",
+          "standing command",
+          "upright posture"
+        ],
+        "force_grounded_camera": true
+      }
+    ],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

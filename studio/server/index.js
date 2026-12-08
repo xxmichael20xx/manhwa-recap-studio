@@ -12,6 +12,7 @@ import { VideoService } from './services/videoService.js'
 import { ActivityLogService } from './services/activityLogService.js'
 import { VisualQaService } from './services/visualQaService.js'
 import { PackagingService } from './services/packagingService.js'
+import { TeaserShortService } from './services/teaserShortService.js'
 import { findMatchingScenes } from '../src/utils/flowSyncMatcher.js'
 
 dotenv.config()
@@ -2191,6 +2192,99 @@ app.get('/api/episodes/:franchiseId/:episodeId/shorts/:filename', (req, res) => 
       'Accept-Ranges': 'bytes'
     }
     res.writeHead(200, head)
+    fs.createReadStream(filePath).pipe(res)
+  }
+})
+
+// Series Future-Events Teaser Short (9:16 Native Wave-of-6 Trailer)
+app.get('/api/franchises/:franchiseId/teaser-short', async (req, res) => {
+  try {
+    const { franchiseId } = req.params
+    const data = await TeaserShortService.getTeaserData(franchiseId)
+    res.json(data)
+  } catch (err) {
+    res.status(500).json({ error: err.message })
+  }
+})
+
+app.post('/api/franchises/:franchiseId/teaser-short/upload-plate', async (req, res) => {
+  try {
+    const { franchiseId } = req.params
+    const { tag, base64Data } = req.body || {}
+    const data = await TeaserShortService.uploadPlate(franchiseId, tag, base64Data)
+    res.json({ success: true, ...data })
+  } catch (err) {
+    res.status(400).json({ error: err.message })
+  }
+})
+
+app.post('/api/franchises/:franchiseId/teaser-short/upload-zip', async (req, res) => {
+  try {
+    const { franchiseId } = req.params
+    const { zipBase64 } = req.body || {}
+    const data = await TeaserShortService.uploadZip(franchiseId, zipBase64)
+    res.json({ success: true, ...data })
+  } catch (err) {
+    res.status(400).json({ error: err.message })
+  }
+})
+
+app.post('/api/franchises/:franchiseId/teaser-short/compile', async (req, res) => {
+  try {
+    const { franchiseId } = req.params
+    const data = await TeaserShortService.compileTeaserShort(franchiseId)
+    res.json({ success: true, ...data })
+  } catch (err) {
+    console.error('Error compiling series teaser short:', err)
+    res.status(500).json({ error: err.message })
+  }
+})
+
+app.get('/api/franchises/:franchiseId/teaser-short/assets/:filename', (req, res) => {
+  const { franchiseId, filename } = req.params
+  const safeFilename = path.basename(filename)
+  const filePath = path.resolve(projectRoot, '01_Franchises', franchiseId, 'omnibus', 'shorts_teaser', safeFilename)
+  if (!fs.existsSync(filePath)) {
+    return res.status(404).send(`Teaser asset (${safeFilename}) not found`)
+  }
+  res.sendFile(filePath)
+})
+
+app.get('/api/franchises/:franchiseId/teaser-short/video', (req, res) => {
+  const { franchiseId } = req.params
+  const filePath = path.resolve(projectRoot, '01_Franchises', franchiseId, 'omnibus', 'shorts_teaser', 'Series_Teaser_9x16.mp4')
+  if (!fs.existsSync(filePath)) {
+    return res.status(404).send('Series teaser short video not found')
+  }
+
+  const stat = fs.statSync(filePath)
+  const fileSize = stat.size
+  const range = req.headers.range
+  const isDownload = req.query.download === '1' || req.query.download === 'true'
+
+  if (isDownload) {
+    res.setHeader('Content-Disposition', `attachment; filename="${franchiseId}_Future_Teaser_9x16.mp4"`)
+  }
+
+  if (range) {
+    const parts = range.replace(/bytes=/, '').split('-')
+    const start = parseInt(parts[0], 10)
+    const end = parts[1] ? parseInt(parts[1], 10) : fileSize - 1
+    const chunksize = (end - start) + 1
+    const file = fs.createReadStream(filePath, { start, end })
+    res.writeHead(206, {
+      'Content-Range': `bytes ${start}-${end}/${fileSize}`,
+      'Accept-Ranges': 'bytes',
+      'Content-Length': chunksize,
+      'Content-Type': 'video/mp4'
+    })
+    file.pipe(res)
+  } else {
+    res.writeHead(200, {
+      'Content-Length': fileSize,
+      'Content-Type': 'video/mp4',
+      'Accept-Ranges': 'bytes'
+    })
     fs.createReadStream(filePath).pipe(res)
   }
 })

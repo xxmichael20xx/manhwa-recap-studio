@@ -1,0 +1,69 @@
+{"s":0,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","aura":"none","posture":"walking_relaxed","held_weapon":"ascension_summons_token","attire_damage":"thin_bleeding_cut_left_cheek"},"reason":"EP22 seed: Lu Chen enters Higher-Dimension Ascension Tribunal Floor 1 threshold with left cheek cut from EP21 and Ascension Summons Token in right hand"}
+{"s":0,"e":"tribunal_herald_wen_jue","set":{"outfit":"pearl_tribunal_robe","posture":"standing_serene","held_weapon":"tribunal_equalisation_bell"},"reason":"EP22 seed: Tribunal Herald Wen Jue presides at Floor 1 perimeter with Tribunal Equalisation Bell"}
+{"s":11,"e":"mu_liuli","set":{"outfit":"azure_tide_robe","posture":"standing_poised","held_weapon":"none"},"reason":"EP22 seed: Mu Liuli of Azure Tide World enters Floor 1 elimination pool"}
+{"s":0,"e":"zhan_kuo","set":{"outfit":"iron_bone_vest","posture":"standing_brawler","held_weapon":"none"},"reason":"EP22 seed: Zhan Kuo of Iron Bone World enters Floor 1 elimination pool"}
+{"s":0,"e":"ascension_summons_token","set":{"lifecycle":"active"},"reason":"EP22 seed: Ascension Summons Token active in Lu Chen right hand"}
+{"s":0,"e":"tribunal_equalisation_bell","set":{"lifecycle":"active"},"reason":"EP22 seed: Tribunal Equalisation Bell held in Wen Jue right hand"}
+{"s":0,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"EP22 seed: Heavenly Dao Simulator Interface cloaked at Floor 1 entry"}
+{"s":3,"e":"lu_chen","set":{"held_weapon":"none","posture":"walking_relaxed"},"reason":"Lu Chen stows Ascension Summons Token inside his hoodie pocket before crossing onto Floor 1"}
+{"s":3,"e":"ascension_summons_token","set":{"lifecycle":"dormant"},"reason":"Ascension Summons Token stowed away inside Lu Chen hoodie pocket"}
+{"s":5,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen halts inside the outer silver ring of Floor One Arena"}
+{"s":19,"e":"mu_liuli","set":{"posture":"standing_poised"},"reason":"Mu Liuli shifts into a fluid martial palm stance watching the confrontation"}
+{"s":21,"e":"tribunal_herald_wen_jue","set":{"posture":"standing_calm"},"reason":"Wen Jue snaps wrist to toll the Tribunal Equalisation Bell"}
+{"s":23,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes EQUAL FOOTING LOCK: STRATUM 1 | SEALED ARCHIVE: LOCKED"}
+{"s":24,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen draws bare hands from hoodie pockets into balanced combat readiness"}
+{"s":25,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Heavenly Dao Simulator Interface fades as Floor 1 melee begins"}
+{"s":26,"e":"zhan_kuo","set":{"posture":"standing_brawler"},"reason":"Zhan Kuo drops low and charges across white marble toward Lu Chen"}
+{"s":37,"e":"zhan_kuo","set":{"posture":"knocked_back"},"reason":"Lu Chen redirects Zhan Kuo's lunge, launching the Iron Bone fighter off-balance onto the white marble floor"}
+{"s":41,"e":"tribunal_marble_sentinel","set":{"posture":"standing"},"reason":"Both stationed Marble Sentinels wake and lift off Qindu Stadium turf (one unmarked, one with cracked chest fissure)"}
+{"s":45,"e":"samsara_reset_pylon","set":{"lifecycle":"emerging"},"reason":"Both Marble Sentinels pull the first Samsara Reset Pylon out of folded white light in Jiangnan Transit Plaza"}
+{"s":46,"e":"samsara_reset_pylon","set":{"lifecycle":"active"},"reason":"First Samsara Reset Pylon locks upright into Jiangnan Transit Plaza with three orbiting silver rings"}
+{"s":48,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"none"},"reason":"Commander Han Feng arrives at Jiangnan Transit Plaza perimeter barricade"}
+{"s":48,"e":"grandmaster_shen","set":{"posture":"standing_calm","held_weapon":"none"},"reason":"Grandmaster Shen arrives at Jiangnan Transit Plaza perimeter barricade"}
+{"s":48,"e":"jiang_qingxue","set":{"posture":"observing_sky_plaza","held_weapon":"celestial_star_astrolabe"},"reason":"Jiang Qingxue arrives at Jiangnan Transit Plaza carrying Celestial Star Astrolabe"}
+{"s":48,"e":"celestial_star_astrolabe","set":{"lifecycle":"equipped"},"reason":"Celestial Star Astrolabe held by Jiang Qingxue at Jiangnan Transit Plaza"}
+{"s":48,"e":"wang_bao","set":{"posture":"gripping_stance","held_weapon":"none"},"reason":"Wang Bao arrives at Jiangnan Transit Plaza perimeter beside defenders"}
+{"s":49,"e":"han_feng","set":{"posture":"scanning_device","held_weapon":"tactical_spirit_spectrometer"},"reason":"Han Feng draws Tactical Spirit Spectrometer and scans the Samsara Reset Pylon"}
+{"s":49,"e":"tactical_spirit_spectrometer","set":{"lifecycle":"equipped"},"reason":"Tactical Spirit Spectrometer held by Commander Han Feng during Jiangnan plaza scan"}
+{"s":56,"e":"tribunal_marble_sentinel","set":{"posture":"standing"},"reason":"Both Marble Sentinels stand flank watch beside active Samsara Reset Pylon"}
+{"s":57,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"none"},"reason":"Han Feng stows Tactical Spirit Spectrometer inside Defense Council war room"}
+{"s":57,"e":"tactical_spirit_spectrometer","set":{"lifecycle":"stowed"},"reason":"Tactical Spirit Spectrometer stowed upon entering Defense Council war room"}
+{"s":57,"e":"jiang_qingxue","set":{"posture":"standing_aloof","held_weapon":"none"},"reason":"Jiang Qingxue stows Celestial Star Astrolabe inside Defense Council war room"}
+{"s":57,"e":"celestial_star_astrolabe","set":{"lifecycle":"stowed"},"reason":"Celestial Star Astrolabe stowed upon entering Defense Council war room"}
+{"s":57,"e":"grandmaster_shen","set":{"posture":"standing_calm","held_weapon":"none"},"reason":"Grandmaster Shen stands inside Defense Council war room"}
+{"s":63,"e":"lu_chen","set":{"posture":"standing_calm","held_weapon":"none"},"reason":"Cut back to Floor 1 Arena; Lu Chen squared off under Equal Footing Stratum 1 keeping drying left cheek cut"}
+{"s":63,"e":"zhan_kuo","set":{"outfit":"iron_bone_vest","posture":"standing_brawler","held_weapon":"none"},"reason":"Zhan Kuo faces Lu Chen on Tribunal Floor One Arena"}
+{"s":63,"e":"mu_liuli","set":{"outfit":"azure_tide_robe","posture":"standing_poised","held_weapon":"none"},"reason":"Mu Liuli faces Lu Chen on Tribunal Floor One Arena"}
+{"s":65,"e":"zhan_kuo","set":{"posture":"standing_brawler"},"reason":"Zhan Kuo launches furious iron-fist barrage against Lu Chen on Floor 1"}
+{"s":68,"e":"mu_liuli","set":{"posture":"standing_poised"},"reason":"Mu Liuli enters fluid martial palm stance and joins from opposite flank"}
+{"s":73,"e":"zhan_kuo","set":{"posture":"standing_brawler"},"reason":"Zhan Kuo recovers wide brawler footing after pincer collision"}
+{"s":75,"e":"zhan_kuo","set":{"posture":"standing_brawler"},"reason":"Zhan Kuo resumes alternating iron-fist barrage across Floor 1"}
+{"s":80,"e":"zhan_kuo","set":{"posture":"standing_brawler"},"reason":"Scene 80 Exit: Zhan Kuo squared off facing Lu Chen and Mu Liuli"}
+{"s":80,"e":"mu_liuli","set":{"posture":"standing_poised"},"reason":"Scene 80 Exit: Mu Liuli poised in opposite flank stance"}
+{"s":81,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","aura":"none","posture":"standing_calm","attire_damage":"thin_bleeding_cut_left_cheek","held_weapon":"none"}}
+{"s":81,"e":"mu_liuli","set":{"outfit":"azure_tide_robe","posture":"standing_poised","held_weapon":"none"}}
+{"s":81,"e":"zhan_kuo","set":{"outfit":"iron_bone_vest","posture":"standing_brawler","held_weapon":"none"}}
+{"s":81,"e":"tribunal_herald_wen_jue","set":{"outfit":"pearl_tribunal_robe","posture":"standing_calm","held_weapon":"tribunal_equalisation_bell"}}
+{"s":81,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"}}
+{"s":84,"e":"lu_chen","set":{"attire_damage":"torn_left_sleeve_and_cheek_cut"}}
+{"s":86,"e":"zhan_kuo","set":{"posture":"standing_brawler"}}
+{"s":87,"e":"zhan_kuo","set":{"posture":"standing_brawler"}}
+{"s":95,"e":"mu_liuli","set":{"posture":"kneeling_winded"}}
+{"s":97,"e":"zhan_kuo","set":{"posture":"knocked_back"}}
+{"s":98,"e":"lu_chen","set":{"posture":"standing_calm"}}
+{"s":101,"e":"mu_liuli","set":{"posture":"standing_poised"}}
+{"s":102,"e":"lu_chen","set":{"posture":"walking_relaxed"}}
+{"s":104,"e":"lu_chen","set":{"posture":"standing_calm"}}
+{"s":104,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"}}
+{"s":105,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"}}
+{"s":106,"e":"lu_chen","set":{"aura":"primordial_starlight"}}
+{"s":107,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"}}
+{"s":108,"e":"lu_chen","set":{"aura":"none"}}
+{"s":112,"e":"samsara_reset_pylon","set":{"lifecycle":"active"}}
+{"s":113,"e":"jiang_qingxue","set":{"outfit":"white_trench","posture":"observing_sky_plaza","held_weapon":"none"}}
+{"s":113,"e":"han_feng","set":{"outfit":"tactical_uniform","posture":"standing_command","held_weapon":"none"}}
+{"s":115,"e":"tribunal_marble_sentinel","set":{"outfit":"default","posture":"standing","held_weapon":"none"}}
+{"s":118,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"}}
+{"s":119,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"}}
+{"s":120,"e":"lu_chen","set":{"posture":"walking_relaxed"}}
+{"s":120,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"}}

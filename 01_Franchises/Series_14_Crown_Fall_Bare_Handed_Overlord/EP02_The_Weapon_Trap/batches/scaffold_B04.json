@@ -1,0 +1,447 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Darius Voss",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Darius Voss} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Buckled red steel caves inward around Darius Voss as he slumps unconscious inside the wrecked container wall, completely defeated and empty-handed. Out on the concrete dock, the two shattered halves of his cursed blade lie dead beside Cole's heavy worn boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole steps beside the broken blade fragments and lifts his right hand, letting his cracked iron ring flare with a sharp cyan pulse. Both shattered halves vanish straight into his Spatial Inventory, leaving zero guild steel behind on the scarred concrete dock.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Collapsed Freight Yard",
+      "System HUD Panel",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "System HUD Panel",
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 3 | HP 175/220 | MP 30/110 | CE 11100",
+    "visual_literal": "NONE in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole winces as the System HUD Panel chimes—his ring auto-salvages the broken Rare blade into four thousand two hundred Crucible Essence. Combined with three thousand five hundred for defeating Darius and fifteen hundred for First Perfection, his pool hits eleven thousand one hundred.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "With eleven thousand one hundred Crucible Essence burning inside his veins, Cole turns sharply away from the ruined shipping container and tilts his chin toward the overhead gantry cranes. Darius Voss is finished, yet Soren Vance still holds the high steel ground.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Watching Darius crash unconscious into the torn crate below, Soren Vance drops every ounce of patience on the crane catwalk. His cold grey eyes narrow under silver-streaked black hair as he pours thick pale wind mana into his silver recurve warbow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Soren nocks a rapid cluster of pale wind shafts and unleashes a ferocious B-Rank Gale-Piercer Barrage from the overhead steel gantry. Razor-white air streams shriek downward off the glowing bowstring, turning the entire concrete loading dock into a howling kill box.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "High-pressure wind arrows punch straight through rusted shipping containers, shredding heavy red steel walls into jagged ribbons. Cole sprints hard across the scarred concrete dock while overlapping pale gale blasts blow open the heavy container crates directly behind his heels.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "High above the smoking yard, Soren tracks Cole's desperate sprint without blinking and keeps his recurve bow singing nonstop. Arrow after arrow tears down from the crane catwalk, splintering rusted container doors and erasing every scrap of upright steel cover.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Halfway to the far warehouse lane, a condensed wind blast punches clean through the steel crate shielding Cole's flank. He snaps both runic knuckle-bands up to guard his face against flying metal shrapnel while the howling air shockwave hammers into his left side.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Another screaming Gale-Piercer blast shreds the corner crate beside him and hurls Cole hard into a thick steel bulkhead. Pain shoots through the grazed wearer's own right trench shoulder and battered ribs as his health plunges down to ninety out of two hundred twenty.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole drops to one knee behind the torn steel bulkhead, chest heaving as fresh wind shafts clang violently against the outer iron plate. A thin line of blood stains his lip, and his wrapped forearms tremble under the relentless overhead storm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Up on the gantry catwalk, Soren Vance advances along the narrow iron beam with another condensed gale arrow glowing on his recurve bow. Knowing Cole is trapped and bleeding behind that shredded steel bulkhead, Soren draws the bowstring taut for the finishing shot.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Collapsed Freight Yard",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 3 | HP 90/220 | MP 30/110 | CE 11100",
+    "visual_literal": "NONE in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Hunkered low behind the rattling iron bulkhead, Cole calls up his translucent System HUD Panel in crisp cyan glow. Ninety health left out of two hundred twenty, thirty mana remaining—yet eleven thousand one hundred Crucible Essence burns ready inside his pool.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "As wind arrows punch holes higher up the bent bulkhead wall, Cole stops saving his hard-won essence. He dumps eleven hundred Crucible Essence straight into his physique track, driving the final surge of Bone-Forging deep through every rib, shin, and wrapped forearm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Warm golden-cyan light snaps through his skeleton as Bone-Forging locks completely shut, sealing fractured bone without a single blocked channel. Exactly ten thousand Crucible Essence remains inside his core—the exact steep threshold needed to break his Crucible past Level One.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Collapsed Freight Yard",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 3 | HP 90/220 | MP 30/110 | CE 10000",
+    "visual_literal": "NONE in bastion 4 collapsed freight yard.",
+    "narrative_sync": "The System HUD Panel shifts from pale cyan to blazing gold, illuminating the single upgrade requirement that stayed locked since Episode One: Bone-Forging plus ten thousand Crucible Essence. With wind shrieking above the bulkhead, Cole confirms the Level Two Crucible evolution.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "All ten thousand Crucible Essence drains out of his pool in one roaring golden-cyan surge. The cracked iron ring on Cole's right index finger pulses brightly against his wrapped knuckle, locking the entire freight yard outside into dead, motionless silence.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Under the crimson Rift sky, every flying steel splinter and screaming white gale arrow hangs dead still in mid-air above the shredded containers. Physical time locks completely frozen across the freight yard while golden cracks tear through Cole's silent mindscape.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in zero throne crucible fractured pillar.",
+    "narrative_sync": "Inside the obsidian void, the endless reflective black floor splits violently open with a soundless thunderclap. A colossal shattered obsidian pillar erupts out of the abyss and hangs suspended at the center, laced with glowing gold fault-lines and floating cyan dust motes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Cole stands beneath the towering shattered obsidian pillar on the mirror-black stone, bathed in the pale golden glow of Crucible Level Two. The graze on the wearer's own right trench shoulder remains visible, yet his posture feels denser, heavier, and sharper than steel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Zero-Throne Crucible — Fractured Pillar",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 160/260 | MP 140/160 | CE 0",
+    "visual_literal": "NONE in zero throne crucible fractured pillar.",
+    "narrative_sync": "The System HUD Panel chimes in brilliant gold, surging his base combat power up to six thousand eight hundred. His pools expand to one hundred sixty health out of two hundred sixty and one hundred forty mana out of one hundred sixty.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 160/260 | MP 140/160 | CE 0",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Beside the glowing gold pillar, the System HUD Panel unlocks Weak-Point Overlay, Cole's first Level Two Crucible sight upgrade. Through it, every enemy stance, iron plate, and incoming attack flashes clear gold fracture seams that show exactly where solid defense breaks.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 160/260 | MP 140/160 | CE 0",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Below Weak-Point Overlay, the Physical and Magical Mode Toggle clicks open, awakening Fire, Wind, Earth, Water, Lightning, and Light at Basic rank through his bloodstream. Six elemental sparks briefly kiss his runic obsidian knuckle-bands before settling steadily back into sustainable Physical Mode.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Standing beneath the Fractured Pillar's gold fault-lines, Cole bites his grey hand-wrap tight over his runic knuckle-bands while his cracked iron ring gleams on his index finger. Crucible Level Two is awake, and Soren Vance on that crane catwalk has run out of time.",
+    "locked_state_clauses": []
+  }
+]

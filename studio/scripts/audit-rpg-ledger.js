@@ -76,7 +76,7 @@ let epEndTarget = null
 if (ledger && ledger.episodes) {
   const { key: curKey, keys: epKeys, index: curIdx } = resolveLedgerEpKey(ledger.episodes, episodeId)
   if (!curKey) {
-    warnings.push(`Episode "${episodeId}" not declared in rpg_state_ledger.json episodes`)
+    errors.push(`Episode "${episodeId}" not declared in rpg_state_ledger.json episodes (must declare start_state & end_state)`)
   } else {
     const curEp = ledger.episodes[curKey] || {}
     epStartState = cloneState(curEp.start_state || {})

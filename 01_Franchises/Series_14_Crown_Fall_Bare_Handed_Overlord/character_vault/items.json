@@ -15,7 +15,9 @@
       "reference_plate": "05_Item_Cracked_Iron_Ring.jpg",
       "hasPlate": true,
       "episodes": [
-        "EP01_The_Broken_Crystal"
+        "EP01_The_Broken_Crystal",
+        "EP02_The_Weapon_Trap",
+        "EP03_First_Throne_Down"
       ]
     },
     {
@@ -32,7 +34,9 @@
       "reference_plate": "06_Item_Runic_Obsidian_Knuckle_Bands.jpg",
       "hasPlate": true,
       "episodes": [
-        "EP01_The_Broken_Crystal"
+        "EP01_The_Broken_Crystal",
+        "EP02_The_Weapon_Trap",
+        "EP03_First_Throne_Down"
       ]
     },
     {
@@ -83,7 +87,94 @@
       "reference_plate": "09_Item_System_HUD_Panel.jpg",
       "hasPlate": true,
       "episodes": [
-        "EP01_The_Broken_Crystal"
+        "EP01_The_Broken_Crystal",
+        "EP02_The_Weapon_Trap",
+        "EP03_First_Throne_Down"
+      ]
+    },
+    {
+      "id": "gale_piercer_recurve_bow",
+      "name": "Gale-Piercer Recurve Bow",
+      "token": "@{Gale-Piercer Recurve Bow}",
+      "flowName": "Gale-Piercer Recurve Bow",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "Soren Vance's Rare B-Rank wind-channeled composite recurve bow.",
+      "dna": "single solitary sleek silver-and-obsidian composite recurve warbow with glowing pale-white wind-rune limbs and taut pale energy bowstring, textless artwork",
+      "dna_prompt_anchor": "@{Gale-Piercer Recurve Bow}, single solitary sleek silver-and-obsidian composite recurve warbow with glowing pale-white wind-rune limbs and taut pale energy bowstring, textless artwork",
+      "visual_dna": "single solitary sleek silver-and-obsidian composite recurve warbow with glowing pale-white wind-rune limbs and taut pale energy bowstring, textless artwork",
+      "reference_plate": "14_Item_Gale_Piercer_Recurve_Bow.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP02_The_Weapon_Trap"
+      ]
+    },
+    {
+      "id": "binding_curse_katana",
+      "name": "Binding Curse Katana",
+      "token": "@{Binding Curse Katana}",
+      "flowName": "Binding Curse Katana",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "Darius Voss's Rare B-Rank cursed blade designed to lock onto a target's grip and choke mana output.",
+      "dna": "single solitary jagged dark-obsidian odachi katana with pulsing violet curse-chain runes etched along the flat of the blade and a black cord-wrapped hilt, textless artwork",
+      "dna_prompt_anchor": "@{Binding Curse Katana}, single solitary jagged dark-obsidian odachi katana with pulsing violet curse-chain runes etched along the flat of the blade and a black cord-wrapped hilt, textless artwork",
+      "visual_dna": "single solitary jagged dark-obsidian odachi katana with pulsing violet curse-chain runes etched along the flat of the blade and a black cord-wrapped hilt, textless artwork",
+      "reference_plate": "15_Item_Binding_Curse_Katana.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP02_The_Weapon_Trap"
+      ]
+    },
+    {
+      "id": "molten_sovereign_cleaver",
+      "name": "Molten Sovereign Cleaver",
+      "token": "@{Molten Sovereign Cleaver}",
+      "flowName": "Molten Sovereign Cleaver",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "The Cinder-Horn Lesser Emperor's heavy volcanic-obsidian war cleaver wielded single-handedly in its right claw.",
+      "dna": "single solitary massive jagged volcanic-obsidian greatsword cleaver with glowing molten-crimson magma fissures running along the thick notched blade and a heavy dark-iron wrapped pommel hilt, textless artwork",
+      "dna_prompt_anchor": "@{Molten Sovereign Cleaver}, single solitary massive jagged volcanic-obsidian greatsword cleaver with glowing molten-crimson magma fissures running along the thick notched blade and a heavy dark-iron wrapped pommel hilt, textless artwork",
+      "visual_dna": "single solitary massive jagged volcanic-obsidian greatsword cleaver with glowing molten-crimson magma fissures running along the thick notched blade and a heavy dark-iron wrapped pommel hilt, textless artwork",
+      "reference_plate": "19_Item_Molten_Sovereign_Cleaver.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP03_First_Throne_Down"
+      ]
+    },
+    {
+      "id": "mythic_crown_shard",
+      "name": "Mythic Crown Shard",
+      "token": "@{Mythic Crown Shard}",
+      "flowName": "Mythic Crown Shard",
+      "type": "Artifact",
+      "category": "Artifacts",
+      "description": "Mythic Emperor drop left behind when Cole Harker crushes the Cinder-Horn Lesser Emperor bare-handed.",
+      "dna": "single solitary palm-sized jagged crimson-and-gold crystalline crown fragment with a dark obsidian core and hairline radiant pale-gold energy veins, textless artwork",
+      "dna_prompt_anchor": "@{Mythic Crown Shard}, single solitary palm-sized jagged crimson-and-gold crystalline crown fragment with a dark obsidian core and hairline radiant pale-gold energy veins, textless artwork",
+      "visual_dna": "single solitary palm-sized jagged crimson-and-gold crystalline crown fragment with a dark obsidian core and hairline radiant pale-gold energy veins, textless artwork",
+      "reference_plate": "20_Item_Mythic_Crown_Shard.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP03_First_Throne_Down"
+      ]
+    },
+    {
+      "id": "ashen_crown_breach_beacon",
+      "name": "Ashen Crown Breach Beacon",
+      "token": "@{Ashen Crown Breach Beacon}",
+      "flowName": "Ashen Crown Breach Beacon",
+      "type": "Artifact",
+      "category": "Artifacts",
+      "description": "Scorched Ashen Crown traitor relay pried from Soren Vance's collar that lured the Cinder-Horn Lesser Emperor to Bastion 4.",
+      "dna": "single solitary scorched matte-black metallic collar clasp etched with an inverted seven-point crown sigil and a fissured pulsing crimson-violet crystal relay core, textless artwork",
+      "dna_prompt_anchor": "@{Ashen Crown Breach Beacon}, single solitary scorched matte-black metallic collar clasp etched with an inverted seven-point crown sigil and a fissured pulsing crimson-violet crystal relay core, textless artwork",
+      "visual_dna": "single solitary scorched matte-black metallic collar clasp etched with an inverted seven-point crown sigil and a fissured pulsing crimson-violet crystal relay core, textless artwork",
+      "reference_plate": "21_Item_Ashen_Crown_Breach_Beacon.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP03_First_Throne_Down"
       ]
     }
   ]

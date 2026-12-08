@@ -431,6 +431,344 @@
           "Day 30 E-Rank Rift Breach & Hunter College Trial (1st Place Solo)"
         ]
       }
+    },
+    "EP05_The_Imperial_Spire_and_Fifty_Times_Quota": {
+      "start_state": {
+        "level": 18,
+        "class": "Arcane Circuit Weaver",
+        "rank": "C-Rank Solo Gate Permit",
+        "hp": { "current": 580, "max": 580 },
+        "mp": { "current": 540, "max": 540 },
+        "stats": { "STR": 1, "AGI": 14, "INT": 49, "VIT": 11, "unspent_points": 0, "effective_INT": 67 },
+        "multiplier": {
+          "tier": 3,
+          "value": 20.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 124000,
+          "total_casts": 410,
+          "next_tier": { "value": 50.0, "exp_required": 50000, "casts_required": 1500 }
+        },
+        "skills": {
+          "max_slots": 4,
+          "unlocked_slots": 3,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 6 },
+            { "slot": 2, "name": "Cinder Fang Volley", "level": 9 },
+            { "slot": 3, "name": "Twin Arcane Arc", "level": 5 }
+          ]
+        }
+      },
+      "end_state": {
+        "level": 26,
+        "class": "Arcane Circuit Weaver",
+        "rank": "C-Rank Solo Gate Permit",
+        "hp": { "current": 720, "max": 720 },
+        "mp": { "current": 720, "max": 720 },
+        "stats": { "STR": 1, "AGI": 14, "INT": 67, "VIT": 13, "unspent_points": 0, "effective_INT": 91 },
+        "multiplier": {
+          "tier": 4,
+          "value": 50.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 408000,
+          "total_casts": 1500,
+          "quota_casts_toward_100x": 1200,
+          "next_tier": { "value": 100.0, "exp_required": 250000, "casts_required": 5000 }
+        },
+        "skills": {
+          "max_slots": 4,
+          "unlocked_slots": 4,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 8 },
+            { "slot": 2, "name": "Solar Cinder Barrage", "level": 3, "evolved_from": "Cinder Fang Volley Lv.10" },
+            { "slot": 3, "name": "Astral Crescent Cross", "level": 2, "evolved_from": "Twin Arcane Arc Lv.10" },
+            { "slot": 4, "name": "Refractive Aegis", "level": 2 }
+          ]
+        }
+      }
+    },
+    "EP06_Floor_Three_Spire_Breach_and_Obsidian_Core_Upgrade": {
+      "start_state": {
+        "level": 26,
+        "class": "Arcane Circuit Weaver",
+        "rank": "C-Rank Solo Gate Permit",
+        "hp": { "current": 720, "max": 720 },
+        "mp": { "current": 720, "max": 720 },
+        "stats": { "STR": 1, "AGI": 14, "INT": 67, "VIT": 13, "unspent_points": 0, "effective_INT": 91 },
+        "multiplier": {
+          "tier": 4,
+          "value": 50.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 408000,
+          "total_casts": 1500,
+          "next_tier": { "value": 100.0, "exp_required": 250000, "casts_required": 5000 }
+        }
+      },
+      "end_state": {
+        "level": 32,
+        "class": "Arcane Circuit Weaver",
+        "rank": "C-Rank Solo Gate Permit",
+        "hp": { "current": 760, "max": 760 },
+        "mp": { "current": 860, "max": 860 },
+        "stats": { "STR": 1, "AGI": 18, "INT": 75, "VIT": 13, "unspent_points": 0, "effective_INT": 109 },
+        "multiplier": {
+          "tier": 4,
+          "value": 50.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 600000,
+          "total_casts": 3600,
+          "next_tier": { "value": 100.0, "exp_required": 250000, "casts_required": 5000 }
+        },
+        "equipped_gear": {
+          "armor": { "name": "Black Iron Combat Plate", "bonus": "DEF +10, HP +100" },
+          "main_hand": { "name": "Obsidian Core Archstaff", "rank": "Epic", "bonus": "INT +28, MP Cost -30%, CDR -25%" },
+          "boots": { "name": "Wind-Step Greaves", "rank": "Uncommon", "bonus": "AGI +10" },
+          "bracers": { "name": "Ward-Rune Bracers", "rank": "Rare", "bonus": "VIT +8, HP +150" },
+          "accessory": { "name": "Alpha Ash-Fang Signet", "rank": "Rare", "bonus": "INT +6, Max MP +40, Mana Regen +15%" }
+        }
+      }
+    },
+    "EP07_The_Flickering_Meridian_and_Spire_Core_Anomaly": {
+      "start_state": {
+        "level": 32,
+        "class": "Arcane Circuit Weaver",
+        "hp": { "current": 760, "max": 760 },
+        "mp": { "current": 860, "max": 860 },
+        "stats": { "STR": 1, "AGI": 18, "INT": 75, "VIT": 13, "unspent_points": 0, "effective_INT": 109 },
+        "multiplier": {
+          "tier": 4,
+          "value": 50.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 600000,
+          "total_casts": 3600,
+          "next_tier": { "value": 100.0, "exp_required": 250000, "casts_required": 5000 }
+        }
+      },
+      "end_state": {
+        "level": 36,
+        "class": "Arcane Circuit Weaver",
+        "hp": { "current": 920, "max": 920 },
+        "mp": { "current": 1450, "max": 1450 },
+        "stats": { "STR": 1, "AGI": 20, "INT": 83, "VIT": 15, "unspent_points": 0, "effective_INT": 117 },
+        "multiplier": {
+          "tier": 4,
+          "value": 50.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 780000,
+          "total_casts": 4820,
+          "next_tier": { "value": 100.0, "exp_required": 250000, "casts_required": 5000 }
+        }
+      }
+    },
+    "EP08_The_Lv40_3rd_Class_Advancement_and_100x_Quota_Break": {
+      "start_state": {
+        "level": 36,
+        "class": "Arcane Circuit Weaver",
+        "hp": { "current": 920, "max": 920 },
+        "mp": { "current": 1450, "max": 1450 },
+        "stats": { "STR": 1, "AGI": 20, "INT": 83, "VIT": 15, "unspent_points": 0, "effective_INT": 117 },
+        "multiplier": {
+          "tier": 4,
+          "value": 50.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 780000,
+          "total_casts": 4820,
+          "next_tier": { "value": 100.0, "exp_required": 250000, "casts_required": 5000 }
+        }
+      },
+      "end_state": {
+        "level": 42,
+        "class": "3rd-Class Archmage",
+        "hp": { "current": 1420, "max": 1420 },
+        "mp": { "current": 2550, "max": 2550 },
+        "stats": { "STR": 1, "AGI": 22, "INT": 95, "VIT": 17, "unspent_points": 0, "effective_INT": 129 },
+        "multiplier": {
+          "tier": 5,
+          "value": 100.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 1150000,
+          "total_casts": 5002,
+          "next_tier": { "value": 150.0, "exp_required": 1000000, "casts_required": 15000 }
+        }
+      }
+    },
+    "EP09_Ash_Glass_Rift_and_Recoil_Fracture": {
+      "start_state": {
+        "level": 42,
+        "class": "3rd-Class Archmage",
+        "hp": { "current": 1420, "max": 1420 },
+        "mp": { "current": 2550, "max": 2550 },
+        "stats": { "STR": 1, "AGI": 22, "INT": 95, "VIT": 17, "unspent_points": 0, "effective_INT": 129 },
+        "multiplier": {
+          "tier": 5,
+          "value": 100.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 1150000,
+          "total_casts": 5002,
+          "next_tier": { "value": 150.0, "exp_required": 1000000, "casts_required": 15000 }
+        }
+      },
+      "end_state": {
+        "level": 46,
+        "class": "3rd-Class Archmage",
+        "hp": { "current": 1120, "max": 1820 },
+        "mp": { "current": 1460, "max": 3200 },
+        "stats": { "STR": 1, "AGI": 23, "INT": 103, "VIT": 19, "unspent_points": 0, "effective_INT": 137 },
+        "multiplier": {
+          "tier": 5,
+          "value": 100.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 1450000,
+          "total_casts": 5142,
+          "next_tier": { "value": 150.0, "exp_required": 1000000, "casts_required": 15000 }
+        },
+        "skills": {
+          "max_slots": 5,
+          "unlocked_slots": 5,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 10 },
+            { "slot": 2, "name": "Solar Cinder Barrage", "level": 7 },
+            { "slot": 3, "name": "Astral Crescent Cross", "level": 6 },
+            { "slot": 4, "name": "Refractive Aegis", "level": 6 },
+            { "slot": 5, "name": "Solar Corona Lance", "level": 10, "circle": "4th-Circle Origin" }
+          ]
+        }
+      }
+    },
+    "EP10_The_Siphon_Syndicate_and_B_Rank_Core": {
+      "start_state": {
+        "level": 46,
+        "class": "3rd-Class Archmage",
+        "hp": { "current": 1120, "max": 1820 },
+        "mp": { "current": 1460, "max": 3200 },
+        "stats": { "STR": 1, "AGI": 23, "INT": 103, "VIT": 19, "unspent_points": 0, "effective_INT": 137 },
+        "multiplier": {
+          "tier": 5,
+          "value": 100.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 1450000,
+          "total_casts": 5142,
+          "next_tier": { "value": 150.0, "exp_required": 1000000, "casts_required": 15000 }
+        }
+      },
+      "end_state": {
+        "level": 48,
+        "class": "3rd-Class Archmage",
+        "hp": { "current": 1980, "max": 1980 },
+        "mp": { "current": 3520, "max": 3520 },
+        "stats": { "STR": 1, "AGI": 24, "INT": 107, "VIT": 20, "unspent_points": 0, "effective_INT": 141 },
+        "multiplier": {
+          "tier": 5,
+          "value": 100.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 1650000,
+          "total_casts": 5192,
+          "next_tier": { "value": 150.0, "exp_required": 1000000, "casts_required": 15000 }
+        }
+      }
+    },
+    "EP11_The_Tri_Empire_Symposium": {
+      "start_state": {
+        "level": 48,
+        "class": "3rd-Class Archmage",
+        "hp": { "current": 1980, "max": 1980 },
+        "mp": { "current": 3520, "max": 3520 },
+        "stats": { "STR": 1, "AGI": 24, "INT": 107, "VIT": 20, "unspent_points": 0, "effective_INT": 141 },
+        "multiplier": {
+          "tier": 5,
+          "value": 100.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 1650000,
+          "total_casts": 5192,
+          "next_tier": { "value": 150.0, "exp_required": 1000000, "casts_required": 15000 }
+        }
+      },
+      "end_state": {
+        "level": 49,
+        "class": "3rd-Class Archmage",
+        "hp": { "current": 2060, "max": 2060 },
+        "mp": { "current": 3680, "max": 3680 },
+        "stats": { "STR": 1, "AGI": 24, "INT": 109, "VIT": 21, "unspent_points": 0, "effective_INT": 143 },
+        "multiplier": {
+          "tier": 5,
+          "value": 100.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 1760000,
+          "total_casts": 5240,
+          "next_tier": { "value": 150.0, "exp_required": 1000000, "casts_required": 15000 }
+        },
+        "skills": {
+          "max_slots": 6,
+          "unlocked_slots": 6,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 10 },
+            { "slot": 2, "name": "Solar Cinder Barrage", "level": 8 },
+            { "slot": 3, "name": "Astral Crescent Cross", "level": 7 },
+            { "slot": 4, "name": "Refractive Aegis", "level": 7 },
+            { "slot": 5, "name": "Solar Corona Lance", "level": 10, "circle": "4th-Circle Origin" },
+            { "slot": 6, "name": "Harmonic Prism Inversion", "level": 1 }
+          ]
+        }
+      }
+    },
+    "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial": {
+      "start_state": {
+        "level": 49,
+        "class": "3rd-Class Archmage",
+        "hp": { "current": 2060, "max": 2060 },
+        "mp": { "current": 3680, "max": 3680 },
+        "stats": { "STR": 1, "AGI": 24, "INT": 109, "VIT": 21, "unspent_points": 0, "effective_INT": 143 },
+        "multiplier": {
+          "tier": 5,
+          "value": 100.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 1760000,
+          "total_casts": 5240,
+          "next_tier": { "value": 150.0, "exp_required": 1000000, "casts_required": 15000 }
+        }
+      },
+      "end_state": {
+        "level": 51,
+        "class": "3rd-Class Archmage",
+        "hp": { "current": 2220, "max": 2220 },
+        "mp": { "current": 4000, "max": 4000 },
+        "stats": { "STR": 1, "AGI": 24, "INT": 115, "VIT": 21, "unspent_points": 0, "effective_INT": 149 },
+        "multiplier": {
+          "tier": 5,
+          "value": 100.0,
+          "applies_to": ["exp", "spell_mastery", "loot_drops"],
+          "total_exp_earned": 2000000,
+          "total_casts": 5340,
+          "next_tier": { "value": 150.0, "exp_required": 1000000, "casts_required": 15000 }
+        },
+        "skills": {
+          "max_slots": 6,
+          "unlocked_slots": 6,
+          "equipped": [
+            { "slot": 1, "name": "Solar Fang Bolt", "level": 10 },
+            { "slot": 2, "name": "Solar Cinder Barrage", "level": 9 },
+            { "slot": 3, "name": "Astral Crescent Cross", "level": 8 },
+            { "slot": 4, "name": "Refractive Aegis", "level": 8 },
+            { "slot": 5, "name": "Solar Corona Lance", "level": 10, "circle": "4th-Circle Origin" },
+            { "slot": 6, "name": "Five-Circle Origin Solar Lattice", "level": 1, "circle": "5th-Circle Origin" }
+          ]
+        },
+        "equipped_gear": {
+          "armor": { "name": "Black Iron Combat Plate", "bonus": "DEF +10, HP +100" },
+          "main_hand": { "name": "Obsidian Core Archstaff", "rank": "Epic", "bonus": "INT +28, MP Cost -30%, CDR -25%" },
+          "boots": { "name": "Wind-Step Greaves", "rank": "Uncommon", "bonus": "AGI +10" },
+          "bracers": { "name": "Ward-Rune Bracers", "rank": "Rare", "bonus": "VIT +8, HP +150" },
+          "accessory": { "name": "Alpha Ash-Fang Signet", "rank": "Rare", "bonus": "INT +6, Max MP +40, Mana Regen +15%" }
+        },
+        "cleared_gates": [
+          "Novice Rift Forest Gate (Outer & Mid Sectors)",
+          "Novice Rift Forest Gate (Lv.15 Alpha Wolf Gorge)",
+          "Lv.10 Solo Advancement Trial Gate",
+          "Day 30 E-Rank Rift Breach & Hunter College Trial (1st Place Solo)",
+          "C-Rank Imperial Spire (Floors 1-4 Solo Clear)",
+          "Ash-Glass Rift & Syndicate Siphon Vault",
+          "Article Nine Frozen Treatise Seven-Layer Solo Gauntlet"
+        ]
+      }
     }
   }
 }

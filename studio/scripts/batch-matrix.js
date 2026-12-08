@@ -101,6 +101,7 @@ function parseScriptScenes(scriptText) {
     const actorM = comment.match(/ACTOR:\s*([^|>\n]+)/i)
     const castM = comment.match(/CAST:\s*\[([^\]]*)\]/i)
     const propsM = comment.match(/PROPS:\s*\[([^\]]*)\]/i)
+    const hudM = raw.match(/<!--\s*HUD_TEXT:\s*([\s\S]*?)-->/i)
     const cleanNarration = raw
       .replace(/^#{1,6}\s+[^\n]+/gm, '')
       .replace(/^>\s+[^\n]+/gm, '')
@@ -121,6 +122,7 @@ function parseScriptScenes(scriptText) {
       actor: actorM ? actorM[1].trim() : 'NONE',
       castRaw: castM ? castM[1].split(',').map(s => s.trim()).filter(Boolean) : [],
       propsRaw: propsM ? PromptDnaCompiler.parsePropBindings(propsM[1]) : [],
+      hudText: hudM ? hudM[1].trim() : '',
       narrativeSync: cleanNarration
     })
   }
@@ -240,7 +242,7 @@ function runScaffold(franchiseDir, epDir, size) {
 
     const replayedStates = PromptDnaCompiler.replayLedgerState(ledgerEvents, sc.num).entityStates || {}
     const hudDeclared = resolvedItems.some(p => /\b(?:hud|simulator\s+interface|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(p))
-    let hudText = existingHudById.get(sc.id) || ''
+    let hudText = existingHudById.get(sc.id) || sc.hudText || ''
     if (!hudText && hudDeclared) {
       const firstCastEnt = sc.castRaw.length > 0 ? findEntity(entities, sc.castRaw[0]) : null
       const actorState = (firstCastEnt && replayedStates[firstCastEnt.id]) || Object.values(replayedStates)[0] || {}

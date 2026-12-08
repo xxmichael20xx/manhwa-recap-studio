@@ -178,7 +178,7 @@
   <lens>35mm dynamic low-angle single-character framing</lens>
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in iron ledger appraisal hall.</visual_literal>
-  <narrative_sync>Cole chambers his wrapped right fist low at his hip, pulling every ounce of his nineteen hundred Crucible Essence and perfected Crimson Crescent momentum into his bruised knuckles. No sword, no crutch, and zero wasted motionâ€”just pure condensed force coiling inside his forearm.</narrative_sync>
+  <narrative_sync>Cole chambers his wrapped right fist low at his hip, pulling every ounce of his nineteen hundred Crucible Essence and perfected Crimson Crescent momentum into his bruised knuckles. No sword, no crutch, and zero wasted motion—just pure condensed force coiling inside his forearm.</narrative_sync>
   <action_layer>@{Cole Harker} in damaged trench coat with a thin crimson nosebleed trail beneath his nose chambers his wrapped bare right fist low at his right hip beside the glowing @{Combat Appraisal Crystal}, dense crimson and cyan mana coiling tightly around his bruised wrapped fists, unarmed, cool overhead industrial floodlights.</action_layer>
   <prompt>
   </prompt>
@@ -233,25 +233,25 @@
 </scene>
 
 <scene id="IMG_092" zone="iron_ledger_appraisal_hall" tier="B" transition="adjacent">
-  <character_refs>Cole Harker, Bram Keller, Iron Ledger Auditors, Iron Ledger Appraisal Hall, Combat Appraisal Crystal</character_refs>
-  <item_refs>Combat Appraisal Crystal</item_refs>
+  <character_refs>Cole Harker, Bram Keller, Iron Ledger Auditors, Iron Ledger Appraisal Hall</character_refs>
+  <item_refs></item_refs>
   <lens>28mm wide multi-character ensemble framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in iron ledger appraisal hall.</visual_literal>
   <narrative_sync>The entire hall drops into dead, suffocating silence as Cole slowly lowers his smoking wrapped fist beside the ruined pedestal. Behind him, Bram stumbles back a full step, his face drained of color as the shattered crystal dust settles around his steel-toed boots.</narrative_sync>
-  <action_layer>@{Cole Harker} in torn sleeve on the left with a faint nosebleed by the shattered pedestal, @{Bram Keller} at center, @{Iron Ledger Auditors} on balconies.</action_layer>
+  <action_layer>@{Cole Harker} in torn sleeve on the left with a faint nosebleed beside a completely empty ruined steel pedestal (zero standing crystal monolith, only shattered glowing cyan rubble shards scattered across the concrete floor), @{Bram Keller} stunned at center, @{Iron Ledger Auditors} on upper balconies.</action_layer>
   <prompt>
   </prompt>
 </scene>
 
 <scene id="IMG_093" zone="iron_ledger_appraisal_hall" tier="B" transition="adjacent">
-  <character_refs>Cole Harker, Bram Keller, Iron Ledger Auditors, Iron Ledger Appraisal Hall, Combat Appraisal Crystal</character_refs>
-  <item_refs>Combat Appraisal Crystal</item_refs>
+  <character_refs>Cole Harker, Bram Keller, Iron Ledger Auditors, Iron Ledger Appraisal Hall</character_refs>
+  <item_refs></item_refs>
   <lens>28mm wide multi-character ensemble framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in iron ledger appraisal hall.</visual_literal>
   <narrative_sync>Glowing shards crunch underfoot as every guild auditor on the steel balconies freezes in total shock. They just watched an unarmed F-Rank outer-wall scavenger crush a ten-thousand-cap B-Rank appraisal monolith bare-handed, using Bram's own guild sword art far better than Bram ever could.</narrative_sync>
-  <action_layer>@{Cole Harker} in a damaged trench coat with a faint crimson nosebleed standing unarmed on the far left beside the shattered pedestal covered in glowing cyan shards, @{Bram Keller} frozen at center-right, and @{Iron Ledger Auditors} standing motionless along the distant upper balconies.</action_layer>
+  <action_layer>@{Cole Harker} in a damaged trench coat with a faint crimson nosebleed standing unarmed on the far left beside a completely empty bare steel pedestal littered with shattered glowing cyan rubble shards (zero standing crystal monolith, zero intact pillar), @{Bram Keller} frozen at center-right, and @{Iron Ledger Auditors} standing motionless along the distant upper balconies.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -262,7 +262,7 @@
   <lens>35mm two-shot eye-level framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Bram Keller} in iron ledger appraisal hall.</visual_literal>
-  <narrative_sync>Bram's jaw hangs open, his promotion audit lying in ruins in front of the entire Iron Ledger branch. The bait runner he shot outside Bastion 4 didn't just survive the Rift Stalkerâ€”he just outscored Bram by more than three thousand points without holding a blade.</narrative_sync>
+  <narrative_sync>Bram's jaw hangs open, his promotion audit lying in ruins in front of the entire Iron Ledger branch. The bait runner he shot outside Bastion 4 didn't just survive the Rift Stalker—he just outscored Bram by more than three thousand points without holding a blade.</narrative_sync>
   <action_layer>On the right, @{Bram Keller} stands with his jaw hanging open in disbelief inside the concrete appraisal hall, empty-handed; on the left, @{Cole Harker} in damaged trench coat with a thin crimson nosebleed trail beneath his nose faces him with steady composed posture, unarmed, cool overhead industrial floodlights.</action_layer>
   <prompt>
   </prompt>

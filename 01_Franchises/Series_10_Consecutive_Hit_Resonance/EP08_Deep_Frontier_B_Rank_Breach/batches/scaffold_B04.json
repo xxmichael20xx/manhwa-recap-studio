@@ -1,0 +1,478 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Void-Crystal Warden",
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Void-Crystal Warden} in b rank crystal rift depths.",
+    "narrative_sync": "Without a single warning roar, the towering Void-Crystal Warden raises both heavy empty clawed gauntlets overhead and slams them down against the bridge—unleashing a blinding indigo shockwave!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Rolling purple crystal shockwaves shatter wide slabs of the basalt bridge plunging down into the yawning chasm below as Ronan vaults sharply forward over splitting stone—closing rapidly inside the giant sentinel's reach with forty agility before those massive clawed stone gauntlets can lift again!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Snapping his open left palm sharply forward inside close reach across fractured stone, Ronan drills three rapid one-mana Arcane Needles straight across the towering Warden's armored chest plate—spending down to two hundred sixty-seven mana to lock hits one through three!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Twisting inside the six-second clock, Ronan drives Hit Four's twenty-five hundred percent critical dagger slash straight into its flank—throwing bright sparks and chipping jagged cracks across its dark stone hide!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Scarcely slowed by that chipped stone hide, the towering Warden flares its pulsing indigo chest core and blasts jagged crystal-shard shockwaves outward across the fractured basalt span!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Void-Crystal Warden",
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Void-Crystal Warden} in b rank crystal rift depths.",
+    "narrative_sync": "Seventy-two glowing needles shatter the dense front storm, yet a grazing crystal-shard shockwave still slices violently past Ronan's raised steel guard—hurling him skidding backward across cracked basalt stone and dropping his health from three hundred forty sharply down to two hundred ten!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Digging one boot heel hard against a broken pillar rim with aching ribs at two hundred ten health and one hundred ninety-five mana remaining, Ronan locks sharp focus directly onto that chipped stone groove exposed right beside the Warden's pulsing indigo chest core.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Holding his dark steel dagger leveled steadily in his right hand with his open left palm glowing faintly across scuffed knuckles, Ronan plants both boots squarely on fractured basalt as the level-thirty-one Void-Crystal Warden stomps closer—the deadliest frontier battle yet erupting into full roar.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Void-Crystal Warden",
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Void-Crystal Warden} in b rank crystal rift depths.",
+    "narrative_sync": "Inside the glowing violet crystal rift depths at level twenty-four with two hundred ten health and one hundred ninety-five mana remaining, Ronan grips his dark dagger right-handed as the towering level-thirty-one Void-Crystal Warden slams heavy clawed stone gauntlets against the basalt bridge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Void-Crystal Warden} in b rank crystal rift depths.",
+    "narrative_sync": "Blinding indigo light flares violently through the guardian's cracked chest core and jagged shoulder spires, ripping dozens of razor-edged violet crystal shards loose into a dense hovering ceiling barrage meant to seal every escape lane across the shattered basalt bridge platform.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Pinned on crumbling stone with zero mana draughts left in his pouch and his torn left uniform sleeve whipping across his forearm, Ronan steadies his dark dagger in his right hand, opens his free left palm, and measures the deadly crystal swarm overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Void-Crystal Warden} in b rank crystal rift depths.",
+    "narrative_sync": "Thrusting both empty clawed stone gauntlets sharply forward, the towering Void-Crystal Warden unleashes a screaming storm of razor violet shards straight down onto the narrow stone bridge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Planting his boots hard, Ronan whips his open left palm in rapid Split-Needle bursts—spending fifty-five mana down to one hundred forty to pin the deadly shard storm!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Void-Crystal Warden} in b rank crystal rift depths.",
+    "narrative_sync": "Shockwaves blast crystal shards apart mid-air as a cracked obsidian pillar beside the bridge shears free from the cavern floor and crashes toward the Warden!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Driving forward with forty agility, Ronan sprints swiftly up the slanted side of that falling obsidian pillar and leaps high above the guardian's sweeping stone claws!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Poised mid-air directly above the Warden's obsidian crest, Ronan flicks his free left fingertips down and fires three tight Arcane Needles—dropping to one hundred thirty-seven mana!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Void-Crystal Warden} in b rank crystal rift depths.",
+    "narrative_sync": "One, two, three! Three glowing needles punch across the guardian's dark stone chest in rapid succession, priming Ronan's fourth-hit twenty-five-hundred-percent critical surge inside six seconds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Plunging past the Warden's lunging left stone gauntlet with crimson-and-gold fire blazing along his right-hand dagger, Ronan lines up Hit Four straight at its glowing indigo core!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Ronan drives his dark blade straight into the glowing indigo chest core—detonating a twenty-five-hundred-percent critical burst that shatters its left shoulder spire and fractures the crystal core!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Void-Crystal Warden",
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Void-Crystal Warden} in b rank crystal rift depths.",
+    "narrative_sync": "Blinding violet light erupts through the guardian's deeply fractured chest core as the towering Void-Crystal Warden reels backward across shattered basalt and bursts apart into drifting indigo crystal sparks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Landing lightly on solid stone as warm golden recovery light seals every wound, Ronan surges straight to level twenty-five while his left uniform sleeve stays torn.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 25 | EXP 1,400/9,000 | HP 355/355 | MP 284/284 | STR 30 | AGI 42 | INT 40",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Summoning his translucent dark status window beside his shoulder, Ronan verifies every fresh gain across the glowing glass: level twenty-five, one thousand four hundred of nine thousand experience, three hundred fifty-five health, two hundred eighty-four mana, thirty strength, forty-two agility, and forty intelligence.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "Kneeling beside the fading crystal embers with his right-hand steel angled low, Ronan lifts the dense glowing indigo B-Rank crystal core left behind by the fallen guardian and tucks that undeniable proof safely inside his belt pouch beside his stamped Crown Frontier Writ.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "b_rank_crystal_rift_depths",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Crystal Rift Depths"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in b rank crystal rift depths.",
+    "narrative_sync": "As the trembling crystal cavern settles steadily around a bright violet exit doorway ahead, Ronan wipes stone dust clean from his dark steel blade and slides it smoothly back into his hip sheath, leaving both hands completely empty before stepping back toward Astoria.",
+    "locked_state_clauses": []
+  }
+]

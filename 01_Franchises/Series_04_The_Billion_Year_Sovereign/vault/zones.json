@@ -601,7 +601,9 @@
       "campus.perimeter_gate_daylight",
       "starfall.penthouse_daylight",
       "jiangnan.transit_plaza_daylight",
-      "dorm.402_daylight"
+      "dorm.402_daylight",
+      "stadium.clean_arena_daylight",
+      "sky.tribunal_floor_one"
     ],
     "scene_anchor": "subterranean charcoal steel war room with curved obsidian glass console and cyan holographic rings"
   },
@@ -675,7 +677,8 @@
       "campus.perimeter_gate_daylight",
       "starfall.penthouse_daylight",
       "jiangnan.transit_plaza_daylight",
-      "dorm.402_daylight"
+      "dorm.402_daylight",
+      "stadium.clean_arena_daylight"
     ],
     "scene_anchor": "sunlit morning troposphere horizon above white cumulus clouds and distant city skyline"
   },
@@ -795,7 +798,8 @@
       "troposphere.stele_daylight",
       "campus.perimeter_gate_daylight",
       "starfall.penthouse_daylight",
-      "dorm.402_daylight"
+      "dorm.402_daylight",
+      "sky.tribunal_floor_one"
     ],
     "scene_anchor": "sunlit modern city transit plaza beneath steel overpasses and flat-topped glass towers"
   },
@@ -866,6 +870,163 @@
       "troposphere.stele_daylight",
       "bureau.command_room",
       "sky.astral_breach"
+    ]
+  },
+  "sky.ascension_tribunal": {
+    "id": "sky.ascension_tribunal",
+    "name": "Higher-Dimension Ascension Tribunal",
+    "canon": "Colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold.",
+    "scene_anchor": "featureless white-marble pillar colonnade floating above Earth's curved blue stratosphere in white light",
+    "lighting": "daylight",
+    "elevation": "aerial",
+    "forbidden_tokens": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "carved runes on pillars",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "adjacent": [
+      "sky.astral_breach",
+      "troposphere.stele_daylight",
+      "stadium.clean_arena_daylight",
+      "dorm.402_daylight",
+      "sky.tribunal_floor_one"
+    ]
+  },
+  "stadium.clean_arena_daylight": {
+    "id": "stadium.clean_arena_daylight",
+    "name": "Qindu Collegiate Stadium Daylight",
+    "canon": "Modern 2025 Qindu University athletic stadium in bright noon daylight, red synthetic running track surrounding clean green athletic turf, elevated brushed-steel proctor podium with lectern, tiered metal spectator bleachers, tall LED floodlight towers switched off under clear sunlit sky.",
+    "scene_anchor": "sunlit Qindu stadium with red running track, green turf, steel podium and metal bleachers",
+    "lighting": "daylight",
+    "elevation": "ground",
+    "forbidden_tokens": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "floodlit night",
+      "impact crater",
+      "rubble",
+      "frost mist",
+      "ice crystals",
+      "snow",
+      "medieval castle"
+    ],
+    "adjacent": [
+      "stadium.clean_arena",
+      "campus.perimeter_gate_daylight",
+      "dorm.402_daylight",
+      "sky.ascension_tribunal",
+      "troposphere.stele_daylight",
+      "sky.tribunal_floor_one"
+    ]
+  },
+  "sky.tribunal_floor_one": {
+    "id": "sky.tribunal_floor_one",
+    "name": "Tribunal Floor One Arena",
+    "canon": "Vast circular sunken white-marble combat arena inside the Higher-Dimension Ascension Tribunal, concentric thin glowing silver-white boundary rings etched into seamless white-marble floor, twelve towering featureless white-marble pillars ringing the perimeter, pure white starlight haze overhead, zero gold.",
+    "scene_anchor": "circular sunken white-marble combat ring bordered by twelve featureless white pillars in white starlight haze",
+    "lighting": "daylight",
+    "elevation": "aerial",
+    "forbidden_tokens": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "carved runes on pillars",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "adjacent": [
+      "sky.ascension_tribunal",
+      "stadium.clean_arena_daylight",
+      "jiangnan.transit_plaza_daylight",
+      "bureau.command_room"
+    ]
+  },
+  "sky.tribunal_floor_two": {
+    "id": "sky.tribunal_floor_two",
+    "name": "Tribunal Floor Two Dais",
+    "canon": "Elevated terraced white-marble judicial dais inside the Higher-Dimension Ascension Tribunal, three wide stepped marble tiers rising toward a silver-rimmed central adjudicator platform, flanked by curved tiered white-marble spectator galleries and tall featureless white-marble pillars in pure white starlight haze, zero gold.",
+    "scene_anchor": "elevated terraced white-marble judicial dais with tiered gallery pillars in pure white starlight haze",
+    "lighting": "daylight",
+    "elevation": "aerial",
+    "forbidden_tokens": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "carved runes on pillars",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "adjacent": [
+      "sky.ascension_tribunal",
+      "sky.tribunal_floor_one",
+      "jiangnan.transit_plaza_daylight",
+      "bureau.command_room"
+    ]
+  },
+  "sky.tribunal_floor_three": {
+    "id": "sky.tribunal_floor_three",
+    "name": "Tribunal Floor Three Sanctum",
+    "canon": "High translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal, vast polished silver-veined white-marble floor acting as a clear scrying lens overlooking distant sunlit Blue Star below, ringed by twelve towering featureless white-marble pillars and thin silver-white resonance rings in pure white starlight haze, zero gold.",
+    "scene_anchor": "translucent white-marble sanctum floor overlooking Blue Star ringed by twelve white-marble pillars in starlight haze",
+    "lighting": "daylight",
+    "elevation": "aerial",
+    "forbidden_tokens": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "carved runes on pillars",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "adjacent": [
+      "sky.ascension_tribunal",
+      "sky.tribunal_floor_two",
+      "jiangnan.transit_plaza_daylight",
+      "bureau.command_room"
+    ]
+  },
+  "sky.tribunal_floor_four": {
+    "id": "sky.tribunal_floor_four",
+    "name": "Tribunal Floor Four Court",
+    "lighting": "daylight-white",
+    "climate": "clear",
+    "anchor": "vast circular white-marble judicial court suspended in high-altitude white starlight mist on Floor Four, tiered slate-silver judgment dais at the far end, tall featureless white-marble monoliths framing an open sky abyss, crisp daylight-white illumination, zero gold",
+    "forbidden": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "carved runes on pillars",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "adjacent": [
+      "sky.tribunal_floor_three",
+      "jiangnan.transit_plaza_daylight",
+      "bureau.command_room"
     ]
   }
 }

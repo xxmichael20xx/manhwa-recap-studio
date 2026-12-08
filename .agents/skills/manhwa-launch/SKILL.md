@@ -15,14 +15,14 @@ description: YouTube & TikTok/Shorts release packaging hub. Enforces YouTube_Loc
 - **Live Ingestion Gate:** The agent MUST verify `lock-launch.js` exits with Code 0. This ensures the Master Series Bible (`00_Series_Bible_and_Character_DNA/YouTube_Locked_Package.md`), episodic packages, and disk thumbnail files are atomically synchronised and verified against the live Studio API.
 
 ## 2. Release Cadence Architecture Governance
-1. **Series 07+ Standard (Discrete Act / Part Model — Option 1):**
+1. **Series 07+ & Series 04 Arc 4 (`EP10+`) Standard (Discrete Act / Part Model — Option 1):**
    - **Upload Cadence:** Each upload compiles a complete Act ($\ge 60$ mins). Standalone sub-50-minute uploads are strictly prohibited.
      - Act 1: Title prefix `(Part 1)` | Badge `PART 1`
      - Act 2: Title prefix `(Part 2)` | Badge `PART 2`
      - Act 3: Title prefix `(Part 3)` | Badge `PART 3`
      - Full Marathon: Title prefix `(Complete)` | Badge `COMPLETE`
    - **Description Invariant:** Must explicitly state the episodic span where it ends (e.g. `🎬 Release: Part 1 — Act 1 Feature (Covers Episodes 01 - 03)`).
-2. **Series 01–06 Standard (Legacy Accumulative Stacking — Option 2):**
+2. **Series 01–03, 05–06 & Series 04 Part 1 (`EP01–EP09`) Standard (Legacy Accumulative Stacking — Option 2):**
    - Strictly preserve the original accumulative model: `(Episode 1)` -> `(Episode 1-2)` -> `(Episode 1-N)` with badge `1 - N` and plain episode timestamps.
 
 ## 3. Two-Mode Locked Title & Description State Machine (`YouTube_Locked_Package.md`)
@@ -31,6 +31,9 @@ description: YouTube & TikTok/Shorts release packaging hub. Enforces YouTube_Loc
    - Upon selection, lock the winning title, SEO description, evergreen subscribe CTA, and thumbnail concept into `YouTube_Locked_Package.md` and `EP01/03_YouTube_Package.md`.
 2. **MODE B — Subsequent Runs (`YouTube_Locked_Package.md` Exists / EP02+):**
    - **Zero Regeneration Law:** Never propose new titles or rewrite the synopsis, community question, or hashtags. Update ONLY the dynamic slots (Part/Episode prefix, runtime block from `omnibus_metadata.json`, and chapter bounds).
+3. **Mandatory High-CTR Google Flow Thumbnail Deck Export (Section 5):**
+   - Always include all 3 Vault character-bound `16:9` High-CTR archetypes (`Concept A` Split Transformation, `Concept B` Antagonist Panic, `Concept C` Climax Clash) using exact `@{Entity Name}` tokens and `character_refs="..."`.
+   - Export a ready-to-paste Google Flow Markdown deck (`Downloads/<Series>_PartX_Thumbnails_Deck.md`) with `TARGET COLLECTION`, `WAVE EXECUTION: 3 thumbnails`, and `DIEGETIC TEXT WHITELIST: NONE` (clean top-left safe zone for `#FFD700` `PART X` badge), and mirror it into a clickable `UserFacing: true` Artifact card linked on Line 1.
 
 ## 3. TikTok & YouTube Shorts Multi-Shorts Kit (`03_YouTube_Package.md`)
 Include in Section 6 of `03_YouTube_Package.md`:

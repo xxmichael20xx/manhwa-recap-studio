@@ -1,0 +1,503 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Commander Kaelen Vance",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "With three landed hits pulsing hot inside his chest, Ronan drives straight forward with forty-five agility. Crimson-gold trails coil violently around his right-hand dagger blade. He aims his full fourth-hit critical strike dead-center into Kaelen's massive steel wall!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Kaelen Vance",
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Ironclad Bastion Shield",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Ironclad Bastion Shield",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Kaelen Vance} in tri academy frontier colosseum.",
+    "narrative_sync": "Kaelen widens his stance across cracked basalt and slams both armored shoulders deep into his shield brace. He trusts those high-grade hexagonal deflection plates completely. To him, a lone scholarship dagger cannot possibly pierce Ironspire's finest bastion steel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Commander Kaelen Vance",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Hit Four erupts at full twenty-five-hundred-percent power! Ronan buries his dark blade dead-center against the glowing shield face. Thunderous crimson lightning splits violently across the barrier, spiderwebbing deep jagged cracks right through its silver-steel hexagonal deflection plates!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Kaelen Vance",
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Ironclad Bastion Shield",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Ironclad Bastion Shield",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Kaelen Vance} in tri academy frontier colosseum.",
+    "narrative_sync": "That violent impact hurls Kaelen skidding three meters backward across the scarred colosseum stone. Amber rune rivets spark erratically along the fractured shield rim. For the first time, stark shock flashes across the Ironspire captain's amber eyes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Commander Kaelen Vance",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Giving Kaelen zero space to catch his balance inside the six-second decay window, Ronan darts straight in. He whips his open left fingertips forward in another tight burst. Three more one-mana needles drop him to two hundred seventy-eight mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Commander Kaelen Vance",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Ping, ping, ping! All three glowing needles hammer straight into the cracked central seam before Kaelen can lift his heavy arms. Hits One, Two, and Three lock in fast again while Freya and Gideon hold both sidelines shut.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Commander Kaelen Vance",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Pivoting low off his front boot before Kaelen's trembling wrists can reset, Ronan draws his dagger back for one final strike. Blazing crimson-gold resonance wraps around the dark steel edge. He lines up his second Hit Four directly against the widening fracture!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Commander Kaelen Vance",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Ironclad Bastion Shield"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Ronan slams his second twenty-five-hundred-percent critical strike straight through the glowing fault line! Ironspire's prized bastion shield explodes violently outward into dozens of spinning steel shards. Blinding crimson lightning tears straight through Kaelen's shattered guard and stunned defense!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Kaelen Vance",
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Kaelen Vance} in tri academy frontier colosseum.",
+    "narrative_sync": "The brutal blast throws Kaelen sprawling flat across the basalt floor amid clattering steel fragments. His empty armored gauntlets skid across cracked stone with nothing left to raise. Across the ring, both trapped Ironspire cadets drop their guard in stunned defeat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LEVEL UP! LV 28 (+1 FROM 27) | EXP 2,200 / 12,000 | HP 400/400 | MP 320/320 | STR 33 | AGI 46 | INT 43",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Warm golden light sweeps over Ronan as his dark status panel flares Level Twenty-Eight! Experience hits two thousand two hundred of twelve thousand, with four hundred health and three hundred twenty mana. Strength hits thirty-three, agility forty-six, and intelligence forty-three.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Ronan steadies his breathing beneath his torn right sleeve as every bruise fades away. Across the arena, Gideon lowers his emerald ring hand and drops the green barrier. Beside them, Freya eases her silver rapier and buckler into a relaxed guard.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Tri-Academy Frontier Colosseum",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "For the first time, Astoria's three unlikely teammates stand shoulder to shoulder across scarred basalt. Their three-person tactic proved beyond doubt that allies never break Ronan's resonance chain. Overhead, the brass tournament horn rings twice to signal Round One's official end.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in tri academy frontier colosseum.",
+    "narrative_sync": "Up on the stone observation rail, Chief Examiner Bramwell Cole raises one crisp arm into the overcast daylight. His stern voice rings down across every hushed stone spectator tier. \"Ironspire's captain is incapacitated! Royal Astoria Academy claims Round One outright!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Lord Julian Mercer",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in tri academy frontier colosseum.",
+    "narrative_sync": "Before the horn fades, Dean Isolde Mercer whips her gaze toward the Student Council box where Lord Julian Mercer breaks a crimson tribunal seal. His cold smile warns that Round One's upset just triggered a far deadlier council contingency!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Down on the scarred arena floor, Ronan freezes as the heavy iron exit gates slam shut under crackling violet lockdown runes instead of opening. Beside him, Freya and Gideon immediately snap back into guard stance!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in tri academy frontier colosseum.",
+    "narrative_sync": "Around the perimeter of the open-air colosseum, every brass-and-quartz barrier pylon abruptly inverts from bright tournament gold to ominous warning violet! Sharp arcane static whips across the stone tiers as the crowd falls dead silent.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Dean Isolde Mercer",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Yet Ronan stops dead mid-step, sharp grey eyes snapping up toward the glowing barrier pylons humming far too loudly. Up on the balcony, Dean Mercer stiffens at the exact same moment. Round Two pairings aren't scheduled to trigger until tomorrow morning.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in tri academy frontier colosseum.",
+    "narrative_sync": "High inside the shaded upper council box, Lord Julian Mercer steps deliberately up to the brass decree lectern. Black-and-gold commander epaulettes gleam beneath his neatly parted hair. His cold emerald eyes lock down onto Ronan with zero hesitation.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in tri academy frontier colosseum.",
+    "narrative_sync": "Without consulting Dean Mercer or the Imperial examiner bench, Julian slams a black council signet onto the emergency Quarterfinal slot. Blinding violet light surges downward from the council box across the entire stone ring. He intends to bury Ronan before tomorrow comes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in tri academy frontier colosseum.",
+    "narrative_sync": "Dean Mercer whips around toward the upper box as violet ward runes flare over the exits. Cole reads the emergency registry strip beside her with a grim scowl. \"Julian invoked an unscheduled Quarterfinal lockdown inside a Mirror-Construct B-Rank Arena!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in tri academy frontier colosseum.",
+    "narrative_sync": "Violet lockdown runes race swiftly up every brass-and-quartz pylon ringing the colosseum basalt floor. An iron chime tolls across the open stone tiers as the emergency tournament decree locks tight. No contestant can withdraw or swap squads once that seal activates.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ALERT: QUARTERFINAL LOCKDOWN | LV 28 | HP 400/400 | MP 320/320 | ARENA: MIRROR-CONSTRUCT B-RANK | COUNTDOWN: 12:00:00",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Ronan's dark status window flashes urgent crimson light right beside his shoulder. At level twenty-eight with four hundred health and three hundred twenty mana, a sharp twelve-hour countdown begins ticking down. Their Quarterfinal match opens inside a Mirror-Construct B-Rank Arena!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in tri academy frontier colosseum.",
+    "narrative_sync": "Freya steps closer beside Gideon, her calm voice tight beneath the roaring wind. \"Mirror-Construct arenas deploy shifting illusion decoys that phase straight through blades. Julian picked that chamber specifically to force empty-air whiffs and snap your fourth-hit counter to zero!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "tri_academy_frontier_colosseum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Tri-Academy Frontier Colosseum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in tri academy frontier colosseum.",
+    "narrative_sync": "Standing tall beneath overcast colosseum skies with his torn right sleeve whipping in the breeze, Ronan watches that twelve-hour clock tick down. Illusion decoys mean one blind strike wipes everything clean. To survive Round Two, he must break the mirror trap itself!",
+    "locked_state_clauses": []
+  }
+]

@@ -1,0 +1,27 @@
+{"s":81,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","posture":"combat_ready","held_weapon":"none","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"Chunk 03 entry: Lu Chen faces two Floor Three Tribunal Marble Sentinels with torn left sleeve and thin left cheek cut"}
+{"s":81,"e":"tribunal_marble_sentinel","set":{"posture":"standing"},"reason":"Two Floor Three Tribunal Marble Sentinels engage Lu Chen on Floor Three"}
+{"s":82,"e":"lu_chen","set":{"posture":"combat_ready","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"COST_PAID PHYSICAL_SETBACK: Marble shockwave grazes Lu Chen's bruised ribs between twin sentinel halberds"}
+{"s":84,"e":"tribunal_marble_sentinel","set":{"posture":"cracked_kneeling"},"reason":"Lu Chen shatters first Floor Three Tribunal Marble Sentinel"}
+{"s":85,"e":"tribunal_marble_sentinel","set":{"posture":"standing_cracked_chest"},"reason":"Lu Chen shatters second Floor Three Tribunal Marble Sentinel with pure technique"}
+{"s":86,"e":"lu_chen","set":{"held_weapon":"ascension_summons_token","posture":"standing_calm"},"reason":"Lu Chen draws Ascension Summons Token on Floor Three"}
+{"s":86,"e":"ascension_summons_token","set":{"lifecycle":"active"},"reason":"Ascension Summons Token drawn to unlock Stratum 3"}
+{"s":89,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes [ASCENSION TIER II: STRATUM 3 UNLOCKED | EARTH LEYLINE STABILISING]"}
+{"s":90,"e":"lu_chen","set":{"held_weapon":"none","posture":"standing_calm"},"reason":"Lu Chen stows Ascension Summons Token with empty hands"}
+{"s":90,"e":"ascension_summons_token","set":{"lifecycle":"dormant"},"reason":"Ascension Summons Token stowed after Stratum 3 unlock"}
+{"s":90,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Cut away to Jiangnan Transit Plaza; HUD cloaked"}
+{"s":91,"e":"tribunal_marble_sentinel","set":{"posture":"standing_cracked_chest"},"reason":"Golden Stratum 3 tremor weakens Earth Tribunal Marble Sentinel in Jiangnan Transit Plaza"}
+{"s":93,"e":"jiang_qingxue","set":{"posture":"lotus_channelling","held_weapon":"none"},"reason":"Jiang Qingxue freezes Earth Tribunal Marble Sentinel legs to concrete plaza"}
+{"s":94,"e":"ye_xingchen","set":{"posture":"standing_poised","held_weapon":"none"},"reason":"Ye Xingchen strikes Earth sentinel chest fissure"}
+{"s":94,"e":"grandmaster_shen","set":{"posture":"airborne_assault","held_weapon":"none"},"reason":"Grandmaster Shen drives martial qi strike into Earth sentinel chest fissure"}
+{"s":95,"e":"han_feng","set":{"posture":"combat_guard","held_weapon":"bureau_alloy_longsword"},"reason":"Commander Han Feng draws Bureau Tactical Alloy Longsword and pierces Earth sentinel core"}
+{"s":95,"e":"bureau_alloy_longsword","set":{"lifecycle":"active"},"reason":"Bureau Tactical Alloy Longsword active in Commander Han Feng's hands"}
+{"s":98,"e":"wang_bao","set":{"posture":"cowering_floor","held_weapon":"none"},"reason":"Jiang Qingxue locks Wang Bao in frost restraints against primary Samsara Reset Pylon"}
+{"s":99,"e":"samsara_reset_pylon","set":{"lifecycle":"dormant"},"reason":"Primary Samsara Reset Pylon city-wide drain halted"}
+{"s":101,"e":"marshal_lei_gang","set":{"posture":"standing_command","held_weapon":"none"},"reason":"Marshal Lei Gang confirms Jiangnan leyline stabilization in Bureau Command Room"}
+{"s":103,"e":"han_feng","set":{"posture":"standing_stern","held_weapon":"bureau_alloy_longsword"},"reason":"Commander Han Feng lowers Bureau Tactical Alloy Longsword beside restrained Wang Bao"}
+{"s":106,"e":"samsara_reset_pylon","set":{"lifecycle":"erupting"},"reason":"Secondary Samsara Reset Pylon shifts into orbital overdrive"}
+{"s":108,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang watches orbital telemetry spike crimson in Bureau Command Room"}
+{"s":110,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes [FLOOR 4 & 5: CHIEF JUSTICE YUAN HENG SUMMONS | SAMSARA RESET: 95 DAYS]"}
+{"s":110,"e":"lu_chen","set":{"posture":"standing_calm","held_weapon":"none","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"Lu Chen receives 95-day countdown and Floor 4 & 5 summons beneath Ninth-Stratum seal"}
+{"s":119,"e":"lu_chen","set":{"posture":"ascending_stairway","held_weapon":"none","attire_damage":"torn_left_sleeve_and_cheek_cut"},"reason":"Open-wound ending: Lu Chen steps bare-handed onto White-Marble Ascension Stairway toward Floor 4 and 5"}
+{"s":119,"e":"white_marble_ascension_stairway","set":{"lifecycle":"active"},"reason":"White-Marble Ascension Stairway illuminated for final climb"}

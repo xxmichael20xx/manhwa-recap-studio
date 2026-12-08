@@ -1,0 +1,20 @@
+{"s":41,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","posture":"standing_braced","held_weapon":"none","attire_damage":"torn_left_hoodie_sleeve,thin_bleeding_cut_left_cheek"},"reason":"Chunk 02 entry: Lu Chen faces Tribunal Warden Shi Hong on Floor Two under Stratum-3 pressure with torn left hoodie sleeve and thin cut on left cheek"}
+{"s":41,"e":"tribunal_warden_shi_hong","set":{"posture":"standing_serene","held_weapon":"tribunal_equalisation_bell"},"reason":"Chunk 02 entry: Tribunal Warden Shi Hong presides on Floor Two holding Tribunal Equalisation Bell"}
+{"s":41,"e":"tribunal_equalisation_bell","set":{"lifecycle":"active"},"reason":"Tribunal Equalisation Bell active in Shi Hong right hand"}
+{"s":45,"e":"lu_chen","set":{"posture":"knees_buckling","attire_damage":"widened_torn_left_hoodie_sleeve,thin_bleeding_cut_left_cheek"},"reason":"Rigged Stratum-3 pressure forces Lu Chen knees to dip and widens tear on left hoodie sleeve"}
+{"s":46,"e":"ascension_summons_token","set":{"lifecycle":"damaged","attire_damage":"cracked_token"},"reason":"Stratum-3 rigged pressure cracks Lu Chen Ascension Summons Token inside his pocket"}
+{"s":47,"e":"lu_chen","set":{"held_weapon":"ascension_summons_token","posture":"standing_braced"},"reason":"Lu Chen pulls cracked Ascension Summons Token into his palm for inspection"}
+{"s":49,"e":"lu_chen","set":{"held_weapon":"none","posture":"standing_calm"},"reason":"Lu Chen stows cracked Ascension Summons Token and locks knees upright refusing to kneel"}
+{"s":49,"e":"ascension_summons_token","set":{"lifecycle":"stowed"},"reason":"Cracked Ascension Summons Token stowed back in Lu Chen hoodie pocket"}
+{"s":61,"e":"samsara_reset_pylon","set":{"lifecycle":"active"},"reason":"Twin Samsara Reset Pylon monoliths active in Jiangnan Transit Plaza"}
+{"s":63,"e":"ye_xingchen","set":{"posture":"standing_calm","held_weapon":"none"},"reason":"Ye Xingchen joins perimeter defenders at Jiangnan Transit Plaza"}
+{"s":63,"e":"grandmaster_shen","set":{"posture":"standing_calm","held_weapon":"none"},"reason":"Grandmaster Shen joins perimeter defenders at Jiangnan Transit Plaza"}
+{"s":63,"e":"jiang_qingxue","set":{"posture":"standing_aloof","held_weapon":"none"},"reason":"Jiang Qingxue watches twin Samsara Reset Pylons at Jiangnan Transit Plaza"}
+{"s":63,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"none"},"reason":"Commander Han Feng briefs defenders at Jiangnan Transit Plaza"}
+{"s":64,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"Heavenly Dao Simulator Interface flashes SAMSARA RESET: 97 DAYS | TWIN PYLONS ACTIVE"}
+{"s":69,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Cut back to Tribunal Floor Two; HUD cloaked"}
+{"s":69,"e":"lu_chen","set":{"posture":"standing_calm","held_weapon":"none"},"reason":"Lu Chen baits Shi Hong to strike the Tribunal Equalisation Bell a second time"}
+{"s":69,"e":"tribunal_warden_shi_hong","set":{"posture":"standing_tense","held_weapon":"tribunal_equalisation_bell"},"reason":"Shi Hong prepares second strike with Tribunal Equalisation Bell"}
+{"s":72,"e":"lu_chen","set":{"posture":"lunging_forward"},"reason":"Lu Chen launches straight forward into the second bell shockwave"}
+{"s":80,"e":"lu_chen","set":{"posture":"standing_melee_clinch","held_weapon":"tribunal_equalisation_bell"},"reason":"Lu Chen closes into melee range and clamps bare fingers onto the rim of Tribunal Equalisation Bell"}
+{"s":80,"e":"tribunal_warden_shi_hong","set":{"posture":"recoiling_melee","held_weapon":"none"},"reason":"Shi Hong is caught face-to-face as Lu Chen clamps onto the bell rim"}

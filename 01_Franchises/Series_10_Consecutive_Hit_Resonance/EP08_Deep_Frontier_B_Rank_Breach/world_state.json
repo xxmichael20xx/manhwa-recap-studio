@@ -1,0 +1,251 @@
+{
+  "episodeId": "EP08_Deep_Frontier_B_Rank_Breach",
+  "franchiseId": "Series_10_Consecutive_Hit_Resonance",
+  "generatedAt": "2026-12-04T02:22:49.130Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "ronan_hale": "fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dark leather waist belt, polished black combat boots",
+    "vice_commander_dorian_creed": "slate-and-crimson Iron-Vanguard commander cloak over gunmetal brigandine plate, black iron-greave boots",
+    "b_rank_abyssal_hound": "interlocking obsidian-and-violet chitinous hide plates with jagged glowing violet crystal dorsal spines",
+    "b_rank_void_crystal_warden": "interlocking obsidian-stone torso plates with jagged glowing violet crystal shoulder spires and glowing indigo chest core",
+    "isolde_mercer": "deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash",
+    "bramwell_cole": "tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots"
+  },
+  "held_props": {
+    "arcane_fang_dagger": {
+      "canonical_name": "Arcane Fang Dagger",
+      "container": null,
+      "visual_form": "ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, and subtle crimson-gold rune edge, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, sharp black ink linework, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "vanguard_siege_halberd": {
+      "canonical_name": "Vanguard Siege Halberd",
+      "container": null,
+      "visual_form": "ONE solitary heavy gunmetal-and-crimson polearm siege halberd with crescent axe blade, needle-sharp top armor-piercing spike, crimson rune engraving, and long dark iron-bound shaft, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "imperial_tier_c_solo_rift_license": {
+      "canonical_name": "Imperial Tier-C Solo Rift License",
+      "container": null,
+      "visual_form": "ONE solitary rectangular brushed-gold-and-obsidian imperial metal crest plaque embossed with a winged sword-and-rift geometric emblem and crimson wax seal border, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_003",
+      "holder_id": "vice_commander_dorian_creed",
+      "prop_token": "@{Vanguard Siege Halberd}"
+    },
+    {
+      "from_scene": "IMG_005",
+      "to_scene": "IMG_007",
+      "holder_id": "vice_commander_dorian_creed",
+      "prop_token": "@{Vanguard Siege Halberd}"
+    },
+    {
+      "from_scene": "IMG_012",
+      "to_scene": "IMG_014",
+      "holder_id": "vice_commander_dorian_creed",
+      "prop_token": "@{Vanguard Siege Halberd}"
+    },
+    {
+      "from_scene": "IMG_020",
+      "to_scene": "IMG_021",
+      "holder_id": "vice_commander_dorian_creed",
+      "prop_token": "@{Vanguard Siege Halberd}"
+    },
+    {
+      "from_scene": "IMG_023",
+      "to_scene": "IMG_025",
+      "holder_id": "vice_commander_dorian_creed",
+      "prop_token": "@{Vanguard Siege Halberd}"
+    },
+    {
+      "from_scene": "IMG_001",
+      "to_scene": "IMG_026",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_034",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_043",
+      "to_scene": "IMG_056",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_058",
+      "to_scene": "IMG_070",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_081",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_087",
+      "to_scene": "IMG_088",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_090",
+      "to_scene": "IMG_091",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_093",
+      "to_scene": "IMG_095",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_108",
+      "to_scene": "IMG_111",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Imperial Tier-C Solo Rift License}"
+    },
+    {
+      "from_scene": "IMG_119",
+      "to_scene": "IMG_120",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Imperial Tier-C Solo Rift License}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 1,
+        "to_scene": 120,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "vice_commander_dorian_creed",
+        "from_scene": 25,
+        "to_scene": 120,
+        "state": "split_pauldrons",
+        "dna_append": "cracked left gunmetal shoulder plate and torn crimson left cloak hem while right shoulder plate remains intact",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 47,
+        "to_scene": 48,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 50,
+        "to_scene": 51,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 54,
+        "to_scene": 54,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 60,
+        "to_scene": 61,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 63,
+        "to_scene": 63,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 65,
+        "to_scene": 65,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_abyssal_hound",
+        "from_scene": 67,
+        "to_scene": 67,
+        "state": "cracked_violet_spine",
+        "dna_append": "deeply shattered glowing violet crystal dorsal spines leaking violet rift mist while remaining quadrupedal",
+        "strip_patterns": [
+          "jagged glowing violet crystal dorsal spines"
+        ]
+      },
+      {
+        "entity_id": "b_rank_void_crystal_warden",
+        "from_scene": 91,
+        "to_scene": 120,
+        "state": "fractured_crystal_core",
+        "dna_append": "deeply fractured indigo chest core leaking blinding violet crystal light and shattered left shoulder spire while right shoulder spire remains intact",
+        "strip_patterns": [
+          "interlocking obsidian-stone torso plates"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

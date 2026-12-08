@@ -35,7 +35,7 @@
     "base": "Gritty apocalyptic fantasy manhwa webtoon art style, sharp black ink linework, high-contrast 2D cel shading, ash-grey ruined concrete and crimson Rift sky contrast, vibrant kinetic shockwaves, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed)",
     "lighting_modes": {
       "day_overcast": {
-        "text": "",
+        "text": "muted ash-grey overcast apocalyptic daylight",
         "time_class": "day",
         "forbidden_tokens": [
           "pitch black midnight",
@@ -43,7 +43,7 @@
         ]
       },
       "crimson_rift_sky": {
-        "text": "",
+        "text": "harsh crimson Rift sky ambient glow and smoky red rim lighting",
         "time_class": "day",
         "forbidden_tokens": [
           "clear blue sky",
@@ -52,7 +52,7 @@
         ]
       },
       "interior_concrete": {
-        "text": "",
+        "text": "harsh overhead industrial concrete hall floodlights",
         "time_class": "day",
         "forbidden_tokens": [
           "pitch black midnight",
@@ -61,7 +61,7 @@
         ]
       },
       "subterranean_workshop": {
-        "text": "",
+        "text": "cool blue subterranean mana-lamp forge glow and deep workshop shadows",
         "time_class": "night",
         "forbidden_tokens": [
           "bright blue sky",
@@ -71,7 +71,7 @@
         ]
       },
       "obsidian_void": {
-        "text": "",
+        "text": "stark high-contrast obsidian void luminescence with crisp cyan and gold rim highlights",
         "time_class": "night",
         "forbidden_tokens": [
           "bright blue sky",

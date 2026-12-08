@@ -1,0 +1,472 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Beyond the sealed boundary stretches the collapsed freight yard, where fresh Nine-Blade chalk kill-markers scar the cracked concrete dock beneath towering steel crane catwalks. Every side gap between rusted shipping containers has been welded shut into a deliberate open-air ambush arena.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole steps onto the marked concrete dock and immediately clocks the welded steel barricades sealing both side exits. He doesn't stumble into a trap by accident—he plants his boots in the open center and raises his obsidian knuckle-bands to force the first shot.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Halfway across the cracked loading dock, a sharp whistle cut through the thick air directly above Cole's collar. He stopped mid-stride, dropped his weight low, and raised his obsidian-banded fists just as metal creaked high on the crane girders.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "High on the overhead crane catwalk, Nine-Blade Covenant Martial Master Soren Vance stepped clear of the gantry rails. Silver-streaked black hair whipped across his high navy collar as he gripped his sleek silver-and-obsidian Gale-Piercer Recurve Bow in his left hand.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Soren Vance holds the Gale-Piercer Recurve Bow at full agonizing draw along the gantry rail, pale wind runes blazing along both silver limbs. A razor-sharp spinning lance of compressed white air locks squarely onto Cole's chest below at peak tension.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Moving purely on battle instinct, Cole snapped his hips sideways across the cracked loading dock. The pale-white wind arrow shrieked past his ribs by an inch and exploded straight into the concrete slab beside his heavy boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Razor wind and concrete shrapnel whipped upward from the shattered concrete slab, grazing Cole's right shoulder. The blast carved a shallow scorched tear across his wearer's own right trench coat shoulder and scuffed his obsidian knuckle-bands while his left sleeve stayed intact.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Warm blood soaked into the scorched tear along Cole's right shoulder as he skidded behind a rusted shipping container. Bracing his left palm against the steel corner, he locked his eyes onto the crane ladder leading up to Soren.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "High on the catwalk, Soren Vance didn't flinch when his first arrow failed to drop his target. He smoothly nocked a second shimmering wind arrow across his recurve bow, keeping every approach toward the steel gantry ladder sealed inside his sightline.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Darius Voss",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Darius Voss} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Before Cole could sprint for the ladder, heavy armored boots crashed down from an upper shipping container onto the cracked loading dock ahead. Broad-shouldered Nine-Blade enforcer Darius Voss rose behind a jagged dark obsidian blade, his Binding Curse Katana humming loudly.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Darius Voss",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Darius Voss} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Pulsing violet curse-chain runes crawled across the dark blade flat as Darius Voss locked both heavy steel gauntlets onto the cord-wrapped hilt. With a vertical scar splitting his brow, the B-Rank enforcer blocked the sole ground exit out of the canyon.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Darius Voss",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Darius Voss} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Darius leveled the cursed katana straight at Cole's bleeding right shoulder and mocked the rumor leaked from the Iron Ledger Hall. He taunted that the Covenant brought a binding blade specifically to lock onto Cole's bare grip and crush his eighty-percent handicap.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Darius Voss",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole kept his breathing slow despite the sharp sting across his right shoulder. Facing a B-Rank sniper overhead and a cursed-blade specialist in front meant one careless grab would choke his mana flow to twenty percent on the spot.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Collapsed Freight Yard",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 3 | HP 175/220 | MP 102/110 | CE 1900",
+    "visual_literal": "NONE in bastion 4 collapsed freight yard.",
+    "narrative_sync": "The translucent System HUD Panel pulsed briefly at the edge of Cole's view, showing his updated combat numbers: Level 3, one hundred seventy-five health out of two hundred twenty, one hundred two mana, and nineteen hundred Crucible Essence still ready.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Darius Voss",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Darius Voss} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Darius Voss lunged off the cracked loading dock, whipping the Binding Curse Katana in a wide diagonal sweep meant to snag Cole's guard. Pulsing violet curse-chains flared off the blade edge, trying to force Cole's bare fingers onto the wrapped hilt.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Darius Voss",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Already crouched tight inside the lethal blade arc with zero skin touching dark steel, Cole drives an explosive left knuckle-band hook straight into Darius's unguarded right ribs. Cyan runic light flares off the matte-black stone plates at point-blank range.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Darius Voss",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Darius Voss} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Blinding metallic sparks erupt off dark obsidian armor as Darius slams his heavy steel gauntlet down across Cole's incoming left hook. The sudden collision jolts both fighters apart across the concrete slab while violet runes surge along Darius's raised blade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "High on the steel gantry catwalk, Soren Vance snaps his bowstring clear as a second whistling wind arrow tears straight down between both fighters. The blinding white shaft plunges vertically into the loading dock to sever Cole's forward opening.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Suspended mid-air in a sharp backward leap off his heels, Cole clears the exploding shattered concrete slab as jagged stone splinters whip past his heavy boots. His dark coat flares wide around his scuffed obsidian knuckle-bands above the settling dust.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Darius Voss",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Darius Voss} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Seizing the sniper's opening, Darius Voss charged straight through the swirling concrete dust and brought the Binding Curse Katana crashing downward overhead. Thick violet curse-chains uncoiled like barbed vines from the jagged steel, lashing straight toward Cole's forearms to trap him.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Darius Voss",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole planted both boots wide and slammed his wrapped forearms together, channeling a tight burst of raw mana to bat Darius's armored wrist aside before the cursed edge could catch skin. Heavy shockwaves rattled the rusted shipping containers lining both flanks.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Overhead on the crane catwalk, Soren Vance glided noiselessly along the iron rail with his Gale-Piercer Recurve Bow already drawn to full tension. Every open lane across the concrete loading dock sat locked beneath a fresh pale-white wind arrow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Darius Voss",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana"
+    ],
+    "item_refs": [
+      "Binding Curse Katana"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Darius Voss} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Darius Voss advanced step by steady step with the humming cursed katana angled low, herding Cole deeper into the narrow blind end of the rusted freight canyon. Their pincer timing was tight—every dodge only drove Cole further under Soren's sightlines.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Darius Voss",
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Binding Curse Katana",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Binding Curse Katana",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Pinned between Soren Vance's overhead bow sightlines on the catwalk and Darius Voss's advancing cursed katana across the cracked dock, Cole steadied his breathing inside his scorched coat. With blood stinging his right shoulder, he raised his obsidian knuckles.",
+    "locked_state_clauses": []
+  }
+]

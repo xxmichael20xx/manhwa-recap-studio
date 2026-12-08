@@ -1,0 +1,64 @@
+{"s":0,"e":"ronan_hale","set":{"outfit":"repaired","held_weapon":"arcane_fang_dagger","level":22,"exp":1200,"exp_to_next":7200,"hp":248,"max_hp":310,"mp":212,"max_mp":244,"STR":27,"AGI":37,"INT":36,"silver":6000,"mana_draughts":0,"tier":3,"crit_every_n_hits":4,"crit_multiplier":25.0,"crit_percent":2500,"decay_window_seconds":6.0,"attire_damage":"torn_left_sleeve","void_tyrant_cores":1},"reason":"EP08 start carrying over EP07 cliffhanger state: Lv 22, HP 248/310, MP 212/244, 0x Minor Mana Draughts, Tier 3 Relentless Resonance, torn_left_sleeve, Arcane Fang Dagger held"}
+{"s":0,"e":"vice_commander_dorian_creed","set":{"outfit":"default","held_weapon":"vanguard_siege_halberd"},"reason":"EP08 Lv 28 Iron-Vanguard Vice-Commander Dorian Creed blocking Ashfall Frontier Gorge exit wielding Vanguard Siege Halberd"}
+{"s":9,"e":"ronan_hale","set":{"mp":184},"reason":"Ronan Hale fires 28 rapid 1-MP Arcane Needles across the canyon pass to probe Dorian Creed's footwork (MP 212 -> 184/244)"}
+{"s":14,"e":"ronan_hale","set":{"hp":168},"reason":"COST_PAID: PHYSICAL_SETBACK as Dorian Creed's heavy halberd shaft slam batters Ronan Hale backward across basalt scree (HP 248 -> 168/310)"}
+{"s":17,"e":"ronan_hale","set":{"mp":124},"reason":"COST_PAID: RESOURCE_BLEED as Ronan Hale burns 60 emergency 1-MP Arcane Needles across the gorge floor with zero draughts left to check Dorian's cleave (MP 184 -> 124/244)"}
+{"s":22,"e":"ronan_hale","set":{"mp":121},"reason":"Decisive Strike priming volley: Ronan Hale chains 3 staggered 1-MP Arcane Needles (Hits 1-3) point-blank into Dorian's guard (MP 124 -> 121/244)"}
+{"s":25,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Tier 3 Hit #4 (2,500% / 25x Crit) detonates Arcane Fang Dagger straight through Dorian Creed's raised halberd defense"}
+{"s":25,"e":"vice_commander_dorian_creed","set":{"attire_damage":"split_pauldrons"},"reason":"Hit #4 (2,500% Crit) shatters Dorian Creed's left gunmetal shoulder pauldron and tears his left cloak hem into split_pauldrons"}
+{"s":26,"e":"vice_commander_dorian_creed","set":{"held_weapon":null},"reason":"Explosive fourth-hit shockwave blasts Vanguard Siege Halberd out of Dorian Creed's numbed grip"}
+{"s":35,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan Hale sheaths Arcane Fang Dagger cleanly after entering B-Rank Crystal Rift Depths"}
+{"s":39,"e":"ronan_hale","set":{"mp":150},"reason":"Natural mana recovery behind the sealed crystal entrance choke restores Ronan Hale's mana (MP 121 -> 150/244)"}
+{"s":43,"e":"ronan_hale","set":{"held_weapon":"arcane_fang_dagger"},"reason":"Ronan Hale draws Arcane Fang Dagger into right hand as B-Rank Abyssal Hounds close in inside B-Rank Crystal Rift Depths"}
+{"s":44,"e":"b_rank_abyssal_hound","set":{"outfit":"default"},"reason":"Pack of Lv 25-26 B-Rank Abyssal Hounds emerges from crystal pillars in B-Rank Crystal Rift Depths"}
+{"s":46,"e":"ronan_hale","set":{"mp":147},"reason":"Ronan fires 3 rapid 1-MP Arcane Needles across flanking B-Rank Abyssal Hounds (Hits 1-3, MP 150 -> 147/244)"}
+{"s":47,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Target-switch Hit #4 (2,500% Tier 3 Crit) drives Arcane Fang Dagger straight through first B-Rank Abyssal Hound dorsal spine"}
+{"s":47,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Hit #4 (2,500% Crit) shatters first B-Rank Abyssal Hound dorsal crystal spines into cracked_violet_spine"}
+{"s":48,"e":"ronan_hale","set":{"exp":3000},"reason":"First Lv 25 B-Rank Abyssal Hound kill awards +1,800 EXP (1,200 -> 3,000/7,200)"}
+{"s":49,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after first Hound dissolves into rift embers before undamaged pair engages"}
+{"s":49,"e":"ronan_hale","set":{"mp":144},"reason":"Ronan fires 3 rapid 1-MP Arcane Needles across remaining flanker Hound (Hits 1-3, MP 147 -> 144/244)"}
+{"s":50,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Hit #4 (2,500% Tier 3 Crit) drives Arcane Fang Dagger across second Lv 25 B-Rank Abyssal Hound dorsal spine"}
+{"s":50,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Hit #4 (2,500% Crit) shatters second B-Rank Abyssal Hound dorsal crystal spines into cracked_violet_spine"}
+{"s":51,"e":"ronan_hale","set":{"exp":4800},"reason":"Second Lv 25 B-Rank Abyssal Hound kill awards +1,800 EXP (3,000 -> 4,800/7,200)"}
+{"s":52,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine as undamaged Lv 26 Armored Pack Leader charges"}
+{"s":52,"e":"ronan_hale","set":{"mp":132},"reason":"Ronan fires 12 rapid 1-MP Arcane Needles to stall charging Lv 26 Armored Pack Leader (MP 144 -> 132/244)"}
+{"s":53,"e":"ronan_hale","set":{"mp":129},"reason":"Ronan fires 3 crisp 1-MP Arcane Needles into Lv 26 Pack Leader snout inside 6.0s decay (MP 132 -> 129/244)"}
+{"s":54,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Hit #4 (2,500% Tier 3 Crit) drives Arcane Fang Dagger through Lv 26 Armored Pack Leader in a single lethal blow"}
+{"s":54,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Hit #4 (2,500% Crit) shatters Lv 26 Pack Leader dorsal crystal spines into cracked_violet_spine"}
+{"s":55,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after Lv 26 Pack Leader dissolves into rift embers"}
+{"s":55,"e":"ronan_hale","set":{"level":23,"exp":0,"exp_to_next":8000,"hp":325,"max_hp":325,"mp":257,"max_mp":257,"STR":28,"AGI":39,"INT":37},"reason":"Slaying Lv 26 Armored Pack Leader awards +2,400 EXP advancing Ronan Lv 22 -> Lv 23 (EXP 0/8,000, HP 325/325, MP 257/257, STR 28, AGI 39, INT 37; heals impact bruises while torn_left_sleeve persists)"}
+{"s":59,"e":"ronan_hale","set":{"mp":254},"reason":"Ronan fires 3 rapid 1-MP Arcane Needles across left flanking Hound in Pack #2 (Hits 1-3, MP 257 -> 254/257)"}
+{"s":60,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Target-switch Hit #4 (2,500% Tier 3 Crit) drives Arcane Fang Dagger into leaping right-side Hound"}
+{"s":60,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Hit #4 (2,500% Crit) shatters right-side Hound dorsal crystal spines into cracked_violet_spine"}
+{"s":61,"e":"ronan_hale","set":{"exp":2000},"reason":"Pack #2 Hound #1 kill awards +2,000 EXP (0 -> 2,000/8,000)"}
+{"s":62,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine as remaining undamaged Hounds lunge together"}
+{"s":62,"e":"ronan_hale","set":{"mp":251},"reason":"Ronan fires 3 rapid 1-MP Arcane Needles across incoming Hound #2 (Hits 1-3, MP 254 -> 251/257)"}
+{"s":63,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Target-switch Hit #4 (2,500% Tier 3 Crit) drives Arcane Fang Dagger through third Hound armored spine"}
+{"s":63,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Hit #4 (2,500% Crit) shatters third Hound dorsal crystal spines into cracked_violet_spine"}
+{"s":64,"e":"ronan_hale","set":{"exp":4000,"mp":239},"reason":"Third Hound dissolve awards +2,000 EXP (2,000 -> 4,000/8,000); Ronan fires 12 Arcane Needles to split last flanker and Lv 26 Pack Leader (MP 251 -> 239/257)"}
+{"s":64,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after third Hound dissolves before final flanker and Pack Leader charge"}
+{"s":65,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Hit #4 (2,500% Tier 3 Crit) drives Arcane Fang Dagger downward through remaining flanker Hound"}
+{"s":65,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Hit #4 (2,500% Crit) shatters flanker Hound dorsal crystal spines into cracked_violet_spine"}
+{"s":66,"e":"ronan_hale","set":{"exp":6000,"mp":236},"reason":"Flanker Hound kill awards +2,000 EXP (4,000 -> 6,000/8,000); Ronan fires 3 rapid 1-MP Arcane Needles across Lv 26 Pack Leader brow (MP 239 -> 236/257)"}
+{"s":66,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after flanker dissolves before undamaged Lv 26 Pack Leader"}
+{"s":67,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Hit #4 (2,500% Tier 3 Crit) drives Arcane Fang Dagger straight through Lv 26 Armored Pack Leader in a single lethal blow"}
+{"s":67,"e":"b_rank_abyssal_hound","set":{"attire_damage":"cracked_violet_spine"},"reason":"Hit #4 (2,500% Crit) shatters Lv 26 Pack Leader dorsal crystal spines into cracked_violet_spine"}
+{"s":68,"e":"b_rank_abyssal_hound","set":{"attire_damage":null},"reason":"Clears cracked_violet_spine after Lv 26 Pack Leader dissolves into glowing embers"}
+{"s":68,"e":"ronan_hale","set":{"level":24,"exp":0,"exp_to_next":8800,"hp":340,"max_hp":340,"mp":270,"max_mp":270,"STR":29,"AGI":40,"INT":39},"reason":"Slaying Lv 26 Armored Pack Leader awards +2,000 EXP advancing Ronan Lv 23 -> Lv 24 (EXP 0/8,800, HP 340/340, MP 270/270, STR 29, AGI 40, INT 39; restores full reserves while torn_left_sleeve persists)"}
+{"s":72,"e":"b_rank_void_crystal_warden","set":{"outfit":"default"},"reason":"Lv 31 B-Rank Void-Crystal Warden steps out from central crystal spire onto basalt bridge with bare empty clawed gauntlets and zero weapons"}
+{"s":75,"e":"ronan_hale","set":{"mp":267},"reason":"Probe: Ronan fires 3 rapid 1-MP Arcane Needles (Hits 1-3) across B-Rank Void-Crystal Warden torso (MP 270 -> 267/270)"}
+{"s":76,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Probe Hit #4 (2,500% Tier 3 Crit) drives Arcane Fang Dagger into B-Rank Void-Crystal Warden flank, chipping its obsidian hide"}
+{"s":77,"e":"ronan_hale","set":{"mp":195},"reason":"Ronan fires 72 emergency 1-MP Arcane Needles against the Warden's erupting crystal-shard shockwave (MP 267 -> 195/270)"}
+{"s":78,"e":"ronan_hale","set":{"hp":210},"reason":"COST_PAID: PHYSICAL_SETBACK as B-Rank Void-Crystal Warden grazing crystal-shard shockwave pierces Ronan Hale's guard (HP 340 -> 210/340, MP 270 -> 195/270 total probe/escalation burn)"}
+{"s":81,"e":"ronan_hale","set":{"level":24,"hp":210,"max_hp":340,"mp":195,"max_mp":270,"STR":29,"AGI":40,"INT":39,"held_weapon":"arcane_fang_dagger"},"reason":"Chunk 3 entry state at IMG_081 in b_rank_crystal_rift_depths (Lv 24, HP 210/340, MP 195/270, STR 29, AGI 40, INT 39, Tier 3 Relentless Resonance, torn_left_sleeve persisted)"}
+{"s":81,"e":"b_rank_void_crystal_warden","set":{"outfit":"default","held_weapon":null},"reason":"Lv 31 B-Rank Void-Crystal Warden engaging Ronan Hale in b_rank_crystal_rift_depths with bare empty clawed stone gauntlets"}
+{"s":85,"e":"ronan_hale","set":{"mp":140},"reason":"COST_PAID: RESOURCE_BLEED as Ronan Hale fires 55 rapid 1-MP Arcane Needles across Split-Needle bursts to pin the Warden's crystal-shard barrage mid-air (MP 195 -> 140/270)"}
+{"s":88,"e":"ronan_hale","set":{"mp":137},"reason":"Ronan Hale fires 3 staggered 1-MP Arcane Needles (Hits 1-3) downward across the Warden's chest plates after leaping off a falling obsidian pillar (MP 140 -> 137/270)"}
+{"s":91,"e":"ronan_hale","set":{"crit_detonated":2500},"reason":"Tier 3 Hit #4 (2,500% / 25x Crit) drives Arcane Fang Dagger straight into the B-Rank Void-Crystal Warden's glowing indigo chest core"}
+{"s":91,"e":"b_rank_void_crystal_warden","set":{"attire_damage":"fractured_crystal_core"},"reason":"Hit #4 (2,500% Crit) shatters the Warden's left shoulder spire and deeply fractures its glowing indigo chest core into fractured_crystal_core"}
+{"s":93,"e":"ronan_hale","set":{"level":25,"exp":1400,"exp_to_next":9000,"hp":355,"max_hp":355,"mp":284,"max_mp":284,"STR":30,"AGI":42,"INT":40},"reason":"Slaying Lv 31 B-Rank Void-Crystal Warden advances Ronan Hale Lv 24 -> Lv 25 (EXP 1400/9000, HP 355/355, MP 284/284, STR 30, AGI 42, INT 40; heals impact wounds while torn_left_sleeve persists)"}
+{"s":95,"e":"ronan_hale","set":{"void_crystal_warden_cores":1},"reason":"Ronan Hale harvests 1x B-Rank Void-Crystal Warden Boss Core as frontier writ proof"}
+{"s":96,"e":"ronan_hale","set":{"held_weapon":null},"reason":"Ronan Hale sheaths Arcane Fang Dagger before exiting the stabilizing B-Rank Crystal Rift Depths"}
+{"s":99,"e":"isolde_mercer","set":{"outfit":"default","held_weapon":null},"reason":"Dean Isolde Mercer presides behind the brass-trimmed stone counter in imperial_frontier_registry"}
+{"s":99,"e":"bramwell_cole","set":{"outfit":"default","held_weapon":null},"reason":"Chief Examiner Bramwell Cole inspects Ronan Hale's Crown Frontier Writ combat record and B-Rank crystal core proof in imperial_frontier_registry"}
+{"s":108,"e":"ronan_hale","set":{"tier_c_solo_rift_license":1,"license_value_gp":250},"reason":"Dean Isolde Mercer and Chief Examiner Bramwell Cole present Ronan Hale with his official Imperial Tier-C Solo Rift License (250 gp value)"}

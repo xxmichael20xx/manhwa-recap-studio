@@ -1,0 +1,7 @@
+{"s":1,"e":"cole_harker","set":{"outfit":"ep01_stage1","level":2,"hp":160,"max_hp":160,"mp":80,"max_mp":80,"ce":5400,"attire_damage":"none","held_weapon":null},"reason":"Entry state on Day 724 entering Mina Cho's workshop wearing a fresh dark charcoal trench coat, holding 5,400 CE at D-Rank Martial Fighter (2,400 CP)"}
+{"s":6,"e":"cole_harker","set":{"outfit":"ep02_stage2"},"reason":"Cole straps Rare Runic Obsidian Knuckle-Bands over his athletic hand-wraps"}
+{"s":10,"e":"cole_harker","set":{"level":3,"hp":220,"max_hp":220,"mp":110,"max_mp":110,"ce":1900},"reason":"Spends 3,500 CE to advance from D-Rank Martial Fighter (2,400 CP) to C-Rank Martial Warrior (4,200 CP) and push Bone-Forging to 80%"}
+{"s":28,"e":"soren_vance","set":{"outfit":"default","held_weapon":"gale_piercer_recurve_bow"},"reason":"Soren Vance draws Gale-Piercer Recurve Bow from overhead freight-yard crane catwalk"}
+{"s":31,"e":"cole_harker","set":{"hp":175,"mp":102,"attire_damage":"grazed_trench"},"reason":"Soren Vance's wind arrow shrapnel grazes Cole's wearer's own right shoulder, tearing coat shoulder and scuffing obsidian knuckle-bands"}
+{"s":34,"e":"darius_voss","set":{"outfit":"default","held_weapon":"binding_curse_katana"},"reason":"Darius Voss drops onto loading dock wielding Binding Curse Katana"}
+{"s":45,"e":"cole_harker","set":{"mp":95},"reason":"Cole channels bare-handed guard shockwave to deflect Darius Voss's overhead Binding Curse Katana strike"}

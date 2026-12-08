@@ -7,6 +7,12 @@
       "flowName": "Cole Harker",
       "kind": "character"
     },
+    "Obsidian-Banded Cole": {
+      "id": "cole_harker_ep02",
+      "token": "@{Obsidian-Banded Cole}",
+      "flowName": "Obsidian-Banded Cole",
+      "kind": "character"
+    },
     "Bram Keller": {
       "id": "bram_keller",
       "token": "@{Bram Keller}",
@@ -96,6 +102,78 @@
       "token": "@{Rust-Wall Scavengers}",
       "flowName": "Rust-Wall Scavengers",
       "kind": "character"
+    },
+    "Soren Vance": {
+      "id": "soren_vance",
+      "token": "@{Soren Vance}",
+      "flowName": "Soren Vance",
+      "kind": "character"
+    },
+    "Darius Voss": {
+      "id": "darius_voss",
+      "token": "@{Darius Voss}",
+      "flowName": "Darius Voss",
+      "kind": "character"
+    },
+    "Gale-Piercer Recurve Bow": {
+      "id": "gale_piercer_recurve_bow",
+      "token": "@{Gale-Piercer Recurve Bow}",
+      "flowName": "Gale-Piercer Recurve Bow",
+      "kind": "item"
+    },
+    "Binding Curse Katana": {
+      "id": "binding_curse_katana",
+      "token": "@{Binding Curse Katana}",
+      "flowName": "Binding Curse Katana",
+      "kind": "item"
+    },
+    "Bastion 4 — Collapsed Freight Yard": {
+      "id": "bastion_4_collapsed_freight_yard",
+      "token": "@{Bastion 4 — Collapsed Freight Yard}",
+      "flowName": "Bastion 4 — Collapsed Freight Yard",
+      "kind": "location"
+    },
+    "Zero-Throne Crucible — Fractured Pillar": {
+      "id": "zero_throne_crucible_fractured_pillar",
+      "token": "@{Zero-Throne Crucible — Fractured Pillar}",
+      "flowName": "Zero-Throne Crucible — Fractured Pillar",
+      "kind": "location"
+    },
+    "Cinder-Horn Lesser Emperor": {
+      "id": "cinder_horn_lesser_emperor",
+      "token": "@{Cinder-Horn Lesser Emperor}",
+      "flowName": "Cinder-Horn Lesser Emperor",
+      "kind": "creature"
+    },
+    "Warden Garrett Hale": {
+      "id": "warden_garrett_hale",
+      "token": "@{Warden Garrett Hale}",
+      "flowName": "Warden Garrett Hale",
+      "kind": "character"
+    },
+    "Molten Sovereign Cleaver": {
+      "id": "molten_sovereign_cleaver",
+      "token": "@{Molten Sovereign Cleaver}",
+      "flowName": "Molten Sovereign Cleaver",
+      "kind": "item"
+    },
+    "Mythic Crown Shard": {
+      "id": "mythic_crown_shard",
+      "token": "@{Mythic Crown Shard}",
+      "flowName": "Mythic Crown Shard",
+      "kind": "item"
+    },
+    "Ashen Crown Breach Beacon": {
+      "id": "ashen_crown_breach_beacon",
+      "token": "@{Ashen Crown Breach Beacon}",
+      "flowName": "Ashen Crown Breach Beacon",
+      "kind": "item"
+    },
+    "Bastion 4 — Breached Wall Plaza": {
+      "id": "bastion_4_breached_wall_plaza",
+      "token": "@{Bastion 4 — Breached Wall Plaza}",
+      "flowName": "Bastion 4 — Breached Wall Plaza",
+      "kind": "location"
     }
   }
 }

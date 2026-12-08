@@ -1,0 +1,471 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole snaps straight back from the fractured void into the collapsed freight yard, Level Four power humming through his bones and runic knuckle-bands. Despite the shallow scorched tear across his own right coat shoulder, his upgraded Weak-Point Overlay paints glowing gold fault-lines everywhere.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "High above on the rusted steel crane catwalk, Nine-Blade Covenant archer Soren Vance draws his composite recurve bow to full tension. Pale wind runes flare bright along both silver limbs as Soren aims straight down between the stacked shipping containers at Cole.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Soren snaps his gloved fingers off his recurve bow, firing a whistling trio of wind-channeled arrows down toward the loading dock. Three blazing white streaks slice straight through the crimson ash haze, pinning Cole against the cracked concrete cargo bay.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Through Cole's upgraded eyes, bright gold fault-lines ignite along each spinning arrow shaft and trace upward from Soren's recurve bow onto the rusted iron struts beneath his perch. Every structural seam, stress joint, and wind pocket flashes like an open map.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole leans sideways past the lead wind bolt by inches as stone splinters spray behind his boots. Knowing Soren's high catwalk keeps him far outside punching range, Cole raises his obsidian knuckle-bands and locks onto the incoming gale aura for one fast dive.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Reality freezes solid as Cole drops into the Level Two Zero-Throne Crucible arena. Behind him, a colossal shattered obsidian pillar hangs suspended above the mirror-black stone floor, its jagged fractures glowing bright gold while cyan dust motes hover motionless in the void.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "Across the obsidian floor, a glowing cyan phantom of Soren snaps into an archer's stance to loose piercing wind bursts. Formless Conversion instantly strips the phantom's bow away, converting Soren's Gale-Piercer Shot into bare-handed compressed air shockwaves slamming toward Cole's knuckle-bands.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Fractured Pillar"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible fractured pillar.",
+    "narrative_sync": "For two brutal real-world seconds, phantom wind blasts hammer Cole's raised forearms, spiking a sharp Mind-Burn throb behind his eyes and draining his mana pool. Refusing to yield ground, he times the breathing gap and drives his knuckle-bands straight through a gold fault-line.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "zero_throne_crucible_fractured_pillar",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Zero-Throne Crucible — Fractured Pillar",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 160/260 | MP 120/160 | CE 0",
+    "visual_literal": "NONE in zero throne crucible fractured pillar.",
+    "narrative_sync": "The translucent System HUD Panel flares gold across the dark void, locking Soren's converted Gale-Piercer Shot at one hundred percent perfection. With the new Wind element primed inside his bone-forged channels, bright cracks race across the obsidian floor to snap Cole home.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole snaps back onto the freight dock as Soren's second gale arrow whistles past his own right shoulder. Barely two seconds have passed outside, yet Cole coils straight into attack behind his obsidian knuckle-bands.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Reversing his internal mana flow, Cole toggles Magical Mode to Wind. Translucent razor-white air rings instantly coil tight around his obsidian knuckle-bands, burning hard through his mana pool with every spin.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Sensing the sudden pressure drop below, Soren Vance snaps his bowstring clear along the high catwalk as five condensed pale-white wind arrows burst off the recurve limbs in a tight fan. The howling storm volley dives straight toward Cole's chest.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Cole drops into a low boxer's crouch on the cracked concrete and chambers his right fist at his hip. As Soren aims his recurve bow above, white wind rings shriek around Cole's knuckle-bands toward the catwalk's gold fault-line.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Driving off his back heel, Cole snaps a bare-handed compressed air-cannon jab straight upward. A dense spiral blast erupts off his obsidian knuckle-bands, booming like artillery thunder across the freight yard.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "The roaring compressed air-cannon blast tears straight through Soren's five-arrow storm in midair. Every glowing wind arrow shatters into harmless sparks, leaving Soren staring wide-eyed behind his recurve bow as the white blast keeps climbing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Unchecked, the surviving air-cannon shockwave slams squarely into the crane catwalk's glowing gold fault-line. Heavy steel rivets pop like gunfire, shearing the central girder straight in half beneath Soren Vance's boots and his recurve bow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Soren loses all footing as the sheared steel grating drops out from under his boots. Caught mid-breath amid falling beams and snapping cables, the Nine-Blade sniper plunges thirty feet downward, still gripping his recurve bow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Soren crashes violently onto the cracked concrete dock amid clanging steel beams, rolling across dusty slabs while gripping his recurve bow. Across the bay, Cole tracks his fall through the rising dust without slowing down.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Refusing to celebrate from afar, Cole sprints across the broken concrete while razor-white air rings flicker around his knuckle-bands. Magical Mode burns stamina fast, leaving zero time for Soren to reload his recurve bow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Bruised and spitting dust, Soren scrambles onto one knee beside a bent girder. Refusing defeat from an unarmed scavenger, he swings his recurve bow up at chest height, drawing one final condensed arrow at point-blank range.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Pushing his fading Wind reserve down to thirty-five mana, Cole bursts straight inside the recurve bow's firing arc. Ignoring the sting across his knuckle-bands, he closes the final stride before Soren's fingers settle.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Startled by the sudden rush, Soren fires his recurve bow in panic, sending a wild wind bolt past Cole's own right coat shoulder into concrete. The desperate shot misses completely, leaving the sniper exposed up close.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Soren Vance",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Half a step inside Soren's arms, Cole clamps his left hand around the recurve bow's center riser while his right knuckle-bands lock onto the upper limb. With zero weapon penalty, his bone-forged grip freezes the frame solid.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "bastion_4_collapsed_freight_yard",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Soren Vance",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Collapsed Freight Yard",
+      "Gale-Piercer Recurve Bow"
+    ],
+    "item_refs": [
+      "Gale-Piercer Recurve Bow"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Soren Vance} in bastion 4 collapsed freight yard.",
+    "narrative_sync": "Soren strains backward with both hands trying to yank his Rare recurve bow free, eyes widening in shock as it refuses to budge. Wind runes sputter wildly along the trapped limbs under Cole's bare-handed grip.",
+    "locked_state_clauses": []
+  }
+]

@@ -1,0 +1,33 @@
+{"s":1,"e":"cole_harker_ep02","set":{"outfit":"ep02_stage2","attire_damage":"grazed_trench","level":4,"hp":160,"max_hp":260,"mp":35,"max_mp":160,"ce":8500,"held_weapon":null},"reason":"EP03 entry state carrying forward from EP02 IMG_144"}
+{"s":1,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"grazed_trench","level":4,"hp":160,"max_hp":260,"mp":35,"max_mp":160,"ce":8500,"held_weapon":null},"reason":"EP03 entry state mirror"}
+{"s":7,"e":"cinder_horn_lesser_emperor","set":{"held_weapon":"molten_sovereign_cleaver"},"reason":"Cinder-Horn Lesser Emperor enters plaza wielding Molten Sovereign Cleaver in right claw"}
+{"s":31,"e":"cole_harker_ep02","set":{"ce":10000},"reason":"Spatial Inventory crushes scavenged Rift cores (+1,500 CE) to reach 10,000 CE"}
+{"s":31,"e":"cole_harker","set":{"ce":10000},"reason":"Spatial Inventory crushes scavenged Rift cores (+1,500 CE) to reach 10,000 CE (protagonist ledger mirror)"}
+{"s":34,"e":"cole_harker_ep02","set":{"level":5,"hp":320,"max_hp":320,"mp":220,"max_mp":220,"ce":0},"reason":"Spends 10,000 CE for B-Rank Martial Master breakthrough (11,200 CP)"}
+{"s":34,"e":"cole_harker","set":{"level":5,"hp":320,"max_hp":320,"mp":220,"max_mp":220,"ce":0},"reason":"Spends 10,000 CE for B-Rank Martial Master breakthrough (11,200 CP) (protagonist ledger mirror)"}
+{"s":58,"e":"cole_harker_ep02","set":{"mp":190},"reason":"Sustained Weak-Point Overlay and evasive footwork drain MP to 190/220"}
+{"s":58,"e":"cole_harker","set":{"mp":190},"reason":"Sustained Weak-Point Overlay and evasive footwork drain MP to 190/220 (protagonist ledger mirror)"}
+{"s":66,"e":"cole_harker_ep02","set":{"hp":145,"attire_damage":"emperor_battered"},"reason":"COST_PAID: PHYSICAL_SETBACK — Intercepting magma sweep tears right shoulder and drops HP to 145/320"}
+{"s":66,"e":"cole_harker","set":{"hp":145,"attire_damage":"emperor_battered"},"reason":"Mirror emperor_battered attire_damage"}
+{"s":73,"e":"cole_harker_ep02","set":{"outfit":"ep02_stage2","attire_damage":"emperor_battered","level":5,"hp":145,"max_hp":320,"mp":190,"max_mp":220,"ce":0,"held_weapon":null},"reason":"Entry into Zero-Throne Crucible Fractured Pillar at 60% download"}
+{"s":73,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"emperor_battered","level":5,"hp":145,"max_hp":320,"mp":190,"max_mp":220,"ce":0,"held_weapon":null},"reason":"Entry into Zero-Throne Crucible Fractured Pillar at 60% download (protagonist ledger mirror)"}
+{"s":73,"e":"cinder_horn_lesser_emperor","set":{"held_weapon":"molten_sovereign_cleaver"},"reason":"Entry state: Cinder-Horn Lesser Emperor and Mindscape shadow-clone wield single Molten Sovereign Cleaver in right claw"}
+{"s":88,"e":"cole_harker_ep02","set":{"mp":140},"reason":"COST_PAID: RESOURCE_BLEED — Emperor Mind-Burn drains MP to 140/220"}
+{"s":88,"e":"cole_harker","set":{"mp":140},"reason":"COST_PAID: RESOURCE_BLEED — Emperor Mind-Burn drains MP to 140/220 (protagonist ledger mirror)"}
+{"s":105,"e":"cole_harker_ep02","set":{"mp":95},"reason":"Earth Magical Mode deflection against Molten Sovereign Cleaver drains MP to 95/220"}
+{"s":105,"e":"cole_harker","set":{"mp":95},"reason":"Earth Magical Mode deflection against Molten Sovereign Cleaver drains MP to 95/220 (protagonist ledger mirror)"}
+{"s":118,"e":"molten_sovereign_cleaver","set":{"lifecycle":"shattered"},"reason":"Cole shatters Molten Sovereign Cleaver cleanly in half bare-handed"}
+{"s":118,"e":"cinder_horn_lesser_emperor","set":{"held_weapon":null,"weapon_state":"disarmed"},"reason":"Cinder-Horn Lesser Emperor disarmed"}
+{"s":126,"e":"cole_harker_ep02","set":{"mp":20},"reason":"COST_PAID: RESOURCE_BLEED — Overdriving Lightning and Earth Magical Mode drains MP to critical 20/220"}
+{"s":126,"e":"cole_harker","set":{"mp":20},"reason":"COST_PAID: RESOURCE_BLEED — Overdriving Lightning and Earth Magical Mode drains MP to critical 20/220 (protagonist ledger mirror)"}
+{"s":133,"e":"cinder_horn_lesser_emperor","set":{"status":"defeated"},"reason":"Cole shatters Cinder-Horn Lesser Emperor core with bare-handed Earth-Lightning Palm"}
+{"s":140,"e":"cole_harker_ep02","set":{"ce":50000},"reason":"Weakened Border Lesser Emperor kill awards +50,000 CE and 1 Mythic Crown Shard"}
+{"s":140,"e":"cole_harker","set":{"ce":50000},"reason":"Weakened Border Lesser Emperor kill awards +50,000 CE and 1 Mythic Crown Shard (protagonist ledger mirror)"}
+{"s":145,"e":"cole_harker_ep02","set":{"outfit":"ep02_stage2","attire_damage":"emperor_battered","level":5,"hp":145,"max_hp":320,"mp":20,"max_mp":220,"ce":50000,"held_weapon":null},"reason":"Entry into Batch 07 aftermath with Mythic Crown Shard stowed"}
+{"s":145,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"emperor_battered","level":5,"hp":145,"max_hp":320,"mp":20,"max_mp":220,"ce":50000,"held_weapon":null},"reason":"Entry into Batch 07 aftermath with Mythic Crown Shard stowed (protagonist ledger mirror)"}
+{"s":148,"e":"warden_garrett_hale","set":{"outfit":"default","held_weapon":null},"reason":"Warden Garrett Hale arrives atop the Iron Ledger inner floodgate rampart"}
+{"s":154,"e":"cole_harker_ep02","set":{"status":"exposed_global_target"},"reason":"COST_PAID: STRATEGIC_EXPOSURE — Exposes Ashen Crown Breach Beacon to Iron Ledger Auditors under worldwide sky broadcast"}
+{"s":159,"e":"warden_garrett_hale","set":{"status":"exposed_ashen_crown_suspect"},"reason":"Warden Garrett Hale escorted into internal review after being forced to unseal the inner floodgate"}
+{"s":166,"e":"mina_cho","set":{"outfit":"default","held_weapon":null},"reason":"Mina Cho unbolts her subterranean workshop door for Cole"}
+{"s":174,"e":"cole_harker_ep02","set":{"level":6,"hp":380,"max_hp":380,"mp":280,"max_mp":280,"ce":26000},"reason":"Spends 24,000 CE (15,000 Marrow-Forging + 9,000 All-6-Elements Peak Basic) preparing Crucible Lv. 3 Sovereign Arena"}
+{"s":174,"e":"cole_harker","set":{"level":6,"hp":380,"max_hp":380,"mp":280,"max_mp":280,"ce":26000},"reason":"Spends 24,000 CE (15,000 Marrow-Forging + 9,000 All-6-Elements Peak Basic) preparing Crucible Lv. 3 Sovereign Arena (protagonist ledger mirror)"}

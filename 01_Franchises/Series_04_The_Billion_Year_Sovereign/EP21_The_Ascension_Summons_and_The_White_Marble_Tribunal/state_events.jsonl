@@ -1,0 +1,56 @@
+{"s":0,"e":"lu_chen","set":{"outfit":"hoodie_charcoal","eyes":"starlight_flecks","aura":"none","posture":"standing_calm","held_weapon":"none"},"reason":"EP21 seed: Lu Chen in Dorm 402 at noon after EP20"}
+{"s":0,"e":"marshal_lei_gang","set":{"outfit":"marshal_coat","posture":"standing_command","held_weapon":"none"},"reason":"EP21 seed: Marshal Lei Gang inside Defense Council War Room"}
+{"s":0,"e":"jiang_qingxue","set":{"outfit":"white_trench","posture":"observing_sky_plaza","held_weapon":"celestial_star_astrolabe"},"reason":"EP21 seed: Jiang Qingxue in sunlit Jiangnan plaza with Celestial Star Astrolabe"}
+{"s":0,"e":"ye_xingchen","set":{"outfit":"charcoal_bespoke_suit","posture":"standing_poised","held_weapon":"none"},"reason":"EP21 seed: Ye Xingchen in sunlit Jiangnan plaza"}
+{"s":0,"e":"han_feng","set":{"outfit":"tactical_uniform","posture":"standing_command","held_weapon":"none"},"reason":"EP21 seed: Commander Han Feng unarmed"}
+{"s":0,"e":"grandmaster_shen","set":{"outfit":"martial_duster","posture":"standing_calm","held_weapon":"none"},"reason":"EP21 seed: Grandmaster Shen unarmed"}
+{"s":0,"e":"wang_bao","set":{"outfit":"red_plain_tee","posture":"standing_animated","held_weapon":"none"},"reason":"EP21 seed: Wang Bao on Qindu stadium perimeter"}
+{"s":0,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"},"reason":"EP21 seed: Heavenly Dao Simulator Interface active displaying 100-day trial countdown"}
+{"s":0,"e":"heaven_earth_golden_stele","set":{"lifecycle":"active"},"reason":"EP21 seed: Heaven-Earth Golden Stele active in noon troposphere"}
+{"s":0,"e":"primordial_sovereign_decree_seal","set":{"lifecycle":"radiant"},"reason":"EP21 seed: Primordial Sovereign Decree Seal active"}
+{"s":4,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"cloaked"},"reason":"Simulator Interface closes as scene cuts to Higher-Dimension Ascension Tribunal"}
+{"s":7,"e":"marshal_lei_gang","set":{"posture":"pointing_hologram"},"reason":"Marshal Lei Gang inspects higher-orbit gravity mass on war room display"}
+{"s":10,"e":"marshal_lei_gang","set":{"posture":"tense_observation"},"reason":"Marshal Lei Gang orders Qindu University and Jiangnan alerts"}
+{"s":18,"e":"white_marble_ascension_stairway","set":{"lifecycle":"active"},"reason":"White-Marble Ascension Stairway unfolds from Tribunal toward Qindu"}
+{"s":21,"e":"jiang_qingxue","set":{"posture":"standing_aloof"},"reason":"Jiang Qingxue holds Qindu stadium perimeter"}
+{"s":24,"e":"wang_bao","set":{"posture":"gripping_stance"},"reason":"Wang Bao reacts to stairway descent at Qindu stadium"}
+{"s":25,"e":"tribunal_herald_wen_jue","set":{"lifecycle":"active","outfit":"pearl_tribunal_robe","posture":"standing_serene","held_weapon":"tribunal_equalisation_bell"},"reason":"Tribunal Herald Wen Jue descends stairway carrying Equalisation Bell and Summons Token"}
+{"s":25,"e":"tribunal_equalisation_bell","set":{"lifecycle":"active"},"reason":"Tribunal Equalisation Bell active in Wen Jue right hand"}
+{"s":25,"e":"ascension_summons_token","set":{"lifecycle":"active"},"reason":"Ascension Summons Token active in Wen Jue left hand"}
+{"s":27,"e":"tribunal_marble_sentinel","set":{"lifecycle":"active","outfit":"default","posture":"standing","held_weapon":"none"},"reason":"Two Tribunal Marble Sentinels descend behind Wen Jue"}
+{"s":33,"e":"grandmaster_shen","set":{"posture":"martial_aura_stance"},"reason":"Grandmaster Shen assumes martial stance on stadium perimeter"}
+{"s":33,"e":"jiang_qingxue","set":{"posture":"lotus_channelling"},"reason":"Jiang Qingxue channels cyan frost mist on stadium perimeter"}
+{"s":36,"e":"wang_bao","set":{"posture":"standing_animated"},"reason":"Wang Bao spots Lu Chen arriving on stadium track"}
+{"s":37,"e":"lu_chen","set":{"posture":"walking_relaxed"},"reason":"Lu Chen walks onto sunlit Qindu stadium track"}
+{"s":40,"e":"lu_chen","set":{"posture":"standing_calm"},"reason":"Lu Chen halts facing Wen Jue and both Marble Sentinels, uninjured, bell silent"}
+{"s":41,"e":"lu_chen","set":{"posture":"standing_calm","held_weapon":"none"}}
+{"s":41,"e":"tribunal_herald_wen_jue","set":{"posture":"standing_serene","held_weapon":"tribunal_equalisation_bell"}}
+{"s":41,"e":"tribunal_marble_sentinel","set":{"posture":"standing","held_weapon":"none"}}
+{"s":45,"e":"ascension_summons_token","set":{"lifecycle":"active","state":"floating"}}
+{"s":46,"e":"ascension_summons_token","set":{"lifecycle":"active","state":"equipped"}}
+{"s":59,"e":"han_feng","set":{"posture":"combat_guard","held_weapon":"none"}}
+{"s":61,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"}}
+{"s":62,"e":"ascension_summons_token","set":{"lifecycle":"dormant"}}
+{"s":71,"e":"tribunal_marble_sentinel","set":{"posture":"cracked_kneeling"}}
+{"s":81,"e":"lu_chen","set":{"posture":"combat_ready","held_weapon":"none"}}
+{"s":81,"e":"tribunal_herald_wen_jue","set":{"held_weapon":"tribunal_equalisation_bell"}}
+{"s":84,"e":"tribunal_marble_sentinel","set":{"attire_damage":"shattered_torso_fissure"}}
+{"s":86,"e":"lu_chen","set":{"attire_damage":"thin_bleeding_cut_left_cheek"}}
+{"s":88,"e":"bureau_recon_drone","set":{"lifecycle":"active"}}
+{"s":89,"e":"marshal_lei_gang","set":{"posture":"tense_observation","held_weapon":"none"}}
+{"s":90,"e":"jiang_qingxue","set":{"held_weapon":"celestial_star_astrolabe"}}
+{"s":99,"e":"lu_chen","set":{"posture":"pinching_bell_clapper"}}
+{"s":103,"e":"tribunal_herald_wen_jue","set":{"posture":"kneeling_acceptance","held_weapon":"tribunal_equalisation_bell"}}
+{"s":104,"e":"ascension_summons_token","set":{"lifecycle":"active","state":"presented"}}
+{"s":105,"e":"lu_chen","set":{"held_weapon":"ascension_summons_token"}}
+{"s":105,"e":"ascension_summons_token","set":{"state":"bound_to_lu_chen"}}
+{"s":106,"e":"primordial_sovereign_decree_seal","set":{"state":"suspended_dimmed"}}
+{"s":113,"e":"lu_chen","set":{"posture":"ascending_stairway","held_weapon":"ascension_summons_token"}}
+{"s":115,"e":"tribunal_marble_sentinel","set":{"posture":"stationed_guard_over_qindu"}}
+{"s":116,"e":"tribunal_herald_wen_jue","set":{"lifecycle":"departed_to_tribunal"}}
+{"s":118,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"}}
+{"s":119,"e":"heavenly_dao_simulator_hud","set":{"lifecycle":"active"}}
+{"s":78,"type":"state","entity":"tribunal_marble_sentinel","key":"posture","value":"standing_cracked_chest"}
+{"s":101,"type":"state","entity":"lu_chen","key":"posture","value":"standing_calm"}
+{"s":101,"type":"state","entity":"tribunal_marble_sentinel","key":"posture","value":"standing_cracked_chest"}
+{"s":104,"type":"state","entity":"tribunal_herald_wen_jue","key":"posture","value":"standing_calm"}

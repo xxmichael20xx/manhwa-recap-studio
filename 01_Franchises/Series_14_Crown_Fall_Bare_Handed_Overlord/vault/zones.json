@@ -78,5 +78,55 @@
     "adjacent": [],
     "vantage_rule": "Low-angle wide void perspective emphasizing the mirror-black obsidian floor and suspended white dust.",
     "boundary_tags": "pitch-black obsidian floor, mirror reflection, suspended white dust, boundless void"
+  },
+  "bastion_4_collapsed_freight_yard": {
+    "id": "bastion_4_collapsed_freight_yard",
+    "name": "Bastion 4 — Collapsed Freight Yard",
+    "canon": "Abandoned industrial freight yard of rusted steel shipping containers, cracked concrete loading docks, and elevated steel gantry crane catwalks beneath a crimson Rift sky.",
+    "scene_anchor": "rusted steel shipping containers, broken concrete loading dock, and overhead crane catwalks under a crimson Rift sky",
+    "compact_anchor": "rusted shipping containers and steel crane catwalks under crimson Rift sky",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, abandoned industrial freight yard of rusted steel shipping containers, cracked concrete loading docks, elevated steel gantry crane catwalks overhead, crimson Rift sky above, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_4_collapsed_freight_yard.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "bastion_4_rust_wall_district",
+      "bastion_4_outer_breach_wasteland"
+    ],
+    "vantage_rule": "Wide freight-yard alley perspective framing stacked rusted containers below and elevated steel crane catwalks above.",
+    "boundary_tags": "rusted shipping containers, cracked concrete loading dock, steel gantry crane catwalks, crimson Rift sky"
+  },
+  "zero_throne_crucible_fractured_pillar": {
+    "id": "zero_throne_crucible_fractured_pillar",
+    "name": "Zero-Throne Crucible — Fractured Pillar",
+    "canon": "Infinite pitch-black reflective obsidian floor surrounding a colossal suspended shattered obsidian pillar laced with glowing gold fault-lines and floating cyan dust motes in a starless dark void.",
+    "scene_anchor": "pitch-black reflective obsidian floor surrounding a colossal shattered obsidian pillar with glowing gold fault-lines in a dark void",
+    "compact_anchor": "reflective obsidian floor and shattered pillar with glowing gold fault-lines in dark void",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, infinite pitch-black reflective obsidian stone floor in a boundless dark void, colossal shattered obsidian pillar suspended in the center with hairline glowing gold fault-lines and floating cyan dust motes, subtle mirror reflections on obsidian surface, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/zero_throne_crucible_fractured_pillar.jpg",
+    "elevation": "ground",
+    "lighting": "obsidian_void",
+    "adjacent": [
+      "zero_throne_crucible_void"
+    ],
+    "vantage_rule": "Low-angle wide void perspective showcasing the towering fractured obsidian pillar and glowing gold fault-lines over the mirror-black floor.",
+    "boundary_tags": "pitch-black obsidian floor, shattered obsidian pillar, glowing gold fault-lines, floating cyan dust"
+  },
+  "bastion_4_breached_wall_plaza": {
+    "id": "bastion_4_breached_wall_plaza",
+    "name": "Bastion 4 — Breached Wall Plaza",
+    "canon": "Shattered reinforced-concrete defense plaza between Bastion 4's blasted-open outer steel perimeter wall and the towering sealed Iron Ledger inner floodgate, strewn with twisted smoking girders, masonry craters, and flashing red hazard beacons under a tearing crimson Rift sky.",
+    "scene_anchor": "shattered concrete defense plaza between Bastion 4's blasted outer steel wall and sealed inner floodgate under a crimson Rift sky",
+    "compact_anchor": "shattered defense plaza between blasted outer steel wall and sealed inner floodgate under crimson Rift sky",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, shattered reinforced-concrete defense plaza between a blasted-open outer rusted steel perimeter wall and a towering sealed Iron Ledger inner floodgate, twisted smoking steel girders, fractured asphalt craters, flashing red hazard beacons beneath a tearing crimson Rift sky, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_4_breached_wall_plaza.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "bastion_4_rust_wall_district",
+      "bastion_4_outer_breach_wasteland"
+    ],
+    "vantage_rule": "Wide low-angle plaza perspective framing the exploded outer perimeter breach on one side and the sealed Iron Ledger inner floodgate wall on the opposite side.",
+    "boundary_tags": "blasted outer steel wall, sealed inner floodgate, twisted smoking girders, fractured concrete craters, crimson Rift sky"
   }
 }

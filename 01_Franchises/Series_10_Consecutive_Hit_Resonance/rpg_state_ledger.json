@@ -7,18 +7,54 @@
     "name": "Relentless Resonance",
     "formula": "every_nth_hit_crit_multiplier",
     "crit_every_n_hits": 5,
-    "crit_multiplier": 15.0,
+    "crit_multiplier": 15,
     "crit_percent": 1500,
     "upgradable_tiers": [
-      { "tier": 1, "act_scope": "Act I Start / EP01-03", "crit_every_n_hits": 5, "crit_multiplier": 10.0, "crit_percent": 1000, "decay_window_seconds": 3.0 },
-      { "tier": 2, "act_scope": "Act I Boss / EP04", "crit_every_n_hits": 5, "crit_multiplier": 15.0, "crit_percent": 1500, "decay_window_seconds": 3.0 },
-      { "tier": 3, "act_scope": "Act II / EP07-08", "crit_every_n_hits": 4, "crit_multiplier": 25.0, "crit_percent": 2500, "decay_window_seconds": 6.0 },
-      { "tier": 4, "act_scope": "Act III-IV / EP09-15", "crit_every_n_hits": 3, "crit_multiplier": 25.0, "crit_percent": 2500, "decay_window_seconds": 6.0 },
-      { "tier": 5, "act_scope": "Act V Zenith / EP16-18", "crit_every_n_hits": 2, "crit_multiplier": 50.0, "crit_percent": 5000, "decay_window_seconds": null, "decay_permanent": true }
+      {
+        "tier": 1,
+        "act_scope": "Act I Start / EP01-03",
+        "crit_every_n_hits": 5,
+        "crit_multiplier": 10,
+        "crit_percent": 1000,
+        "decay_window_seconds": 3
+      },
+      {
+        "tier": 2,
+        "act_scope": "Act I Boss / EP04",
+        "crit_every_n_hits": 5,
+        "crit_multiplier": 15,
+        "crit_percent": 1500,
+        "decay_window_seconds": 3
+      },
+      {
+        "tier": 3,
+        "act_scope": "Act II / EP07-08",
+        "crit_every_n_hits": 4,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6
+      },
+      {
+        "tier": 4,
+        "act_scope": "Act III-IV / EP09-15",
+        "crit_every_n_hits": 3,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6
+      },
+      {
+        "tier": 5,
+        "act_scope": "Act V Zenith / EP16-18",
+        "crit_every_n_hits": 2,
+        "crit_multiplier": 50,
+        "crit_percent": 5000,
+        "decay_window_seconds": null,
+        "decay_permanent": true
+      }
     ],
     "party_safe": true,
     "target_switch_safe": true,
-    "decay_window_seconds": 3.0
+    "decay_window_seconds": 3
   },
   "episodes": {
     "EP01": {
@@ -28,9 +64,21 @@
         "exp": 0,
         "exp_to_next": 500,
         "rank": "F-Rank",
-        "hp": { "current": 100, "max": 100 },
-        "mp": { "current": 60, "max": 60 },
-        "stats": { "STR": 10, "AGI": 12, "INT": 11, "VIT": 10, "unspent_points": 0 },
+        "hp": {
+          "current": 100,
+          "max": 100
+        },
+        "mp": {
+          "current": 60,
+          "max": 60
+        },
+        "stats": {
+          "STR": 10,
+          "AGI": 12,
+          "INT": 11,
+          "VIT": 10,
+          "unspent_points": 0
+        },
         "silver": 50
       },
       "target_end_state": {
@@ -53,9 +101,20 @@
         "level": 16,
         "exp": 600,
         "exp_to_next": 4500,
-        "hp": { "current": 220, "max": 220 },
-        "mp": { "current": 176, "max": 176 },
-        "stats": { "STR": 21, "AGI": 29, "INT": 28, "unspent_points": 0 },
+        "hp": {
+          "current": 220,
+          "max": 220
+        },
+        "mp": {
+          "current": 176,
+          "max": 176
+        },
+        "stats": {
+          "STR": 21,
+          "AGI": 29,
+          "INT": 28,
+          "unspent_points": 0
+        },
         "silver": 6150,
         "mana_draughts": 0,
         "tier": 2
@@ -68,16 +127,109 @@
         "level": 16,
         "exp": 600,
         "exp_to_next": 4500,
-        "hp": { "current": 220, "max": 220 },
-        "mp": { "current": 176, "max": 176 },
-        "stats": { "STR": 21, "AGI": 29, "INT": 28, "unspent_points": 0 },
+        "hp": {
+          "current": 220,
+          "max": 220
+        },
+        "mp": {
+          "current": 176,
+          "max": 176
+        },
+        "stats": {
+          "STR": 21,
+          "AGI": 29,
+          "INT": 28,
+          "unspent_points": 0
+        },
         "silver": 6150,
         "mana_draughts": 0,
         "tier": 2,
         "crit_every_n_hits": 5,
-        "crit_multiplier": 15.0,
+        "crit_multiplier": 15,
         "crit_percent": 1500,
-        "decay_window_seconds": 3.0
+        "decay_window_seconds": 3
+      },
+      "end_state": {
+        "level": 17,
+        "exp": 300,
+        "exp_to_next": 4800,
+        "hp": {
+          "current": 235,
+          "max": 235
+        },
+        "mp": {
+          "current": 188,
+          "max": 188
+        },
+        "stats": {
+          "STR": 22,
+          "AGI": 30,
+          "INT": 29,
+          "unspent_points": 0
+        },
+        "silver": 6000,
+        "mana_draughts": 4,
+        "tier": 2,
+        "crit_every_n_hits": 5,
+        "crit_multiplier": 15,
+        "crit_percent": 1500,
+        "decay_window_seconds": 3
+      }
+    },
+    "EP06": {
+      "title": "The Ashfall Rift Grind & Split-Needle Volley",
+      "focus": "Solo C-Rank Ashfall Frontier Gorge grind, inventing Split-Needle Volley (4x 1-MP needles in <0.5s for instant Hit #5 1,500% Crit), and slaying the Lv.22 C-Rank Ash-Fang Wyvern",
+      "start_state": {
+        "level": 17,
+        "exp": 300,
+        "exp_to_next": 4800,
+        "hp": {
+          "current": 235,
+          "max": 235
+        },
+        "mp": {
+          "current": 188,
+          "max": 188
+        },
+        "stats": {
+          "STR": 22,
+          "AGI": 30,
+          "INT": 29,
+          "unspent_points": 0
+        },
+        "silver": 6000,
+        "mana_draughts": 4,
+        "tier": 2,
+        "crit_every_n_hits": 5,
+        "crit_multiplier": 15,
+        "crit_percent": 1500,
+        "decay_window_seconds": 3
+      },
+      "end_state": {
+        "level": 18,
+        "exp": 600,
+        "exp_to_next": 5200,
+        "hp": {
+          "current": 250,
+          "max": 250
+        },
+        "mp": {
+          "current": 198,
+          "max": 198
+        },
+        "stats": {
+          "STR": 23,
+          "AGI": 31,
+          "INT": 30,
+          "unspent_points": 0
+        },
+        "silver": 6000,
+        "mana_draughts": 2,
+        "tier": 2,
+        "crit_every_n_hits": 5,
+        "crit_multiplier": 15,
+        "crit_percent": 1500,
+        "decay_window_seconds": 3
       }
     },
     "EP07": {
@@ -87,16 +239,168 @@
         "level": 18,
         "exp": 600,
         "exp_to_next": 5200,
-        "hp": { "current": 250, "max": 250 },
-        "mp": { "current": 198, "max": 198 },
-        "stats": { "STR": 23, "AGI": 31, "INT": 30, "unspent_points": 0 },
+        "hp": {
+          "current": 250,
+          "max": 250
+        },
+        "mp": {
+          "current": 198,
+          "max": 198
+        },
+        "stats": {
+          "STR": 23,
+          "AGI": 31,
+          "INT": 30,
+          "unspent_points": 0
+        },
         "silver": 6000,
         "mana_draughts": 2,
         "tier": 2,
         "crit_every_n_hits": 5,
-        "crit_multiplier": 15.0,
+        "crit_multiplier": 15,
         "crit_percent": 1500,
-        "decay_window_seconds": 3.0
+        "decay_window_seconds": 3
+      },
+      "end_state": {
+        "level": 22,
+        "exp": 1200,
+        "exp_to_next": 7200,
+        "hp": {
+          "current": 248,
+          "max": 310
+        },
+        "mp": {
+          "current": 212,
+          "max": 244
+        },
+        "stats": {
+          "STR": 27,
+          "AGI": 37,
+          "INT": 36,
+          "unspent_points": 0
+        },
+        "silver": 6000,
+        "mana_draughts": 0,
+        "tier": 3,
+        "crit_every_n_hits": 4,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6
+      }
+    },
+    "EP08": {
+      "title": "Deep Frontier B-Rank Breach & Imperial Tier-C Solo Rift License",
+      "focus": "Breaking Vice-Commander Dorian Creed's Iron-Vanguard cordon, consolidating Tier 3 Relentless Resonance (Every 4th hit | 2,500% Crit | 6.0s decay) against B-Rank Void-Crystal Warden, and claiming the Imperial Tier-C Solo Rift License",
+      "start_state": {
+        "level": 22,
+        "exp": 1200,
+        "exp_to_next": 7200,
+        "hp": {
+          "current": 248,
+          "max": 310
+        },
+        "mp": {
+          "current": 212,
+          "max": 244
+        },
+        "stats": {
+          "STR": 27,
+          "AGI": 37,
+          "INT": 36,
+          "unspent_points": 0
+        },
+        "silver": 6000,
+        "mana_draughts": 0,
+        "tier": 3,
+        "crit_every_n_hits": 4,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6
+      },
+      "end_state": {
+        "level": 25,
+        "exp": 1400,
+        "exp_to_next": 9000,
+        "hp": {
+          "current": 355,
+          "max": 355
+        },
+        "mp": {
+          "current": 284,
+          "max": 284
+        },
+        "stats": {
+          "STR": 30,
+          "AGI": 42,
+          "INT": 40,
+          "unspent_points": 0
+        },
+        "silver": 6000,
+        "mana_draughts": 0,
+        "tier": 3,
+        "crit_every_n_hits": 4,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6,
+        "permits": ["Imperial Tier-C Solo Rift License"]
+      }
+    },
+    "EP09": {
+      "title": "Tri-Academy Gauntlet Opening & Party-Safe Resonance",
+      "focus": "Opening 3-person bracket of the Tri-Academy Frontier Tournament alongside Freya Ashworth & Gideon Sterling, proving party-safe Tier 3 Relentless Resonance (Every 4th hit | 2,500% Crit | 6.0s decay) against Ironspire Academy's A-Rank-backed vanguard squad",
+      "start_state": {
+        "level": 25,
+        "exp": 1400,
+        "exp_to_next": 9000,
+        "hp": {
+          "current": 355,
+          "max": 355
+        },
+        "mp": {
+          "current": 284,
+          "max": 284
+        },
+        "stats": {
+          "STR": 30,
+          "AGI": 42,
+          "INT": 40,
+          "unspent_points": 0
+        },
+        "silver": 6000,
+        "mana_draughts": 6,
+        "tier": 3,
+        "crit_every_n_hits": 4,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6,
+        "permits": ["Imperial Tier-C Solo Rift License"]
+      },
+      "end_state": {
+        "level": 28,
+        "exp": 2200,
+        "exp_to_next": 12000,
+        "hp": {
+          "current": 400,
+          "max": 400
+        },
+        "mp": {
+          "current": 320,
+          "max": 320
+        },
+        "stats": {
+          "STR": 33,
+          "AGI": 46,
+          "INT": 43,
+          "unspent_points": 0
+        },
+        "silver": 7500,
+        "mana_draughts": 3,
+        "tier": 3,
+        "crit_every_n_hits": 4,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6,
+        "permits": ["Imperial Tier-C Solo Rift License"]
       }
     }
   }

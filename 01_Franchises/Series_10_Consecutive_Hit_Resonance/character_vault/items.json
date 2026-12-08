@@ -11,10 +11,10 @@
       "placement": "handheld",
       "owner": "ronan_hale",
       "description": "Slender dark-steel short single-edge spell-dagger with carved runic fuller, black leather handle, blunt steel butt-cap, and crimson-gold resonance edge (canonical solitary plate; dual-wielded as one per hand).",
-      "dna": "ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, rounded steel pommel cap, and subtle crimson-gold rune edge, single item only, clean neutral light-gray studio background, textless artwork",
-      "dna_prompt_anchor": "@{Arcane Fang Dagger}, ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, and subtle crimson-gold rune edge",
-      "visual_dna": "ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, rounded steel pommel cap, and subtle crimson-gold rune edge, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
-      "scene_anchor": "short single-edge dark-steel knife with wrapped handle, rounded pommel cap, crimson-gold edge",
+      "dna": "ONE solitary compact 25cm dark-obsidian symmetrical double-edged spell-dagger with glowing crimson-red blade edges, glowing gold rune-inscribed central fuller, curved dark-iron crossguard, black leather-wrapped grip, and rounded dark-iron pommel, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Arcane Fang Dagger}, compact 25cm dark-obsidian double-edged dagger with glowing crimson blade edges, gold rune fuller, curved dark-iron crossguard, black leather grip",
+      "visual_dna": "ONE solitary compact 25cm dark-obsidian symmetrical double-edged spell-dagger with glowing crimson-red blade edges, glowing gold rune-inscribed central fuller, curved dark-iron crossguard, black leather-wrapped grip, and rounded dark-iron pommel, single item only, sharp black ink linework, textless artwork, clean neutral light-gray studio background",
+      "scene_anchor": "25cm dark-obsidian double-edged dagger, glowing crimson edges, gold rune fuller, curved dark-iron crossguard, black grip",
       "negative_guard": "single forward blade tip only, bare rounded steel pommel cap behind pinky",
       "generationPrompt": "2D Korean manhwa webtoon art style, sharp black ink linework, vibrant high-contrast cel shading, horizontal 16:9 widescreen, clean neutral light-gray studio background. Single centered item showcase of ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, rounded blunt steel butt-cap, and subtle crimson-gold rune edge. Solitary single dagger only, zero second dagger, zero turnaround sheets, zero multiple angles, zero double-ended blades, zero hands, pure 100% textless artwork, no speech bubbles, no watermarks, no photorealistic 3D CGI.",
       "reference_plate": "09_Item_Arcane_Fang_Twin_Daggers.jpg",
@@ -24,8 +24,11 @@
         "EP02",
         "EP03",
         "EP04",
+        "EP05",
         "EP06",
-        "EP07"
+        "EP07",
+        "EP08",
+        "EP09"
       ]
     },
     {
@@ -92,7 +95,8 @@
         "EP04",
         "EP05",
         "EP06",
-        "EP07"
+        "EP07",
+        "EP08"
       ]
     },
     {
@@ -216,6 +220,172 @@
       "type": "Prop",
       "category": "Props",
       "reference_plate": "26_Item_Crimson_Suppression_Stake.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "vanguard_siege_halberd",
+      "name": "Vanguard Siege Halberd",
+      "token": "@{Vanguard Siege Halberd}",
+      "flowName": "Vanguard Siege Halberd",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "handheld",
+      "owner": "vice_commander_dorian_creed",
+      "aliases": [
+        "Vanguard Siege Halberd",
+        "siege halberd",
+        "halberd"
+      ],
+      "dna": "ONE solitary heavy gunmetal-and-crimson polearm siege halberd with crescent axe blade, needle-sharp top armor-piercing spike, crimson rune engraving, and long dark iron-bound shaft, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Vanguard Siege Halberd}, ONE solitary heavy gunmetal-and-crimson polearm siege halberd with crescent axe blade, needle-sharp top armor-piercing spike, crimson rune engraving, and long dark iron-bound shaft",
+      "visual_dna": "ONE solitary heavy gunmetal-and-crimson polearm siege halberd with crescent axe blade, needle-sharp top armor-piercing spike, crimson rune engraving, and long dark iron-bound shaft, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "heavy gunmetal-and-crimson polearm siege halberd with crescent axe blade and top spike",
+      "negative_guard": "single solitary siege halberd only, zero second weapon, zero hands, zero sheaths",
+      "description": "Heavy gunmetal-and-crimson polearm siege halberd wielded by Vice-Commander Dorian Creed.",
+      "plate": "character_vault/28_Item_Vanguard_Siege_Halberd.jpg",
+      "episodes": [
+        "EP08"
+      ],
+      "type": "Weapon",
+      "category": "Weapons",
+      "reference_plate": "28_Item_Vanguard_Siege_Halberd.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "imperial_tier_c_solo_rift_license",
+      "name": "Imperial Tier-C Solo Rift License",
+      "token": "@{Imperial Tier-C Solo Rift License}",
+      "flowName": "Imperial Tier-C Solo Rift License",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "handheld",
+      "owner": "ronan_hale",
+      "aliases": [
+        "Imperial Tier-C Solo Rift License",
+        "Tier-C Solo Rift License",
+        "Imperial Rift License"
+      ],
+      "dna": "ONE solitary rectangular brushed-gold-and-obsidian imperial metal crest plaque embossed with a winged sword-and-rift geometric emblem and crimson wax seal border, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Imperial Tier-C Solo Rift License}, ONE solitary rectangular brushed-gold-and-obsidian imperial metal crest plaque embossed with a winged sword-and-rift geometric emblem and crimson wax seal border",
+      "visual_dna": "ONE solitary rectangular brushed-gold-and-obsidian imperial metal crest plaque embossed with a winged sword-and-rift geometric emblem and crimson wax seal border, single item only, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "rectangular brushed-gold-and-obsidian imperial metal crest plaque with winged sword emblem",
+      "negative_guard": "single solitary metal crest plaque only, zero hands, zero text, zero numbers, zero letters",
+      "description": "Official Imperial Tier-C Solo Rift License crest awarded to Ronan Hale after turning in his Frontier Writ telemetry.",
+      "plate": "character_vault/30_Item_Imperial_Tier_C_Solo_Rift_License.jpg",
+      "episodes": [
+        "EP08"
+      ],
+      "type": "Prop",
+      "category": "Props",
+      "reference_plate": "30_Item_Imperial_Tier_C_Solo_Rift_License.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "b_rank_crystal_rift_depths",
+      "name": "B-Rank Crystal Rift Depths",
+      "token": "@{B-Rank Crystal Rift Depths}",
+      "flowName": "B-Rank Crystal Rift Depths",
+      "kind": "location",
+      "isAnimate": false,
+      "placement": "stationary",
+      "aliases": [
+        "B-Rank Crystal Rift Depths",
+        "Crystal Rift Depths"
+      ],
+      "dna": "Deep subterranean B-Rank crystal rift cavern lined with towering jagged obsidian pillars, glowing violet-indigo crystal veins overhead, and fractured basalt bridge platforms.",
+      "dna_prompt_anchor": "Deep subterranean B-Rank crystal rift cavern lined with towering jagged obsidian pillars, glowing violet-indigo crystal veins overhead, and fractured basalt bridge platforms.",
+      "visual_dna": "Deep subterranean B-Rank crystal rift cavern lined with towering jagged obsidian pillars, glowing violet-indigo crystal veins overhead, and fractured basalt bridge platforms.",
+      "scene_anchor": "subterranean B-Rank crystal rift cavern, jagged obsidian pillars, glowing violet-indigo crystal veins",
+      "description": "Deep subterranean B-Rank crystal rift cavern beneath Ashfall Frontier Gorge.",
+      "plate": "vault/b_rank_crystal_rift_depths.jpg",
+      "episodes": [
+        "EP08"
+      ],
+      "type": "Location",
+      "category": "Locations",
+      "reference_plate": "b_rank_crystal_rift_depths.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "imperial_frontier_registry",
+      "name": "Imperial Frontier Registry",
+      "token": "@{Imperial Frontier Registry}",
+      "flowName": "Imperial Frontier Registry",
+      "kind": "location",
+      "isAnimate": false,
+      "placement": "stationary",
+      "aliases": [
+        "Imperial Frontier Registry",
+        "Frontier Registry"
+      ],
+      "dna": "Grand high-ceilinged Imperial Frontier Registry hall with polished dark marble floor, brass-trimmed stone tribunal counters, and tall arched clerestory windows framing Astoria's distant sunlit spires.",
+      "dna_prompt_anchor": "Grand high-ceilinged Imperial Frontier Registry hall with polished dark marble floor, brass-trimmed stone tribunal counters, and tall arched clerestory windows framing Astoria's distant sunlit spires.",
+      "visual_dna": "Grand high-ceilinged Imperial Frontier Registry hall with polished dark marble floor, brass-trimmed stone tribunal counters, and tall arched clerestory windows framing Astoria's distant sunlit spires.",
+      "scene_anchor": "grand marble Imperial Frontier Registry hall, brass-trimmed stone counters, arched windows framing spires",
+      "description": "Grand marble-and-brass Imperial Frontier Registry tribunal hall in Astoria.",
+      "plate": "vault/imperial_frontier_registry.jpg",
+      "episodes": [
+        "EP08"
+      ],
+      "type": "Location",
+      "category": "Locations",
+      "reference_plate": "imperial_frontier_registry.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "aegis_ironclad_bastion_shield",
+      "name": "Aegis Ironclad Bastion Shield",
+      "token": "@{Aegis Ironclad Bastion Shield}",
+      "flowName": "Aegis Ironclad Bastion Shield",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "handheld",
+      "owner": "commander_kaelen_vance",
+      "aliases": [
+        "Aegis Ironclad Bastion Shield",
+        "Ironclad Bastion Shield",
+        "Bastion Shield"
+      ],
+      "dna": "ONE solitary towering rectangular dark-iron-and-crimson heavy tower shield inlaid with hexagonal silver-steel deflection plates and subtle glowing ochre-gold rune rivets along the reinforced steel rim, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Aegis Ironclad Bastion Shield}, ONE solitary towering rectangular dark-iron-and-crimson heavy tower shield inlaid with hexagonal silver-steel deflection plates and subtle glowing ochre-gold rune rivets",
+      "visual_dna": "ONE solitary towering rectangular dark-iron-and-crimson heavy tower shield inlaid with hexagonal silver-steel deflection plates and subtle glowing ochre-gold rune rivets along the reinforced steel rim, single object centered upright on clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "scene_anchor": "towering rectangular dark-iron-and-crimson tower shield with hexagonal silver-steel deflection plates",
+      "negative_guard": "single solitary tower shield only, zero second shield, zero hands, zero turnaround sheets, zero text",
+      "description": "Heavy B/A-Rank hexagonal-plate deflection tower shield wielded by Commander Kaelen Vance.",
+      "plate": "character_vault/32_Item_Aegis_Ironclad_Bastion_Shield.jpg",
+      "episodes": [
+        "EP09"
+      ],
+      "type": "Weapon",
+      "category": "Weapons",
+      "reference_plate": "32_Item_Aegis_Ironclad_Bastion_Shield.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "tri_academy_frontier_colosseum",
+      "name": "Tri-Academy Frontier Colosseum",
+      "token": "@{Tri-Academy Frontier Colosseum}",
+      "flowName": "Tri-Academy Frontier Colosseum",
+      "kind": "location",
+      "isAnimate": false,
+      "placement": "stationary",
+      "aliases": [
+        "Tri-Academy Frontier Colosseum",
+        "Frontier Colosseum",
+        "Tournament Colosseum"
+      ],
+      "dna": "Grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight.",
+      "dna_prompt_anchor": "Grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight.",
+      "visual_dna": "Grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight.",
+      "scene_anchor": "open-air basalt Tri-Academy Colosseum arena, glowing barrier pylons, stepped stone tiers, indigo-crimson-gold banners",
+      "description": "Grand open-air circular tournament colosseum hosting the Tri-Academy Frontier Gauntlet.",
+      "plate": "vault/tri_academy_frontier_colosseum.jpg",
+      "episodes": [
+        "EP09"
+      ],
+      "type": "Location",
+      "category": "Locations",
+      "reference_plate": "tri_academy_frontier_colosseum.jpg",
       "hasPlate": true
     }
   ]

@@ -1,0 +1,485 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Ash-Glass Rift Canyon"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ash glass rift canyon.",
+    "narrative_sync": "Across the scarred Ash-Glass Rift canyon, every golden ley-line seam under the volcanic dust pulses violent red beneath a hazy rift sky. Fifty yards past the broken Warden shards, a massive basalt blast-hatch yawns wide into a dark subterranean throat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff",
+      "Syndicate Meridian Compass",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Meridian Compass",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 46 | HP 1120/1820 | MP 1460/3200 | CASTS 5142 | TIMER 14:59",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Evan Mercer grips his obsidian staff with his bandaged right forearm while his private status window ticks down: fourteen minutes fifty-nine seconds left! Level forty-six, eleven hundred twenty health, fourteen hundred sixty mana, five thousand one hundred forty-two casts—and surface exit portals locked tight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff",
+      "Syndicate Meridian Compass"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Meridian Compass"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Evan holds the blackened-brass Syndicate compass forward in his left palm as he sprints toward the gaping opening. Its crimson crystal needle snaps straight down toward that open shaft, confirming the rogue faction's detonation core sits directly beneath the canyon floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "With the shaft direction confirmed, Evan tucks the compass safely inside his coat so his left hand stays free for fast casting. He shifts his obsidian staff steady in his right grip and surges over the trembling ash toward the rim.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Ash-Glass Rift Canyon"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ash glass rift canyon.",
+    "narrative_sync": "At the edge of the blast-hatch, thick iron bunker doors frame a sheer black-stone drop shaft plunging deep beneath the rift. Gray volcanic ash pours down into flashing red warning strips while heavy mana pressure roars upward from the hidden complex below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "ash_glass_rift_canyon",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Ash-Glass Rift Canyon",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in ash glass rift canyon.",
+    "narrative_sync": "Running out of time won't help anyone. Evan snaps a low-cost wind cushion beneath his boots at the drop edge and leaps straight off the basalt lip into the pitch-dark subterranean Syndicate shaft with fourteen minutes twenty seconds left.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "syndicate_siphon_vault",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Syndicate Siphon Vault"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in syndicate siphon vault.",
+    "narrative_sync": "Fifty feet underground opens the Syndicate Siphon Vault—a riveted black-basalt bunker corridor cut completely off from the surface world. Only dim pulsing amber and crimson emergency glow lights up heavy overhead brass pipes and carved rune floor tiles ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Evan lands lightly on the riveted basalt floor, keeping his knees bent and his archstaff leveled forward down the dark hall. Up close, the overhead brass pipes hum loudly with stolen golden ley-line power rushing straight toward the heart of the bunker.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Ten paces forward, his boot heel presses down onto a recessed stone seam—and every crimson trap-ward floor tile snaps alive at once! Heavy iron shutters slam down behind him as blinding red rune rings lock across the corridor floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Syndicate Ward Enforcer} in syndicate siphon vault.",
+    "narrative_sync": "Armored alcoves slide open along both basalt walls as four hooded Syndicate Ward Enforcers step into the lane. Glowing amber-slit visor goggles glint above blackened-iron respirator masks as they raise rune-etched brass bracers in a tight firing line.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Syndicate Ward Enforcer} in syndicate siphon vault.",
+    "narrative_sync": "The lead trap-mage snaps his brass bracer down—driving jagged crimson snare arcs across the floor tiles toward Evan's boots while their flankers unleash overlapping red firebolts down the narrow corridor to box him inside the ward grid.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "A delayed crimson floor arc whips straight beneath Evan's shattered blue Aegis Ward, scorching his heel and slamming a concussive shock straight through his bruised ribs—dropping his health down to one thousand forty!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Vaulting back onto a neutral seam, Evan reads their ambush setup in one glance. These Syndicate Ward Enforcers aren't trying to beat him in raw power—their light-locked visor goggles and floor runes are built strictly to burn precious minutes off his timer.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "So Evan refuses to burn costly fourth-circle mana on corridor guards. Keeping his bandaged right arm steady along his archstaff, he compresses a cheap first-circle Solar Illumination Flare straight through his hundred-times Origin mastery until white-gold fire swells between the crescent prongs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Evan thrusts the obsidian crown overhead and detonates the Origin-tier Solar Illumination Flare! A blinding sphere of pure white-gold light tears through the dim basalt corridor at almost zero mana cost, swallowing every alcove in blazing radiance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Syndicate Ward Enforcer} in syndicate siphon vault.",
+    "narrative_sync": "All four Syndicate Ward Enforcers reel backward clutching their helmets as their light-sensitive amber visor goggles flash white and crack straight across the lenses. At the same instant, the optical floor runes overload in sharp showers of dying crimson sparks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Evan gives the blinded squad zero chance to pull off their cracked goggles. Leveling his archstaff horizontally down the smoky hall, he stacks three tight third-circle gold rings around the crimson core and locks onto all four staggered targets.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "syndicate_siphon_vault",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Ward Enforcer",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Four razor-tight Solar Fang Lances streak from the crown tip and punch across the corridor! Concussive golden bursts slam every blinded Syndicate Ward Enforcer flat against the armored alcoves, knocking their brass bracers dark in one swift clean sweep.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "With the corridor ward broken, the heavy inner bulkhead clicks unlocked in a hiss of steam. Evan turns away from the smoking alcoves and crosses the dead floor tiles, saving every ounce of mana he can for whoever waits beyond.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 46 | HP 1040/1820 | MP 1260/3200 | CASTS 5149 | TIMER 11:40",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "His private status window chimes at the threshold: first squad cleared with eleven minutes forty seconds remaining on the clock. Health holds at one thousand forty, mana sits at twelve hundred sixty, and his cast count now reads five thousand one hundred forty-nine.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "syndicate_siphon_vault",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Syndicate Siphon Vault"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in syndicate siphon vault.",
+    "narrative_sync": "Beyond the heavy bulkhead opens the central Siphon Control Gallery—a vast subterranean basalt dome ringed by upper iron catwalks and thick brass pipes. At the chamber's heart yawns a deep sunken detonation pit boiling with unstable crimson light.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "syndicate_siphon_vault",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Syndicate Siphon Vault",
+      "Meridian Siphon Array"
+    ],
+    "item_refs": [
+      "Meridian Siphon Array"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in syndicate siphon vault.",
+    "narrative_sync": "Surrounding that glowing pit stands a towering Meridian Siphon Array—six glyph-carved black-iron pylons linked by taut iron chains to a cracked golden quartz conduit crystal. Stolen golden ley-line streams roar through the crystal straight down into the volatile red detonation pit!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in syndicate siphon vault.",
+    "narrative_sync": "Evan sprints onto the lower basalt floor beneath the roaring conduits, raising his obsidian archstaff as nine minutes thirty seconds flash across his countdown. Before he can strike a single siphon pylon, measured footsteps echo calmly along the upper iron gallery rim.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "syndicate_siphon_vault",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Director Marcus Voss",
+      "Syndicate Siphon Vault",
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Syndicate Siphon Ledger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Director Marcus Voss} in syndicate siphon vault.",
+    "narrative_sync": "High above the pit stands Director Marcus Voss—a sharp-featured fifth-circle rogue commander with slicked iron-gray hair and a brass ocular lens gleaming over his right eye. Beneath his left arm, Voss grips a heavy dark leather Syndicate Siphon Ledger.",
+    "locked_state_clauses": []
+  }
+]

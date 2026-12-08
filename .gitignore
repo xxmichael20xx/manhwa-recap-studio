@@ -63,3 +63,7 @@ assets/audio/
 !**/character_vault/characters.json
 !**/character_vault/items.json
 !**/character_vault/flow_entities.json
+
+# Python bytecode
+__pycache__/
+*.pyc

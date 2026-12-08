@@ -1,0 +1,488 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "The silver sound wall slams across Lu Chen's chest and whips his torn left hoodie sleeve backward, yet he angles his shoulder cleanly through the razor-thin blind spot between the bell's three colliding chimes!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Warden Shi Hong",
+      "Lu Chen",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Warden Shi Hong} in sky.tribunal floor two.",
+    "narrative_sync": "Warden Shi Hong's eyes flare wide in pure shock as the white dust parts in midair—Lu Chen is already halfway across the chamber, closing the entire distance in a single breathless heartbeat!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Warden Shi Hong",
+      "Lu Chen",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Warden Shi Hong} in sky.tribunal floor two.",
+    "narrative_sync": "Caught completely off guard, Shi Hong swings the white-jade Tribunal Equalisation Bell upward like a hurried shield directly in front of his chest!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "Too slow—Lu Chen threads his bare right hand cleanly past the fading shockwave, golden-flecked eyes locked straight onto that tiny crescent flaw etched deep into the silver bell's rim!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Zhan Kuo",
+      "Mu Liuli",
+      "Lu Chen",
+      "Tribunal Floor Two Dais"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor two.",
+    "narrative_sync": "From the gallery above, Zhan Kuo grips the marble railing until his knuckles whiten, watching a fighter pressed under rigged Stratum-Three weight outrun the Warden's own bell strike across open stone!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "Lu Chen plants his front sneaker hard against the marble directly inside Shi Hong's guard, kicking up a sharp ring of white dust as he enters dead-even, face-to-face melee range!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Warden Shi Hong",
+      "Lu Chen",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Warden Shi Hong} in sky.tribunal floor two.",
+    "narrative_sync": "Realizing the danger a split second too late, Shi Hong tries to jerk his wrist backward for a desperate third toll, his pearl sleeve whipping violently as panic cracks his cold composure!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "Lu Chen steps face-to-face with Warden Shi Hong on Floor Two, clamping his bare fingers like iron directly onto the etched silver rim of the Tribunal Equalisation Bell while Mu Liuli and Zhan Kuo watch frozen from the gallery!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "Face-to-face with Warden Shi Hong on Floor Two, Lu Chen keeps an unbreakable grip on the white-jade rim of the Equalisation Bell, blood drying along his left cheek while his torn hoodie sleeve whips in the cold silver wind.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Warden Shi Hong",
+      "Lu Chen",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Warden Shi Hong} in sky.tribunal floor two.",
+    "narrative_sync": "\"Let go, lower-world ant!\" Shi Hong snarls, clamping his own palm onto the bell's top handle and pouring illegal Stratum-Three pressure straight down through the white-jade to crush Lu Chen's knees onto the white-marble floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "That rigged Stratum-Three force explodes back through the bronze rim, tearing fresh skin across Lu Chen's left wrist and jarring his bruised ribs—yet he plants both sneakers firmly into the marble and refuses to yield an inch.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor two.",
+    "narrative_sync": "From the outer edge of the marble ring, Mu Liuli and Zhan Kuo watch in stunned silence as Lu Chen holds his ground against a presiding Warden's hidden higher-tier power with warm blood dripping down his left wrist.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "Lu Chen locks calm, starlight-flecked eyes straight onto the hidden rune-seal pulsing inside the white-jade bell, gathering every ounce of pure Stratum-One Dao energy into his free right palm for one razor-sharp surgical counterstrike.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "\"You rigged the rules—now watch them break!\" Lu Chen drives a pure Stratum-One counter-pulse straight into the bell's inner seal, striking the exact weak seam in Shi Hong's illegal lock at point-blank range before the Warden can react.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "A blinding silver-gold shockwave erupts from inside the bronze bell! The rigged Stratum-Three seal shatters into jagged sparks, blasting Shi Hong's hand cleanly off the top handle and hurling the shocked Warden backward across the white-marble dais.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "Worse for Shi Hong, the shattered seal projects his illegal Stratum-Three frequency ring straight into the open air—a spinning violet-silver rune halo blazing high above the bell for the entire Tribunal gallery to see in broad daylight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor Two Dais"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor two.",
+    "narrative_sync": "Mu Liuli and Zhan Kuo stare upward in sheer disbelief at the exposed violet-silver ring, instantly realizing the Floor Two trial was never fair—and that Lu Chen just forced the Tribunal's own bell to expose the fraud.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Warden Shi Hong} in sky.tribunal floor two.",
+    "narrative_sync": "Ancient Tribunal law strikes back in a single heartbeat! The triple silver halo floating behind Shi Hong's head flickers wildly and fractures with pale white sparks as the high court strips his presiding seal on the spot.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Warden Shi Hong} in sky.tribunal floor two.",
+    "narrative_sync": "Crushed beneath the sudden backlash of broken Tribunal law, Shi Hong gasps for air and drops heavily onto one knee across the white-marble dais, clutching his chest while his golden authority emblem crumbles away into dust.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Tribunal Equalisation Bell"
+    ],
+    "item_refs": [
+      "Tribunal Equalisation Bell"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "Lu Chen lowers the quieted Equalisation Bell onto the white marble right beside the kneeling Warden, looking down without a shred of gloating as the silver wind slowly settles across the silent Floor Two arena.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Zhan Kuo",
+      "Mu Liuli",
+      "Lu Chen",
+      "Tribunal Floor Two Dais"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor two.",
+    "narrative_sync": "Zhan Kuo lets out a sharp, approving laugh across the marble ring while Mu Liuli inclines her head in quiet respect—under Equal Footing, Earth's fighter just broke a rigged Warden in front of ten thousand watching worlds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Warden Shi Hong",
+      "Tribunal Floor Two Dais",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "Drawing his cracked summons token from his pocket, Lu Chen watches pure white Tribunal light wash across the pale jade surface, sealing the hairline fracture shut and stamping a bright second silver star into its face.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Two Dais",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "[ASCENSION TIER II: STRATUM 2 UNLOCKED]",
+    "visual_literal": "NONE in sky.tribunal floor two.",
+    "narrative_sync": "At that exact moment, Lu Chen's Heavenly Dao Simulator flashes bright gold-cyan before his eyes, unlocking his second full tier of power inside the Ascension Tribunal and lifting the Stratum-One lock!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "sky.tribunal_floor_two",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Two Dais"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor two.",
+    "narrative_sync": "Warm Stratum-Two energy surges smoothly through Lu Chen's meridians, sealing the torn skin across his left wrist in a flash of pale starlight as his breathing steadies and his bruised ribs finally stop aching.",
+    "locked_state_clauses": []
+  }
+]

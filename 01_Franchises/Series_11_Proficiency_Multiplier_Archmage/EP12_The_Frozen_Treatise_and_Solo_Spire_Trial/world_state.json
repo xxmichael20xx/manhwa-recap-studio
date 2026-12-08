@@ -1,0 +1,203 @@
+{
+  "episodeId": "EP12_The_Frozen_Treatise_and_Solo_Spire_Trial",
+  "franchiseId": "Series_11_Proficiency_Multiplier_Archmage",
+  "generatedAt": "2026-12-08T15:36:35.119Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "archscholar_vaelen_dusk": "high-collared deep-indigo and pale-silver Tri-Empire inquisitor longcoat with twin silver-filigree astral clasps, crisp frost-white ascot, tailored dark-indigo trousers, and polished black leather boots",
+    "evan_mercer_combat_plate": "sleek matte-obsidian battle-mage light chestplate and pauldrons with glowing cyan rune seams over a high-collar midnight-navy trench coat, black leather bracers, dark combat trousers, black combat boots",
+    "tri_empire_delegates": "tailored deep-cobalt and frost-silver trimmed symposium robes with high silver collars",
+    "archmagister_cedric_thorne": "layered midnight-blue and gold astral vestments with high gold-embroidered collar, meridian astrolabe brooch, and dark tailored trousers",
+    "selena_hart": "tailored black-and-gold Royal Academy blazer uniform with crisp white collared shirt, dark ribbon bow tie, pleated dark skirt, dark stockings",
+    "magister_victor_krell": "immaculate obsidian-and-ash bureaucratic robes with silver-trimmed shoulder lapels, gold-rimmed spectacles, dark leather gloves, and black leather boots",
+    "solarian_academy_scholars": "tailored dark-navy and gold-trimmed academic robes with crisp ivory collars",
+    "magus_theron_kael": "slate-and-burnished-bronze armored duelist surcoat over a dark-teal quilted tunic, riveted bronze shoulder pauldrons etched with recessed pale-blue null-runes, dark leather bracers, fitted charcoal trousers, and bronze-trimmed combat boots",
+    "prism_mirror_automaton": "articulated frost-silver alloy chassis with faceted mirrored quartz chest and shoulder plates",
+    "frost_alloy_siege_sentinel": "heavy white-steel and frost-blue crystalline armor plating with polygonal pauldrons and fused right-forearm frost-steel kite shield",
+    "seventh_circle_archon_construct": "regal platinum-and-indigo armored archon chassis with sculpted platinum back wing-fins and seven-ring chest core"
+  },
+  "held_props": {
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "translucent obsidian-black holographic RPG system window frame with glowing amber-gold circuit-line borders, sharp geometric corner brackets, and dark-gold grid slots, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "seven_seal_verdict_monolith": {
+      "canonical_name": "Seven-Seal Verdict Monolith",
+      "container": null,
+      "visual_form": "single solitary tall hexagonal white-marble and polished-silver Tri-Empire trial monolith mounted flush onto a compact stepped silver-trimmed marble plinth, inlaid vertically from bottom to top with seven dormant circular faceted frost-blue crystal layer seals, centered cleanly on a neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "congress_tribunal_decree": {
+      "canonical_name": "Congress Tribunal Decree",
+      "container": null,
+      "visual_form": "single solitary heavy rolled ivory-vellum Continental Arcane Congress treaty scroll with dark-silver metal scroll finials, bound by a deep-indigo silk ribbon and an embossed octagonal silver wax tribunal seal, angled cleanly on a neutral light-gray studio background, sharp black ink linework, high fantasy arcane academy manhwa cel-shading, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "obsidian_core_archstaff": {
+      "canonical_name": "Obsidian Core Archstaff",
+      "container": null,
+      "visual_form": "single sleek forged black-obsidian archstaff with gilded bronze meridian inlays along the shaft and a twin-pronged obsidian-crescent crown cradling a faceted glowing crimson-amber core, centered vertically on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "arcane_circuit_grimoire": {
+      "canonical_name": "Arcane Circuit Grimoire",
+      "container": null,
+      "visual_form": "single heavy dark-leather arcane grimoire with riveted brass corner guards, embossed geometric gold circuit inlay on the cover, and thick cream parchment pages, centered on clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ministry_counter_ward_seal": {
+      "canonical_name": "Ministry Counter-Ward Seal",
+      "container": null,
+      "visual_form": "single palm-sized octagonal silver-and-obsidian Ministry damping medallion engraved with glowing violet anti-magic runes, centered on neutral studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_003",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_008",
+      "to_scene": "IMG_009",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Arcane Circuit Grimoire}"
+    },
+    {
+      "from_scene": "IMG_007",
+      "to_scene": "IMG_010",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_012",
+      "to_scene": "IMG_025",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_028",
+      "to_scene": "IMG_038",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_041",
+      "to_scene": "IMG_042",
+      "holder_id": "archscholar_vaelen_dusk",
+      "prop_token": "@{Congress Tribunal Decree}"
+    },
+    {
+      "from_scene": "IMG_045",
+      "to_scene": "IMG_057",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_060",
+      "to_scene": "IMG_072",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_074",
+      "to_scene": "IMG_077",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_080",
+      "to_scene": "IMG_083",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_085",
+      "to_scene": "IMG_089",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_091",
+      "to_scene": "IMG_101",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_103",
+      "to_scene": "IMG_107",
+      "holder_id": "evan_mercer_combat_plate",
+      "prop_token": "@{Obsidian Core Archstaff}"
+    },
+    {
+      "from_scene": "IMG_117",
+      "to_scene": "IMG_118",
+      "holder_id": "magister_victor_krell",
+      "prop_token": "@{Ministry Counter-Ward Seal}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 92,
+        "to_scene": 94,
+        "state": "torn_left_sleeve",
+        "dna_append": "intact right sleeve, torn jagged left jacket sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 95,
+        "to_scene": 108,
+        "state": "torn_left_sleeve",
+        "dna_append": "intact right sleeve, torn jagged left jacket sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 109,
+        "to_scene": 119,
+        "state": "torn_left_sleeve",
+        "dna_append": "intact right sleeve, torn jagged left jacket sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "evan_mercer_combat_plate",
+        "from_scene": 120,
+        "to_scene": 120,
+        "state": "torn_left_sleeve",
+        "dna_append": "intact right sleeve, torn jagged left jacket sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

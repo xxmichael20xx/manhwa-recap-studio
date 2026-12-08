@@ -1,0 +1,8 @@
+{"s":1,"e":"cole_harker_ep02","set":{"outfit":"ep02_stage2","attire_damage":"grazed_trench","level":4,"hp":160,"max_hp":260,"mp":35,"max_mp":160,"ce":8500,"held_weapon":null},"reason":"EP03 entry state carrying forward from EP02 IMG_144"}
+{"s":1,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"grazed_trench","level":4,"hp":160,"max_hp":260,"mp":35,"max_mp":160,"ce":8500,"held_weapon":null},"reason":"EP03 entry state mirror"}
+{"s":7,"e":"cinder_horn_lesser_emperor","set":{"held_weapon":"molten_sovereign_cleaver"},"reason":"Cinder-Horn Lesser Emperor enters plaza wielding Molten Sovereign Cleaver in right claw"}
+{"s":31,"e":"cole_harker_ep02","set":{"ce":10000},"reason":"Spatial Inventory crushes scavenged Rift cores (+1,500 CE) to reach 10,000 CE"}
+{"s":34,"e":"cole_harker_ep02","set":{"level":5,"hp":320,"max_hp":320,"mp":220,"max_mp":220,"ce":0},"reason":"Spends 10,000 CE for B-Rank Martial Master breakthrough (11,200 CP)"}
+{"s":58,"e":"cole_harker_ep02","set":{"mp":190},"reason":"Sustained Weak-Point Overlay and evasive footwork drain MP to 190/220"}
+{"s":66,"e":"cole_harker_ep02","set":{"hp":145,"attire_damage":"emperor_battered"},"reason":"COST_PAID: PHYSICAL_SETBACK — Intercepting magma sweep tears right shoulder and drops HP to 145/320"}
+{"s":66,"e":"cole_harker","set":{"hp":145,"attire_damage":"emperor_battered"},"reason":"Mirror emperor_battered attire_damage"}

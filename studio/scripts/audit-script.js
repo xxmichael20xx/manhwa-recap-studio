@@ -147,6 +147,7 @@ const issues = {
   synonymDrift: [],
   continuityLeaks: [],
   rpgLedgerDrift: [],
+  breathRhythm: [],
   pacingWarnings: [],
   batches: []
 }
@@ -165,14 +166,15 @@ lines.forEach((line, idx) => {
 })
 if (atMatches.length > 0) issues.atTokens = atMatches;
 
-// 1b. Check for Banned Clinical Technobabble, Physics Jargon & Visual Prompt-DNA Bleed in Spoken Narration
+// 1b. Check for Banned Clinical Technobabble, Physics Jargon, Visual Prompt-DNA Bleed & UTF-8 Mojibake in Spoken Narration
 const BANNED_JARGON_REGEX = /\b(kinetic\s+force|kinetic\s+momentum|kinetic\s+energy|kinetic\s+shockwave|kinetic\s+pressure|kinetic\s+fury|kinetic|telemetry|vector|vectors|thirty-gravity|cellular\s+lattice|calibration|calibrated|calibrating|obsidian-black|amber-gold|frost-silver|obsidian-gold|trimmed\s+with\s+glowing|crimson-orange|sapphire-blue|charcoal-black)\b/i;
+const MOJIBAKE_REGEX = /(?:â€[^\s]{0,2}|Ã[\x80-\xBF]|ï»¿|\uFFFD)/;
 const jargonMatches = [];
 lines.forEach((line, idx) => {
   const trimmed = line.trim();
   if (trimmed.startsWith('#') || trimmed.startsWith('>') || trimmed.startsWith('<!--') || trimmed.startsWith('```')) return;
   const spokenOnly = trimmed.replace(/<!--[\s\S]*?-->/g, '').replace(/\[IMG_\d+\]/g, '').trim();
-  const m = spokenOnly.match(BANNED_JARGON_REGEX);
+  const m = spokenOnly.match(BANNED_JARGON_REGEX) || spokenOnly.match(MOJIBAKE_REGEX);
   if (m) {
     jargonMatches.push({ line: idx + 1, matched: m[0], text: spokenOnly.substring(0, 100) });
   }
@@ -853,11 +855,18 @@ if (fs.existsSync(rpgLedgerPath)) {
   try {
     const ledger = JSON.parse(fs.readFileSync(rpgLedgerPath, 'utf-8'))
     const { key: curKey, keys: epKeys, index: curIdx } = resolveLedgerEpKey(ledger.episodes || {}, episodeId)
+    if (!curKey) {
+      issues.rpgLedgerDrift.push(`Episode "${episodeId}" is missing from rpg_state_ledger.json (must declare start_state & end_state with stats/multiplier before Checkpoint 2 pass)`)
+    }
     if (curIdx > 0 && curKey) {
       const prevKey = epKeys[curIdx - 1]
       const prevEnd = ledger.episodes[prevKey]?.end_state
       const curStart = ledger.episodes[curKey]?.start_state
+      const curEnd = ledger.episodes[curKey]?.end_state
       if (prevEnd && curStart) {
+        if (prevEnd.stats && (!curStart.stats || !curEnd?.stats)) {
+          issues.rpgLedgerDrift.push(`${curKey} dropped character attributes (start_state.stats / end_state.stats missing while ${prevKey} tracked stats)`)
+        }
         if ((curStart.level || 0) < (prevEnd.level || 0)) {
           issues.rpgLedgerDrift.push(`Ledger start_state.level (${curStart.level}) < ${prevKey} end_state.level (${prevEnd.level})`)
         }
@@ -923,7 +932,49 @@ if (fs.existsSync(rpgLedgerPath)) {
   }
 }
 
-const totalIssues = issues.atTokens.length + issues.sceneTags.length + issues.stagingHeaders.length + issues.bannedJargon.length + issues.unanchoredNouns.length + issues.missingProps.length + issues.synonymDrift.length + issues.continuityLeaks.length + issues.rpgLedgerDrift.length
+// 10. Breath-Rhythm / Run-On Sentence Gate (prevents breathless Edge-TTS sprints)
+{
+  let curImgId = null
+  for (let i = 0; i < lines.length; i++) {
+    const rawLine = lines[i].trim()
+    const tagM = rawLine.match(/^\[(IMG_\d+)\]/)
+    if (tagM) {
+      curImgId = tagM[1]
+      continue
+    }
+    if (!curImgId || !rawLine || rawLine.startsWith('#') || rawLine.startsWith('>') || rawLine.startsWith('<!--') || rawLine.startsWith('```')) continue
+    const spoken = rawLine.replace(/<!--[\s\S]*?-->/g, '').replace(/\[IMG_\d+\]/g, '').trim()
+    if (!spoken) continue
+    const sents = spoken.split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean)
+    const totalWords = spoken.split(/\s+/).filter(Boolean).length
+    if (sents.length === 1 && totalWords >= 30) {
+      issues.breathRhythm.push({
+        id: curImgId,
+        line: i + 1,
+        words: totalWords,
+        issue: `Single unbroken ${totalWords}-word sentence (Edge-TTS breathless sprint; split into 2-3 sentences with periods)`,
+        text: spoken.slice(0, 90)
+      })
+    } else {
+      for (const sent of sents) {
+        const sw = sent.split(/\s+/).filter(Boolean).length
+        if (sw > 26) {
+          issues.breathRhythm.push({
+            id: curImgId,
+            line: i + 1,
+            words: sw,
+            issue: `Run-on sentence (${sw}w > 26w breath ceiling; split with a period instead of em-dash/comma chain)`,
+            text: sent.slice(0, 90)
+          })
+          break
+        }
+      }
+    }
+    curImgId = null
+  }
+}
+
+const totalIssues = issues.atTokens.length + issues.sceneTags.length + issues.stagingHeaders.length + issues.bannedJargon.length + issues.unanchoredNouns.length + issues.missingProps.length + issues.synonymDrift.length + issues.continuityLeaks.length + issues.rpgLedgerDrift.length + issues.breathRhythm.length
 
 const avgWordsPerScene = sceneTags.length > 0 ? Math.round((wordCount / sceneTags.length) * 10) / 10 : 0
 const avgSecPerScene = sceneTags.length > 0 ? Math.round(((estimatedMinutes * 60) / sceneTags.length) * 10) / 10 : 0
@@ -991,6 +1042,11 @@ if (issues.bannedJargon.length > 0) {
 if (issues.rpgLedgerDrift.length > 0) {
   console.log('\x1b[31m[FAIL]\x1b[0m Cross-Episode RPG State Ledger Continuity Violations:');
   issues.rpgLedgerDrift.forEach(msg => console.log(`  - ${msg}`));
+}
+if (issues.breathRhythm.length > 0) {
+  console.log(`\x1b[31m[FAIL]\x1b[0m Narrator Breath-Rhythm / Run-On Sentence Violations (${issues.breathRhythm.length}):`);
+  issues.breathRhythm.slice(0, 12).forEach(b => console.log(`  [${b.id} L${b.line}] ${b.issue} -> "${b.text}..."`));
+  if (issues.breathRhythm.length > 12) console.log(`  ... and ${issues.breathRhythm.length - 12} more.`);
 }
 if (issues.pacingWarnings.length > 0) {
   console.log('\x1b[33m[WARN]\x1b[0m Pacing Stagnation Alert (>12 consecutive static interaction scenes):');

@@ -1,0 +1,455 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Lu Chen kicks off the cracked marble floor and twists backward in mid-air just as the second titan's clasped stone fists obliterate the sanctum tiles beneath him.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Pushing off a floating marble shard in mid-air, Lu Chen rockets forward in a streak of pale gold straight between the two towering sentinels.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "His bare knuckles hammer a heavy impact into the second sentinel's flank, staggering the titan sideways into the path of its twin's sweeping stone kick.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Lu Chen drops low beneath the whistling stone shin and whips his right leg upward in a crescent kick that catches the first sentinel's chin, snapping its head skyward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Above them, the Tribunal Equalisation Bell rings a second time, flooding the sanctum with blinding golden ripples. Both sentinels instantly flare with renewed starlight, their cracked marble armor knitting back together as they lunge in unison.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Han Feng",
+      "Jiang Qingxue",
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning",
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "item_refs": [
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Down on Blue Star, the plaza sentinel senses the bell's resonance from above and raises its fist over Qingxue's shattered frost barrier. Han Feng drags himself upright with one trembling hand, refusing to let his squad die alone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Back in the upper sanctum, Lu Chen catches a stone forearm with his bare left hand, his boots carving deep trenches through the marble. Sparks of raw qi erupt between flesh and stone as the Ninth-Stratum gravity howls around him.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "With two worlds hanging on the next heartbeat, Lu Chen pivots inside the twin sentinels' crossfire and unleashes a ferocious flurry of bare-handed strikes. Above and below the clouds, both battles collide into a relentless, synchronized climax.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "On Floor Three of the Ascension Tribunal, Lu Chen faces two towering marble sentinels alone. With his torn left hoodie sleeve whipping in the cold wind and a drying cut across his cheek, he steps straight inside their sweeping stone fists.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "The twin guardians slam their heavy stone forearms together in a crushing cross-strike across the center ring. Lu Chen ducks cleanly beneath the lethal arc, though a razor-sharp marble shockwave grazes his bruised ribs and forces him to pivot hard across the floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Turning that momentum into pure blinding speed despite his bruised ribs, Lu Chen plants his front sneaker and drives his palm straight into the first sentinel's exposed knee joint, dropping the giant onto one trembling knee.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Pressing through the ache in his bruised ribs, Lu Chen drives a concentrated palm strike straight into the kneeling giant's glowing chest core, shattering the first sentinel into pale marble dust.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "As the second bare-handed sentinel's clasped fists crash into the marble beside him, Lu Chen drives a single counter-palm straight through its exposed chest core!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Three Sanctum",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "As the last marble fragments settle quietly across Floor Three, Lu Chen exhales a steady breath and reaches into his hoodie pocket, drawing out the cracked Ascension Summons Token while brilliant golden Tribunal light begins gathering around the silent chamber.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Three Sanctum",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Brilliant golden runes stream down from the high vaulted ceiling and stamp a third glowing star onto the white token resting in his palm. A deep chime rings through the clouds, officially unlocking Stratum Three authority for the Earth challenger.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Three Sanctum",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "That golden Tribunal resonance doesn't stop at the chamber ceiling. It punches straight through the upper atmosphere toward Blue Star far below, sending an invisible wave of stabilizing power racing down toward Jiangnan's failing spirit veins in a single heartbeat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Three Sanctum",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "[ASCENSION TIER II: STRATUM 3 UNLOCKED | EARTH LEYLINE STABILISING]",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Right on cue, a crisp golden system screen flickers open across Lu Chen's vision, confirming that Stratum Three is now officially unlocked and that Earth's fractured leylines are finally beginning to steady under the weight of his rising authority.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "sky.tribunal_floor_three",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Three Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor three.",
+    "narrative_sync": "Lu Chen slips the glowing token back into his pocket and flexes his empty hands, feeling the heavier Stratum Three pressure settle cleanly across his shoulders while the clouds below Floor Three tremble violently in response to his breakthrough.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Thousands of miles below in sunlit Jiangnan Transit Plaza, that sudden golden tremor from Stratum Three slams straight into the cracked pavement, rattling both towering Samsara Reset Pylons and making the hulking Earth sentinel stagger sharply mid-stride!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Pale spiderweb cracks race rapidly up the Earth sentinel's stone armor as its crushing grip on the plaza's spirit-drain field weakens for a single, priceless heartbeat under the unexpected heavenly shockwave echoing down from the sky above.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "\"Nowâ€”break it!\" Jiang Qingxue cries out across the plaza, sweeping both hands forward to unleash a surging wave of freezing frost that locks the staggered sentinel's heavy stone legs solidly onto the cracked concrete pavement below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Ye Xingchen",
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Ye Xingchen—his left shoulder still bleeding through torn dark cloth—and Grandmaster Shen leap in from opposite flanks, driving synchronized palm strikes of violet starlight and golden power into the fissure across the guardian's chest!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Han Feng",
+      "Tribunal Marble Sentinel",
+      "Jiangnan Transit Plaza Morning",
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "item_refs": [
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Commander Han Feng strikes with his already-drawn alloy longsword straight through the widening fissure into the sentinel's exposed stone core!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Han Feng",
+      "Jiang Qingxue",
+      "Ye Xingchen",
+      "Grandmaster Shen",
+      "Jiangnan Transit Plaza Morning",
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "item_refs": [
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "A blinding burst of white light tears the Earth sentinel apart from the inside out, collapsing the towering guardian into harmless stone rubble across the sunlit transit plaza while relieved cheers erupt behind the outer steel barricade.",
+    "locked_state_clauses": []
+  }
+]

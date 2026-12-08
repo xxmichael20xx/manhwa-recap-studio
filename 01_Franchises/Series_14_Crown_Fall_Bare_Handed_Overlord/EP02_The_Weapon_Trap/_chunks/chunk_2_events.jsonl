@@ -1,0 +1,11 @@
+{"s":49,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"grazed_trench","level":3,"hp":175,"max_hp":220,"mp":95,"max_mp":110,"ce":1900,"held_weapon":null},"reason":"Chunk 2 entry state: Cole (C-Rank Martial Warrior, 4,200 CP) pinned in Bastion 4 Collapsed Freight Yard"}
+{"s":49,"e":"soren_vance","set":{"outfit":"default","held_weapon":"gale_piercer_recurve_bow"},"reason":"Soren Vance holds high catwalk vantage with Gale-Piercer Recurve Bow"}
+{"s":49,"e":"darius_voss","set":{"outfit":"default","held_weapon":"binding_curse_katana"},"reason":"Darius Voss advances across concrete dock with Binding Curse Katana"}
+{"s":55,"e":"cole_harker","set":{"mp":30},"reason":"COST_PAID: RESOURCE_BLEED — Violet curse-chains latch onto Cole's wrist, choking mana output down to 30/110"}
+{"s":71,"e":"binding_curse_katana","set":{"lifecycle":"shattered"},"reason":"Cole's bare-handed scissor-torque strike shatters Binding Curse Katana in two"}
+{"s":72,"e":"darius_voss","set":{"held_weapon":null,"weapon_state":"disarmed","status":"defeated"},"reason":"Darius Voss blasted unconscious through rusted shipping container wall"}
+{"s":75,"e":"cole_harker","set":{"ce":11100},"reason":"Spatial Inventory crushes shattered Rare blade (+4,200 CE) plus B-Rank defeat (+3,500 CE) and First Perfection (+1,500 CE) = 11,100 CE"}
+{"s":82,"e":"cole_harker","set":{"hp":90},"reason":"COST_PAID: PHYSICAL_SETBACK — Soren Vance's Gale-Piercer Barrage shreds cover and batters Cole's HP down to 90/220"}
+{"s":86,"e":"cole_harker","set":{"ce":10000},"reason":"Spends 1,100 CE to complete Bone-Forging physique stage"}
+{"s":89,"e":"cole_harker","set":{"ce":0},"reason":"Spends 10,000 CE to unlock Zero-Throne Crucible Lv. 2 (Fractured Pillar)"}
+{"s":93,"e":"cole_harker","set":{"level":4,"hp":160,"max_hp":260,"mp":140,"max_mp":160,"ce":0,"attire_damage":"grazed_trench","held_weapon":null},"reason":"Crucible Lv. 2 online (6,800 CP): unlocks Weak-Point Overlay and Physical/Magical 6-Element Toggle"}

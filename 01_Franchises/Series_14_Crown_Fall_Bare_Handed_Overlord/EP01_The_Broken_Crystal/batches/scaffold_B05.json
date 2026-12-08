@@ -53,12 +53,9 @@
       "Cole Harker",
       "Bram Keller",
       "Iron Ledger Auditors",
-      "Iron Ledger Appraisal Hall",
-      "Combat Appraisal Crystal"
+      "Iron Ledger Appraisal Hall"
     ],
-    "item_refs": [
-      "Combat Appraisal Crystal"
-    ],
+    "item_refs": [],
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Cole Harker} in iron ledger appraisal hall.",
@@ -75,12 +72,9 @@
       "Bram Keller",
       "Cole Harker",
       "Iron Ledger Auditors",
-      "Iron Ledger Appraisal Hall",
-      "Combat Appraisal Crystal"
+      "Iron Ledger Appraisal Hall"
     ],
-    "item_refs": [
-      "Combat Appraisal Crystal"
-    ],
+    "item_refs": [],
     "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "",
     "visual_literal": "@{Bram Keller} in iron ledger appraisal hall.",
@@ -398,7 +392,7 @@
     "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
     "hud_text": "LV 2 | HP 60/160 | MP 75/80 | CE 5,400",
     "visual_literal": "NONE in bastion 4 rust wall district.",
-    "narrative_sync": "Cole visibly winces as the System HUD Panel chimes loudlyâ€”his Spatial Inventory auto-salvages the Rare blade, crushing the priceless longsword into three thousand five hundred Crucible Essence. His total jumps to five thousand four hundred, yet he mourns the lost dinner money.",
+    "narrative_sync": "Cole visibly winces as the System HUD Panel chimes loudly—his Spatial Inventory auto-salvages the Rare blade, crushing the priceless longsword into three thousand five hundred Crucible Essence. His total jumps to five thousand four hundred, yet he mourns the lost dinner money.",
     "locked_state_clauses": []
   },
   {

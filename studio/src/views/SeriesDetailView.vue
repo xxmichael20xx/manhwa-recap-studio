@@ -247,12 +247,12 @@
             </p>
           </div>
           <button
-            v-if="loggedPrunedEpisodesCount > 0"
+            v-if="hiddenPipelineActsCount > 0"
             type="button"
             @click="hideLoggedPipeline = !hideLoggedPipeline"
             class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 text-xs font-mono text-slate-600 dark:text-slate-300 transition cursor-pointer"
           >
-            {{ hideLoggedPipeline ? `Show Logged/Pruned (${loggedPrunedEpisodesCount})` : `Hide Logged/Pruned (${loggedPrunedEpisodesCount})` }}
+            {{ hideLoggedPipeline ? `Show Logged/Pruned (${hiddenPipelineActsCount} ${hiddenPipelineActsCount === 1 ? 'Act' : 'Acts'})` : `Hide Logged/Pruned (${hiddenPipelineActsCount} ${hiddenPipelineActsCount === 1 ? 'Act' : 'Acts'})` }}
           </button>
         </div>
 
@@ -1291,203 +1291,251 @@
 
         <!-- SUB-TAB 2: TIKTOK & YOUTUBE SHORTS KIT -->
         <div v-else-if="launchpadSubTab === 'tiktok'" class="space-y-6">
-          <div v-if="isLoadingClimaxData" class="flex flex-col items-center justify-center py-16 space-y-3">
-            <Loader2 class="w-8 h-8 text-amber-500 animate-spin" />
-            <p class="text-xs font-mono text-slate-400">Loading Climax Short metadata & video...</p>
-          </div>
-
-          <div v-else class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-            <!-- Left Col (5 cols): Video Preview & Compiling Controls -->
-            <div class="lg:col-span-5 space-y-4">
-              <div class="bg-slate-950 rounded-2xl p-3 border border-slate-800 flex flex-col items-center justify-center shadow-inner relative overflow-hidden min-h-[420px]">
-                <!-- Video Element when compiled -->
-                <video 
-                  v-if="climaxData?.meta?.url" 
-                  controls 
-                  playsinline 
-                  class="w-full max-w-[240px] aspect-[9/16] rounded-xl shadow-2xl object-cover bg-black border border-slate-800"
-                  :src="climaxData.meta.url"
-                ></video>
-
-                <!-- Empty State when not compiled -->
-                <div v-else class="flex flex-col items-center justify-center text-center p-6 space-y-3 max-w-[240px]">
-                  <div class="w-16 h-16 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
-                    <Zap class="w-8 h-8" />
-                  </div>
-                  <h4 class="text-sm font-bold text-white">No Climax Short Yet</h4>
-                  <p class="text-xs text-slate-400 leading-relaxed">
-                    Slices the peak narrative face-slap from the master video, crops to vertical 9:16, and attaches a 3s animated YouTube CTA outro.
-                  </p>
+          <!-- SERIES FUTURE-EVENTS TEASER SHORT (ONE-TIME 9:16 NATIVE WAVE-OF-6) -->
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-5 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-800 pb-4">
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <Sparkles class="w-4 h-4 text-amber-500" />
+                  <h3 class="text-sm font-bold text-slate-900 dark:text-white">
+                    Series Future-Events Teaser Short (9:16 Native Trailer)
+                  </h3>
+                  <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
+                    ONE-TIME WAVE OF 6
+                  </span>
                 </div>
-
-                <!-- Overlay Spinner when generating -->
-                <div 
-                  v-if="isGeneratingShort" 
-                  class="absolute inset-0 bg-slate-950/85 backdrop-blur-sm flex flex-col items-center justify-center p-4 space-y-3 z-10"
-                >
-                  <Loader2 class="w-8 h-8 text-amber-400 animate-spin" />
-                  <p class="text-xs font-mono text-amber-200 font-semibold text-center">Slicing Climax & Attaching Outro...</p>
-                  <span class="text-[10px] font-mono text-slate-400">FFmpeg 1080x1920 single-pass render</span>
-                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400">
+                  Dedicated 40s future-arc hype trailer from <span class="font-mono">Series_Teaser_Short.md</span> — funnels Shorts &amp; TikTok viewers into Part 1.
+                </p>
               </div>
-
-              <!-- Compile Action Buttons -->
-              <div class="space-y-2">
-                <button 
-                  @click="generateClimaxShort(currentClimaxEpisodeId)"
-                  :disabled="isGeneratingShort"
-                  class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 hover:opacity-95 text-white text-xs font-bold flex items-center justify-center space-x-2 shadow-lg shadow-rose-900/20 transition cursor-pointer disabled:opacity-50 hover:scale-[1.01]"
+              <div class="flex flex-wrap items-center gap-2">
+                <span
+                  v-if="teaserData?.exists"
+                  class="px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold border"
+                  :class="teaserData.uploadedCount === 6
+                    ? 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'"
                 >
-                  <Loader2 v-if="isGeneratingShort" class="w-4 h-4 animate-spin" />
-                  <Zap v-else class="w-4 h-4 text-amber-200" />
-                  <span>{{ climaxData?.meta?.url ? '⚡ Re-Generate Climax Short' : '⚡ Generate 60s Climax Short Now' }}</span>
+                  {{ teaserData.uploadedCount || 0 }} / 6 Plates Uploaded
+                </span>
+                <button
+                  v-if="teaserData?.flowDeck"
+                  @click="copyTeaserField('flowDeck', teaserData.flowDeck)"
+                  class="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-bold flex items-center space-x-1.5 hover:opacity-90 transition cursor-pointer"
+                >
+                  <Check v-if="copiedTeaserField === 'flowDeck'" class="w-3.5 h-3.5 text-emerald-400 dark:text-emerald-600" />
+                  <Copy v-else class="w-3.5 h-3.5" />
+                  <span>{{ copiedTeaserField === 'flowDeck' ? 'Copied Flow Deck!' : 'Copy 9:16 Flow Wave-of-6' }}</span>
                 </button>
-
-                <a 
-                  v-if="climaxData?.meta?.url"
-                  :href="`${climaxData.meta.url}?download=1`"
-                  download="TikTok_Climax_Hook.mp4"
-                  class="w-full py-2.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center justify-center space-x-2 transition cursor-pointer border border-slate-200 dark:border-slate-700"
-                >
-                  <Download class="w-4 h-4 text-emerald-500" />
-                  <span>Download TikTok Video ({{ climaxData?.meta?.filesizeFormatted || '1080p MP4' }})</span>
-                </a>
-              </div>
-
-              <!-- Metadata Specs Pill Grid -->
-              <div v-if="climaxData?.meta" class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 space-y-2 text-xs">
-                <div class="flex items-center justify-between">
-                  <span class="text-slate-400 font-mono text-[11px]">Runtime:</span>
-                  <span class="font-bold text-slate-900 dark:text-white font-mono">{{ climaxData.meta.formattedDuration }} (inc. 3s CTA outro)</span>
-                </div>
-                <div class="flex items-center justify-between">
-                  <span class="text-slate-400 font-mono text-[11px]">Timeline Slice:</span>
-                  <span class="font-bold text-emerald-600 dark:text-emerald-400 font-mono">{{ climaxData.meta.timecode }}</span>
-                </div>
-                <div class="flex items-center justify-between">
-                  <span class="text-slate-400 font-mono text-[11px]">Climax Tags:</span>
-                  <span class="font-bold text-amber-600 dark:text-amber-400 font-mono">[{{ climaxData.meta.startTag }} → {{ climaxData.meta.endTag }}]</span>
-                </div>
-                <div class="flex items-center justify-between">
-                  <span class="text-slate-400 font-mono text-[11px]">Target Platforms:</span>
-                  <span class="font-bold text-purple-600 dark:text-purple-400">TikTok • YT Shorts • IG Reels</span>
-                </div>
               </div>
             </div>
 
-            <!-- Right Col (7 cols): Viral Copywriting, Hook Titles & Bio Funnel Hub -->
-            <div class="lg:col-span-7 space-y-5">
-              <!-- On-Screen Video Hook Overlay -->
-              <div v-if="climaxData?.package?.hookOverlayText" class="space-y-2">
-                <div class="flex items-center justify-between">
-                  <label class="text-xs font-mono uppercase text-slate-400 font-bold flex items-center space-x-1.5">
-                    <Sparkles class="w-3.5 h-3.5 text-amber-500" />
-                    <span>On-Screen Video Hook Overlay</span>
-                  </label>
-                  <button 
-                    @click="copyClimaxText('overlay', climaxData.package.hookOverlayText)"
-                    class="text-xs font-mono text-purple-600 dark:text-purple-400 hover:underline flex items-center space-x-1 cursor-pointer"
+            <div v-if="isLoadingTeaser" class="flex items-center justify-center py-8 space-x-2 text-xs font-mono text-slate-400">
+              <Loader2 class="w-4 h-4 animate-spin text-amber-500" />
+              <span>Loading Series Teaser Short kit...</span>
+            </div>
+
+            <div v-else-if="!teaserData?.exists" class="rounded-xl border border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950/60 p-6 text-center space-y-1.5">
+              <p class="text-xs font-bold text-slate-700 dark:text-slate-200">No Series Teaser Short Draft Yet</p>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400 font-mono">
+                Add 00_Series_Bible_and_Character_DNA/Series_Teaser_Short.md to unlock the 9:16 Future-Act Trailer builder for this series.
+              </p>
+            </div>
+
+            <div v-else class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <!-- Left Col (4 cols): 9:16 Preview & Compile -->
+              <div class="lg:col-span-4 space-y-3">
+                <div class="bg-slate-950 rounded-2xl p-3 border border-slate-800 flex flex-col items-center justify-center relative overflow-hidden min-h-[380px]">
+                  <video
+                    v-if="teaserData?.video?.url"
+                    controls
+                    playsinline
+                    class="w-full max-w-[210px] aspect-[9/16] rounded-xl shadow-2xl object-cover bg-black border border-slate-800"
+                    :src="teaserData.video.url"
+                  ></video>
+                  <div v-else class="text-center p-4 space-y-2 max-w-[220px]">
+                    <div class="w-12 h-12 mx-auto rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
+                      <Film class="w-6 h-6" />
+                    </div>
+                    <p class="text-xs font-bold text-white">9:16 Teaser Not Compiled</p>
+                    <p class="text-[11px] text-slate-400 leading-relaxed">
+                      Upload all 6 vertical Google Flow plates on the right, then compile with fluid motion, xfade transitions, BGM, and WordBoundary subtitles.
+                    </p>
+                  </div>
+
+                  <div
+                    v-if="isCompilingTeaser"
+                    class="absolute inset-0 bg-slate-950/85 backdrop-blur-sm flex flex-col items-center justify-center p-4 space-y-2 z-10"
                   >
-                    <Check v-if="copiedClimaxField === 'overlay'" class="w-3 h-3 text-emerald-500" />
-                    <Copy v-else class="w-3 h-3" />
-                    <span>{{ copiedClimaxField === 'overlay' ? 'Copied' : 'Copy' }}</span>
-                  </button>
+                    <Loader2 class="w-7 h-7 text-amber-400 animate-spin" />
+                    <p class="text-xs font-mono text-amber-200 font-bold text-center">Rendering 9:16 Teaser Short...</p>
+                    <span class="text-[10px] font-mono text-slate-400">Fluid Motion • xfade • ASS Subtitles • BGM</span>
+                  </div>
                 </div>
-                <div class="p-3 bg-amber-500/10 border border-amber-500/30 rounded-xl text-xs font-semibold text-amber-700 dark:text-amber-300 leading-relaxed">
-                  {{ climaxData.package.hookOverlayText }}
-                </div>
+
+                <button
+                  @click="compileTeaserShort"
+                  :disabled="isCompilingTeaser || !teaserData.readyToCompile"
+                  class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 hover:opacity-95 text-white text-xs font-bold flex items-center justify-center space-x-2 shadow-md transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+                >
+                  <Loader2 v-if="isCompilingTeaser" class="w-4 h-4 animate-spin" />
+                  <Sparkles v-else class="w-4 h-4" />
+                  <span>{{ teaserData?.video?.url ? 'Re-Compile 9:16 Teaser MP4' : 'Compile 9:16 Teaser MP4' }}</span>
+                </button>
+
+                <a
+                  v-if="teaserData?.video?.url"
+                  :href="`${teaserData.video.url}&download=1`"
+                  class="w-full py-2 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center justify-center space-x-2 transition border border-slate-200 dark:border-slate-700"
+                >
+                  <Download class="w-4 h-4 text-emerald-500" />
+                  <span>Download MP4 ({{ teaserData.video.formattedDuration }} • {{ teaserData.video.filesizeFormatted }})</span>
+                </a>
+
+                <p v-if="teaserError" class="text-[11px] font-mono text-rose-500 bg-rose-500/10 border border-rose-500/20 rounded-lg p-2.5">
+                  {{ teaserError }}
+                </p>
               </div>
 
-              <!-- High-CTR Viral Hook Titles -->
-              <div class="space-y-2.5">
-                <div class="flex items-center justify-between">
-                  <div class="flex items-center space-x-2">
-                    <Sparkles class="w-4 h-4 text-amber-500" />
-                    <h4 class="text-xs font-bold font-mono uppercase tracking-wider text-slate-700 dark:text-slate-300">
-                      High-CTR Viral Hook Titles (A/B Test)
-                    </h4>
-                  </div>
-                  <span class="text-[10px] font-mono text-slate-400">Click title to copy</span>
+              <!-- Right Col (8 cols): 6-Plate Drop Grid + Copyable Metadata -->
+              <div class="lg:col-span-8 space-y-4">
+                <div v-if="teaserData.referencePlate" class="text-[11px] font-mono text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 rounded-lg px-3 py-2">
+                  Google Flow Reference Plate: <span class="text-slate-900 dark:text-slate-200 font-bold">{{ teaserData.referencePlate }}</span>
                 </div>
 
-                <div class="space-y-2">
-                  <div 
-                    v-for="(hook, idx) in (climaxData?.package?.viralHooks || defaultClimaxHooks)" 
-                    :key="idx"
-                    class="p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 hover:border-amber-500/50 transition group flex items-start justify-between gap-3"
-                  >
-                    <div class="space-y-1 min-w-0">
-                      <div class="flex items-center space-x-2">
-                        <span class="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-amber-50 dark:bg-amber-950/80 text-amber-600 dark:text-amber-400 border border-amber-200 dark:border-amber-800">
-                          {{ hook.hookType || 'Hook' }}
-                        </span>
-                        <span v-if="hook.ctrScore" class="text-[10px] font-mono font-bold text-emerald-600 dark:text-emerald-400">
-                          {{ hook.ctrScore }} CTR
-                        </span>
-                      </div>
-                      <p class="text-xs font-semibold text-slate-900 dark:text-white leading-snug">
-                        {{ hook.title }}
-                      </p>
+                <!-- Dedicated Batch / .ZIP Dropzone (Matches Prompt Matrix UX) -->
+                <label
+                  @dragover.prevent="isDraggingTeaserDropzone = true"
+                  @dragenter.prevent="isDraggingTeaserDropzone = true"
+                  @dragleave.prevent="onTeaserDropzoneDragLeave"
+                  @drop.prevent="handleTeaserGridDrop"
+                  :class="isDraggingTeaserDropzone
+                    ? 'border-amber-500 bg-amber-500/15 ring-2 ring-amber-500/40'
+                    : 'border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950/60 hover:border-amber-500/60'"
+                  class="flex items-center justify-between gap-3 px-4 py-3 rounded-xl border-2 border-dashed cursor-pointer transition select-none"
+                >
+                  <input
+                    type="file"
+                    accept=".zip,image/*"
+                    multiple
+                    class="hidden"
+                    @change="handleTeaserDropzoneInput"
+                  />
+                  <div class="flex items-center space-x-3 pointer-events-none">
+                    <div class="w-9 h-9 rounded-lg bg-amber-500/15 text-amber-500 flex items-center justify-center shrink-0">
+                      <Loader2 v-if="isUploadingTeaserZip" class="w-5 h-5 animate-spin" />
+                      <Upload v-else class="w-5 h-5" />
                     </div>
+                    <div>
+                      <div class="text-xs font-bold text-slate-900 dark:text-white">
+                        {{ isUploadingTeaserZip ? 'Extracting .ZIP & Auto-Mapping Plates...' : 'Drop .ZIP Archive or 1–6 Vertical Plates Here' }}
+                      </div>
+                      <div class="text-[11px] font-mono text-slate-500 dark:text-slate-400">
+                        Auto-maps Google Flow .ZIP, JPG, PNG, or WEBP into SHORT_01 – SHORT_06
+                      </div>
+                    </div>
+                  </div>
+                  <span class="shrink-0 px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-slate-800 text-[11px] font-mono font-bold text-slate-700 dark:text-slate-200 pointer-events-none">
+                    Browse / Drop
+                  </span>
+                </label>
 
-                    <button 
-                      @click="copyClimaxText(`title_${idx}`, hook.title)"
-                      class="px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-purple-500 text-slate-600 dark:text-slate-300 hover:text-purple-600 dark:hover:text-purple-400 text-xs font-mono shrink-0 flex items-center space-x-1 transition cursor-pointer shadow-sm"
+                <!-- 6-Slot Vertical Plate Grid (Click or Drag & Drop Single/Batch/ZIP) -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                  <label
+                    v-for="plate in teaserData.plates"
+                    :key="plate.tag"
+                    @dragover.prevent="dragOverTeaserTag = plate.tag"
+                    @dragenter.prevent="dragOverTeaserTag = plate.tag"
+                    @dragleave.prevent="onTeaserSlotDragLeave(plate.tag, $event)"
+                    @drop.prevent="handleTeaserSlotDrop(plate.tag, $event)"
+                    :class="dragOverTeaserTag === plate.tag
+                      ? 'border-amber-500 ring-2 ring-amber-500/50 bg-amber-500/10'
+                      : 'border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60 hover:border-amber-500/60'"
+                    class="group relative rounded-xl border overflow-hidden cursor-pointer transition flex flex-col select-none"
+                  >
+                    <input
+                      type="file"
+                      accept=".zip,image/*"
+                      multiple
+                      class="hidden"
+                      @change="handleTeaserPlateUpload(plate.tag, $event)"
+                    />
+                    <div class="aspect-[9/16] max-h-[175px] w-full bg-slate-900/90 flex items-center justify-center overflow-hidden relative pointer-events-none">
+                      <img
+                        v-if="plate.url"
+                        :src="plate.url"
+                        :alt="plate.tag"
+                        class="w-full h-full object-cover"
+                      />
+                      <div v-else class="flex flex-col items-center justify-center text-slate-400 space-y-1 p-2 text-center">
+                        <Upload class="w-5 h-5 group-hover:text-amber-400 transition" />
+                        <span class="text-[10px] font-mono">Drop or Click {{ plate.tag }}</span>
+                      </div>
+                      <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-black/75 text-[10px] font-mono font-bold text-amber-300">
+                        {{ plate.tag }}
+                      </span>
+                      <div
+                        v-if="dragOverTeaserTag === plate.tag"
+                        class="absolute inset-0 bg-amber-500/25 flex items-center justify-center"
+                      >
+                        <span class="px-2 py-1 rounded bg-black/85 text-[10px] font-mono font-bold text-amber-300">Drop {{ plate.tag }}</span>
+                      </div>
+                      <div
+                        v-if="uploadingTeaserTag === plate.tag || isUploadingTeaserZip"
+                        class="absolute inset-0 bg-black/70 flex items-center justify-center"
+                      >
+                        <Loader2 class="w-5 h-5 text-amber-400 animate-spin" />
+                      </div>
+                    </div>
+                    <div class="p-2 space-y-0.5 border-t border-slate-200 dark:border-slate-800 pointer-events-none">
+                      <div class="text-[10px] font-mono font-bold text-amber-600 dark:text-amber-400 truncate">{{ plate.stamp || plate.tag }}</div>
+                      <div class="text-[10px] text-slate-500 dark:text-slate-400 line-clamp-2 leading-snug">{{ plate.voiceover }}</div>
+                    </div>
+                  </label>
+                </div>
+
+                <!-- Copyable Shorts/TikTok Metadata -->
+                <div class="space-y-2.5 pt-1">
+                  <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800">
+                    <div class="min-w-0">
+                      <div class="text-[10px] font-mono uppercase text-slate-400">Shorts / TikTok Title</div>
+                      <div class="text-xs font-bold text-slate-900 dark:text-white truncate">{{ teaserData.title }}</div>
+                    </div>
+                    <button
+                      @click="copyTeaserField('title', teaserData.title)"
+                      class="shrink-0 px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-slate-800 text-[11px] font-mono text-slate-700 dark:text-slate-200 hover:bg-amber-500 hover:text-white transition cursor-pointer"
                     >
-                      <Check v-if="copiedClimaxField === `title_${idx}`" class="w-3.5 h-3.5 text-emerald-500" />
-                      <Copy v-else class="w-3.5 h-3.5" />
-                      <span>{{ copiedClimaxField === `title_${idx}` ? 'Copied' : 'Copy' }}</span>
+                      {{ copiedTeaserField === 'title' ? 'Copied' : 'Copy' }}
+                    </button>
+                  </div>
+
+                  <div class="flex items-start justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800">
+                    <div class="min-w-0">
+                      <div class="text-[10px] font-mono uppercase text-slate-400">Caption &amp; Hashtags</div>
+                      <div class="text-[11px] text-slate-700 dark:text-slate-300 leading-relaxed">{{ teaserData.caption }}</div>
+                    </div>
+                    <button
+                      @click="copyTeaserField('caption', teaserData.caption)"
+                      class="shrink-0 px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-slate-800 text-[11px] font-mono text-slate-700 dark:text-slate-200 hover:bg-amber-500 hover:text-white transition cursor-pointer"
+                    >
+                      {{ copiedTeaserField === 'caption' ? 'Copied' : 'Copy' }}
+                    </button>
+                  </div>
+
+                  <div class="flex items-start justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800">
+                    <div class="min-w-0">
+                      <div class="text-[10px] font-mono uppercase text-slate-400">Pinned Comment (Part 1 Funnel)</div>
+                      <div class="text-[11px] text-slate-700 dark:text-slate-300 leading-relaxed">{{ teaserData.pinnedComment }}</div>
+                    </div>
+                    <button
+                      @click="copyTeaserField('pinnedComment', teaserData.pinnedComment)"
+                      class="shrink-0 px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-slate-800 text-[11px] font-mono text-slate-700 dark:text-slate-200 hover:bg-amber-500 hover:text-white transition cursor-pointer"
+                    >
+                      {{ copiedTeaserField === 'pinnedComment' ? 'Copied' : 'Copy' }}
                     </button>
                   </div>
                 </div>
-              </div>
-
-              <!-- TikTok / Shorts Caption & SEO Hashtags -->
-              <div class="space-y-2">
-                <div class="flex items-center justify-between">
-                  <label class="text-xs font-mono uppercase text-slate-400 font-bold flex items-center space-x-1.5">
-                    <Hash class="w-3.5 h-3.5 text-rose-500" />
-                    <span>TikTok / Shorts Caption &amp; Hashtag Pack</span>
-                  </label>
-                  <button 
-                    @click="copyClimaxText('caption', climaxData?.package?.caption || '')"
-                    class="text-xs font-mono text-purple-600 dark:text-purple-400 hover:underline flex items-center space-x-1 cursor-pointer"
-                  >
-                    <Check v-if="copiedClimaxField === 'caption'" class="w-3 h-3 text-emerald-500" />
-                    <Copy v-else class="w-3 h-3" />
-                    <span>{{ copiedClimaxField === 'caption' ? 'Copied Caption' : 'Copy Caption' }}</span>
-                  </button>
-                </div>
-                <textarea 
-                  readonly 
-                  :value="climaxData?.package?.caption || 'Loading TikTok caption...'"
-                  rows="5"
-                  class="w-full bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 rounded-xl p-3 text-xs font-mono text-slate-700 dark:text-slate-300 resize-none focus:outline-none"
-                ></textarea>
-              </div>
-
-              <!-- High-Conversion Pinned Bio Comment -->
-              <div class="space-y-2">
-                <div class="flex items-center justify-between">
-                  <label class="text-xs font-mono uppercase text-slate-400 font-bold flex items-center space-x-1.5">
-                    <Youtube class="w-3.5 h-3.5 text-rose-500" />
-                    <span>Pinned Bio-Funnel Comment</span>
-                  </label>
-                  <button 
-                    @click="copyClimaxText('pinnedComment', climaxData?.package?.pinnedComment || '')"
-                    class="text-xs font-mono text-purple-600 dark:text-purple-400 hover:underline flex items-center space-x-1 cursor-pointer"
-                  >
-                    <Check v-if="copiedClimaxField === 'pinnedComment'" class="w-3 h-3 text-emerald-500" />
-                    <Copy v-else class="w-3 h-3" />
-                    <span>{{ copiedClimaxField === 'pinnedComment' ? 'Copied Comment' : 'Copy Comment' }}</span>
-                  </button>
-                </div>
-                <textarea 
-                  readonly 
-                  :value="climaxData?.package?.pinnedComment || 'Loading pinned comment...'"
-                  rows="3"
-                  class="w-full bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 rounded-xl p-3 text-xs font-mono text-slate-700 dark:text-slate-300 resize-none focus:outline-none"
-                ></textarea>
               </div>
             </div>
           </div>
@@ -1548,12 +1596,224 @@ const currentClimaxEpisodeId = computed(() => {
   return availableEpisodes.value[0]?.id || ''
 })
 
+const teaserData = ref(null)
+const isLoadingTeaser = ref(false)
+const isCompilingTeaser = ref(false)
+const uploadingTeaserTag = ref('')
+const isUploadingTeaserZip = ref(false)
+const dragOverTeaserTag = ref('')
+const isDraggingTeaserDropzone = ref(false)
+const copiedTeaserField = ref('')
+const teaserError = ref('')
+
+const loadTeaserShort = async () => {
+  const franchiseId = route.params.id
+  if (!franchiseId) return
+  isLoadingTeaser.value = true
+  teaserError.value = ''
+  try {
+    const res = await fetch(`/api/franchises/${encodeURIComponent(franchiseId)}/teaser-short`)
+    if (res.ok) {
+      teaserData.value = await res.json()
+    }
+  } catch (err) {
+    console.error('Failed to load teaser short data:', err)
+  } finally {
+    isLoadingTeaser.value = false
+  }
+}
+
+const copyTeaserField = async (field, text) => {
+  if (!text) return
+  try {
+    await navigator.clipboard.writeText(text)
+    copiedTeaserField.value = field
+    setTimeout(() => {
+      if (copiedTeaserField.value === field) copiedTeaserField.value = ''
+    }, 2000)
+  } catch (err) {
+    console.error('Copy failed:', err)
+  }
+}
+
+const uploadSingleTeaserFile = async (tag, file) => {
+  const franchiseId = route.params.id
+  uploadingTeaserTag.value = tag
+  teaserError.value = ''
+  try {
+    const base64Data = await new Promise((resolve, reject) => {
+      const reader = new FileReader()
+      reader.onload = () => resolve(reader.result)
+      reader.onerror = reject
+      reader.readAsDataURL(file)
+    })
+    const res = await fetch(`/api/franchises/${encodeURIComponent(franchiseId)}/teaser-short/upload-plate`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ tag, base64Data })
+    })
+    const json = await res.json()
+    if (!res.ok) throw new Error(json.error || 'Upload failed')
+    teaserData.value = json
+  } catch (err) {
+    teaserError.value = err.message
+  } finally {
+    uploadingTeaserTag.value = ''
+  }
+}
+
+const uploadTeaserZipFile = async (zipFile) => {
+  const franchiseId = route.params.id
+  isUploadingTeaserZip.value = true
+  teaserError.value = ''
+  try {
+    const zipBase64 = await new Promise((resolve, reject) => {
+      const reader = new FileReader()
+      reader.onload = () => resolve(reader.result)
+      reader.onerror = reject
+      reader.readAsDataURL(zipFile)
+    })
+    const res = await fetch(`/api/franchises/${encodeURIComponent(franchiseId)}/teaser-short/upload-zip`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ zipBase64 })
+    })
+    const json = await res.json()
+    if (!res.ok) throw new Error(json.error || 'ZIP extraction failed')
+    teaserData.value = json
+  } catch (err) {
+    teaserError.value = err.message
+  } finally {
+    isUploadingTeaserZip.value = false
+  }
+}
+
+const uploadBatchTeaserFiles = async (files, fallbackStartTag = null) => {
+  const allFiles = Array.from(files || []).filter(Boolean)
+  if (!allFiles.length) return
+
+  // 1. Check for .ZIP archive first (matches Prompt Matrix batch UX)
+  const zipFile = allFiles.find(f => f.name.toLowerCase().endsWith('.zip'))
+  if (zipFile) {
+    await uploadTeaserZipFile(zipFile)
+    return
+  }
+
+  // 2. Match images by MIME type OR file extension (Windows drops can have empty file.type)
+  const imageFiles = allFiles.filter(f =>
+    (f.type && f.type.startsWith('image/')) || /\.(jpe?g|png|webp)$/i.test(f.name || '')
+  )
+  if (!imageFiles.length) {
+    teaserError.value = 'Unsupported file type. Drop a .ZIP archive or JPG/PNG/WEBP image(s).'
+    return
+  }
+
+  if (imageFiles.length === 1 && fallbackStartTag) {
+    await uploadSingleTeaserFile(fallbackStartTag, imageFiles[0])
+    return
+  }
+
+  const allTags = ['SHORT_01', 'SHORT_02', 'SHORT_03', 'SHORT_04', 'SHORT_05', 'SHORT_06']
+  const usedTags = new Set()
+  const assignments = []
+
+  // First pass: match filenames containing SHORT_01..06 or 01..06
+  for (const file of imageFiles) {
+    const match = file.name.match(/(?:short[_\-\s]*)?0?([1-6])(?:\D|$)/i)
+    if (match) {
+      const matchedTag = `SHORT_0${match[1]}`
+      if (!usedTags.has(matchedTag)) {
+        usedTags.add(matchedTag)
+        assignments.push({ tag: matchedTag, file })
+        continue
+      }
+    }
+    assignments.push({ tag: null, file })
+  }
+
+  // Second pass: fill remaining files into empty slots first, then sequential slots
+  const emptyTags = (teaserData.value?.plates || [])
+    .filter(p => !p.exists && !usedTags.has(p.tag))
+    .map(p => p.tag)
+  const fallbackPool = [...emptyTags, ...allTags.filter(t => !usedTags.has(t) && !emptyTags.includes(t))]
+
+  for (const item of assignments) {
+    if (!item.tag && fallbackPool.length) {
+      item.tag = fallbackPool.shift()
+    }
+  }
+
+  for (const item of assignments) {
+    if (item.tag) {
+      await uploadSingleTeaserFile(item.tag, item.file)
+    }
+  }
+}
+
+const handleTeaserPlateUpload = async (tag, event) => {
+  const files = event?.target?.files
+  if (!files || !files.length) return
+  await uploadBatchTeaserFiles(files, tag)
+  if (event?.target) event.target.value = ''
+}
+
+const handleTeaserDropzoneInput = async (event) => {
+  const files = event?.target?.files
+  if (!files || !files.length) return
+  await uploadBatchTeaserFiles(files, null)
+  if (event?.target) event.target.value = ''
+}
+
+const onTeaserDropzoneDragLeave = (event) => {
+  if (!event.currentTarget.contains(event.relatedTarget)) {
+    isDraggingTeaserDropzone.value = false
+  }
+}
+
+const onTeaserSlotDragLeave = (tag, event) => {
+  if (!event.currentTarget.contains(event.relatedTarget) && dragOverTeaserTag.value === tag) {
+    dragOverTeaserTag.value = ''
+  }
+}
+
+const handleTeaserSlotDrop = async (tag, event) => {
+  isDraggingTeaserDropzone.value = false
+  dragOverTeaserTag.value = ''
+  const files = event?.dataTransfer?.files
+  if (!files || !files.length) return
+  await uploadBatchTeaserFiles(files, tag)
+}
+
+const handleTeaserGridDrop = async (event) => {
+  isDraggingTeaserDropzone.value = false
+  dragOverTeaserTag.value = ''
+  const files = event?.dataTransfer?.files
+  if (!files || !files.length) return
+  await uploadBatchTeaserFiles(files, null)
+}
+
+const compileTeaserShort = async () => {
+  const franchiseId = route.params.id
+  if (!franchiseId) return
+  isCompilingTeaser.value = true
+  teaserError.value = ''
+  try {
+    const res = await fetch(`/api/franchises/${encodeURIComponent(franchiseId)}/teaser-short/compile`, {
+      method: 'POST'
+    })
+    const json = await res.json()
+    if (!res.ok) throw new Error(json.error || 'Compilation failed')
+    teaserData.value = json
+  } catch (err) {
+    teaserError.value = err.message
+  } finally {
+    isCompilingTeaser.value = false
+  }
+}
+
 const selectTikTokSubTab = () => {
   launchpadSubTab.value = 'tiktok'
-  const epId = currentClimaxEpisodeId.value
-  if (epId) {
-    loadClimaxShort(epId)
-  }
+  loadTeaserShort()
 }
 
 const activeTab = ref(route.query.tab || 'episodes')
@@ -1812,6 +2072,9 @@ const loadFranchise = async () => {
       } else {
         selectedEpisodes.value = compiledEpisodes.value.map(e => e.id)
       }
+      const visibleActs = pipelineActs.value
+      const activeAct = visibleActs.find(a => !isCompletedOrPrunedAct(a)) || visibleActs[visibleActs.length - 1]
+      expandedActs.value = activeAct ? [activeAct.actNumber] : []
     }
     await loadOmnibusFiles()
   } catch (err) {
@@ -1935,11 +2198,26 @@ const compiledEpisodes = computed(() => {
   return availableEpisodes.value.filter(ep => ep.hasCompiledVideo)
 })
 
-const hideLoggedPipeline = ref(false)
+const hideLoggedPipeline = ref(true)
 const showIncompleteCompiler = ref(false)
 
-const loggedPrunedEpisodesCount = computed(() => {
-  return availableEpisodes.value.filter(ep => ep.isPrunedVideo).length
+const isCompletedOrPrunedAct = (act) => {
+  if (!act || !act.episodes?.length) return false
+  const allPruned = act.episodes.every(e => e.isPrunedVideo)
+  const allLoggedCompiled = act.compiledCount >= act.plannedCount && act.episodes.every(e => e.isLoggedCompiled || e.isPrunedVideo)
+  return allPruned || allLoggedCompiled || Boolean(act.hasCompiledAct)
+}
+
+const activePipelineActs = computed(() => {
+  const acts = groupedActs.value
+  if (acts.length === 0) return []
+  const inProgress = acts.filter(a => !isCompletedOrPrunedAct(a))
+  if (inProgress.length > 0) return inProgress
+  return [acts[acts.length - 1]]
+})
+
+const hiddenPipelineActsCount = computed(() => {
+  return Math.max(0, groupedActs.value.length - activePipelineActs.value.length)
 })
 
 const hiddenCompilerCount = computed(() => {
@@ -1948,17 +2226,7 @@ const hiddenCompilerCount = computed(() => {
 
 const pipelineActs = computed(() => {
   if (!hideLoggedPipeline.value) return groupedActs.value
-  return groupedActs.value
-    .map(a => {
-      const episodes = a.episodes.filter(e => !e.isPrunedVideo)
-      return {
-        ...a,
-        episodes,
-        plannedCount: episodes.length,
-        compiledCount: episodes.filter(e => e.hasCompiledVideo || e.isLoggedCompiled).length
-      }
-    })
-    .filter(a => a.episodes.length > 0)
+  return activePipelineActs.value
 })
 
 const compilerActs = computed(() => {
@@ -2009,7 +2277,7 @@ const detectedSelectedAct = computed(() => {
   return groupedActs.value.find(a => a.episodes.some(e => selSet.has(e.id))) || null
 })
 
-const expandedActs = ref([1])
+const expandedActs = ref([])
 
 const toggleActAccordion = (actNumber) => {
   if (expandedActs.value.includes(actNumber)) {

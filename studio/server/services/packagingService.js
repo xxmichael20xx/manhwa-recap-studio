@@ -1083,29 +1083,44 @@ static formatTimestamp(seconds) {
     const assignedEps = new Set()
     if (fsSync.existsSync(biblePath)) {
       const bibleText = await fs.readFile(biblePath, 'utf-8').catch(() => '')
-      const actRe = /^#{2,4}\s*(?:[^\w\sA-Za-z0-9#]*\s*)?(?:Part\s+(?:[IVXLCDM]+|\d+)\s*[/|–—:-]\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\s*[:–—-]\s*([^(\r\n]+?)\s*\(`?(?:EP|Episodes?)\s*0*(\d+)\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+)`?[^)\r\n]*\)/gim
+      const registerAct = (actNumber, title, startEp, endEp) => {
+        if (!Number.isFinite(actNumber) || !Number.isFinite(startEp) || !Number.isFinite(endEp)) return
+        if (parsedActs.some(a => a.actNumber === actNumber)) return
+        const episodeIds = []
+        for (let n = startEp; n <= endEp; n++) {
+          if (epNumMap.has(n) && !assignedEps.has(n)) {
+            assignedEps.add(n)
+            episodeIds.push(epNumMap.get(n))
+          }
+        }
+        parsedActs.push({
+          actNumber,
+          title: (title || `Act ${actNumber}`).trim(),
+          startEp,
+          endEp,
+          rangeLabel: `EP${String(startEp).padStart(2, '0')}–EP${String(endEp).padStart(2, '0')}`,
+          episodeIds
+        })
+      }
+
+      const actRe = /^#{2,4}\s*(?:[^\w\sA-Za-z0-9#]*\s*)?(?:Part\s+(?:[IVXLCDM]+|\d+)\s*[/|–—:-]\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\s*[:–—-]\s*([^(\r\n]+?)\s*\(`?(?:EP|Episodes?)\s*0*(\d+)(?:\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+))?`?[^)\r\n]*\)/gim
       let m
       while ((m = actRe.exec(bibleText)) !== null) {
         const actNumber = this.parseRomanOrInt(m[1])
         const title = m[2].trim()
         const startEp = parseInt(m[3], 10)
-        const endEp = parseInt(m[4], 10)
-        if (!parsedActs.some(a => a.actNumber === actNumber)) {
-          const episodeIds = []
-          for (let n = startEp; n <= endEp; n++) {
-            if (epNumMap.has(n) && !assignedEps.has(n)) {
-              assignedEps.add(n)
-              episodeIds.push(epNumMap.get(n))
-            }
-          }
-          parsedActs.push({
-            actNumber,
-            title,
-            startEp,
-            endEp,
-            rangeLabel: `EP${String(startEp).padStart(2, '0')}–EP${String(endEp).padStart(2, '0')}`,
-            episodeIds
-          })
+        const endEp = m[4] ? parseInt(m[4], 10) : startEp
+        registerAct(actNumber, title, startEp, endEp)
+      }
+
+      // Secondary fallback: bullet/table Act ranges (e.g. "- **Act 1 (`EP01–EP03`):** ..." or "| **Act 1 (EP01–EP03)** |")
+      if (parsedActs.length === 0) {
+        const fallbackActRe = /^\s*(?:[-*]|(?:\|))\s*\*{0,2}(?:Part\s+(?:[IVXLCDM]+|\d+)\s*[/|–—:-]\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\b[^(\r\n]*\(`?(?:EP|Episodes?)\s*0*(\d+)(?:\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+))?`?[^)\r\n]*\)/gim
+        while ((m = fallbackActRe.exec(bibleText)) !== null) {
+          const actNumber = this.parseRomanOrInt(m[1])
+          const startEp = parseInt(m[2], 10)
+          const endEp = m[3] ? parseInt(m[3], 10) : startEp
+          registerAct(actNumber, `Act ${actNumber}`, startEp, endEp)
         }
       }
     }

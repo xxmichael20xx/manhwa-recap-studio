@@ -1,0 +1,233 @@
+{
+  "episodeId": "EP21_The_Ascension_Summons_and_The_White_Marble_Tribunal",
+  "franchiseId": "Series_04_The_Billion_Year_Sovereign",
+  "generatedAt": "2026-12-04T04:03:35.160Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "daylight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "lu_chen": "clean signature standard attire",
+    "marshal_lei_gang": "clean signature standard attire",
+    "tribunal_herald_wen_jue": "35-year-old tall serene higher-dimension tribunal herald, lean upright build, close-cropped snow-white hair, pale silver-grey eyes with faint white halo rings around the irises, smooth expressionless calm face, seamless pearl-white high-collared tribunal robe with fine brushed-silver geometric seam lines, wide flowing white sleeves, slim silver-white waist sash, white cloth boots, thin floating silver halo ring behind head",
+    "jiang_qingxue": "clean signature standard attire",
+    "ye_xingchen": "clean signature standard attire",
+    "han_feng": "clean signature standard attire",
+    "grandmaster_shen": "clean signature standard attire",
+    "wang_bao": "clean signature standard attire",
+    "tribunal_marble_sentinel": "seamless white-marble body segments veined with thin glowing silver seams"
+  },
+  "held_props": {
+    "heavenly_dao_simulator_hud": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes.",
+      "notes": "Locked across all episode scenes: Heavenly Dao Simulator Interface."
+    },
+    "heaven_earth_golden_stele": {
+      "canonical_name": "Heaven-Earth Golden Stele",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "celestial_star_astrolabe": {
+      "canonical_name": "Celestial Star Astrolabe",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "bureau_recon_drone": {
+      "canonical_name": "Bureau Recon Drone",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "primordial_sovereign_decree_seal": {
+      "canonical_name": "Primordial Sovereign Decree Seal",
+      "container": null,
+      "visual_form": "octagonal matte black-obsidian and brushed-gold imperial decree seal bordered by sculpted brushed-gold dragons coiled around eight edges and gold trigram bars along dark bevels, centered on a dark obsidian glass mirror enclosing a radiant faceted eight-pointed golden starlight core crystal with golden motes inside three concentric pale-gold geometric compass halo rings",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ascension_summons_token": {
+      "canonical_name": "Ascension Summons Token",
+      "container": null,
+      "visual_form": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "tribunal_equalisation_bell": {
+      "canonical_name": "Tribunal Equalisation Bell",
+      "container": null,
+      "visual_form": "single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "white_marble_ascension_stairway": {
+      "canonical_name": "White-Marble Ascension Stairway",
+      "container": null,
+      "visual_form": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "sky_ascension_tribunal": {
+      "canonical_name": "Higher-Dimension Ascension Tribunal",
+      "container": null,
+      "visual_form": "colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold",
+      "notes": "Locked across all episode scenes: Higher-Dimension Ascension Tribunal."
+    },
+    "heavenly_dao_simulator_interface": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "higher_dimension_ascension_tribunal": {
+      "canonical_name": "Higher-Dimension Ascension Tribunal",
+      "container": null,
+      "visual_form": "colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_011",
+      "to_scene": "IMG_013",
+      "holder_id": "jiang_qingxue",
+      "prop_token": "@{Celestial Star Astrolabe}"
+    },
+    {
+      "from_scene": "IMG_015",
+      "to_scene": "IMG_016",
+      "holder_id": "jiang_qingxue",
+      "prop_token": "@{Celestial Star Astrolabe}"
+    },
+    {
+      "from_scene": "IMG_025",
+      "to_scene": "IMG_026",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_025",
+      "to_scene": "IMG_026",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_032",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_032",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_034",
+      "to_scene": "IMG_035",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_039",
+      "to_scene": "IMG_042",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_039",
+      "to_scene": "IMG_042",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_053",
+      "to_scene": "IMG_054",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_053",
+      "to_scene": "IMG_056",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_073",
+      "to_scene": "IMG_074",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_076",
+      "to_scene": "IMG_077",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_080",
+      "to_scene": "IMG_081",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_085",
+      "to_scene": "IMG_086",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_094",
+      "to_scene": "IMG_100",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_102",
+      "to_scene": "IMG_105",
+      "holder_id": "tribunal_herald_wen_jue",
+      "prop_token": "@{Tribunal Equalisation Bell}"
+    },
+    {
+      "from_scene": "IMG_109",
+      "to_scene": "IMG_111",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "tribunal_marble_sentinel",
+        "from_scene": 84,
+        "to_scene": 120,
+        "state": "shattered_torso_fissure",
+        "dna_append": "shattered torso fissure",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 86,
+        "to_scene": 120,
+        "state": "thin_bleeding_cut_left_cheek",
+        "dna_append": "thin crimson cut on left cheek",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

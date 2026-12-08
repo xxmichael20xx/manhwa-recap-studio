@@ -1,0 +1,25 @@
+{"s":41,"e":"tribunal_marble_sentinel","set":{"posture":"standing"},"reason":"Both stationed Marble Sentinels wake and lift off Qindu Stadium turf (one unmarked, one with cracked chest fissure)"}
+{"s":45,"e":"samsara_reset_pylon","set":{"lifecycle":"emerging"},"reason":"Both Marble Sentinels pull the first Samsara Reset Pylon out of folded white light in Jiangnan Transit Plaza"}
+{"s":46,"e":"samsara_reset_pylon","set":{"lifecycle":"active"},"reason":"First Samsara Reset Pylon locks upright into Jiangnan Transit Plaza with three orbiting silver rings"}
+{"s":48,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"none"},"reason":"Commander Han Feng arrives at Jiangnan Transit Plaza perimeter barricade"}
+{"s":48,"e":"grandmaster_shen","set":{"posture":"standing_calm","held_weapon":"none"},"reason":"Grandmaster Shen arrives at Jiangnan Transit Plaza perimeter barricade"}
+{"s":48,"e":"jiang_qingxue","set":{"posture":"observing_sky_plaza","held_weapon":"celestial_star_astrolabe"},"reason":"Jiang Qingxue arrives at Jiangnan Transit Plaza carrying Celestial Star Astrolabe"}
+{"s":48,"e":"celestial_star_astrolabe","set":{"lifecycle":"equipped"},"reason":"Celestial Star Astrolabe held by Jiang Qingxue at Jiangnan Transit Plaza"}
+{"s":48,"e":"wang_bao","set":{"posture":"gripping_stance","held_weapon":"none"},"reason":"Wang Bao arrives at Jiangnan Transit Plaza perimeter beside defenders"}
+{"s":49,"e":"han_feng","set":{"posture":"scanning_device","held_weapon":"tactical_spirit_spectrometer"},"reason":"Han Feng draws Tactical Spirit Spectrometer and scans the Samsara Reset Pylon"}
+{"s":49,"e":"tactical_spirit_spectrometer","set":{"lifecycle":"equipped"},"reason":"Tactical Spirit Spectrometer held by Commander Han Feng during Jiangnan plaza scan"}
+{"s":56,"e":"tribunal_marble_sentinel","set":{"posture":"standing"},"reason":"Both Marble Sentinels stand flank watch beside active Samsara Reset Pylon"}
+{"s":57,"e":"han_feng","set":{"posture":"standing_command","held_weapon":"none"},"reason":"Han Feng stows Tactical Spirit Spectrometer inside Defense Council war room"}
+{"s":57,"e":"tactical_spirit_spectrometer","set":{"lifecycle":"stowed"},"reason":"Tactical Spirit Spectrometer stowed upon entering Defense Council war room"}
+{"s":57,"e":"jiang_qingxue","set":{"posture":"standing_aloof","held_weapon":"none"},"reason":"Jiang Qingxue stows Celestial Star Astrolabe inside Defense Council war room"}
+{"s":57,"e":"celestial_star_astrolabe","set":{"lifecycle":"stowed"},"reason":"Celestial Star Astrolabe stowed upon entering Defense Council war room"}
+{"s":57,"e":"grandmaster_shen","set":{"posture":"standing_calm","held_weapon":"none"},"reason":"Grandmaster Shen stands inside Defense Council war room"}
+{"s":63,"e":"lu_chen","set":{"posture":"combat_ready","held_weapon":"none"},"reason":"Cut back to Floor 1 Arena; Lu Chen squared off under Equal Footing Stratum 1 keeping drying left cheek cut"}
+{"s":63,"e":"zhan_kuo","set":{"outfit":"iron_bone_vest","posture":"standing_brawler","held_weapon":"none"},"reason":"Zhan Kuo faces Lu Chen on Tribunal Floor One Arena"}
+{"s":63,"e":"mu_liuli","set":{"outfit":"azure_tide_robe","posture":"standing_poised","held_weapon":"none"},"reason":"Mu Liuli faces Lu Chen on Tribunal Floor One Arena"}
+{"s":65,"e":"zhan_kuo","set":{"posture":"charging_strike"},"reason":"Zhan Kuo launches furious iron-fist barrage against Lu Chen on Floor 1"}
+{"s":68,"e":"mu_liuli","set":{"posture":"combat_stance"},"reason":"Mu Liuli enters fluid martial palm stance and joins from opposite flank"}
+{"s":73,"e":"zhan_kuo","set":{"posture":"standing_brawler"},"reason":"Zhan Kuo recovers wide brawler footing after pincer collision"}
+{"s":75,"e":"zhan_kuo","set":{"posture":"charging_strike"},"reason":"Zhan Kuo resumes alternating iron-fist barrage across Floor 1"}
+{"s":80,"e":"zhan_kuo","set":{"posture":"standing_brawler"},"reason":"Scene 80 Exit: Zhan Kuo squared off facing Lu Chen and Mu Liuli"}
+{"s":80,"e":"mu_liuli","set":{"posture":"combat_stance"},"reason":"Scene 80 Exit: Mu Liuli poised in opposite flank stance"}

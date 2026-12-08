@@ -1,0 +1,494 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh-Circle Archon Construct",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "Dropping his staff crown low right-handed, Evan triggers the climb with pure first-circle foundations. A rapid ring of golden refraction prisms snaps alight across the cracked marble tiles. They catch the construct's falling frost glare and bend it into sharp diagonal beams!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh-Circle Archon Construct",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "Before the towering Archon can stride clear of those floor prisms, Evan chains straight into second-circle geometry. Humming golden harmonic tether arcs whip upward between every crystal angle, snagging the construct's platinum joints and locking its sweeping left halberd-scepter mid-motion!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh-Circle Archon Construct",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "Lifting his open left hand alongside his blazing right-hand staff, Evan slams concentric third-circle thermal lock rings straight around the Archon's spinning astral shield. Blistering solar heat clamps tight over the frost dome until dense white steam explodes off every icy seam!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh-Circle Archon Construct",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "With his hundred-times mastery stitching every live angle into muscle memory, Evan fires fourth-circle dual-vent golden pressure lances along both diagonal flanks. Twin solar beams hammer the construct's sides simultaneously, forcing all seven frost rings to tilt into one vulnerable plane!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "Four stacked foundational circles snap together overhead with a deafening golden ring! Right beneath the vaulted skylight dome, refracted light, harmonic tethers, thermal locks, and dual pressure beams fuse seamlessly into Evan's very first five-circle Origin Solar Lattice!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Archscholar Vaelen Dusk",
+      "Magus Theron Kael",
+      "Seventh Layer Apex Sanctum",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archmagister Cedric Thorne} in seventh layer apex sanctum.",
+    "narrative_sync": "Blinding golden light floods the upper crystal balcony and paints every stunned face bright amber. Cedric Thorne stares in fierce amazement at five stacked origin circles, Selena gasps aloud, and Vaelen Dusk clutches his treaty scroll tight while Theron Kael recoils!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh-Circle Archon Construct",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "Burning his final shreds of mana down to empty fumes, Evan leans every ounce of weight forward across the cracked marble floor. He drives his blazing obsidian staff straight ahead right-handed and snaps his open left fingers shut in one decisive command!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh-Circle Archon Construct",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "High overhead and along every flank, the blinding golden five-circle Origin Solar Lattice collapses violently inward from every direction at once! Five interlocked layers of compressed solar fire slam simultaneously straight onto the Archon's aligned seven-ring chest core!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh-Circle Archon Construct",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Seventh-Circle Archon Construct} in seventh layer apex sanctum.",
+    "narrative_sync": "A thunderous golden shockwave detonates straight through the heart of the sunlit summit chamber! Unable to stagger its rings against five overlapping angles, the Archon's entire seven-ring frost barrier shatters simultaneously in a blinding storm of sapphire-and-gold crystal shards!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh-Circle Archon Construct",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Seventh-Circle Archon Construct} in seventh layer apex sanctum.",
+    "narrative_sync": "Deep jagged cracks tear straight across the construct's crowned white-gold helm as all three frost-blue eye slits spark out dead. Its left armored gauntlet pops open, dropping the fractured sapphire halberd-scepter as the twelve-foot titan pitches heavily backward across the scorched floor!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh-Circle Archon Construct",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "The colossal Seventh-Circle Archon crashes hard and breaks apart into smoking platinum shards across the concentric silver arena. Breathing raggedly through drifting golden embers with his torn left sleeve hanging loose, Evan stands unbroken beside the smoking wreckage!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Seventh Layer Apex Sanctum",
+      "Seven-Seal Verdict Monolith"
+    ],
+    "item_refs": [
+      "Seven-Seal Verdict Monolith"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in seventh layer apex sanctum.",
+    "narrative_sync": "Beside the shattered summit floor, a clear triumphant chime rings off the tall hexagonal white-marble verdict monolith. Its seventh topmost crystal ignites blinding gold-and-blue alongside the lower six—locking an undeniable solo clear and snapping Article Nine's embargo right in half!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LEVEL UP! LV 51 (+1 FROM 50) | HP 2220/2220 | MP 4000/4000 | CASTS 5340 | 100x ACTIVE | FIVE-CIRCLE ORIGIN SOLAR LATTICE LV.1",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "Warm golden light seals Evan's slashed shoulder as his dark system window flares bright gold: Level fifty-one reached! Two thousand two hundred twenty full health, four thousand full mana, five thousand three hundred forty casts, hundred-times active, and Five-Circle Origin Solar Lattice unlocked!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Magus Theron Kael",
+      "Tri-Empire Delegates",
+      "Seventh Layer Apex Sanctum",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in seventh layer apex sanctum.",
+    "narrative_sync": "High on the crystal balcony, Vaelen Dusk stares down in icy shock as the silver glow drains completely dead off his rolled Congress decree. Behind him, Theron Kael and every Tri-Empire delegate freeze silent—Article Nine just collapsed in broad daylight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Solarian Academy Scholars",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Seventh Layer Apex Sanctum"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Solarian Academy Scholars} in seventh layer apex sanctum.",
+    "narrative_sync": "Along the Solarian wing of the crystal balcony, Academy scholars erupt into thunderous, echoing cheers that shake the sunlit rafters! Selena lets out a fierce breathless laugh beside the glass rail while Archmagister Cedric Thorne watches down below with proud iron satisfaction.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Seventh Layer Apex Sanctum",
+      "Seven-Seal Verdict Monolith"
+    ],
+    "item_refs": [
+      "Seven-Seal Verdict Monolith"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in seventh layer apex sanctum.",
+    "narrative_sync": "Straight off the seven blazing crystals of the grounded Verdict Monolith, a towering gold-and-blue pillar shoots skyward through the vaulted skylight dome! That international treaty override pulse flashes across Solaria's skyline, hammering the embargo relays wired around the capital's spire!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Imperial Rift Spire Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in imperial rift spire plaza.",
+    "narrative_sync": "Far outside across the sunlit white-limestone plaza, the heavy indigo Tri-Empire embargo chains coiled tightly around Solaria's towering obsidian spire portal shudder violently. Brilliant golden cracks shoot from base to apex along every foreign seal locking down the capital's rift gate!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Imperial Rift Spire Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in imperial rift spire plaza.",
+    "narrative_sync": "With one bright ringing crack across the sunlit sky, those massive indigo embargo chains shatter completely apart into harmless drifting gold-and-blue sparks! Cheers ripple through the open capital below as Solaria's borders and rift gates stand free once again!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Seventh Layer Apex Sanctum",
+      "Seven-Seal Verdict Monolith"
+    ],
+    "item_refs": [
+      "Seven-Seal Verdict Monolith"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in seventh layer apex sanctum.",
+    "narrative_sync": "Yet before a single victory toast even lands, the violent resonance shockwave of Seal Seven unlocking hammers straight downward through the spire's ancient bedrock! Jagged crimson-violet Abyssal fissures tear wide open across the silver astrolabe floor, pulsing with hostile dark fire!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "imperial_rift_spire_plaza",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Imperial Rift Spire Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in imperial rift spire plaza.",
+    "narrative_sync": "Out on the sunlit white-limestone spire plaza, every celebration dies in a sickening subterranean boom! Deep jagged crimson-violet rift fissures rip straight across the paving stones beneath the towering obsidian spire, spilling thick dark-violet Abyssal mist right into broad daylight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Magister Victor Krell",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Seventh Layer Apex Sanctum",
+      "Ministry Counter-Ward Seal"
+    ],
+    "item_refs": [
+      "Ministry Counter-Ward Seal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magister Victor Krell} in seventh layer apex sanctum.",
+    "narrative_sync": "Up on the violently shaking crystal balcony, Magister Victor Krell abandons the Ministry line completely. He strides straight beside Cedric Thorne and Selena Hart. The grim auditor slams his Ministry counter-ward seal onto the stone rail as its violet crystal flares crimson!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Magister Victor Krell",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Solarian Academy Scholars",
+      "Seventh Layer Apex Sanctum",
+      "Ministry Counter-Ward Seal"
+    ],
+    "item_refs": [
+      "Ministry Counter-Ward Seal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Magister Victor Krell} in seventh layer apex sanctum.",
+    "narrative_sync": "Breaking strict imperial silence aloud before the horrified Congress, Krell throws every political mask aside! His harsh crackdowns were a desperate cover—the First Solar Meridian's ancient seals beneath Solaria just snapped, tearing open an S-Class Abyssal Crack straight underneath the capital!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archscholar Vaelen Dusk",
+      "Magus Theron Kael",
+      "Tri-Empire Delegates",
+      "Seventh Layer Apex Sanctum",
+      "Congress Tribunal Decree"
+    ],
+    "item_refs": [
+      "Congress Tribunal Decree"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Archscholar Vaelen Dusk} in seventh layer apex sanctum.",
+    "narrative_sync": "Across the trembling balcony, Vaelen Dusk, Theron Kael, and the Tri-Empire delegates recoil from the crystal rail in cold alarm! Fine white dust rains down from the vaulted sunlit skylight dome while all five surviving frosted-quartz pillars groan under rising crimson tremors!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "seventh_layer_apex_sanctum",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Evan Mercer (Combat Plate)",
+      "Archmagister Cedric Thorne",
+      "Lady Selena Hart",
+      "Magister Victor Krell",
+      "Seventh Layer Apex Sanctum",
+      "Obsidian Core Archstaff",
+      "Ministry Counter-Ward Seal"
+    ],
+    "item_refs": [
+      "Obsidian Core Archstaff",
+      "Ministry Counter-Ward Seal"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Evan Mercer (Combat Plate)} in seventh layer apex sanctum.",
+    "narrative_sync": "Down on the fractured silver astrolabe floor, Evan grips his blazing obsidian staff right-handed with his torn left sleeve stirring in rising crimson heat. Beside him stand Cedric, Selena, and Victor Krell—braced together as an S-Class Abyssal Crack wakes beneath Solaria!",
+    "locked_state_clauses": []
+  }
+]

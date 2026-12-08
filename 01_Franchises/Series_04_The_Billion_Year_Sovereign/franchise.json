@@ -18,7 +18,7 @@
     "id": "en-US-ChristopherNeural"
   },
   "pacing": {
-    "max_scene_seconds": 8,
+    "max_scene_seconds": 22,
     "tts_wpm_measured": 155,
     "max_prompt_tokens": 700
   },

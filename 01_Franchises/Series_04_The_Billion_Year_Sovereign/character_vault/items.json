@@ -65,7 +65,10 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP22",
+        "EP23",
+        "EP24"
       ],
       "dna": "translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes",
       "visual_dna": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes."
@@ -245,7 +248,8 @@
         "EP07",
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP24"
       ]
     },
     {
@@ -279,7 +283,8 @@
       "episodes": [
         "EP08",
         "EP09",
-        "EP10"
+        "EP10",
+        "EP24"
       ]
     },
     {
@@ -337,7 +342,8 @@
       "dna_prompt_anchor": "@{North Campus Perimeter Gate Daylight}, North campus perimeter security cordon of Qindu University in bright morning daylight, reinforced tungsten security barricades, Threat Bureau armored tactical command carriers, modern university brick-and-glass gatehouse under clear sunlit morning sky, modern 2025 urban cultivation manhwa style, sharp ink linework, vertical 9:16",
       "reference_plate": "50_Location_Campus_Perimeter_Gate_Daylight.jpg",
       "episodes": [
-        "EP10"
+        "EP10",
+        "EP24"
       ],
       "dna": "North campus perimeter security cordon of Qindu University in bright morning daylight, reinforced tungsten security barricades, Threat Bureau armored tactical command carriers, modern university brick-and-glass gatehouse under clear sunlit morning sky",
       "visual_dna": "North campus perimeter security cordon of Qindu University in bright morning daylight, reinforced tungsten security barricades, Threat Bureau armored tactical command carriers, modern university brick-and-glass gatehouse under clear sunlit morning sky."
@@ -351,7 +357,8 @@
       "dna_prompt_anchor": "@{Starfall Penthouse Suite Daylight}, Panoramic penthouse executive suite atop Starfall Tower in bright morning daylight, polished dark obsidian marble floors, floor-to-ceiling panoramic glass overlooking sunlit Jiangnan metropolis skyline, sleek executive furnishings and blank holographic radar terminals, modern 2025 urban cultivation manhwa style, sharp ink linework, vertical 9:16",
       "reference_plate": "51_Location_Starfall_Penthouse_Daylight.jpg",
       "episodes": [
-        "EP10"
+        "EP10",
+        "EP24"
       ],
       "dna": "Panoramic penthouse executive suite atop Starfall Tower in bright morning daylight, polished dark obsidian marble floors, floor-to-ceiling panoramic glass overlooking sunlit Jiangnan metropolis skyline, sleek executive furnishings and blank holographic radar terminals",
       "visual_dna": "Panoramic penthouse executive suite atop Starfall Tower in bright morning daylight, polished dark obsidian marble floors, floor-to-ceiling panoramic glass overlooking sunlit Jiangnan metropolis skyline, sleek executive furnishings and blank holographic radar terminals."
@@ -365,7 +372,9 @@
       "dna_prompt_anchor": "@{Jiangnan Transit Plaza Morning}, Wide modern 2025 Jiangnan Central Transit Plaza intersection in bright morning daylight, clean multi-lane asphalt highway beneath curving elevated steel overpasses and glass pedestrian skybridge framed by contemporary flat-topped glass skyscrapers under clear sunlit sky, modern 2025 urban cultivation manhwa style, sharp ink linework, vertical 9:16",
       "reference_plate": "52_Location_Jiangnan_Transit_Plaza_Daylight.jpg",
       "episodes": [
-        "EP10"
+        "EP10",
+        "EP23",
+        "EP24"
       ],
       "dna": "Wide modern 2025 Jiangnan Central Transit Plaza intersection in bright morning daylight, clean multi-lane asphalt highway beneath curving elevated steel overpasses and glass pedestrian skybridge framed by contemporary flat-topped glass skyscrapers under clear sunlit sky",
       "visual_dna": "Wide modern 2025 Jiangnan Central Transit Plaza intersection in bright morning daylight, clean multi-lane asphalt highway beneath curving elevated steel overpasses and glass pedestrian skybridge framed by contemporary flat-topped glass skyscrapers under clear sunlit sky."
@@ -561,6 +570,184 @@
       "visual_dna": "Clean modern Qindu University male dormitory Room 402 bathed in clear daytime sunlight, single brushed-steel lofted bunk bed with neat grey bedding, minimalist study desk below with stainless steel electric kettle, matte white walls, spotless clean white tiled floor, window overlooking sunlit green campus trees",
       "description": "Clean modern Qindu University male dormitory Room 402 bathed in clear daytime sunlight, single brushed-steel lofted bunk bed with neat grey bedding, minimalist study desk below with stainless steel electric kettle, matte white walls, spotless clean white tiled floor, window overlooking sunlit green campus trees",
       "reference_plate": "68_Location_Dormitory_Room_402_Daylight.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "ascension_summons_token",
+      "name": "Ascension Summons Token",
+      "token": "@{Ascension Summons Token}",
+      "flowName": "Ascension Summons Token",
+      "type": "Relic",
+      "placement": "handheld",
+      "owner": "lu_chen",
+      "description": "Tribunal candidacy tablet binding Lu Chen to the 100-day Ascension Trial.",
+      "dna": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+      "dna_prompt_anchor": "@{Ascension Summons Token}, single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+      "scene_anchor": "slim white-jade tablet token with silver frame and carved open-eye emblem",
+      "reference_plate": "71_Prop_Ascension_Summons_Token.jpg",
+      "episodes": [
+        "EP21",
+        "EP22",
+        "EP23",
+        "EP24"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "tribunal_equalisation_bell",
+      "name": "Tribunal Equalisation Bell",
+      "token": "@{Tribunal Equalisation Bell}",
+      "flowName": "Tribunal Equalisation Bell",
+      "type": "Relic",
+      "placement": "handheld",
+      "owner": "tribunal_herald_wen_jue",
+      "description": "Wen Jue's hand bell enforcing the Equal Footing Law.",
+      "dna": "single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper",
+      "dna_prompt_anchor": "@{Tribunal Equalisation Bell}, single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper",
+      "scene_anchor": "small white-jade hand bell with silver handle and balance-scale glyph band",
+      "reference_plate": "72_Prop_Tribunal_Equalisation_Bell.jpg",
+      "episodes": [
+        "EP21",
+        "EP22",
+        "EP23",
+        "EP24"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "white_marble_ascension_stairway",
+      "name": "White-Marble Ascension Stairway",
+      "token": "@{White-Marble Ascension Stairway}",
+      "flowName": "White-Marble Ascension Stairway",
+      "type": "Monolith",
+      "placement": "stationary",
+      "description": "Endless floating white-marble stairway lowered by the Tribunal onto Qindu stadium turf.",
+      "dna": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+      "dna_prompt_anchor": "@{White-Marble Ascension Stairway}, endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air, isolated on clean neutral pale studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+      "scene_anchor": "endless floating white-marble stairway with silver-trimmed steps rising into white sky light",
+      "reference_plate": "73_Prop_White_Marble_Ascension_Stairway.jpg",
+      "episodes": [
+        "EP21",
+        "EP24"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_ascension_tribunal",
+      "name": "Higher-Dimension Ascension Tribunal",
+      "token": "@{Higher-Dimension Ascension Tribunal}",
+      "flowName": "Higher-Dimension Ascension Tribunal",
+      "type": "Location",
+      "kind": "location",
+      "description": "Higher-Dimension adjudicating court of featureless white-marble pillars floating above Earth's stratosphere.",
+      "dna": "colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold",
+      "dna_prompt_anchor": "@{Higher-Dimension Ascension Tribunal}, colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "colossal Higher-Dimension Ascension Tribunal floating above Earth's curved blue stratosphere horizon, endless rows of massive featureless white-marble pillars rising from a seamless white-marble floor into pure white starlight haze, thin silver-white resonance rings drifting overhead, zero gold",
+      "scene_anchor": "featureless white-marble pillar colonnade floating above Earth's curved blue stratosphere in white light",
+      "reference_plate": "74_Location_Sky_Ascension_Tribunal.jpg",
+      "episodes": [
+        "EP21",
+        "EP22",
+        "EP23",
+        "EP24"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "qindu_collegiate_stadium_daylight",
+      "name": "Qindu Collegiate Stadium Daylight",
+      "token": "@{Qindu Collegiate Stadium Daylight}",
+      "flowName": "Qindu Collegiate Stadium Daylight",
+      "type": "Location",
+      "kind": "location",
+      "description": "Qindu University athletic stadium at bright noon; Ascension Stairway landing site.",
+      "dna": "Modern 2025 Qindu University athletic stadium in bright noon daylight, red synthetic running track surrounding clean green athletic turf, elevated brushed-steel proctor podium with lectern, tiered metal spectator bleachers, tall LED floodlight towers switched off under clear sunlit sky",
+      "dna_prompt_anchor": "@{Qindu Collegiate Stadium Daylight}, modern 2025 Qindu University athletic stadium in bright noon daylight, red synthetic running track surrounding clean green athletic turf, elevated brushed-steel proctor podium with lectern, tiered metal spectator bleachers, tall LED floodlight towers switched off under clear sunlit sky, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "Modern 2025 Qindu University athletic stadium in bright noon daylight, red synthetic running track surrounding clean green athletic turf, elevated brushed-steel proctor podium with lectern, tiered metal spectator bleachers, tall LED floodlight towers switched off under clear sunlit sky",
+      "scene_anchor": "sunlit Qindu stadium with red running track, green turf, steel podium and metal bleachers",
+      "reference_plate": "75_Location_Qindu_Collegiate_Stadium_Daylight.jpg",
+      "episodes": [
+        "EP21",
+        "EP22"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "samsara_reset_pylon",
+      "name": "Samsara Reset Pylon",
+      "token": "@{Samsara Reset Pylon}",
+      "flowName": "Samsara Reset Pylon",
+      "type": "Prop",
+      "kind": "item",
+      "placement": "stationary",
+      "description": "Slender 8-metre white-marble hexagonal monolith pylon erected on Blue Star by the stationed Tribunal Marble Sentinels to anchor the 99-day Samsara Reset.",
+      "dna": "single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background",
+      "dna_prompt_anchor": "@{Samsara Reset Pylon}, single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background",
+      "scene_anchor": "slender 8-metre white-marble hexagonal monolith pylon ringed with three thin glowing silver-white bands",
+      "reference_plate": "78_Prop_Samsara_Reset_Pylon.jpg",
+      "episodes": [
+        "EP22",
+        "EP23",
+        "EP24"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_tribunal_floor_one",
+      "name": "Tribunal Floor One Arena",
+      "token": "@{Tribunal Floor One Arena}",
+      "flowName": "Tribunal Floor One Arena",
+      "type": "Location",
+      "kind": "location",
+      "description": "Vast circular sunken white-marble combat arena on Floor 1 of the Higher-Dimension Ascension Tribunal where Stratum-1 elimination melees occur.",
+      "dna": "vast circular sunken white-marble combat arena inside the Higher-Dimension Ascension Tribunal, concentric thin glowing silver-white boundary rings etched into seamless white-marble floor, twelve towering featureless white-marble pillars ringing the perimeter, pure white starlight haze overhead, zero gold",
+      "dna_prompt_anchor": "@{Tribunal Floor One Arena}, vast circular sunken white-marble combat arena inside the Higher-Dimension Ascension Tribunal, concentric thin glowing silver-white boundary rings etched into seamless white-marble floor, twelve towering featureless white-marble pillars ringing the perimeter, pure white starlight haze overhead, zero gold, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "vast circular sunken white-marble combat arena inside the Higher-Dimension Ascension Tribunal, concentric thin glowing silver-white boundary rings etched into seamless white-marble floor, twelve towering featureless white-marble pillars ringing the perimeter, pure white starlight haze overhead, zero gold",
+      "scene_anchor": "circular sunken white-marble combat ring bordered by twelve featureless white pillars in white starlight haze",
+      "reference_plate": "79_Location_Tribunal_Floor_One_Arena.jpg",
+      "episodes": [
+        "EP22"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_tribunal_floor_two",
+      "name": "Tribunal Floor Two Dais",
+      "token": "@{Tribunal Floor Two Dais}",
+      "flowName": "Tribunal Floor Two Dais",
+      "type": "Location",
+      "kind": "location",
+      "description": "Elevated terraced white-marble judicial dais and spectator gallery on Floor 2 of the Higher-Dimension Ascension Tribunal.",
+      "dna": "elevated terraced white-marble judicial dais inside the Higher-Dimension Ascension Tribunal, three wide stepped marble tiers rising toward a silver-rimmed central adjudicator platform, flanked by curved tiered white-marble spectator galleries and tall featureless white-marble pillars in pure white starlight haze, zero gold",
+      "dna_prompt_anchor": "@{Tribunal Floor Two Dais}, elevated terraced white-marble judicial dais inside the Higher-Dimension Ascension Tribunal, three wide stepped marble tiers rising toward a silver-rimmed central adjudicator platform, flanked by curved tiered white-marble spectator galleries and tall featureless white-marble pillars in pure white starlight haze, zero gold, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "elevated terraced white-marble judicial dais inside the Higher-Dimension Ascension Tribunal, three wide stepped marble tiers rising toward a silver-rimmed central adjudicator platform, flanked by curved tiered white-marble spectator galleries and tall featureless white-marble pillars in pure white starlight haze, zero gold",
+      "scene_anchor": "elevated terraced white-marble judicial dais with tiered gallery pillars in pure white starlight haze",
+      "reference_plate": "81_Location_Tribunal_Floor_Two_Dais.jpg",
+      "episodes": [
+        "EP23"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_tribunal_floor_three",
+      "name": "Tribunal Floor Three Sanctum",
+      "token": "@{Tribunal Floor Three Sanctum}",
+      "flowName": "Tribunal Floor Three Sanctum",
+      "type": "Location",
+      "kind": "location",
+      "description": "Translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal overlooking Blue Star.",
+      "dna": "high translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal, vast polished silver-veined white-marble floor acting as a clear scrying lens overlooking distant sunlit Blue Star below, ringed by twelve towering featureless white-marble pillars and thin silver-white resonance rings in pure white starlight haze, zero gold",
+      "dna_prompt_anchor": "@{Tribunal Floor Three Sanctum}, high translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal, vast polished silver-veined white-marble floor acting as a clear scrying lens overlooking distant sunlit Blue Star below, ringed by twelve towering featureless white-marble pillars and thin silver-white resonance rings in pure white starlight haze, zero gold, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "visual_dna": "high translucent white-marble observation sanctum on Floor Three of the Higher-Dimension Ascension Tribunal, vast polished silver-veined white-marble floor acting as a clear scrying lens overlooking distant sunlit Blue Star below, ringed by twelve towering featureless white-marble pillars and thin silver-white resonance rings in pure white starlight haze, zero gold",
+      "scene_anchor": "translucent white-marble sanctum floor overlooking Blue Star ringed by twelve white-marble pillars in starlight haze",
+      "reference_plate": "82_Location_Tribunal_Floor_Three_Sanctum.jpg",
+      "episodes": [
+        "EP24"
+      ],
       "hasPlate": true
     }
   ]

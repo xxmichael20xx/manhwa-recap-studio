@@ -9,6 +9,7 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
 - **Missing Context Halt:** Before writing or refactoring `01_Episode_Script.md`, verify `00_Series_Bible_and_Character_DNA/Series_Bible.md` and target episode parameters. If missing or ambiguous, **HALT** and query the operator via `ask_question`.
 - **1:1 Multi-Episode Arc Anchor:** Every script MUST fulfill its designated multi-episode Arc beat (3–6 episodes per arc) in `Series_Bible.md` and adopt the franchise's `STUDIO_BIBLE_DIRECTIVES` tone, vocabulary, and `voiceId`.
 - **Mandatory Preceding Episode Climate & Terrain Audit:** Before drafting script prose, verify the climate, season, and terrain canon of recurring locations across preceding episodes (`EP_N-1`). Never invent seasonal shifts (snow, blizzards, autumn leaves) onto temperate/established zones without explicit authorization in `Series_Bible.md`.
+- **Pre-Draft Safe Lexicon Card (`00_Draft_Rules_Card.md`):** Before drafting Scene 1, run `node studio/scripts/print-draft-rules.js <franchiseId> --write` and read the generated `00_Draft_Rules_Card.md` so approved vault tokens, banned role/creature nouns, policy swaps, and HUD contracts are enforced upfront.
 
 ## 2. The 8 Core Pillars & Dynamic Pulse Pacing Laws
 1. **Clean RPG Arithmetic:** Predictable progression intervals (Lvl 1->10 = 5,000 EXP; stats 10->200+). Zero bloated 100M EXP numbers.
@@ -17,7 +18,7 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
 4. **70/30 Dynamic Combat Spectrum:** 70% high-tactical realism (choke-points, elevation) for bosses; 30% breezy fodder curb-stomps.
 5. **Tiered Antagonist Hierarchy:** Calculating high-level oligarchs vs. arrogant low-tier bullies/examiners for underdog face-slap catharsis.
 6. **Dynamic Pulse Pacing Standard (Anti-Stagnation Law):**
-   - **New-Episode Density & 2-Turn Rule (All Series Forward):** Target **120–144 scenes per episode** (~15–18m, ~2.2k–2.8k words) packing **2 major plot turns per episode** (4 episodes = 60–75m Act feature). Never retroactively rewrite completed episodes; apply to all newly drafted episodes (including **Series 08 `EP02`+**).
+   - **Dynamic Episode & Act Sizing (Zero Fixed Tiers):** Choose episode length dynamically in 24-scene batches (`small`, `medium`, `large`, or extended) based purely on what the story needs—shorter when a beat is tight, longer when a climax or multi-turn arc needs room—without ever rushing or padding to hit a fixed tier or asking the operator for scene counts. Never retroactively rewrite completed episodes.
    - **Target Tripartite Ratio:** 40% High-Stakes Action / 35% Forward-Moving Dialogue / 20% Active In-Transit World-Building / 5% Climax Delivery.
    - **The 8-to-10 Scene Ceiling:** Strictly ban consecutive static dialogue or exposition exceeding 10 panels without an action beat or scene change.
    - **3-Phase Action Engine:** Major fights must feature Probe -> Escalation -> Decisive Spellcraft Strike (18–26 scenes total). Cap spectator reaction echo at 1–2 sharp panels.
@@ -78,7 +79,7 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
 - **Smart Reactive Composure (No Nonchalance):** Banned nonchalant/deadpan/hands-in-pockets tropes; express the MC's intelligence through sharp observation, tactical anticipation, and engaged dialogue—never domestic props.
 
 ## 7. The Universal Controlled Drafting Lexicon & Gemini Pro Staging Law
-1. **Gemini Pro High Model Assignment:** Script drafting and scene breakdown MUST be executed by `Model: "pro"`. Never use Flash for narrative staging.
+1. **High-Tier Model Assignment & Phase Isolation:** Script prose (`Series_Bible.md` + `01_Episode_Script.md`) MUST run on `High` (UI Model Selector `High` or `Model: "pro"`), strictly isolated to its own Checkpoint 2 thread (`<= 60–80` turns max; `/save-state` -> `/load-state` before Checkpoint 3). Never use `High` for routine CLI checks or batch edits.
 2. **Dynamic Vault Lexicon Lock (Zero-Improvisation Vocabulary):**
    The drafter MUST dynamically inspect the active franchise's `vault/entities.json`. For every character, monster, and prop:
    - The drafter is strictly restricted to using **only the canonical `name` and registered `aliases`** defined in the active vault.

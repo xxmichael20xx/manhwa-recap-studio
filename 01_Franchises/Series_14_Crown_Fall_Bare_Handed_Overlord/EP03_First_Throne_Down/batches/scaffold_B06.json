@@ -1,0 +1,437 @@
+[
+  {
+    "id": "IMG_121",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Cornered and completely disarmed beneath the crimson Rift sky, the enraged Lesser Emperor spreads both empty clawed arms wide across the plaza. Thick molten magma veins ignite blindingly white-hot across its cracked basalt chest carapace in desperate sovereign fury.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_122",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "A violent molten shockwave detonates straight outward from the disarmed warlord's chest core. Twisted smoking steel girders tear across ruined pavement while that blistering heat blast hurls Cole skidding backward on his heavy boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_123",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Charging straight behind its blistering heat blast, the three-and-a-half-meter monster lunges low across the smoking rubble with both massive empty basalt claws spread wide to crush Cole flat into concrete.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_124",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Pinned only paces ahead of the sealed inner floodgate wall with zero room left to retreat behind him, Cole grits his bloodstained teeth hard. Refusing to yield a single inch of ground, he drives his Magical Mode straight into full dual-element overdrive.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_125",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Fresh cracked grey stone plating locks tightly over both fists while sharp electric blue Lightning arcs snap violently across his obsidian knuckle-bands and grey wraps. Both empty hands crackle brightly like living thunder hammers built for one lethal strike.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_126",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Running Lightning and Earth overdrive simultaneously tears fiercely through Cole's chest channels like molten wire. His battered lungs burn violently as dual-element overload drains his mana straight down to a critical twenty out of two hundred twenty.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_127",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Breached Wall Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 5 | HP 145/320 | MP 20/220 | CE 0",
+    "visual_literal": "NONE in bastion 4 breached wall plaza.",
+    "narrative_sync": "Bright crimson warning bars blink furiously across the translucent System HUD Panel floating right before his eyes. Level 5 displays one hundred forty-five health out of three hundred twenty and only twenty mana left—just enough fuel for one final lethal blitz.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_128",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Burning his final twenty mana for raw explosive speed, Cole shoots forward in a crackling electric blue blur and slips directly underneath the Emperor's descending right claw swipe.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_129",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Step-deep inside the monster's chest guard, Cole whips a razor-fast electric blue left jab straight into the glowing magma joint locking the Lesser Emperor's raised right shoulder in place.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_130",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Jagged electric blue bolts tear wildly through the beast's shoulder nerves and paralyze its entire right arm. Its massive claw freezes mid-swing while its horned skull jerks violently upward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_131",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Paralyzed down its entire right flank, the towering Lesser Emperor exposes the single blazing gold Weak-Point fault-line slicing squarely across the center of its cracked basalt chest armor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_132",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Planting both worn boots deep into shattered concrete slabs, Cole twists his right shoulder low and draws a stone-plated, lightning-wreathed open palm back tight beside his torn trench coat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_133",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Horn Lesser Emperor",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Driving perfected Zero-Throne timing behind every last ounce of strength inside his bones, Cole buries a Zero-Throne Earth-Lightning Palm straight into the glowing gold fault-line at the exact center of the Emperor's chest.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_134",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "A blinding shockwave of cracked grey stone dust and jagged electric blue lightning detonates straight out through the monster's tattered war mantle, blasting the giant warlord off both basalt legs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_135",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Warden Garrett Hale",
+      "Iron Ledger Auditors",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Warden Garrett Hale} in bastion 4 breached wall plaza.",
+    "narrative_sync": "High atop the sealed inner floodgate parapet, Warden Garrett Hale and his visored Iron Ledger Auditors stagger back from the steel railing in sheer disbelief as that thunderous blast wave shakes Bastion 4's concrete wall above Cole's victory.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_136",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cinder-Horn Lesser Emperor",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cinder-Horn Lesser Emperor} in bastion 4 breached wall plaza.",
+    "narrative_sync": "The Lesser Emperor's curved charcoal horns and cracked basalt carapace split apart in a blinding final shockwave. Collapsing across the shattered plaza into cooling obsidian ash, Earth's invading warlord goes silent as Cole drops his smoking hand beside his torn coat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_137",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Out of the cooling obsidian ash beside Cole's heavy worn boots rises a single palm-sized crimson and gold Mythic Crown Shard. Pale golden energy veins pulse steadily along the jagged crystalline drop against dark smoking cinders.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_138",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Dropping onto one knee in raw physical exhaustion with only twenty mana left inside his scorched channels, Cole reaches slowly into the cooling ash. His bruised, dust-stained fingers close steadily around the warm crimson and gold Mythic Crown Shard.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_139",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza",
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Touching the cracked iron ring on his right index finger directly against the shard, Cole triggers a bright cyan pulse across his palm. Spatial Inventory pulls the Mythic Emperor drop out of sight to fund his next Crucible stage.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_140",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 4 — Breached Wall Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 5 | HP 145/320 | MP 20/220 | CE 50000",
+    "visual_literal": "NONE in bastion 4 breached wall plaza.",
+    "narrative_sync": "The translucent System HUD Panel blazes gold above the smoking plaza craters, logging fifty thousand Crucible Essence plus one Mythic Crown Shard for killing a weakened border Lesser Emperor. Cole stands at Level 5 with twenty mana left and fifty thousand essence banked in reserve.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_141",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 breached wall plaza.",
+    "narrative_sync": "Far above the blasted outer perimeter wall and sealed inner floodgate, the colossal crimson sky counter shudders violently through tearing red storm clouds. For the first time since invasion day, its burning tally drops from three thousand down to two thousand nine hundred ninety-nine Emperors alive.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_142",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 breached wall plaza.",
+    "narrative_sync": "Directly beneath that ticking sky count, massive blinding golden and crimson letters ignite across Earth's horizon from wall to wall. A worldwide sky broadcast burns unmistakably across the clouds above every Bastion: First Emperor Slain, Cole Harker, Bastion 4 Sector.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_143",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Warden Garrett Hale",
+      "Iron Ledger Auditors",
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Warden Garrett Hale} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Beneath that blazing sky broadcast, Warden Garrett Hale clenches his steel gauntlets in cold fury along the sealed inner floodgate parapet beside stiff Iron Ledger Auditors. Their crooked district sacrifice trap just failed in front of the entire world while Cole stands completely unbroken below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_144",
+    "zone": "bastion_4_breached_wall_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Breached Wall Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 breached wall plaza.",
+    "narrative_sync": "Standing wounded in the ash-strewn plaza with twenty mana left and a Mythic Crown Shard locked safely inside his ring, Cole stares straight up at the blazing sky broadcast and the hostile warden above. Killing Earth's first Emperor just made Cole Harker every surviving Emperor's top target.",
+    "locked_state_clauses": []
+  }
+]

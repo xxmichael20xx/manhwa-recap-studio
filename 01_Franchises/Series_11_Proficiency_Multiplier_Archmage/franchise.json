@@ -52,7 +52,7 @@
         ]
       },
       "subterranean_meridian_glow": {
-        "text": "",
+        "text": "dim subterranean amber crystal glow with zero daylight",
         "time_class": "night",
         "forbidden_tokens": [
           "bright blue sky",

@@ -148,7 +148,7 @@ export class PromptDnaCompiler {
       }
     }
 
-    if (isZoneLockedLighting) {
+    if (isZoneLockedLighting || (worldState?.timeline?.respect_zone_lighting && zoneLighting)) {
       return zoneLighting
     }
 

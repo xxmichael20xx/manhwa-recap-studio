@@ -63,6 +63,7 @@ export class FileService {
   static async getFranchises() {
     try {
       const releaseLog = await ReleaseLogService.loadLog()
+      const trackerMeta = await ReleaseLogService.loadTrackerMeta()
       const entries = await fs.readdir(franchisesDir, { withFileTypes: true })
       const franchises = []
 
@@ -232,6 +233,7 @@ export class FileService {
             folder: entry.name,
             format: videoFormat,
             characterAnchor,
+            tracker: ReleaseLogService.getSeriesTrackerSummary(releaseLog, trackerMeta, entry.name),
             bibleContent: seriesBibleContent,
             bibleDirectives: FileService.parseBibleDirectives(seriesBibleContent),
             episodes: episodes.sort((a, b) => a.id.localeCompare(b.id))

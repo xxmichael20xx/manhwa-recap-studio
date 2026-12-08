@@ -9,7 +9,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Cole Harker} in bastion 4 rust wall district.</visual_literal>
   <narrative_sync>Cole limps through the rusted iron gate into the Rust-Wall District, clutching his bloodstained left sleeve as the Dome Tax siren wails overhead. Every step sends a dull throb through his leg, reminding him how close Bram's bullet came to ending his run.</narrative_sync>
-  <action_layer>@{Cole Harker} limping through the rusted iron gate into the Rust-Wall District, right hand wearing @{Cracked Iron Ring} and left hand clutching his bloodstained left trench sleeve, crimson rift light glinting across corrugated-steel shanties.</action_layer>
+  <action_layer>@{Cole Harker} limping through the rusted iron gate into the Rust-Wall District, right hand wearing @{Cracked Iron Ring} on right index finger resting across his chest to steady his torn left trench sleeve while his left arm hangs naturally at his side, exactly two arms and two hands, zero extra limbs, crimson rift light glinting across corrugated-steel shanties.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -152,7 +152,7 @@
   <lens>28mm low-angle dynamic framing</lens>
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Bram Keller} in iron ledger appraisal hall.</visual_literal>
-  <narrative_sync>Without pausing, Bram pivots into a rising diagonal slash, stacking a second crimson shockwave onto the first. The twin waves howl toward the bolted pedestal, though his left hip hitches slightly on the turnâ€”a tiny mechanical flaw from a rushed guild manual.</narrative_sync>
+  <narrative_sync>Without pausing, Bram pivots into a rising diagonal slash, stacking a second crimson shockwave onto the first. The twin waves howl toward the bolted pedestal, though his left hip hitches slightly on the turn—a tiny mechanical flaw from a rushed guild manual.</narrative_sync>
   <action_layer>@{Bram Keller} pivoting mid-turn on the concrete stage while holding @{Crimson Crescent Longsword} in right hand in a rising diagonal upward slash, twin crimson mana shockwaves surging forward while his left hip hitches slightly.</action_layer>
   <prompt>
   </prompt>
