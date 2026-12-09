@@ -45,6 +45,7 @@ images_original_backup/
 *_original_backup/
 backups/
 *_BACKUP*/
+_archive/
 
 # Episodic Generated Scene Media (Local only, excluded from GitHub)
 **/EP*/images/

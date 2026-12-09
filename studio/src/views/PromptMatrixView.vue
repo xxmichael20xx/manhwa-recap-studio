@@ -2422,7 +2422,7 @@ STRICT OPERATIONAL DIRECTIVES FOR ENTIRE EPISODE (${aspectLabel}):
 - ${diegeticSummary}
 
 3. COMPOSITION, LOGIC & ANTI-MORPHING:
-- ANATOMY & SCENE TYPE (CHARACTER VS UNPOPULATED ENVIRONMENT): For scenes featuring characters, flawless human anatomy required: exactly two arms, two legs, and five slender fingers per hand. Zero extra limbs, zero floating hands, or severed appendages. Every hand holding a weapon or prop must connect naturally to the wrist, forearm, and shoulder. For unpopulated environment/landscape scenes: strictly ZERO humans, zero people, zero figures in the sky, and zero floating bystanders.
+- ANATOMY & SCENE TYPE (CHARACTER VS UNPOPULATED ENVIRONMENT): For scenes featuring characters, flawless human anatomy required: exactly two arms, two legs, and five distinct individual fingers per hand. Zero extra limbs, zero floating hands, or severed appendages. Every hand holding a weapon or prop must connect naturally to the wrist, forearm, and shoulder. For unpopulated environment/landscape scenes: strictly ZERO humans, zero people, zero figures in the sky, and zero floating bystanders.
 - SINGLE PROTAGONIST: Strictly one instance of the protagonist (${intel.protagonistLabel}) per scene. No duplicate clones.
 - CONTEXT-AWARE CROWD & EXTRAS STAGING: ${styleDirective.crowdRule} In all cases: strictly zero foreground strangers stealing primary focus, zero clone audience copies, and zero floating bystanders.
 - ANTI-MORPHING SUBJECT ISOLATION: Never merge, fuse, or transfer monster, boss, or mechanical automaton features (such as wings, claws, mechanical puppet hands, or boss weapons) onto the human protagonist. ${bossClause}

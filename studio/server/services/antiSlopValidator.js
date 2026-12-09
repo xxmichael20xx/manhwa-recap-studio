@@ -195,7 +195,7 @@ export class AntiSlopValidator {
       style: {
         base: vaultInput.style?.base || '',
         lighting_modes: vaultInput.style?.lighting_modes || {},
-        tail_positive: vaultInput.style?.tail_positive || 'anatomically correct hands, precisely 5 slender fingers on each hand',
+        tail_positive: vaultInput.style?.tail_positive || 'cleanly rendered hand linework, distinct individual fingers, crisp pupil reflections',
         tail_negative: vaultInput.style?.tail_negative || 'pure 100% textless artwork, no speech bubbles, no comic sound effects, no text overlays, no watermarks'
       }
     }
@@ -3012,6 +3012,31 @@ export class AntiSlopValidator {
         ? `100% of dual-world scenes enforce strict entity/zone world_layer parity.`
         : `Single-world franchise (world_layer isolation not required).`,
       `Dual-world entity/zone layer mismatch detected pre-merge`
+    )
+
+    // G47: Diffusion Weapon-Silhouette, Gesture & Bio-Box Poison Guard (Blocks double-edged/middle-finger/butt-cap/age-bio caption leaks)
+    const g47Fails = []
+    for (const scene of matrixScenes) {
+      const scanText = `${scene.actionLayer || ''} ${scene.prompt || ''}`
+      if (/\bdouble-edged\b/i.test(scanText)) {
+        g47Fails.push(`${scene.id} ("double-edged" triggers double-tipped blade hallucinations — use "single-pointed")`)
+      }
+      if (/\bmiddle\s+finger\b/i.test(scanText)) {
+        g47Fails.push(`${scene.id} ("middle finger" triggers inappropriate raised-finger gestures — use "ring finger" or "closed left hand")`)
+      }
+      if (/\b(?:butt-cap|hilt\s+spike)\b/i.test(scanText)) {
+        g47Fails.push(`${scene.id} ("butt-cap"/"hilt spike" triggers double-tipped weapon pommels)`)
+      }
+      if ((scene.charRefs || []).length >= 3 && /\b\d{1,2}-year-old\b/i.test(scene.prompt || '')) {
+        g47Fails.push(`${scene.id} (numeric age-bio "<N>-year-old" in multi-cast prompt triggers white character-sheet caption boxes)`)
+      }
+    }
+    recordGate(
+      'G47_diffusion_weapon_and_caption_guard',
+      'G47: Diffusion Weapon-Silhouette, Gesture & Bio-Box Guard',
+      g47Fails,
+      `Zero double-edged, middle-finger, butt-cap, or multi-cast age-bio caption-box triggers detected.`,
+      `Diffusion weapon-silhouette, inappropriate finger-gesture, or white caption-box trigger detected`
     )
 
     // D-01: Cryptographic Dispatch Manifest Verification

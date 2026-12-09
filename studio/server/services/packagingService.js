@@ -92,10 +92,13 @@ static formatTimestamp(seconds) {
           return headerMatch[1].trim()
         }
 
-        // Pattern D: > **Locked Upload 1 Title...**: `(Episode 1) Title`
+        // Pattern D: > **Locked Upload 1 Title...**: `Title (Episode 1)` or `(Episode 1) Title`
         const upload1Match = content.match(/>\s*\*\*Locked Upload 1 Title[^\n]*\*\*:\s*`([^`]+)`/i)
         if (upload1Match && upload1Match[1].trim()) {
-          return upload1Match[1].replace(/^\((?:Episode|Episodes|Part|Parts)\s+[^)]+\)\s*/i, '').trim()
+          return upload1Match[1]
+            .replace(/^\((?:Episode|Episodes|Part|Parts)\s+[^)]+\)\s*/i, '')
+            .replace(/\s*\((?:(?:Episode|Episodes|Part|Parts)\s+[^)]+|Complete)\)$/i, '')
+            .trim()
         }
       } catch (err) {
         console.warn(`[PackagingService] Could not parse YouTube_Locked_Package.md for ${franchiseId}:`, err.message)
@@ -922,7 +925,8 @@ static formatTimestamp(seconds) {
         if (rawFoundTitles.length === 0) {
           const baseMatch = masterContent.match(/\*\*Base Locked Title[^\n]*\*\*\s*:\s*\r?\n```(?:text)?\r?\n([\s\S]*?)\r?\n```/i)
           if (baseMatch && baseMatch[1].trim()) {
-            const prefix = isActPartModel ? '(Part ' + partNum + ')' : '(Episode ' + epNum + ')'; rawFoundTitles.push(prefix + ' ' + baseMatch[1].trim())
+            const suffix = isActPartModel ? '(Part ' + partNum + ')' : '(Episode ' + epNum + ')'
+            rawFoundTitles.push(baseMatch[1].trim() + ' ' + suffix)
           }
         }
       }
@@ -932,7 +936,11 @@ static formatTimestamp(seconds) {
         titles = rawFoundTitles.slice(0, 10).map((t, idx) => {
           let adjustedTitle = t
           if (isActPartModel) {
-            adjustedTitle = adjustedTitle.replace(/^\((?:Episode|Episodes)\s+\d+(?:-\d+)?\)/i, `(Part ${partNum})`)
+            if (/^\((?:Episode|Episodes)\s+\d+(?:-\d+)?\)\s*/i.test(adjustedTitle)) {
+              adjustedTitle = adjustedTitle.replace(/^\((?:Episode|Episodes)\s+\d+(?:-\d+)?\)\s*/i, '').trim() + ` (Part ${partNum})`
+            } else {
+              adjustedTitle = adjustedTitle.replace(/\s*\((?:Episode|Episodes)\s+\d+(?:-\d+)?\)$/i, ` (Part ${partNum})`)
+            }
           }
           return {
             archetype: `High-CTR Archetype ${idx + 1}`,
@@ -1272,17 +1280,20 @@ static formatTimestamp(seconds) {
       .trim()
   }
 
-  static fitTitle100(prefix = '', body = '') {
-    const cleanPrefix = this.cleanTitleText(prefix)
+  static fitTitle100(suffix = '', body = '') {
+    const cleanSuffix = this.cleanTitleText(suffix)
     const cleanBody = this.cleanTitleText(body)
-    const full = cleanPrefix ? `${cleanPrefix} ${cleanBody}`.trim() : cleanBody
+      .replace(/^\((?:Episode|Episodes|Part|Parts)\s+[^)]+\)\s*/i, '')
+      .replace(/\s*\((?:(?:Episode|Episodes|Part|Parts)\s+[^)]+|Complete)\)$/i, '')
+      .trim()
+    const full = cleanSuffix ? `${cleanBody} ${cleanSuffix}`.trim() : cleanBody
     if (full.length <= 100) return full
-    const maxBody = 100 - (cleanPrefix ? cleanPrefix.length + 1 : 0)
+    const maxBody = 100 - (cleanSuffix ? cleanSuffix.length + 1 : 0)
     if (maxBody <= 12) return `${full.slice(0, 97).trim()}...`
     const slice = cleanBody.slice(0, maxBody - 3)
     const lastSpace = slice.lastIndexOf(' ')
     const trimmedBody = lastSpace > 12 ? slice.slice(0, lastSpace).trim() : slice.trim()
-    return cleanPrefix ? `${cleanPrefix} ${trimmedBody}...` : `${trimmedBody}...`
+    return cleanSuffix ? `${trimmedBody}... ${cleanSuffix}` : `${trimmedBody}...`
   }
 
   static generateSmartCompiledTitles({
@@ -1300,8 +1311,8 @@ static formatTimestamp(seconds) {
     const cadence = this.detectReleaseCadence(franchiseId, startEp, endEp, actNum, lockedPkgText)
     const effectiveDiscrete = Boolean(isActPartModel || cadence.isDiscreteAct)
     const effectivePart = partNumber || cadence.partNumber || actNum
-    const primaryPrefix = effectiveDiscrete ? `(Part ${effectivePart})` : `(Episode ${startEp}-${endEp})`
-    const lockedTitle = this.fitTitle100(primaryPrefix, cleanCanon)
+    const primarySuffix = effectiveDiscrete ? `(Part ${effectivePart})` : `(Episode ${startEp}-${endEp})`
+    const lockedTitle = this.fitTitle100(primarySuffix, cleanCanon)
 
     return [
       {

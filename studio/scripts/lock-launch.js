@@ -116,8 +116,11 @@ if (inputThumb) {
 
 // 2. Process Title Invariant & Master Bible SSOT Mutation
 if (inputTitle) {
-  // Strip any leading (Episode X) or (Episode 1-N) to obtain canonical base title
-  const cleanBase = inputTitle.replace(/^\((?:Episode|Episodes|Part|Parts)\s+[^)]+\)\s*/i, '').trim()
+  // Strip any leading or trailing (Episode X), (Episode 1-N), (Part X), or (Complete) to obtain canonical base title
+  const cleanBase = inputTitle
+    .replace(/^\((?:Episode|Episodes|Part|Parts)\s+[^)]+\)\s*/i, '')
+    .replace(/\s*\((?:(?:Episode|Episodes|Part|Parts)\s+[^)]+|Complete)\)$/i, '')
+    .trim()
   
   if (cleanBase.length > 84) {
     console.warn(`\x1b[33m[WARN]\x1b[0m Base title length is ${cleanBase.length} chars (target <= 84 for 100 char limit on compilations).`)
@@ -147,19 +150,19 @@ if (inputTitle) {
       bibleContent = bibleContent.replace(baseBlockRegex, `$1${cleanBase}$3`)
     }
 
-    // Pattern B: Update Upload Cadence Lines
+    // Pattern B: Update Upload Cadence Lines (Hook-First Suffix Standard)
     if (isActPartModel) {
-      const part1 = `(Part 1) ${cleanBase}`
-      const part2 = `(Part 2) ${cleanBase}`
-      const part3 = `(Part 3) ${cleanBase}`
+      const part1 = `${cleanBase} (Part 1)`
+      const part2 = `${cleanBase} (Part 2)`
+      const part3 = `${cleanBase} (Part 3)`
 
       bibleContent = bibleContent.replace(/(-\s*\*\*(?:Upload 1|Part 1)[^*]*\*\*:\s*`)[^`]+(`)/i, `$1${part1}$2`)
       bibleContent = bibleContent.replace(/(-\s*\*\*(?:Upload 2|Part 2)[^*]*\*\*:\s*`)[^`]+(`)/i, `$1${part2}$2`)
       bibleContent = bibleContent.replace(/(-\s*\*\*(?:Upload 3|Part 3)[^*]*\*\*:\s*`)[^`]+(`)/i, `$1${part3}$2`)
     } else {
-      const upload1 = `(Episode 1) ${cleanBase}`
-      const upload2 = `(Episode 1-2) ${cleanBase}`
-      const upload3 = `(Episode 1-3) ${cleanBase}`
+      const upload1 = `${cleanBase} (Episode 1)`
+      const upload2 = `${cleanBase} (Episode 1-2)`
+      const upload3 = `${cleanBase} (Episode 1-3)`
 
       bibleContent = bibleContent.replace(/(-\s*\*\*Upload 1[^*]*\*\*:\s*`)[^`]+(`)/i, `$1${upload1}$2`)
       bibleContent = bibleContent.replace(/(-\s*\*\*Upload 2[^*]*\*\*:\s*`)[^`]+(`)/i, `$1${upload2}$2`)
@@ -194,7 +197,14 @@ if (!fs.existsSync(masterLockedPkgPath)) {
 
 const currentBible = fs.readFileSync(masterLockedPkgPath, 'utf-8')
 const lockedBaseMatch = currentBible.match(/\*\*Base Locked Title[^\n]*\*\*:?\s*\r?\n```(?:text)?\r?\n([\s\S]*?)\r?\n```/i)
-const activeLockedBase = lockedBaseMatch ? lockedBaseMatch[1].trim() : (inputTitle ? inputTitle.replace(/^\((?:Episode|Episodes|Part|Parts)\s+[^)]+\)\s*/i, '').trim() : null)
+const activeLockedBase = lockedBaseMatch
+  ? lockedBaseMatch[1].trim()
+  : (inputTitle
+      ? inputTitle
+          .replace(/^\((?:Episode|Episodes|Part|Parts)\s+[^)]+\)\s*/i, '')
+          .replace(/\s*\((?:(?:Episode|Episodes|Part|Parts)\s+[^)]+|Complete)\)$/i, '')
+          .trim()
+      : null)
 
 // 2.1 Update Episodic Packages to Lock Title and Thumbnail Exclusively
 for (const epName of epEntries) {
@@ -206,14 +216,14 @@ for (const epName of epEntries) {
     const epCleanBase = activeLockedBase
 
     if (epCleanBase) {
-      // Lock to single title based on series cadence
-      let epPrefix = `(Episode ${epNum})`
+      // Lock to single hook-first title based on series cadence
+      let epSuffix = `(Episode ${epNum})`
       if (isActPartModel) {
-        epPrefix = `(Part 1)`
+        epSuffix = `(Part 1)`
       } else {
-        epPrefix = epNum > 1 && epEntries.length > 1 && epName === epEntries[epEntries.length - 1] ? `(Episode 1-${epNum})` : `(Episode ${epNum})`
+        epSuffix = epNum > 1 && epEntries.length > 1 && epName === epEntries[epEntries.length - 1] ? `(Episode 1-${epNum})` : `(Episode ${epNum})`
       }
-      const singleTitleSection = `## 🎯 1. High-CTR Title Options (<= 100 Characters)\n\n1. ${epPrefix} ${epCleanBase}\n`
+      const singleTitleSection = `## 🎯 1. High-CTR Title Options (<= 100 Characters)\n\n1. ${epCleanBase} ${epSuffix}\n`
       epContent = epContent.replace(/##\s*[^\n]*(?:High-CTR Title Options|Master Title Kit)[^\n]*[\s\S]*?(?=##\s+|$)/i, singleTitleSection)
 
       // Ensure description reflects Part/Act structure and states episode boundary
