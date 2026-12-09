@@ -1,0 +1,510 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in astoria quartermaster armory.",
+    "narrative_sync": "Warm forge hearths glow softly across Astoria's stone-and-oak armory beneath tall daylight windows. After Round One's upset, Julian's emergency lockdown sealed the Quarterfinal bracket behind a twelve-hour clock. Every remaining minute before that arena match opens must go straight into preparation.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Behind the heavy oak counter, Garrett grimaces at the jagged tear slicing across Ronan's right uniform shoulder from Ironspire's armored beast. He drags a supply ledger open without wasting a heartbeat. \"That shredded sleeve won't hold together inside a Quarterfinal match, kid.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Garrett turns toward the tall timber shelves and pulls down a folded replacement uniform jacket. Then he lines three corked blue mana potions onto the scarred oak counter. \"Astoria's charter covers your torn jacket, but three extra potions still run seventy-five silver.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan swaps into the fresh academy jacket and buckles reinforced leather wrist guards tightly over both intact silver cuffs. He slides seventy-five silver coins across the oak wood to Garrett. Clipping the three new bottles beside his remaining three gives him six potions.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Quartermaster Garrett Vance",
+      "Astoria Quartermaster Armory",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV: 28 | HP: 400/400 | MP: 320/320 | SILVER: 7,425 | QUARTERFINAL: 11:42",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "A dark floating status window glows beside the oak counter inside bright red-and-gold borders. Level twenty-eight, four hundred health, and three hundred twenty mana shine steady above seven thousand four hundred twenty-five silver. Beside his stats, the Quarterfinal clock reads eleven hours and forty-two minutes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria quartermaster armory.",
+    "narrative_sync": "Heavy oak doors swing open as Freya and Gideon stride briskly into the forge-lit armory toward Ronan. Freya carries her charcoal rune-buckler strapped tightly along her left forearm while Gideon's emerald ring gleams beside her. Both teammates bring grim news about Round Two.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria quartermaster armory.",
+    "narrative_sync": "Freya halts beside the dagger racks across from Ronan and Gideon, tapping a folded tournament bracket sheet. \"We confirmed Valenspire Academy's captain is Cassian Vale, level thirty-one. Julian didn't trap us in an early Quarterfinal against him by sheer coincidence.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in astoria quartermaster armory.",
+    "narrative_sync": "Gideon crosses his broad shoulders with a tight scowl, flexing his emerald signet hand. \"Cassian commands silver mirror puppets and spatial blink stones inside an enclosed reflective chamber. If your blade slices through one hollow illusion, your four-hit counter drops straight to zero.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Garrett slides a stamped brass-bound tournament decree across the oak counter toward Ronan, Freya, and Gideon with a grim frown. \"Julian tacked a hidden Zero-Substitution Rider onto your Quarterfinal sheet. If any one of your trio drops below ten percent health, your whole squad forfeits on the spot.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in astoria quartermaster armory.",
+    "narrative_sync": "Freya taps the arena floor diagram etched into the decree margin, her silver brows knitted tight. \"The blink stones pull power through carved quartz channels underfoot. Break the outer anchor pylons first, and Cassian loses the whole swap network keeping him untouchable.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Astoria Quartermaster Armory",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in astoria quartermaster armory.",
+    "narrative_sync": "Gideon lifts his ring hand and nods once toward Ronan and Freya. \"Then I anchor center floor and eat Cassian's prism beams behind my emerald wall. Freya cuts his flank lanes, and you hunt the blink stones without ever looking back.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan slides his dark spell-dagger half an inch from its hip sheath with a crisp metallic ring, locking the formation timing in his head. Breaking the pylons stops the blink-swaps, while keeping Gideon upright blocks Julian's forfeit trap. Everything depends on their opening exchange.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Arcane Fang Dagger",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Raising his open left palm toward Freya and Gideon, Ronan traces a crisp Split-Needle volley stance without spending mana. \"Dagger lunges commit my whole body if Cassian swaps targets. Three fast one-mana needles from range cost almost nothing and test what actually pushes back.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Astoria Quartermaster Armory",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in astoria quartermaster armory.",
+    "narrative_sync": "Gideon trades a quick nod with Freya beside Ronan and raises his emerald ring hand half an inch. \"Good. You probe which puppet carries real weight, while Freya crowds his flanks and my green shield wall keeps your blind side covered.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Astoria Quartermaster Armory"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in astoria quartermaster armory.",
+    "narrative_sync": "Ronan slides his dark dagger cleanly back into his hip sheath just as the deep Quarterfinal bell tolls outside. Twelve hours have finally ticked down to zero. With full mana and six potions belted, he turns straight toward the heavy oak exit.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "astoria_quartermaster_armory",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Quartermaster Garrett Vance",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Astoria Quartermaster Armory",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Quartermaster Garrett Vance} in astoria quartermaster armory.",
+    "narrative_sync": "Garrett lifts two scarred fingers in a brisk farewell salute behind the counter as Ronan, Freya, and Gideon head out. \"Crack his mirror game early, kid. Don't give Julian's council box a single clean excuse to bury your squad in there.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "mirror_ward_arena",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [
+      "Mirror-Ward Arena"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in mirror ward arena.",
+    "narrative_sync": "Inside the enclosed octagonal Mirror-Ward Arena, polished silver-slate and mirrored-quartz tiles double every towering stone pillar across the floor. Runescribed spatial pylons hum faintly around the outer ring beneath cool blue overhead chandeliers. High above, tall arched balconies overlook the silent dueling chamber.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Mirror-Ward Arena",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Stepping onto the glass-smooth floor beside Freya and Gideon, Ronan sees sharp inverted reflections staring back beneath every boot. Cool mana light reflects wildly off polished stone and overhead crystals. Even judging simple distance across this dazzling chamber demands constant mental focus.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in mirror ward arena.",
+    "narrative_sync": "High up on the shaded council balcony, Julian leans easily against the stone rail with cold emerald eyes fixed below. Beside him, Dean Mercer watches the shimmering tiles stiffly while Examiner Cole frowns darkly down at his glowing brass inspection slate.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Dean Isolde Mercer",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in mirror ward arena.",
+    "narrative_sync": "Examiner Cole leans toward Dean Mercer, tapping a trembling crimson needle on his brass detection slate. \"Isolde, these ward pylons aren't drawing normal academy reserve lines. Something deep below this floor is pumping raw B-Rank rift power straight into the central blink stone.\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Mirror-Ward Arena",
+      "Spatial Blink Stone"
+    ],
+    "item_refs": [
+      "Spatial Blink Stone"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in mirror ward arena.",
+    "narrative_sync": "Two paces away along the balcony rail, Julian smooths his dark council coat sleeve without answering their muttered warning. A hidden B-Rank rift spike built straight into the chamber floor changes everything. Cassian only needs to stall until that buried trap wakes up.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "mirror_ward_arena",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Mirror-Ward Arena",
+      "Spatial Blink Stone"
+    ],
+    "item_refs": [
+      "Spatial Blink Stone"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in mirror ward arena.",
+    "narrative_sync": "Near the center edge of the silver floor, a faceted dark octagonal blink stone hovers atop a carved stone pedestal. Bright cyan rings spin far too fast around its polished edges. Faint veins of angry purple rift light flicker deep inside its dark core.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tactician Cassian Vale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Prism Scepter of Refraction"
+    ],
+    "item_refs": [
+      "Prism Scepter of Refraction"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tactician Cassian Vale} in mirror ward arena.",
+    "narrative_sync": "From the opposite archway strides Valenspire captain Cassian Vale in his tailored academy coat, resting a slender prism scepter against his shoulder. Flanking his boots step two sleek faceless silver mirror constructs, each gripping one curved silver blade in its left hand.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tactician Cassian Vale",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Mirror-Ward Arena",
+      "Prism Scepter of Refraction",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Prism Scepter of Refraction",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tactician Cassian Vale} in mirror ward arena.",
+    "narrative_sync": "Cassian halts smoothly across the mirrored floor from Ronan, Freya, and Gideon, spinning his glowing cyan scepter once. \"Four hits to wake your trick, right? Good luck touching anything solid in here. One miss wipes your entire streak!\"",
+    "locked_state_clauses": []
+  }
+]

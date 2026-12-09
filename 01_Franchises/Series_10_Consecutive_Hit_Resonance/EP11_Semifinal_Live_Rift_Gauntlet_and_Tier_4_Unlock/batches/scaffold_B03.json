@@ -1,0 +1,510 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Molten-Carapace Juggernaut",
+      "Gideon Sterling",
+      "Crimson Conduit Abyss",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Molten-Carapace Juggernaut} in crimson conduit abyss.",
+    "narrative_sync": "The Level 33 giant bellows in fury, magma leaking like blood down its dark stone chest. It swings both massive basalt fists downward to crush Ronan, but Gideon lunges underneath the blow, catching the full volcanic impact on his glowing emerald shield.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_050",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in crimson conduit abyss.",
+    "narrative_sync": "Gideon's heels carve two smoking trenches backward across the basalt floor as the emerald barrier groans under the monster's weight. Gritting his teeth, Gideon holds the line without backing down an inch, roaring at Ronan to keep pouring on the damage.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_051",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in crimson conduit abyss.",
+    "narrative_sync": "Thirty paces away, Freya barely ducks beneath a razor-clawed swipe that slices clean through an obsidian stalagmite. Her silver rune-buckler sparks against the Stalker's whipping bladed tail, buying another precious five seconds while she pivots cleanly along the canyon edge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_052",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Ronan refuses to waste the opening Gideon just bought him. Skimming under the Juggernaut's raised elbow, he unleashes another rapid three-needle volley into the widened chest crack, spending his mana steadily to hammer the exact same weak spot without pause.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_053",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "His fourth-hit dagger thrust punches straight through the softened magma seal, triggering another blinding violet-blue critical burst. A thick slab of volcanic armor rips loose from the Juggernaut's torso and crashes onto the bridge, exposing the throbbing molten core inside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_054",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Ronan lands in a low slide, sweat stinging the scorched tear along his ribs. His mana pool has already burned down from three hundred twenty to two hundred sixty, and the crimson-violet gauntlet is nowhere near over yet.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_055",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Holding his dagger low at his right thigh behind the smoke, Ronan tips a bright blue Minor Mana Draught down in one quick swallow. Cool mana floods back up to three hundred thirty-five, leaving two vials clipped at his belt.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_056",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Molten-Carapace Juggernaut",
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Crimson Conduit Abyss",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Molten-Carapace Juggernaut} in crimson conduit abyss.",
+    "narrative_sync": "Sensing death, the Juggernaut swells its molten seams into a blinding orange glare, preparing an area-wide magma eruption. Gideon slams his shoulder against the beast's shin to stagger its footing, tilting that exposed glowing chest straight toward Ronan's line of attack.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_057",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Ronan sprints straight up the boss's bent knee without breaking stride. Flicking his bare left fingers forward, he buries three point-blank arcane needles directly into the exposed molten core, spiking his resonance counter to three in less than half a second.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_058",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Ronan drives his right-hand dagger straight into the glowing chest fissure on hit four. His first twenty-five times critical blast tears the molten core wide open in a blinding shockwave of crimson-gold sparks and white-hot magma mist.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_059",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Before the magma shockwave even clears, Ronan snaps three rapid left-hand needles straight into the ruptured molten heart—locking hits one, two, and three in a heartbeat as stunned Captain Soren watches from the cracked pillar.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_060",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Twisting his right-hand blade hilt-deep on hit four, Ronan unleashes a second back-to-back twenty-five times critical detonation straight through the shattered core—blasting a roaring pillar of light cleanly out the Juggernaut's armored back.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_061",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Molten-Carapace Juggernaut",
+      "Ronan Hale",
+      "Gideon Sterling",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Molten-Carapace Juggernaut} in crimson conduit abyss.",
+    "narrative_sync": "The Level 33 B-Rank Molten-Carapace Juggernaut freezes mid-roar as its molten-amber eyes blink out forever. With a deafening crack, the towering volcanic shell splits from crown to heel and collapses into a smoking mound of cooling obsidian rubble.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_062",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Crimson Conduit Abyss",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LEVEL UP! | LV 32 -> LV 32 (+14,200 EXP) | EXP 1,000/16,000 | HP 460/460 | MP 368/368 | STR 37 | AGI 51 | INT 47",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "A crisp blue-gold System HUD Panel flashes across Ronan's vision: fourteen thousand two hundred experience earned, pushing him straight from Level 31 to Level 32. His Strength, Agility, and Intelligence tick up, snapping his Health and Mana back to full.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_063",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "A-Rank Saber-Fang Rift Stalker",
+      "Freya Ashworth",
+      "Crimson Conduit Abyss",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{A-Rank Saber-Fang Rift Stalker} in crimson conduit abyss.",
+    "narrative_sync": "Nobody gets a second to celebrate. Across the rim, the Level 37 A-Rank Saber-Fang Rift Stalker sees its hulking partner shatter into ash, plants all four razor-clawed limbs, and unleashes a deafening shriek that rattles the iron rift collars overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_064",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{A-Rank Saber-Fang Rift Stalker} in crimson conduit abyss.",
+    "narrative_sync": "Blazing crimson-violet aura erupts along the Stalker's jagged dorsal spine as it enters apex frenzy. Its curved saber fangs flare blinding white-red, and the dark basalt beneath its obsidian claws cracks just from the sheer coiled tension in its legs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_065",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "A-Rank Saber-Fang Rift Stalker",
+      "Freya Ashworth",
+      "Crimson Conduit Abyss",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{A-Rank Saber-Fang Rift Stalker} in crimson conduit abyss.",
+    "narrative_sync": "The beast abandons Freya's perimeter loop in a single blink. Freya lunges with her silver rapier to intercept, only to slice through empty crimson afterimage mist as the frenzied A-Rank predator tears across the bridge straight toward Ronan.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_066",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Ronan snaps his left hand up and fires a three-needle Split-Needle Volley straight into the oncoming violet blur. At normal speed, that fan is impossible to dodge, yet the Stalker corkscrews mid-leap, slipping cleanly past the first two needles.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_067",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "The third needle sparks harmlessly off the monster's overlapping razor-slate shoulder scales before the beast vanishes from Ronan's front sightline. Its frenzied speed is tearing right through the gap between Ronan's needles and his fourth-hit dagger finish.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_068",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "A-Rank Saber-Fang Rift Stalker",
+      "Ronan Hale",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{A-Rank Saber-Fang Rift Stalker} in crimson conduit abyss.",
+    "narrative_sync": "A razor-edged tail whips out of the crimson gloom at head height. Ronan barely twists his torso under the singing blade, feeling a hot graze slice across his shoulder as the shockwave hurls him rolling over jagged volcanic stone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_069",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Ronan digs his boots into the stone to halt his skid, his Health already shaved down to three hundred eighty-five out of four hundred sixty. Even at Level 32, a five-level gap against an enraged A-Rank predator leaves zero margin for error.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_070",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "A-Rank Saber-Fang Rift Stalker",
+      "Gideon Sterling",
+      "Crimson Conduit Abyss",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{A-Rank Saber-Fang Rift Stalker} in crimson conduit abyss.",
+    "narrative_sync": "Before Ronan can even rise, the Stalker rebounds off an obsidian spire and rockets toward Gideon like a crimson spear. Still recovering from holding the Juggernaut, Gideon barely throws his ringed fist up to summon his emerald bulwark in time.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_071",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in crimson conduit abyss.",
+    "narrative_sync": "Glowing crimson-white saber fangs and obsidian claws slam into the emerald dome with bone-jarring force. Spiderweb cracks rip across Gideon's barrier in an instant, the blinding flash lighting up the stunned shock across his bruised face.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_072",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in crimson conduit abyss.",
+    "narrative_sync": "A second ferocious paw strike shatters the emerald shield into fading green shards. The blast slams Gideon hard onto one knee across the cracked basalt floor, leaving him wide open as the apex beast rears up for a lethal bite.",
+    "locked_state_clauses": []
+  }
+]

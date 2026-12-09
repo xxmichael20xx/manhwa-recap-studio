@@ -112,6 +112,13 @@ Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutiv
 * **`@{Commander Kaelen Vance}`** — Act III (`EP09`) Ironspire Academy Vanguard Captain (`Lv 30`); 21-year-old tall broad-shouldered knight with cropped dark-iron hair, sharp amber eyes, short diagonal chin scar, wearing heavy charcoal-and-crimson Ironspire Academy half-plate armor over dark-steel gambeson.
 * **`@{Ironspire Vanguard Cadets}`** — Act III (`EP09`) pair of Ironspire Academy flanker cadets in matching charcoal-and-crimson combat tunics and dark-iron pauldrons.
 * **`@{B-Rank Iron-Maw Rift Hound}`** — Act III (`EP09`) 1.9-meter quadrupedal gunmetal-and-obsidian armored rift hound beast with steel-plated jaws, glowing amber-crimson eyes, and interlocking dark-iron dorsal spine plates.
+* **`@{Mirror Puppet Construct}`** — Act III (`EP10`) sleek faceless mirrored-silver humanoid illusion construct with articulated dark bronze-brown mechanical joints, glowing cyan core fissures across chest and spine, wielding a single curved silver short blade in its left hand.
+* **`@{Tactician Cassian Vale}`** — Act III (`EP10`) Valenspire Academy Quarterfinal Captain (`Lv 31`); tall slender illusion-ward strategist with cropped platinum-ash hair, sharp amber-gold eyes, wearing a tailored gold-and-ivory Valenspire Academy tactical coat with slate-silver piping.
+* **`@{B-Rank Prism-Shard Golem}`** — Act III (`EP10`) Mirror-Ward Arena live B-Rank rift trap boss (`Lv 32`); towering 3.4-meter hulking bipedal obsidian-and-faceted-cyan-crystal rift golem with jagged crystalline shoulder plates, glowing cyan prismatic chest core, and bare empty stone-and-crystal gauntlets.
+* **`@{B-Rank Molten-Carapace Juggernaut}`** — Act III (`EP11`) Semifinal Live Rift Gauntlet tank boss (`Lv 33`); towering 3.6-meter hulking bipedal volcanic-obsidian carapace juggernaut with layered basalt shell plates glowing with molten orange-crimson magma seams, horned armored ram-skull head with molten-amber eyes, and bare empty four-fingered magma-crusted basalt gauntlets.
+* **`@{A-Rank Saber-Fang Rift Stalker}`** — Act III (`EP11`) Semifinal Live Rift Gauntlet apex predator boss (`Lv 37`); sleek terrifying 3.0-meter quadrupedal dark-obsidian-and-crimson-violet feline-drake apex stalker with overlapping razor-slate scales, curved glowing crimson-white saber fangs, glowing violet slit eyes, jagged crimson-edged dorsal spine ridge, whip-like bladed tail, and four razor-clawed obsidian limbs.
+* **`@{Captain Soren Valen}`** — Act III (`EP11`) Solaris Academy Semifinal Captain (`Lv 32`); tall athletic academy vanguard captain with windswept burnished-bronze hair, sharp steel-blue eyes, short diagonal jaw scar, wearing a crisp cream-and-crimson-gold Solaris Academy combat surcoat over charcoal steel breastplate and crimson shoulder mantle.
+* **`@{Champion Valerius Thorne}`** — Act III (`EP12`) Imperial Citadel A-Rank Deflection-Plate Champion (`Lv 38`); tall imposing broad-shouldered Imperial Vanguard champion with swept-back silver-gold hair, piercing ice-amber eyes, wearing articulated white-ivory-and-obsidian A-Rank Deflection Plate armor inlaid with glowing gold hexagonal kinetic-deflection seams and a royal-crimson-lined white cape.
 
 ### Signature Props & Apparatus
 * **`@{Arcane Fang Twin Daggers}`** — Matched pair of slender dark-steel short spell-daggers with runic fullers emitting crisp crimson-gold resonance trails as 5-hit Crit stacks charge.
@@ -126,6 +133,9 @@ Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutiv
 * **`@{Vanguard Siege Halberd}`** — Heavy gunmetal-and-crimson polearm siege halberd with crescent axe blade, needle-sharp top spike, and dark iron-bound shaft wielded by `@{Vice-Commander Dorian Creed}`.
 * **`@{Imperial Tier-C Solo Rift License}`** — Rectangular brushed-gold-and-obsidian imperial metal crest plaque embossed with a winged sword-and-rift emblem awarded to `@{Ronan Hale}` upon turning in his Frontier Writ telemetry.
 * **`@{Aegis Ironclad Bastion Shield}`** — Towering rectangular dark-iron-and-crimson heavy tower shield inlaid with hexagonal silver-steel deflection plates and glowing amber rune rivets wielded by `@{Commander Kaelen Vance}`.
+* **`@{Prism Scepter of Refraction}`** — Slender gilded-steel-and-obsidian tactician scepter topped with an octagonal faceted glowing cyan prism crystal, wielded by `@{Tactician Cassian Vale}` to project mirror-decoy wards.
+* **`@{Aegis Deflection War-Glaive}`** — Forged 2.1-meter white-gold-and-obsidian Imperial war-glaive featuring a single sweeping curved ivory-silver blade with a glowing gold hexagonal kinetic-rune fuller and angled deflection cross-collar, wielded by `@{Champion Valerius Thorne}`.
+* **`@{Imperial Tier-B Solo Rift License}`** — Hexagonal brushed-platinum-and-obsidian Imperial metal crest medallion plaque inlaid with a raised crimson-ruby crown-and-crossed-daggers emblem (`1,000 gp` value) awarded to `@{Ronan Hale}` upon winning the Tri-Academy Gauntlet Finals.
 
 ### Core Zones
 * **`astoria_placement_courtyard`** (`Astoria Placement Courtyard`) — Daylight white-limestone plaza with twin runic obelisks and rowed obsidian placement golems.
@@ -141,6 +151,8 @@ Ronan pairs his innate talent **`Relentless Resonance`** (every **5th consecutiv
 * **`b_rank_crystal_rift_depths`** (`B-Rank Crystal Rift Depths`) — Deep subterranean B-Rank crystal rift cavern lined with towering jagged obsidian pillars, glowing violet-indigo crystal veins overhead, and fractured basalt bridge platforms.
 * **`imperial_frontier_registry`** (`Imperial Frontier Registry`) — Grand high-ceilinged marble-and-brass Imperial Frontier Registry hall with stone tribunal counters and tall arched clerestory windows framing Astoria's distant sunlit spires.
 * **`tri_academy_frontier_colosseum`** (`Tri-Academy Frontier Colosseum`) — Grand open-air circular basalt-and-limestone tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic academy banners in indigo, crimson, and gold under crisp overcast daylight.
+* **`crimson_conduit_abyss`** (`Crimson Conduit Abyss`) — Subterranean multi-boss Semifinal Live Rift Gauntlet chamber beneath the shattered Mirror-Ward Arena conduit, featuring a vast walkable cracked dark-basalt bridge-plaza ringed by jagged volcanic-obsidian spires, pulsing crimson-violet abyssal rift conduits, and glowing magma-crimson floor fractures.
+* **`imperial_crown_finals_ring`** (`Imperial Crown Finals Ring`) — Elevated open-air polished white-marble-and-obsidian circular Imperial championship ring rising above the colosseum shaft, ringed by carved gold-and-quartz resonance obelisks, a royal marble tribunal pavilion with crimson-and-gold canopies, and sunlit Astoria limestone spires under bright cobalt daylight.
 
 ---
 
@@ -247,7 +259,9 @@ flowchart TD
     "astoria_quartermaster_armory": "Vaulted stone-and-oak Academy quartermaster hall lit by warm forge hearths and high sunlit clerestory windows, lined with steel dagger racks, alchemy tonic shelves, and folded midnight-blue uniforms.",
     "d_rank_swarm_hive": "Vast subterranean amber-resin and obsidian honeycomb hive cavern illuminated by glowing molten-amber brood cells, hexagonal dark-basalt pillars, and hardened chitinous floor ridges.",
     "c_rank_magma_anomaly_chamber": "Cavernous subterranean obsidian-and-basalt volcanic rift chamber cracked by glowing crimson magma fissures and shattered runestone pillars.",
-    "ashfall_frontier_gorge": "Jagged volcanic basalt canyon streaked with glowing crimson rift fissures and drifting ash under a tense overcast horizon."
+    "ashfall_frontier_gorge": "Jagged volcanic basalt canyon streaked with glowing crimson rift fissures and drifting ash under a tense overcast horizon.",
+    "crimson_conduit_abyss": "Subterranean cracked dark-basalt bridge-plaza beneath the shattered arena conduit, ringed by jagged volcanic-obsidian spires, pulsing crimson-violet abyssal rift conduits, and glowing magma-crimson floor fractures.",
+    "imperial_crown_finals_ring": "Elevated open-air polished white-marble-and-obsidian circular championship floor ringed by carved gold-and-quartz Imperial resonance obelisks, royal marble tribunal pavilion with crimson-and-gold canopies, and sunlit Astoria limestone spires under bright cobalt daylight."
   }
 }
 STUDIO_BIBLE_DIRECTIVES_END -->
@@ -258,7 +272,7 @@ STUDIO_BIBLE_DIRECTIVES_END -->
 
 ```yaml
 ACT_NOVELTY_LEDGER:
-  current_act: 2
+  current_act: 3
   burned_arenas:
     - "astoria_placement_courtyard (EP01 Placement Obelisk & Gideon Clash; EP02 post-armory emergency summons return hub only; EP04 public tribunal & challenge return)"
     - "sub_basement_trial_gate_04 (EP01 Alpha Dire Kobold Boss Chamber — 72-hour respawn cooldown; EP02 bounty & Gate 09 dispatch hub only; EP03 post-clear serial bronze lure inspection & Trial Gate 07 dispatch; EP04 Gate 07 dispatch & bounty payout)"
@@ -269,6 +283,9 @@ ACT_NOVELTY_LEDGER:
     - "astoria_dueling_amphitheater (EP05 Freya Ashworth Buckler Parry Duel — cleared)"
     - "b_rank_crystal_rift_depths (EP08 Deep Frontier B-Rank Crystal Rift Depths — cleared)"
     - "imperial_frontier_registry (EP08 Imperial Frontier Registry Tribunal & Tier-C License Ceremony — hub)"
+    - "tri_academy_frontier_colosseum (EP09 Tri-Academy Gauntlet Round One vs Ironspire Academy — cleared)"
+    - "mirror_ward_arena (EP10 Quarterfinal vs Valenspire Academy & B-Rank Prism-Shard Golem Rift Trap — cleared; central conduit torn open)"
+    - "crimson_conduit_abyss (EP11 Semifinal Live Rift Gauntlet vs B-Rank Molten-Carapace Juggernaut & A-Rank Saber-Fang Rift Stalker — cleared; opening elevator ascent only in EP12)"
   burned_antagonist_types:
     - "Arrogant Noble Vanguard Scion (Public Courtyard Duel — Gideon Sterling)"
     - "Hulking Melee Alpha Warchief (E-Rank Alpha Dire Kobold)"
@@ -277,6 +294,9 @@ ACT_NOVELTY_LEDGER:
     - "Volcanic Seismic Quadruped Anomaly Boss (Obsidian Gate Behemoth — Lv 24, 2.2s radial shockwave zoner)"
     - "High-AGI Lateral Evasion Rapier-and-Buckler Duelist (Freya Ashworth — Lv 18, Slip-Step Reflex)"
     - "Polearm-Wielding Hunter Guild Pursuit Vice-Commander & Obsidian Crystal Sentinel Boss (Vice-Commander Dorian Creed Lv 28 & B-Rank Void-Crystal Warden Lv 31)"
+    - "Tower-Shield Vanguard Captain & Armored Rift Hound Pack (Commander Kaelen Vance Lv 30, Ironspire Vanguard Cadets & B-Rank Iron-Maw Rift Hounds)"
+    - "Illusion-Ward Tactician, Mirror Puppet Decoys & Crystalline Rift Trap Golem (Tactician Cassian Vale Lv 31, Mirror Puppet Construct & B-Rank Prism-Shard Golem Lv 32)"
+    - "Synchronized Multi-Boss Volcanic Tank & Apex Predator Stalker (B-Rank Molten-Carapace Juggernaut Lv 33 & A-Rank Saber-Fang Rift Stalker Lv 37)"
   burned_tropes:
     - "Placement_Obelisk_F_Rank_Underestimation"
     - "Hexagonal_Barrier_Shatter_By_5th_Hit_Crit"
@@ -286,15 +306,28 @@ ACT_NOVELTY_LEDGER:
     - "Sabotaged_C_Rank_Gate_Shockwave_Bridging_And_Tier2_1500_Crit_Unlock"
     - "Slip_Step_Lane_Caging_And_C_Rank_Buckler_Shatter"
     - "Siege_Halberd_Cordon_Break_And_Void_Crystal_Warden_Core_Shatter"
+    - "Party_Safe_Resonance_Tower_Shield_Shatter_Round_One"
+    - "Mirror_Construct_Contact_Telemetry_And_Prism_Golem_Shatter"
+    - "Multi_Boss_Split_Tank_And_Tier_4_Every_3rd_Hit_Awakening"
   active_debts:
-    - "Lv 25 | EXP 1,400/9,000 | HP 355/355 | MP 284/284 | STR 30 | AGI 42 | INT 40 | 6,000 sp + Imperial Tier-C Solo Rift License (250 gp) | Tier 3 Relentless Resonance (Every 4th hit, 2,500% / 25x Crit, 6.0s decay)"
-    - "48-hour Tri-Academy Frontier Tournament 3-Person Gauntlet Summons (Ronan, Freya, Gideon vs. rival academies' A-Rank-backed prodigies — Act III)"
-    - "Iron-Vanguard Guild ambush docket (Viktor Kade & Dorian Creed) logged for Imperial tribunal arrest"
+    - "Lv 34 | EXP 3,500/19,000 | HP 490/490 | MP 392/392 | STR 39 | AGI 53 | INT 49 | 7,425 sp | 0 mana draughts | Imperial Tier-C Solo Rift License (250 gp) | Tier 4 Relentless Resonance (Every 3rd hit, 2,500% / 25x Crit, 6.0s decay)"
+    - "00:10:00 Imperial Snap-Finals Elevation Decree triggered by Lord Julian Mercer forcing Ronan straight from Crimson Conduit Abyss into the Imperial Crown Finals Ring against Lv 38 A-Rank Deflection-Plate Champion Valerius Thorne (EP12)"
+    - "Ronan left uniform sleeve still shredded (torn_left_sleeve) and 0 mana draughts remaining carrying directly from EP11 into EP12 Finals ascent"
+    - "Iron-Vanguard Guild ambush docket (Viktor Kade & Dorian Creed) & Lord Julian Mercer's exposed Imperial-black siphon rune pending post-Finals tribunal"
 ```
 
 ---
 
 ## 🛡️ EP10+ Visual QA Prevention Rules (Series 10 Isolated)
-- **Arcane Fang Dagger 1:1 Silhouette Lock:** Always keep `arcane_fang_dagger.scene_anchor` locked verbatim to `09_Item_Arcane_Fang_Twin_Daggers.jpg` (`compact 25cm dark-obsidian double-edged dagger with glowing crimson blade edges, gold rune fuller, curved dark-iron crossguard, black leather grip`), and lock Ronan's left hand explicitly empty (`zero second dagger, zero weapon in left hand, compact short dagger only, zero longsword`) to prevent dual-dagger cloning or generic knife/longsword drift.
+- **Arcane Fang Dagger 1:1 Silhouette Lock:** Always keep `arcane_fang_dagger.scene_anchor` locked verbatim to `09_Item_Arcane_Fang_Twin_Daggers.jpg` (`25cm dark-obsidian single-pointed dagger, glowing crimson edges, gold rune fuller, curved dark-iron crossguard, black grip` — NEVER write `"double-edged"`, which triggers double-tipped Darth-Maul blade hallucinations), and lock Ronan's left hand explicitly empty (`zero second dagger, zero weapon in left hand, single-pointed short dagger only, zero longsword`).
 - **Freya Single-Rapier Buckler Isolation:** In Freya combat frames, explicitly lock `ONE single @{Ashworth Silver Rapier} strictly in right hand only; left forearm holds ONLY circular @{Ashworth Rune-Buckler} with zero blade attached to buckler and zero second rapier`.
-- **3+ Cast Textless Label Shield:** On non-HUD multi-character ensemble scenes (`CAST.length >= 3`), append `pure 100% textless scene, zero nameplates, zero character caption boxes, zero labels` to block Flow from rendering white character-sheet bio boxes.
+- **3+ Cast Textless Label Shield:** On non-HUD multi-character ensemble scenes (`CAST.length >= 3`), NEVER include numeric `<N>-year-old <Title>` bio prefixes inside `vault/entities.json` `dna` strings (keep ages strictly in JSON `"age"` metadata) and append `pure textless scene, zero nameplates, zero white caption boxes, zero character bios` so Google Flow never renders character-profile caption cards.
+- **Zero "Middle Finger" Ring Phrasing:** Never write `"middle finger"` in ring DNA or `<action_layer>` on raised-hand poses (`aegis_tortoise_bulwark_ring`); always write `"left ring finger"` or `"closed left hand (zero raised single finger)"`.
+- **Eye-Level Stage 1 Arena Reference Plates (Zero Bird's-Eye Wallpaper):** Always generate Stage 1 Location reference plates for arenas/colosseums/courtyards at **human eye-level standing directly on the walkable floor** (`zero aerial view, zero bird's-eye view, zero top-down view`). High aerial drone reference plates force Google Flow to paste characters like giants on top of a miniature stadium.
+- **Unarmed Bystander Weapon-Bleed Lock:** Whenever a bladed weapon (`@{Ashworth Silver Rapier}` or `@{Arcane Fang Dagger}`) appears in `<item_refs>` alongside unarmed/shield-only cast (`@{Gideon Sterling}`, `@{Commander Kaelen Vance}`), explicitly lock the non-owner's hands (`both hands completely empty and unarmed, zero sword, zero rapier` or `shield-only, completely swordless, zero rapier held by Kaelen`) so Flow never clones the blade into their hands.
+- **Zero Colon-Split Spatial Prose (`Far left: / Center: / Far right:`):** Never structure 3-character `<action_layer>` prose as three colon-headed sentences (`Far left: ... Center: ... Far right: ...`), which triggers 3-panel vertical black divider bars; always write one continuous unified single-panel scene (`zero vertical divider lines, zero panel borders, zero split-screen frames`).
+- **2-Cast Textless Shield & Separated Casting/Dagger Arms:** Extend `pure textless cinematic action frame, zero white text boxes, zero caption cards` to `2`-cast combat scenes featuring titled characters, and whenever Ronan fires an open-palm spell while holding `@{Arcane Fang Dagger}`, keep his dagger hand physically separated low by his right thigh away from the shield/casting palm so Flow never merges or clones the blade.
+- **Zero "Halo" Noun on Resonance Aura (`EP11+` Anti-Saint-Halo Lock):** Never write `"mana halo"` or `"resonance halo"` in `<action_layer>` (diffusion renders a literal golden angel halo above the character's head); write `"swirling crimson-gold aura sparks orbiting dagger blade and forearms, zero halo above head"`.
+- **Right-Hand Thrust Geometry (`EP11+` Anti-Left-Hand Swap):** When Ronan thrusts `@{Arcane Fang Dagger}` forward with his right hand in combat, frame him either on the **right facing left** OR in **three-quarter rear-left view** so his right arm naturally leads toward the target (avoid chest-facing left-to-right lunges that force diffusion to swap the dagger into his left hand).
+- **Lord Julian Mercer Coat Isolation (`EP12+` Anti-Gideon Wardrobe Bleed):** On any scene featuring `@{Lord Julian Mercer}`, explicitly lock `wearing tailored solid dark-charcoal-and-gold formal coat (zero white coat, zero white-and-crimson coat)` so Google Flow never bleeds Gideon Sterling's white-and-crimson noble coat onto Julian or Bramwell Cole.
+- **Single-Ended Polearm & Held-Prop Contact Lock (`EP12+`):** On polearms (`@{Aegis Deflection War-Glaive}`, halberds), always lock `single blade on top end only and plain blunt lower shaft (zero double-ended polearm)`; on handheld medallions/daggers, lock `firmly gripped inside closed fingers (zero floating prop, zero duplicate plaques)` and on HUD panels explicitly suppress `"System HUD Panel"` meta-headers (`zero title header, zero meta-label words`).

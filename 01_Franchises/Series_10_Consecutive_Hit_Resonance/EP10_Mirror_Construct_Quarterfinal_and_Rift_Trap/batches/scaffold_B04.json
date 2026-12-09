@@ -1,0 +1,535 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Spatial Blink Stone"
+    ],
+    "item_refs": [
+      "Spatial Blink Stone"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Prism-Shard Golem} in mirror ward arena.",
+    "narrative_sync": "Both massive unarmed stone-and-crystal gauntlets bury deep into the mirrored-quartz floor in one thunderous downward slam! Webs of jagged fractures explode outward from the golem's fists as a blinding cyan shockwave tears straight across the entire chamber.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tactician Cassian Vale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Prism Scepter of Refraction"
+    ],
+    "item_refs": [
+      "Prism Scepter of Refraction"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tactician Cassian Vale} in mirror ward arena.",
+    "narrative_sync": "The roaring cyan shockwave rips straight across the center floor and blasts Cassian Vale sideways off his boots! Caught completely off guard by Julian's covert rift ambush, the Valenspire strategist skids violently across cracked quartz toward the sealed outer wall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "Freya Ashworth",
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in mirror ward arena.",
+    "narrative_sync": "Gideon plants both boots and thrusts his left ring hand forward across Astoria's front line! His gold signet snaps open a green hexagonal wall. Razor cyan shockwaves hammer straight against it, sending deep spiderweb cracks racing across every glowing facet.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in mirror ward arena.",
+    "narrative_sync": "With a sharp metallic crack, Gideon's straining emerald barrier explodes into swirling green sparks and drops him onto one knee! Freya braces her charcoal rune-buckler beside Ronan as razor crystal shrapnel screams across the scarred chamber floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Before Ronan can clear the shattered shield wave, a grazing cyan crystal blast slams straight across his guard! Pain flashes through his ribs as he skids backward over splintered quartz, dropping hard from four hundred fifteen health down to three hundred thirty-five!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Gritting his teeth at three hundred thirty-five health, Ronan steps ahead of Freya as the towering golem hurls a storm of floating prism shards! He floods his open left hand with rapid defensive needle bursts to shatter incoming spears, draining down to one hundred thirty mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ducking behind a cracked slate pylon with his torn left sleeve flapping, Ronan tips two Minor Mana Draughts back with his left hand. Four vials remain at his belt as cool mana rushes back to two hundred ten out of three hundred thirty-two!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Spatial Blink Stone"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Spatial Blink Stone"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Rising past cover at three hundred thirty-five health and two hundred ten mana, Ronan locks onto a chilling sight. A bright cyan tether links the Prism-Shard Golem's armor directly back to the central blink stone. Until that anchor breaks, this boss keeps healing!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tactician Cassian Vale",
+      "Mirror-Ward Arena",
+      "Prism Scepter of Refraction"
+    ],
+    "item_refs": [
+      "Prism Scepter of Refraction"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tactician Cassian Vale} in mirror ward arena.",
+    "narrative_sync": "A violent rift surge rips back through Valenspire's circuit! Cassian drops to one knee as cyan fractures race up his scepter. \"Someone rigged the central stone far past Quarterfinal specs!\" he shouts.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tactician Cassian Vale",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tactician Cassian Vale} in mirror ward arena.",
+    "narrative_sync": "His fractured scepter clatters onto scarred quartz as Cassian slumps unconscious, knocked out cold from the surge. No Valenspire ally remains upright inside the sealed room. Only Astoria's battered trio still stands, with Ronan holding steady at three hundred thirty-five health and two hundred ten mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Spatial Blink Stone"
+    ],
+    "item_refs": [
+      "Spatial Blink Stone"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Prism-Shard Golem} in mirror ward arena.",
+    "narrative_sync": "Towering above the cracked quartz floor, the level-thirty-two Prism-Shard Golem drinks a blinding cyan beam straight from the glowing central blink stone. While that octagonal crystal pulses unbroken, thick refractive stone armor seals every scratch instantly. Breaking that glowing central anchor comes first!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "With Freya and Gideon closing ranks beside him, Ronan points his dagger toward the central pedestal. \"Gideon, lock its slam! Freya, clear the flanks! We break that anchor first, then shatter its core!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Prism-Shard Golem",
+      "Gideon Sterling",
+      "Mirror-Ward Arena",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Prism-Shard Golem} in mirror ward arena.",
+    "narrative_sync": "The giant stone-and-crystal golem bellows without a mouth and heaves both towering stone gauntlets skyward! Blinding cyan light blazes across its jagged shoulder spires as the colossus brings down a crushing overhead smash straight toward Gideon.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in mirror ward arena.",
+    "narrative_sync": "Gideon plants both riding boots firmly into cracked quartz and thrusts his left ring fist straight upward. His emerald signet blazes bright green across the floor. Wide hexagonal barrier plates snap tightly overhead just before impact!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in mirror ward arena.",
+    "narrative_sync": "Massive stone knuckles crash squarely onto Gideon's glowing emerald shield in a thunderous burst of green sparks! Gritting his teeth hard, Gideon locks both knees and pins the giant forearm solidly for two crucial seconds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Prism-Shard Golem",
+      "Freya Ashworth",
+      "Mirror-Ward Arena",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Prism-Shard Golem} in mirror ward arena.",
+    "narrative_sync": "Violent shockwaves rebound off the golem's shoulder spires! Dozens of razor-sharp cyan crystal shards ricochet sideways across the mirrored quartz floor, whistling straight toward Ronan's open charging lane.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Freya Ashworth",
+      "Mirror-Ward Arena",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in mirror ward arena.",
+    "narrative_sync": "Freya bursts sideways across the flank in a silver blur using Slip-Step Reflex. Raising her charcoal rune-buckler high, she whips her slender silver rapier straight across the incoming storm of spinning crystal shards.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in mirror ward arena.",
+    "narrative_sync": "Bright ice-blue arcs shear bouncing crystal shards apart right beside Ronan's path without ever touching his attack chain. Freya's crisp flank defense proves party-safe synergy holds firm, opening a dead-straight runway onto the pinned monster!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in mirror ward arena.",
+    "narrative_sync": "Beneath the golem's crushing weight, jagged fractures race rapidly outward across Gideon's straining emerald hexagonal shield. Sweat pours down his brow while his heirloom ring burns hot. \"Move right now, Hale! My emerald wall won't hold two seconds longer against this slam!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Powered by forty-seven agility, Ronan kicks off cracked quartz and sprints straight up the golem's pinned stone forearm! Holding his dark dagger low in his right hand keeps his open left palm free for rapid casting.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Racing past jagged obsidian elbow plates at blinding speed, Ronan vaults upward toward the monster's towering shoulder spires. One split-second needle burst will lock his critical counter before he dives toward the anchor!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ronan snaps his free left hand wide and fires three razor-tight one-mana Arcane Needles straight into the golem's shoulder spires! Crimson streaks punch hard into crystal armor—hit one, hit two, hit three!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Those three rapid needles spend Ronan down from two hundred ten to two hundred seven mana. Locking three out of four hits inside six seconds, he kicks hard off the golem's shoulder and leaps straight toward the central pedestal!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Spatial Blink Stone"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Spatial Blink Stone"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Diving headlong straight onto the pulsing central blink stone, Ronan flips his right-hand grip around his dark spell-dagger. Target-switch safety carries every primed stack down intact as blazing crimson-gold fire coils furiously along his blade.",
+    "locked_state_clauses": []
+  }
+]

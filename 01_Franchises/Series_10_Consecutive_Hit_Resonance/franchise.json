@@ -99,6 +99,25 @@
           "midnight darkness",
           "starry night sky"
         ]
+      },
+      "cool_interior_mana": {
+        "text": "",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "bright blue sky",
+          "clear blue sky",
+          "blazing noon sun",
+          "sunlit sky"
+        ]
+      },
+      "day_overcast": {
+        "text": "",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "pitch black midnight",
+          "midnight darkness",
+          "starry night sky"
+        ]
       }
     },
     "tail_positive": "",

@@ -90,11 +90,11 @@
 <scene id="IMG_008" zone="astoria_quartermaster_armory" tier="B" transition="adjacent">
   <character_refs>Ronan Hale, Astoria Quartermaster Armory</character_refs>
   <item_refs></item_refs>
-  <lens>85mm portrait single-character framing</lens>
+  <lens>50mm medium close-up single-character portrait framing</lens>
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in astoria quartermaster armory.</visual_literal>
   <narrative_sync>Ronan turns steadily away from the tonic shelf and holds Gideon's angry stare without blinking once. Adjusting his snug leather wrist guards, he keeps both hands loose at his sides while gauging his two forced tournament bracket partners.</narrative_sync>
-  <action_layer>Framed closely before oak tonic shelves bathed in warm forge glow and high clerestory daylight, @{Ronan Hale} locks a steady unflinching gaze forward with dark focused eyes, adjusting snug dark leather wrist wraps neatly over his crisp silver uniform cuffs.</action_layer>
+  <action_layer>Single continuous full-bleed frame (strictly ONE solitary character, zero split panels, zero triptych, zero vertical dividers, zero repeated figures): @{Ronan Hale} stands centered in the sunlit armory aisle calmly buckling his dark leather wrist wrap on his left forearm with his right hand, sharp dark-grey eyes raised ahead in composed readiness.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -180,7 +180,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in astoria quartermaster armory.</visual_literal>
   <narrative_sync>Ronan draws his dark spell-dagger right-handed while holding his bare left palm completely open toward them. "Watch close instead. Raise your green shield right here beside me, Gideon. Freya, cut straight across it right after my second bolt strikes."</narrative_sync>
-  <action_layer>In the open flagstone aisle of the armory, @{Ronan Hale} on the far left stands poised holding ONE single @{Arcane Fang Dagger} in right hand with completely empty open left hand (zero second dagger, zero dual daggers) raised palm-forward above a bare leather waist belt with zero hip scabbards, zero waist blades, zero floating weapons, @{Freya Ashworth} at center watches alertly holding ONE single @{Ashworth Silver Rapier} in right hand and wearing @{Ashworth Rune-Buckler} strapped on left forearm, and @{Gideon Sterling} on the far right braces his stance wearing @{Aegis Tortoise Bulwark Ring} on left hand.</action_layer>
+  <action_layer>In the open flagstone aisle of the armory, @{Ronan Hale} on the far left holds one single @{Arcane Fang Dagger} in right hand with empty open left hand raised (zero second dagger) and plain smooth waist belt with empty hips; @{Freya Ashworth} at center holds one single @{Ashworth Silver Rapier} in right hand and wears @{Ashworth Rune-Buckler} on left forearm; @{Gideon Sterling} on the far right braces with both hands completely empty and unarmed (bare empty right hand, bare unarmed left hand wearing @{Aegis Tortoise Bulwark Ring}, zero sword, zero rapier, zero weapon in Gideon's hands).</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -192,7 +192,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Gideon Sterling} in astoria quartermaster armory.</visual_literal>
   <narrative_sync>Gideon scowls skeptically yet steps out into the open stone aisle and thrusts his left fist squarely forward. His emerald signet ring flares instantly, casting a solid translucent green six-sided barrier wall straight across the front of his broad shoulder.</narrative_sync>
-  <action_layer>Wide ensemble inside armory: @{Freya Ashworth} at far left holding @{Ashworth Silver Rapier} in right hand and @{Ashworth Rune-Buckler} on left forearm, @{Ronan Hale} at center holding ONE single @{Arcane Fang Dagger} in right hand with bare non-casting open left hand (zero second dagger), and @{Gideon Sterling} at far right wearing @{Aegis Tortoise Bulwark Ring} on his left middle finger (bare right hand) projecting a solid translucent emerald hexagonal mana-light barrier.</action_layer>
+  <action_layer>Wide ensemble inside armory: @{Freya Ashworth} at far left holding @{Ashworth Silver Rapier} in right hand and @{Ashworth Rune-Buckler} on left forearm, @{Ronan Hale} at center holding ONE single @{Arcane Fang Dagger} in right hand with bare non-casting open left hand (zero second dagger), and @{Gideon Sterling} at far right wearing @{Aegis Tortoise Bulwark Ring} on his left hand (bare right hand) projecting a solid translucent emerald hexagonal mana-light barrier.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -216,7 +216,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Freya Ashworth} in astoria quartermaster armory.</visual_literal>
   <narrative_sync>Without losing a heartbeat, Freya lunges neatly into the gap and drives a crisp silver rapier thrust straight into Gideon's green shield. Steel chimes loudly against glowing green barrier facets, sending bright emerald sparks skating across dark stone.</narrative_sync>
-  <action_layer>Wide three-character clash inside armory (pure textless scene, zero nameplates, zero character caption boxes, zero labels): @{Freya Ashworth} at left wearing @{Ashworth Rune-Buckler} on left forearm thrusts ONE single @{Ashworth Silver Rapier} in right hand into @{Gideon Sterling}'s glowing emerald hexagonal mana-light barrier at center-right with bright green sparks while @{Gideon Sterling} raises @{Aegis Tortoise Bulwark Ring} on left middle finger (bare right hand); @{Ronan Hale} stands clear at far right holding ONE single compact dark-obsidian crimson-edged @{Arcane Fang Dagger} in right hand with bare non-casting left hand (zero second dagger).</action_layer>
+  <action_layer>Wide armory clash (pure textless scene, zero caption boxes): @{Freya Ashworth} at left (wearing @{Ashworth Rune-Buckler} on left forearm) thrusts ONE @{Ashworth Silver Rapier} in right hand whose tip deflects upward off the outer face of a solid emerald hexagonal barrier shielding @{Gideon Sterling} at center-right (green sparks on outer shield wall, zero blade passing through) as @{Gideon Sterling} raises @{Aegis Tortoise Bulwark Ring} on left hand; @{Ronan Hale} stands clear at far right holding ONE compact matte charcoal @{Arcane Fang Dagger} in right hand with bare left hand loose.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -228,7 +228,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in astoria quartermaster armory.</visual_literal>
   <narrative_sync>Freya's eyes widen as Ronan's glowing stack rings don't even flicker once. Shifting aim straight onto her raised buckler, Ronan snaps a third one-mana needle. It pings off her steel rim and locks stack three right on cue.</narrative_sync>
-  <action_layer>Wide ensemble inside armory: @{Ronan Hale} at center-left holds ONE single @{Arcane Fang Dagger} glowing with bright crimson-gold mana bands in right hand while flicking a glowing crimson-gold mana needle from his bare open left hand onto @{Freya Ashworth}'s raised @{Ashworth Rune-Buckler} at center-right (her @{Ashworth Silver Rapier} held low in right hand), while @{Gideon Sterling} at far right maintains his glowing emerald hexagonal barrier from @{Aegis Tortoise Bulwark Ring} on his left middle finger (bare right hand).</action_layer>
+  <action_layer>Wide ensemble inside armory: @{Ronan Hale} at center-left holds ONE single @{Arcane Fang Dagger} glowing with bright crimson-gold mana bands in right hand while flicking a glowing crimson-gold mana needle from his bare open left hand onto @{Freya Ashworth}'s raised @{Ashworth Rune-Buckler} at center-right (her @{Ashworth Silver Rapier} held low in right hand), while @{Gideon Sterling} at far right maintains his glowing emerald hexagonal barrier from @{Aegis Tortoise Bulwark Ring} on his left hand (bare right hand).</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -264,7 +264,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Freya Ashworth} in astoria quartermaster armory.</visual_literal>
   <narrative_sync>Freya lowers her silver rapier beside her new buckler with a crisp nod of genuine tactical respect. "Target switches stick and allied blades never reset it. Let Gideon pin flanks while I herd enemies onto your fourth-hit lane."</narrative_sync>
-  <action_layer>Gathered in the warm daylight of the armory aisle, @{Freya Ashworth} on the far left gives a crisp nod of tactical respect holding ONE single @{Ashworth Silver Rapier} in right hand angled neatly downward beside @{Ashworth Rune-Buckler} strapped on left forearm, @{Ronan Hale} stands composed at center holding ONE single @{Arcane Fang Dagger} in right hand with completely empty open left hand (zero second dagger, zero dual daggers) above a bare leather waist belt with zero hip scabbards, zero waist blades, zero floating weapons, and @{Gideon Sterling} on the far right listens with sober focus wearing @{Aegis Tortoise Bulwark Ring} on left hand.</action_layer>
+  <action_layer>Wide armory trio: @{Freya Ashworth} at left holding @{Ashworth Silver Rapier} in right hand and @{Ashworth Rune-Buckler} on left forearm; @{Ronan Hale} centered holding ONE matte charcoal @{Arcane Fang Dagger} in right hand with bare left hand loose; @{Gideon Sterling} at right wearing @{Aegis Tortoise Bulwark Ring} on left hand.</action_layer>
   <prompt>
   </prompt>
 </scene>

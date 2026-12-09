@@ -11,6 +11,36 @@ import crypto from 'crypto'
 export class PromptDnaCompiler {
   static COMBAT_PRUNE_RE = /\b(?:boots?|footwear|shoes?|greaves|sabatons|trousers|pants|legwear|leggings|pleated\s+dark\s+skirt|belt\s+pouches?|lower-body\s+trim|ankle|shin|knee-high|alert\s+focused\s+expression|calm\s+pragmatic\s+expression|calm\s+calculating\s+expression|upright\s+ready\s+posture|lean\s+athletic\s+build|broad\s+sturdy\s+build|agile\s+poised\s+fencer\s+build|tall\s+slender\s+build|dark\s+leather\s+waist\s+belt|brass-buckled\s+utility\s+belt|dark\s+work\s+trousers|dark\s+tactical\s+trousers)\b/i
 
+  static BIO_ROLE_TITLE_RE = /\b(?:duelist|captain|commander|dean|archmage|prodigy|scion|examiner|battlemage|student|instructor|headmaster|headmistress|principal|vice-commander|knight|mage|alchemist|merchant|noble|heir|prince|princess|emperor|king|queen|duke|count|baron|warden|guildmaster|quartermaster|assassin|mercenary|scholar|elder|patriarch|matriarch|circle|academy|guild|council|imperial|frontline|vanguard|flanker|cadet|cadets)\b/i
+
+  static BIO_VISUAL_KEEP_RE = /\b(?:hair|eyes?|build|builds|skin|scar|beard|mustache|wearing|coat|jacket|robe|robes|armor|tunic|dress|skirt|uniform|boots?|cloak|mantle|hat|hood|mask|glasses|monocle|blade|sword|dagger|shield|staff|spear|bow|ring|buckler|quadrupedal|beast|hound|wolf|dragon|goblin|spider|serpent|golem|monster|pair|two|three|group|squad|crowd|tall|lean|slender|broad-shouldered|muscular|petite|athletic|stout|wiry|bearing|posture|expression)\b/i
+
+  static stripBioTitlePrefix(dnaStr = '') {
+    const clean = String(dnaStr || '')
+      .replace(/\b\d{1,2}-year-old\s+/gi, '')
+      .replace(/\b\d{1,2}yo\s+/gi, '')
+      .trim()
+    const parts = clean.split(/,\s*/)
+    if (parts.length > 1 && this.BIO_ROLE_TITLE_RE.test(parts[0]) && !this.BIO_VISUAL_KEEP_RE.test(parts[0])) {
+      return parts.slice(1).join(', ').replace(/\s{2,}/g, ' ').trim()
+    }
+    return clean.replace(/\s{2,}/g, ' ').trim()
+  }
+
+  static stripBioTitlesFromLayer2(layer2Str = '') {
+    return String(layer2Str || '')
+      .replace(/\b\d{1,2}-year-old\s+/gi, '')
+      .replace(/\b\d{1,2}yo\s+/gi, '')
+      .replace(/(@\{[^}]+\},\s*)([^,;().]+),\s*/g, (m, prefix, firstClause) => {
+        if (this.BIO_ROLE_TITLE_RE.test(firstClause) && !this.BIO_VISUAL_KEEP_RE.test(firstClause)) {
+          return prefix
+        }
+        return m
+      })
+      .replace(/\s{2,}/g, ' ')
+      .trim()
+  }
+
   static pruneToCombatSilhouetteDna(block, ent = null, activeStatePhrases = []) {
     if (ent && typeof ent.combat_silhouette_dna === 'string' && ent.combat_silhouette_dna.trim()) {
       const base = `${ent.token}, ${ent.combat_silhouette_dna.trim().replace(/\.$/, '')}`

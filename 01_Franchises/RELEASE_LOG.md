@@ -1,6 +1,6 @@
 # 📜 Manhwa Recap Studio — Persistent Release & Episode Ledger
 
-> **Last Synced:** `2026-12-09 01:03` via `node studio/scripts/tracker.js`  
+> **Last Synced:** `2026-12-10 03:17` via `node studio/scripts/tracker.js`  
 > **Source of Truth:** Permanent Markdown history. Deleting local `.mp4` or `images/` files will **never** remove rows logged here.
 
 ---
@@ -9,6 +9,7 @@
 
 | Series | Release / Act | Episodes | Compiled At | Published Date | Runtime | Master File | Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| `Series_10_Consecutive_Hit_Resonance` | Act 3 | `EP09–EP12` | 2026-12-10 02:14 | — | `02:02:48` | `Series_10_Consecutive_Hit_Resonance_Act3_Master_20261210_0213_1080p.mp4` | — |
 | `Series_11_Proficiency_Multiplier_Archmage` | Act 3 | `EP09–EP12` | 2026-12-09 00:28 | — | `02:04:19` | `Series_11_Proficiency_Multiplier_Archmage_Act3_Master_20261209_0027_1080p.mp4` | — |
 | `Series_14_Crown_Fall_Bare_Handed_Overlord` | Act 1 | `EP01–EP03` | 2026-12-07 01:32 | — | `02:02:10` | `Series_14_Crown_Fall_Bare_Handed_Overlord_Act1_Master_20261207_0130_1080p.mp4` | — |
 | `Series_04_The_Billion_Year_Sovereign` | Act 6 | `EP21–EP25` | 2026-12-05 12:37 | — | `02:22:09` | `Series_04_The_Billion_Year_Sovereign_Act6_Master_20261205_1236_1080p.mp4` | — |
@@ -101,6 +102,10 @@
 | `Series_10_Consecutive_Hit_Resonance` | `EP06` | 120 | 2026-12-04 02:05 | 2026-12-04 02:31 | `00:27:49` | **Compiled** |
 | `Series_10_Consecutive_Hit_Resonance` | `EP07` | 120 | 2026-12-04 09:32 | 2026-12-04 10:02 | `00:28:42` | **Compiled** |
 | `Series_10_Consecutive_Hit_Resonance` | `EP08` | 120 | 2026-12-04 10:59 | 2026-12-04 11:06 | `00:28:45` | **Compiled** |
+| `Series_10_Consecutive_Hit_Resonance` | `EP09` | 120 | 2026-12-09 10:36 | 2026-12-09 10:45 | `00:31:43` | **Compiled** |
+| `Series_10_Consecutive_Hit_Resonance` | `EP10` | 120 | 2026-12-09 12:50 | 2026-12-09 12:57 | `00:31:37` | **Compiled** |
+| `Series_10_Consecutive_Hit_Resonance` | `EP11` | 120 | 2026-12-09 20:12 | 2026-12-09 20:38 | `00:28:13` | **Compiled** |
+| `Series_10_Consecutive_Hit_Resonance` | `EP12` | 120 | 2026-12-10 01:36 | 2026-12-10 01:47 | `00:31:16` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP01` | 144 | 2026-11-22 14:18 | 2026-11-22 14:25 | `00:19:32` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP02` | 144 | 2026-11-22 18:21 | 2026-11-22 18:38 | `00:19:15` | **Compiled** |
 | `Series_11_Proficiency_Multiplier_Archmage` | `EP03` | 144 | 2026-11-22 19:45 | 2026-11-22 20:05 | `00:19:07` | **Compiled** |

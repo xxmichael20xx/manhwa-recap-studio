@@ -601,7 +601,14 @@ for (let i = 0; i < sceneIds.length; i++) {
     ? `${aspectToken} full-bleed borderless edge-to-edge`
     : aspectToken
   const safeLens = String(lens || '').replace(/\b(?:ultra-wide\s+panoramic|ultra-wide|panoramic)\b/gi, 'wide full-bleed').replace(/\s{2,}/g, ' ').trim()
-  const layer1 = `${isLeanMode ? leanStyleBase : rawBaseStyle}, ${aspectFullBleed}, ${safeLens}`
+  const isHudSceneEarly = Boolean(
+    (parsedScene.hudText || '').trim() ||
+    [...(header.props || []), ...(parsedScene.itemRefs || [])].some(p =>
+      /\b(?:hud|simulator\s+interface|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(p)
+    )
+  )
+  const earlyTextlessCue = (!isHudSceneEarly && activeCast.length >= 2) ? ', pure textless artwork' : ''
+  const layer1 = `${isLeanMode ? leanStyleBase : rawBaseStyle}, ${aspectFullBleed}${earlyTextlessCue}, ${safeLens}`
 
   // Sanitize action layer from parsedScene or script
   actionLayer = sanitizeActionLayer(actionLayer || (scriptClauses.get(sId) || ''))
@@ -835,7 +842,7 @@ for (let i = 0; i < sceneIds.length; i++) {
         const comp = PromptDnaCompiler.compileEntityBlock(ent, entityStates[ent.id] || {}, null, { lean: false })
         sceneDnaHashes[ent.id] = comp.dnaHash
         let block = PromptDnaCompiler.applyEntityTimelineOverride(comp.compiledBlock, ent.id, sceneNum, activeTimelineOverrides).block
-        const isCombatPruning = (livingCast.length >= 2 || (header.stage || '').toLowerCase() === 'combat') && !/\b(?:wide|full[- ]body|establishing)\b/i.test(lens)
+        const isCombatPruning = (livingCast.length >= 2 || (header.stage || '').toLowerCase() === 'combat') && !(/(?<!medium-)\b(?:wide|full[- ]body|establishing)\b/i.test(lens))
         if (ent.kind === 'character' && isCombatPruning) {
           block = pruneToCombatSilhouetteDna(block, ent, comp.activeStatePhrases || [])
         }
@@ -1070,6 +1077,9 @@ for (let i = 0; i < sceneIds.length; i++) {
     }
   }
 
+  // Strip numeric age-bio prefixes & non-visual role/faction title clauses right after @{Name}, so Flow never prints white character-sheet caption boxes
+  layer2 = PromptDnaCompiler.stripBioTitlesFromLayer2(layer2)
+
   // Anti-sheath trap: strip "empty sheaths/scabbards" from layer4 when weapons are actively held
   if (heldWeaponProps.length > 0) {
     layer4 = layer4
@@ -1212,6 +1222,7 @@ for (let i = 0; i < sceneIds.length; i++) {
     }
     negParts.push(
       hasDiegeticRpgUi ? (franchise.rpg_mechanics === true ? 'crisp legible English RPG HUD typography' : 'crisp legible English holographic HUD typography') : 'pure 100% textless artwork',
+      ...(!hasDiegeticRpgUi && activeCast.length >= 2 ? ['zero caption boxes', 'zero character bio cards'] : []),
       'no white borders or letterbox margins',
       'no black sidebars, pillarbox bars, or text lists',
       'no speech bubbles',

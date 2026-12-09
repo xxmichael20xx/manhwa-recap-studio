@@ -1,0 +1,63 @@
+{"s":1,"e":"ronan_hale","set":{"outfit":"default","held_weapon":"arcane_fang_dagger","LV":31,"lv":31,"level":31,"exp":1800,"exp_to_next":15000,"hp":445,"max_hp":445,"mp":356,"max_mp":356,"STR":36,"AGI":50,"INT":46,"silver":7425,"mana_draughts":3,"tier":3,"crit_every_n_hits":4,"crit_multiplier":25,"crit_percent":2500,"decay_window_seconds":6,"attire_damage":"torn_left_sleeve","stack":0},"reason":"EP11 start immediately following EP10 cliffhanger in mirror_ward_arena: Lv.31, EXP 1800/15000, HP 445/445, MP 356/356, STR 36, AGI 50, INT 46, 7425 sp, 3x Minor Mana Draughts, Tier 3 Relentless Resonance, torn_left_sleeve, Arcane Fang Dagger held right-handed, stack 0/4"}
+{"s":2,"e":"isolde_mercer","set":{"outfit":"default","held_weapon":null},"reason":"Dean Isolde Mercer shouting emergency warnings beside fractured central pedestal in mirror_ward_arena"}
+{"s":2,"e":"bramwell_cole","set":{"outfit":"default","held_weapon":null},"reason":"Chief Examiner Bramwell Cole attempting to seal chamber vents in mirror_ward_arena"}
+{"s":3,"e":"julian_mercer","set":{"outfit":"default","held_weapon":null},"reason":"Lord Julian Mercer locks Frontier Breach Emergency Clause from elevated council balcony in mirror_ward_arena"}
+{"s":5,"e":"gideon_sterling","set":{"outfit":"default","held_weapon":null},"reason":"Gideon Sterling activates Aegis Tortoise Bulwark Ring emerald hex-shell in mirror_ward_arena"}
+{"s":5,"e":"freya_ashworth","set":{"outfit":"default","held_weapon":"ashworth_silver_rapier"},"reason":"Freya Ashworth bracing Ashworth Silver Rapier and Ashworth Rune-Buckler inside Gideon's barrier"}
+{"s":10,"e":"ronan_hale","set":{"zone":"crimson_conduit_abyss"},"reason":"Astoria trio lands on cracked dark-basalt bridge-plaza of crimson_conduit_abyss inside Gideon's emerald dome"}
+{"s":12,"e":"captain_soren_valen","set":{"outfit":"default","held_weapon":null,"attire_damage":"charred_solaris_uniform"},"reason":"Lv.32 Solaris Academy Semifinal Captain Soren Valen fighting alone on basalt bridge in crimson_conduit_abyss"}
+{"s":13,"e":"b_rank_molten_carapace_juggernaut","set":{"outfit":"default","held_weapon":null,"armor_state":"intact"},"reason":"Lv.33 B-Rank Molten-Carapace Juggernaut advancing down basalt bridge in crimson_conduit_abyss"}
+{"s":14,"e":"a_rank_saber_fang_rift_stalker","set":{"outfit":"default","held_weapon":null},"reason":"Lv.37 A-Rank Saber-Fang Rift Stalker prowling bridge flank in crimson_conduit_abyss"}
+{"s":18,"e":"captain_soren_valen","set":{"attire_damage":"charred_bruised_pinned"},"reason":"B-Rank Molten-Carapace Juggernaut stomp shockwave blasts Soren Valen across basalt floor into cracked pillar"}
+{"s":23,"e":"ronan_hale","set":{"mp":347,"stack":3},"reason":"Cycle 1: Ronan fires 9-needle Split-Needle Volley (MP 356 -> 347/356), 3 needles land on Juggernaut shoulder seam (Hits 1-3, stack 3/4)"}
+{"s":24,"e":"ronan_hale","set":{"crit_detonated":2500,"stack":0},"reason":"DECISIVE_STRIKE Cycle 1: Hit #4 (2,500% / 25x Crit) drives Arcane Fang Dagger into Juggernaut shoulder seam (stack 3/4 -> 0/4)"}
+{"s":24,"e":"b_rank_molten_carapace_juggernaut","set":{"armor_state":"outer_shoulder_cracked"},"reason":"Ronan's first 2,500% Crit cracks outer molten shoulder carapace"}
+{"s":27,"e":"ronan_hale","set":{"mp":338,"stack":3},"reason":"Cycle 2: Party-safe resonance holds behind Gideon's dome; Ronan fires second 9-needle volley (MP 347 -> 338/356, Hits 1-3, stack 3/4)"}
+{"s":28,"e":"ronan_hale","set":{"crit_detonated":2500,"stack":0},"reason":"DECISIVE_STRIKE Cycle 2: Hit #4 (2,500% / 25x Crit) splits Juggernaut molten shoulder fissure deeper (stack 3/4 -> 0/4)"}
+{"s":28,"e":"b_rank_molten_carapace_juggernaut","set":{"armor_state":"shoulder_deeply_split"},"reason":"Ronan's second 2,500% Crit splits volcanic shoulder plate deeper"}
+{"s":30,"e":"ronan_hale","set":{"mp":329,"stack":3},"reason":"Cycle 3: Freya screens A-Rank stalker flank; Ronan fires third 9-needle volley (MP 338 -> 329/356, Hits 1-3, stack 3/4)"}
+{"s":31,"e":"ronan_hale","set":{"crit_detonated":2500,"stack":0},"reason":"DECISIVE_STRIKE Cycle 3: Hit #4 (2,500% / 25x Crit) shatters massive slab off Juggernaut outer molten shoulder plate (stack 3/4 -> 0/4)"}
+{"s":31,"e":"b_rank_molten_carapace_juggernaut","set":{"armor_state":"outer_shoulder_slab_shattered"},"reason":"Third 2,500% Crit blows massive slab off Juggernaut molten shoulder plate, dropping titan to one knee"}
+{"s":32,"e":"ronan_hale","set":{"mp":320,"stack":3},"reason":"Cycle 4: Ronan fires fourth 9-needle volley (MP 329 -> 320/356, Hits 1-3, stack 3/4) and lunges into 0.4s Tier 3 recovery opening"}
+{"s":33,"e":"ronan_hale","set":{"hp":328,"attire_damage":"torn_left_sleeve_rib_slash","stack":0},"reason":"COST_PAID: PHYSICAL_SETBACK — A-Rank Saber-Fang Rift Stalker flanks mid-lunge during Tier 3 0.4s recovery opening, slashing Ronan's left jacket ribs (HP 445 -> 328/445, attire_damage: torn_left_sleeve_rib_slash, stack 3/4 -> 0/4)"}
+{"s":40,"e":"ronan_hale","set":{"LV":31,"lv":31,"level":31,"exp":1800,"exp_to_next":15000,"hp":328,"max_hp":445,"mp":320,"max_mp":356,"STR":36,"AGI":50,"INT":46,"silver":7425,"mana_draughts":3,"tier":3,"crit_every_n_hits":4,"crit_multiplier":25,"crit_percent":2500,"decay_window_seconds":6,"attire_damage":"torn_left_sleeve_rib_slash","held_weapon":"arcane_fang_dagger","stack":0},"reason":"Chunk 1 exit state locked at IMG_040 in crimson_conduit_abyss: Lv.31, EXP 1800/15000, HP 328/445, MP 320/356, STR 36, AGI 50, INT 46, 7425 sp, 3x Minor Mana Draughts, Tier 3, torn_left_sleeve_rib_slash, Arcane Fang Dagger held, stack 0/4"}
+{"s":41,"e":"ronan_hale","set":{"lv":31,"exp":1800,"exp_max":15000,"hp":328,"max_hp":445,"mp":320,"max_mp":356,"silver":7425,"mana_draughts":3,"tier":3,"attire_damage":"torn_left_sleeve_rib_slash","held_weapon":"arcane_fang_dagger","stack":0,"LV":31,"level":31,"STR":36,"AGI":50,"INT":46},"reason":"Chunk 2 entry carry-over state"}
+{"s":47,"e":"ronan_hale","set":{"mp":302,"stack":3},"reason":"Fires 3-needle Split-Needle Volley into Juggernaut magma shoulder seam"}
+{"s":48,"e":"ronan_hale","set":{"stack":0},"reason":"Triggers 25x Tier 3 4th-hit critical dagger strike on Juggernaut chest seam"}
+{"s":48,"e":"b_rank_molten_carapace_juggernaut","set":{"damage_state":"cracked_chest_seam"},"reason":"Chest magma seam cracked open by Ronan 25x critical"}
+{"s":52,"e":"ronan_hale","set":{"mp":260,"stack":3},"reason":"Continuous Split-Needle Volleys drain MP to 260/356"}
+{"s":53,"e":"ronan_hale","set":{"stack":0},"reason":"Second 25x critical blast exposes Juggernaut molten core"}
+{"s":53,"e":"b_rank_molten_carapace_juggernaut","set":{"damage_state":"exposed_molten_core"},"reason":"Volcanic chest slab ripped off exposing molten core"}
+{"s":55,"e":"ronan_hale","set":{"mana_draughts":2,"mp":335},"reason":"Drinks 1 Minor Mana Draught mid-dash (3 -> 2, MP 260 -> 335/356)"}
+{"s":57,"e":"ronan_hale","set":{"mp":317,"stack":3},"reason":"Point-blank 3-needle volley into exposed Juggernaut core"}
+{"s":59,"e":"ronan_hale","set":{"stack":0},"reason":"First back-to-back 25x critical dagger strike breaches molten core"}
+{"s":60,"e":"ronan_hale","set":{"mp":299,"stack":0},"reason":"Second back-to-back 25x critical detonation shatters Juggernaut core"}
+{"s":61,"e":"b_rank_molten_carapace_juggernaut","set":{"status":"defeated","damage_state":"cooling_obsidian_rubble"},"reason":"Lv 33 B-Rank Molten-Carapace Juggernaut collapses (+14,200 EXP)"}
+{"s":62,"e":"ronan_hale","set":{"lv":32,"exp":1000,"exp_max":16000,"hp":460,"max_hp":460,"mp":368,"max_mp":368,"stack":0,"LV":32,"level":32,"STR":37,"AGI":51,"INT":47},"reason":"Level-up surge Lv 31 -> Lv 32 (+14,200 EXP) with full HP/MP restore"}
+{"s":64,"e":"a_rank_saber_fang_rift_stalker","set":{"status":"apex_frenzy"},"reason":"Lv 37 A-Rank Stalker enters blazing crimson-violet apex frenzy"}
+{"s":66,"e":"ronan_hale","set":{"mp":350,"stack":1},"reason":"Stalker dodges 2 of 3 needles in apex frenzy"}
+{"s":68,"e":"ronan_hale","set":{"hp":385,"stack":0},"reason":"Grazed by Stalker bladed tail whip and knocked back; resonance resets"}
+{"s":72,"e":"gideon_sterling","set":{"barrier_state":"shattered","posture":"kneeling"},"reason":"Aegis Tortoise Bulwark fractures under Stalker saber-fang slam"}
+{"s":74,"e":"ronan_hale","set":{"mana_draughts":0,"mp":210,"hp":312,"stack":0},"reason":"COST_PAID RESOURCE_BLEED: Burns final 2 Minor Mana Draughts (2 -> 0) and sustains claw graze firing rapid needle fans to save Gideon"}
+{"s":76,"e":"gideon_sterling","set":{"posture":"standing"},"reason":"Gideon scrambles back upright off his knee"}
+{"s":78,"e":"ronan_hale","set":{"stack":1},"reason":"Lands right-hand Arcane Fang Dagger slash on Stalker razor-slate flank (1/4)"}
+{"s":79,"e":"ronan_hale","set":{"stack":2},"reason":"Lands point-blank left-hand arcane needle on Stalker shoulder (2/4)"}
+{"s":80,"e":"ronan_hale","set":{"lv":32,"exp":1000,"exp_max":16000,"hp":312,"max_hp":460,"mp":210,"max_mp":368,"silver":7425,"mana_draughts":0,"tier":3,"attire_damage":"torn_left_sleeve_rib_slash","held_weapon":"arcane_fang_dagger","stack":2,"LV":32,"level":32,"STR":37,"AGI":51,"INT":47},"reason":"Chunk 2 exit state confirmation"}
+{"s":81,"e":"ronan_hale","set":{"lv":32,"exp":1000,"exp_next":16000,"hp":312,"max_hp":460,"mp":210,"max_mp":368,"silver":7425,"mana_draughts":0,"tier":3,"crit_every_n_hits":4,"crit_multiplier":25,"crit_percent":2500,"decay_window_seconds":6,"attire_damage":"torn_left_sleeve_rib_slash","held_weapon":"arcane_fang_dagger","stack":2,"LV":32,"level":32,"STR":37,"AGI":51,"INT":47},"reason":"Chunk 3 entry carry-over state after Juggernaut defeat; Stalker enters apex frenzy"}
+{"s":82,"e":"gideon_sterling","set":{"posture":"kneeling"},"reason":"Gideon drops briefly to one bruised knee across the broken cavern"}
+{"s":84,"e":"ronan_hale","set":{"hp":264,"mp":148,"stack":0},"reason":"Grazing claw shockwave and emergency ward against crimson rift wall (6.0s decay expires, stack 2 -> 0)"}
+{"s":88,"e":"gideon_sterling","set":{"posture":"standing"},"reason":"Gideon forces himself upright to rebuild his emerald ward"}
+{"s":91,"e":"ronan_hale","set":{"mp":147,"stack":1},"reason":"Twin-pulse Split-Needle Volley hit 1 lands on Stalker brow"}
+{"s":92,"e":"ronan_hale","set":{"mp":146,"stack":2},"reason":"Twin-pulse Split-Needle Volley hit 2 lands in Stalker open jaw (0.2s stagger)"}
+{"s":95,"e":"ronan_hale","set":{"tier":4,"crit_every_n_hits":3,"crit_multiplier":25,"crit_percent":2500,"decay_window_seconds":6,"stack":0},"reason":"Tier 4 Resonance breakthrough on Hit #3 throat strike triggers 2,500% (25x) Crit detonation"}
+{"s":97,"e":"ronan_hale","set":{"tier":4,"crit_every_n_hits":3,"crit_multiplier":25,"crit_percent":2500,"decay_window_seconds":6},"reason":"System HUD Panel confirms Tier 4 unlock (Every 3rd Hit | 2,500% / 25x Crit | 6.0s decay)"}
+{"s":102,"e":"ronan_hale","set":{"mp":134,"stack":2},"reason":"Back-to-back 3-hit chain #1 priming needles after Freya rapier feint"}
+{"s":103,"e":"ronan_hale","set":{"stack":0},"reason":"3-hit 2,500% Crit detonation across Stalker jaw"}
+{"s":104,"e":"ronan_hale","set":{"mp":122,"stack":2},"reason":"Back-to-back 3-hit chain #2 priming needles into Stalker upper gums"}
+{"s":105,"e":"ronan_hale","set":{"stack":0},"reason":"Point-blank 3-hit 2,500% Crit shatters Stalker twin saber fangs"}
+{"s":105,"e":"a_rank_saber_fang_rift_stalker","set":{"damage_state":"shattered_saber_fangs"},"reason":"Twin crimson-white saber fangs shattered at the root"}
+{"s":107,"e":"ronan_hale","set":{"mp":112,"stack":2},"reason":"Final twin priming needles onto exposed violet chest core"}
+{"s":108,"e":"ronan_hale","set":{"stack":0},"reason":"Decisive Hit #3 Arcane Fang Dagger plunge through exposed violet chest core"}
+{"s":111,"e":"a_rank_saber_fang_rift_stalker","set":{"status":"slain_violet_ash","hp":0},"reason":"Lv 37 A-Rank Saber-Fang Rift Stalker disintegrates into violet ash (+36,500 EXP)"}
+{"s":112,"e":"ronan_hale","set":{"lv":34,"exp":3500,"exp_next":19000,"hp":490,"max_hp":490,"mp":392,"max_mp":392,"stack":0,"LV":34,"level":34,"STR":39,"AGI":53,"INT":49},"reason":"Level-up surge Lv 32 -> Lv 34 (+36,500 EXP) restores HP/MP to new max"}
+{"s":120,"e":"ronan_hale","set":{"lv":34,"exp":3500,"exp_next":19000,"hp":490,"max_hp":490,"mp":392,"max_mp":392,"silver":7425,"mana_draughts":0,"tier":4,"crit_every_n_hits":3,"crit_multiplier":25,"crit_percent":2500,"decay_window_seconds":6,"attire_damage":"torn_left_sleeve_rib_slash","held_weapon":"arcane_fang_dagger","stack":0,"LV":34,"level":34,"STR":39,"AGI":53,"INT":49},"reason":"Chunk 3 exit state confirmation; snap Finals 00:10:00 countdown active"}

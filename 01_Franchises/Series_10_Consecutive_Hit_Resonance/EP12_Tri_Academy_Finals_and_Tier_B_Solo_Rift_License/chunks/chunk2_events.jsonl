@@ -1,0 +1,16 @@
+{"s":41,"e":"ronan_hale","set":{"lv":34,"exp":3500,"max_exp":19000,"hp":285,"max_hp":490,"mp":248,"max_mp":392,"str":39,"agi":53,"int":49,"sp":7425,"mana_draughts":0,"tier":4,"stack":0,"attire_damage":"torn_left_sleeve_bruised_forearm","held_weapon":"arcane_fang_dagger"},"reason":"Chunk 2 entry state lock"}
+{"s":41,"e":"champion_valerius_thorne","set":{"plate_durability":410,"max_plate_durability":500,"attire_damage":"intact","held_weapon":"aegis_deflection_war_glaive"},"reason":"Chunk 2 entry state lock for Champion Valerius Thorne"}
+{"s":53,"e":"ronan_hale","set":{"mp":238,"stack":2},"reason":"Cycle 1 Twin-Needle Split Volley hits 1 and 2 fired into left pauldron seam"}
+{"s":55,"e":"ronan_hale","set":{"mp":228,"stack":0},"reason":"Cycle 1 Hit #3 2500% Resonance Crit fired before seam vents"}
+{"s":56,"e":"champion_valerius_thorne","set":{"plate_durability":320},"reason":"Cycle 1 Resonance Crit slams left pauldron seam dropping durability from 410 to 320"}
+{"s":58,"e":"ronan_hale","set":{"hp":240},"reason":"Glancing cross-cut from Aegis Deflection War-Glaive scrapes Ronan's shoulder"}
+{"s":61,"e":"ronan_hale","set":{"mp":218,"stack":2},"reason":"Cycle 2 Twin-Needle Split Volley hits 1 and 2 fired into overheated left shoulder"}
+{"s":63,"e":"ronan_hale","set":{"mp":208,"stack":0},"reason":"Cycle 2 Hit #3 2500% Resonance Crit detonates on left pauldron"}
+{"s":63,"e":"champion_valerius_thorne","set":{"plate_durability":230},"reason":"Cycle 2 Resonance Crit scorches left pauldron dropping durability from 320 to 230"}
+{"s":66,"e":"ronan_hale","set":{"mp":196,"stack":2},"reason":"Cycle 3 Twin-Needle Split Volley fired into half-open exhaust slits"}
+{"s":67,"e":"ronan_hale","set":{"mp":186,"stack":0},"reason":"Cycle 3 Hit #3 shock bolt chokes release valve and jams hexagonal vents shut"}
+{"s":70,"e":"ronan_hale","set":{"mp":160,"stack":2},"reason":"Two crisp blue mana needles lock 2/3 Resonance stack and 6.0s decay window on jammed seam"}
+{"s":74,"e":"ronan_hale","set":{"mp":132,"stack":0},"reason":"Point-blank Hit #3 2500% Resonance Crit fired into jammed left pauldron seam"}
+{"s":76,"e":"champion_valerius_thorne","set":{"attire_damage":"cracked_deflection_pauldron","plate_durability":140},"reason":"Left white-ivory deflection pauldron splits open in spiderwebbed gold fractures dropping durability from 230 to 140"}
+{"s":80,"e":"ronan_hale","set":{"lv":34,"exp":3500,"max_exp":19000,"hp":240,"max_hp":490,"mp":132,"max_mp":392,"str":39,"agi":53,"int":49,"sp":7425,"mana_draughts":0,"tier":4,"stack":0,"attire_damage":"torn_left_sleeve_bruised_forearm","held_weapon":"arcane_fang_dagger"},"reason":"Chunk 2 exit state lock"}
+{"s":80,"e":"champion_valerius_thorne","set":{"attire_damage":"cracked_deflection_pauldron","plate_durability":140,"max_plate_durability":500,"held_weapon":"aegis_deflection_war_glaive"},"reason":"Chunk 2 exit state lock with A-Rank aura flaring"}

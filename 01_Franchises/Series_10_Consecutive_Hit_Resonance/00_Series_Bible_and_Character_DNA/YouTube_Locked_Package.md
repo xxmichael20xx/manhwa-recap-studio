@@ -53,16 +53,16 @@ After clashing with Level-5 noble vanguard Gideon Sterling, Ronan takes his rapi
 🔥 Series: My Academy Talent Crits 1,000% Every 5th Hit So 1-Mana Strikes Slay S-Ranks
 🎬 Release: Part 1 — Act 1 Feature (Covers Episodes 01 - 04)
 ⏱️ FULL EPISODE RUNTIME & TIMELINE:
-• Full Runtime: 114.4 Minutes (1:54:24)
-• Episode Bounds: 00:00 - 1:54:24
+• Full Runtime: 122.8 Minutes (2:02:48)
+• Episode Bounds: 00:00 - 2:02:48
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ⏱️ CHAPTER TIMESTAMPS:
-00:00 - Episode 05: The Buckler Parry Duel (29m 08s)
-29:08 - Episode 06: The Ashfall Rift Grind (27m 49s)
-56:56 - Episode 07: The B Rank Abyssal Breach (28m 42s)
-1:25:39 - Episode 08: Deep Frontier B Rank Breach (28m 45s)
-1:54:24 - Act 2 Climax & Cliffhanger
+00:00 - Episode 09: Tri Academy Gauntlet and Party Safe Resonance (31m 43s)
+31:42 - Episode 10: Mirror Construct Quarterfinal and Rift Trap (31m 37s)
+1:03:19 - Episode 11: Semifinal Live Rift Gauntlet and Tier 4 Unlock (28m 13s)
+1:31:32 - Episode 12: Tri Academy Finals and Tier B Solo Rift License (31m 16s)
+2:02:48 - Act 3 Climax & Cliffhanger
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 💬 COMMUNITY QUESTION:

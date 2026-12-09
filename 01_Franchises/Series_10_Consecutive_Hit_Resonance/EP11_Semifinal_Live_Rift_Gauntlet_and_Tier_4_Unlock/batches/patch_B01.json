@@ -1,0 +1,124 @@
+[
+  {
+    "id": "IMG_001",
+    "lens": "35mm medium single-character framing",
+    "hud_text": "LV 31 | HP 445/445 | MP 356/356 | BREACH 04:58",
+    "action_layer": "@{Ronan Hale} braced on the shattered quartz floor in center-left foreground, wearing intact right sleeve and torn left sleeve, holding ONE single @{Arcane Fang Dagger} strictly in right hand, empty open left hand, gaze locked onto a translucent glowing crimson @{System HUD Panel} floating in the upper right air, hot abyssal wind whipping his coat hem amid flashing red alarm sparks across fractured quartz slabs."
+  },
+  {
+    "id": "IMG_002",
+    "lens": "35mm medium two-shot dialogue framing",
+    "action_layer": "@{Dean Isolde Mercer} standing on the left beside the fractured central stone pedestal facing right with bare empty hands raised to shield her eyes from surging red lightning, and @{Chief Examiner Bramwell Cole} standing on the right facing left shouting over the storm with bare empty hands outstretched toward the widening floor fissures (zero weapons, zero swords), jagged cracks racing across the shattered quartz slabs under pulsing crimson sparks, pure textless frame."
+  },
+  {
+    "id": "IMG_003",
+    "lens": "50mm tight single-character portrait framing",
+    "action_layer": "@{Lord Julian Mercer} standing high along the elevated upper council stone balcony rail, bare left hand resting atop the dark marble parapet while his bare right hand presses a black metal signet firmly into a brass locking socket on the rail (zero weapons, zero swords), heavy iron blast gates slamming shut across the distant arched exits in the background, cold composed expression lit by crimson reflections from below."
+  },
+  {
+    "id": "IMG_004",
+    "lens": "28mm wide multi-character ensemble framing",
+    "action_layer": "High-angle over-shoulder view from the elevated balcony looking down across the cracked arena floor: @{Lord Julian Mercer} stands composed at the upper rail with bare hands while @{Dean Isolde Mercer} and @{Chief Examiner Bramwell Cole} look upward from below beside the widening red fissure, zero weapons, pure textless frame."
+  },
+  {
+    "id": "IMG_005",
+    "lens": "28mm wide multi-character ensemble framing",
+    "action_layer": "@{Ronan Hale} stands center holding ONE single @{Arcane Fang Dagger} in right hand, empty open left hand, intact right sleeve, torn left sleeve; @{Freya Ashworth} stands left holding @{Ashworth Silver Rapier} in right hand and @{Ashworth Rune-Buckler} on left forearm; @{Gideon Sterling} stands right wearing @{Aegis Tortoise Bulwark Ring} on left ring finger, glowing emerald barrier arcing above the crimson floor fissure."
+  },
+  {
+    "id": "IMG_006",
+    "lens": "28mm low-angle single-character framing",
+    "hud_text": "LV 31 | HP 445/445 | MP 356/356 | BREACH 00:00",
+    "action_layer": "@{Ronan Hale} dropping into a low braced crouch atop a tilting slab of shattered quartz, wearing intact right sleeve and torn left sleeve, holding ONE single @{Arcane Fang Dagger} strictly in right hand with completely empty open left hand poised near his knee, three glass mana vials secured at his waist belt, blinding red translucent @{System HUD Panel} hovering beside his shoulder against swirling scarlet sparks."
+  },
+  {
+    "id": "IMG_007",
+    "lens": "24mm wide angle establishing framing",
+    "action_layer": "Massive crimson gravity vortex tearing completely open beneath the shattered central stone pedestal of the arena floor, tons of broken white quartz slabs plunging downward into the swirling scarlet abyss while jagged violet lightning whips upward toward the high stone rafters, completely unpopulated, zero humans, zero characters, zero creatures."
+  },
+  {
+    "id": "IMG_008",
+    "lens": "24mm wide dynamic high-angle downward plunging framing",
+    "action_layer": "High-angle downward plunging view into a tearing crimson-lit floor chasm: @{Ronan Hale} drops center mid-air with intact right sleeve gripping ONE single @{Arcane Fang Dagger} strictly in right hand near right hip (zero dagger in left hand) and bare empty torn-sleeve left hand reaching upward; @{Freya Ashworth} falls left (@{Ashworth Silver Rapier}, @{Ashworth Rune-Buckler}); @{Gideon Sterling} falls right wearing @{Aegis Tortoise Bulwark Ring} on left ring finger, emerald barrier aura flaring as crimson wind pulls all three downward."
+  },
+  {
+    "id": "IMG_009",
+    "lens": "24mm wide angle establishing framing",
+    "action_layer": "Sweeping subterranean vista of @{Crimson Conduit Abyss} spanning a cracked dark-basalt bridge-plaza suspended high above glowing orange-crimson magma rivers, towering jagged obsidian pillars pulsing with crimson rune veins along the cavern flanks while drifting volcanic embers rise through the heavy cavern haze, completely unpopulated, zero humans, zero characters, zero creatures."
+  },
+  {
+    "id": "IMG_010",
+    "lens": "28mm wide multi-character ensemble framing",
+    "action_layer": "@{Ronan Hale} lands center on cracked basalt holding ONE single @{Arcane Fang Dagger} in right hand, empty open left hand, intact right sleeve, torn left sleeve; @{Freya Ashworth} lands left with @{Ashworth Silver Rapier} and @{Ashworth Rune-Buckler}; @{Gideon Sterling} lands right wearing @{Aegis Tortoise Bulwark Ring}, crimson-violet smoke swirling."
+  },
+  {
+    "id": "IMG_011",
+    "lens": "35mm wide multi-character ensemble framing",
+    "action_layer": "@{Ronan Hale} stands center on cracked basalt holding ONE single @{Arcane Fang Dagger} in right hand, empty open left hand, intact right sleeve, torn left sleeve; @{Freya Ashworth} stands left with @{Ashworth Silver Rapier} and @{Ashworth Rune-Buckler}; @{Gideon Sterling} stands right wearing @{Aegis Tortoise Bulwark Ring}, scanning the glowing abyssal bridge."
+  },
+  {
+    "id": "IMG_012",
+    "lens": "35mm medium single-character framing",
+    "action_layer": "@{Captain Soren Valen} standing braced alone halfway across the cracked dark-basalt bridge in a scorched smoking uniform, both bare empty fists raised in a taut martial guard (zero weapons, zero swords), glowing volcanic embers drifting past fractured obsidian stone pillars behind him in the crimson-lit subterranean cavern."
+  },
+  {
+    "id": "IMG_013",
+    "lens": "28mm low-angle single-character framing",
+    "action_layer": "@{B-Rank Molten-Carapace Juggernaut} stalking heavily down the center of the dark-basalt bridge-plaza, jagged volcanic basalt armor plates sheathing its massive hunched shoulders with white-hot magma veins glowing brightly between heavy stone joints, massive bare stone fists clenched at its sides (zero weapons, zero swords) amid rising black ash and crimson cavern glow."
+  },
+  {
+    "id": "IMG_014",
+    "lens": "35mm low-angle single-character framing",
+    "action_layer": "@{A-Rank Saber-Fang Rift Stalker} crouched low in a taut quadrupedal prowl along the jagged basalt bridge ledge, sleek obsidian scales catching the crimson magma glow from below, blazing red eyes locked forward and wicked ivory-crimson saber fangs bared with razor obsidian claws gripping the cracked stone (zero weapons, zero swords)."
+  },
+  {
+    "id": "IMG_015",
+    "lens": "28mm wide multi-character ensemble framing",
+    "action_layer": "Coordinated pincer assault across open dark-basalt bridge stone, with @{Captain Soren Valen} braced in the left foreground facing right in his scorched smoking uniform with bare empty fists raised in guard (zero weapons, zero swords), facing opposing combat confrontation across open space against @{B-Rank Molten-Carapace Juggernaut} advancing down the center-right lane facing left with blazing magma-veined stone fists raised and @{A-Rank Saber-Fang Rift Stalker} darting low along the far right shadowed bridge edge facing left with claws extended (zero weapons, zero swords, zero side-by-side companion pose), pure textless frame."
+  },
+  {
+    "id": "IMG_016",
+    "lens": "28mm dynamic low-angle action framing",
+    "action_layer": "High-impact clash across open dark-basalt bridge stone with @{Captain Soren Valen} pivoted in the left foreground facing right, bare empty right palm thrust straight out unleashing a roaring golden-white kinetic shockwave burst against the slashing obsidian forepaw of @{A-Rank Saber-Fang Rift Stalker} skidding backward on the right facing left with sparks erupting from cracked basalt beneath its claws (zero weapons, zero swords, opposing combat confrontation across open space, zero side-by-side companion pose), pure textless frame."
+  },
+  {
+    "id": "IMG_017",
+    "lens": "35mm dynamic horizontal combat framing",
+    "action_layer": "@{Captain Soren Valen} caught off-balance in the left foreground facing right in his scorched uniform with bare empty arms wide open looking steeply upward (zero weapons, zero swords), opposing combat confrontation across open space against @{B-Rank Molten-Carapace Juggernaut} looming massively on the right facing left with one blazing magma-crusted basalt foot lifted high overhead in mid-stomp (zero weapons, zero swords, zero side-by-side companion pose), crimson magma light flaring across the cracked bridge stones, pure textless frame."
+  },
+  {
+    "id": "IMG_018",
+    "lens": "28mm dynamic low-angle action framing",
+    "action_layer": "@{B-Rank Molten-Carapace Juggernaut} slamming its colossal magma-crusted basalt foot straight down onto the cracked bridge in the right midground facing left, unleashing a blinding shockwave ring of magma sparks and shattered basalt chunks across open space that blasts @{Captain Soren Valen} airborne backward in the left foreground facing right through choking volcanic smoke with bare empty hands splayed (zero weapons, zero swords, opposing combat confrontation across open space, zero side-by-side companion pose), pure textless frame."
+  },
+  {
+    "id": "IMG_019",
+    "lens": "35mm high-angle perspective looking down",
+    "action_layer": "@{Captain Soren Valen} collapsed on one knee grounded directly on floor against the base of a fractured obsidian pillar, bruised and coughing gray ash in his charred smoking uniform with bare empty hands braced on the cracked basalt stone (zero weapons, zero swords, zero elevated seating, zero chairs), red volcanic heat haze shimmering across the cavern floor around him."
+  },
+  {
+    "id": "IMG_020",
+    "lens": "28mm low-angle two-character framing",
+    "action_layer": "@{B-Rank Molten-Carapace Juggernaut} towering in the right midground with white-hot magma veins glowing across its jagged basalt shoulders and massive bare stone fists clenched, and @{A-Rank Saber-Fang Rift Stalker} crouched low on the left foreground bridge stone with blazing crimson eyes and bared saber fangs, both whipping their heads sharply toward the far bridge entrance in unified threat (zero weapons, zero swords), drifting volcanic embers lighting the fractured cavern, pure textless frame."
+  },
+  {
+    "id": "IMG_021",
+    "lens": "28mm wide multi-character ensemble framing",
+    "action_layer": "Clean unobstructed volcanic cavern frame: @{Ronan Hale} steps forward center (intact right sleeve, torn left sleeve) holding ONE single @{Arcane Fang Dagger} strictly in right hand, empty open left hand; @{Freya Ashworth} stands left (@{Ashworth Silver Rapier}, @{Ashworth Rune-Buckler}); @{Gideon Sterling} stands right wearing @{Aegis Tortoise Bulwark Ring} with calm focus."
+  },
+  {
+    "id": "IMG_022",
+    "lens": "28mm dynamic low-angle action framing",
+    "action_layer": "Explosive frontline clash across open dark-basalt bridge stone, with @{Gideon Sterling} planted firmly in the left foreground facing right wearing @{Aegis Tortoise Bulwark Ring} on left ring finger and thrusting his bare left fist downward to project a thick translucent glowing emerald hexagonal mana-energy barrier (zero weapons, zero swords), intercepting the crushing downward swing of a blazing magma-veined stone fist from @{B-Rank Molten-Carapace Juggernaut} looming on the right facing left in a violent spray of green sparks and volcanic ash (zero weapons, zero swords, opposing combat confrontation across open space, zero side-by-side companion pose), pure textless frame."
+  },
+  {
+    "id": "IMG_023",
+    "lens": "35mm dynamic horizontal combat framing",
+    "action_layer": "Mid-air flanking surge across open dark-basalt bridge space, with @{Ronan Hale} vaulting forward in the left foreground facing right wearing intact right sleeve and torn left sleeve, holding ONE single @{Arcane Fang Dagger} strictly in right hand separated low by his right thigh while his completely empty open left hand thrusts forward firing a fan of glowing crimson-gold mana needles directly from his open left palm into the glowing molten shoulder seam of @{B-Rank Molten-Carapace Juggernaut} towering on the right facing left with bare stone fists raised (zero weapons, zero swords, opposing combat confrontation across open space, zero side-by-side companion pose), flying magma slag deflecting stray darts in bursts of sparks, pure textless frame."
+  },
+  {
+    "id": "IMG_024",
+    "lens": "28mm dynamic low-angle three-quarter rear-left action framing",
+    "action_layer": "Three-quarter rear-left low-angle clash beside jagged volcanic spires: @{Ronan Hale} lunges from left foreground facing right-inward so his intact right arm leads cleanly forward, plunging ONE single @{Arcane Fang Dagger} strictly in right hand deep into the glowing molten shoulder of @{B-Rank Molten-Carapace Juggernaut} towering on the right with bare basalt fists (zero weapons, zero swords), Ronan's completely empty open left hand (torn left sleeve) flared behind for balance, blinding crimson-gold shockwave cracking the volcanic carapace, opposing combat confrontation across open space, zero side-by-side companion pose."
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Champion Valerius Thorne",
+      "Ronan Hale",
+      "Imperial Crown Finals Ring",
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Champion Valerius Thorne} in imperial crown finals ring.",
+    "narrative_sync": "Valerius looks down at the glowing gold hex-seams pulsing across his chest and smiles coldly. He informs Ronan that his A-rank Rebound Seams store every blocked blow inside the armor, ready to blast that exact impact right back.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Dean Isolde Mercer",
+      "Imperial Crown Finals Ring"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in imperial crown finals ring.",
+    "narrative_sync": "Up in the sunlit royal tribunal pavilion, Lord Julian Mercer leans back in his marble chair with a triumphant smirk. Beside him, Dean Isolde Mercer keeps her arms folded tight, her sharp eyes never leaving Ronan's footwork below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Champion Valerius Thorne",
+      "Ronan Hale",
+      "Imperial Crown Finals Ring",
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Champion Valerius Thorne} in imperial crown finals ring.",
+    "narrative_sync": "To prove his point, Valerius snaps his left gauntlet forward and vents a tight golden shock-pulse from his forearm plates. The blast cracks the white marble tiles beneath Ronan's boots, forcing him to spring backward out of range.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "Landing light on the balls of his feet, Ronan reads the glowing armor seams with ice-cold focus. Every barrier has a breaking threshold, and if he chains rapid cycles fast enough, he can test where those gold plates fail.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Champion Valerius Thorne",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "Ronan darts hard to the right and whips a sharp priming mana needle straight into Valerius's armored knee joint. The first stack lights up instantly as Ronan burns another sixteen mana, dropping his reserve to three hundred twenty-eight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Champion Valerius Thorne",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "Ducking low under Valerius's sweeping polearm shaft, Ronan tags the champion's elbow guard with his second priming needle. The resonance counter snaps to two of three in under half a second while his mana drops to three hundred twelve.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Champion Valerius Thorne",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "Ronan explodes upward with his third-hit critical slash, driving his mana down to two hundred ninety-six. Valerius smoothly raises his armored forearm to catch the dagger edge, making his golden hexagonal seams flare blindingly bright with stored force.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Champion Valerius Thorne",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "Refusing to let the six-second decay timer slip away, Ronan immediately whips a forked pair of priming mana needles into Valerius's chestplate. Two rapid blue flashes lock his stack back at two of three, draining his mana to two hundred sixty-four.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Champion Valerius Thorne",
+      "Ronan Hale",
+      "Imperial Crown Finals Ring",
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Champion Valerius Thorne} in imperial crown finals ring.",
+    "narrative_sync": "Ronan commits everything into his next third-hit dagger strike, pushing his mana down to two hundred forty-eight. Instead of dodging, Valerius deliberately pivots his overcharged left deflection pauldron straight into the incoming blade with a calm, ruthless grin.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Champion Valerius Thorne",
+      "Ronan Hale",
+      "Imperial Crown Finals Ring",
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Champion Valerius Thorne} in imperial crown finals ring.",
+    "narrative_sync": "Valerius detonates his overcharged left pauldron in a blinding golden rebound shockwave. The concentrated blast hurls Ronan violently across the marble ring, bruising his right forearm and ribs while slamming his health from four hundred ninety down to two hundred eighty-five.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "Champion Valerius Thorne",
+      "Imperial Crown Finals Ring",
+      "Aegis Tortoise Bulwark Ring",
+      "Aegis Deflection War-Glaive"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Aegis Deflection War-Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in imperial crown finals ring.",
+    "narrative_sync": "Valerius surges forward to finish downed Ronan with a crushing war-glaive sweep. Gideon hurls himself into the blade's path and throws up his emerald tortoise dome—which immediately shatters into a storm of glowing green shards under the sheer impact.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "Champion Valerius Thorne",
+      "Gideon Sterling",
+      "Imperial Crown Finals Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Deflection War-Glaive",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Deflection War-Glaive",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in imperial crown finals ring.",
+    "narrative_sync": "Freya intercepts the war-glaive backswing squarely on her raised silver rune-buckler just in front of staggered Gideon. Bright sparks explode off the notched buckler rim as she absorbs the crushing sweep and holds the lane open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "Ronan skids to a halt near the outer obsidian border, clutching his bruised right forearm against his aching ribs. With zero potions left and nearly half his health gone, the packed imperial stadium erupts in a deafening roar.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Champion Valerius Thorne",
+      "Imperial Crown Finals Ring",
+      "Aegis Deflection War-Glaive"
+    ],
+    "item_refs": [
+      "Aegis Deflection War-Glaive"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Champion Valerius Thorne} in imperial crown finals ring.",
+    "narrative_sync": "Twenty paces across the cracked marble, Valerius lowers his war-glaive a fraction of an inch. Thick white steam hisses sharply from the glowing golden seams along his left deflection pauldron as the overheated armor plates vent their built-up pressure.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "Ronan pushes himself upright from one knee into a low, coiled runner's stance. Ignoring the dull throb in his bruised forearm, his eyes lock onto the tiny metallic stutter as Valerius's golden armor seams slowly slide back into place.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Champion Valerius Thorne",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Deflection War-Glaive"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "A cold, razor-sharp grin cuts across Ronan's bruised face as he times the glowing steam vents. Every time Valerius fires a rebound blast, his invincible deflection armor stays unlocked for a full one-and-a-half-second vent delay—and that is all Ronan needs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "Ronan snaps two crisp fingers at his allies and shifts his weight forward, signaling an immediate three-point triangle split before Valerius can reset his stance. Gideon and Freya read the hand sign instantly, fanning wide across the cracked marble.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Champion Valerius Thorne",
+      "Ronan Hale",
+      "Imperial Crown Finals Ring",
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Deflection War-Glaive",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Champion Valerius Thorne} in imperial crown finals ring.",
+    "narrative_sync": "Sensing the shift in rhythm, Valerius steps sharply forward across the white marble and drives his war-glaive down in a probing cleave. The curving ivory blade whistles toward center ring, testing whether Ronan can still hold ground.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "Champion Valerius Thorne",
+      "Imperial Crown Finals Ring",
+      "Aegis Tortoise Bulwark Ring",
+      "Aegis Deflection War-Glaive"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Aegis Deflection War-Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in imperial crown finals ring.",
+    "narrative_sync": "Gideon slides cleanly across the center line and raises his ringed hand, catching the glancing shockwave edge on a tight-radius emerald ward. His shield holds firm without crossing Ronan's sightline, keeping Astoria's party-safe counter completely undisturbed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "Champion Valerius Thorne",
+      "Imperial Crown Finals Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Deflection War-Glaive"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Deflection War-Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in imperial crown finals ring.",
+    "narrative_sync": "On the right flank, Freya bursts forward in a sharp Slip-Step blur and flicks a high silver rapier feint toward Valerius's visor. Forced to pivot his torso, the champion rotates his left deflection pauldron straight toward Ronan.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Gideon Sterling",
+      "Freya Ashworth",
+      "Imperial Crown Finals Ring",
+      "Arcane Fang Dagger",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in imperial crown finals ring.",
+    "narrative_sync": "Lifting his dagger low by his hip, Ronan snaps a crisp command to Gideon and Freya. They do not need to overpower Valerius head-on; they only need a tight triangle formation that keeps his left shoulder angled directly into Ronan's lane.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Gideon Sterling",
+      "Imperial Crown Finals Ring",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in imperial crown finals ring.",
+    "narrative_sync": "Gideon nods once and plants his boots firmly at center ring, raising his ringed hand high. Emerald tortoise light compresses into a tighter, denser domed ward built to catch sweeping glaive blows without ever blocking Ronan's narrow firing line.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Freya Ashworth",
+      "Imperial Crown Finals Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in imperial crown finals ring.",
+    "narrative_sync": "On the right flank, Freya drops into a coiled sprinter's stance with her silver rapier leveled low and her rune-buckler braced tight. Her job is simple and dangerous: bait Valerius into turning right so his left pauldron stays completely exposed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "imperial_crown_finals_ring",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Lord Julian Mercer",
+      "Imperial Crown Finals Ring"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in imperial crown finals ring.",
+    "narrative_sync": "High in the royal marble tribunal pavilion, Dean Isolde Mercer and Chief Examiner Bramwell Cole both lean forward over the stone rail. Beside them, Lord Julian Mercer scowls darkly as the freshmen refuse to crumble beneath his handpicked Imperial champion.",
+    "locked_state_clauses": []
+  }
+]

@@ -22,7 +22,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{B-Rank Iron-Maw Rift Hound} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Bounding hard across the central basalt floor, the second Iron-Maw rift hound leaps skyward straight toward Gideon's exposed back. Its glowing amber eyes narrow as heavy steel jaws snap wide to crush the green hexagonal shield from above.</narrative_sync>
-  <action_layer>Frozen mid-leap high above the central basalt colosseum floor under overcast daylight, @{B-Rank Iron-Maw Rift Hound} lunges through frame left with glowing crimson-gold eyes narrowed and heavy steel-plated jaws snapped wide open, while @{Ronan Hale} sprints explosively forward across frame right holding ONE single @{Arcane Fang Dagger} in right hand with open left hand (zero second dagger, zero dual daggers) and bare leather waist belt with zero hip scabbards, zero waist blades, zero floating weapons.</action_layer>
+  <action_layer>Frozen mid-leap above the central basalt colosseum floor under overcast daylight, @{B-Rank Iron-Maw Rift Hound} lunges through frame left with glowing crimson-gold eyes and heavy steel-plated jaws snapped wide open, while @{Ronan Hale} sprints forward across frame right holding ONE single @{Arcane Fang Dagger} in right hand with bare open left hand and a completely plain smooth leather belt over empty hips (zero hip holsters, zero extra knives, zero second blade, zero floating weapons).</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -179,7 +179,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ironspire Vanguard Cadets} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Twin crimson spellbolt volleys slam simultaneously from opposite flanks straight into Gideon's straining green hexagonal barrier wall. Heavy mana blasts jolt Gideon's signet hand backward, sending jagged green fractures racing quickly outward across the trembling emerald shield face.</narrative_sync>
-  <action_layer>Across the cracked basalt floor under overcast daylight, @{Ironspire Vanguard Cadets} positioned along opposite outer flanks at frame left fire paired glowing crimson mana-bolt volleys straight into the trembling translucent emerald hexagonal mana-light barrier projected by @{Gideon Sterling} at frame right wearing @{Aegis Tortoise Bulwark Ring} on his raised left middle finger with bare right hand, jagged green fractures spiderwebbing across the straining barrier wall.</action_layer>
+  <action_layer>Across the cracked basalt floor under overcast daylight, @{Ironspire Vanguard Cadets} positioned along opposite outer flanks at frame left fire paired glowing crimson mana-bolt volleys straight into the trembling translucent emerald hexagonal mana-light barrier projected by @{Gideon Sterling} at frame right wearing @{Aegis Tortoise Bulwark Ring} on his raised left hand with bare right hand, jagged green fractures spiderwebbing across the straining barrier wall.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -191,7 +191,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{B-Rank Iron-Maw Rift Hound} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Timed cleanly with that cross-fire barrage, the remaining Iron-Maw hound slips past Freya's extended silver rapier and lunges straight at Gideon! Heavy iron jaws crunch onto his cracked green barrier, spiderwebbing deep widening fractures straight through the failing wall.</narrative_sync>
-  <action_layer>Across the cracked basalt floor under overcast colosseum daylight: at far left @{Freya Ashworth} lunges mid-stride holding @{Ashworth Silver Rapier} extended in right hand and @{Ashworth Rune-Buckler} strapped to left forearm; at center @{B-Rank Iron-Maw Rift Hound} slips past her reach clamping heavy iron jaws onto a deeply fractured translucent emerald hexagonal mana-light barrier; at far right @{Gideon Sterling} braces hard wearing @{Aegis Tortoise Bulwark Ring} on his left middle finger with bare right hand.</action_layer>
+  <action_layer>Across the cracked basalt floor under overcast colosseum daylight: at far left @{Freya Ashworth} lunges mid-stride holding @{Ashworth Silver Rapier} extended in right hand and @{Ashworth Rune-Buckler} strapped to left forearm; at center @{B-Rank Iron-Maw Rift Hound} slips past her reach clamping heavy iron jaws onto a deeply fractured translucent emerald hexagonal mana-light barrier; at far right @{Gideon Sterling} braces hard wearing @{Aegis Tortoise Bulwark Ring} on his left hand with bare right hand.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -203,7 +203,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Gideon Sterling} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Gideon's emerald shield explodes into fading green sparks under the double pincer, knocking him sprawling hard onto scarred colosseum stone. With his guard shattered completely, the armored hound coils right above his chest for a lethal claw strike.</narrative_sync>
-  <action_layer>Sprawled backward on the cracked basalt floor under cool grey sky, @{Gideon Sterling} wearing @{Aegis Tortoise Bulwark Ring} on his left middle finger with bare right hand lies fallen grounded directly on floor, zero chairs, zero elevated seating, beneath his translucent emerald hexagonal mana-light barrier dissolving into bright glowing sparks while @{B-Rank Iron-Maw Rift Hound} coils directly above his chest with raised razor slate foreclaws.</action_layer>
+  <action_layer>Sprawled backward on the cracked basalt floor under cool grey sky, @{Gideon Sterling} wearing @{Aegis Tortoise Bulwark Ring} on his left hand with bare right hand lies fallen grounded directly on floor, zero chairs, zero elevated seating, beneath his translucent emerald hexagonal mana-light barrier dissolving into bright glowing sparks while @{B-Rank Iron-Maw Rift Hound} coils directly above his chest with raised razor slate foreclaws.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -227,7 +227,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Planted low beside fallen Gideon as the flash blinds the beast's lunge, Ronan hooks Gideon's coat collar firmly in his left hand. With forty-three agility, he yanks his teammate sideways clear of the snapping steel jaws!</narrative_sync>
-  <action_layer>Wide dynamic rescue across cracked basalt floor: @{B-Rank Iron-Maw Rift Hound} recoils at far left across open stone while @{Ronan Hale} and @{Gideon Sterling} pair directly adjacent on the right side, @{Ronan Hale} holding ONE single @{Arcane Fang Dagger} in right hand (zero second dagger) while his bare left hand visibly grips the back collar of @{Gideon Sterling}'s white noble coat to yank him sideways clear across the floor as @{Gideon Sterling} wears @{Aegis Tortoise Bulwark Ring} on his left middle finger (bare right hand).</action_layer>
+  <action_layer>Wide dynamic rescue across cracked basalt floor: @{B-Rank Iron-Maw Rift Hound} recoils at far left across open stone while @{Ronan Hale} and @{Gideon Sterling} pair directly adjacent on the right side, @{Ronan Hale} holding ONE single @{Arcane Fang Dagger} in right hand (zero second dagger) while his bare left hand visibly grips the back collar of @{Gideon Sterling}'s white noble coat to yank him sideways clear across the floor as @{Gideon Sterling} wears @{Aegis Tortoise Bulwark Ring} on his left hand (bare right hand).</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -239,7 +239,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Commander Kaelen Vance} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Reading Ronan's desperate rescue sprint without missing a beat, Kaelen charges straight through the dust behind his massive bastion shield! Towering dark iron slams bone-jarringly straight into Ronan's twisted guard the instant Gideon slides safely out of reach.</narrative_sync>
-  <action_layer>Through swirling stone dust across the cracked basalt floor under cool grey sky: at far left @{Commander Kaelen Vance} charges at full momentum slamming @{Aegis Ironclad Bastion Shield} braced firmly across his iron-plated left hand and arm straight into center; at center @{Ronan Hale} braces against the impact holding ONE single compact dark-obsidian crimson-edged gold-rune @{Arcane Fang Dagger} strictly in right hand with completely bare empty open left palm held out (zero second dagger, zero weapon in left hand); at far right @{Gideon Sterling} wearing @{Aegis Tortoise Bulwark Ring} on his left middle finger skids safely clear across the stone.</action_layer>
+  <action_layer>Through swirling stone dust across the cracked basalt floor under cool grey sky: at far left @{Commander Kaelen Vance} charges at full momentum slamming @{Aegis Ironclad Bastion Shield} braced firmly across his iron-plated left hand and arm straight into center; at center @{Ronan Hale} braces against the impact holding ONE single compact dark-obsidian crimson-edged gold-rune @{Arcane Fang Dagger} strictly in right hand with completely bare empty open left palm held out (zero second dagger, zero weapon in left hand); at far right @{Gideon Sterling} wearing @{Aegis Tortoise Bulwark Ring} on his left hand skids safely clear across the stone.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -275,7 +275,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Sliding behind a cracked stone barrier pillar with dark crimson staining his torn right shoulder, Ronan flashes open his dark status panel. Two hundred ten health, two hundred forty-eight mana, and zero out of four stacks stare starkly back.</narrative_sync>
-  <action_layer>Medium single-character shot of @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve, holding ONE single @{Arcane Fang Dagger} in right hand with bare open left hand (zero second dagger), flat front-facing rectangular @{System HUD Panel} with straight borders, borderless header and zero panel title label floating right over cracked basalt floor.</action_layer>
+  <action_layer>Medium single-character shot of @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve, holding ONE single @{Arcane Fang Dagger} in right hand with bare open left hand (zero second dagger), flat front-facing rectangular @{System HUD Panel} floating right over cracked basalt floor with crisp gold typography preserving the exact slash in HP 210/370 and MP 248/296 (borderless header, zero panel title label).</action_layer>
   <hud_text>LV 26 | HP 210/370 | MP 248/296 | RESONANCE 0/4</hud_text>
   <prompt>
   </prompt>
@@ -288,7 +288,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Freya Ashworth} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Freya dashes across the inner lane, angling her rune-buckler to parry incoming cadet bolts while Gideon scrambles quickly back onto his boots. That fleeting shield cover buys Ronan three precious heartbeats behind the scarred stone pillar as bolts chip limestone.</narrative_sync>
-  <action_layer>Across the inner lane of the cracked basalt floor under overcast colosseum daylight: at far left @{Gideon Sterling} wearing @{Aegis Tortoise Bulwark Ring} on his left middle finger pushes rapidly upright onto his boots beside a chipped stone pillar; at center @{Freya Ashworth} dashes laterally angling @{Ashworth Rune-Buckler} on her left forearm to deflect incoming crimson mana bolts while holding @{Ashworth Silver Rapier} in right hand; at far right @{Ironspire Vanguard Cadets} advance firing crisp crimson mana-bolt volleys.</action_layer>
+  <action_layer>Across the inner lane of the cracked basalt floor under overcast colosseum daylight: at far left @{Gideon Sterling} wearing @{Aegis Tortoise Bulwark Ring} on his left hand pushes rapidly upright onto his boots beside a chipped stone pillar; at center @{Freya Ashworth} dashes laterally angling @{Ashworth Rune-Buckler} on her left forearm to deflect incoming crimson mana bolts while holding @{Ashworth Silver Rapier} in right hand; at far right @{Ironspire Vanguard Cadets} advance firing crisp crimson mana-bolt volleys.</action_layer>
   <prompt>
   </prompt>
 </scene>

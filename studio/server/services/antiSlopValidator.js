@@ -861,18 +861,23 @@ export class AntiSlopValidator {
           const overriddenEntityDna = worldState?.timeline_overrides
             ? PromptDnaCompiler.applyEntityTimelineOverride(ent.dna, ent.id, sceneNum, worldState.timeline_overrides).block
             : ent.dna
-          const isCombatPruned = ent.kind === 'character' && !/\b(?:wide|full[- ]body|establishing)\b/i.test(scene.lens || '') &&
+          const isCombatPruned = ent.kind === 'character' && !(/(?<!medium-)\b(?:wide|full[- ]body|establishing)\b/i.test(scene.lens || '')) &&
             (scene.tier === 'C' || (scriptStagingHeaders.get(scene.id)?.stage || '').toLowerCase() === 'combat' || (scriptStagingHeaders.get(scene.id)?.cast?.length || 0) >= 2)
-          const stripLowerBody = s => String(s || '').split(/,\s*/).filter(p => !PromptDnaCompiler.COMBAT_PRUNE_RE.test(p)).map(p => p.replace(/\b\d+-year-old\s+/gi, '').trim()).filter(Boolean).join(', ')
+          const stripLowerBody = s => PromptDnaCompiler.stripBioTitlePrefix(String(s || '').split(/,\s*/).filter(p => !PromptDnaCompiler.COMBAT_PRUNE_RE.test(p)).map(p => p.replace(/\b\d+-year-old\s+/gi, '').trim()).filter(Boolean).join(', '))
+          const strippedEntDna = PromptDnaCompiler.stripBioTitlePrefix(ent.dna)
+          const strippedOvDna = PromptDnaCompiler.stripBioTitlePrefix(overriddenEntityDna)
+          const strippedCsDna = ent.combat_silhouette_dna ? PromptDnaCompiler.stripBioTitlePrefix(ent.combat_silhouette_dna) : ''
           const hasExactDna = scene.prompt.includes(ent.dna) || scene.prompt.includes(overriddenEntityDna) ||
-            (isCombatPruned && (scene.prompt.includes(stripLowerBody(ent.dna)) || scene.prompt.includes(stripLowerBody(overriddenEntityDna)) || (ent.combat_silhouette_dna && scene.prompt.includes(ent.combat_silhouette_dna))))
+            (strippedEntDna && scene.prompt.includes(strippedEntDna)) ||
+            (strippedOvDna && scene.prompt.includes(strippedOvDna)) ||
+            (isCombatPruned && (scene.prompt.includes(stripLowerBody(ent.dna)) || scene.prompt.includes(stripLowerBody(overriddenEntityDna)) || (ent.combat_silhouette_dna && scene.prompt.includes(ent.combat_silhouette_dna)) || (strippedCsDna && scene.prompt.includes(strippedCsDna))))
           const hasValidHash =
             !scene.dnaHashes?.[ent.id] || scene.dnaHashes[ent.id] === expectedCompiled.dnaHash
           if (!hasExactDna || !hasValidHash) {
             g07Fails.push(scene.id)
             break
           }
-          const skipOutfitVerbatim = isCombatPruned && ent.combat_silhouette_dna && scene.prompt.includes(ent.combat_silhouette_dna)
+          const skipOutfitVerbatim = isCombatPruned && ((ent.combat_silhouette_dna && scene.prompt.includes(ent.combat_silhouette_dna)) || (strippedCsDna && scene.prompt.includes(strippedCsDna)))
           if (ent.kind === 'character' && !skipOutfitVerbatim && ent.outfits && Object.keys(ent.outfits).length > 0) {
             const anyRegisteredOutfitPresent = Object.values(ent.outfits).some(outfitStr => {
               const overriddenOut = worldState?.timeline_overrides
@@ -1070,12 +1075,16 @@ export class AntiSlopValidator {
               if (ovPropAnchor) freeText = freeText.replaceAll(ovPropAnchor, ' ')
             }
           }
-          const stripLowerForG10 = s => String(s || '').split(/,\s*/).filter(p => !PromptDnaCompiler.COMBAT_PRUNE_RE.test(p)).map(p => p.replace(/\b\d+-year-old\s+/gi, '').trim()).filter(Boolean).join(', ')
+          const stripLowerForG10 = s => PromptDnaCompiler.stripBioTitlePrefix(String(s || '').split(/,\s*/).filter(p => !PromptDnaCompiler.COMBAT_PRUNE_RE.test(p)).map(p => p.replace(/\b\d+-year-old\s+/gi, '').trim()).filter(Boolean).join(', '))
           if (ent.combat_silhouette_dna) {
             freeText = freeText.replaceAll(ent.combat_silhouette_dna, ' ')
+            const strippedCs = PromptDnaCompiler.stripBioTitlePrefix(ent.combat_silhouette_dna)
+            if (strippedCs) freeText = freeText.replaceAll(strippedCs, ' ')
           }
           if (ent.dna) {
             freeText = freeText.replaceAll(ent.dna, ' ')
+            const strippedDna = PromptDnaCompiler.stripBioTitlePrefix(ent.dna)
+            if (strippedDna) freeText = freeText.replaceAll(strippedDna, ' ')
             freeText = freeText.replaceAll(stripLowerForG10(ent.dna), ' ')
             if (worldState?.timeline_overrides) {
               const ovDna = PromptDnaCompiler.applyEntityTimelineOverride(ent.dna, ent.id, sNumForG10, worldState.timeline_overrides).block
@@ -3014,7 +3023,7 @@ export class AntiSlopValidator {
       `Dual-world entity/zone layer mismatch detected pre-merge`
     )
 
-    // G47: Diffusion Weapon-Silhouette, Gesture & Bio-Box Poison Guard (Blocks double-edged/middle-finger/butt-cap/age-bio caption leaks)
+    // G47: Diffusion Weapon-Silhouette, Gesture & Bio-Box Poison Guard (Blocks double-edged/middle-finger/butt-cap/age-bio/role-title caption leaks)
     const g47Fails = []
     for (const scene of matrixScenes) {
       const scanText = `${scene.actionLayer || ''} ${scene.prompt || ''}`
@@ -3030,13 +3039,24 @@ export class AntiSlopValidator {
       if ((scene.charRefs || []).length >= 3 && /\b\d{1,2}-year-old\b/i.test(scene.prompt || '')) {
         g47Fails.push(`${scene.id} (numeric age-bio "<N>-year-old" in multi-cast prompt triggers white character-sheet caption boxes)`)
       }
+      if ((scene.charRefs || []).length >= 2) {
+        const promptStr = String(scene.prompt || '')
+        const layer2Slice = promptStr.split(/Spatial Enclosure:/i)[0] || ''
+        const titleMatches = [...layer2Slice.matchAll(/@\{[^}]+\},\s*([^,;().]+),/g)]
+        for (const tm of titleMatches) {
+          const clause = tm[1].trim()
+          if (PromptDnaCompiler.BIO_ROLE_TITLE_RE.test(clause) && !PromptDnaCompiler.BIO_VISUAL_KEEP_RE.test(clause)) {
+            g47Fails.push(`${scene.id} (non-visual bio title "${clause}" after @{Name}, triggers white character-sheet caption boxes)`)
+          }
+        }
+      }
     }
     recordGate(
       'G47_diffusion_weapon_and_caption_guard',
       'G47: Diffusion Weapon-Silhouette, Gesture & Bio-Box Guard',
       g47Fails,
-      `Zero double-edged, middle-finger, butt-cap, or multi-cast age-bio caption-box triggers detected.`,
-      `Diffusion weapon-silhouette, inappropriate finger-gesture, or white caption-box trigger detected`
+      `Zero double-edged, middle-finger, butt-cap, or multi-cast bio-title caption-box triggers detected.`,
+      `Diffusion weapon-silhouette, finger-gesture, or white caption-box trigger detected`
     )
 
     // D-01: Cryptographic Dispatch Manifest Verification

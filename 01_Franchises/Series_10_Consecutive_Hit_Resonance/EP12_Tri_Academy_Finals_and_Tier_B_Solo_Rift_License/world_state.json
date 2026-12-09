@@ -1,0 +1,360 @@
+{
+  "episodeId": "EP12_Tri_Academy_Finals_and_Tier_B_Solo_Rift_License",
+  "franchiseId": "Series_10_Consecutive_Hit_Resonance",
+  "generatedAt": "2026-12-09T16:59:20.450Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "ronan_hale": "fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dark leather waist belt, polished black combat boots",
+    "freya_ashworth": "tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots",
+    "gideon_sterling": "tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots",
+    "captain_soren_valen": "crisp cream-and-crimson-gold Solaris Academy combat surcoat with high collar over charcoal steel breastplate, crimson shoulder mantle, dark charcoal gauntlets, dark charcoal trousers, armored dark-steel boots",
+    "julian_mercer": "ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots",
+    "isolde_mercer": "deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash",
+    "bramwell_cole": "tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots",
+    "champion_valerius_thorne": "white-ivory-and-obsidian A-Rank Deflection Cuirass inlaid with glowing gold hexagonal seams, layered pauldrons, royal-crimson-lined white cape, dark charcoal greaves"
+  },
+  "held_props": {
+    "arcane_fang_dagger": {
+      "canonical_name": "Arcane Fang Dagger",
+      "container": null,
+      "visual_form": "ONE solitary compact 25cm matte dark-charcoal straight triangular single-pointed dagger with subtle muted dark-crimson bevel trim along straight blade edges, carved pale-gold rune groove down center, short curved dark-iron crossguard, black leather-wrapped grip, and rounded dark-iron pommel, single item only, sharp black ink linework, textless artwork, clean neutral light-gray studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_tortoise_bulwark_ring": {
+      "canonical_name": "Aegis Tortoise Bulwark Ring",
+      "container": null,
+      "visual_form": "single slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes, solitary single ring only, zero turnaround sheets, zero multiple views, zero duplicate rings, zero floating oversized rings, zero gauntlets, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, sharp black ink linework, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashworth_silver_rapier": {
+      "canonical_name": "Ashworth Silver Rapier",
+      "container": null,
+      "visual_form": "ONE solitary slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller along the spine, charcoal leather-wrapped grip, and rounded silver pommel, single item only, zero duplicate swords, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashworth_rune_buckler": {
+      "canonical_name": "Ashworth Rune-Buckler",
+      "container": null,
+      "visual_form": "ONE solitary compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and central raised steel boss, single item only, zero duplicate shields, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_deflection_war_glaive": {
+      "canonical_name": "Aegis Deflection War-Glaive",
+      "container": null,
+      "visual_form": "ONE solitary 2.1-meter forged white-gold-and-obsidian Imperial war-glaive displayed diagonally on a clean neutral light-gray studio background, single sweeping curved ivory-silver glaive blade at the top with a glowing gold hexagonal kinetic-rune fuller along the spine, angled gold deflection cross-collar below the blade, long wrapped dark-obsidian shaft, pointed bronze-gold butt-cap, strictly ONE single object only, zero turnaround sheets, zero multiple angles, zero duplicate weapons, zero hands, zero humans, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "imperial_tier_b_solo_rift_license": {
+      "canonical_name": "Imperial Tier-B Solo Rift License",
+      "container": null,
+      "visual_form": "ONE solitary hexagonal brushed-platinum-and-obsidian imperial metal crest medallion plaque centered on a clean neutral light-gray studio background, raised crimson-ruby crown-and-crossed-daggers geometric emblem and twin glowing gold filigree borders, strictly ONE single object only, zero turnaround sheets, zero multiple angles, zero hands, zero text, zero numbers, zero letters, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_001",
+      "to_scene": "IMG_002",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_013",
+      "to_scene": "IMG_014",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_015",
+      "to_scene": "IMG_016",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_016",
+      "to_scene": "IMG_018",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_019",
+      "to_scene": "IMG_025",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_020",
+      "to_scene": "IMG_025",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_027",
+      "to_scene": "IMG_034",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_029",
+      "to_scene": "IMG_036",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_035",
+      "to_scene": "IMG_036",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_039",
+      "to_scene": "IMG_042",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_042",
+      "to_scene": "IMG_044",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_044",
+      "to_scene": "IMG_045",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_044",
+      "to_scene": "IMG_045",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_045",
+      "to_scene": "IMG_046",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_050",
+      "to_scene": "IMG_052",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_050",
+      "to_scene": "IMG_052",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_053",
+      "to_scene": "IMG_058",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_057",
+      "to_scene": "IMG_058",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_056",
+      "to_scene": "IMG_059",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_060",
+      "to_scene": "IMG_064",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_066",
+      "to_scene": "IMG_068",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_062",
+      "to_scene": "IMG_069",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_077",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_075",
+      "to_scene": "IMG_077",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_079",
+      "to_scene": "IMG_081",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_080",
+      "to_scene": "IMG_082",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_084",
+      "to_scene": "IMG_086",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_085",
+      "to_scene": "IMG_086",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_088",
+      "to_scene": "IMG_098",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_089",
+      "to_scene": "IMG_098",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_100",
+      "to_scene": "IMG_105",
+      "holder_id": "champion_valerius_thorne",
+      "prop_token": "@{Aegis Deflection War-Glaive}"
+    },
+    {
+      "from_scene": "IMG_100",
+      "to_scene": "IMG_108",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_113",
+      "to_scene": "IMG_114",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Imperial Tier-B Solo Rift License}"
+    },
+    {
+      "from_scene": "IMG_113",
+      "to_scene": "IMG_114",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 1,
+        "to_scene": 33,
+        "state": "torn_left_sleeve_rib_slash",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping, torn jagged left uniform sleeve slashed open above wrist, and diagonal scorched tear across left lower jacket ribs",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 34,
+        "to_scene": 57,
+        "state": "torn_left_sleeve_bruised_forearm",
+        "dna_append": "with intact deep-navy right sleeve, torn jagged left sleeve, and scuffed bruised right forearm",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 58,
+        "to_scene": 120,
+        "state": "torn_left_sleeve_bruised_forearm_shoulder_slash",
+        "dna_append": "with intact deep-navy right sleeve, torn jagged left sleeve, bruised right forearm, and slashed crimson-stained shoulder collar",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "champion_valerius_thorne",
+        "from_scene": 76,
+        "to_scene": 79,
+        "state": "cracked_deflection_pauldron",
+        "dna_append": "spiderwebbed glowing gold fractures across the left white-ivory deflection pauldron and scorched chestplate seam while right pauldron remains intact",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "champion_valerius_thorne",
+        "from_scene": 80,
+        "to_scene": 80,
+        "state": "cracked_deflection_pauldron",
+        "dna_append": "spiderwebbed glowing gold fractures across the left white-ivory deflection pauldron and scorched chestplate seam while right pauldron remains intact",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "champion_valerius_thorne",
+        "from_scene": 81,
+        "to_scene": 102,
+        "state": "cracked_deflection_pauldron",
+        "dna_append": "spiderwebbed glowing gold fractures across the left white-ivory deflection pauldron and scorched chestplate seam while right pauldron remains intact",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "champion_valerius_thorne",
+        "from_scene": 103,
+        "to_scene": 120,
+        "state": "shattered_deflection_plate",
+        "dna_append": "shattered jagged white-ivory deflection chestplate revealing dark charcoal gambeson beneath, cracked gold hexagonal seams venting sparks, and tattered royal-crimson cape hem",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

@@ -11,10 +11,10 @@
       "placement": "handheld",
       "owner": "ronan_hale",
       "description": "Slender dark-steel short single-edge spell-dagger with carved runic fuller, black leather handle, blunt steel butt-cap, and crimson-gold resonance edge (canonical solitary plate; dual-wielded as one per hand).",
-      "dna": "ONE solitary compact 25cm dark-obsidian symmetrical double-edged spell-dagger with glowing crimson-red blade edges, glowing gold rune-inscribed central fuller, curved dark-iron crossguard, black leather-wrapped grip, and rounded dark-iron pommel, single item only, sharp black ink linework, textless artwork",
-      "dna_prompt_anchor": "@{Arcane Fang Dagger}, compact 25cm dark-obsidian double-edged dagger with glowing crimson blade edges, gold rune fuller, curved dark-iron crossguard, black leather grip",
-      "visual_dna": "ONE solitary compact 25cm dark-obsidian symmetrical double-edged spell-dagger with glowing crimson-red blade edges, glowing gold rune-inscribed central fuller, curved dark-iron crossguard, black leather-wrapped grip, and rounded dark-iron pommel, single item only, sharp black ink linework, textless artwork, clean neutral light-gray studio background",
-      "scene_anchor": "25cm dark-obsidian double-edged dagger, glowing crimson edges, gold rune fuller, curved dark-iron crossguard, black grip",
+      "dna": "ONE solitary compact 25cm matte dark-charcoal straight triangular single-pointed dagger with subtle muted dark-crimson bevel trim along straight blade edges, carved pale-gold rune groove down center, short curved dark-iron crossguard, black leather-wrapped grip, and rounded dark-iron pommel, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Arcane Fang Dagger}, 25cm matte dark-charcoal straight triangular dagger, subtle muted crimson bevel trim, carved rune groove, short curved dark-iron crossguard, black leather grip",
+      "visual_dna": "ONE solitary compact 25cm matte dark-charcoal straight triangular single-pointed dagger with subtle muted dark-crimson bevel trim along straight blade edges, carved pale-gold rune groove down center, short curved dark-iron crossguard, black leather-wrapped grip, and rounded dark-iron pommel, single item only, sharp black ink linework, textless artwork, clean neutral light-gray studio background",
+      "scene_anchor": "25cm matte charcoal straight dagger, muted crimson bevel, rune groove, dark-iron crossguard, black grip",
       "negative_guard": "single forward blade tip only, bare rounded steel pommel cap behind pinky",
       "generationPrompt": "2D Korean manhwa webtoon art style, sharp black ink linework, vibrant high-contrast cel shading, horizontal 16:9 widescreen, clean neutral light-gray studio background. Single centered item showcase of ONE solitary slender dark-steel short single-edge combat dagger with carved runic fuller, small crossguard, black leather-wrapped handle, rounded blunt steel butt-cap, and subtle crimson-gold rune edge. Solitary single dagger only, zero second dagger, zero turnaround sheets, zero multiple angles, zero double-ended blades, zero hands, pure 100% textless artwork, no speech bubbles, no watermarks, no photorealistic 3D CGI.",
       "reference_plate": "09_Item_Arcane_Fang_Twin_Daggers.jpg",
@@ -28,7 +28,10 @@
         "EP06",
         "EP07",
         "EP08",
-        "EP09"
+        "EP09",
+        "EP10",
+        "EP11",
+        "EP12"
       ]
     },
     {
@@ -59,17 +62,20 @@
       "category": "Artifacts",
       "placement": "handheld",
       "owner": "@{Gideon Sterling}",
-      "description": "Gold-and-emerald C-Rank heirloom signet ring worn singly on left middle finger projecting hexagonal translucent green mana-light barrier facets.",
+      "description": "Gold-and-emerald C-Rank heirloom signet ring worn singly on left ring finger projecting hexagonal translucent green mana-light barrier facets.",
       "dna": "single slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes, solitary single ring only, zero turnaround sheets, zero multiple views, zero duplicate rings, zero gauntlets, zero hands, clean neutral light-gray studio background, textless artwork",
-      "dna_prompt_anchor": "@{Aegis Tortoise Bulwark Ring}, single slim forged gold signet ring on left middle finger only, bare right hand, zero duplicate rings, zero floating oversized rings, zero gauntlets, projecting a translucent green mana-light hexagonal barrier, zero red or orange barrier",
+      "dna_prompt_anchor": "@{Aegis Tortoise Bulwark Ring}, single slim forged gold signet ring on left ring finger only, bare right hand, zero duplicate rings, zero floating oversized rings, zero gauntlets, projecting a translucent green mana-light hexagonal barrier, zero red or orange barrier",
       "visual_dna": "single slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes, solitary single ring only, zero turnaround sheets, zero multiple views, zero duplicate rings, zero floating oversized rings, zero gauntlets, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
-      "scene_anchor": "single slim gold signet ring with tiny emerald stone on left middle finger, bare knuckles and bare right hand",
-      "negative_guard": "single ring on left middle finger only, all other fingers bare, bare right hand, zero gauntlets, zero armored gloves, zero bracers, zero duplicate rings, zero floating rings",
+      "scene_anchor": "single slim gold signet ring with tiny emerald stone on left ring finger, bare knuckles and bare right hand",
+      "negative_guard": "single ring on left ring finger only, all other fingers bare, bare right hand, zero gauntlets, zero armored gloves, zero bracers, zero duplicate rings, zero floating rings",
       "generationPrompt": "2D Korean manhwa webtoon art style, sharp black ink linework, vibrant high-contrast cel shading, horizontal 16:9 widescreen, clean neutral light-gray studio background. Single centered close-up item showcase of ONE slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes. Solitary single ring only, zero turnaround sheets, zero multiple angles, zero duplicate rings, zero floating oversized rings, zero gauntlets, zero gloves, zero hands, pure 100% textless artwork, no speech bubbles, no watermarks, no photorealistic 3D CGI.",
       "reference_plate": "11_Item_Aegis_Tortoise_Bulwark_Ring.jpg",
       "hasPlate": true,
       "episodes": [
-        "EP01"
+        "EP01",
+        "EP10",
+        "EP11",
+        "EP12"
       ]
     },
     {
@@ -96,7 +102,10 @@
         "EP05",
         "EP06",
         "EP07",
-        "EP08"
+        "EP08",
+        "EP10",
+        "EP11",
+        "EP12"
       ]
     },
     {
@@ -119,7 +128,10 @@
       "hasPlate": true,
       "episodes": [
         "EP05",
-        "EP06"
+        "EP06",
+        "EP10",
+        "EP11",
+        "EP12"
       ]
     },
     {
@@ -142,7 +154,10 @@
       "hasPlate": true,
       "episodes": [
         "EP05",
-        "EP06"
+        "EP06",
+        "EP10",
+        "EP11",
+        "EP12"
       ]
     },
     {
@@ -273,7 +288,8 @@
       "description": "Official Imperial Tier-C Solo Rift License crest awarded to Ronan Hale after turning in his Frontier Writ telemetry.",
       "plate": "character_vault/30_Item_Imperial_Tier_C_Solo_Rift_License.jpg",
       "episodes": [
-        "EP08"
+        "EP08",
+        "EP12"
       ],
       "type": "Prop",
       "category": "Props",
@@ -374,18 +390,219 @@
         "Frontier Colosseum",
         "Tournament Colosseum"
       ],
-      "dna": "Grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight.",
-      "dna_prompt_anchor": "Grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight.",
-      "visual_dna": "Grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight.",
-      "scene_anchor": "open-air basalt Tri-Academy Colosseum arena, glowing barrier pylons, stepped stone tiers, indigo-crimson-gold banners",
+      "dna": "Ground-level eye-level view standing directly on the vast flat cracked dark-basalt combat floor inside the Tri-Academy Frontier Colosseum, tall weathered stone stadium walls and rising stepped spectator tiers towering around the perimeter, glowing brass-and-quartz barrier pylons standing at human scale along the edge, indigo crimson and gold banners hanging along the upper wall under overcast daylight.",
+      "dna_prompt_anchor": "Ground-level eye-level view standing directly on the vast flat cracked dark-basalt combat floor inside the Tri-Academy Frontier Colosseum, tall weathered stone stadium walls and rising stepped spectator tiers towering around the perimeter, glowing brass-and-quartz barrier pylons standing at human scale along the edge, indigo crimson and gold banners hanging along the upper wall under overcast daylight.",
+      "visual_dna": "Ground-level eye-level view standing directly on the vast flat cracked dark-basalt combat floor inside the Tri-Academy Frontier Colosseum, tall weathered stone stadium walls and rising stepped spectator tiers towering around the perimeter, glowing brass-and-quartz barrier pylons standing at human scale along the edge, indigo crimson and gold banners hanging along the upper wall under overcast daylight.",
+      "scene_anchor": "ground-level cracked basalt arena floor, towering stone stadium walls, brass pylons, colored banners",
       "description": "Grand open-air circular tournament colosseum hosting the Tri-Academy Frontier Gauntlet.",
       "plate": "vault/tri_academy_frontier_colosseum.jpg",
       "episodes": [
-        "EP09"
+        "EP09",
+        "EP10"
       ],
       "type": "Location",
       "category": "Locations",
       "reference_plate": "tri_academy_frontier_colosseum.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "spatial_blink_stone",
+      "name": "Spatial Blink Stone",
+      "token": "@{Spatial Blink Stone}",
+      "flowName": "Spatial Blink Stone",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "stationary",
+      "aliases": [
+        "Spatial Blink Stone",
+        "Blink Stone",
+        "Spatial Anchor"
+      ],
+      "dna": "single solitary faceted dark-obsidian octagonal runestone polyhedron etched with glowing cyan angular runes, mounted on a low carved silver-slate octagonal pedestal base, encircled by concentric horizontal glowing cyan spatial displacement rings, solitary single object only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Spatial Blink Stone}, faceted dark-obsidian octagonal runestone etched with glowing cyan runes on carved silver-slate pedestal with concentric cyan rings",
+      "visual_dna": "single solitary faceted dark-obsidian octagonal runestone polyhedron etched with glowing cyan angular runes, mounted on a low carved silver-slate octagonal pedestal base, encircled by concentric horizontal glowing cyan spatial displacement rings, solitary single object only, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading, textless artwork",
+      "scene_anchor": "faceted dark-obsidian octagonal runestone with glowing cyan runes on carved silver-slate pedestal, concentric cyan spatial rings",
+      "negative_guard": "single solitary octagonal runestone on pedestal only, zero hands, zero humans, zero duplicate stones",
+      "description": "Faceted cyan-and-obsidian octagonal runestone pylon anchor inside the Mirror-Ward Arena powering blinking wards and decoy projections.",
+      "plate": "character_vault/21_Item_Spatial_Blink_Stone.jpg",
+      "episodes": [
+        "EP10"
+      ],
+      "type": "Apparatus",
+      "category": "Props",
+      "reference_plate": "21_Item_Spatial_Blink_Stone.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "mirror_ward_arena",
+      "name": "Mirror-Ward Arena",
+      "token": "@{Mirror-Ward Arena}",
+      "flowName": "Mirror-Ward Arena",
+      "kind": "location",
+      "isAnimate": false,
+      "placement": "stationary",
+      "aliases": [
+        "Mirror-Ward Arena",
+        "Mirror-Construct Arena",
+        "Mirror Arena"
+      ],
+      "dna": "Ground-level eye-level view standing directly on the wide flat octagonal silver-slate and iridescent mirrored-quartz combat floor inside the Mirror-Ward Arena, tall runescribed obsidian-and-cyan spatial evasion pylons ringing the perimeter, arched stone colonnades with elevated Student Council observation balconies and hanging silver crest banners, ornate cyan-lit overhead mana chandeliers, pale dawn skylight slits.",
+      "dna_prompt_anchor": "Ground-level eye-level view standing directly on the wide flat octagonal silver-slate and iridescent mirrored-quartz combat floor inside the Mirror-Ward Arena, tall runescribed obsidian-and-cyan spatial evasion pylons ringing the perimeter, arched stone colonnades with elevated Student Council observation balconies, ornate cyan-lit overhead mana chandeliers.",
+      "visual_dna": "Ground-level eye-level view standing directly on the wide flat octagonal silver-slate and iridescent mirrored-quartz combat floor inside the Mirror-Ward Arena, tall runescribed obsidian-and-cyan spatial evasion pylons ringing the perimeter, arched stone colonnades with elevated Student Council observation balconies, ornate cyan-lit overhead mana chandeliers, pure environment with zero characters, textless artwork.",
+      "scene_anchor": "octagonal silver-slate and mirrored-quartz arena floor, cyan runescribed pylons, elevated balconies, cyan mana chandeliers",
+      "description": "Closed octagonal silver-slate and mirrored-quartz dueling chamber ringed by runescribed spatial evasion pylons and elevated Student Council observation balconies.",
+      "plate": "vault/mirror_ward_arena.jpg",
+      "episodes": [
+        "EP10",
+        "EP11"
+      ],
+      "type": "Location",
+      "category": "Locations",
+      "reference_plate": "mirror_ward_arena.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "prism_scepter_of_refraction",
+      "name": "Prism Scepter of Refraction",
+      "token": "@{Prism Scepter of Refraction}",
+      "flowName": "Prism Scepter of Refraction",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "handheld",
+      "owner": "tactician_cassian_vale",
+      "aliases": [
+        "Prism Scepter of Refraction",
+        "Prism Scepter",
+        "Refraction Scepter"
+      ],
+      "dna": "ONE solitary slender 1.1-meter gilded-steel-and-obsidian tactician scepter topped with a faceted octagonal glowing cyan prism crystal set inside delicate gold-and-slate prongs, dark leather-wrapped mid-shaft grip, pointed dark-iron finial tip, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Prism Scepter of Refraction}, slender 1.1-meter gilded-steel-and-obsidian scepter topped with faceted octagonal glowing cyan prism crystal, dark leather grip",
+      "visual_dna": "ONE solitary slender 1.1-meter gilded-steel-and-obsidian tactician scepter displayed diagonally on a clean neutral light-gray studio background, topped with a faceted octagonal glowing cyan prism crystal held inside delicate gold-and-slate prongs, dark leather-wrapped grip along the mid-shaft, pointed dark-iron finial tip, strictly ONE single object only, zero turnaround sheets, zero multiple angles, zero duplicate scepters, zero hands, zero humans, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "scene_anchor": "slender gilded-steel-and-obsidian scepter with faceted octagonal glowing cyan prism crystal head, dark leather grip",
+      "negative_guard": "single solitary scepter only, zero swords, zero duplicate scepters, zero extra blades",
+      "description": "Slender gilded-steel-and-obsidian arcane tactician scepter with a faceted cyan prism head wielded by Tactician Cassian Vale to project mirror-decoy wards.",
+      "plate": "character_vault/36_Item_Prism_Scepter_of_Refraction.jpg",
+      "episodes": [
+        "EP10"
+      ],
+      "type": "Weapon",
+      "category": "Weapons",
+      "reference_plate": "36_Item_Prism_Scepter_of_Refraction.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "crimson_conduit_abyss",
+      "name": "Crimson Conduit Abyss",
+      "token": "@{Crimson Conduit Abyss}",
+      "flowName": "Crimson Conduit Abyss",
+      "kind": "location",
+      "isAnimate": false,
+      "placement": "stationary",
+      "aliases": [
+        "Crimson Conduit Abyss",
+        "Semifinal Rift Gauntlet",
+        "Conduit Abyss"
+      ],
+      "dna": "Ground-level eye-level view standing directly on the vast flat cracked dark-basalt combat bridge-plaza inside the subterranean Crimson Conduit Abyss, towering jagged volcanic-obsidian canyon spires rising around the perimeter, thick pulsing crimson-violet abyssal rift conduits snaking across the stone walls, glowing magma-crimson floor fractures, and broken iron rift collar rings overhead in subterranean crimson-violet gloom.",
+      "dna_prompt_anchor": "Ground-level eye-level view standing directly on the wide flat cracked dark-basalt bridge-plaza inside the subterranean Crimson Conduit Abyss, jagged volcanic-obsidian spires, pulsing crimson-violet rift conduits, glowing magma-crimson floor cracks.",
+      "visual_dna": "horizontal 16:9 widescreen full-bleed landscape, human eye-level ground-floor camera standing directly on the wide flat cracked dark-basalt combat bridge-plaza filling the bottom half of the frame inside the subterranean Crimson Conduit Abyss, towering jagged volcanic-obsidian canyon spires rising around the perimeter, pulsing crimson-violet abyssal rift conduits snaking across rough cavern walls, glowing magma-crimson floor fractures, ancient cracked iron rift collar arches overhead, dramatic subterranean crimson-violet lighting, strictly ground-level eye-level perspective, zero aerial view, zero bird's-eye view, zero top-down angle, pure empty environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+      "scene_anchor": "subterranean cracked dark-basalt bridge-plaza, jagged obsidian spires, pulsing crimson-violet rift conduits, magma floor cracks",
+      "description": "Subterranean multi-boss Semifinal Live Rift Gauntlet chamber directly beneath the shattered Mirror-Ward Arena conduit.",
+      "plate": "vault/crimson_conduit_abyss.jpg",
+      "episodes": [
+        "EP11",
+        "EP12"
+      ],
+      "type": "Location",
+      "category": "Locations",
+      "reference_plate": "crimson_conduit_abyss.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "aegis_deflection_war_glaive",
+      "name": "Aegis Deflection War-Glaive",
+      "token": "@{Aegis Deflection War-Glaive}",
+      "flowName": "Aegis Deflection War-Glaive",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "handheld",
+      "owner": "champion_valerius_thorne",
+      "aliases": [
+        "Aegis Deflection War-Glaive",
+        "Deflection War-Glaive",
+        "Imperial War-Glaive",
+        "War-Glaive"
+      ],
+      "dna": "ONE solitary 2.1-meter forged white-gold-and-obsidian Imperial war-glaive featuring a single sweeping curved ivory-silver glaive blade at the top with a glowing gold hexagonal kinetic-rune fuller along the spine, angled gold deflection cross-collar below the blade, long wrapped dark-obsidian shaft, and pointed bronze-gold butt-cap, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Aegis Deflection War-Glaive}, 2.1-meter forged white-gold-and-obsidian Imperial war-glaive with single sweeping curved ivory-silver blade, glowing gold hexagonal rune fuller, angled gold cross-collar, dark-obsidian shaft",
+      "visual_dna": "ONE solitary 2.1-meter forged white-gold-and-obsidian Imperial war-glaive displayed diagonally on a clean neutral light-gray studio background, single sweeping curved ivory-silver glaive blade at the top with a glowing gold hexagonal kinetic-rune fuller along the spine, angled gold deflection cross-collar below the blade, long wrapped dark-obsidian shaft, pointed bronze-gold butt-cap, strictly ONE single object only, zero turnaround sheets, zero multiple angles, zero duplicate weapons, zero hands, zero humans, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "scene_anchor": "2.1-meter white-gold-and-obsidian war-glaive with single curved ivory-silver blade and glowing gold rune fuller",
+      "negative_guard": "single solitary war-glaive only, single-ended curved blade, zero double-ended blades, zero duplicate polearms, zero swords, zero shields",
+      "description": "Signature A-Rank Imperial kinetic-deflection war-glaive wielded by Champion Valerius Thorne in the Tri-Academy Finals.",
+      "plate": "character_vault/42_Item_Aegis_Deflection_War_Glaive.jpg",
+      "episodes": [
+        "EP12"
+      ],
+      "type": "Weapon",
+      "category": "Weapons",
+      "reference_plate": "42_Item_Aegis_Deflection_War_Glaive.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "imperial_tier_b_solo_rift_license",
+      "name": "Imperial Tier-B Solo Rift License",
+      "token": "@{Imperial Tier-B Solo Rift License}",
+      "flowName": "Imperial Tier-B Solo Rift License",
+      "kind": "item",
+      "isAnimate": false,
+      "placement": "handheld",
+      "owner": "ronan_hale",
+      "aliases": [
+        "Imperial Tier-B Solo Rift License",
+        "Tier-B Solo Rift License",
+        "Tier-B Rift License"
+      ],
+      "dna": "ONE solitary hexagonal brushed-platinum-and-obsidian imperial metal crest medallion plaque inlaid with a raised crimson-ruby crown-and-crossed-daggers geometric emblem and twin glowing gold filigree borders, single item only, sharp black ink linework, textless artwork",
+      "dna_prompt_anchor": "@{Imperial Tier-B Solo Rift License}, ONE solitary hexagonal brushed-platinum-and-obsidian imperial metal crest medallion plaque with raised crimson-ruby crown-and-crossed-daggers emblem and gold filigree borders",
+      "visual_dna": "ONE solitary hexagonal brushed-platinum-and-obsidian imperial metal crest medallion plaque centered on a clean neutral light-gray studio background, raised crimson-ruby crown-and-crossed-daggers geometric emblem and twin glowing gold filigree borders, strictly ONE single object only, zero turnaround sheets, zero multiple angles, zero hands, zero text, zero numbers, zero letters, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "scene_anchor": "hexagonal brushed-platinum-and-obsidian imperial crest medallion plaque with crimson-ruby crown emblem",
+      "negative_guard": "single solitary metal crest medallion only, zero hands, zero text, zero numbers, zero letters",
+      "description": "Official Imperial Tier-B Solo Rift License crest (1,000 gp value) awarded to Ronan Hale upon winning the Tri-Academy Gauntlet Finals.",
+      "plate": "character_vault/43_Item_Imperial_Tier_B_Solo_Rift_License.jpg",
+      "episodes": [
+        "EP12"
+      ],
+      "type": "Relic",
+      "category": "Items",
+      "reference_plate": "43_Item_Imperial_Tier_B_Solo_Rift_License.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "imperial_crown_finals_ring",
+      "name": "Imperial Crown Finals Ring",
+      "token": "@{Imperial Crown Finals Ring}",
+      "flowName": "Imperial Crown Finals Ring",
+      "kind": "location",
+      "isAnimate": false,
+      "placement": "stationary",
+      "aliases": [
+        "Imperial Crown Finals Ring",
+        "Crown Finals Ring",
+        "Championship Ring",
+        "Grand Finals Ring"
+      ],
+      "dna": "Ground-level eye-level view standing directly on the wide flat polished white-marble-and-obsidian circular championship floor of the elevated Imperial Crown Finals Ring, ringed by tall carved gold-and-quartz Imperial resonance obelisks, an elevated tiered royal marble tribunal pavilion with crimson-and-gold canopies along the far rim, and sunlit limestone spires of Royal Astoria Academy rising behind the open stone parapet under a bright cobalt daylight sky.",
+      "dna_prompt_anchor": "Ground-level eye-level view standing on the wide flat polished white-marble-and-obsidian floor of the elevated Imperial Crown Finals Ring, carved gold-and-quartz resonance obelisks, royal marble tribunal pavilion, sunlit Astoria spires under cobalt daylight.",
+      "visual_dna": "horizontal 16:9 widescreen full-bleed landscape, human eye-level ground-floor camera standing directly on the wide flat polished white-marble-and-obsidian circular combat floor filling the bottom half of the frame inside the elevated Imperial Crown Finals Ring, ringed by tall carved gold-and-quartz Imperial resonance obelisks, an elevated tiered royal marble tribunal pavilion with crimson-and-gold canopies along the far edge, and soaring sunlit limestone spires of Royal Astoria Academy rising behind the open stone parapet under a crisp cobalt afternoon daylight sky, strictly ground-level eye-level perspective, zero aerial view, zero bird's-eye view, zero top-down angle, pure empty environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+      "scene_anchor": "elevated white-marble-and-obsidian finals ring floor, gold-and-quartz obelisks, royal marble tribunal pavilion, sunlit spires",
+      "description": "Elevated open-air white-marble-and-obsidian Imperial championship arena rising directly above the Tri-Academy colosseum shaft for the Finals.",
+      "plate": "vault/imperial_crown_finals_ring.jpg",
+      "episodes": [
+        "EP12"
+      ],
+      "type": "Location",
+      "category": "Locations",
+      "reference_plate": "imperial_crown_finals_ring.jpg",
       "hasPlate": true
     }
   ]

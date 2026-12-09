@@ -23,9 +23,9 @@
         "weapons": "Empty hands",
         "footwear": "Polished black combat boots"
       },
-      "dna": "18-year-old tactical academy duelist, lean athletic build, tousled jet-black hair, sharp dark-grey eyes, alert focused expression, upright ready posture",
-      "dna_prompt_anchor": "@{Ronan Hale}, 18-year-old tactical academy duelist, lean athletic build, tousled jet-black hair, sharp dark-grey eyes, alert focused expression, upright ready posture, fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dual hip dagger sheaths, polished black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
-      "visual_dna": "18-year-old tactical academy duelist, lean athletic build, tousled jet-black hair, sharp dark-grey eyes, alert focused expression, upright ready posture, fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dual hip dagger sheaths, polished black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "tactical academy duelist, lean athletic build, tousled jet-black hair, sharp dark-grey eyes, alert focused expression, upright ready posture",
+      "dna_prompt_anchor": "@{Ronan Hale}, tactical academy duelist, lean athletic build, tousled jet-black hair, sharp dark-grey eyes, alert focused expression, upright ready posture, fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dual hip dagger sheaths, polished black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "tactical academy duelist, lean athletic build, tousled jet-black hair, sharp dark-grey eyes, alert focused expression, upright ready posture, fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dual hip dagger sheaths, polished black combat boots, empty hands, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "scene_anchor": "tousled jet-black hair, dark-grey eyes, fitted midnight-blue academy combat jacket with silver cuff piping",
       "outfits": {
         "default": "fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dual hip dagger sheaths, polished black combat boots",
@@ -48,7 +48,23 @@
               "torn left sleeve"
             ]
           },
-          "right_shoulder_slash": "wearer's own torn jagged right shoulder sleeve and intact left sleeve"
+          "right_shoulder_slash": "wearer's own torn jagged right shoulder sleeve and intact left sleeve",
+          "torn_left_sleeve_rib_slash": {
+            "dna_append": "with intact midnight-blue right sleeve with silver cuff piping, torn jagged left uniform sleeve slashed open above wrist, and diagonal scorched tear across left lower jacket ribs",
+            "strip_patterns": [
+              "with silver cuff piping",
+              "silver cuff piping",
+              "pristine"
+            ]
+          },
+          "torn_left_sleeve_bruised_forearm": {
+            "dna_append": "with intact deep-navy right sleeve, torn jagged left sleeve, and scuffed bruised right forearm",
+            "strip_patterns": "pristine"
+          },
+          "torn_left_sleeve_bruised_forearm_shoulder_slash": {
+            "dna_append": "with intact deep-navy right sleeve, torn jagged left sleeve, bruised right forearm, and slashed crimson-stained shoulder collar",
+            "strip_patterns": "pristine"
+          }
         }
       },
       "description": "Scholarship cadet at Royal Astoria Academy graded F-Rank by the 1-second Obsidian Placement Golem before unleashing every-5th-hit 1,000% (10x) upgradable critical bursts in solo RPG Trial Gates.",
@@ -61,7 +77,10 @@
         "EP04",
         "EP06",
         "EP07",
-        "EP08"
+        "EP08",
+        "EP10",
+        "EP11",
+        "EP12"
       ],
       "combat_silhouette_dna": "tousled jet-black hair, sharp dark-grey eyes, fitted midnight-blue Astoria Academy combat uniform jacket, reinforced dark leather wrist guards"
     },
@@ -80,9 +99,9 @@
         "physique": "Broad-shouldered noble vanguard build",
         "attire": "Tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots"
       },
-      "dna": "19-year-old noble vanguard scion, broad-shouldered athletic build, swept platinum-blond hair, sharp golden-amber eyes, proud confident expression",
-      "dna_prompt_anchor": "@{Gideon Sterling}, 19-year-old noble vanguard scion, broad-shouldered athletic build, swept platinum-blond hair, sharp golden-amber eyes, proud confident expression, tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
-      "visual_dna": "19-year-old noble vanguard scion, broad-shouldered athletic build, swept platinum-blond hair, sharp golden-amber eyes, proud confident expression, tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "noble vanguard scion, broad-shouldered athletic build, swept platinum-blond hair, sharp golden-amber eyes, proud confident expression",
+      "dna_prompt_anchor": "@{Gideon Sterling}, noble vanguard scion, broad-shouldered athletic build, swept platinum-blond hair, sharp golden-amber eyes, proud confident expression, tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "noble vanguard scion, broad-shouldered athletic build, swept platinum-blond hair, sharp golden-amber eyes, proud confident expression, tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "scene_anchor": "swept platinum-blond hair, golden-amber eyes, tailored crimson-trimmed white noble academy coat over dark waistcoat",
       "description": "Lv 5 Noble Vanguard Scion wielding the Aegis Tortoise Bulwark Ring who clashes with Ronan Hale after Freshman Placement.",
       "reference_plate": "02_Gideon_Sterling.jpg",
@@ -92,7 +111,10 @@
         "EP02",
         "EP03",
         "EP04",
-        "EP06"
+        "EP06",
+        "EP10",
+        "EP11",
+        "EP12"
       ],
       "combat_silhouette_dna": "swept platinum-blond hair, arrogant amber eyes, white-and-gold noble vanguard academy coat with embossed shoulder trim"
     },
@@ -111,9 +133,9 @@
         "physique": "Upright disciplined veteran battlemage build",
         "attire": "Tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots"
       },
-      "dna": "42-year-old veteran Imperial battlemage examiner, upright disciplined build, stern silver-templed dark hair, steely slate-grey eyes, composed analytical expression",
-      "dna_prompt_anchor": "@{Chief Examiner Bramwell Cole}, 42-year-old veteran Imperial battlemage examiner, upright disciplined build, stern silver-templed dark hair, steely slate-grey eyes, composed analytical expression, tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
-      "visual_dna": "42-year-old veteran Imperial battlemage examiner, upright disciplined build, stern silver-templed dark hair, steely slate-grey eyes, composed analytical expression, tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "veteran Imperial battlemage examiner, upright disciplined build, stern silver-templed dark hair, steely slate-grey eyes, composed analytical expression",
+      "dna_prompt_anchor": "@{Chief Examiner Bramwell Cole}, veteran Imperial battlemage examiner, upright disciplined build, stern silver-templed dark hair, steely slate-grey eyes, composed analytical expression, tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "veteran Imperial battlemage examiner, upright disciplined build, stern silver-templed dark hair, steely slate-grey eyes, composed analytical expression, tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "scene_anchor": "silver-templed dark hair, slate-grey eyes, tailored slate-and-gold Imperial examiner coat with brass clasps",
       "description": "Veteran Imperial Battlemage overseeing Astoria Freshman Placement who audits Ronan Hale's combat telemetry and authorizes solo Trial Gate access.",
       "reference_plate": "03_Chief_Examiner_Bramwell_Cole.jpg",
@@ -124,7 +146,9 @@
         "EP03",
         "EP04",
         "EP06",
-        "EP08"
+        "EP08",
+        "EP10",
+        "EP11"
       ],
       "combat_silhouette_dna": "stern silver-streaked dark hair, amber-gold eyes, sharp goatee, charcoal-and-gold Imperial Examiner battlemage longcoat"
     },
@@ -143,9 +167,9 @@
         "physique": "Poised aristocratic grand archmage bearing",
         "attire": "Deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash, polished dark heels"
       },
-      "dna": "50-year-old 6th-Circle Grand Archmage Dean, poised aristocratic bearing, long silver-streaked midnight hair in a regal chignon, piercing amethyst-blue eyes, serene authoritative expression",
-      "dna_prompt_anchor": "@{Dean Isolde Mercer}, 50-year-old 6th-Circle Grand Archmage Dean, poised aristocratic bearing, long silver-streaked midnight hair in a regal chignon, piercing amethyst-blue eyes, serene authoritative expression, deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
-      "visual_dna": "50-year-old 6th-Circle Grand Archmage Dean, poised aristocratic bearing, long silver-streaked midnight hair in a regal chignon, piercing amethyst-blue eyes, serene authoritative expression, deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "6th-Circle Grand Archmage Dean, poised aristocratic bearing, long silver-streaked midnight hair in a regal chignon, piercing amethyst-blue eyes, serene authoritative expression",
+      "dna_prompt_anchor": "@{Dean Isolde Mercer}, 6th-Circle Grand Archmage Dean, poised aristocratic bearing, long silver-streaked midnight hair in a regal chignon, piercing amethyst-blue eyes, serene authoritative expression, deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "6th-Circle Grand Archmage Dean, poised aristocratic bearing, long silver-streaked midnight hair in a regal chignon, piercing amethyst-blue eyes, serene authoritative expression, deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "scene_anchor": "silver-streaked midnight hair chignon, amethyst-blue eyes, deep indigo-and-gold chancellor robes with crimson silk sash",
       "description": "6th-Circle Grand Archmage of Royal Astoria Academy who protects Ronan Hale's solo rift access from noble interference.",
       "reference_plate": "04_Dean_Isolde_Mercer.jpg",
@@ -154,7 +178,9 @@
         "EP03",
         "EP04",
         "EP06",
-        "EP08"
+        "EP08",
+        "EP10",
+        "EP11"
       ],
       "combat_silhouette_dna": "long silver-streaked midnight-blue hair, sharp violet eyes, deep navy-and-gold Archmage Dean mantle"
     },
@@ -173,9 +199,9 @@
         "physique": "Agile poised fencer build",
         "attire": "Tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots"
       },
-      "dna": "18-year-old duelist prodigy, agile poised fencer build, sleek waist-length silver-white hair, sharp ice-blue eyes, calm calculating expression",
-      "dna_prompt_anchor": "@{Freya Ashworth}, 18-year-old duelist prodigy, agile poised fencer build, sleek waist-length silver-white hair, sharp ice-blue eyes, calm calculating expression, tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
-      "visual_dna": "18-year-old duelist prodigy, agile poised fencer build, sleek waist-length silver-white hair, sharp ice-blue eyes, calm calculating expression, tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "duelist prodigy, agile poised fencer build, sleek waist-length silver-white hair, sharp ice-blue eyes, calm calculating expression",
+      "dna_prompt_anchor": "@{Freya Ashworth}, duelist prodigy, agile poised fencer build, sleek waist-length silver-white hair, sharp ice-blue eyes, calm calculating expression, tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "duelist prodigy, agile poised fencer build, sleek waist-length silver-white hair, sharp ice-blue eyes, calm calculating expression, tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "scene_anchor": "waist-length silver-white hair, ice-blue eyes, tailored charcoal-and-silver duelist coat over white ruffled shirt",
       "description": "Act II rival duelist prodigy who studies Ronan's 3.0-second decay window and deploys a rune-buckler to parry-reset his stacks.",
       "reference_plate": "05_Freya_Ashworth.jpg",
@@ -183,7 +209,10 @@
       "episodes": [
         "EP04",
         "EP05",
-        "EP06"
+        "EP06",
+        "EP10",
+        "EP11",
+        "EP12"
       ],
       "combat_silhouette_dna": "sleek waist-length silver-white hair, sharp ice-blue eyes, tailored charcoal-and-silver duelist academy coat"
     },
@@ -202,9 +231,9 @@
         "physique": "Tall slender aristocratic tactician build",
         "attire": "Ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots"
       },
-      "dna": "21-year-old Student Council Commander, tall slender aristocratic build, neatly parted obsidian-black hair, cold emerald-green eyes, composed calculating expression",
-      "dna_prompt_anchor": "@{Lord Julian Mercer}, 21-year-old Student Council Commander, tall slender aristocratic build, neatly parted obsidian-black hair, cold emerald-green eyes, composed calculating expression, ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
-      "visual_dna": "21-year-old Student Council Commander, tall slender aristocratic build, neatly parted obsidian-black hair, cold emerald-green eyes, composed calculating expression, ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "Student Council Commander, tall slender aristocratic build, neatly parted obsidian-black hair, cold emerald-green eyes, composed calculating expression",
+      "dna_prompt_anchor": "@{Lord Julian Mercer}, Student Council Commander, tall slender aristocratic build, neatly parted obsidian-black hair, cold emerald-green eyes, composed calculating expression, ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "Student Council Commander, tall slender aristocratic build, neatly parted obsidian-black hair, cold emerald-green eyes, composed calculating expression, ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "scene_anchor": "parted obsidian-black hair, cold emerald-green eyes, ornate black-and-gold Student Council commander coat with epaulettes",
       "description": "Act II Student Council Commander who deploys Mirror-Puppet Constructs and evasion wards to force missed swings.",
       "reference_plate": "06_Lord_Julian_Mercer.jpg",
@@ -213,7 +242,9 @@
         "EP04",
         "EP07",
         "EP08",
-        "EP06"
+        "EP06",
+        "EP10",
+        "EP11"
       ],
       "combat_silhouette_dna": "neatly parted obsidian-black hair, cold slate-grey eyes, crisp ivory-and-crimson Student Council Commander tailcoat"
     },
@@ -316,9 +347,9 @@
         "physique": "Broad sturdy veteran armorer build with weathered scar across left eyebrow and clipped grey-streaked beard",
         "attire": "Heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots"
       },
-      "dna": "48-year-old veteran Academy armory quartermaster, broad sturdy build, short salt-and-pepper hair, neatly clipped grey-streaked beard, sharp hazel eyes, weathered scar across left eyebrow, calm pragmatic expression",
-      "dna_prompt_anchor": "@{Quartermaster Garrett Vance}, 48-year-old veteran Academy armory quartermaster, broad sturdy build, short salt-and-pepper hair, neatly clipped grey-streaked beard, sharp hazel eyes, weathered scar across left eyebrow, calm pragmatic expression, heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
-      "visual_dna": "48-year-old veteran Academy armory quartermaster, broad sturdy build, short salt-and-pepper hair, neatly clipped grey-streaked beard, sharp hazel eyes, weathered scar across left eyebrow, calm pragmatic expression, heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "veteran Academy armory quartermaster, broad sturdy build, short salt-and-pepper hair, neatly clipped grey-streaked beard, sharp hazel eyes, weathered scar across left eyebrow, calm pragmatic expression",
+      "dna_prompt_anchor": "@{Quartermaster Garrett Vance}, veteran Academy armory quartermaster, broad sturdy build, short salt-and-pepper hair, neatly clipped grey-streaked beard, sharp hazel eyes, weathered scar across left eyebrow, calm pragmatic expression, heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "visual_dna": "veteran Academy armory quartermaster, broad sturdy build, short salt-and-pepper hair, neatly clipped grey-streaked beard, sharp hazel eyes, weathered scar across left eyebrow, calm pragmatic expression, heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "scene_anchor": "salt-and-pepper hair, clipped beard, eyebrow scar, heavy dark-brown leather apron over slate-grey tunic",
       "description": "Royal Astoria Academy Quartermaster who issues replacement uniforms, sharpens spell-daggers, sells stamina tonics, and logs E-Rank monster core bounties.",
       "reference_plate": "13_Quartermaster_Garrett_Vance.jpg",
@@ -326,7 +357,8 @@
       "episodes": [
         "EP02",
         "EP03",
-        "EP06"
+        "EP06",
+        "EP10"
       ],
       "combat_silhouette_dna": "short salt-and-pepper hair, clipped grey-streaked beard, hazel eyes, left eyebrow scar, heavy dark-brown leather smithing apron over slate tunic"
     },
@@ -626,9 +658,9 @@
         "Captain Viktor Kade",
         "Guild Captain Viktor Kade"
       ],
-      "dna": "34-year-old tall broad-shouldered hunter guild captain, sharp-jawed face with diagonal cheek scar, slicked-back steel-grey hair, cold gold-ochre eyes, wearing a crimson-and-gunmetal plated guild coat over dark-iron brigandine and black iron-studded combat boots",
-      "dna_prompt_anchor": "@{Guild Captain Viktor Kade}, 34-year-old tall broad-shouldered hunter guild captain, sharp-jawed face with diagonal cheek scar, slicked-back steel-grey hair, cold gold-ochre eyes, wearing a crimson-and-gunmetal plated guild coat over dark-iron brigandine",
-      "visual_dna": "34-year-old tall broad-shouldered hunter guild captain, sharp-jawed face with diagonal cheek scar, slicked-back steel-grey hair, cold gold-ochre eyes, wearing a crimson-and-gunmetal plated guild coat over dark-iron brigandine and black iron-studded combat boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "tall broad-shouldered hunter guild captain, sharp-jawed face with diagonal cheek scar, slicked-back steel-grey hair, cold gold-ochre eyes, wearing a crimson-and-gunmetal plated guild coat over dark-iron brigandine and black iron-studded combat boots",
+      "dna_prompt_anchor": "@{Guild Captain Viktor Kade}, tall broad-shouldered hunter guild captain, sharp-jawed face with diagonal cheek scar, slicked-back steel-grey hair, cold gold-ochre eyes, wearing a crimson-and-gunmetal plated guild coat over dark-iron brigandine",
+      "visual_dna": "tall broad-shouldered hunter guild captain, sharp-jawed face with diagonal cheek scar, slicked-back steel-grey hair, cold gold-ochre eyes, wearing a crimson-and-gunmetal plated guild coat over dark-iron brigandine and black iron-studded combat boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "default_outfit": "default",
       "outfits": {
         "default": "crimson-and-gunmetal plated guild coat over dark-iron brigandine armor, dark leather belt, black iron-studded combat boots"
@@ -653,7 +685,7 @@
       "role": "Iron-Vanguard Guild Captain",
       "reference_plate": "24_Guild_Captain_Viktor_Kade.jpg",
       "hasPlate": true,
-      "combat_silhouette_dna": "34yo hunter captain, diagonal cheek scar, steel-grey hair, dark-iron brigandine armor"
+      "combat_silhouette_dna": "hunter captain, diagonal cheek scar, steel-grey hair, dark-iron brigandine armor"
     },
     {
       "id": "vice_commander_dorian_creed",
@@ -668,9 +700,9 @@
         "Vice-Commander Dorian Creed",
         "Vice-Commander Creed"
       ],
-      "dna": "38-year-old tall guild vice-commander, jagged right-brow scar, silver-streaked slate hair, steel-grey eyes",
-      "dna_prompt_anchor": "@{Vice-Commander Dorian Creed}, 38-year-old tall hunter guild vice-commander, jagged right-brow scar, silver-streaked slate hair, steel-grey eyes, slate-and-crimson commander cloak over gunmetal brigandine plate",
-      "visual_dna": "38-year-old tall hunter guild vice-commander, gaunt sharp-cheekboned face with jagged vertical scar across right brow, weathered silver-streaked slate hair swept back, piercing steel-grey eyes, wearing a long slate-and-crimson Iron-Vanguard commander cloak over gunmetal brigandine plate, dark leather waist belt, and heavy black iron-greave boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "tall guild vice-commander, jagged right-brow scar, silver-streaked slate hair, steel-grey eyes",
+      "dna_prompt_anchor": "@{Vice-Commander Dorian Creed}, tall hunter guild vice-commander, jagged right-brow scar, silver-streaked slate hair, steel-grey eyes, slate-and-crimson commander cloak over gunmetal brigandine plate",
+      "visual_dna": "tall hunter guild vice-commander, gaunt sharp-cheekboned face with jagged vertical scar across right brow, weathered silver-streaked slate hair swept back, piercing steel-grey eyes, wearing a long slate-and-crimson Iron-Vanguard commander cloak over gunmetal brigandine plate, dark leather waist belt, and heavy black iron-greave boots, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "default_outfit": "default",
       "outfits": {
         "default": "slate-and-crimson Iron-Vanguard commander cloak over gunmetal brigandine plate, black iron-greave boots"
@@ -689,7 +721,7 @@
       "episodes": [
         "EP08"
       ],
-      "combat_silhouette_dna": "38yo vice-commander, right-brow scar, silver-slate hair, slate-crimson cloak, gunmetal brigandine",
+      "combat_silhouette_dna": "vice-commander, right-brow scar, silver-slate hair, slate-crimson cloak, gunmetal brigandine",
       "role": "Iron-Vanguard Guild Vice-Commander",
       "reference_plate": "27_Vice_Commander_Dorian_Creed.jpg",
       "hasPlate": true
@@ -747,11 +779,11 @@
         "Kaelen Vance",
         "Kaelen"
       ],
-      "dna": "21-year-old Ironspire Academy frontline Captain, tall broad-shouldered athletic knight build, cropped dark-iron hair, sharp ochre-gold eyes, short diagonal scar on chin, disciplined stern expression",
-      "dna_prompt_anchor": "@{Commander Kaelen Vance}, 21-year-old Ironspire Academy frontline Captain, tall broad-shouldered athletic knight build, cropped dark-iron hair, sharp ochre-gold eyes, short diagonal scar on chin, disciplined stern expression, heavy charcoal-and-crimson Ironspire Academy half-plate armor over charcoal gambeson with crimson shoulder trim, dark leather belt, armored heavy sleeves",
-      "visual_dna": "21-year-old Ironspire Academy frontline Captain, tall broad-shouldered athletic knight build, cropped dark-iron hair, sharp ochre-gold eyes, short diagonal scar on chin, disciplined stern expression, heavy charcoal-and-crimson Ironspire Academy half-plate armor over charcoal gambeson with crimson shoulder trim, dark leather belt, armored heavy sleeves, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "dna": "Ironspire Academy frontline Captain, tall broad-shouldered athletic knight build, cropped dark-iron hair, sharp ochre-gold eyes, short diagonal scar on chin, disciplined stern expression",
+      "dna_prompt_anchor": "@{Commander Kaelen Vance}, Ironspire Academy frontline Captain, tall broad-shouldered athletic knight build, cropped dark-iron hair, sharp ochre-gold eyes, short diagonal scar on chin, disciplined stern expression, heavy charcoal-and-crimson Ironspire Academy half-plate armor over charcoal gambeson with crimson shoulder trim, dark leather belt, armored heavy sleeves",
+      "visual_dna": "Ironspire Academy frontline Captain, tall broad-shouldered athletic knight build, cropped dark-iron hair, sharp ochre-gold eyes, short diagonal scar on chin, disciplined stern expression, heavy charcoal-and-crimson Ironspire Academy half-plate armor over charcoal gambeson with crimson shoulder trim, dark leather belt, armored heavy sleeves, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
       "scene_anchor": "cropped dark-iron hair, ochre-gold eyes, chin scar, heavy charcoal-and-crimson Ironspire half-plate armor",
-      "combat_silhouette_dna": "21yo frontline captain, cropped dark-iron hair, chin scar, charcoal-crimson half-plate armor",
+      "combat_silhouette_dna": "frontline captain, cropped dark-iron hair, chin scar, charcoal-crimson half-plate armor",
       "outfits": {
         "default": "heavy charcoal-and-crimson Ironspire Academy half-plate armor over charcoal gambeson with crimson shoulder trim, dark leather belt, armored heavy sleeves, dark armored greaves"
       },
@@ -826,6 +858,234 @@
       "outfits": {
         "default": "interlocking gunmetal-and-obsidian iron dorsal plates"
       }
+    },
+    {
+      "id": "mirror_puppet_construct",
+      "name": "Mirror Puppet Construct",
+      "token": "@{Mirror Puppet Construct}",
+      "flowName": "Mirror Puppet Construct",
+      "kind": "creature",
+      "isAnimate": true,
+      "aliases": [
+        "Mirror Puppet Construct",
+        "Mirror Puppet",
+        "Mirror-Puppet Construct"
+      ],
+      "dna": "sleek faceless mirrored-silver humanoid construct, smooth reflective silver-chrome oval head, articulated dark bronze-brown mechanical joints and underframe, reflective silver-chrome chest shoulder thigh and shin armor plates, glowing cyan geometric core fissures across chest abdomen and spine, gripping ONE single curved silver short blade in left hand, bare empty right hand",
+      "dna_prompt_anchor": "@{Mirror Puppet Construct}, sleek faceless mirrored-silver humanoid construct, articulated dark bronze-brown joints, glowing cyan chest core fissures, single curved silver short blade in left hand, bare empty right hand",
+      "visual_dna": "sleek faceless mirrored-silver humanoid construct, smooth reflective silver-chrome oval head, articulated dark bronze-brown mechanical joints and underframe, reflective silver-chrome armor plates, glowing cyan geometric core fissures across chest and spine, single curved silver short blade in left hand, bare empty right hand, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading",
+      "scene_anchor": "faceless mirrored-silver humanoid construct, dark bronze joints, glowing cyan chest core, single silver short blade in left hand",
+      "combat_silhouette_dna": "faceless mirrored-silver humanoid construct, bronze joints, cyan chest core, single left-hand silver short blade",
+      "negative_guard": "faceless mirrored-silver construct only, single short blade in left hand only, bare empty right hand, zero human face, zero hair, zero second blade",
+      "description": "Mirrored-silver humanoid illusion-and-combat construct deployed inside the Mirror-Ward Arena to force empty-air whiffs.",
+      "plate": "character_vault/20_Monster_Mirror_Puppet_Construct.jpg",
+      "episodes": [
+        "EP10"
+      ],
+      "outfits": {
+        "default": "reflective silver-chrome armor plates over articulated dark bronze-brown mechanical joints with glowing cyan core fissures"
+      },
+      "tier": 2,
+      "role": "Mirror-Ward Illusion & Combat Construct",
+      "reference_plate": "20_Monster_Mirror_Puppet_Construct.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "tactician_cassian_vale",
+      "name": "Tactician Cassian Vale",
+      "token": "@{Tactician Cassian Vale}",
+      "flowName": "Tactician Cassian Vale",
+      "kind": "character",
+      "age": 21,
+      "isAnimate": true,
+      "aliases": [
+        "Tactician Cassian Vale",
+        "Cassian Vale",
+        "Cassian"
+      ],
+      "dna": "tall slender academy tactician, neatly cropped platinum-ash hair, sharp calculating amber-gold eyes, tailored gold-and-ivory Valenspire Academy tactical long coat with slate-gray cuff trim and high collar over dark charcoal inner vest, dark charcoal trousers, polished black leather boots",
+      "dna_prompt_anchor": "@{Tactician Cassian Vale}, tall slender academy tactician, cropped platinum-ash hair, sharp amber-gold eyes, tailored gold-and-ivory Valenspire tactical long coat with slate-gray cuff trim, dark charcoal vest and trousers, black leather boots",
+      "visual_dna": "front view and back view standing side by side on a clean neutral light-gray studio background, tall slender academy tactician with neatly cropped platinum-ash hair, sharp calculating amber-gold eyes, tailored gold-and-ivory high-fantasy academy tactical long coat with slate-gray cuff trim and high collar over dark charcoal inner vest, dark charcoal trousers, polished black leather boots, both hands bare and empty at sides, zero weapons, zero scepters, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "scene_anchor": "tall slender academy tactician, cropped platinum-ash hair, gold-and-ivory long coat with slate-silver piping, dark charcoal trousers",
+      "combat_silhouette_dna": "tall slender tactician, platinum-ash hair, gold-and-ivory tactical coat with silver piping, dark trousers",
+      "negative_guard": "pure textless scene, zero nameplates, zero white caption boxes, zero character bios, zero floating monocles",
+      "description": "Valenspire Academy Quarterfinal Captain (Lv 31) and illusion-ward strategist who deploys Mirror Puppet Constructs and Spatial Blink Stones.",
+      "plate": "character_vault/35_Tactician_Cassian_Vale.jpg",
+      "episodes": [
+        "EP10"
+      ],
+      "outfits": {
+        "default": "tailored gold-and-ivory Valenspire Academy tactical long coat with slate-gray cuff trim and high collar over dark charcoal inner vest, dark charcoal trousers, polished black leather boots"
+      },
+      "tier": 2,
+      "role": "Valenspire Academy Quarterfinal Captain (Lv 31)",
+      "reference_plate": "35_Tactician_Cassian_Vale.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "b_rank_prism_shard_golem",
+      "name": "B-Rank Prism-Shard Golem",
+      "token": "@{B-Rank Prism-Shard Golem}",
+      "flowName": "B-Rank Prism-Shard Golem",
+      "kind": "creature",
+      "isAnimate": true,
+      "aliases": [
+        "B-Rank Prism-Shard Golem",
+        "Prism-Shard Golem",
+        "Prism Golem"
+      ],
+      "dna": "towering 3.4-meter hulking bipedal dark-obsidian-and-faceted-cyan-crystal rift golem beast, massive jagged dark-obsidian stone torso inlaid with towering crystalline cyan shoulder spires and bright glowing cyan prismatic chest core, angular faceless obsidian helm head with glowing cyan horizontal visor slit, heavy segmented stone-and-crystal legs, massive bare empty four-fingered stone-and-crystal clawed gauntlets",
+      "dna_prompt_anchor": "@{B-Rank Prism-Shard Golem}, towering 3.4-meter hulking bipedal obsidian-and-cyan-crystal rift golem beast, jagged cyan crystal shoulder spires, glowing cyan prismatic chest core, angular faceless obsidian head with cyan visor slit, bare empty four-fingered stone claws",
+      "visual_dna": "towering 3.4-meter hulking bipedal dark-obsidian-and-faceted-cyan-crystal rift golem beast centered on a clean neutral light-gray studio background, massive jagged dark-obsidian stone torso inlaid with towering crystalline cyan shoulder spires and bright glowing cyan prismatic chest core, angular faceless obsidian helm head with glowing cyan horizontal visor slit, heavy segmented stone-and-crystal legs, massive bare empty four-fingered stone-and-crystal clawed gauntlets, strictly unarmed bare stone claws, zero handheld weapons, zero swords, zero clubs, zero humans, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "scene_anchor": "towering bipedal obsidian-and-cyan-crystal rift golem, jagged cyan shoulder spires, glowing cyan chest core, bare empty stone claws",
+      "combat_silhouette_dna": "3.4m bipedal obsidian rift golem, cyan crystal shoulder spires, glowing cyan chest core, bare empty stone gauntlets",
+      "negative_guard": "unarmed bare four-fingered stone-and-crystal claws only, zero handheld weapons, zero swords, zero clubs, zero humans",
+      "description": "Covertly anchored Lv 32 B-Rank crystalline rift golem boss unleashed inside the Mirror-Ward Arena Quarterfinal trap.",
+      "plate": "character_vault/37_Monster_B_Rank_Prism_Shard_Golem.jpg",
+      "episodes": [
+        "EP10"
+      ],
+      "outfits": {
+        "default": "jagged dark-obsidian stone plates inlaid with towering faceted glowing cyan crystal shoulder spires and prismatic chest core"
+      },
+      "tier": 2,
+      "role": "B-Rank Mirror-Ward Rift Trap Boss (Lv 32)",
+      "reference_plate": "37_Monster_B_Rank_Prism_Shard_Golem.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "b_rank_molten_carapace_juggernaut",
+      "name": "B-Rank Molten-Carapace Juggernaut",
+      "token": "@{B-Rank Molten-Carapace Juggernaut}",
+      "flowName": "B-Rank Molten-Carapace Juggernaut",
+      "kind": "creature",
+      "isAnimate": true,
+      "aliases": [
+        "B-Rank Molten-Carapace Juggernaut",
+        "Molten-Carapace Juggernaut",
+        "Molten Juggernaut"
+      ],
+      "dna": "towering 3.6-meter hulking bipedal volcanic-obsidian carapace juggernaut beast, layered dark-basalt shell armor plates glowing with bright molten orange-crimson magma seams between joints, horned armored ram-skull head with glowing molten-amber eyes, heavy ridged volcanic shoulder plates, massive bare empty four-fingered magma-crusted basalt gauntlets",
+      "dna_prompt_anchor": "@{B-Rank Molten-Carapace Juggernaut}, towering 3.6-meter hulking bipedal volcanic-obsidian carapace juggernaut beast, layered basalt shell plates with glowing molten orange-crimson magma seams, horned ram-skull head with molten-amber eyes, bare empty four-fingered basalt fists",
+      "visual_dna": "towering 3.6-meter hulking bipedal volcanic-obsidian carapace juggernaut beast centered on a clean neutral light-gray studio background, layered dark-basalt shell armor plates glowing with bright molten orange-crimson magma seams between joints, horned armored ram-skull head with glowing molten-amber eyes, heavy ridged volcanic shoulder plates, massive bare empty four-fingered magma-crusted basalt gauntlets, strictly unarmed bare basalt fists, zero handheld weapons, zero hammers, zero swords, zero clubs, zero humans, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "scene_anchor": "towering bipedal volcanic-obsidian carapace juggernaut, glowing molten orange-crimson magma seams, horned ram-skull head, bare basalt fists",
+      "combat_silhouette_dna": "3.6m bipedal basalt juggernaut, glowing molten magma seams, horned ram-skull head, bare empty basalt fists",
+      "negative_guard": "unarmed bare four-fingered basalt fists only, zero handheld weapons, zero hammers, zero swords, zero clubs, zero humans",
+      "description": "Lv 33 B-Rank Semifinal Rift Gauntlet tank boss armored in layered volcanic-basalt carapace plates with molten magma seams.",
+      "plate": "character_vault/38_Monster_B_Rank_Molten_Carapace_Juggernaut.jpg",
+      "episodes": [
+        "EP11"
+      ],
+      "outfits": {
+        "default": "layered dark-basalt volcanic carapace plates glowing with bright molten orange-crimson magma seams"
+      },
+      "tier": 2,
+      "role": "B-Rank Semifinal Gauntlet Tank Boss (Lv 33)",
+      "reference_plate": "38_Monster_B_Rank_Molten_Carapace_Juggernaut.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "a_rank_saber_fang_rift_stalker",
+      "name": "A-Rank Saber-Fang Rift Stalker",
+      "token": "@{A-Rank Saber-Fang Rift Stalker}",
+      "flowName": "A-Rank Saber-Fang Rift Stalker",
+      "kind": "creature",
+      "isAnimate": true,
+      "aliases": [
+        "A-Rank Saber-Fang Rift Stalker",
+        "Saber-Fang Rift Stalker",
+        "Rift Stalker"
+      ],
+      "dna": "sleek terrifying 3.0-meter quadrupedal dark-obsidian-and-crimson-violet feline-drake rift apex stalker beast, elongated lean armored body covered in overlapping razor-slate scales, curved glowing crimson-white saber fangs protruding from an armored draconic-panther snout, glowing violet slit eyes, jagged crimson-edged dorsal spine ridge, long whip-like bladed tail, four razor-clawed obsidian limbs",
+      "dna_prompt_anchor": "@{A-Rank Saber-Fang Rift Stalker}, sleek 3.0-meter quadrupedal dark-obsidian-and-crimson-violet feline-drake apex stalker beast, overlapping razor-slate scales, curved glowing crimson-white saber fangs, glowing violet slit eyes, jagged crimson dorsal ridge, whip-like bladed tail, four razor-clawed limbs",
+      "visual_dna": "sleek terrifying 3.0-meter quadrupedal dark-obsidian-and-crimson-violet feline-drake rift apex stalker beast centered in dynamic side-three-quarter profile on a clean neutral light-gray studio background, elongated lean armored body covered in overlapping razor-slate scales, curved glowing crimson-white saber fangs protruding from an armored draconic-panther snout, glowing violet slit eyes, jagged crimson-edged dorsal spine ridge, long whip-like bladed tail, four razor-clawed obsidian limbs, strictly quadrupedal unarmed beast, zero handheld weapons, zero swords, zero human armor, zero humans, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "scene_anchor": "sleek quadrupedal obsidian feline-drake apex stalker, curved glowing crimson-white saber fangs, violet slit eyes, bladed tail",
+      "combat_silhouette_dna": "3.0m quadrupedal obsidian feline-drake stalker, curved crimson-white saber fangs, violet eyes, bladed tail",
+      "negative_guard": "quadrupedal unarmed feline-drake beast only, zero handheld weapons, zero swords, zero humans, zero upright humanoid posture",
+      "description": "Lv 37 A-Rank Semifinal Rift Gauntlet apex predator whose blistering speed forces Ronan to awaken Tier 4 Relentless Resonance.",
+      "plate": "character_vault/39_Monster_A_Rank_Saber_Fang_Rift_Stalker.jpg",
+      "episodes": [
+        "EP11"
+      ],
+      "outfits": {
+        "default": "overlapping dark-obsidian razor-slate scales with jagged crimson-edged dorsal spine ridge and glowing crimson-white saber fangs"
+      },
+      "tier": 2,
+      "role": "A-Rank Semifinal Gauntlet Apex Predator Boss (Lv 37)",
+      "reference_plate": "39_Monster_A_Rank_Saber_Fang_Rift_Stalker.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "captain_soren_valen",
+      "name": "Captain Soren Valen",
+      "token": "@{Captain Soren Valen}",
+      "flowName": "Captain Soren Valen",
+      "kind": "character",
+      "age": 21,
+      "isAnimate": true,
+      "aliases": [
+        "Captain Soren Valen",
+        "Soren Valen",
+        "Soren"
+      ],
+      "dna": "tall athletic academy frontline captain, windswept burnished-bronze hair, sharp steel-blue eyes, short diagonal jaw scar, crisp cream-and-crimson-gold Solaris Academy combat surcoat with high collar over charcoal steel breastplate, crimson shoulder mantle, dark charcoal gauntlets, dark charcoal trousers, armored dark-steel boots",
+      "dna_prompt_anchor": "@{Captain Soren Valen}, tall athletic academy frontline captain, windswept burnished-bronze hair, sharp steel-blue eyes, short diagonal jaw scar, cream-and-crimson-gold Solaris Academy combat surcoat over charcoal steel breastplate, crimson shoulder mantle, charcoal gauntlets and dark-steel boots",
+      "visual_dna": "front view and back view standing side by side on a clean neutral light-gray studio background, tall athletic academy frontline captain with windswept burnished-bronze hair, sharp steel-blue eyes, short diagonal jaw scar, crisp cream-and-crimson-gold high-fantasy Solaris Academy combat surcoat with high collar over charcoal steel breastplate, crimson shoulder mantle, dark charcoal gauntlets, dark charcoal trousers, armored dark-steel boots, both hands bare and empty at sides, zero weapons, zero swords, zero shields, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "scene_anchor": "tall athletic frontline captain, burnished-bronze hair, cream-and-crimson-gold surcoat over charcoal breastplate, crimson shoulder mantle",
+      "combat_silhouette_dna": "tall frontline captain, burnished-bronze hair, cream-and-crimson-gold surcoat over charcoal breastplate, crimson mantle",
+      "negative_guard": "pure textless scene, zero nameplates, zero white caption boxes, zero character bios, both hands empty and unarmed unless casting",
+      "description": "Solaris Academy Semifinal Captain (Lv 32) whose squad collapses under the synchronized B/A-Rank multi-boss Gauntlet.",
+      "plate": "character_vault/40_Captain_Soren_Valen.jpg",
+      "episodes": [
+        "EP11",
+        "EP12"
+      ],
+      "outfits": {
+        "default": "crisp cream-and-crimson-gold Solaris Academy combat surcoat with high collar over charcoal steel breastplate, crimson shoulder mantle, dark charcoal gauntlets, dark charcoal trousers, armored dark-steel boots"
+      },
+      "tier": 2,
+      "role": "Solaris Academy Semifinal Captain (Lv 32)",
+      "reference_plate": "40_Captain_Soren_Valen.jpg",
+      "hasPlate": true
+    },
+    {
+      "id": "champion_valerius_thorne",
+      "name": "Champion Valerius Thorne",
+      "token": "@{Champion Valerius Thorne}",
+      "flowName": "Champion Valerius Thorne",
+      "kind": "character",
+      "age": 24,
+      "isAnimate": true,
+      "aliases": [
+        "Champion Valerius Thorne",
+        "Valerius Thorne",
+        "Champion Valerius",
+        "Valerius"
+      ],
+      "dna": "tall imposing Imperial Citadel champion, swept-back silver-gold hair, piercing pale gold eyes, stern chiseled jaw, composed upright bearing",
+      "dna_prompt_anchor": "@{Champion Valerius Thorne}, tall imposing Imperial Citadel champion, swept-back silver-gold hair, piercing pale gold eyes, white-ivory-and-obsidian A-Rank Deflection Cuirass with glowing gold hexagonal kinetic-deflection seams, royal-crimson-lined white cape, dark charcoal greaves and sabatons",
+      "visual_dna": "front view and back view standing side by side on a clean neutral light-gray studio background, tall imposing broad-shouldered Imperial Citadel champion with swept-back silver-gold hair, piercing pale gold eyes, stern chiseled jaw, articulated white-ivory-and-obsidian high-fantasy A-Rank Deflection Cuirass inlaid with glowing gold hexagonal kinetic-deflection seams across chestplate, layered shoulder pauldrons, and armored vambraces, royal-crimson-lined white cape clasped with gold twin-lion pins, dark charcoal armored greaves and sabatons, both hands bare and empty at sides, zero weapons, zero glaives, zero swords, zero shields, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "scene_anchor": "tall Imperial Citadel champion, swept-back silver-gold hair, white-ivory-and-obsidian A-Rank Deflection Cuirass with gold hexagonal seams, white-and-crimson cape",
+      "combat_silhouette_dna": "tall Imperial champion, silver-gold hair, white-ivory-and-obsidian Deflection Cuirass with gold hex seams, crimson-lined white cape",
+      "negative_guard": "pure textless scene, zero nameplates, zero white caption boxes, zero character bios, zero extra weapons",
+      "description": "Imperial-chartered A-Rank Deflection-Plate Champion (Lv 38) deployed by Lord Julian Mercer under the snap Finals decree to crush Ronan Hale in the Tri-Academy Championship.",
+      "plate": "character_vault/41_Champion_Valerius_Thorne.jpg",
+      "episodes": [
+        "EP12"
+      ],
+      "outfits": {
+        "default": "white-ivory-and-obsidian A-Rank Deflection Cuirass inlaid with glowing gold hexagonal seams, layered pauldrons, royal-crimson-lined white cape, dark charcoal greaves"
+      },
+      "state_lexicon": {
+        "attire_damage": {
+          "cracked_deflection_pauldron": "spiderwebbed glowing gold fractures across the left white-ivory deflection pauldron and scorched chestplate seam while right pauldron remains intact",
+          "shattered_deflection_plate": "shattered jagged white-ivory deflection chestplate revealing dark charcoal gambeson beneath, cracked gold hexagonal seams venting sparks, and tattered royal-crimson cape hem"
+        }
+      },
+      "tier": 2,
+      "role": "Imperial Citadel A-Rank Deflection-Plate Champion (Lv 38)",
+      "reference_plate": "41_Champion_Valerius_Thorne.jpg",
+      "hasPlate": true
     }
   ]
 }

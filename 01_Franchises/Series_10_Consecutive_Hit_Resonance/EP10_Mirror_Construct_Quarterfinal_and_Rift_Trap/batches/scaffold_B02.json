@@ -1,0 +1,540 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tactician Cassian Vale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Prism Scepter of Refraction"
+    ],
+    "item_refs": [
+      "Prism Scepter of Refraction"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tactician Cassian Vale} in mirror ward arena.",
+    "narrative_sync": "The opening bell rings, and Cassian strikes his prism scepter against the mirrored floor! Cyan ripples split the two silver constructs into six identical flickering silhouettes across every reflection.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ronan whips his dark dagger out right-handed and drops into guard. Beside him, Freya draws her silver rapier beside her charcoal buckler while Gideon raises a green barrier with his emerald ring.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mirror Puppet Construct",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mirror Puppet Construct} in mirror ward arena.",
+    "narrative_sync": "Two identical silver shapes break ahead of the pack, skating across glossy quartz straight toward Ronan. Their blank chrome faces betray zero movement while curved left-hand blades sweep upward fast.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Keeping his right-hand dagger angled low beside his hip, Ronan snaps his empty left palm forward before the front construct clears mid-range. He refuses any blind lunge until proving which target carries weight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Three rapid one-mana needles hammer straight off the leading construct's chestplate in bright crimson-gold sparks! Dropping to three hundred seventeen mana locks Hits One, Two, and Three cleanly onto solid silver armor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Three bright resonance rings flare violently around Ronan's dark blade! Following that solid spark trail, Ronan bursts forward with forty-six agility. He drives his dagger straight toward the struck construct's chest for twenty-five hundred percent power!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tactician Cassian Vale",
+      "Mirror-Ward Arena",
+      "Prism Scepter of Refraction",
+      "Spatial Blink Stone"
+    ],
+    "item_refs": [
+      "Prism Scepter of Refraction",
+      "Spatial Blink Stone"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tactician Cassian Vale} in mirror ward arena.",
+    "narrative_sync": "Half a step before Ronan's blade lands, Cassian flicks his prism scepter toward the nearest octagonal blink stone! The runestone flares blinding cyan, firing a spatial swap pulse straight through the lane.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ronan's dark dagger slices straight through empty air as the solid construct vanishes in a blue flash! Only a weightless phantom shatters around his blade. That clean whiff snaps his fourth-hit counter straight back to zero!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Momentum drags Ronan's shoulder off balance across the slick mirrored tiles. All three glowing resonance rings wink out along his blade edge. His critical buildup vanishes in a blink, leaving his flank wide open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in mirror ward arena.",
+    "narrative_sync": "Up on the shaded balcony, Julian smiles coldly down through the cyan glare as Ronan's rings vanish. Beside him, Dean Mercer grips the carved stone rail tightly while Examiner Cole grimaces at Cassian's cruel trap.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mirror Puppet Construct",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mirror Puppet Construct} in mirror ward arena.",
+    "narrative_sync": "Amid a sharp crackle of blue light, the real silver construct materializes inside Ronan's left blind spot! Before he recovers his footing, its blank head tilts and its curved left-hand blade whips upward!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mirror Puppet Construct",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mirror Puppet Construct} in mirror ward arena.",
+    "narrative_sync": "Cold silver steel tears straight across Ronan's raised left forearm as he twists desperately clear! Sharp pain burns through his torn left uniform sleeve as blood splatters mirrored quartz. His health drops sharply from four hundred down to three hundred fifty-two!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Freya Ashworth",
+      "Mirror Puppet Construct",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in mirror ward arena.",
+    "narrative_sync": "Before the construct follows through toward Ronan's throat, Freya darts across the quartz with a crisp sidestep! Her silver rapier rings against the puppet's blade, knocking its next slash wide behind her raised buckler.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in mirror ward arena.",
+    "narrative_sync": "Gideon lunges beside Freya and thrusts his emerald ring forward, raising a solid green shield wall across the lane. That steady wall buys Ronan two vital seconds to skid back and catch his footing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ignoring the stinging cut inside his torn left sleeve, Ronan stares hard past the green barrier toward the empty tile where his first three needles struck. A faint scorched flash lingers right beside the shattered phantom spot. Suddenly, his sharp grey eyes widen.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Where his three cheap needles hit solid metal earlier, crimson-gold sparks left glowing burns. Empty mirror decoys let magic pass cleanly through without sparking once! Even bleeding at three hundred fifty-two health, Ronan tightens his dagger grip because he just broke Cassian's illusion trick!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ronan grips his short dark dagger at level twenty-eight, his torn left sleeve frayed above his wrist. Three hundred fifty-two health and three hundred seventeen mana remain active. \"Don't swing blind,\" he calls to Freya and Gideon. \"My needles only spark red on solid targets!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mirror Puppet Construct",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Mirror Puppet Construct} in mirror ward arena.",
+    "narrative_sync": "Across the slick mirrored quartz floor, three faceless silver constructs rush forward with curved short blades raised. Two glide across the stone like empty reflections without weight. Only one carries real steel behind its glow, yet Ronan plants his boots and refuses to lunge blind.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Holding his dagger low beside his hip, Ronan opens his free left palm toward the rushing trio. He fans ten rapid one-mana Arcane Needles left to right across all three charging puppets, dropping down to three hundred seven mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Nine glowing needles slice silently straight through the two flanking mirror-phantoms into empty air. Then the tenth needle strikes the solid center construct squarely across its glowing cyan chest seam! Bright crimson and gold sparks burst outward, locking Hit One out of four.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Both hollow phantoms flicker and dissolve into pale light ripples as Ronan tracks his true mark. Sharp grey eyes locked on the solid construct's staggering stride, he leans in inside his six-second window.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tactician Cassian Vale",
+      "Mirror Puppet Construct",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Prism Scepter of Refraction",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Prism Scepter of Refraction",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Tactician Cassian Vale} in mirror ward arena.",
+    "narrative_sync": "Across the octagonal arena, Tactician Cassian Vale narrows his sharp amber eyes and sweeps his glowing cyan prism scepter sideways. Spatial distortion snaps tight behind the marked construct as he triggers a rapid blink-swap to pull his solid puppet out of strike range.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Backed by forty-six agility, Ronan refuses to let his tagged target slip through a spatial warp. He whips two left fingers forward and snaps two rapid needles along the construct's retreat path.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror Puppet Construct",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Both glowing needles punch straight into the solid construct's silver shoulder plate, spending down to three hundred five mana! Two more crimson and gold rings lock fiercely around Ronan's dark dagger blade. His stack climbs straight to three out of four!",
+    "locked_state_clauses": []
+  }
+]

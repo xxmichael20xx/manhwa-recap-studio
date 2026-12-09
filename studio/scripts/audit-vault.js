@@ -181,9 +181,9 @@ for (const ent of entityList) {
     }
   }
 
-  // Common-sense weapon scale consistency inside item entities
+  // Common-sense weapon scale & diffusion-poison guard inside item entities
   if (!isChar && ent.kind === 'item') {
-    const itemTxt = `${ent.name || ''} ${ent.dna || ''} ${ent.visual_dna || ''}`.toLowerCase()
+    const itemTxt = `${ent.name || ''} ${ent.dna || ''} ${ent.visual_dna || ''} ${ent.scene_anchor || ''}`.toLowerCase()
     const isHeavy = /\b(?:two-handed|two handed|greatsword|greatblade|greataxe|halberd|polearm|colossal|massive)\b/.test(itemTxt)
     const hasOneHand = /\b(?:one-handed|one handed|single-handed|lightweight|in right hand)\b/.test(itemTxt)
     if (isHeavy && hasOneHand) {
@@ -191,6 +191,32 @@ for (const ent of entityList) {
         id: ent.id,
         name: ent.name || ent.id,
         issue: 'Weapon DNA mixes two-handed/colossal scale with one-handed/lightweight wording'
+      })
+    }
+    if (seriesNum >= 10 && /\bdouble-edged\b/i.test(itemTxt)) {
+      issues.schemaGates.push({
+        id: ent.id,
+        name: ent.name || ent.id,
+        issue: 'Item DNA/scene_anchor contains "double-edged" (triggers double-tipped weapon hallucinations — use "single-pointed")'
+      })
+    }
+    if (seriesNum >= 10 && /\bmiddle\s+finger\b/i.test(itemTxt)) {
+      issues.schemaGates.push({
+        id: ent.id,
+        name: ent.name || ent.id,
+        issue: 'Item DNA/scene_anchor contains "middle finger" (triggers inappropriate raised-finger gestures — use "ring finger")'
+      })
+    }
+  }
+
+  // Eye-Level Walkable Location Plate Guard (blocks aerial/bird's-eye Stage 1 location plates on Series 10+)
+  if (!isChar && ent.kind === 'location' && seriesNum >= 10) {
+    const locTxt = `${ent.dna || ''} ${ent.visual_dna || ''}`.replace(/\b(?:zero|no|never)\s+(?:aerial|bird'?s-?eye|top-?down|high-?altitude)\s*(?:view|angle|shot|perspective)?\b/gi, '')
+    if (/\b(?:aerial\s+(?:view|shot|perspective)|bird'?s-?eye|top-?down\s+(?:view|angle)|high-?altitude\s+overhead)\b/i.test(locTxt)) {
+      issues.schemaGates.push({
+        id: ent.id,
+        name: ent.name || ent.id,
+        issue: 'Walkable Location DNA uses aerial/bird\'s-eye perspective (causes giant characters pasted over miniature backdrop — use human eye-level ground perspective)'
       })
     }
   }
@@ -204,7 +230,7 @@ for (const ent of entityList) {
     })
   }
 
-  // Combat silhouette DNA validation (<= 35w, zero lower-body items)
+  // Combat silhouette DNA validation (<= 35w, zero lower-body items, zero non-visual bio titles on Series 12+)
   if (isChar) {
     const csDna = String(ent.combat_silhouette_dna || '').trim()
     if (seriesNum >= 10 && !csDna) {
@@ -221,6 +247,20 @@ for (const ent of entityList) {
           name: ent.name || ent.id,
           issue: `"combat_silhouette_dna" exceeds 35 words (${wc}w)`
         })
+      }
+    }
+    if (seriesNum >= 12) {
+      const roleTitleRe = /\b(?:duelist|captain|commander|dean|archmage|prodigy|scion|examiner|battlemage|student|instructor|headmaster|headmistress|principal|vice-commander|knight|mage|alchemist|merchant|noble|heir|prince|princess|emperor|king|queen|duke|count|baron|warden|guildmaster|quartermaster|assassin|mercenary|scholar|elder|patriarch|matriarch|circle|academy|guild|council|imperial|frontline|vanguard)\b/i
+      const visualKeepRe = /\b(?:hair|eyes?|build|builds|skin|scar|beard|mustache|wearing|coat|jacket|robe|robes|armor|tunic|dress|skirt|uniform|boots?|cloak|mantle|hat|hood|mask|glasses|monocle|pair|two|three|group|tall|lean|slender|broad-shouldered|muscular|petite|athletic|bearing|posture|expression)\b/i
+      for (const field of ['dna', 'combat_silhouette_dna']) {
+        const firstClause = String(ent[field] || '').split(',')[0].trim()
+        if (firstClause && roleTitleRe.test(firstClause) && !visualKeepRe.test(firstClause)) {
+          issues.schemaGates.push({
+            id: ent.id,
+            name: ent.name || ent.id,
+            issue: `Character "${field}" begins with non-visual bio title ("${firstClause}") — move titles to "description" so Google Flow never renders white caption boxes`
+          })
+        }
       }
     }
   }

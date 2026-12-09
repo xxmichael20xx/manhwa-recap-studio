@@ -201,9 +201,9 @@
   "tri_academy_frontier_colosseum": {
     "id": "tri_academy_frontier_colosseum",
     "name": "Tri-Academy Frontier Colosseum",
-    "canon": "Grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, and three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight.",
-    "scene_anchor": "open-air basalt Tri-Academy Colosseum arena, glowing barrier pylons, stepped stone tiers, indigo-crimson-gold banners",
-    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, grand open-air circular basalt-and-limestone Tri-Academy Frontier Colosseum tournament arena ringed by glowing brass-and-quartz arcane barrier pylons, stepped stone spectator tiers, three tall blank heraldic banners in indigo, crimson, and gold under crisp overcast daylight, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "canon": "Ground-level eye-level view standing directly on the vast flat cracked dark-basalt combat floor inside the Tri-Academy Frontier Colosseum, tall weathered stone stadium walls and rising stepped spectator tiers towering around the perimeter, glowing brass-and-quartz barrier pylons standing at human scale along the edge, indigo crimson and gold banners hanging along the upper wall under overcast daylight.",
+    "scene_anchor": "ground-level cracked basalt arena floor, towering stone stadium walls, brass pylons, colored banners",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level ground-floor camera standing directly on the flat cracked dark-basalt combat floor of the Tri-Academy Frontier Colosseum looking across the wide arena floor toward tall rising stone stadium walls, stepped spectator tiers, human-scale glowing brass-and-quartz barrier pylons, and tall blank indigo crimson and gold banners along the upper rim under crisp overcast daylight, strictly ground-level eye-level perspective, zero aerial view, zero bird's-eye view, zero top-down angle, pure empty environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
     "plate": "vault/tri_academy_frontier_colosseum.jpg",
     "elevation": "exterior",
     "lighting": "day_overcast",
@@ -211,8 +211,43 @@
       "imperial_frontier_registry",
       "astoria_placement_courtyard"
     ],
-    "vantage_rule": "Open-air circular tournament arena perspective showing cracked basalt floor, brass-and-quartz barrier pylons, stepped stone spectator tiers, and tall indigo/crimson/gold banners.",
+    "vantage_rule": "Strictly ground-level eye-level camera standing on the flat cracked basalt arena floor looking across toward rising stone walls (NEVER aerial bird's-eye looking down at a miniature ring).",
     "boundary_tags": "Tri-Academy Frontier Colosseum, circular basalt arena, brass-and-quartz barrier pylons, stepped spectator tiers",
-    "compact_anchor": "Tri-Academy Frontier Colosseum, basalt arena, barrier pylons, spectator tiers"
+    "compact_anchor": "ground-level cracked basalt colosseum floor, towering stone stadium walls, brass pylons"
+  },
+  "crimson_conduit_abyss": {
+    "id": "crimson_conduit_abyss",
+    "name": "Crimson Conduit Abyss",
+    "canon": "Ground-level eye-level view standing directly on the vast flat cracked dark-basalt combat bridge-plaza inside the subterranean Crimson Conduit Abyss, towering jagged volcanic-obsidian canyon spires rising around the perimeter, thick pulsing crimson-violet abyssal rift conduits snaking across the stone walls, glowing magma-crimson floor fractures, and broken iron rift collar rings overhead in subterranean crimson-violet gloom.",
+    "scene_anchor": "subterranean cracked dark-basalt bridge-plaza, jagged obsidian spires, pulsing crimson-violet rift conduits, magma floor cracks",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level ground-floor camera standing directly on the wide flat cracked dark-basalt combat bridge-plaza filling the bottom half of the frame inside the subterranean Crimson Conduit Abyss, towering jagged volcanic-obsidian canyon spires rising around the perimeter, pulsing crimson-violet abyssal rift conduits snaking across rough cavern walls, glowing magma-crimson floor fractures, ancient cracked iron rift collar arches overhead, dramatic subterranean crimson-violet lighting, strictly ground-level eye-level perspective, zero aerial view, zero bird's-eye view, zero top-down angle, pure empty environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/crimson_conduit_abyss.jpg",
+    "elevation": "subterranean",
+    "lighting": "subterranean_magma_rift",
+    "adjacent": [
+      "mirror_ward_arena",
+      "b_rank_abyssal_rift"
+    ],
+    "vantage_rule": "Strictly ground-level eye-level camera standing directly on the flat cracked dark-basalt bridge-plaza looking across toward jagged obsidian spires and crimson-violet rift conduits (NEVER aerial bird's-eye view).",
+    "boundary_tags": "Crimson Conduit Abyss, subterranean basalt bridge-plaza, obsidian spires, pulsing crimson-violet rift conduits",
+    "compact_anchor": "subterranean cracked basalt bridge-plaza, obsidian spires, pulsing crimson-violet rift conduits"
+  },
+  "imperial_crown_finals_ring": {
+    "id": "imperial_crown_finals_ring",
+    "name": "Imperial Crown Finals Ring",
+    "canon": "Ground-level eye-level view standing directly on the wide flat polished white-marble-and-obsidian circular championship floor of the elevated Imperial Crown Finals Ring, ringed by tall carved gold-and-quartz Imperial resonance obelisks, an elevated tiered royal marble tribunal pavilion with crimson-and-gold canopies along the far rim, and sunlit limestone spires of Royal Astoria Academy rising behind the open stone parapet under a bright cobalt daylight sky.",
+    "scene_anchor": "elevated white-marble-and-obsidian finals ring floor, gold-and-quartz obelisks, royal marble tribunal pavilion, sunlit spires",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level ground-floor camera standing directly on the wide flat polished white-marble-and-obsidian circular combat floor filling the bottom half of the frame inside the elevated Imperial Crown Finals Ring, ringed by tall carved gold-and-quartz Imperial resonance obelisks, an elevated tiered royal marble tribunal pavilion with crimson-and-gold canopies along the far edge, and soaring sunlit limestone spires of Royal Astoria Academy rising behind the open stone parapet under a crisp cobalt afternoon daylight sky, strictly ground-level eye-level perspective, zero aerial view, zero bird's-eye view, zero top-down angle, pure empty environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/imperial_crown_finals_ring.jpg",
+    "elevation": "exterior",
+    "lighting": "day_sunlit",
+    "adjacent": [
+      "crimson_conduit_abyss",
+      "tri_academy_frontier_colosseum",
+      "imperial_frontier_registry"
+    ],
+    "vantage_rule": "Strictly ground-level eye-level camera standing directly on the flat white-marble-and-obsidian championship floor looking across toward gold-and-quartz obelisks and the royal tribunal pavilion (NEVER aerial bird's-eye view).",
+    "boundary_tags": "Imperial Crown Finals Ring, white-marble-and-obsidian championship floor, gold-and-quartz resonance obelisks, royal marble tribunal pavilion",
+    "compact_anchor": "elevated white-marble-and-obsidian finals ring, gold obelisks, royal tribunal pavilion"
   }
 }

@@ -1,0 +1,435 @@
+{
+  "episodeId": "EP10_Mirror_Construct_Quarterfinal_and_Rift_Trap",
+  "franchiseId": "Series_10_Consecutive_Hit_Resonance",
+  "generatedAt": "2026-12-09T04:44:51.870Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "cool_interior_mana",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "garrett_vance": "heavy dark-brown leather smithing apron over slate-grey long-sleeve tunic with rolled cuffs, brass-buckled utility belt, dark work trousers, sturdy leather boots",
+    "ronan_hale": "fitted midnight-blue Astoria Academy combat uniform jacket with silver cuff piping, dark tactical trousers, dark leather waist belt, polished black combat boots",
+    "freya_ashworth": "tailored charcoal-and-silver duelist academy coat over crisp white ruffled shirt, pleated dark skirt, knee-high dark leather boots",
+    "gideon_sterling": "tailored crimson-trimmed white noble academy coat over dark waistcoat, silver-buckled belt, dark trousers, polished black riding boots",
+    "julian_mercer": "ornate black-and-gold Student Council commander long coat with gold epaulettes, high-collared dark vest, dark slacks, polished black boots",
+    "isolde_mercer": "deep indigo-and-gold chancellor robes with high embroidered collar, crimson silk sash",
+    "bramwell_cole": "tailored slate-and-gold Imperial examiner long coat with brass shoulder clasps, dark tunic, leather belt, dark boots",
+    "tactician_cassian_vale": "tailored gold-and-ivory Valenspire Academy tactical long coat with slate-gray cuff trim and high collar over dark charcoal inner vest, dark charcoal trousers, polished black leather boots",
+    "mirror_puppet_construct": "reflective silver-chrome armor plates over articulated dark bronze-brown mechanical joints with glowing cyan core fissures",
+    "b_rank_prism_shard_golem": "jagged dark-obsidian stone plates inlaid with towering faceted glowing cyan crystal shoulder spires and prismatic chest core"
+  },
+  "held_props": {
+    "arcane_fang_dagger": {
+      "canonical_name": "Arcane Fang Dagger",
+      "container": null,
+      "visual_form": "ONE solitary compact 25cm matte dark-charcoal straight triangular single-pointed dagger with subtle muted dark-crimson bevel trim along straight blade edges, carved pale-gold rune groove down center, short curved dark-iron crossguard, black leather-wrapped grip, and rounded dark-iron pommel, single item only, sharp black ink linework, textless artwork, clean neutral light-gray studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "aegis_tortoise_bulwark_ring": {
+      "canonical_name": "Aegis Tortoise Bulwark Ring",
+      "container": null,
+      "visual_form": "single slim forged gold signet ring set with a small faceted hexagonal emerald gemstone etched with tortoise-shell barrier runes, solitary single ring only, zero turnaround sheets, zero multiple views, zero duplicate rings, zero floating oversized rings, zero gauntlets, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing solitary rectangular translucent obsidian-black holographic RPG status window frame with glowing crimson-gold circuit-line borders and sharp geometric corner brackets, clean unobstructed semi-transparent dark glass interior with zero grid squares, zero inventory boxes, zero equipment slots, zero skill-tree nodes, zero 3D slant, clean neutral light-gray studio background, sharp black ink linework, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashworth_silver_rapier": {
+      "canonical_name": "Ashworth Silver Rapier",
+      "container": null,
+      "visual_form": "ONE solitary slender forged silver-steel dueling rapier with swept filigree basket guard, glowing ice-blue mana fuller along the spine, charcoal leather-wrapped grip, and rounded silver pommel, single item only, zero duplicate swords, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashworth_rune_buckler": {
+      "canonical_name": "Ashworth Rune-Buckler",
+      "container": null,
+      "visual_form": "ONE solitary compact 38-centimeter circular forged charcoal-and-silver steel parry buckler etched with concentric ice-blue deflection runes and central raised steel boss, single item only, zero duplicate shields, zero hands, clean neutral light-gray studio background, sharp black ink linework, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "spatial_blink_stone": {
+      "canonical_name": "Spatial Blink Stone",
+      "container": null,
+      "visual_form": "single solitary faceted dark-obsidian octagonal runestone polyhedron etched with glowing cyan angular runes, mounted on a low carved silver-slate octagonal pedestal base, encircled by concentric horizontal glowing cyan spatial displacement rings, solitary single object only, clean neutral light-gray studio background, sharp black ink linework, high-contrast manhwa cel-shading, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "mirror_ward_arena": {
+      "canonical_name": "Mirror-Ward Arena",
+      "container": null,
+      "visual_form": "Ground-level eye-level view standing directly on the wide flat octagonal silver-slate and iridescent mirrored-quartz combat floor inside the Mirror-Ward Arena, tall runescribed obsidian-and-cyan spatial evasion pylons ringing the perimeter, arched stone colonnades with elevated Student Council observation balconies, ornate cyan-lit overhead mana chandeliers, pure environment with zero characters, textless artwork.",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "prism_scepter_of_refraction": {
+      "canonical_name": "Prism Scepter of Refraction",
+      "container": null,
+      "visual_form": "ONE solitary slender 1.1-meter gilded-steel-and-obsidian tactician scepter displayed diagonally on a clean neutral light-gray studio background, topped with a faceted octagonal glowing cyan prism crystal held inside delicate gold-and-slate prongs, dark leather-wrapped grip along the mid-shaft, pointed dark-iron finial tip, strictly ONE single object only, zero turnaround sheets, zero multiple angles, zero duplicate scepters, zero hands, zero humans, sharp black ink linework, high-contrast manhwa cel-shading, 100% textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_006",
+      "to_scene": "IMG_007",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_006",
+      "to_scene": "IMG_009",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_009",
+      "to_scene": "IMG_011",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_012",
+      "to_scene": "IMG_014",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_013",
+      "to_scene": "IMG_014",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_013",
+      "to_scene": "IMG_014",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_023",
+      "to_scene": "IMG_025",
+      "holder_id": "tactician_cassian_vale",
+      "prop_token": "@{Prism Scepter of Refraction}"
+    },
+    {
+      "from_scene": "IMG_026",
+      "to_scene": "IMG_030",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_032",
+      "to_scene": "IMG_033",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_037",
+      "to_scene": "IMG_038",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_037",
+      "to_scene": "IMG_038",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_041",
+      "to_scene": "IMG_042",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_041",
+      "to_scene": "IMG_042",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_041",
+      "to_scene": "IMG_042",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_035",
+      "to_scene": "IMG_048",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_049",
+      "to_scene": "IMG_050",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_049",
+      "to_scene": "IMG_050",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_049",
+      "to_scene": "IMG_051",
+      "holder_id": "tactician_cassian_vale",
+      "prop_token": "@{Prism Scepter of Refraction}"
+    },
+    {
+      "from_scene": "IMG_051",
+      "to_scene": "IMG_053",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_051",
+      "to_scene": "IMG_057",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_059",
+      "to_scene": "IMG_063",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_075",
+      "to_scene": "IMG_076",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_075",
+      "to_scene": "IMG_076",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_075",
+      "to_scene": "IMG_076",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_075",
+      "to_scene": "IMG_080",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_084",
+      "to_scene": "IMG_087",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_088",
+      "to_scene": "IMG_090",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_088",
+      "to_scene": "IMG_090",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_092",
+      "to_scene": "IMG_107",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    },
+    {
+      "from_scene": "IMG_118",
+      "to_scene": "IMG_119",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Silver Rapier}"
+    },
+    {
+      "from_scene": "IMG_118",
+      "to_scene": "IMG_119",
+      "holder_id": "freya_ashworth",
+      "prop_token": "@{Ashworth Rune-Buckler}"
+    },
+    {
+      "from_scene": "IMG_118",
+      "to_scene": "IMG_119",
+      "holder_id": "gideon_sterling",
+      "prop_token": "@{Aegis Tortoise Bulwark Ring}"
+    },
+    {
+      "from_scene": "IMG_116",
+      "to_scene": "IMG_120",
+      "holder_id": "ronan_hale",
+      "prop_token": "@{Arcane Fang Dagger}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 1,
+        "to_scene": 3,
+        "state": "right_shoulder_slash",
+        "dna_append": "wearer's own torn jagged right shoulder sleeve and intact left sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 36,
+        "to_scene": 40,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 41,
+        "to_scene": 79,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 80,
+        "to_scene": 80,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 81,
+        "to_scene": 107,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 108,
+        "to_scene": 119,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      },
+      {
+        "entity_id": "ronan_hale",
+        "from_scene": 120,
+        "to_scene": 120,
+        "state": "torn_left_sleeve",
+        "dna_append": "with intact midnight-blue right sleeve with silver cuff piping and torn jagged left uniform sleeve slashed open above wrist",
+        "strip_patterns": [
+          "with silver cuff piping",
+          "silver cuff piping",
+          "pristine"
+        ]
+      }
+    ],
+    "posture_locks": [
+      {
+        "entity_id": "tactician_cassian_vale",
+        "from_scene": 81,
+        "to_scene": 120,
+        "state": "kneeling",
+        "dna_append": "kneeling directly on the ground floor",
+        "strip_patterns": [
+          "proud upright posture with raised chin",
+          "proud upright posture",
+          "standing tall",
+          "standing command",
+          "upright posture"
+        ],
+        "force_grounded_camera": true
+      },
+      {
+        "entity_id": "tactician_cassian_vale",
+        "from_scene": 82,
+        "to_scene": 120,
+        "state": "collapsed_ground",
+        "dna_append": "collapsed low on the ground floor",
+        "strip_patterns": [
+          "proud upright posture with raised chin",
+          "proud upright posture",
+          "standing tall",
+          "standing command",
+          "upright posture"
+        ],
+        "force_grounded_camera": true
+      }
+    ],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "prism_scepter_of_refraction",
+        "from_scene": 82,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "spatial_blink_stone",
+        "from_scene": 97,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

@@ -1,0 +1,494 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 31 | HP 445/445 | MP 356/356 | BREACH 04:58",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Alarms scream across the shattered quartz floor as Ronan's crimson status window ticks rapidly down from five minutes toward zero. Hot abyssal wind whips past his torn left sleeve while his right hand locks tightly around his dark steel dagger.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in mirror ward arena.",
+    "narrative_sync": "Beside the fractured central pedestal, Dean Mercer and Chief Examiner Cole shield their eyes against surging red lightning. Cole shouts over the roar as jagged cracks race toward the arena walls. \"Seal the chamber vents now! That conduit is dragging live monsters up!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in mirror ward arena.",
+    "narrative_sync": "High along the Student Council balcony, Lord Julian Mercer presses his black signet firmly into the brass rail without blinking once. Heavy iron blast gates slam shut across every exit. With one cold twist, he locks the Frontier Breach Emergency Clause into place.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Lord Julian Mercer",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in mirror ward arena.",
+    "narrative_sync": "Dean Mercer glares up at the balcony while Cole points at the roaring chasm. \"You are feeding cadets into an ungraded breach!\" Julian answers coldly from above. \"Imperial law stands—whoever survives earns the Semifinal!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in mirror ward arena.",
+    "narrative_sync": "Down on the buckling quartz, Gideon slams his ring fist forward and wraps Astoria's trio inside a glowing emerald hex-shell. Freya braces her charcoal buckler and silver rapier beside Ronan as slabs of shattered floor begin tipping into the blazing red abyss.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 31 | HP 445/445 | MP 356/356 | BREACH 00:00",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ronan's floating window flashes zero minutes and zero seconds in blinding red! Level thirty-one holds steady at four hundred forty-five health and three hundred fifty-six mana. Three potions rest at his belt as he lowers his center of gravity for the drop.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "mirror_ward_arena",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in mirror ward arena.",
+    "narrative_sync": "With an earsplitting crack, crimson gravity tears completely open beneath the shattered central pedestal! Tons of broken quartz plunge into a swirling scarlet vortex as violet lightning whips upward toward the high stone rafters.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "The roaring gravity well yanks Astoria's trio straight off the crumbling ledge! Inside Gideon's straining emerald shell, Ronan, Freya, and Gideon plummet headlong through blinding crimson mist into the subterranean Semifinal rift below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "crimson_conduit_abyss",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in crimson conduit abyss.",
+    "narrative_sync": "Far beneath the academy stretches the Crimson Conduit Abyss—a massive cavern split by a cracked dark-basalt bridge-plaza suspended over glowing magma rivers. Towering obsidian pillars pulse with crimson rune veins while drifting volcanic embers light the suffocating gloom.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Crimson Conduit Abyss",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in crimson conduit abyss.",
+    "narrative_sync": "Gideon's flaring emerald dome crashes hard onto the dark-basalt bridge, sending sparks and black ash spraying outward. The barrier absorbs the brutal fall without cracking as Ronan and Freya roll cleanly onto their boots, weapons already raised into tight formation.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Before the dust even settles, thunderous impacts rattle the bridge stones ahead. Ronan narrows his eyes through swirling crimson haze as Freya points her silver rapier forward. Another Semifinal squad dropped down here before them—and they are already losing!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Captain Soren Valen",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Captain Soren Valen} in crimson conduit abyss.",
+    "narrative_sync": "Halfway across the fractured bridge stands Solaris Academy's Semifinal Captain, Level thirty-two Soren Valen. His uniform hangs scorched and smoking, bare fists raised in a desperate guard while his fallen squadmates lie motionless behind shattered stone pillars.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Molten-Carapace Juggernaut} in crimson conduit abyss.",
+    "narrative_sync": "Looming directly over Soren stalks a towering nightmare of living volcanic rock—a Level thirty-three B-Rank Molten-Carapace Juggernaut. Thick jagged basalt plates armor its massive shoulders while white-hot magma veins pulse brightly between every heavy stone joint.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{A-Rank Saber-Fang Rift Stalker} in crimson conduit abyss.",
+    "narrative_sync": "Even worse, a second apex shadow prowls low along the bridge edge! Sleek obsidian scales, blazing crimson eyes, and wicked saber fangs mark a Level thirty-seven A-Rank Saber-Fang Rift Stalker—a quadrupedal predator built purely for lethal speed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Captain Soren Valen",
+      "B-Rank Molten-Carapace Juggernaut",
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Captain Soren Valen} in crimson conduit abyss.",
+    "narrative_sync": "Both bosses hunt in terrifying coordination! While the colossal molten juggernaut lumbers straight down the center lane to pin Soren in place, the obsidian stalker blurs silently along the shadows to strike his blind flank.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Captain Soren Valen",
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Captain Soren Valen} in crimson conduit abyss.",
+    "narrative_sync": "The obsidian stalker launches like a black bolt! Soren pivots barely in time, catching its slashing forepaw with a roaring golden-white palm burst that shoves the beast skidding backward across cracked basalt.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Molten-Carapace Juggernaut",
+      "Captain Soren Valen",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Molten-Carapace Juggernaut} in crimson conduit abyss.",
+    "narrative_sync": "That split-second defense costs Soren everything. Caught off-balance with his guard wide open, he whips his head up just as the towering molten juggernaut lifts one blazing basalt foot high above his chest.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Molten-Carapace Juggernaut",
+      "Captain Soren Valen",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Molten-Carapace Juggernaut} in crimson conduit abyss.",
+    "narrative_sync": "The juggernaut stomps down like a falling meteor! A blinding shockwave of magma sparks and shattered basalt erupts across the bridge, blowing Soren clean off his feet and hurling him backward through choking volcanic smoke.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Captain Soren Valen",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Captain Soren Valen} in crimson conduit abyss.",
+    "narrative_sync": "Soren slams hard against a fractured obsidian pillar and drops onto one knee, coughing ash as red heat ripples around him. Bruised and pinned with his stamina spent, he cannot dodge a second synchronized rush.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "B-Rank Molten-Carapace Juggernaut",
+      "A-Rank Saber-Fang Rift Stalker",
+      "Crimson Conduit Abyss"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Molten-Carapace Juggernaut} in crimson conduit abyss.",
+    "narrative_sync": "Before the twin monsters can finish Soren off, heavy footsteps echo from the bridge mouth. Both the magma-veined juggernaut and the obsidian stalker whip their glowing heads around—locking dead onto Astoria's trio!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "crimson_conduit_abyss",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Ronan steps out ahead beside Freya and Gideon with his dark dagger poised right-handed and his left palm open for casting. \"If Soren falls, we face both bosses alone! Anchor the giant and screen the flank—we pull them now!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Gideon Sterling",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in crimson conduit abyss.",
+    "narrative_sync": "Gideon charges dead center into the juggernaut's path and slams his emerald ring down. A thick hexagonal barrier flares wide just as the volcanic colossus swings a blazing stone fist, catching the crushing impact in a spray of green sparks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Vaulting past Gideon's barrier edge, Ronan whips his open left hand forward in a nine-needle Split-Needle Volley. Six darts hiss out against flying magma slag, while three crimson-gold needles punch clean into the juggernaut's glowing shoulder seam—locking three straight hits!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "crimson_conduit_abyss",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Molten-Carapace Juggernaut",
+      "Crimson Conduit Abyss",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in crimson conduit abyss.",
+    "narrative_sync": "Ronan rockets into melee on Hit Four and drives his dark dagger deep into that glowing shoulder joint! A blinding twenty-five-times crimson-gold shockwave detonates across the carapace, spiderwebbing deep cracks straight through the juggernaut's outer magma armor!",
+    "locked_state_clauses": []
+  }
+]

@@ -1,0 +1,14 @@
+{"s":1,"e":"ronan_hale","set":{"level":34,"exp":3500,"exp_max":19000,"hp":490,"hp_max":490,"mp":392,"mp_max":392,"str":39,"agi":53,"int":49,"sp":7425,"mana_draughts":0,"resonance_tier":4,"stack":0,"held_weapon":"arcane_fang_dagger","attire_damage":"torn_left_sleeve_rib_slash"},"reason":"EP12 Chunk 1 entry state on ascending royal lift from EP11"}
+{"s":14,"e":"champion_valerius_thorne","set":{"level":38,"plate_durability":500,"plate_durability_max":500,"plate_state":"intact","held_weapon":"aegis_deflection_war_glaive"},"reason":"Valerius Thorne enters Imperial Crown Finals Ring with untouched A-Rank Deflection Plate"}
+{"s":21,"e":"ronan_hale","set":{"mp":376,"stack":1},"reason":"First priming mana needle lands on Valerius chestplate (stack 1/3)"}
+{"s":22,"e":"ronan_hale","set":{"mp":360,"stack":2},"reason":"Second priming mana needle lands on Valerius shoulder guard (stack 2/3)"}
+{"s":23,"e":"ronan_hale","set":{"mp":344,"stack":0},"reason":"Tier 4 2,500% 3rd-hit Arcane Fang Dagger strike triggers and resets stack to 0/3"}
+{"s":24,"e":"champion_valerius_thorne","set":{"plate_durability":410,"plate_state":"intact"},"reason":"Deflection Plate absorbs Tier 4 crit into gold hex-seams (500->410 durability)"}
+{"s":29,"e":"ronan_hale","set":{"mp":328,"stack":1},"reason":"Second cycle hit 1 priming needle on Valerius knee joint (stack 1/3)"}
+{"s":30,"e":"ronan_hale","set":{"mp":312,"stack":2},"reason":"Second cycle hit 2 priming needle on Valerius elbow guard (stack 2/3)"}
+{"s":31,"e":"ronan_hale","set":{"mp":296,"stack":0},"reason":"Second cycle hit 3 dagger slash caught on Valerius forearm plate, charging rebound seams (stack 0/3)"}
+{"s":32,"e":"ronan_hale","set":{"mp":264,"stack":2},"reason":"Forked pair of priming mana needles locks stack at 2/3 (32 MP)"}
+{"s":33,"e":"ronan_hale","set":{"mp":248,"stack":0},"reason":"Third cycle hit 3 dagger strike driven into Valerius left deflection pauldron (stack 0/3)"}
+{"s":34,"e":"ronan_hale","set":{"hp":285,"mp":248,"stack":0,"attire_damage":"torn_left_sleeve_bruised_forearm"},"reason":"COST_PAID: Valerius rebound shockwave blasts Ronan across marble ring (HP 490->285/490, bruised right forearm and ribs)"}
+{"s":40,"e":"ronan_hale","set":{"level":34,"exp":3500,"exp_max":19000,"hp":285,"hp_max":490,"mp":248,"mp_max":392,"str":39,"agi":53,"int":49,"sp":7425,"mana_draughts":0,"resonance_tier":4,"stack":0,"held_weapon":"arcane_fang_dagger","attire_damage":"torn_left_sleeve_bruised_forearm"},"reason":"Chunk 1 exit state confirmation: Ronan spots Valerius 1.5s pauldron vent delay"}
+{"s":40,"e":"champion_valerius_thorne","set":{"plate_durability":410,"plate_durability_max":500,"plate_state":"intact","held_weapon":"aegis_deflection_war_glaive"},"reason":"Chunk 1 exit state confirmation: Valerius plate durability intact at 410/500"}

@@ -342,7 +342,9 @@
         "crit_multiplier": 25,
         "crit_percent": 2500,
         "decay_window_seconds": 6,
-        "permits": ["Imperial Tier-C Solo Rift License"]
+        "permits": [
+          "Imperial Tier-C Solo Rift License"
+        ]
       }
     },
     "EP09": {
@@ -373,7 +375,9 @@
         "crit_multiplier": 25,
         "crit_percent": 2500,
         "decay_window_seconds": 6,
-        "permits": ["Imperial Tier-C Solo Rift License"]
+        "permits": [
+          "Imperial Tier-C Solo Rift License"
+        ]
       },
       "end_state": {
         "level": 28,
@@ -400,7 +404,199 @@
         "crit_multiplier": 25,
         "crit_percent": 2500,
         "decay_window_seconds": 6,
-        "permits": ["Imperial Tier-C Solo Rift License"]
+        "permits": [
+          "Imperial Tier-C Solo Rift License"
+        ]
+      }
+    },
+    "EP10": {
+      "title": "Mirror-Construct Quarterfinal & Rift Trap",
+      "focus": "12-hour Armory resupply and Mirror-Ward Arena Quarterfinal against Valenspire Academy tactician Cassian Vale, mapping real contact telemetry via 1-MP Arcane Needles through illusionary Mirror Puppet Constructs and shattering the Spatial Blink Stone & B-Rank Prism-Shard Golem rift trap",
+      "start_state": {
+        "level": 28,
+        "exp": 2200,
+        "exp_to_next": 12000,
+        "hp": {
+          "current": 400,
+          "max": 400
+        },
+        "mp": {
+          "current": 320,
+          "max": 320
+        },
+        "stats": {
+          "STR": 33,
+          "AGI": 46,
+          "INT": 43,
+          "unspent_points": 0
+        },
+        "silver": 7500,
+        "mana_draughts": 3,
+        "tier": 3,
+        "crit_every_n_hits": 4,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6,
+        "permits": [
+          "Imperial Tier-C Solo Rift License"
+        ]
+      },
+      "target_level_range": "Lv 28 -> Lv 31",
+      "end_state": {
+        "level": 31,
+        "exp": 1800,
+        "exp_to_next": 15000,
+        "hp": {
+          "current": 445,
+          "max": 445
+        },
+        "mp": {
+          "current": 356,
+          "max": 356
+        },
+        "stats": {
+          "STR": 36,
+          "AGI": 50,
+          "INT": 46,
+          "unspent_points": 0
+        },
+        "silver": 7425,
+        "mana_draughts": 3,
+        "tier": 3,
+        "crit_every_n_hits": 4,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6,
+        "permits": [
+          "Imperial Tier-C Solo Rift License"
+        ]
+      }
+    },
+    "EP11": {
+      "title": "Semifinal Live Rift Gauntlet & Tier 4 Unlock",
+      "focus": "Dropped beneath the shattered Mirror-Ward Arena conduit into the Crimson Conduit Abyss, Astoria's trio battles a synchronized B-Rank Molten-Carapace Juggernaut and A-Rank Saber-Fang Rift Stalker after Solaris Academy's squad collapses, pushing Ronan's Split-Needle Volley cadence to awaken Tier 4 Relentless Resonance (Every 3rd hit | 2,500% / 25x Crit | 6.0s decay)",
+      "start_state": {
+        "level": 31,
+        "exp": 1800,
+        "exp_to_next": 15000,
+        "hp": {
+          "current": 445,
+          "max": 445
+        },
+        "mp": {
+          "current": 356,
+          "max": 356
+        },
+        "stats": {
+          "STR": 36,
+          "AGI": 50,
+          "INT": 46,
+          "unspent_points": 0
+        },
+        "silver": 7425,
+        "mana_draughts": 3,
+        "tier": 3,
+        "crit_every_n_hits": 4,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6,
+        "permits": [
+          "Imperial Tier-C Solo Rift License"
+        ]
+      },
+      "target_level_range": "Lv 31 -> Lv 34",
+      "end_state": {
+        "level": 34,
+        "exp": 3500,
+        "exp_to_next": 19000,
+        "hp": {
+          "current": 490,
+          "max": 490
+        },
+        "mp": {
+          "current": 392,
+          "max": 392
+        },
+        "stats": {
+          "STR": 39,
+          "AGI": 53,
+          "INT": 49,
+          "unspent_points": 0
+        },
+        "silver": 7425,
+        "mana_draughts": 0,
+        "tier": 4,
+        "crit_every_n_hits": 3,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6,
+        "permits": [
+          "Imperial Tier-C Solo Rift License"
+        ]
+      }
+    },
+    "EP12": {
+      "title": "Tri-Academy Finals & Tier-B Solo Rift License",
+      "focus": "Ascending from the Crimson Conduit Abyss under Lord Julian Mercer's 10-minute Imperial Snap-Finals Decree with torn sleeve and zero mana draughts, Ronan and Astoria battle Lv 38 Imperial Citadel Champion Valerius Thorne in A-Rank Deflection Plate, overloading his kinetic rebound vents with Tier 4 Every-3rd-Hit 2,500% Crits to shatter his chestplate, arrest Julian, claim the Imperial Tier-B Solo Rift License, and face Act IV's unscheduled A-Rank Crimson Breach over Ashfall Frontier Gorge",
+      "start_state": {
+        "level": 34,
+        "exp": 3500,
+        "exp_to_next": 19000,
+        "hp": {
+          "current": 490,
+          "max": 490
+        },
+        "mp": {
+          "current": 392,
+          "max": 392
+        },
+        "stats": {
+          "STR": 39,
+          "AGI": 53,
+          "INT": 49,
+          "unspent_points": 0
+        },
+        "silver": 7425,
+        "mana_draughts": 0,
+        "tier": 4,
+        "crit_every_n_hits": 3,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6,
+        "permits": [
+          "Imperial Tier-C Solo Rift License"
+        ]
+      },
+      "target_level_range": "Lv 34 -> Lv 38",
+      "end_state": {
+        "level": 38,
+        "exp": 4200,
+        "exp_to_next": 24000,
+        "hp": {
+          "current": 550,
+          "max": 550
+        },
+        "mp": {
+          "current": 440,
+          "max": 440
+        },
+        "stats": {
+          "STR": 43,
+          "AGI": 57,
+          "INT": 53,
+          "unspent_points": 0
+        },
+        "silver": 17425,
+        "mana_draughts": 0,
+        "tier": 4,
+        "crit_every_n_hits": 3,
+        "crit_multiplier": 25,
+        "crit_percent": 2500,
+        "decay_window_seconds": 6,
+        "permits": [
+          "Imperial Tier-C Solo Rift License",
+          "Imperial Tier-B Solo Rift License"
+        ]
       }
     }
   }

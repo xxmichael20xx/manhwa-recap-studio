@@ -1,0 +1,503 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Spatial Blink Stone"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Spatial Blink Stone"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Hit Four detonates at twenty-five hundred percent critical power! Ronan drives his dark steel dagger dead-center into the glowing central blink stone. Blinding crimson lightning splits the octagonal crystal wide apart on impact!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "B-Rank Prism-Shard Golem",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Spatial Blink Stone"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Spatial Blink Stone"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Prism-Shard Golem} in mirror ward arena.",
+    "narrative_sync": "The central blink stone explodes into dead cyan dust beneath Ronan's landing boots, snapping the golem's glowing power tether outright! Without its anchor, that refractive healing light dies completely. Stripped of its mirror armor, the towering B-Rank monster lurches backward in blind fury.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Prism-Shard Golem",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Prism-Shard Golem} in mirror ward arena.",
+    "narrative_sync": "Wrenching its massive stone arm free of Gideon's collapsing shield, the enraged golem charges blindly across scarred quartz! Its giant obsidian claw sweeps sideways in a crushing arc straight toward Ronan's ribs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ducking tightly beneath those massive stone knuckles with forty-seven agility, Ronan sidesteps past the lethal sweep without losing stride. Wind whips his torn left sleeve as he slips deep inside the giant's blind spot.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Mid-stride with his dagger poised low in his right hand, Ronan tilts an uncorked Minor Mana Draught straight to his lips with his left hand. Down to his last three vials, cool blue mana surges rapidly from two hundred seven to two hundred forty-seven!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "B-Rank Prism-Shard Golem",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{B-Rank Prism-Shard Golem} in mirror ward arena.",
+    "narrative_sync": "Overextended from its wild swing, the towering level-thirty-two golem stumbles wide with both heavy arms thrown clear. Its bright glowing cyan chest core lies completely exposed just three short paces ahead of Ronan's boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Tossing the empty glass bottle clear, Ronan drops low and flares his free left fingers toward that exposed glowing core. He fires a point-blank Split-Needle Volley straight across the narrow gap!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Three scorching one-mana needles hammer straight into the glowing cyan crystal heart—hit one, hit two, hit three! Spending down to two hundred forty-four mana fractures the core and primes Hit Four hot!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Before the staggered giant can snap its heavy stone gauntlets shut, Ronan launches straight upward off his back heel. Blazing crimson-gold resonance fire engulfs his dark steel blade, locking straight onto the cracked chest core!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ronan Hale",
+      "B-Rank Prism-Shard Golem",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Hit Four erupts at twenty-five hundred percent critical power! Ronan plunges his dark steel dagger deep into the glowing cyan chest core. Violent crimson lightning rips straight outward through every obsidian seam of the level-thirty-two boss!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ronan Hale",
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "The towering Prism-Shard Golem shatters completely into crumbling obsidian boulders and fading cyan embers across scarred quartz stone! Ronan lands swiftly between Freya and Gideon as rich boss experience surges through his chest. Heavy stone dust settles across the silent arena floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 31 | EXP 1,800/15,000 | HP 445/445 | MP 356/356 | STR 36 AGI 50 INT 46",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ronan's dark status window flashes gold straight to Level Thirty-One! Health climbs to four hundred forty-five, mana reaches three hundred fifty-six, and thirty-six strength, fifty agility, and forty-six intelligence glow beside Tier Three resonance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Dean Isolde Mercer",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in mirror ward arena.",
+    "narrative_sync": "Heavy iron chamber doors slide open as Chief Examiner Bramwell Cole and Dean Isolde Mercer stride rapidly down onto the scarred quartz floor. Both veterans halt beside the shattered central pedestal, grim eyes locking onto scorched ash underneath. Alarm chimes ring dimly across the stone walls.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Dean Isolde Mercer",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in mirror ward arena.",
+    "narrative_sync": "Cole drops beside the ruined pedestal and uncovers a scorched Imperial-black siphon rune etched deep beneath the stone base. He gestures sharply as Dean Mercer leans closer. That illegal conduit pumped raw B-Rank rift power straight from Lord Julian Mercer's council box!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in mirror ward arena.",
+    "narrative_sync": "High along the elevated Student Council balcony, Lord Julian Mercer gazes down at the exposed siphon rune without flinching once. Both hands stay tucked behind his black-and-gold coat while cold emerald eyes stay steady. Even caught red-handed, he refuses to yield an inch.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Dean Isolde Mercer",
+      "Chief Examiner Bramwell Cole",
+      "Lord Julian Mercer",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dean Isolde Mercer} in mirror ward arena.",
+    "narrative_sync": "Dean Isolde Mercer turns sharply toward the balcony as Cole watches beside her. \"Julian! You wired a lethal B-Rank siphon into a student match! Stand down immediately and face an Imperial tribunal!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lord Julian Mercer",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Lord Julian Mercer} in mirror ward arena.",
+    "narrative_sync": "Julian tilts his head slightly, his crisp voice cutting coldly across the hushed chamber while resting one palm on the brass rail. \"Read the Imperial Charter, Dean. Under the Frontier Breach Emergency Clause, any live arena rupture converts immediately into an active Semifinal survival bracket!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "mirror_ward_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Examiner Bramwell Cole",
+      "Lord Julian Mercer",
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Chief Examiner Bramwell Cole} in mirror ward arena.",
+    "narrative_sync": "Furious, Chief Examiner Cole snaps one arm upward to order Imperial wardens onto every council stairwell for an immediate arrest. Julian merely taps his signet against the carved rail. Deep below the shattered pedestal, hidden override gears groan violently!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "mirror_ward_arena",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Mirror-Ward Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in mirror ward arena.",
+    "narrative_sync": "Before Cole can enforce that arrest, the fractured central conduit beneath the arena floor tears wide open in blinding crimson-violet light! Jagged abyssal fissures spiderweb rapidly across mirrored quartz. Roaring subterranean tremors rattle every stone wall while red energy surges upward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Gripping his dark steel dagger tightly in his right hand beneath his torn left sleeve, Ronan drops into a braced guard near the widening tear. Blinding crimson light flashes across his dark eyes. Hot rift wind whips past his coat as alarm bells roar overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SEMIFINAL LIVE RIFT GAUNTLET | DROP 05:00 | LV 31 | HP 445/445 | MP 356/356",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Ronan's dark status window flashes urgent crimson: Semifinal Live Rift Gauntlet, multi-boss breach, drop in five minutes! Level thirty-one locks at four hundred forty-five health and three hundred fifty-six mana beneath that merciless timer.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Freya Ashworth",
+      "Gideon Sterling",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Aegis Tortoise Bulwark Ring",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Freya Ashworth} in mirror ward arena.",
+    "narrative_sync": "Freya and Gideon sprint back across scarred quartz and close ranks solidly beside Ronan with weapons and emerald ring barrier ready. Freya raises her silver rapier beside her charcoal buckler. Gideon lifts his ring hand, lighting green hexagonal facets across their stance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Gideon Sterling",
+      "Freya Ashworth",
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Aegis Tortoise Bulwark Ring",
+      "Ashworth Silver Rapier",
+      "Ashworth Rune-Buckler",
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Gideon Sterling} in mirror ward arena.",
+    "narrative_sync": "Roaring multi-boss rift tremors shake the cracked quartz floor violently beneath their boots as crimson mist billows up from below. Gideon clenches his emerald ring fist beside his teammates. \"Five minutes until drop—hold formation tight when that breach drags us under!\"",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "mirror_ward_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ronan Hale",
+      "Mirror-Ward Arena",
+      "Arcane Fang Dagger"
+    ],
+    "item_refs": [
+      "Arcane Fang Dagger"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ronan Hale} in mirror ward arena.",
+    "narrative_sync": "Standing firm above the roaring breach, Ronan keeps his dark dagger raised right-handed beneath his torn left sleeve. Hot crimson wind whips across his face as abyssal lightning flares below. Five minutes remain until Astoria's trio drops straight into the live Semifinal Rift Gauntlet!",
+    "locked_state_clauses": []
+  }
+]

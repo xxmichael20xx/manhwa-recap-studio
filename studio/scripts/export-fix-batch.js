@@ -92,12 +92,15 @@ function extractSceneBlock(matrixText, sceneId) {
 }
 
 /** Build lean per-message header (global rules live in Flow Agent Instructions). */
-function buildFlowDirectiveHeader({ collectionTitle, totalScenes, diegeticIds = [] }) {
+function buildFlowDirectiveHeader({ collectionTitle, totalScenes, diegeticIds = [], requiredElements = [] }) {
   const textLine = diegeticIds.length > 0
     ? `DIEGETIC TEXT WHITELIST: [${diegeticIds.join(', ')}] ONLY (all other scenes 100% pure textless)`
     : `DIEGETIC TEXT WHITELIST: NONE (100% pure textless across all ${totalScenes} scenes)`
+  const elemLine = requiredElements.length > 0
+    ? `\nREQUIRED FLOW ELEMENTS: [${requiredElements.join(', ')}] (verify exact names in Google Flow Elements tab before generating)`
+    : ''
 
-  return `TARGET COLLECTION: "${collectionTitle}" (create upfront if missing, pass collection_id directly into every generate_image call)
+  return `TARGET COLLECTION: "${collectionTitle}" (create upfront if missing, pass collection_id directly into every generate_image call)${elemLine}
 WAVE EXECUTION: ${totalScenes} scenes (process in waves of ${FLOW_WAVE_SIZE} -> rename each to filename="..." -> zero post-wave collection move)
 ${textLine}`
 }
@@ -321,10 +324,12 @@ function main() {
   const sections = [`# ${seriesLabel} ${epCode} — ${headingTitle}\n`]
   waveChunks.forEach((chunk, wIdx) => {
     const diegeticIds = chunk.filter(s => Boolean(s.hudText) || diegeticRe.test(s.promptBody)).map(s => s.sceneId)
+    const requiredElements = [...new Set(chunk.flatMap(s => [...(s.charRefs || []), ...(s.itemRefs || [])]).filter(Boolean))]
     const waveHeader = buildFlowDirectiveHeader({
       collectionTitle,
       totalScenes: chunk.length,
-      diegeticIds
+      diegeticIds,
+      requiredElements
     })
     const xmlBlocks = chunk.map(formatFlowSceneXml).join('\n\n')
     sections.push(`## Block ${wIdx + 1} (${chunk.map(s => s.sceneId).join(', ')})\n\n\`\`\`xml\n${waveHeader}\n\n${xmlBlocks}\n\`\`\``)

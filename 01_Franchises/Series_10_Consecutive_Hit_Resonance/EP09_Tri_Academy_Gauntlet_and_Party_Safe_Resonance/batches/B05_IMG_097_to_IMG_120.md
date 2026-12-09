@@ -57,7 +57,7 @@
   <layout>Tier C: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Giving Kaelen zero space to catch his balance inside the six-second decay window, Ronan darts straight in. He whips his open left fingertips forward in another tight burst. Three more one-mana needles drop him to two hundred seventy-eight mana.</narrative_sync>
-  <action_layer>Left midground @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve dashes low across scarred cracked basalt floor, holding @{Arcane Fang Dagger} in right hand angled back while flicking bare open left hand forward to launch three glowing violet mana needles in a tight cluster toward right background @{Commander Kaelen Vance} off-balance behind cracked @{Aegis Ironclad Bastion Shield} held across both plate-clad arms under cool grey overcast daylight.</action_layer>
+  <action_layer>Pure textless cinematic action frame under cool grey overcast daylight (zero white text boxes, zero caption cards, zero character bio labels, zero nameplates, zero comic speech bubbles): left midground @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve dashes low across scarred basalt, holding ONE single @{Arcane Fang Dagger} angled back in right hand while flicking bare open left hand forward to launch three glowing violet mana needles toward right background @{Commander Kaelen Vance} braced behind cracked @{Aegis Ironclad Bastion Shield} held across both plate-clad arms.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -130,7 +130,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Ronan steadies his breathing beneath his torn right sleeve as every bruise fades away. Across the arena, Gideon lowers his emerald ring hand and drops the green barrier. Beside them, Freya eases her silver rapier and buckler into a relaxed guard.</narrative_sync>
-  <action_layer>Across scarred cracked basalt floor strewn with scattered shattered steel plate shards under cool overcast daylight, far left @{Freya Ashworth} stands in a relaxed guard holding @{Ashworth Silver Rapier} in right hand lowered and @{Ashworth Rune-Buckler} strapped on left forearm, center @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve stands upright holding @{Arcane Fang Dagger} in right hand at his side with steady breath, and far right @{Gideon Sterling} lowers his hand wearing @{Aegis Tortoise Bulwark Ring} on his left middle finger (bare right hand) beneath faint emerald hexagonal ward wisps.</action_layer>
+  <action_layer>Wide victory shot across scarred basalt: @{Ronan Hale} centered with torn right shoulder sleeve and intact left sleeve lowering ONE matte charcoal @{Arcane Fang Dagger} in right hand; @{Freya Ashworth} at left holding @{Ashworth Silver Rapier} and @{Ashworth Rune-Buckler}; @{Gideon Sterling} at right wearing @{Aegis Tortoise Bulwark Ring} on left hand.</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -142,7 +142,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>For the first time, Astoria's three unlikely teammates stand shoulder to shoulder across scarred basalt. Their three-person tactic proved beyond doubt that allies never break Ronan's resonance chain. Overhead, the brass tournament horn rings twice to signal Round One's official end.</narrative_sync>
-  <action_layer>Standing shoulder to shoulder across scarred cracked basalt floor dotted with scattered shattered steel plate shards beneath tiered colosseum stone arches and cool grey overcast skies, far left @{Freya Ashworth} stands composed holding @{Ashworth Silver Rapier} in right hand and @{Ashworth Rune-Buckler} strapped on left forearm, center @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve faces forward holding @{Arcane Fang Dagger} in right hand lowered at rest, and far right @{Gideon Sterling} stands steady wearing @{Aegis Tortoise Bulwark Ring} on his left middle finger (bare right hand).</action_layer>
+  <action_layer>Standing shoulder to shoulder across scarred cracked basalt floor dotted with scattered shattered steel plate shards beneath tiered colosseum stone arches and cool grey overcast skies, far left @{Freya Ashworth} stands composed holding @{Ashworth Silver Rapier} in right hand and @{Ashworth Rune-Buckler} strapped on left forearm, center @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve faces forward holding @{Arcane Fang Dagger} in right hand lowered at rest, and far right @{Gideon Sterling} stands steady wearing @{Aegis Tortoise Bulwark Ring} on his left hand (bare right hand).</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -178,7 +178,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Ronan Hale} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Down on the scarred arena floor, Ronan freezes as the heavy iron exit gates slam shut under crackling violet lockdown runes instead of opening. Beside him, Freya and Gideon immediately snap back into guard stance!</narrative_sync>
-  <action_layer>On scarred cracked basalt floor strewn with scattered shattered steel plate shards in front of massive iron exit portcullises slammed shut under crackling violet lockdown runes and cool overcast daylight, far left @{Freya Ashworth} drops into an alert defensive stance with bare hands poised, center @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve halts upright with bare hands tense at his sides staring toward the sealed iron gates, and far right @{Gideon Sterling} braces forward raising his hand wearing @{Aegis Tortoise Bulwark Ring} on his left middle finger (bare right hand).</action_layer>
+  <action_layer>On scarred cracked basalt floor strewn with scattered shattered steel plate shards in front of massive iron exit portcullises slammed shut under crackling violet lockdown runes and cool overcast daylight, far left @{Freya Ashworth} drops into an alert defensive stance with bare hands poised, center @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve halts upright with bare hands tense at his sides staring toward the sealed iron gates, and far right @{Gideon Sterling} braces forward raising his hand wearing @{Aegis Tortoise Bulwark Ring} on his left hand (bare right hand).</action_layer>
   <prompt>
   </prompt>
 </scene>
@@ -275,7 +275,7 @@
   <layout>Tier B: Single-panel full-bleed horizontal cinematic plate</layout>
   <visual_literal>@{Freya Ashworth} in tri academy frontier colosseum.</visual_literal>
   <narrative_sync>Freya steps closer beside Gideon, her calm voice tight beneath the roaring wind. "Mirror-Construct arenas deploy shifting illusion decoys that phase straight through blades. Julian picked that chamber specifically to force empty-air whiffs and snap your fourth-hit counter to zero!"</narrative_sync>
-  <action_layer>Gathered close on scarred cracked basalt floor strewn with scattered shattered steel plate shards beneath wind-swept overcast grey skies and violet-lit perimeter pylons, far left @{Freya Ashworth} leans slightly inward mid-speech with serious narrowed gaze and bare hands poised calmly, center @{Gideon Sterling} stands firm at her flank wearing @{Aegis Tortoise Bulwark Ring} on his left middle finger (bare right hand) with watchful posture, and far right @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve listens intently with bare hands at his sides.</action_layer>
+  <action_layer>Gathered close on scarred cracked basalt floor strewn with scattered shattered steel plate shards beneath wind-swept overcast grey skies and violet-lit perimeter pylons, far left @{Freya Ashworth} leans slightly inward mid-speech with serious narrowed gaze and bare hands poised calmly, center @{Gideon Sterling} stands firm at her flank wearing @{Aegis Tortoise Bulwark Ring} on his left hand (bare right hand) with watchful posture, and far right @{Ronan Hale} wearing wearer's own torn jagged right shoulder sleeve and intact left sleeve listens intently with bare hands at his sides.</action_layer>
   <prompt>
   </prompt>
 </scene>
