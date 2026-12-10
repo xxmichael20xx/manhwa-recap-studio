@@ -122,7 +122,10 @@ export class TtsService {
   static async generateEpisodeAudio(franchiseId, episodeId, customVoice = null, options = {}) {
     // Strictly resolve canonical voice from active franchise Series_Bible.md (Zero voice drift invariant)
     const voice = await this.getCanonicalVoice(franchiseId)
-    const { force = false, batchIndex = null } = options
+    const { force = false, batchIndex = null, scenePauseMs = 0 } = options
+    const safePauseMs = Number.isFinite(Number(scenePauseMs))
+      ? Math.max(0, Math.min(2000, Math.round(Number(scenePauseMs))))
+      : 0
     const epPath = path.join(franchisesDir, franchiseId, episodeId)
     const scriptPath = path.join(epPath, '01_Episode_Script.md')
     const audioDir = this.getAudioDir(franchiseId, episodeId)
@@ -130,6 +133,25 @@ export class TtsService {
 
     await fs.mkdir(audioDir, { recursive: true })
     await fs.mkdir(subtitlesDir, { recursive: true })
+
+    // Check previous pause setting so changing --scene-pause re-concats cleanly without re-synthesising cached clips
+    const telemetryPath = path.join(audioDir, 'audio_telemetry.json')
+    let previousPauseMs = 0
+    if (fsSync.existsSync(telemetryPath)) {
+      try {
+        const prevTel = JSON.parse(await fs.readFile(telemetryPath, 'utf-8'))
+        previousPauseMs = Number(prevTel?.scenePauseMs) || 0
+      } catch (_) {}
+    }
+
+    // Prepare reusable exact-duration silence clip when opt-in inter-scene breath pause is enabled
+    let pauseFilePath = null
+    let actualPauseMs = 0
+    if (safePauseMs > 0) {
+      pauseFilePath = path.join(audioDir, `_scene_pause_${safePauseMs}ms.mp3`)
+      actualPauseMs = await this.createSilenceAudioFile(pauseFilePath, safePauseMs)
+    }
+
     const scriptContent = await fs.readFile(scriptPath, 'utf-8')
 
     // Parse scenes from script (Supports Dynamic Hybrid [IMG_XXX] format & legacy ### Scene blocks)
@@ -265,6 +287,8 @@ export class TtsService {
         let rawWords = []
         let exactDurationMs = 0
         let parsedSentences = []
+        const pauseBeforeMs = (actualPauseMs > 0 && generatedAudioFiles.length > 0) ? actualPauseMs : 0
+        const sceneStartMs = globalTimeMs + pauseBeforeMs
 
         // Check for existing valid audio on disk to prevent redundant network requests and avoid 429 throttling
         let fileExists = false
@@ -302,8 +326,8 @@ export class TtsService {
               if (Array.isArray(meta.relativeCues) && meta.relativeCues.length > 0) {
                 parsedSentences = meta.relativeCues.map(c => ({
                   text: c.text,
-                  start: globalTimeMs + c.startOffsetMs,
-                  end: globalTimeMs + c.endOffsetMs
+                  start: sceneStartMs + c.startOffsetMs,
+                  end: sceneStartMs + c.endOffsetMs
                 }))
               }
               if (Array.isArray(meta.rawWords)) {
@@ -518,8 +542,8 @@ export class TtsService {
 
                 parsedSentences.push({
                   text: currentGroup.map(item => item.text).join(' '),
-                  start: globalTimeMs + firstWord.startMs,
-                  end: globalTimeMs + cueEnd
+                  start: sceneStartMs + firstWord.startMs,
+                  end: sceneStartMs + cueEnd
                 })
 
                 currentGroup = []
@@ -530,7 +554,7 @@ export class TtsService {
           // Fallback if no word boundaries from Edge-TTS metadata
           if (parsedSentences.length === 0) {
             const rawSentences = text.match(/[^.!?]+[.!?]+(?:\s|$)/g) || [text]
-            let runningStart = globalTimeMs
+            let runningStart = sceneStartMs
             const totalChars = text.length
 
             for (const s of rawSentences) {
@@ -551,7 +575,7 @@ export class TtsService {
                 parsedSentences.push({
                   text: chunk,
                   start: runningStart,
-                  end: Math.min(globalTimeMs + exactDurationMs, runningStart + chunkDuration)
+                  end: Math.min(sceneStartMs + exactDurationMs, runningStart + chunkDuration)
                 })
                 runningStart += chunkDuration
               }
@@ -562,8 +586,8 @@ export class TtsService {
             try {
               const relativeCues = parsedSentences.map(c => ({
                 text: c.text,
-                startOffsetMs: c.start - globalTimeMs,
-                endOffsetMs: c.end - globalTimeMs
+                startOffsetMs: c.start - sceneStartMs,
+                endOffsetMs: c.end - sceneStartMs
               }))
               await fs.writeFile(metaPath, JSON.stringify({
                 scene: sceneIndex,
@@ -579,17 +603,25 @@ export class TtsService {
             allSubtitleEntries.push(s)
           }
 
+          if (pauseBeforeMs > 0 && results.length > 0) {
+            const prev = results[results.length - 1]
+            prev.pauseAfterMs = pauseBeforeMs
+            prev.effectiveDurationMs = (prev.durationMs || 0) + pauseBeforeMs
+          }
+
           results.push({
             scene: sceneIndex,
             filename,
             size: buffer.length,
             durationMs: exactDurationMs,
+            pauseAfterMs: 0,
+            effectiveDurationMs: exactDurationMs,
             wordCount: rawWords.length,
             cueCount: parsedSentences.length,
             previewText: text.substring(0, 80) + '...'
           })
 
-          globalTimeMs += exactDurationMs
+          globalTimeMs = sceneStartMs + exactDurationMs
 
           const pct = Math.min(85, Math.round(10 + (sceneIndex / extractedScenes.length) * 75))
           const currentLogs = [...(this.getStatus(franchiseId, episodeId).log || [])]
@@ -642,19 +674,25 @@ export class TtsService {
     await fs.writeFile(srtPath, srtContent.trim(), 'utf-8')
     await fs.writeFile(vttPath, vttContent.trim(), 'utf-8')
 
-    // Concatenate all audio files into a seamless master track via FFmpeg (skip if all scenes cached and master exists)
+    // Concatenate all audio files into a seamless master track via FFmpeg (re-concat if pause setting changed)
     const masterAudioPath = path.join(audioDir, '01_Episode_Master.mp3')
-    if (generatedAudioFiles.length > 0 && (synthesizedCount > 0 || force || !fsSync.existsSync(masterAudioPath))) {
-      await this.concatenateAudioFiles(generatedAudioFiles, masterAudioPath)
-    } else if (synthesizedCount === 0 && fsSync.existsSync(masterAudioPath)) {
-      console.log(`[CACHE] All ${results.length} scene(s) matched cache; reusing existing ${masterAudioPath}`)
+    const pauseChanged = previousPauseMs !== safePauseMs
+    try {
+      if (generatedAudioFiles.length > 0 && (synthesizedCount > 0 || force || pauseChanged || !fsSync.existsSync(masterAudioPath))) {
+        await this.concatenateAudioFiles(generatedAudioFiles, masterAudioPath, pauseFilePath)
+      } else if (synthesizedCount === 0 && fsSync.existsSync(masterAudioPath)) {
+        console.log(`[CACHE] All ${results.length} scene(s) matched cache; reusing existing ${masterAudioPath}`)
+      }
+    } finally {
+      if (pauseFilePath) {
+        await fs.unlink(pauseFilePath).catch(() => {})
+      }
     }
     // Write real audio telemetry cache
     const totalSeconds = Math.round(globalTimeMs / 1000)
     const mins = Math.floor(totalSeconds / 60)
     const secs = totalSeconds % 60
     const formattedDuration = `${mins}m ${secs}s`
-    const telemetryPath = path.join(audioDir, 'audio_telemetry.json')
     const narrativeHash = await this.computeNarrativeHash(franchiseId, episodeId)
     try {
       await fs.writeFile(telemetryPath, JSON.stringify({
@@ -662,6 +700,8 @@ export class TtsService {
         formattedDuration,
         trackCount: results.length,
         voice,
+        scenePauseMs: safePauseMs,
+        actualPauseMs,
         narrativeHash,
         measuredAt: new Date().toISOString()
       }, null, 2), 'utf-8')
@@ -689,10 +729,44 @@ export class TtsService {
     }
   }
 
-  static async concatenateAudioFiles(filePaths, outputPath) {
+  static async createSilenceAudioFile(outputPath, durationMs) {
+    const durSec = Math.max(0.05, Number(durationMs) / 1000)
+    await new Promise((resolve, reject) => {
+      let stderr = ''
+      const proc = spawn('ffmpeg', [
+        '-y',
+        '-f', 'lavfi',
+        '-i', 'anullsrc=r=24000:cl=mono',
+        '-t', durSec.toFixed(3),
+        '-c:a', 'libmp3lame',
+        '-b:a', '48k',
+        '-ar', '24000',
+        '-ac', '1',
+        outputPath.replace(/\\/g, '/')
+      ])
+      proc.stderr.on('data', d => { stderr += d.toString() })
+      proc.on('close', (code) => {
+        if (code === 0) resolve()
+        else reject(new Error(`Silence track generation failed (${code}): ${stderr.slice(-200)}`))
+      })
+      proc.on('error', reject)
+    })
+    const measuredSec = await this.getAudioDuration(outputPath)
+    return measuredSec > 0 ? Math.round(measuredSec * 1000) : Math.round(durationMs)
+  }
+
+  static async concatenateAudioFiles(filePaths, outputPath, pauseFilePath = null) {
     return new Promise(async (resolve, reject) => {
       const concatListPath = path.join(path.dirname(outputPath), 'concat_list.txt')
-      const fileListContent = filePaths.map(f => `file '${f.replace(/\\/g, '/').replace(/'/g, "'\\''")}'`).join('\n')
+      const concatEntries = []
+      const hasPause = Boolean(pauseFilePath && fsSync.existsSync(pauseFilePath))
+      for (let i = 0; i < filePaths.length; i++) {
+        concatEntries.push(filePaths[i])
+        if (hasPause && i < filePaths.length - 1) {
+          concatEntries.push(pauseFilePath)
+        }
+      }
+      const fileListContent = concatEntries.map(f => `file '${f.replace(/\\/g, '/').replace(/'/g, "'\\''")}'`).join('\n')
       await fs.writeFile(concatListPath, fileListContent, 'utf-8')
 
       let stderr = ''

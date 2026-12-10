@@ -545,6 +545,7 @@ export class VideoService {
     const durationSec = Math.max(1.0, framesCount / 30)
     const effectType = effectOptions?.effectType || 'none'
     const flashColor = effectOptions?.flashColor || 'white'
+    const panelScroll = Boolean(effectOptions?.panelScroll && isVertical)
 
     // 1. Primary: Omni-Directional Sub-Pixel GPU Motion Engine (24 FPS Sub-Pixel Interpolation)
     try {
@@ -556,7 +557,8 @@ export class VideoService {
         outputPath,
         encoder,
         effectType,
-        flashColor
+        flashColor,
+        panelScroll
       })
     } catch (motionErr) {
       console.warn(`MotionEngine attempt 1 failed for ${path.basename(imagePath)}, retrying:`, motionErr.message)
@@ -569,7 +571,8 @@ export class VideoService {
           outputPath,
           encoder,
           effectType,
-          flashColor
+          flashColor,
+          panelScroll
         })
       } catch (retryErr) {
         console.error(`MotionEngine retry failed for ${path.basename(imagePath)}:`, retryErr.message)
@@ -837,10 +840,12 @@ export class VideoService {
 
         // Check Smart Clip Cache for GPU engine
         const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
+        const usePanelScroll = Boolean(enableImpactMotion && isVertical)
         const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
           ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
           : ''
-        const cacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}_sp20.mp4`
+        const psSuffix = usePanelScroll ? '_ps' : ''
+        const cacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}${psSuffix}_sp20.mp4`
         const cachedClipPath = path.join(clipCacheDir, cacheKey)
         let isCachedValid = false
 
@@ -866,14 +871,14 @@ export class VideoService {
         if (!isCachedValid) {
           // Render pristine Full-Bleed Pan & Scan Ken Burns clip with target encoder
           try {
-            await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, clipPath, engine, fxEntry || {})
+            await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, clipPath, engine, { ...(fxEntry || {}), panelScroll: usePanelScroll })
             if (engine !== 'old_cpu') {
               await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
             }
           } catch (renderErr) {
             console.warn(`[VideoService] Clip render error for ${beat.tag}, retrying:`, renderErr.message)
             try {
-              await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, 0, clipPath, engine, fxEntry || {})
+              await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, 0, clipPath, engine, { ...(fxEntry || {}), panelScroll: usePanelScroll })
               if (engine !== 'old_cpu') {
                 await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
               }
@@ -960,13 +965,15 @@ export class VideoService {
         } catch (_) {}
 
         const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
+        const usePanelScroll = Boolean(enableImpactMotion && isVertical)
         const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
           ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
           : ''
+        const psSuffix = usePanelScroll ? '_ps' : ''
         const reClipPath = path.join(tempClipsDir, `clip_${String(beatIndex).padStart(3, '0')}.mp4`)
         console.warn(`[Auto-Heal] Re-rendering corrupt/missing clip ${beatIndex + 1}/${targetBeats.length} (${beat.tag})...`)
-        await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, reClipPath, 'auto', fxEntry || {})
-        const healCacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}_sp20.mp4`
+        await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, reClipPath, 'auto', { ...(fxEntry || {}), panelScroll: usePanelScroll })
+        const healCacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}${psSuffix}_sp20.mp4`
         await fs.copyFile(reClipPath, path.join(clipCacheDir, healCacheKey)).catch(() => {})
         validatedClipFiles.push(reClipPath)
       } else {

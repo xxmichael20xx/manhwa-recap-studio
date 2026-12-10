@@ -56,7 +56,8 @@ if (!isMainThread) {
       watermarkPos,
       subtitleCues,
       effectType = 'none',
-      flashColor = 'white'
+      flashColor = 'white',
+      panelScroll = false
     } = task
 
     const fps = 24
@@ -98,7 +99,8 @@ if (!isMainThread) {
         watermarkPos: watermarkPos || null,
         subtitleCues: subtitleCues || null,
         effectType: effectType || 'none',
-        flashColor: flashColor || 'white'
+        flashColor: flashColor || 'white',
+        panelScroll: Boolean(panelScroll)
       })
     } catch (err) {
       const fallbackEncoder = /nvenc|session|memory|resource/i.test(err.message) ? 'old_cpu' : targetEncoder
@@ -115,7 +117,8 @@ if (!isMainThread) {
         watermarkPos: watermarkPos || null,
         subtitleCues: subtitleCues || null,
         effectType: effectType || 'none',
-        flashColor: flashColor || 'white'
+        flashColor: flashColor || 'white',
+        panelScroll: Boolean(panelScroll)
       })
     }
 
@@ -191,6 +194,7 @@ const parseCliArgs = (argv) => {
     sfxCooldownSec: 20,
     enableImpactMotion: false,
     motionCooldownSec: 15,
+    scenePauseMs: 0,
     watermark: true,
     watermarkOpacity: 0.20,
     watermarkPosition: 'top_right'
@@ -245,6 +249,8 @@ const parseCliArgs = (argv) => {
       opts.enableImpactMotion = true
     } else if (a === '--motion-cooldown' && args[i + 1]) {
       opts.motionCooldownSec = Number(args[++i])
+    } else if (a === '--scene-pause' && args[i + 1]) {
+      opts.scenePauseMs = Math.max(0, Math.min(2000, parseInt(args[++i], 10) || 0))
     } else if (a === '--dry-run') {
       opts.dryRun = true
     } else if (a === '--help' || a === '-h') {
@@ -785,14 +791,15 @@ const getEpisodeReadiness = async (franchiseId, episodeId) => {
   }
 }
 
-const generateAudioAndTelemetry = async (franchiseId, episodeId, voice, force = false) => {
-  console.log(`\n▶ Synthesizing EdgeTTS audio + SRT for ${franchiseId}/${episodeId} (voice: ${voice})...`)
-  const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, { force })
+const generateAudioAndTelemetry = async (franchiseId, episodeId, voice, force = false, scenePauseMs = 0) => {
+  console.log(`\n▶ Synthesizing EdgeTTS audio + SRT for ${franchiseId}/${episodeId} (voice: ${voice}${scenePauseMs > 0 ? `, pause: ${scenePauseMs}ms` : ''})...`)
+  const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, { force, scenePauseMs })
   const epDir = path.join(franchisesDir, franchiseId, episodeId)
   const sceneDurations = {}
   for (const f of result.files || []) {
     const sKey = `IMG_${String(f.scene).padStart(3, '0')}`
-    sceneDurations[sKey] = Number(((f.durationMs || 0) / 1000).toFixed(3))
+    const durMs = f.effectiveDurationMs || f.durationMs || 0
+    sceneDurations[sKey] = Number((durMs / 1000).toFixed(3))
   }
   const telemetryPath = path.join(epDir, 'audio_telemetry.json')
   const narrativeHash = await TtsService.computeNarrativeHash(franchiseId, episodeId)
@@ -1006,7 +1013,7 @@ const runInteractiveWizard = async (opts) => {
 
     if (pendingAudioVoice) {
       console.log('\n▶ All prompts complete — running Edge-TTS audio + auto-compiling video unattended...')
-      await generateAudioAndTelemetry(franchiseId, episodeId, pendingAudioVoice, Boolean(status.audioStale))
+      await generateAudioAndTelemetry(franchiseId, episodeId, pendingAudioVoice, Boolean(status.audioStale), opts.scenePauseMs)
     }
 
     return { franchiseId, episodeId }
@@ -1052,6 +1059,7 @@ Options:
   --sfx-cooldown SEC   Minimum seconds between automatic SFX cues (default: 20)
   --impact-motion      Enable opt-in procedural camera accents (shake/flash/zoom/breath)
   --motion-cooldown S  Minimum seconds between kinetic impact motion cues (default: 15)
+  --scene-pause MS     Inter-scene breath pause in ms when using --with-audio (default: 0; e.g. 350)
   --dry-run            Validate audio, timeline, images, and cache hits without rendering
 `.trim())
 }
@@ -1080,10 +1088,10 @@ if (isMainThread) {
 
     if (opts.withAudio) {
       const st = await getEpisodeReadiness(franchiseId, episodeId)
-      if (!st.hasAudio || !st.hasSrt || st.audioStale) {
+      if (!st.hasAudio || !st.hasSrt || st.audioStale || opts.scenePauseMs > 0) {
         const voice = await resolveBibleVoice(franchiseId)
-        console.log(`\n🎙️ [--with-audio] Generating Edge-TTS audio + SRT (voice: ${voice})...`)
-        await generateAudioAndTelemetry(franchiseId, episodeId, voice, Boolean(st.audioStale))
+        console.log(`\n🎙️ [--with-audio] Generating Edge-TTS audio + SRT (voice: ${voice}${opts.scenePauseMs > 0 ? `, pause: ${opts.scenePauseMs}ms` : ''})...`)
+        await generateAudioAndTelemetry(franchiseId, episodeId, voice, Boolean(st.audioStale), opts.scenePauseMs)
       } else {
         console.log('\n🎙️ [--with-audio] Master audio & SRT already up to date -> proceeding to compilation.')
       }
@@ -1154,11 +1162,24 @@ if (isMainThread) {
     console.log(`Batches   : ${targetBatchIndices.map(b => String(b + 1).padStart(2, '0')).join(', ')}`)
     console.log('════════════════════════════════════════════════════════════════')
 
+    let isVerticalDeck = false
+    if (fullBeats.length > 0 && imgFilesOnly.length > 0) {
+      const sampleImgPath = resolveBeatImagePath(fullBeats[0].tag, 0, existingImages, imagesDir)
+      if (fsSync.existsSync(sampleImgPath)) {
+        try {
+          const meta = await sharp(sampleImgPath).metadata()
+          isVerticalDeck = (meta.width / meta.height) < 0.95
+        } catch (_) {}
+      }
+    }
+    const usePanelScroll = Boolean(opts.enableImpactMotion && isVerticalDeck)
+
     const makeCacheKey = (beat, globalIdx, sceneCues, wmSig, fxEntry = null) => {
       const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
         ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
         : ''
-      const base = `${beat.tag}_f${beat.frames}_m${opts.kenBurns ? globalIdx : 0}${fxSuffix}`
+      const psSuffix = usePanelScroll ? '_ps' : ''
+      const base = `${beat.tag}_f${beat.frames}_m${opts.kenBurns ? globalIdx : 0}${fxSuffix}${psSuffix}`
       if (!opts.singlePass) return `${base}_2p.mp4`
       const cueHash = crypto
         .createHash('sha1')
@@ -1302,7 +1323,8 @@ if (isMainThread) {
               watermarkPos: bakedWatermark?.pos || null,
               subtitleCues: sceneCues,
               effectType: fxEntry?.effectType || 'none',
-              flashColor: fxEntry?.flashColor || 'white'
+              flashColor: fxEntry?.flashColor || 'white',
+              panelScroll: usePanelScroll
             }))
 
             clipPaths[localIdx] = clipPath

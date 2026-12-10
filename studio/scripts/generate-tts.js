@@ -8,7 +8,17 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 
 const args = process.argv.slice(2)
-const positionalArgs = args.filter(a => !a.startsWith('--'))
+let scenePauseMs = 0
+const positionalArgs = []
+for (let i = 0; i < args.length; i++) {
+  if (args[i] === '--scene-pause' && args[i + 1]) {
+    scenePauseMs = Math.max(0, Math.min(2000, parseInt(args[++i], 10) || 0))
+  } else if (args[i].startsWith('--scene-pause=')) {
+    scenePauseMs = Math.max(0, Math.min(2000, parseInt(args[i].split('=')[1], 10) || 0))
+  } else if (!args[i].startsWith('--')) {
+    positionalArgs.push(args[i])
+  }
+}
 const franchiseId = positionalArgs[0] || 'Series_04_The_Billion_Year_Sovereign'
 const episodeId = positionalArgs[1] || 'EP02_The_Campus_Appraisal_and_The_Celestial_Countdown'
 let defaultBibleVoice = 'en-GB-RyanNeural'
@@ -38,15 +48,17 @@ console.log(`Franchise : ${franchiseId}`)
 console.log(`Episode   : ${episodeId}`)
 console.log(`Voice     : ${voice}`)
 console.log(`Force     : ${force}`)
+console.log(`Scene Gap : ${scenePauseMs > 0 ? `${scenePauseMs}ms breath pause` : '0ms (default)'}`)
 console.log('-'.repeat(78))
 
 try {
-  const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, { force })
+  const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, { force, scenePauseMs })
   const epDir = path.resolve(__dirname, '../../01_Franchises', franchiseId, episodeId)
   const sceneDurations = {}
   for (const f of result.files || []) {
     const sKey = `IMG_${String(f.scene).padStart(3, '0')}`
-    sceneDurations[sKey] = Number(((f.durationMs || 0) / 1000).toFixed(3))
+    const durMs = f.effectiveDurationMs || f.durationMs || 0
+    sceneDurations[sKey] = Number((durMs / 1000).toFixed(3))
   }
   const telemetryPath = path.join(epDir, 'audio_telemetry.json')
   const narrativeHash = await TtsService.computeNarrativeHash(franchiseId, episodeId)

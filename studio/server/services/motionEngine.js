@@ -385,7 +385,8 @@ export class MotionEngine {
     watermarkPos = null,    // { x, y } in 1920x1080 coordinates
     subtitleCues = null,    // [{ startSec, endSec, text }] relative to clip start
     effectType = 'none',    // 'none' | 'camera_shake' | 'impact_flash' | 'zoom_punch' | 'subtle_breath'
-    flashColor = 'white'    // 'white' | 'gold' | 'cyan'
+    flashColor = 'white',   // 'white' | 'gold' | 'cyan'
+    panelScroll = false     // opt-in snappier vertical 9:16 panel-guided scroll (no-op on 16:9)
   }) {
     const img = await loadImage(imagePath)
     const imgW = img.width
@@ -592,6 +593,14 @@ export class MotionEngine {
           }
         }
 
+        if (panelScroll) {
+          curZoom += 0.10
+          const panelSweep = motionType === 'vertical_glide_up'
+            ? (progress - 0.5) * 110
+            : (0.5 - progress) * 110
+          curY += panelSweep
+        }
+
         curX += accent.dx
         curY += accent.dy
         curZoom += accent.zoomDelta
@@ -640,6 +649,14 @@ export class MotionEngine {
           curX = -(maxLandScrollX * (1.0 - progress))
           curY = landCenterY
           curZoom = 1.02 + 0.12 * progress
+        }
+
+        if (panelScroll) {
+          curZoom += 0.10
+          const panelSweep = motionType === 'vertical_glide_up'
+            ? (progress - 0.5) * 110
+            : (0.5 - progress) * 110
+          curY += panelSweep
         }
 
         curX += accent.dx
