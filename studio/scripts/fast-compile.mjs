@@ -29,6 +29,7 @@ import { MotionEngine } from '../server/services/motionEngine.js'
 import { ActivityLogService } from '../server/services/activityLogService.js'
 import { PackagingService } from '../server/services/packagingService.js'
 import { SfxDirector } from '../server/services/sfxDirector.js'
+import { MotionDirector } from '../server/services/motionDirector.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -53,7 +54,9 @@ if (!isMainThread) {
       singlePass,
       watermarkPath,
       watermarkPos,
-      subtitleCues
+      subtitleCues,
+      effectType = 'none',
+      flashColor = 'white'
     } = task
 
     const fps = 24
@@ -93,7 +96,9 @@ if (!isMainThread) {
         singlePass: Boolean(singlePass),
         watermarkPath: watermarkPath || null,
         watermarkPos: watermarkPos || null,
-        subtitleCues: subtitleCues || null
+        subtitleCues: subtitleCues || null,
+        effectType: effectType || 'none',
+        flashColor: flashColor || 'white'
       })
     } catch (err) {
       const fallbackEncoder = /nvenc|session|memory|resource/i.test(err.message) ? 'old_cpu' : targetEncoder
@@ -108,7 +113,9 @@ if (!isMainThread) {
         singlePass: Boolean(singlePass),
         watermarkPath: watermarkPath || null,
         watermarkPos: watermarkPos || null,
-        subtitleCues: subtitleCues || null
+        subtitleCues: subtitleCues || null,
+        effectType: effectType || 'none',
+        flashColor: flashColor || 'white'
       })
     }
 
@@ -180,8 +187,10 @@ const parseCliArgs = (argv) => {
     bgmTrack: '01_Catacombs_SubBass_Drone.mp3',
     bgmVolume: -22,
     enableSfx: false,
-    sfxVolume: -16,
+    sfxVolume: -3,
     sfxCooldownSec: 20,
+    enableImpactMotion: false,
+    motionCooldownSec: 15,
     watermark: true,
     watermarkOpacity: 0.20,
     watermarkPosition: 'top_right'
@@ -232,6 +241,10 @@ const parseCliArgs = (argv) => {
       opts.sfxVolume = Number(args[++i])
     } else if (a === '--sfx-cooldown' && args[i + 1]) {
       opts.sfxCooldownSec = Number(args[++i])
+    } else if (a === '--impact-motion') {
+      opts.enableImpactMotion = true
+    } else if (a === '--motion-cooldown' && args[i + 1]) {
+      opts.motionCooldownSec = Number(args[++i])
     } else if (a === '--dry-run') {
       opts.dryRun = true
     } else if (a === '--help' || a === '-h') {
@@ -1035,8 +1048,10 @@ Options:
   --bgm FILE           BGM filename in assets/audio/bgm/ or "none"
   --bgm-vol DB         BGM volume offset in dB (default: -22)
   --sfx                Enable opt-in automated foley & SFX bus (assets/audio/sfx/)
-  --sfx-vol DB         SFX target volume in dB (default: -16, range -32 to -6)
+  --sfx-vol DB         SFX gain offset in dB relative to normalised assets (default: -3, range -24 to +6)
   --sfx-cooldown SEC   Minimum seconds between automatic SFX cues (default: 20)
+  --impact-motion      Enable opt-in procedural camera accents (shake/flash/zoom/breath)
+  --motion-cooldown S  Minimum seconds between kinetic impact motion cues (default: 15)
   --dry-run            Validate audio, timeline, images, and cache hits without rendering
 `.trim())
 }
@@ -1117,6 +1132,13 @@ if (isMainThread) {
         })
       : null
 
+    const motionPlan = opts.enableImpactMotion
+      ? await MotionDirector.planEpisodeMotion(franchiseId, episodeId, {
+          timelineBeats: fullBeats,
+          cooldownSec: opts.motionCooldownSec
+        })
+      : null
+
     console.log('════════════════════════════════════════════════════════════════')
     console.log('⚡ MANHWA FAST-COMPILE V2 (Single-Pass + GPU Shader + Pipelined)')
     console.log('════════════════════════════════════════════════════════════════')
@@ -1125,14 +1147,18 @@ if (isMainThread) {
     console.log(`Images    : ${imgFilesOnly.length} files | Timeline Cuts: ${fullBeats.length} (${totalBatches} batches)`)
     console.log(`Audio     : ${totalDuration.toFixed(1)}s | SRT: ${hasSrt ? `${rawSrtCues.length} cues` : 'MISSING'}`)
     console.log(`SFX Layer : ${opts.enableSfx ? `ON (${sfxPlan.activeEvents.length} ready / ${sfxPlan.plannedEvents.length} matched, cooldown ${sfxPlan.cooldownSec}s, ${sfxPlan.sfxVolume}dB)` : 'OFF (pass --sfx to enable)'}`)
+    console.log(`Motion FX : ${opts.enableImpactMotion ? `ON (${motionPlan.events.length} accented scenes, cooldown ${motionPlan.cooldownSec}s)` : 'OFF (pass --impact-motion to enable)'}`)
     console.log(`Engine    : ${resolvedEngineLabel}`)
     console.log(`Mode      : ${opts.singlePass ? 'Single-Pass Composite (-c:v copy mux)' : `Two-Pass libass (${muxEncoder.label})`}`)
     console.log(`Workers   : ${opts.workers} threads | NVENC Cap: ${opts.nvencSessions} concurrent sessions`)
     console.log(`Batches   : ${targetBatchIndices.map(b => String(b + 1).padStart(2, '0')).join(', ')}`)
     console.log('════════════════════════════════════════════════════════════════')
 
-    const makeCacheKey = (beat, globalIdx, sceneCues, wmSig) => {
-      const base = `${beat.tag}_f${beat.frames}_m${opts.kenBurns ? globalIdx : 0}`
+    const makeCacheKey = (beat, globalIdx, sceneCues, wmSig, fxEntry = null) => {
+      const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
+        ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
+        : ''
+      const base = `${beat.tag}_f${beat.frames}_m${opts.kenBurns ? globalIdx : 0}${fxSuffix}`
       if (!opts.singlePass) return `${base}_2p.mp4`
       const cueHash = crypto
         .createHash('sha1')
@@ -1164,7 +1190,8 @@ if (isMainThread) {
             const beat = slice[i]
             const globalIdx = start + i
             const sceneCues = opts.singlePass ? sliceSceneSubtitles(rawSrtCues, beat.startTime, beat.endTime) : []
-            const cacheKey = makeCacheKey(beat, globalIdx, sceneCues, bakedWatermark?.signature)
+            const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
+            const cacheKey = makeCacheKey(beat, globalIdx, sceneCues, bakedWatermark?.signature, fxEntry)
             if (fsSync.existsSync(path.join(clipCacheDir, cacheKey))) cacheHits++
           }
         }
@@ -1175,6 +1202,14 @@ if (isMainThread) {
             const ts = VideoService.formatTimestamp(ev.triggerSec)
             const state = ev.exists ? 'READY  ' : 'MISSING'
             console.log(`  [${ts}] ${ev.tag} -> ${ev.cueId.padEnd(16)} [${state}] (${ev.gainDb}dB | ${ev.source}: "${ev.matchedKeyword}")`)
+          }
+        }
+        if (opts.enableImpactMotion && motionPlan) {
+          console.log(`\n── Motion FX Cue Sheet Preview (${motionPlan.events.length} accented scenes, cooldown=${motionPlan.cooldownSec}s) ──`)
+          for (const ev of motionPlan.events) {
+            const ts = VideoService.formatTimestamp(ev.startSec)
+            const fxLabel = ev.effectType === 'impact_flash' ? `${ev.effectType}:${ev.flashColor}` : ev.effectType
+            console.log(`  [${ts}] ${ev.tag} -> ${fxLabel.padEnd(20)} (${ev.source}: "${ev.matchedKeyword}")`)
           }
         }
         return
@@ -1247,7 +1282,8 @@ if (isMainThread) {
             const sceneCues = (opts.singlePass && opts.burnSubtitles)
               ? sliceSceneSubtitles(rawSrtCues, beat.startTime, beat.endTime)
               : []
-            const cacheKey = makeCacheKey(beat, globalBeatIdx, sceneCues, bakedWatermark?.signature)
+            const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
+            const cacheKey = makeCacheKey(beat, globalBeatIdx, sceneCues, bakedWatermark?.signature, fxEntry)
             const cachedClipPath = path.join(clipCacheDir, cacheKey)
 
             // Gate NVENC sessions via shared semaphore so workers never trip consumer GPU session caps
@@ -1264,7 +1300,9 @@ if (isMainThread) {
               singlePass: opts.singlePass,
               watermarkPath: bakedWatermark?.bakedPath || null,
               watermarkPos: bakedWatermark?.pos || null,
-              subtitleCues: sceneCues
+              subtitleCues: sceneCues,
+              effectType: fxEntry?.effectType || 'none',
+              flashColor: fxEntry?.flashColor || 'white'
             }))
 
             clipPaths[localIdx] = clipPath

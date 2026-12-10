@@ -11,6 +11,7 @@ import { ActivityLogService } from './activityLogService.js'
 import { MotionEngine } from './motionEngine.js'
 import { ReleaseLogService } from './releaseLogService.js'
 import { SfxDirector } from './sfxDirector.js'
+import { MotionDirector } from './motionDirector.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -539,9 +540,11 @@ export class VideoService {
    * - In-browser Skia floating-point sub-pixel rasterization with 40px feathered ambient drop shadow.
    * - 100% Constant uniform linear velocity from frame 0 to frame N (zero slow starts, zero speedups, zero dead stalls).
    */
-  static async renderFullBleedKenBurnsClip(imagePath, isVertical, framesCount, motionIndex, outputPath, encoder = 'auto') {
+  static async renderFullBleedKenBurnsClip(imagePath, isVertical, framesCount, motionIndex, outputPath, encoder = 'auto', effectOptions = {}) {
     const fps = 24
     const durationSec = Math.max(1.0, framesCount / 30)
+    const effectType = effectOptions?.effectType || 'none'
+    const flashColor = effectOptions?.flashColor || 'white'
 
     // 1. Primary: Omni-Directional Sub-Pixel GPU Motion Engine (24 FPS Sub-Pixel Interpolation)
     try {
@@ -551,7 +554,9 @@ export class VideoService {
         fps,
         motionIndex,
         outputPath,
-        encoder
+        encoder,
+        effectType,
+        flashColor
       })
     } catch (motionErr) {
       console.warn(`MotionEngine attempt 1 failed for ${path.basename(imagePath)}, retrying:`, motionErr.message)
@@ -562,7 +567,9 @@ export class VideoService {
           fps,
           motionIndex,
           outputPath,
-          encoder
+          encoder,
+          effectType,
+          flashColor
         })
       } catch (retryErr) {
         console.error(`MotionEngine retry failed for ${path.basename(imagePath)}:`, retryErr.message)
@@ -629,8 +636,10 @@ export class VideoService {
       bgmTrack = '01_Catacombs_SubBass_Drone.mp3', 
       bgmVolume = -22,
       enableSfx = false,
-      sfxVolume = -16,
+      sfxVolume = -3,
       sfxCooldownSec = 20,
+      enableImpactMotion = false,
+      motionCooldownSec = 15,
       batchIndex = null,
       watermark = true,
       watermarkOpacity = 0.20,
@@ -726,6 +735,12 @@ export class VideoService {
 
     // 2. Parse Dynamic Timeline Beats
     const fullTimelineBeats = await this.parseDynamicTimeline(franchiseId, episodeId, totalDurationSeconds)
+    const motionPlan = enableImpactMotion
+      ? await MotionDirector.planEpisodeMotion(franchiseId, episodeId, {
+          timelineBeats: fullTimelineBeats,
+          cooldownSec: motionCooldownSec
+        })
+      : null
     
     let targetBeats = fullTimelineBeats
     let batchStartTime = 0
@@ -821,7 +836,11 @@ export class VideoService {
         }
 
         // Check Smart Clip Cache for GPU engine
-        const cacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}_sp20.mp4`
+        const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
+        const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
+          ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
+          : ''
+        const cacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}_sp20.mp4`
         const cachedClipPath = path.join(clipCacheDir, cacheKey)
         let isCachedValid = false
 
@@ -847,14 +866,14 @@ export class VideoService {
         if (!isCachedValid) {
           // Render pristine Full-Bleed Pan & Scan Ken Burns clip with target encoder
           try {
-            await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, clipPath, engine)
+            await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, clipPath, engine, fxEntry || {})
             if (engine !== 'old_cpu') {
               await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
             }
           } catch (renderErr) {
             console.warn(`[VideoService] Clip render error for ${beat.tag}, retrying:`, renderErr.message)
             try {
-              await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, 0, clipPath, engine)
+              await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, 0, clipPath, engine, fxEntry || {})
               if (engine !== 'old_cpu') {
                 await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
               }
@@ -940,10 +959,14 @@ export class VideoService {
           isVertical = (meta.width / meta.height) < 0.95
         } catch (_) {}
 
+        const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
+        const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
+          ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
+          : ''
         const reClipPath = path.join(tempClipsDir, `clip_${String(beatIndex).padStart(3, '0')}.mp4`)
         console.warn(`[Auto-Heal] Re-rendering corrupt/missing clip ${beatIndex + 1}/${targetBeats.length} (${beat.tag})...`)
-        await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, reClipPath)
-        const healCacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}_sp20.mp4`
+        await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, reClipPath, 'auto', fxEntry || {})
+        const healCacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}_sp20.mp4`
         await fs.copyFile(reClipPath, path.join(clipCacheDir, healCacheKey)).catch(() => {})
         validatedClipFiles.push(reClipPath)
       } else {

@@ -235,6 +235,76 @@ export class MotionEngine {
     return opt.args
   }
 
+  static FLASH_PALETTE = {
+    white: [255, 255, 255],
+    gold: [255, 219, 115],
+    cyan: [115, 235, 255]
+  }
+
+  static IMPACT_FLASH_ALPHA = [0.42, 0.26, 0.12, 0.04]
+
+  /**
+   * Compute per-frame procedural camera accent matching gpu-kenburns.py 1:1.
+   * Default effectType = 'none' returns zero deltas (100% backward compatible).
+   */
+  static computeEffectAccent(effectType, flashColor, frameIdx, fps) {
+    if (!effectType || effectType === 'none') {
+      return { dx: 0, dy: 0, zoomDelta: 0, flashRgb: null, flashAlpha: 0 }
+    }
+
+    if (effectType === 'camera_shake') {
+      const shakeFrames = Math.max(4, Math.round(0.25 * fps))
+      if (frameIdx < shakeFrames) {
+        const decay = 1.0 - (frameIdx / shakeFrames)
+        return {
+          dx: Math.sin((frameIdx + 1) * 2.35) * 18.0 * decay,
+          dy: Math.cos((frameIdx + 1) * 3.15) * 14.0 * decay,
+          zoomDelta: 0.03 * decay,
+          flashRgb: null,
+          flashAlpha: 0
+        }
+      }
+      return { dx: 0, dy: 0, zoomDelta: 0, flashRgb: null, flashAlpha: 0 }
+    }
+
+    if (effectType === 'impact_flash') {
+      if (frameIdx < this.IMPACT_FLASH_ALPHA.length) {
+        const alpha = this.IMPACT_FLASH_ALPHA[frameIdx]
+        const rgb = this.FLASH_PALETTE[flashColor] || this.FLASH_PALETTE.white
+        const decay = 1.0 - (frameIdx / this.IMPACT_FLASH_ALPHA.length)
+        return {
+          dx: Math.sin((frameIdx + 1) * 2.7) * 8.0 * decay,
+          dy: Math.cos((frameIdx + 1) * 3.4) * 6.0 * decay,
+          zoomDelta: 0.025 * decay,
+          flashRgb: rgb,
+          flashAlpha: alpha
+        }
+      }
+      return { dx: 0, dy: 0, zoomDelta: 0, flashRgb: null, flashAlpha: 0 }
+    }
+
+    if (effectType === 'zoom_punch') {
+      const punchFrames = Math.max(6, Math.round(0.35 * fps))
+      const u = Math.min(1.0, frameIdx / punchFrames)
+      const eased = 1.0 - Math.pow(1.0 - u, 3)
+      return { dx: 0, dy: 0, zoomDelta: 0.09 * eased, flashRgb: null, flashAlpha: 0 }
+    }
+
+    if (effectType === 'subtle_breath') {
+      const t = frameIdx / Math.max(1, fps)
+      const ramp = Math.min(1.0, t / 0.5)
+      return {
+        dx: Math.sin(t * 1.45) * 5.0 * ramp,
+        dy: Math.cos(t * 1.10) * 3.5 * ramp,
+        zoomDelta: 0.015,
+        flashRgb: null,
+        flashAlpha: 0
+      }
+    }
+
+    return { dx: 0, dy: 0, zoomDelta: 0, flashRgb: null, flashAlpha: 0 }
+  }
+
   /**
    * GPU Shader Renderer (Option 4) for 16:9 landscape scenes via studio/scripts/gpu-kenburns.py.
    */
@@ -248,7 +318,9 @@ export class MotionEngine {
     encoderArgs,
     watermarkPath,
     watermarkPos,
-    subtitleCues
+    subtitleCues,
+    effectType = 'none',
+    flashColor = 'white'
   }) {
     const payload = JSON.stringify({
       imagePath,
@@ -259,7 +331,9 @@ export class MotionEngine {
       encoderArgs,
       watermarkPath: watermarkPath || null,
       watermarkPos: watermarkPos || null,
-      subtitleCues: subtitleCues || []
+      subtitleCues: subtitleCues || [],
+      effectType: effectType || 'none',
+      flashColor: flashColor || 'white'
     })
 
     return new Promise((resolve, reject) => {
@@ -309,7 +383,9 @@ export class MotionEngine {
     singlePass = false,     // true = encode final G22 quality + composite watermark/subtitles in Pass 1
     watermarkPath = null,   // pre-baked scaled & faded PNG path
     watermarkPos = null,    // { x, y } in 1920x1080 coordinates
-    subtitleCues = null     // [{ startSec, endSec, text }] relative to clip start
+    subtitleCues = null,    // [{ startSec, endSec, text }] relative to clip start
+    effectType = 'none',    // 'none' | 'camera_shake' | 'impact_flash' | 'zoom_punch' | 'subtle_breath'
+    flashColor = 'white'    // 'white' | 'gold' | 'cyan'
   }) {
     const img = await loadImage(imagePath)
     const imgW = img.width
@@ -335,7 +411,9 @@ export class MotionEngine {
             encoderArgs,
             watermarkPath: singlePass ? watermarkPath : null,
             watermarkPos: singlePass ? watermarkPos : null,
-            subtitleCues: singlePass ? subtitleCues : null
+            subtitleCues: singlePass ? subtitleCues : null,
+            effectType,
+            flashColor
           })
         } catch (gpuErr) {
           if (engine === 'gpu') throw gpuErr
@@ -450,6 +528,7 @@ export class MotionEngine {
     for (let i = 0; i < totalFrames; i++) {
       if (ffmpeg.stdin.destroyed) break
       const progress = totalFrames > 1 ? (i / (totalFrames - 1)) : 0
+      const accent = this.computeEffectAccent(effectType, flashColor, i, fps)
 
       if (isVertical) {
         ctx.drawImage(bgCanvas, 0, 0)
@@ -513,6 +592,10 @@ export class MotionEngine {
           }
         }
 
+        curX += accent.dx
+        curY += accent.dy
+        curZoom += accent.zoomDelta
+
         if (curZoom !== 1.0) {
           ctx.translate(960, 540)
           ctx.scale(curZoom, curZoom)
@@ -559,6 +642,10 @@ export class MotionEngine {
           curZoom = 1.02 + 0.12 * progress
         }
 
+        curX += accent.dx
+        curY += accent.dy
+        curZoom += accent.zoomDelta
+
         if (curZoom !== 1.0) {
           ctx.translate(960, 540)
           ctx.scale(curZoom, curZoom)
@@ -569,6 +656,15 @@ export class MotionEngine {
       }
 
       ctx.restore()
+
+      // Additive impact flash applied to scene canvas strictly BEFORE watermark & subtitles
+      if (accent.flashAlpha > 0.001 && accent.flashRgb) {
+        ctx.save()
+        ctx.globalCompositeOperation = 'lighter'
+        ctx.fillStyle = `rgba(${accent.flashRgb[0]}, ${accent.flashRgb[1]}, ${accent.flashRgb[2]}, ${accent.flashAlpha})`
+        ctx.fillRect(0, 0, 1920, 1080)
+        ctx.restore()
+      }
 
       // Single-pass compositing: pre-baked watermark + active SRT subtitle
       if (wmImg && watermarkPos) {

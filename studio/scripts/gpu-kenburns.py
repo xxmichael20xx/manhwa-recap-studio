@@ -11,6 +11,7 @@ Dependencies (optional — MotionEngine falls back cleanly to Skia if absent):
 """
 
 import json
+import math
 import os
 import subprocess
 import sys
@@ -51,6 +52,7 @@ uniform int u_has_overlay;
 uniform vec2 u_cur_pos;     // (curX, curY) in pixels
 uniform vec2 u_land_size;   // (landW, landH) in pixels
 uniform float u_zoom;       // curZoom around screen center (960, 540)
+uniform vec4 u_flash_color; // (r, g, b, alpha) additive impact flash applied before overlay
 
 in vec2 v_uv;
 out vec4 f_color;
@@ -63,6 +65,10 @@ void main() {
     // Map into scaled landscape image coordinates
     vec2 img_uv = (centered - u_cur_pos) / u_land_size;
     vec4 base = texture(u_scene, clamp(img_uv, 0.0, 1.0));
+
+    if (u_flash_color.a > 0.001) {
+        base.rgb = clamp(base.rgb + u_flash_color.rgb * u_flash_color.a, 0.0, 1.0);
+    }
 
     if (u_has_overlay == 1) {
         vec4 ov = texture(u_overlay, v_uv);
@@ -116,6 +122,54 @@ def compute_landscape_transform(motion_type, progress, land_w, land_h):
         cur_zoom = 1.02 + 0.12 * progress
 
     return cur_x, cur_y, cur_zoom
+
+
+FLASH_PALETTE = {
+    "white": (1.0, 1.0, 1.0),
+    "gold": (1.0, 0.86, 0.45),
+    "cyan": (0.45, 0.92, 1.0),
+}
+IMPACT_FLASH_ALPHA = (0.42, 0.26, 0.12, 0.04)
+
+
+def compute_effect_accent(effect_type: str, flash_color: str, frame_idx: int, fps: int):
+    """Return (dx, dy, zoom_delta, flash_rgba) for opt-in procedural motion accents."""
+    if not effect_type or effect_type == "none":
+        return 0.0, 0.0, 0.0, (0.0, 0.0, 0.0, 0.0)
+
+    if effect_type == "camera_shake":
+        shake_frames = max(4, round(0.25 * fps))
+        if frame_idx < shake_frames:
+            decay = 1.0 - (frame_idx / float(shake_frames))
+            dx = math.sin((frame_idx + 1) * 2.35) * 18.0 * decay
+            dy = math.cos((frame_idx + 1) * 3.15) * 14.0 * decay
+            return dx, dy, 0.03 * decay, (0.0, 0.0, 0.0, 0.0)
+        return 0.0, 0.0, 0.0, (0.0, 0.0, 0.0, 0.0)
+
+    if effect_type == "impact_flash":
+        if frame_idx < len(IMPACT_FLASH_ALPHA):
+            alpha = IMPACT_FLASH_ALPHA[frame_idx]
+            r, g, b = FLASH_PALETTE.get(flash_color or "white", FLASH_PALETTE["white"])
+            decay = 1.0 - (frame_idx / float(len(IMPACT_FLASH_ALPHA)))
+            dx = math.sin((frame_idx + 1) * 2.7) * 8.0 * decay
+            dy = math.cos((frame_idx + 1) * 3.4) * 6.0 * decay
+            return dx, dy, 0.025 * decay, (r, g, b, alpha)
+        return 0.0, 0.0, 0.0, (0.0, 0.0, 0.0, 0.0)
+
+    if effect_type == "zoom_punch":
+        punch_frames = max(6, round(0.35 * fps))
+        u = min(1.0, frame_idx / float(punch_frames))
+        eased = 1.0 - ((1.0 - u) ** 3)
+        return 0.0, 0.0, 0.09 * eased, (0.0, 0.0, 0.0, 0.0)
+
+    if effect_type == "subtle_breath":
+        t = frame_idx / float(max(1, fps))
+        ramp = min(1.0, t / 0.5)
+        dx = math.sin(t * 1.45) * 5.0 * ramp
+        dy = math.cos(t * 1.10) * 3.5 * ramp
+        return dx, dy, 0.015, (0.0, 0.0, 0.0, 0.0)
+
+    return 0.0, 0.0, 0.0, (0.0, 0.0, 0.0, 0.0)
 
 
 def load_bold_font(size: int):
@@ -211,6 +265,8 @@ def main() -> int:
     wm_path = cfg.get("watermarkPath")
     wm_pos = cfg.get("watermarkPos")
     subtitle_cues = cfg.get("subtitleCues") or []
+    effect_type = (cfg.get("effectType") or "none").strip().lower()
+    flash_color = (cfg.get("flashColor") or "white").strip().lower()
 
     total_frames = max(24, round(duration_sec * fps))
 
@@ -283,8 +339,12 @@ def main() -> int:
             cur_x, cur_y, cur_zoom = compute_landscape_transform(
                 motion_type, progress, land_w, land_h
             )
-            prog["u_cur_pos"].value = (float(cur_x), float(cur_y))
-            prog["u_zoom"].value = float(cur_zoom)
+            dx, dy, zoom_delta, flash_rgba = compute_effect_accent(
+                effect_type, flash_color, i, fps
+            )
+            prog["u_cur_pos"].value = (float(cur_x + dx), float(cur_y + dy))
+            prog["u_zoom"].value = float(cur_zoom + zoom_delta)
+            prog["u_flash_color"].value = flash_rgba
 
             if has_any_overlay:
                 active_text = ""
