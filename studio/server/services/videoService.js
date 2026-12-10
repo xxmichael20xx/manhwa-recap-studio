@@ -10,6 +10,7 @@ import { TtsService } from './ttsService.js'
 import { ActivityLogService } from './activityLogService.js'
 import { MotionEngine } from './motionEngine.js'
 import { ReleaseLogService } from './releaseLogService.js'
+import { SfxDirector } from './sfxDirector.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -627,6 +628,9 @@ export class VideoService {
       burnSubtitles = true, 
       bgmTrack = '01_Catacombs_SubBass_Drone.mp3', 
       bgmVolume = -22,
+      enableSfx = false,
+      sfxVolume = -16,
+      sfxCooldownSec = 20,
       batchIndex = null,
       watermark = true,
       watermarkOpacity = 0.20,
@@ -1123,20 +1127,27 @@ export class VideoService {
       }
     }
 
-    // Audio Filter Chain: Narration + (Optional BGM with Calibrated Dynamic Sidechain Ducking) -> Output [aout]
-    if (bgmPath) {
-      // Royalty-free ambient BGM tracks are pre-mastered at -33 dB mean volume.
-      // Calibrate so default -22 dB volume provides a clean -20 dB resting bed (+11 dB gain offset)
-      const calibratedGain = safeBgmVol + 33
-      const gainStr = calibratedGain >= 0 ? `+${calibratedGain}` : `${calibratedGain}`
+    // Audio Filter Chain: Narration + Optional BGM (Sidechain Ducking) + Optional Opt-In SFX Bus -> Output [aout]
+    const sfxPlan = enableSfx
+      ? await SfxDirector.planEpisodeSfx(franchiseId, episodeId, {
+          timelineBeats: fullTimelineBeats,
+          cooldownSec: sfxCooldownSec,
+          sfxVolume
+        })
+      : null
 
-      filterComplexParts.push(`[1:a]volume=1.0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asplit=2[vo_main][vo_sc]`)
-      filterComplexParts.push(`[${bgmInputIdx}:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,volume=${gainStr}dB[bgm_base]`)
-      filterComplexParts.push(`[bgm_base][vo_sc]sidechaincompress=threshold=0.08:ratio=2.5:attack=15:release=320:link=average[bgm_ducked]`)
-      filterComplexParts.push(`[vo_main][bgm_ducked]amix=inputs=2:duration=first:dropout_transition=2:normalize=false,loudnorm=I=-14:TP=-1.5:LRA=7[aout]`)
-    } else {
-      filterComplexParts.push(`[1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,loudnorm=I=-14:TP=-1.5:LRA=7[aout]`)
-    }
+    const audioPlan = SfxDirector.buildAudioMixPlan({
+      voInputIdx: 1,
+      bgmInputIdx,
+      bgmPath,
+      bgmVolume: safeBgmVol,
+      sfxEvents: enableSfx && sfxPlan ? sfxPlan.activeEvents : [],
+      startInputIdx: nextInputIdx,
+      batchStartTime: isBatchCompile ? batchStartTime : 0,
+      batchDuration: isBatchCompile ? batchDuration : null
+    })
+
+    filterComplexParts.push(...audioPlan.filterParts)
 
     const filterComplex = filterComplexParts.join(';')
 
@@ -1156,11 +1167,22 @@ export class VideoService {
       ffmpegArgs.push('-loop', '1', '-i', watermarkPath.replace(/\\/g, '/'))
     }
 
+    if (audioPlan.sfxInputArgs.length > 0) {
+      ffmpegArgs.push(...audioPlan.sfxInputArgs)
+    }
+
     // Step 6 Muxing: Use veryfast + stillimage tuning for crisp 2D manhwa linework at ~3-5x smaller bitrates than ultrafast
     const muxVideoEncoderArgs = ['-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'stillimage', '-crf', isBatchCompile ? '22' : '21', '-pix_fmt', 'yuv420p']
 
+    if (audioPlan.activeSfxCount > 0) {
+      const filterScriptPath = path.join(tempClipsDir, 'filter_complex.txt')
+      await fs.writeFile(filterScriptPath, filterComplexParts.join(';\n'), 'utf-8')
+      ffmpegArgs.push('-/filter_complex', filterScriptPath.replace(/\\/g, '/'))
+    } else {
+      ffmpegArgs.push('-filter_complex', filterComplex)
+    }
+
     ffmpegArgs.push(
-      '-filter_complex', filterComplex,
       '-map', '[v]',
       '-map', '[aout]',
       ...muxVideoEncoderArgs,

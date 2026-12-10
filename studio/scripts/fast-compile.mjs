@@ -28,6 +28,7 @@ import { ReleaseLogService } from '../server/services/releaseLogService.js'
 import { MotionEngine } from '../server/services/motionEngine.js'
 import { ActivityLogService } from '../server/services/activityLogService.js'
 import { PackagingService } from '../server/services/packagingService.js'
+import { SfxDirector } from '../server/services/sfxDirector.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -178,6 +179,9 @@ const parseCliArgs = (argv) => {
     burnSubtitles: true,
     bgmTrack: '01_Catacombs_SubBass_Drone.mp3',
     bgmVolume: -22,
+    enableSfx: false,
+    sfxVolume: -16,
+    sfxCooldownSec: 20,
     watermark: true,
     watermarkOpacity: 0.20,
     watermarkPosition: 'top_right'
@@ -222,6 +226,12 @@ const parseCliArgs = (argv) => {
       opts.bgmTrack = args[++i]
     } else if (a === '--bgm-vol' && args[i + 1]) {
       opts.bgmVolume = Number(args[++i])
+    } else if (a === '--sfx') {
+      opts.enableSfx = true
+    } else if (a === '--sfx-vol' && args[i + 1]) {
+      opts.sfxVolume = Number(args[++i])
+    } else if (a === '--sfx-cooldown' && args[i + 1]) {
+      opts.sfxCooldownSec = Number(args[++i])
     } else if (a === '--dry-run') {
       opts.dryRun = true
     } else if (a === '--help' || a === '-h') {
@@ -480,7 +490,7 @@ const prepareBakedWatermark = async ({ targetBeats, existingFiles, imagesDir, op
  * Option 1: Master full-episode audio (BGM + sidechaincompress + loudnorm) ONCE in parallel
  * with Batch 01 rendering, eliminating per-batch 192kHz loudnorm CPU stalls and loudness seams.
  */
-const prepareEpisodeAudio = async ({ masterAudioPath, opts, outAudioPath }) => {
+const prepareEpisodeAudio = async ({ masterAudioPath, opts, outAudioPath, sfxEvents = [], tmpDir = null }) => {
   const bgmDir = path.resolve(projectRoot, 'assets/audio/bgm')
   let bgmPath = null
   if (opts.bgmTrack && opts.bgmTrack !== 'none') {
@@ -488,22 +498,30 @@ const prepareEpisodeAudio = async ({ masterAudioPath, opts, outAudioPath }) => {
     if (fsSync.existsSync(candidate)) bgmPath = candidate
   }
 
-  const filterParts = []
-  if (bgmPath) {
-    const calibratedGain = (Number.isFinite(Number(opts.bgmVolume)) ? Number(opts.bgmVolume) : -22) + 33
-    const gainStr = calibratedGain >= 0 ? `+${calibratedGain}` : `${calibratedGain}`
-    filterParts.push(`[0:a]volume=1.0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asplit=2[vo_main][vo_sc]`)
-    filterParts.push(`[1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,volume=${gainStr}dB[bgm_base]`)
-    filterParts.push(`[bgm_base][vo_sc]sidechaincompress=threshold=0.08:ratio=2.5:attack=15:release=320:link=average[bgm_ducked]`)
-    filterParts.push(`[vo_main][bgm_ducked]amix=inputs=2:duration=first:dropout_transition=2:normalize=false,loudnorm=I=-14:TP=-1.5:LRA=7[aout]`)
-  } else {
-    filterParts.push(`[0:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,loudnorm=I=-14:TP=-1.5:LRA=7[aout]`)
-  }
+  const audioPlan = SfxDirector.buildAudioMixPlan({
+    voInputIdx: 0,
+    bgmInputIdx: bgmPath ? 1 : null,
+    bgmPath,
+    bgmVolume: opts.bgmVolume,
+    sfxEvents: opts.enableSfx ? sfxEvents : [],
+    startInputIdx: bgmPath ? 2 : 1
+  })
 
   const args = ['-y', '-i', masterAudioPath.replace(/\\/g, '/')]
   if (bgmPath) args.push('-stream_loop', '-1', '-i', bgmPath.replace(/\\/g, '/'))
+  if (audioPlan.sfxInputArgs.length > 0) args.push(...audioPlan.sfxInputArgs)
+
+  let filterScriptPath = null
+  if (audioPlan.activeSfxCount > 0) {
+    const scriptDir = tmpDir || path.dirname(outAudioPath)
+    filterScriptPath = path.join(scriptDir, `audio_filter_${Date.now()}.txt`)
+    await fs.writeFile(filterScriptPath, audioPlan.filterParts.join(';\n'), 'utf-8')
+    args.push('-/filter_complex', filterScriptPath.replace(/\\/g, '/'))
+  } else {
+    args.push('-filter_complex', audioPlan.filterParts.join(';'))
+  }
+
   args.push(
-    '-filter_complex', filterParts.join(';'),
     '-map', '[aout]',
     '-c:a', 'aac',
     '-b:a', '192k',
@@ -517,11 +535,15 @@ const prepareEpisodeAudio = async ({ masterAudioPath, opts, outAudioPath }) => {
     let stderr = ''
     const proc = spawn('ffmpeg', args, { cwd: projectRoot })
     proc.stderr.on('data', d => { stderr += d.toString() })
-    proc.on('close', (code) => {
+    proc.on('close', async (code) => {
+      if (filterScriptPath) await fs.unlink(filterScriptPath).catch(() => {})
       if (code === 0) resolve(outAudioPath)
       else reject(new Error(`Episode audio pre-mix failed (${code}): ${stderr.slice(-600)}`))
     })
-    proc.on('error', reject)
+    proc.on('error', async (err) => {
+      if (filterScriptPath) await fs.unlink(filterScriptPath).catch(() => {})
+      reject(err)
+    })
   })
 }
 
@@ -1012,6 +1034,9 @@ Options:
   --no-kenburns        Disable motion index cycling (motionIndex=0)
   --bgm FILE           BGM filename in assets/audio/bgm/ or "none"
   --bgm-vol DB         BGM volume offset in dB (default: -22)
+  --sfx                Enable opt-in automated foley & SFX bus (assets/audio/sfx/)
+  --sfx-vol DB         SFX target volume in dB (default: -16, range -32 to -6)
+  --sfx-cooldown SEC   Minimum seconds between automatic SFX cues (default: 20)
   --dry-run            Validate audio, timeline, images, and cache hits without rendering
 `.trim())
 }
@@ -1084,6 +1109,14 @@ if (isMainThread) {
       ? 'Skia CPU (forced)'
       : (gpuProbe.available ? 'GPU Shader (moderngl) + Skia fallback' : 'Optimized Skia (install moderngl for GPU shader)')
 
+    const sfxPlan = opts.enableSfx
+      ? await SfxDirector.planEpisodeSfx(franchiseId, episodeId, {
+          timelineBeats: fullBeats,
+          cooldownSec: opts.sfxCooldownSec,
+          sfxVolume: opts.sfxVolume
+        })
+      : null
+
     console.log('════════════════════════════════════════════════════════════════')
     console.log('⚡ MANHWA FAST-COMPILE V2 (Single-Pass + GPU Shader + Pipelined)')
     console.log('════════════════════════════════════════════════════════════════')
@@ -1091,6 +1124,7 @@ if (isMainThread) {
     console.log(`Episode   : ${episodeId}`)
     console.log(`Images    : ${imgFilesOnly.length} files | Timeline Cuts: ${fullBeats.length} (${totalBatches} batches)`)
     console.log(`Audio     : ${totalDuration.toFixed(1)}s | SRT: ${hasSrt ? `${rawSrtCues.length} cues` : 'MISSING'}`)
+    console.log(`SFX Layer : ${opts.enableSfx ? `ON (${sfxPlan.activeEvents.length} ready / ${sfxPlan.plannedEvents.length} matched, cooldown ${sfxPlan.cooldownSec}s, ${sfxPlan.sfxVolume}dB)` : 'OFF (pass --sfx to enable)'}`)
     console.log(`Engine    : ${resolvedEngineLabel}`)
     console.log(`Mode      : ${opts.singlePass ? 'Single-Pass Composite (-c:v copy mux)' : `Two-Pass libass (${muxEncoder.label})`}`)
     console.log(`Workers   : ${opts.workers} threads | NVENC Cap: ${opts.nvencSessions} concurrent sessions`)
@@ -1135,6 +1169,14 @@ if (isMainThread) {
           }
         }
         console.log(`Dry-run complete: ${cacheHits} cached clips available. Ready to compile.`)
+        if (opts.enableSfx && sfxPlan) {
+          console.log(`\n── SFX Cue Sheet Preview (${sfxPlan.plannedEvents.length} matched, ${sfxPlan.activeEvents.length} file(s) ready, cooldown=${sfxPlan.cooldownSec}s) ──`)
+          for (const ev of sfxPlan.plannedEvents) {
+            const ts = VideoService.formatTimestamp(ev.triggerSec)
+            const state = ev.exists ? 'READY  ' : 'MISSING'
+            console.log(`  [${ts}] ${ev.tag} -> ${ev.cueId.padEnd(16)} [${state}] (${ev.gainDb}dB | ${ev.source}: "${ev.matchedKeyword}")`)
+          }
+        }
         return
       }
 
@@ -1152,11 +1194,14 @@ if (isMainThread) {
 
       // Option 1: Kick off single-pass full-episode audio mastering in parallel with Batch 01 rendering!
       const masteredAudioPath = path.join(epTmpDir, 'episode_mastered_audio.m4a')
-      console.log('▶ Mastering full-episode audio (BGM ducking + loudnorm) once in background...')
+      const activeSfxEvents = opts.enableSfx && sfxPlan ? sfxPlan.activeEvents : []
+      console.log(`▶ Mastering full-episode audio (BGM ducking${activeSfxEvents.length > 0 ? ` + ${activeSfxEvents.length} SFX cue(s)` : ''} + loudnorm) once in background...`)
       const audioReadyPromise = prepareEpisodeAudio({
         masterAudioPath,
         opts,
-        outAudioPath: masteredAudioPath
+        outAudioPath: masteredAudioPath,
+        sfxEvents: activeSfxEvents,
+        tmpDir: epTmpDir
       }).then((p) => {
         console.log('✓ Full-episode audio mastered (ready for zero-reencode batch slicing).')
         return p

@@ -9,6 +9,7 @@ import { TtsService } from './services/ttsService.js'
 import { AntiSlopValidator } from './services/antiSlopValidator.js'
 import { ImageService } from './services/imageService.js'
 import { VideoService } from './services/videoService.js'
+import { SfxDirector } from './services/sfxDirector.js'
 import { ActivityLogService } from './services/activityLogService.js'
 import { VisualQaService } from './services/visualQaService.js'
 import { PackagingService } from './services/packagingService.js'
@@ -654,6 +655,43 @@ app.get('/api/audio/:franchiseId/:episodeId/:filename', (req, res) => {
     res.writeHead(200, head)
     fs.createReadStream(filePath).pipe(res)
   }
+})
+
+// SFX Manifest & Asset Availability List
+app.get('/api/sfx', async (req, res) => {
+  try {
+    const manifest = await SfxDirector.loadManifest()
+    const items = manifest.map(({ matchers, resolvedPath, ...rest }) => ({
+      ...rest,
+      resolvedFilename: resolvedPath ? path.basename(resolvedPath) : null,
+      url: resolvedPath ? `/api/sfx/${path.basename(resolvedPath)}` : null
+    }))
+    res.json({
+      sfxDir: 'assets/audio/sfx',
+      totalCues: items.length,
+      readyCount: items.filter(i => i.exists).length,
+      items
+    })
+  } catch (err) {
+    res.status(500).json({ error: err.message })
+  }
+})
+
+// Stream SFX Audio File
+app.get('/api/sfx/:filename', (req, res) => {
+  const safeName = path.basename(req.params.filename || '')
+  const filePath = path.join(SfxDirector.getSfxDir(), safeName)
+  if (!safeName || !fs.existsSync(filePath)) {
+    return res.status(404).send('SFX file not found')
+  }
+  const ext = path.extname(safeName).toLowerCase()
+  const mime = ext === '.wav' ? 'audio/wav' : ext === '.ogg' ? 'audio/ogg' : 'audio/mpeg'
+  const stat = fs.statSync(filePath)
+  res.writeHead(200, {
+    'Content-Length': stat.size,
+    'Content-Type': mime
+  })
+  fs.createReadStream(filePath).pipe(res)
 })
 
 // BGM Soundscape Tracks List
