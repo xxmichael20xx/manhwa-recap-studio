@@ -189,11 +189,11 @@ const parseCliArgs = (argv) => {
     burnSubtitles: true,
     bgmTrack: '01_Catacombs_SubBass_Drone.mp3',
     bgmVolume: -22,
-    enableSfx: false,
+    enableSfx: true,
     sfxVolume: -3,
     sfxCooldownSec: 20,
     explicitSfxCooldown: false,
-    enableImpactMotion: false,
+    enableImpactMotion: true,
     motionCooldownSec: 15,
     explicitMotionCooldown: false,
     scenePauseMs: undefined,
@@ -244,6 +244,8 @@ const parseCliArgs = (argv) => {
       opts.bgmVolume = Number(args[++i])
     } else if (a === '--sfx') {
       opts.enableSfx = true
+    } else if (a === '--no-sfx') {
+      opts.enableSfx = false
     } else if (a === '--sfx-vol' && args[i + 1]) {
       opts.sfxVolume = Number(args[++i])
     } else if (a === '--sfx-cooldown' && args[i + 1]) {
@@ -251,6 +253,8 @@ const parseCliArgs = (argv) => {
       opts.explicitSfxCooldown = true
     } else if (a === '--impact-motion') {
       opts.enableImpactMotion = true
+    } else if (a === '--no-impact-motion') {
+      opts.enableImpactMotion = false
     } else if (a === '--motion-cooldown' && args[i + 1]) {
       opts.motionCooldownSec = Number(args[++i])
       opts.explicitMotionCooldown = true
@@ -1082,11 +1086,12 @@ Options:
   --no-kenburns        Disable motion index cycling (motionIndex=0)
   --bgm FILE           BGM filename in assets/audio/bgm/ or "none"
   --bgm-vol DB         BGM volume offset in dB (default: -22)
-  --sfx                Enable opt-in automated foley & SFX bus (assets/audio/sfx/)
+  --sfx / --no-sfx     Automated foley & SFX bus in assets/audio/sfx/ (default: ON)
   --sfx-vol DB         SFX gain offset in dB relative to normalised assets (default: -3, range -24 to +6)
-  --sfx-cooldown SEC   Minimum seconds between automatic SFX cues (default: 20)
-  --impact-motion      Enable opt-in procedural camera accents (shake/flash/zoom/breath)
-  --motion-cooldown S  Minimum seconds between kinetic impact motion cues (default: 15)
+  --sfx-cooldown SEC   Minimum seconds between automatic SFX cues (default: 20; 30 for storyteller_velocity)
+  --impact-motion / --no-impact-motion
+                       Procedural camera accents: shake/flash/zoom/breath (default: ON)
+  --motion-cooldown S  Minimum seconds between kinetic impact motion cues (default: 15; 25 for storyteller_velocity)
   --scene-pause MS     Inter-scene breath pause in ms when using --with-audio (default: 0; e.g. 350)
   --dry-run            Validate audio, timeline, images, and cache hits without rendering
 `.trim())
@@ -1197,8 +1202,8 @@ if (isMainThread) {
     console.log(`Episode   : ${episodeId}`)
     console.log(`Images    : ${imgFilesOnly.length} files | Timeline Cuts: ${fullBeats.length} (${totalBatches} batches)`)
     console.log(`Audio     : ${totalDuration.toFixed(1)}s | SRT: ${hasSrt ? `${rawSrtCues.length} cues` : 'MISSING'}`)
-    console.log(`SFX Layer : ${opts.enableSfx ? `ON (${sfxPlan.activeEvents.length} ready / ${sfxPlan.plannedEvents.length} matched, cooldown ${sfxPlan.cooldownSec}s, ${sfxPlan.sfxVolume}dB)` : 'OFF (pass --sfx to enable)'}`)
-    console.log(`Motion FX : ${opts.enableImpactMotion ? `ON (${motionPlan.events.length} accented scenes, cooldown ${motionPlan.cooldownSec}s)` : 'OFF (pass --impact-motion to enable)'}`)
+    console.log(`SFX Layer : ${opts.enableSfx ? `ON (${sfxPlan.activeEvents.length} ready / ${sfxPlan.plannedEvents.length} matched, cooldown ${sfxPlan.cooldownSec}s, ${sfxPlan.sfxVolume}dB)` : 'OFF (disabled via --no-sfx)'}`)
+    console.log(`Motion FX : ${opts.enableImpactMotion ? `ON (${motionPlan.events.length} accented scenes, cooldown ${motionPlan.cooldownSec}s)` : 'OFF (disabled via --no-impact-motion)'}`)
     console.log(`Engine    : ${resolvedEngineLabel}`)
     console.log(`Mode      : ${opts.singlePass ? 'Single-Pass Composite (-c:v copy mux)' : `Two-Pass libass (${muxEncoder.label})`}`)
     console.log(`Workers   : ${opts.workers} threads | NVENC Cap: ${opts.nvencSessions} concurrent sessions`)

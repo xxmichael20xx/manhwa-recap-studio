@@ -31,14 +31,15 @@
           <span>Sync</span>
         </button>
 
-        <!-- Flow System Directive Button (Format-Aware: 16:9 vs 9:16) -->
+        <!-- Flow System Directive Button (1-Click Direct Copy to Clipboard) -->
         <button 
-          @click="isDirectiveModalOpen = true"
+          @click="copyMasterAgentInstructions"
           class="px-4 py-2 rounded-xl bg-gradient-to-r from-cyan-600 via-blue-600 to-indigo-600 hover:from-cyan-500 hover:to-blue-500 text-white text-xs font-bold flex items-center space-x-2 transition-all shadow-md shadow-blue-950/30 cursor-pointer"
-          title="Open Google Flow System Instructions & Renaming Directives"
+          title="1-Click Copy Google Flow Master Instructions to Clipboard"
         >
-          <FileCode2 class="w-4 h-4 text-cyan-200" />
-          <span>Flow Instructions</span>
+          <Check v-if="copiedMasterInstructions" class="w-4 h-4 text-emerald-200" />
+          <Copy v-else class="w-4 h-4 text-cyan-200" />
+          <span>{{ copiedMasterInstructions ? 'Copied Instructions!' : 'Flow Instructions' }}</span>
           <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-blue-950/60 border border-blue-400/30 text-cyan-100 font-bold">
             {{ activeDirectiveFormat === '16:9' ? '16:9' : '9:16' }}
           </span>
@@ -47,7 +48,7 @@
 
         <!-- Batch Copy Drawer Trigger Button -->
         <button 
-          @click="isDrawerOpen = true"
+          @click="isPromptAuditAccordionOpen = false; isDrawerOpen = true"
           class="px-4 py-2 rounded-xl bg-gradient-to-r from-purple-600 via-indigo-600 to-purple-700 hover:from-purple-500 hover:to-indigo-500 text-white text-xs font-bold flex items-center space-x-2 transition-all shadow-md shadow-purple-950/30 cursor-pointer"
         >
           <Layers class="w-4 h-4 text-purple-200" />
@@ -760,7 +761,7 @@
                           ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border-emerald-500/30' 
                           : 'bg-rose-500/15 text-rose-600 dark:text-rose-400 border-rose-500/30'"
                       >
-                        {{ promptAuditReport ? (promptAuditReport.isProductionReady ? '100% Production Ready' : `Blocked (${promptAuditReport.overallScore}%)`) : 'Auditing...' }}
+                        {{ promptAuditReport ? (promptAuditReport.isProductionReady ? '100% Production Ready' : `Blocked — ${promptAuditFailedCount} Failed (${promptAuditDisplayScore}%)`) : 'Auditing...' }}
                       </span>
                     </div>
                     <ChevronDown class="w-4 h-4 text-slate-400 transition-transform duration-200" :class="{ 'rotate-180': isPromptAuditAccordionOpen }" />
@@ -769,14 +770,15 @@
                     <div class="flex items-center justify-between text-[11px] font-mono">
                       <span class="text-slate-500 dark:text-slate-400">Deterministic Score:</span>
                       <span class="font-bold" :class="promptAuditReport?.isProductionReady ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'">
-                        {{ promptAuditReport?.overallScore ?? 0 }} / 100
+                        {{ promptAuditDisplayScore }} / 100 ({{ promptAuditPassedCount }}/{{ promptAuditReport?.checks?.length || 0 }} Gates)
                       </span>
                     </div>
-                    <div v-if="promptAuditReport?.checks" class="space-y-1.5 pt-1">
+                    <div v-if="sortedAuditChecks.length" class="space-y-1.5 pt-1 max-h-[45dvh] overflow-y-auto pr-1">
                       <div 
-                        v-for="check in promptAuditReport.checks" 
+                        v-for="check in sortedAuditChecks" 
                         :key="check.id"
-                        class="p-2 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[11px] space-y-0.5"
+                        class="p-2 rounded-lg bg-white dark:bg-slate-900 border text-[11px] space-y-0.5"
+                        :class="check.passed ? 'border-slate-200 dark:border-slate-800' : 'border-rose-500/40'"
                       >
                         <div class="flex items-center justify-between">
                           <span class="font-semibold text-slate-800 dark:text-slate-200 truncate pr-2">{{ check.name }}</span>
@@ -1541,7 +1543,23 @@ const route = useRoute()
 
 // Pre-Flight Prompt Matrix Audit State & Software Firewall
 const promptAuditReport = ref(null)
-const isPromptAuditAccordionOpen = ref(true)
+const isPromptAuditAccordionOpen = ref(false)
+const promptAuditFailedCount = computed(() =>
+  (promptAuditReport.value?.checks || []).filter(c => !c.passed).length
+)
+const promptAuditPassedCount = computed(() =>
+  (promptAuditReport.value?.checks || []).filter(c => c.passed).length
+)
+const promptAuditDisplayScore = computed(() => {
+  const rep = promptAuditReport.value
+  if (!rep) return 0
+  if (rep.isProductionReady) return rep.overallScore ?? 100
+  return Math.min(99, Math.floor(Number(rep.overallScore ?? 0)))
+})
+const sortedAuditChecks = computed(() => {
+  const list = promptAuditReport.value?.checks || []
+  return [...list].sort((a, b) => Number(Boolean(a.passed)) - Number(Boolean(b.passed)))
+})
 
 const isCopyDisabledDueToAudit = computed(() => {
   // Never hard-block clipboard copy operations for the operator
@@ -1960,6 +1978,7 @@ const handleKeydown = (e) => {
 // Side Drawer State & Fast Dispatch Micro-Chunk Tracking
 const isDrawerOpen = ref(false)
 const openBatchDrawer = (batchIdx) => {
+  isPromptAuditAccordionOpen.value = false
   isDrawerOpen.value = true
   nextTick(() => {
     const el = document.getElementById(`batch-card-${batchIdx}`)

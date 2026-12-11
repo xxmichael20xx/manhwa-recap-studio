@@ -40,26 +40,29 @@
           </h2>
           <p class="text-xs text-slate-500 dark:text-slate-400">Isolated story repositories inheriting the universal engine</p>
         </div>
-        <router-link 
-          to="/engine"
-          class="text-xs font-mono text-purple-600 dark:text-purple-400 hover:underline flex items-center space-x-1"
+        <button
+          type="button"
+          @click="showPrunedSeries = !showPrunedSeries"
+          class="px-3 py-1.5 rounded-xl text-xs font-mono font-semibold border transition flex items-center space-x-1.5 cursor-pointer"
+          :class="showPrunedSeries
+            ? 'bg-purple-600 text-white border-purple-500 shadow-sm'
+            : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-purple-500/50'"
         >
-          <span>View Archetype Blueprints</span>
-          <ArrowRight class="w-3.5 h-3.5" />
-        </router-link>
+          <span>{{ showPrunedSeries ? `Hide Pruned Series (${prunedFranchisesCount})` : `Show Pruned Series (${prunedFranchisesCount})` }}</span>
+        </button>
       </div>
 
       <div v-if="loading" class="text-center py-12 text-slate-500 font-mono">
         Scanning /01_Franchises/ directory...
       </div>
 
-      <div v-else-if="franchises.length === 0" class="text-center py-12 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 text-slate-500">
-        No active franchises found in 01_Franchises directory.
+      <div v-else-if="visibleFranchises.length === 0" class="text-center py-12 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 text-slate-500">
+        No active franchises found. Click "Show Pruned Series" to view archived or planning franchises.
       </div>
 
       <div v-else class="grid grid-cols-[repeat(auto-fill,minmax(320px,1fr))] gap-6">
         <div 
-          v-for="item in franchises" 
+          v-for="item in visibleFranchises" 
           :key="item.id"
           class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 dark:hover:border-purple-500/40 rounded-2xl p-6 transition-all duration-200 hover:shadow-lg flex flex-col justify-between group shadow-sm"
         >
@@ -80,6 +83,12 @@
                   class="text-xs font-mono px-2.5 py-1 rounded bg-sky-50 dark:bg-sky-500/10 text-sky-700 dark:text-sky-400 border border-sky-200 dark:border-sky-500/30 uppercase font-bold"
                 >
                   Completed
+                </span>
+                <span
+                  v-else-if="item.tracker?.status === 'PLANNING'"
+                  class="text-xs font-mono px-2.5 py-1 rounded bg-amber-50 dark:bg-amber-500/10 text-amber-700 dark:text-amber-400 border border-amber-200 dark:border-amber-500/30 uppercase font-bold"
+                >
+                  Planning
                 </span>
               </div>
               <span class="text-xs font-mono text-slate-500 dark:text-slate-400 shrink-0">{{ item.episodes.length }} Episode{{ item.episodes.length === 1 ? '' : 's' }}</span>
@@ -122,11 +131,24 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { Film, ArrowRight, Clock } from 'lucide-vue-next'
 
 const franchises = ref([])
 const loading = ref(true)
+const showPrunedSeries = ref(false)
+
+const isPrunedSeries = (item) => {
+  const status = String(item?.tracker?.status || 'ACTIVE').toUpperCase()
+  return status !== 'ACTIVE'
+}
+
+const prunedFranchisesCount = computed(() => franchises.value.filter(isPrunedSeries).length)
+
+const visibleFranchises = computed(() => {
+  if (showPrunedSeries.value) return franchises.value
+  return franchises.value.filter(item => !isPrunedSeries(item))
+})
 
 const formatSeriesTitle = (item) => {
   const match = String(item.id || '').match(/^Series_0*(\d+)/i)

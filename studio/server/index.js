@@ -107,7 +107,7 @@ app.get('/api/franchises', async (req, res) => {
 const handleStitchMasterOmnibus = async (req, res) => {
   try {
     const { franchiseId } = req.params
-    const { masterFilePaths = [], outputFilename, selectedEpisodes = [], compileEpisodes = false, freshCompile = false, actNumber = null, enableSfx = false, enableImpactMotion = false, scenePauseMs = undefined } = req.body || {}
+    const { masterFilePaths = [], outputFilename, selectedEpisodes = [], compileEpisodes = false, freshCompile = false, actNumber = null, enableSfx = true, enableImpactMotion = true, scenePauseMs = undefined } = req.body || {}
     if (req.setTimeout) req.setTimeout(1800000)
     if (res.setTimeout) res.setTimeout(1800000)
     const result = await VideoService.stitchMasterOmnibus(franchiseId, masterFilePaths, outputFilename, {
@@ -116,8 +116,8 @@ const handleStitchMasterOmnibus = async (req, res) => {
       freshCompile: freshCompile === true,
       skipExisting: freshCompile !== true,
       actNumber,
-      enableSfx: enableSfx === true,
-      enableImpactMotion: enableImpactMotion === true,
+      enableSfx: enableSfx !== false,
+      enableImpactMotion: enableImpactMotion !== false,
       scenePauseMs
     })
     res.json(result)

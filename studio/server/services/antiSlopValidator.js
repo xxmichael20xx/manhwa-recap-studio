@@ -111,7 +111,8 @@ export class AntiSlopValidator {
     const checks = [check1, check2, check3, check4, check5]
     const passedCount = checks.filter(c => c.passed).length
     const totalChecks = checks.length
-    const overallScore = Math.round(checks.reduce((acc, c) => acc + c.score, 0) / totalChecks)
+    const rawAvg = checks.reduce((acc, c) => acc + c.score, 0) / totalChecks
+    const overallScore = passedCount === totalChecks ? Math.round(rawAvg) : Math.min(99, Math.floor(rawAvg))
 
     return {
       overallScore,
@@ -3123,8 +3124,9 @@ export class AntiSlopValidator {
     )
 
     const totalScoreSum = checks.reduce((acc, c) => acc + c.score, 0)
-    const overallScore = Math.round(totalScoreSum / checks.length)
     const isProductionReady = checks.every(c => c.passed)
+    const rawOverallScore = totalScoreSum / checks.length
+    const overallScore = isProductionReady ? Math.round(rawOverallScore) : Math.min(99, Math.floor(rawOverallScore))
 
     return {
       totalScenes,

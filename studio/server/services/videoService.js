@@ -676,10 +676,10 @@ export class VideoService {
       burnSubtitles = true, 
       bgmTrack = '01_Catacombs_SubBass_Drone.mp3', 
       bgmVolume = -22,
-      enableSfx = false,
+      enableSfx = true,
       sfxVolume = -3,
       sfxCooldownSec = 20,
-      enableImpactMotion = false,
+      enableImpactMotion = true,
       motionCooldownSec = 15,
       batchIndex = null,
       watermark = true,
@@ -1737,8 +1737,8 @@ export class VideoService {
             franchiseId,
             epId,
             ...(freshCompile ? ['--fresh'] : ['--skip-existing']),
-            ...(options.enableSfx ? ['--sfx'] : []),
-            ...(options.enableImpactMotion ? ['--impact-motion'] : []),
+            ...(options.enableSfx === false ? ['--no-sfx'] : ['--sfx']),
+            ...(options.enableImpactMotion === false ? ['--no-impact-motion'] : ['--impact-motion']),
             ...(options.scenePauseMs !== undefined && Number(options.scenePauseMs) > 0 ? ['--scene-pause', String(Math.round(Number(options.scenePauseMs)))] : [])
           ]
           await new Promise((resolveFast, rejectFast) => {

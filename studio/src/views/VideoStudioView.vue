@@ -2174,13 +2174,13 @@ const loadFlowEntities = async () => {
 }
 
 
-const enableSfx = ref(false)
-const enableImpactMotion = ref(false)
+const enableSfx = ref(true)
+const enableImpactMotion = ref(true)
 
 const cliCompileCommand = computed(() => {
   const flags = []
-  if (enableSfx.value) flags.push('--sfx')
-  if (enableImpactMotion.value) flags.push('--impact-motion')
+  if (!enableSfx.value) flags.push('--no-sfx')
+  if (!enableImpactMotion.value) flags.push('--no-impact-motion')
   return `node studio/scripts/fast-compile.mjs ${route.params.franchiseId} ${route.params.episodeId}${flags.length ? ' ' + flags.join(' ') : ''}`
 })
 

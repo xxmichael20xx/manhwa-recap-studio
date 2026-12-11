@@ -354,33 +354,15 @@
             </span>
           </div>
 
-          <!-- Pipeline Step Cards (4 Focused Tools) -->
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            <router-link 
-              :to="`/editor/${franchise.folder}/${ep.id}`"
-              class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 text-center space-y-1.5 transition-all group hover:scale-[1.02]"
-            >
-              <FileText class="w-4 h-4 mx-auto text-purple-600 dark:text-purple-400 group-hover:scale-110 transition-transform" />
-              <div class="text-[11px] font-bold text-slate-900 dark:text-slate-100">1. Script Editor</div>
-              <div class="text-[9px] font-mono text-emerald-600 dark:text-emerald-400">4-Act Verified</div>
-            </router-link>
-
+          <!-- Pipeline Step Cards (2 Focused Tools: Prompt Matrix & Video Studio) -->
+          <div class="grid grid-cols-2 gap-3">
             <router-link 
               :to="`/prompts/${franchise.folder}/${ep.id}`"
               class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 hover:border-amber-500/50 text-center space-y-1.5 transition-all group hover:scale-[1.02]"
             >
               <Sparkles class="w-4 h-4 mx-auto text-amber-500 dark:text-amber-400 group-hover:scale-110 transition-transform" />
-              <div class="text-[11px] font-bold text-slate-900 dark:text-slate-100">2. Prompt Matrix</div>
+              <div class="text-[11px] font-bold text-slate-900 dark:text-slate-100">Prompt Matrix</div>
               <div class="text-[9px] font-mono text-amber-600 dark:text-amber-400">{{ ep.scenesCount || 0 }} Scenes</div>
-            </router-link>
-
-            <router-link 
-              :to="`/tts/${franchise.folder}/${ep.id}`"
-              class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 text-center space-y-1.5 transition-all group hover:scale-[1.02]"
-            >
-              <Mic class="w-4 h-4 mx-auto text-purple-600 dark:text-purple-400 group-hover:scale-110 transition-transform" />
-              <div class="text-[11px] font-bold text-slate-900 dark:text-slate-100">3. Audio Studio</div>
-              <div class="text-[9px] font-mono text-purple-600 dark:text-purple-400">Edge-TTS Sync</div>
             </router-link>
 
             <router-link 
@@ -388,7 +370,7 @@
               class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 hover:border-purple-500/50 text-center space-y-1.5 transition-all group hover:scale-[1.02]"
             >
               <Film class="w-4 h-4 mx-auto text-purple-600 dark:text-purple-400 group-hover:scale-110 transition-transform" />
-              <div class="text-[11px] font-bold text-slate-900 dark:text-slate-100">4. Video Studio</div>
+              <div class="text-[11px] font-bold text-slate-900 dark:text-slate-100">Video Studio</div>
               <div class="text-[9px] font-mono text-purple-600 dark:text-purple-400">3-Stage Stitcher</div>
             </router-link>
           </div>
@@ -408,6 +390,12 @@
             <h2 class="text-base font-bold text-slate-900 dark:text-white flex items-center space-x-2">
               <Crown class="w-5 h-5 text-amber-500" />
               <span>Franchise Character, Weapon & Item Vault</span>
+              <span
+                v-if="pendingVaultModelsCount > 0"
+                class="text-[10px] font-mono px-2 py-0.5 rounded-full font-bold bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/30"
+              >
+                {{ pendingVaultModelsCount }} Pending (Pinned Top)
+              </span>
             </h2>
             <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
               Locked Character DNA tokens, visual prompt anchors, and master reference plates matching Midjourney <code class="text-amber-500">--cref</code> & Google Flow standards.
@@ -701,16 +689,16 @@
               >
                 {{ showIncompleteCompiler ? 'Hide Missing & Pruned' : `Show Missing & Pruned (${hiddenCompilerCount})` }}
               </button>
-              <label class="inline-flex items-center gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300 cursor-pointer select-none px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+              <label title="Automated foley & SFX audio layer (default ON; uncheck to pass --no-sfx)" class="inline-flex items-center gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300 cursor-pointer select-none px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
                 <input type="checkbox" v-model="omnibusEnableSfx" class="rounded border-slate-300 text-purple-600 focus:ring-purple-500" />
-                <span>--sfx</span>
+                <span>Auto SFX</span>
               </label>
-              <label class="inline-flex items-center gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300 cursor-pointer select-none px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+              <label title="Procedural camera shake, impact flash, zoom punch & subtle breath FX (default ON; uncheck to pass --no-impact-motion)" class="inline-flex items-center gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300 cursor-pointer select-none px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
                 <input type="checkbox" v-model="omnibusEnableImpactMotion" class="rounded border-slate-300 text-purple-600 focus:ring-purple-500" />
-                <span>--impact-motion</span>
+                <span>Impact Motion</span>
               </label>
               <code v-if="detectedSelectedAct" class="text-[11px] font-mono bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-emerald-700 dark:text-emerald-300 px-2.5 py-1 rounded-lg select-all">
-                CLI: node studio/scripts/fast-compile.mjs {{ route.params.id }} --act {{ detectedSelectedAct.actNumber }}{{ omnibusEnableSfx ? ' --sfx' : '' }}{{ omnibusEnableImpactMotion ? ' --impact-motion' : '' }}
+                CLI: node studio/scripts/fast-compile.mjs {{ route.params.id }} --act {{ detectedSelectedAct.actNumber }}{{ !omnibusEnableSfx ? ' --no-sfx' : '' }}{{ !omnibusEnableImpactMotion ? ' --no-impact-motion' : '' }}
               </code>
             </div>
           </div>
@@ -1832,8 +1820,8 @@ const selectedEpisodes = ref([])
 const isCompilingOmnibus = ref(false)
 const isOmnibusModalOpen = ref(false)
 const isOmnibusModalMinimized = ref(false)
-const omnibusEnableSfx = ref(false)
-const omnibusEnableImpactMotion = ref(false)
+const omnibusEnableSfx = ref(true)
+const omnibusEnableImpactMotion = ref(true)
 const omnibusCompileStatus = ref('idle')
 const omnibusProgress = ref(0)
 const omnibusStage = ref('discovery')
@@ -2355,30 +2343,32 @@ const getEpisodeModelCount = (epId) => {
   }).length
 }
 
+const pendingVaultModelsCount = computed(() =>
+  episodeScopedModels.value.filter(m => !m.hasPlate).length
+)
+
 const filteredModels = computed(() => {
   const base = episodeScopedModels.value
   const cat = (m) => (m.category || '').toLowerCase()
   const typ = (m) => (m.type || '').toLowerCase()
-  if (vaultFilter.value === 'all') return base
+  let result = base
   if (vaultFilter.value === 'protagonist') {
-    return base.filter(m => cat(m) === 'protagonist')
-  }
-  if (vaultFilter.value === 'antagonist') {
-    return base.filter(m => ['antagonist', 'boss', 'minion'].includes(cat(m)))
-  }
-  if (vaultFilter.value === 'item') {
-    return base.filter(m =>
+    result = base.filter(m => cat(m) === 'protagonist')
+  } else if (vaultFilter.value === 'antagonist') {
+    result = base.filter(m => ['antagonist', 'boss', 'minion'].includes(cat(m)))
+  } else if (vaultFilter.value === 'item') {
+    result = base.filter(m =>
       ['item', 'weapon', 'weapons', 'artifact', 'artifacts', 'prop', 'props', 'vehicle'].includes(typ(m)) ||
       ['item', 'weapon', 'weapons', 'artifact', 'artifacts', 'prop', 'props', 'vehicle'].includes(cat(m))
     )
-  }
-  if (vaultFilter.value === 'locations') {
-    return base.filter(m =>
+  } else if (vaultFilter.value === 'locations') {
+    result = base.filter(m =>
       typ(m) === 'location' ||
       ['location', 'locations', 'world setting'].includes(cat(m))
     )
   }
-  return base
+  // Always pin pending plates (!hasPlate) to the very top of the list across all series & filters
+  return [...result].sort((a, b) => Number(Boolean(a.hasPlate)) - Number(Boolean(b.hasPlate)))
 })
 
 const copiedVaultId = ref(null)
