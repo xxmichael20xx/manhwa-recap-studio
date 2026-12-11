@@ -78,7 +78,22 @@ const SERIES_META = {
   'Series_11_Proficiency_Multiplier_Archmage': {
     status: 'ACTIVE',
     format: '16:9',
-    notes: 'Part 1 (EP01–EP04, Nov 22, 309 views) & Part 2 (EP05–EP08, Dec 2, 156 views). Next up: EP09 (Act 3 Start).',
+    notes: 'Act 3 (EP09–EP12, 02:04:19) compiled Dec 9. Next up: EP13 (Act 4 Start).',
+  },
+  'Series_12_Chrono_Harvest_Origin_Assassin': {
+    status: 'PLANNING',
+    format: '16:9',
+    notes: 'Unlaunched storyteller_velocity blueprint (20 eps / 4 Acts of 5 eps, >=120m/Act, 350ms pause). Ready for Checkpoint 1 Vault Lock & EP01.',
+  },
+  'Series_13_Infinite_Devourer_Archer': {
+    status: 'PLANNING',
+    format: '16:9',
+    notes: 'Unlaunched storyteller_velocity blueprint (20 eps / 4 Acts of 5 eps, >=120m/Act, 350ms pause). Ready for Checkpoint 1 Vault Lock & EP01.',
+  },
+  'Series_14_Crown_Fall_Bare_Handed_Overlord': {
+    status: 'ACTIVE',
+    format: '16:9',
+    notes: 'Act 1 (EP01–EP03, 02:02:10) compiled Dec 7. Next up: EP04 (Act 2 Start).',
   },
 }
 

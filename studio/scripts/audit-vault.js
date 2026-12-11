@@ -82,7 +82,7 @@ const franchiseJson = readJson(franchiseJsonPath) || {}
 const rawZones = readJson(zonesPath) || {}
 const seriesNumM = String(franchiseJson.id || franchiseId).match(/series_0*(\d+)/i)
 const seriesNum = seriesNumM ? parseInt(seriesNumM[1], 10) : 99
-const WEAPON_OR_HELD_RE = /\b(?:sword|rapier|greatsword|greatblade|greataxe|blade|staff|wand|dagger|spear|bow|longbow|axe|halberd|polearm|scythe|lance|hammer|shield|grimoire|tome)s?\b/i
+const WEAPON_OR_HELD_RE = /\b(?:sword|rapier|greatsword|greatblade|greataxe|blade|staff|wand|dagger|spear|bow|longbow|crossbow|quiver|arrows?|katana|saber|knives?|axe|halberd|polearm|scythe|lance|hammer|shield|grimoire|tome)s?\b/i
 const MONSTER_NAME_RE = /\b(?:dire\s+wolf|ash\s+wolf|granite\s+golem|golem|wyrm|dragon|spider|slime|goblin|orc|titan|hydra|serpent|treant|beast|monster)\b/i
 const HUMAN_ROLE_RE = /\b(?:human|mage|knight|assassin|instructor|archmagister|lady|lord|commander|broker|doctor|protagonist|examiner|auditor)\b/i
 
@@ -348,9 +348,15 @@ for (const c of charList) {
 }
 
 // Also verify pure flowName / token across entities.json and flow_entities.json
+const rawEntitiesBefore = JSON.stringify(rawEntities)
 for (const ent of entityList) {
   auditPureFlowNaming(ent, 'vault/entities.json')
+  if (autoFix && !Array.isArray(rawEntities) && rawEntities[ent.id]) {
+    if (ent.flowName !== undefined) rawEntities[ent.id].flowName = ent.flowName
+    if (ent.token !== undefined) rawEntities[ent.id].token = ent.token
+  }
 }
+const entitiesModified = JSON.stringify(rawEntities) !== rawEntitiesBefore
 const STRICT_FORBIDDEN_KEY_PREFIX_RE = /^(?:Character|Hero|Ally|Supporting|Antagonist):\s+/i
 const flowJson = readJson(flowPath)
 if (flowJson && flowJson.entities && typeof flowJson.entities === 'object') {
@@ -646,6 +652,10 @@ if (autoFix) {
   if (itemsModified) {
     fs.writeFileSync(itemsPath, JSON.stringify(itemsJson, null, 2), 'utf-8')
     modifiedFiles.push('character_vault/items.json')
+  }
+  if (entitiesModified && fs.existsSync(entitiesPath)) {
+    fs.writeFileSync(entitiesPath, JSON.stringify(rawEntities, null, 2), 'utf-8')
+    modifiedFiles.push('vault/entities.json')
   }
 }
 

@@ -329,11 +329,14 @@ for (let i = 0; i < sceneIds.length; i++) {
       sceneBindingMap.delete(pName)
     } else {
       if (run.count >= 2 && run.holderId) {
+        const pEnt = Object.values(entities).find(e => e && (e.name?.toLowerCase() === pName.toLowerCase() || e.id?.toLowerCase() === pName.toLowerCase()))
         propContinuityWindows.push({
           from_scene: run.startScene,
           to_scene: run.lastScene,
           holder_id: run.holderId,
-          prop_token: `@{${pName}}`
+          prop_id: pEnt?.id || pName.toLowerCase().replace(/[^a-z0-9]+/g, '_'),
+          prop_name: pEnt?.name || pName,
+          prop_token: `@{${pEnt?.name || pName}}`
         })
       }
       propRuns.delete(pName)
@@ -345,11 +348,14 @@ for (let i = 0; i < sceneIds.length; i++) {
 }
 for (const [pName, run] of propRuns.entries()) {
   if (run.count >= 2 && run.holderId) {
+    const pEnt = Object.values(entities).find(e => e && (e.name?.toLowerCase() === pName.toLowerCase() || e.id?.toLowerCase() === pName.toLowerCase()))
     propContinuityWindows.push({
       from_scene: run.startScene,
       to_scene: run.lastScene,
       holder_id: run.holderId,
-      prop_token: `@{${pName}}`
+      prop_id: pEnt?.id || pName.toLowerCase().replace(/[^a-z0-9]+/g, '_'),
+      prop_name: pEnt?.name || pName,
+      prop_token: `@{${pEnt?.name || pName}}`
     })
   }
 }

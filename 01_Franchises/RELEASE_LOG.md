@@ -1,6 +1,6 @@
 # 📜 Manhwa Recap Studio — Persistent Release & Episode Ledger
 
-> **Last Synced:** `2026-12-10 03:17` via `node studio/scripts/tracker.js`  
+> **Last Synced:** `2026-12-11 09:08` via `node studio/scripts/tracker.js`  
 > **Source of Truth:** Permanent Markdown history. Deleting local `.mp4` or `images/` files will **never** remove rows logged here.
 
 ---
@@ -9,6 +9,7 @@
 
 | Series | Release / Act | Episodes | Compiled At | Published Date | Runtime | Master File | Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| `Series_04_The_Billion_Year_Sovereign` | Act 7 | `EP26–EP30` | 2026-12-11 02:39 | — | `02:46:43` | `Series_04_The_Billion_Year_Sovereign_Act7_Master_20261211_0237_1080p.mp4` | — |
 | `Series_10_Consecutive_Hit_Resonance` | Act 3 | `EP09–EP12` | 2026-12-10 02:14 | — | `02:02:48` | `Series_10_Consecutive_Hit_Resonance_Act3_Master_20261210_0213_1080p.mp4` | — |
 | `Series_11_Proficiency_Multiplier_Archmage` | Act 3 | `EP09–EP12` | 2026-12-09 00:28 | — | `02:04:19` | `Series_11_Proficiency_Multiplier_Archmage_Act3_Master_20261209_0027_1080p.mp4` | — |
 | `Series_14_Crown_Fall_Bare_Handed_Overlord` | Act 1 | `EP01–EP03` | 2026-12-07 01:32 | — | `02:02:10` | `Series_14_Crown_Fall_Bare_Handed_Overlord_Act1_Master_20261207_0130_1080p.mp4` | — |
@@ -75,6 +76,11 @@
 | `Series_04_The_Billion_Year_Sovereign` | `EP23` | 120 | 2026-12-04 19:47 | 2026-12-04 19:59 | `00:26:00` | **Compiled** |
 | `Series_04_The_Billion_Year_Sovereign` | `EP24` | 120 | 2026-12-05 10:30 | 2026-12-05 10:44 | `00:26:22` | **Compiled** |
 | `Series_04_The_Billion_Year_Sovereign` | `EP25` | 119 | 2026-12-05 12:16 | 2026-12-05 12:32 | `00:30:56` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP26` | 120 | 2026-12-10 12:54 | 2026-12-10 13:03 | `00:31:29` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP27` | 120 | 2026-12-10 15:20 | 2026-12-10 15:27 | `00:31:50` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP28` | 120 | 2026-12-10 21:02 | 2026-12-10 21:11 | `00:34:30` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP29` | 120 | 2026-12-11 00:16 | 2026-12-11 00:27 | `00:34:29` | **Compiled** |
+| `Series_04_The_Billion_Year_Sovereign` | `EP30` | 120 | 2026-12-11 02:22 | 2026-12-11 02:36 | `00:34:24` | **Compiled** |
 | `Series_05_The_Fourth_Magius` | `EP01` | 336 | 2026-10-21 20:47 | 2026-10-27 12:59 | `00:48:02` | **Compiled** |
 | `Series_05_The_Fourth_Magius` | `EP02` | 288 | 2026-10-27 10:49 | 2026-10-27 12:59 | `00:38:10` | **Compiled** |
 | `Series_05_The_Fourth_Magius` | `EP03` | 336 | 2026-11-04 18:09 | 2026-11-13 12:29 | `00:39:18` | **Compiled** |

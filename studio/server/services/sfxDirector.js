@@ -307,7 +307,7 @@ export class SfxDirector {
           continue
         }
       } else {
-        const hit = this.matchKeywordCue(scene.text, manifest, lastPlannedByCue, triggerSec, safeSameCueCooldown)
+        const hit = this.matchKeywordCue(scene.text, manifest, lastActiveByCue, triggerSec, safeSameCueCooldown)
         if (!hit) continue
         selectedCue = hit.cue
         matchedKeyword = hit.keyword
@@ -420,16 +420,42 @@ export class SfxDirector {
     const sfxLabels = []
 
     if (activeSfx.length > 0) {
-      for (let i = 0; i < activeSfx.length; i++) {
-        const ev = activeSfx[i]
+      // Deduplicate identical WAV file paths with FFmpeg asplit so 60-80 cues open <=19 file handles
+      const byFile = new Map()
+      for (const ev of activeSfx) {
+        const fp = ev.filePath.replace(/\\/g, '/')
+        if (!byFile.has(fp)) byFile.set(fp, [])
+        byFile.get(fp).push(ev)
+      }
+
+      let cueCounter = 0
+      let fileCounter = 0
+      for (const [fp, evs] of byFile.entries()) {
         const inputIdx = nextIdx++
-        sfxInputArgs.push('-i', ev.filePath.replace(/\\/g, '/'))
-        const gainStr = ev.gainDb >= 0 ? `+${ev.gainDb}` : `${ev.gainDb}`
-        const label = `sfx_${i}`
-        filterParts.push(
-          `[${inputIdx}:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,volume=${gainStr}dB,adelay=${ev.delayMs}|${ev.delayMs}[${label}]`
-        )
-        sfxLabels.push(`[${label}]`)
+        sfxInputArgs.push('-i', fp)
+        const baseLabel = `sfx_src_${fileCounter++}`
+        if (evs.length === 1) {
+          const ev = evs[0]
+          const gainStr = ev.gainDb >= 0 ? `+${ev.gainDb}` : `${ev.gainDb}`
+          const label = `sfx_${cueCounter++}`
+          filterParts.push(
+            `[${inputIdx}:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,volume=${gainStr}dB,adelay=${ev.delayMs}|${ev.delayMs}[${label}]`
+          )
+          sfxLabels.push(`[${label}]`)
+        } else {
+          const splitOuts = evs.map((_, idx) => `[${baseLabel}_${idx}]`)
+          filterParts.push(
+            `[${inputIdx}:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asplit=${evs.length}${splitOuts.join('')}`
+          )
+          evs.forEach((ev, idx) => {
+            const gainStr = ev.gainDb >= 0 ? `+${ev.gainDb}` : `${ev.gainDb}`
+            const label = `sfx_${cueCounter++}`
+            filterParts.push(
+              `[${baseLabel}_${idx}]volume=${gainStr}dB,adelay=${ev.delayMs}|${ev.delayMs}[${label}]`
+            )
+            sfxLabels.push(`[${label}]`)
+          })
+        }
       }
 
       if (sfxLabels.length === 1) {

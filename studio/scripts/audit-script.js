@@ -191,10 +191,11 @@ const UNANCHORED_NOUN_REGEX = /\b(his\s+parents|her\s+parents|the\s+parents|the\
 lines.forEach((line, idx) => {
   const trimmed = line.trim()
   if (trimmed.startsWith('#') || trimmed.startsWith('>') || trimmed.startsWith('<!--') || trimmed.startsWith('```')) return
-  if (UNANCHORED_NOUN_REGEX.test(trimmed)) {
-    const match = trimmed.match(UNANCHORED_NOUN_REGEX)
+  const spokenOnly = trimmed.replace(/<!--[\s\S]*?-->/g, ' ').replace(/\[IMG_\d+\]/g, ' ').trim()
+  if (spokenOnly && UNANCHORED_NOUN_REGEX.test(spokenOnly)) {
+    const match = spokenOnly.match(UNANCHORED_NOUN_REGEX)
     if (match) {
-      unanchoredMatches.push({ line: idx + 1, matched: match[0], text: trimmed.slice(0, 100) })
+      unanchoredMatches.push({ line: idx + 1, matched: match[0], text: spokenOnly.slice(0, 100) })
     }
   }
 })
@@ -216,14 +217,14 @@ lines.forEach((line, idx) => {
     const activePropsStr = propsMatch ? propsMatch[1] : ''
     const parsedProps = PromptDnaCompiler.parsePropBindings(activePropsStr).map(b => b.prop.toLowerCase())
     
-    // Check next narrative lines until next tag or empty line
-    let narrative = ''
+    // Check inline narrative on the [IMG_XXX] line first, then subsequent lines until next tag
+    let narrative = line.replace(/<!--[\s\S]*?-->/g, '').replace(/\[IMG_\d+\]/gi, '').trim()
     for (let j = idx + 1; j < Math.min(lines.length, idx + 4); j++) {
       if (lines[j].trim().startsWith('[IMG_')) break
       const cleanLine = lines[j].replace(/<!--[\s\S]*?-->/g, '').trim()
       if (cleanLine) narrative += ' ' + cleanLine
     }
-    // Note: in V2 scripts, the narration is on the line BEFORE the staging comment, or same line
+    // Fallback for legacy scripts where narration sits on the line BEFORE the staging comment
     if (!narrative.trim() && idx > 0) {
       narrative = lines[idx - 1].replace(/<!--[\s\S]*?-->/g, '').trim()
     }

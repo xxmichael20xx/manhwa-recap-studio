@@ -379,6 +379,44 @@ export class VideoService {
       }
 
       if (extractedBeats.length > 0) {
+        // 0. Primary zero-drift source: exact ffprobe-measured per-scene durations from audio_telemetry.json
+        const telemetryPath = path.join(epPath, 'audio_telemetry.json')
+        if (fsSync.existsSync(telemetryPath)) {
+          try {
+            const tel = JSON.parse(await fs.readFile(telemetryPath, 'utf-8'))
+            const sd = tel?.sceneDurations
+            if (sd && typeof sd === 'object' && extractedBeats.every(b => Number(sd[b.tag]) > 0)) {
+              const sumTel = extractedBeats.reduce((acc, b) => acc + Number(sd[b.tag]), 0)
+              const drift = Math.abs(sumTel - totalDurationSeconds)
+              if (sumTel > 0 && drift <= Math.max(2.0, totalDurationSeconds * 0.02)) {
+                const scale = totalDurationSeconds / sumTel
+                const timelineBeats = []
+                let cumSec = 0
+                let prevFrame = 0
+                for (let b = 0; b < extractedBeats.length; b++) {
+                  const beat = extractedBeats[b]
+                  cumSec += Number(sd[beat.tag]) * scale
+                  const endFrame = (b === extractedBeats.length - 1) ? totalAudioFrames : Math.round(cumSec * 30)
+                  const frames = Math.max(1, endFrame - prevFrame)
+                  timelineBeats.push({
+                    beatIndex: b + 1,
+                    sceneIndex: beat.sceneIndex,
+                    tag: beat.tag,
+                    startFrame: prevFrame,
+                    endFrame: prevFrame + frames,
+                    frames,
+                    startTime: prevFrame / 30,
+                    endTime: (prevFrame + frames) / 30,
+                    duration: frames / 30
+                  })
+                  prevFrame += frames
+                }
+                return timelineBeats
+              }
+            }
+          } catch (_) {}
+        }
+
         const STOP_WORDS = new Set(['the', 'and', 'for', 'with', 'while', 'this', 'that', 'from', 'into', 'over', 'under', 'upon', 'been', 'were', 'have', 'had', 'has', 'was', 'are', 'his', 'her', 'its', 'their', 'our', 'who', 'whom', 'whose', 'which', 'what', 'when', 'where', 'why', 'how', 'all', 'any', 'both', 'each', 'few', 'more', 'most', 'other', 'some', 'such', 'than', 'too', 'very', 'can', 'will', 'just', 'should', 'now'])
 
         let cueCursor = 0
@@ -435,7 +473,7 @@ export class VideoService {
 
           if (bestCueIdx !== -1) {
             match = normalizedCues[bestCueIdx]
-            cueCursor = bestCueIdx
+            cueCursor = bestCueIdx + 1
           }
 
           return {

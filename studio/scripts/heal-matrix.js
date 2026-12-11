@@ -105,8 +105,8 @@ if (scriptText && Array.isArray(worldState?.prop_continuity_windows) && worldSta
     for (const w of activeWindows) {
       const propEnt = w.prop_id ? entById.get(String(w.prop_id).toLowerCase()) : null
       const holderEnt = w.holder_id ? entById.get(String(w.holder_id).toLowerCase()) : null
-      const propTok = propEnt?.token || (w.prop_name ? `@{${w.prop_name}}` : null)
-      const holderTok = holderEnt?.token || (w.holder_name ? `@{${w.holder_name}}` : null)
+      const propTok = propEnt?.token || w.prop_token || (w.prop_name ? `@{${w.prop_name}}` : null)
+      const holderTok = holderEnt?.token || w.holder_token || (w.holder_name ? `@{${w.holder_name}}` : null)
       if (!propTok || !holderTok) continue
 
       const holderInCast = castList.some(c => c.toLowerCase() === holderTok.toLowerCase())
@@ -155,17 +155,22 @@ if (matrixText) {
       if (hudMatch && hudMatch[1].trim()) {
         const oldHud = hudMatch[1].trim()
         const { entityStates } = PromptDnaCompiler.replayLedgerState(entities, {}, parsedLedgerEvents, sceneNum)
-        const mcState = Object.values(entityStates).find(st => st && (st.lv !== undefined || st.hp !== undefined || st.mp !== undefined))
+        const mcState = Object.values(entityStates).find(st => st && (st.lv !== undefined || st.level !== undefined || st.hp !== undefined || st.mp !== undefined))
         if (mcState) {
           let newHud = oldHud
-          if (mcState.lv !== undefined) {
-            newHud = newHud.replace(/\b(LV\.?\s*:?\s*)\d+/i, `$1${mcState.lv}`)
+          const lvVal = mcState.level ?? mcState.lv
+          if (lvVal !== undefined) {
+            newHud = newHud.replace(/\b(LV\.?\s*:?\s*)\d+/i, `$1${lvVal}`)
           }
-          if (mcState.hp !== undefined && mcState.max_hp !== undefined) {
-            newHud = newHud.replace(/\b(HP\s*:?\s*)\d+\s*\/\s*\d+/i, `$1${mcState.hp}/${mcState.max_hp}`)
+          const hpCur = typeof mcState.hp === 'object' && mcState.hp !== null ? mcState.hp.current : mcState.hp
+          const hpMax = typeof mcState.hp === 'object' && mcState.hp !== null ? mcState.hp.max : mcState.max_hp
+          if (hpCur !== undefined && hpMax !== undefined) {
+            newHud = newHud.replace(/\b(HP\s*:?\s*)\d+\s*\/\s*\d+/i, `$1${hpCur}/${hpMax}`)
           }
-          if (mcState.mp !== undefined && mcState.max_mp !== undefined) {
-            newHud = newHud.replace(/\b(MP\s*:?\s*)\d+\s*\/\s*\d+/i, `$1${mcState.mp}/${mcState.max_mp}`)
+          const mpCur = typeof mcState.mp === 'object' && mcState.mp !== null ? mcState.mp.current : mcState.mp
+          const mpMax = typeof mcState.mp === 'object' && mcState.mp !== null ? mcState.mp.max : mcState.max_mp
+          if (mpCur !== undefined && mpMax !== undefined) {
+            newHud = newHud.replace(/\b(MP\s*:?\s*)\d+\s*\/\s*\d+/i, `$1${mpCur}/${mpMax}`)
           }
           if (newHud !== oldHud) {
             healedBlock = healedBlock.replace(`<hud_text>${hudMatch[1]}</hud_text>`, `<hud_text>${newHud}</hud_text>`)
@@ -214,7 +219,7 @@ if (matrixText) {
       const charCount = (refsM ? refsM[1] : '').split(',').map(s => s.trim()).filter(r => {
         if (!r || itemSet.has(r.toLowerCase())) return false
         const ent = Object.values(entities).find(e => e.name?.toLowerCase() === r.toLowerCase() || e.id === r.toLowerCase())
-        return !ent || ent.kind === 'character' || ent.kind === 'creature'
+        return Boolean(ent && (ent.kind === 'character' || ent.kind === 'creature'))
       }).length
       if (charCount >= 2) {
         const trimmed = PromptDnaCompiler.enforcePostHealWordCeiling(nextPrompt, 250)

@@ -495,9 +495,9 @@ export class TtsService {
                 : Math.round((buffer.length * 8 * 1000) / 48000)
             }
 
-          let parsedSentences = []
-
-          if (rawWords.length > 0) {
+            // Reuse cached parsedSentences on cache hit instead of shadowing & re-aligning
+            const hadCachedCues = parsedSentences.length > 0
+            if (!hadCachedCues && rawWords.length > 0) {
             // Sort raw words by startMs
             rawWords.sort((a, b) => a.startMs - b.startMs)
 
@@ -605,7 +605,7 @@ export class TtsService {
             }
           }
 
-          if (parsedSentences.length > 0) {
+          if (!hadCachedCues && parsedSentences.length > 0) {
             try {
               const relativeCues = parsedSentences.map(c => ({
                 text: c.text,

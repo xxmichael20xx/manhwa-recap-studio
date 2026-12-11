@@ -361,6 +361,7 @@ export class MotionEngine {
         reject(err)
       })
 
+      proc.stdin.on('error', () => {})
       proc.stdin.end(payload)
     })
   }
@@ -651,14 +652,6 @@ export class MotionEngine {
           curZoom = 1.02 + 0.12 * progress
         }
 
-        if (panelScroll) {
-          curZoom += 0.10
-          const panelSweep = motionType === 'vertical_glide_up'
-            ? (progress - 0.5) * 110
-            : (0.5 - progress) * 110
-          curY += panelSweep
-        }
-
         curX += accent.dx
         curY += accent.dy
         curZoom += accent.zoomDelta
@@ -717,13 +710,20 @@ export class MotionEngine {
     if (!ffmpeg.stdin.destroyed) {
       ffmpeg.stdin.end()
     }
-    await Promise.race([
-      pipePromise,
-      new Promise((_, reject) => setTimeout(() => {
-        try { ffmpeg.kill('SIGKILL') } catch (_) {}
-        reject(new Error(`FFmpeg rawvideo timed out after 45s for ${path.basename(outputPath)}`))
-      }, 45000))
-    ])
+    let pipeTimeout = null
+    try {
+      await Promise.race([
+        pipePromise,
+        new Promise((_, reject) => {
+          pipeTimeout = setTimeout(() => {
+            try { ffmpeg.kill('SIGKILL') } catch (_) {}
+            reject(new Error(`FFmpeg rawvideo timed out after 45s for ${path.basename(outputPath)}`))
+          }, 45000)
+        })
+      ])
+    } finally {
+      if (pipeTimeout) clearTimeout(pipeTimeout)
+    }
     return outputPath
   }
 

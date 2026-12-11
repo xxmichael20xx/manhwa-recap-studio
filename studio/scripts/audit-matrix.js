@@ -95,7 +95,14 @@ const report = AntiSlopValidator.auditPromptMatrix(scriptText, promptMatrixText,
 
 // Additional Storyboard Continuity Guards (C01-C03): anonymous role nouns, attire_damage persistence, non-wielder unarmed lock
 const worldState = loadJsonIfExists(path.join(epPath, 'world_state.json'))
-const sceneBlocks = [...promptMatrixText.matchAll(/<scene id="(IMG_\d+)"[\s\S]*?<character_refs>([\s\S]*?)<\/character_refs>[\s\S]*?<item_refs>([\s\S]*?)<\/item_refs>[\s\S]*?<prompt>([\s\S]*?)<\/prompt>/gi)]
+const sceneBlocks = [...promptMatrixText.matchAll(/<scene\s+id="(IMG_\d+)"[^>]*>([\s\S]*?)<\/scene>/gi)].map(sm => {
+  const full = sm[0]
+  const body = sm[2]
+  const cM = body.match(/<character_refs>([\s\S]*?)<\/character_refs>/i)
+  const iM = body.match(/<item_refs>([\s\S]*?)<\/item_refs>/i)
+  const pM = body.match(/<prompt>([\s\S]*?)<\/prompt>/i)
+  return [full, sm[1], cM ? cM[1] : '', iM ? iM[1] : '', pM ? pM[1] : '']
+})
 
 const c01Fails = []
 const c02Fails = []
@@ -493,7 +500,7 @@ for (const m of sceneBlocks) {
   const propAnchorRe = /\b(?:gripping|gripped\s+in|holding|held\s+in|wielding|resting|slung\s+across|sheathed\s+at|wearing|pinned|embedded\s+in|stowed|clutched\s+in|strapped\s+to)\b/i
   for (const w of activeWindowsForScene) {
     const propEnt = w.prop_id ? (entities[w.prop_id] || Object.values(entities).find(e => String(e.id || '').toLowerCase() === String(w.prop_id).toLowerCase())) : null
-    const propName = propEnt?.name || w.prop_name || w.prop_id || ''
+    const propName = propEnt?.name || w.prop_name || (w.prop_token ? String(w.prop_token).replace(/^@\{|\}$/g, '') : '') || w.prop_id || ''
     if (!propName) continue
     const propMentioned = new RegExp(`(?:@\\{${propName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\}|\\b${propName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b)`, 'i').test(promptText)
     if (propMentioned && !propAnchorRe.test(promptText)) {

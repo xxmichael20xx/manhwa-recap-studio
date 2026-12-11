@@ -192,8 +192,10 @@ const parseCliArgs = (argv) => {
     enableSfx: false,
     sfxVolume: -3,
     sfxCooldownSec: 20,
+    explicitSfxCooldown: false,
     enableImpactMotion: false,
     motionCooldownSec: 15,
+    explicitMotionCooldown: false,
     scenePauseMs: undefined,
     explicitScenePause: false,
     watermark: true,
@@ -246,10 +248,12 @@ const parseCliArgs = (argv) => {
       opts.sfxVolume = Number(args[++i])
     } else if (a === '--sfx-cooldown' && args[i + 1]) {
       opts.sfxCooldownSec = Number(args[++i])
+      opts.explicitSfxCooldown = true
     } else if (a === '--impact-motion') {
       opts.enableImpactMotion = true
     } else if (a === '--motion-cooldown' && args[i + 1]) {
       opts.motionCooldownSec = Number(args[++i])
+      opts.explicitMotionCooldown = true
     } else if (a === '--scene-pause' && args[i + 1]) {
       opts.scenePauseMs = Math.max(0, Math.min(2000, parseInt(args[++i], 10) || 0))
       opts.explicitScenePause = true
@@ -1160,10 +1164,21 @@ if (isMainThread) {
       ? 'Skia CPU (forced)'
       : (gpuProbe.available ? 'GPU Shader (moderngl) + Skia fallback' : 'Optimized Skia (install moderngl for GPU shader)')
 
+    let isStorytellerVelocity = false
+    try {
+      const fJsonPath = path.join(franchisesDir, franchiseId, 'franchise.json')
+      if (fsSync.existsSync(fJsonPath)) {
+        const fj = JSON.parse(await fs.readFile(fJsonPath, 'utf-8'))
+        isStorytellerVelocity = fj.pacing_profile === 'storyteller_velocity'
+      }
+    } catch (_) {}
+    const effectiveSfxCooldown = opts.explicitSfxCooldown ? opts.sfxCooldownSec : (isStorytellerVelocity ? 30 : opts.sfxCooldownSec)
+    const effectiveMotionCooldown = opts.explicitMotionCooldown ? opts.motionCooldownSec : (isStorytellerVelocity ? 25 : opts.motionCooldownSec)
+
     const sfxPlan = opts.enableSfx
       ? await SfxDirector.planEpisodeSfx(franchiseId, episodeId, {
           timelineBeats: fullBeats,
-          cooldownSec: opts.sfxCooldownSec,
+          cooldownSec: effectiveSfxCooldown,
           sfxVolume: opts.sfxVolume
         })
       : null
@@ -1171,7 +1186,7 @@ if (isMainThread) {
     const motionPlan = opts.enableImpactMotion
       ? await MotionDirector.planEpisodeMotion(franchiseId, episodeId, {
           timelineBeats: fullBeats,
-          cooldownSec: opts.motionCooldownSec
+          cooldownSec: effectiveMotionCooldown
         })
       : null
 

@@ -576,9 +576,12 @@ for (let i = 0; i < sceneIds.length; i++) {
     const fallbackCombat = combatPalette[(i + currentBatchLenses.size) % combatPalette.length]
     lens = unusedCombat || (normLens(fallbackCombat) !== normLens(prevLens1) ? fallbackCombat : combatPalette.find(p => normLens(p) !== normLens(prevLens1)) || combatPalette[0])
   }
+  const remainingInBatch = 24 - (i % 24)
+  const needsBatchQuota = currentBatchLenses.size < 8 && (remainingInBatch <= (8 - currentBatchLenses.size) || currentBatchLenses.has(normLens(lens)))
   if (
     (normLens(lens) === normLens(prevLens1) && normLens(lens) === normLens(prevLens2)) ||
-    (normLens(lens) === normLens(prevLens1) && currentBatchLenses.size < 8)
+    (normLens(lens) === normLens(prevLens1) && currentBatchLenses.size < 8) ||
+    (needsBatchQuota && remainingInBatch <= (8 - currentBatchLenses.size + 1))
   ) {
     const unusedCandidate = palette.find(p => !currentBatchLenses.has(normLens(p)) && normLens(p) !== normLens(prevLens1))
     const fallbackCandidate = palette[(i + currentBatchLenses.size) % palette.length]

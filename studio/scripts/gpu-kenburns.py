@@ -15,6 +15,7 @@ import math
 import os
 import subprocess
 import sys
+import threading
 
 WIDTH = 1920
 HEIGHT = 1080
@@ -230,7 +231,7 @@ def render_overlay_image(wm_img, wm_pos, subtitle_text, font):
                     line,
                     font=font,
                     fill=(0, 0, 0, 210),
-                    anchor="mb",
+                    anchor="md",
                     stroke_width=9,
                     stroke_fill=(0, 0, 0, 210),
                 )
@@ -240,7 +241,7 @@ def render_overlay_image(wm_img, wm_pos, subtitle_text, font):
                     line,
                     font=font,
                     fill=(255, 255, 255, 255),
-                    anchor="mb",
+                    anchor="md",
                     stroke_width=9,
                     stroke_fill=(0, 0, 0, 255),
                 )
@@ -332,6 +333,20 @@ def main() -> int:
         stderr=subprocess.PIPE,
     )
 
+    # Drain FFmpeg stderr on a background thread so Windows pipe buffer never deadlocks during long clips
+    stderr_chunks = []
+
+    def _drain_stderr():
+        try:
+            if proc.stderr is not None:
+                for chunk in iter(lambda: proc.stderr.read(4096), b""):
+                    stderr_chunks.append(chunk)
+        except Exception:
+            pass
+
+    stderr_thread = threading.Thread(target=_drain_stderr, daemon=True)
+    stderr_thread.start()
+
     cue_idx = 0
     try:
         for i in range(total_frames):
@@ -373,8 +388,9 @@ def main() -> int:
             proc.stdin.write(frame.tobytes())
 
         proc.stdin.close()
-        stderr_data = proc.stderr.read().decode("utf-8", errors="replace")
         ret = proc.wait()
+        stderr_thread.join(timeout=5)
+        stderr_data = b"".join(stderr_chunks).decode("utf-8", errors="replace")
         if ret != 0:
             sys.stderr.write(stderr_data[-600:])
             return ret

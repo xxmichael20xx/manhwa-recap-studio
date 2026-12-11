@@ -251,7 +251,7 @@ export class PromptDnaCompiler {
     for (const line of lines) {
       if (line.startsWith('#') || line.startsWith('//')) continue
       const parsed = JSON.parse(line)
-      if (typeof parsed.s === 'number' && parsed.e && parsed.set) {
+      if (typeof parsed.s === 'number' && parsed.e && (parsed.set || parsed.delta)) {
         events.push(parsed)
       }
     }
@@ -288,14 +288,20 @@ export class PromptDnaCompiler {
     }
 
     const applyEvent = evt => {
-      if (!evt || !evt.e || !evt.set) return
-      if (evt.e.startsWith('zone:')) {
-        const zId = evt.e.slice(5)
-        if (!zoneStates[zId]) zoneStates[zId] = {}
-        Object.assign(zoneStates[zId], evt.set)
-      } else {
-        if (!entityStates[evt.e]) entityStates[evt.e] = {}
-        Object.assign(entityStates[evt.e], evt.set)
+      if (!evt || !evt.e || (!evt.set && !evt.delta)) return
+      const targetMap = evt.e.startsWith('zone:') ? zoneStates : entityStates
+      const targetKey = evt.e.startsWith('zone:') ? evt.e.slice(5) : evt.e
+      if (!targetMap[targetKey]) targetMap[targetKey] = {}
+      if (evt.set) Object.assign(targetMap[targetKey], evt.set)
+      if (evt.delta && typeof evt.delta === 'object') {
+        for (const [k, d] of Object.entries(evt.delta)) {
+          const cur = targetMap[targetKey][k]
+          if (typeof cur === 'object' && cur !== null && typeof cur.current === 'number') {
+            cur.current = Number(cur.current) + Number(d)
+          } else {
+            targetMap[targetKey][k] = Number(cur || 0) + Number(d)
+          }
+        }
       }
     }
 

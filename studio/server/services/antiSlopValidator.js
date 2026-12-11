@@ -2604,8 +2604,18 @@ export class AntiSlopValidator {
     const g39Fails = []
     let lastLens = null
     let consecutiveLensCount = 0
+    const classifyShotScale = (l = '') => {
+      const s = l.toLowerCase()
+      if (/\b(?:macro|extreme\s+close|product\s+still-life|detail\s+close)\b/.test(s)) return 'macro_detail'
+      if (/\b(?:close-?up|portrait|tight\s+85mm|85mm|100mm|face)\b/.test(s)) return 'close_portrait'
+      if (/\b(?:wide|establishing|panoramic|24mm|28mm|aerial|overhead|ensemble)\b/.test(s)) return 'wide_establishing'
+      return 'medium'
+    }
+    const isVelocityProfile = franchise?.pacing_profile === 'storyteller_velocity'
+    let lastScale = null
+    let consecutiveScaleCount = 0
 
-    // 1. Check consecutive identical lenses (max allowed: 2)
+    // 1. Check consecutive identical lenses (max allowed: 2) + shot-scale streaks under storyteller_velocity
     for (const scene of matrixScenes) {
       const currentLens = (scene.lens || '').trim().toLowerCase()
       if (currentLens && currentLens === lastLens) {
@@ -2616,6 +2626,18 @@ export class AntiSlopValidator {
       } else {
         lastLens = currentLens
         consecutiveLensCount = 1
+      }
+      if (isVelocityProfile && currentLens) {
+        const curScale = classifyShotScale(currentLens)
+        if (curScale === lastScale) {
+          consecutiveScaleCount++
+          if (consecutiveScaleCount >= 4) {
+            g39Fails.push(`${scene.id} (storyteller_velocity shot-scale stagnation: "${curScale}" framing repeats >= 4 consecutive scenes; vary wide/medium/close-up)`)
+          }
+        } else {
+          lastScale = curScale
+          consecutiveScaleCount = 1
+        }
       }
     }
 

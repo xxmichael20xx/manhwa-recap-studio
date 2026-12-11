@@ -103,7 +103,10 @@ const MOTION_RULES = [
       'death sentence',
       'unsealed',
       'awakened talent',
-      'boss',
+      'dungeon boss appears',
+      'world boss',
+      'field boss',
+      'boss health bar',
       'stunned silence',
       'jaw drops'
     ]
@@ -221,6 +224,8 @@ export class MotionDirector {
     const byTag = new Map()
     const events = []
     let lastKineticSec = -Infinity
+    let lastBreathSec = -Infinity
+    const breathCooldownSec = Math.max(20, safeCooldown)
 
     for (const scene of scenes) {
       const timing = timingMap.get(scene.tag)
@@ -253,6 +258,9 @@ export class MotionDirector {
       if (isKinetic && source !== 'manual' && (startTime - lastKineticSec) < safeCooldown) {
         continue
       }
+      if (!isKinetic && effectType === 'subtle_breath' && source !== 'manual' && (startTime - lastBreathSec) < breathCooldownSec) {
+        continue
+      }
 
       const entry = {
         tag: scene.tag,
@@ -267,6 +275,8 @@ export class MotionDirector {
       events.push(entry)
       if (isKinetic) {
         lastKineticSec = startTime
+      } else if (effectType === 'subtle_breath') {
+        lastBreathSec = startTime
       }
     }
 
