@@ -85,7 +85,16 @@ if (!doCompile && !args.includes('--no-tts') && scriptAuditStep.exitCode === 0) 
       : path.join(projectRoot, '01_Franchises', franchiseId, episodeId, 'audio')
     fs.mkdirSync(audioDir, { recursive: true })
     const logFd = fs.openSync(path.join(audioDir, 'tts-bg.log'), 'a')
-    const ttsProc = spawn(process.execPath, [path.join(__dirname, 'generate-tts.js'), franchiseId, episodeId], {
+    const ttsArgs = [path.join(__dirname, 'generate-tts.js'), franchiseId, episodeId]
+    try {
+      const fJsonPath = path.join(projectRoot, '01_Franchises', fDir || franchiseId, 'franchise.json')
+      if (fs.existsSync(fJsonPath)) {
+        const fj = JSON.parse(fs.readFileSync(fJsonPath, 'utf-8'))
+        const pMs = fj.pacing?.scene_pause_ms ?? fj.pacing?.recommended_scene_pause_ms ?? (fj.pacing_profile === 'storyteller_velocity' ? 350 : 0)
+        if (Number(pMs) > 0) ttsArgs.push('--scene-pause', String(Math.round(Number(pMs))))
+      }
+    } catch (_) {}
+    const ttsProc = spawn(process.execPath, ttsArgs, {
       cwd: projectRoot,
       detached: true,
       stdio: ['ignore', logFd, logFd]
@@ -134,16 +143,22 @@ if (doCompile) {
       cwd: projectRoot,
       encoding: 'utf-8'
     })
-    steps.push({
+    const mergeStep = {
       name: '4a. Batch Merge & Patch Validation',
       script: 'batch-matrix.js',
       exitCode: mergeRes.status ?? 1,
       elapsedMs: Date.now() - start,
       stdout: (mergeRes.stdout || '').trim(),
       stderr: (mergeRes.stderr || '').trim()
-    })
+    }
+    steps.push(mergeStep)
+    if (mergeStep.exitCode !== 0) {
+      console.error('\x1b[31m[ABORT]\x1b[0m Step 4a (batch-matrix.js merge) failed; skipping compile-matrix.js on stale matrix.')
+      if (mergeStep.stderr) console.error(mergeStep.stderr)
+      process.exit(1)
+    }
   }
-  steps.push(runStep('4. Deterministic 5-Layer Matrix Compilation', 'compile-matrix.js', []))
+  steps.push(runStep('4. Deterministic 5-Layer Matrix Compilation', 'compile-matrix.js', ['--no-audit']))
 }
 
 // Step 5: Matrix Sanitiser
@@ -153,7 +168,11 @@ steps.push(runStep('5. Matrix Sanitiser & Sync Normaliser', 'sanitize-matrix.js'
 steps.push(runStep('6. Google Flow Policy Shield (--fix)', 'audit-policy.js', ['--fix', '--json']))
 
 // Step 6.5: Deterministic Matrix Auto-Healer (0-token C14/C15/Header fixes)
-steps.push(runStep('6b. Deterministic Matrix Auto-Healer', 'heal-matrix.js', ['--json']))
+const healStep = runStep('6b. Deterministic Matrix Auto-Healer', 'heal-matrix.js', ['--json'])
+steps.push(healStep)
+if (doCompile && /"healedHeaders"\s*:\s*[1-9]/.test(healStep.stdout || '')) {
+  steps.push(runStep('6c. Re-Compile Matrix After Script Header Heal', 'compile-matrix.js', ['--no-audit']))
+}
 
 // Step 7: Pre-Flight Linter
 const matrixArgs = ['--json']

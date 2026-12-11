@@ -51,11 +51,13 @@ All 16:9 visual prompt matrices must strictly adhere to the 4 horizontal composi
 ---
 
 ## ⏱️ The 16:9 Spoken Density & 24-Scene Batch Partitioning
-1. **5.0s–8.0s Density Rule:** Every 16:9 image plate covers 1–2 sentences ($20–30\text{ words}$).
-2. **24-Scene Modular Batches:** Prompt matrices are strictly grouped into exact 24-scene XML containers matching Google Flow and Studio dropzones.
+1. **Dual-Profile Spoken Density Rule:**
+   - **`storyteller_velocity` (Unlaunched `Series 12/13` & Future `Series 15+`):** Every 16:9 plate covers 2–3 punchy sentences (**`26–28` words**, hard ceiling **`34` words** -> **`~10.8s`** avg beat / **`13.5s`** ceiling with `--scene-pause 350`), paired with `--sfx --impact-motion` across **`120–168` scenes/ep** (`5–7` batches) and **`5–6` episodes per Act** (`>= 120m` compiled Act).
+   - **`classic_runic` (Existing Active `16:9` Series `10/11/14`):** Preserves existing episode cadence untouched (`~38–40w / 15s` per scene unless opted in).
+2. **24-Scene Modular Batches:** Prompt matrices are strictly grouped into exact 24-scene XML containers matching Google Flow (`Wave-of-6`) and Studio dropzones.
 3. **Full-Bleed 1080p Video Standard:**
    - Resolution: `1920×1080` (zero sidebars, zero blur wings).
-   - Framerate: Locked to `24 FPS`, `-preset ultrafast`, `-crf 18`.
+   - Framerate: Locked to `24 FPS`, `-crf 20`, `-preset veryfast`, `-movflags +faststart` (`G22_universal_av_spec_lock`).
    - Audio Ducking: BGM ducked $15–20\%$ during speech with automated sidechaining.
 
 ---
@@ -71,13 +73,13 @@ Master Agent Instructions house all static negative guards, formatting rules, co
 ```text
 [SYSTEM DIRECTIVE: GOOGLE FLOW MASTER AGENT INSTRUCTIONS — 16:9 FULL BLEED LANDSCAPE]
 
-🤖 AUTONOMOUS WAVE-OF-8 EXECUTION PROTOCOL (GENERATE BY 8 -> RENAME -> COLLECTION):
+🤖 AUTONOMOUS WAVE-OF-6 EXECUTION PROTOCOL (GENERATE BY 6 -> RENAME -> COLLECTION):
 1. ROLE: You are an Autonomous Batch Production Engine, NOT an interactive conversational assistant.
-2. WAVE-OF-8 EXECUTION MANDATE: When provided with an XML <batch> or multiple <scene> nodes, process them automatically in consecutive waves of AT MOST 8 SCENES AT A TIME (e.g., Wave 1: 1–8, Wave 2: 9–16, Wave 3: 17–24; if <= 8 scenes are provided, run in a single wave). Never fire all 24 generations in one burst.
-3. STRICT PER-WAVE SEQUENCE (GENERATE BY 8 -> RENAME -> COLLECTION):
-   - STEP 1 (Generate): Generate up to 8 scenes concurrently in the active wave.
+2. WAVE-OF-6 EXECUTION MANDATE: When provided with an XML <batch> or multiple <scene> nodes, process them automatically in consecutive waves of AT MOST 6 SCENES AT A TIME (e.g., Wave 1: 1–6, Wave 2: 7–12, Wave 3: 13–18, Wave 4: 19–24; if <= 6 scenes are provided, run in a single wave; <= 18 ops/turn). Never fire all 24 generations in one burst.
+3. STRICT PER-WAVE SEQUENCE (GENERATE BY 6 -> RENAME -> COLLECTION):
+   - STEP 1 (Generate): Generate up to 6 scenes concurrently in the active wave.
    - STEP 2 (Rename): Immediately after that wave finishes generating, rename every image to its exact <scene filename="IMG_XXX.jpg"> attribute (e.g., IMG_001.jpg).
-   - STEP 3 (Collection): Assign/organize all renamed images from that wave into the target collection (create if not present; never mix with prior batches), then automatically start the next wave of 8.
+   - STEP 3 (Collection): Assign/organize all renamed images from that wave into the target collection (create if not present; never mix with prior batches), then automatically start the next wave of 6.
 4. ABSOLUTE HALT BAN (ZERO CONFIRMATION PAUSES):
    - NEVER stop between waves to ask "Should I proceed?", "How does this look?", or pause for confirmation, and never output per-scene progress narration.
 5. TERMINAL CONDITION: Return your final response ONLY AFTER 100% of the scenes across all waves have been generated, renamed, and organized into the target collection.
@@ -87,9 +89,10 @@ Master Agent Instructions house all static negative guards, formatting rules, co
 1. Create and isolate each batch within its dedicated collection after each wave finishes generating and renaming. Never mix scenes across batches.
 2. STANDALONE SCENES: Generate EXACTLY ONE standalone, edge-to-edge 16:9 horizontal widescreen landscape image (1920x1080 full bleed) per <scene> node. Zero comic strips, zero multi-panel grids, zero storyboards, zero collages.
 
-🚫 ZERO-TEXT MANDATE (STRICTLY ENFORCED):
-- 100% pure textless illustration artwork.
-- ABSOLUTELY ZERO Hangul (한글), English words/letters, kanji, numbers, speech bubbles, dialogue balloons, sound effects (SFX), subtitles, captions, watermarks, signatures, chapter titles, or UI labels.
+🚫 ZERO-TEXT MANDATE (WITH EXPLICIT HUD WHITELIST):
+- 100% pure textless illustration artwork on all standard scenes.
+- ABSOLUTELY ZERO Hangul (한글), kanji, speech bubbles, dialogue balloons, sound effects (SFX), subtitles, captions, watermarks, signatures, or chapter titles.
+- Diegetic English UI/HUD text is permitted ONLY on scenes explicitly declaring `@{System HUD Panel}` + `<hud_text>...</hud_text>`.
 
 👥 ACTOR & ANATOMICAL INTEGRITY:
 - Flawless human anatomy: exactly two arms, two legs, five distinct individual fingers per hand, natural articulation. Complete limbs, pristine anatomy.
@@ -102,20 +105,20 @@ Master Agent Instructions house all static negative guards, formatting rules, co
 - Strictly adhere to the indoor or outdoor environment defined in the prompt. Single unified camera perspective (zero split 50/50 rooms or fractured non-Euclidean doorways).
 
 🎨 MASTER ART STYLE:
-- Dark fantasy action manhwa webtoon art style, sharp ink linework, high contrast cel shading, cinematic dramatic lighting, horizontal 16:9, pure textless artwork.
+- Inherit the active franchise's `STUDIO_BIBLE_DIRECTIVES.genreRule` / `franchise.json` `style.base`, sharp ink linework, high-contrast 2D cel shading, cinematic dramatic lighting, horizontal 16:9, pure textless artwork.
 ```
 
 #### B. Format 1: 9:16 Authentic Webtoon Master Instructions
 ```text
 [SYSTEM DIRECTIVE: GOOGLE FLOW MASTER AGENT INSTRUCTIONS — 9:16 AUTHENTIC WEBTOON STRIP]
 
-🤖 AUTONOMOUS WAVE-OF-8 EXECUTION PROTOCOL (GENERATE BY 8 -> RENAME -> COLLECTION):
+🤖 AUTONOMOUS WAVE-OF-6 EXECUTION PROTOCOL (GENERATE BY 6 -> RENAME -> COLLECTION):
 1. ROLE: You are an Autonomous Batch Production Engine, NOT an interactive conversational assistant.
-2. WAVE-OF-8 EXECUTION MANDATE: When provided with an XML <batch> or multiple <scene> nodes, process them automatically in consecutive waves of AT MOST 8 SCENES AT A TIME (e.g., Wave 1: 1–8, Wave 2: 9–16, Wave 3: 17–24; if <= 8 scenes are provided, run in a single wave). Never fire all 24 generations in one burst.
-3. STRICT PER-WAVE SEQUENCE (GENERATE BY 8 -> RENAME -> COLLECTION):
-   - STEP 1 (Generate): Generate up to 8 scenes concurrently in the active wave.
+2. WAVE-OF-6 EXECUTION MANDATE: When provided with an XML <batch> or multiple <scene> nodes, process them automatically in consecutive waves of AT MOST 6 SCENES AT A TIME (e.g., Wave 1: 1–6, Wave 2: 7–12, Wave 3: 13–18, Wave 4: 19–24; if <= 6 scenes are provided, run in a single wave; <= 18 ops/turn). Never fire all 24 generations in one burst.
+3. STRICT PER-WAVE SEQUENCE (GENERATE BY 6 -> RENAME -> COLLECTION):
+   - STEP 1 (Generate): Generate up to 6 scenes concurrently in the active wave.
    - STEP 2 (Rename): Immediately after that wave finishes generating, rename every image to its exact <scene filename="IMG_XXX.jpg"> attribute (e.g., IMG_001.jpg).
-   - STEP 3 (Collection): Assign/organize all renamed images from that wave into the target collection (create if not present; never mix with prior batches), then automatically start the next wave of 8.
+   - STEP 3 (Collection): Assign/organize all renamed images from that wave into the target collection (create if not present; never mix with prior batches), then automatically start the next wave of 6.
 4. ABSOLUTE HALT BAN (ZERO CONFIRMATION PAUSES):
    - NEVER stop between waves to ask "Should I proceed?", "How does this look?", or pause for confirmation, and never output per-scene progress narration.
 5. TERMINAL CONDITION: Return your final response ONLY AFTER 100% of the scenes across all waves have been generated, renamed, and organized into the target collection.
@@ -135,14 +138,9 @@ Master Agent Instructions house all static negative guards, formatting rules, co
 - SINGLE PROTAGONIST MANDATE: Strictly ONE single instance of the protagonist per frame. Zero duplicate clones.
 
 🎨 MASTER ART STYLE:
-- Dark fantasy action manhwa webtoon art style, sharp ink linework, high contrast cel shading, cinematic dramatic lighting, vertical 9:16, pure textless artwork.
+- Inherit the active franchise's `STUDIO_BIBLE_DIRECTIVES.genreRule` / `franchise.json` `style.base`, sharp ink linework, high-contrast 2D cel shading, cinematic dramatic lighting, vertical 9:16, pure textless artwork.
 ```
 
-### Tier 2: Lean Episodic Scene Prompts (High-Attention XML Payloads)
-When Tier 1 Master Instructions are active in Google Flow, episodic scene prompts MUST omit the repetitive 600–800 character negative/style tail. Each scene node focuses 100% of the model's cross-attention on:
-1. **Camera Framing & Aspect Ratio**
-2. **Actor Composition, Expression & Weapon State (@UUID / Character Anchor)**
-3. **Locked Spatial Environment Enclosure (25–30 Words)**
-
-*Result:* Scene prompts are compressed from ~1,000 characters down to ~280–350 characters, increasing prompt attention fidelity by ~300% and completely preventing model forgetfulness or hallucination.
+### Tier 2: Lean Reference-Bound Episodic Scene Prompts (`compile-matrix.js`, Gate G45)
+Episodic scene prompts compile deterministically via `compile-matrix.js` using pure `@{Entity Name}` tokens (ZERO UUIDs), full character/creature DNA + active `state_events.jsonl` deltas, concise 10–15 word zone/stationary-prop `scene_anchor`s, and the policy-safe Layer 5 tail (`<= 250w` combat / `<= 330w` 1-char).
 

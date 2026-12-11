@@ -93,8 +93,7 @@ function parseScriptScenes(scriptText) {
   while ((m = re.exec(scriptText)) !== null) {
     const id = m[1].toUpperCase()
     const raw = m[2]
-    const commentMatch = raw.match(/<!--([\s\S]*?)-->/)
-    const comment = commentMatch ? commentMatch[1] : ''
+    const comment = (raw.match(/<!--([\s\S]*?)-->/g) || []).join(' | ')
     const zoneM = comment.match(/ZONE:\s*([a-zA-Z0-9_.]+)/i)
     const stageM = comment.match(/STAGE:\s*([a-zA-Z_]+)/i)
     const beatM = comment.match(/BEAT:\s*([a-zA-Z_]+)/i)
@@ -138,9 +137,14 @@ function buildHudTextFromState(state = {}, franchise = {}) {
     return parts.join(' | ')
   }
   const parts = []
-  if (state.level !== undefined) parts.push(`LV ${state.level}`)
-  if (state.hp !== undefined && state.max_hp !== undefined) parts.push(`HP ${state.hp}/${state.max_hp}`)
-  if (state.mp !== undefined && state.max_mp !== undefined) parts.push(`MP ${state.mp}/${state.max_mp}`)
+  const lvVal = state.level ?? state.lv
+  if (lvVal !== undefined) parts.push(`LV ${lvVal}`)
+  const hpCur = typeof state.hp === 'object' && state.hp !== null ? state.hp.current : state.hp
+  const hpMax = typeof state.hp === 'object' && state.hp !== null ? state.hp.max : state.max_hp
+  if (hpCur !== undefined && hpMax !== undefined) parts.push(`HP ${hpCur}/${hpMax}`)
+  const mpCur = typeof state.mp === 'object' && state.mp !== null ? state.mp.current : state.mp
+  const mpMax = typeof state.mp === 'object' && state.mp !== null ? state.mp.max : state.max_mp
+  if (mpCur !== undefined && mpMax !== undefined) parts.push(`MP ${mpCur}/${mpMax}`)
   return parts.join(' | ')
 }
 
@@ -232,15 +236,19 @@ function runScaffold(franchiseDir, epDir, size) {
     const hasCombatBeat = COMBAT_BEATS.has(sc.beat)
     const isCombat = sc.stage === 'combat' || hasCombatBeat
     const tier = isCombat ? 'C' : ((sc.stage === 'establishing' || resolvedCast.length === 0) ? 'A' : 'B')
-    const isAdjacentOrSame = !prevZoneId || prevZoneId === zoneId || (zoneObj.adjacent || []).includes(zoneId)
+    const isAdjacentOrSame = !prevZoneId || prevZoneId === zoneId || (zones[prevZoneId]?.adjacent || []).includes(zoneId)
     const transition = isAdjacentOrSame ? 'adjacent' : 'cut'
     prevZoneId = zoneId
 
     const layout = franchise.format === '16:9' || !franchise.format
       ? `Tier ${tier}: Single-panel full-bleed horizontal cinematic plate`
-      : (tier === 'A' ? 'Tier A: Single-panel full-bleed hero plate' : 'Tier B: Dual-panel manhwa webtoon split strip')
+      : (tier === 'A'
+        ? 'Tier A: Single-panel full-bleed hero plate'
+        : tier === 'C'
+          ? 'Tier C: Three-panel dynamic vertical manhwa action strip'
+          : 'Tier B: Dual-panel manhwa webtoon split strip')
 
-    const replayedStates = PromptDnaCompiler.replayLedgerState(ledgerEvents, sc.num).entityStates || {}
+    const replayedStates = PromptDnaCompiler.replayLedgerState(entities, zones, ledgerEvents, sc.num).entityStates || {}
     const hudDeclared = resolvedItems.some(p => /\b(?:hud|simulator\s+interface|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(p))
     let hudText = existingHudById.get(sc.id) || sc.hudText || ''
     if (!hudText && hudDeclared) {
@@ -342,6 +350,9 @@ function validatePatchFile(patchFilePath) {
   for (const w of worldState?.damage_windows || []) {
     if (w.phrase) globalLockedClauses.add(String(w.phrase).trim().toLowerCase())
   }
+  for (const c of worldState?.timeline_overrides?.character_conditions || []) {
+    if (c.phrase) globalLockedClauses.add(String(c.phrase).trim().toLowerCase())
+  }
 
   for (let idx = 0; idx < patch.length; idx++) {
     const entry = patch[idx]
@@ -413,6 +424,16 @@ function hydrateFromScaffoldsAndPatches(franchiseDir, epDir) {
   const patchFiles = fs.readdirSync(batchDir).filter(f => /^patch_B\d+\.json$/i.test(f)).sort()
   if (scaffoldFiles.length === 0 || patchFiles.length === 0) return null
 
+  const scaffoldTags = scaffoldFiles.map(f => f.match(/scaffold_(B\d+)\.json/i)[1].toUpperCase())
+  const patchTags = patchFiles.map(f => f.match(/patch_(B\d+)\.json/i)[1].toUpperCase())
+  const missingPatches = scaffoldTags.filter(t => !patchTags.includes(t))
+  const orphanPatches = patchTags.filter(t => !scaffoldTags.includes(t))
+  if (missingPatches.length > 0 || orphanPatches.length > 0) {
+    if (missingPatches.length > 0) console.error(`[FAIL] Missing patch manifest(s) for scaffold batches: ${missingPatches.join(', ')}`)
+    if (orphanPatches.length > 0) console.error(`[FAIL] Orphan patch manifest(s) without scaffold: ${orphanPatches.join(', ')}`)
+    process.exit(1)
+  }
+
   const franchise = readJsonSafe(path.join(franchiseDir, 'franchise.json'), {})
   const allScenes = []
 
@@ -431,11 +452,19 @@ function hydrateFromScaffoldsAndPatches(franchiseDir, epDir) {
       const p = patchById.get(scf.id.toUpperCase())
       const resolvedHud = (p.hud_text || scf.hud_text || '').trim()
       const hudLine = resolvedHud ? `  <hud_text>${resolvedHud}</hud_text>\n` : ''
-      const sceneXml = `<scene id="${scf.id}" zone="${scf.zone}" tier="${scf.tier}" transition="${scf.transition}">\n` +
+      const resolvedTier = (p.tier && ['A', 'B', 'C'].includes(String(p.tier).toUpperCase())) ? String(p.tier).toUpperCase() : scf.tier
+      const resolvedLayout = (franchise.format === '9:16')
+        ? (resolvedTier === 'A'
+          ? 'Tier A: Single-panel full-bleed hero plate'
+          : resolvedTier === 'C'
+            ? 'Tier C: Three-panel dynamic vertical manhwa action strip'
+            : 'Tier B: Dual-panel manhwa webtoon split strip')
+        : scf.layout
+      const sceneXml = `<scene id="${scf.id}" zone="${scf.zone}" tier="${resolvedTier}" transition="${scf.transition}">\n` +
         `  <character_refs>${scf.character_refs.join(', ')}</character_refs>\n` +
         `  <item_refs>${scf.item_refs.join(', ')}</item_refs>\n` +
         `  <lens>${p.lens.trim()}</lens>\n` +
-        `  <layout>${scf.layout}</layout>\n` +
+        `  <layout>${resolvedLayout}</layout>\n` +
         `  <visual_literal>${scf.visual_literal}</visual_literal>\n` +
         `  <narrative_sync>${scf.narrative_sync}</narrative_sync>\n` +
         `  <action_layer>${p.action_layer.trim()}</action_layer>\n` +
@@ -598,11 +627,23 @@ function main() {
     runScaffold(franchiseDir, episodeDir, batchSize)
   } else if (mode === 'validate') {
     const batchDir = path.join(episodeDir, 'batches')
+    const scaffoldFiles = fs.existsSync(batchDir)
+      ? fs.readdirSync(batchDir).filter(f => /^scaffold_B\d+\.json$/i.test(f)).sort()
+      : []
     const patchFiles = fs.existsSync(batchDir)
       ? fs.readdirSync(batchDir).filter(f => /^patch_B\d+\.json$/i.test(f)).sort()
       : []
     if (patchFiles.length === 0) {
       console.error(`[FAIL] Zero patch_B*.json files found in ${batchDir}`)
+      process.exit(1)
+    }
+    const scaffoldTags = scaffoldFiles.map(f => f.match(/scaffold_(B\d+)\.json/i)[1].toUpperCase())
+    const patchTags = patchFiles.map(f => f.match(/patch_(B\d+)\.json/i)[1].toUpperCase())
+    const missingPatches = scaffoldTags.filter(t => !patchTags.includes(t))
+    const orphanPatches = patchTags.filter(t => !scaffoldTags.includes(t))
+    if (missingPatches.length > 0 || orphanPatches.length > 0) {
+      if (missingPatches.length > 0) console.error(`[FAIL] Missing patch manifest(s): ${missingPatches.join(', ')}`)
+      if (orphanPatches.length > 0) console.error(`[FAIL] Orphan patch manifest(s): ${orphanPatches.join(', ')}`)
       process.exit(1)
     }
     const ok = patchFiles.every(pf => validatePatchFile(path.join(batchDir, pf)))

@@ -194,7 +194,8 @@ const parseCliArgs = (argv) => {
     sfxCooldownSec: 20,
     enableImpactMotion: false,
     motionCooldownSec: 15,
-    scenePauseMs: 0,
+    scenePauseMs: undefined,
+    explicitScenePause: false,
     watermark: true,
     watermarkOpacity: 0.20,
     watermarkPosition: 'top_right'
@@ -251,6 +252,10 @@ const parseCliArgs = (argv) => {
       opts.motionCooldownSec = Number(args[++i])
     } else if (a === '--scene-pause' && args[i + 1]) {
       opts.scenePauseMs = Math.max(0, Math.min(2000, parseInt(args[++i], 10) || 0))
+      opts.explicitScenePause = true
+    } else if (a.startsWith('--scene-pause=')) {
+      opts.scenePauseMs = Math.max(0, Math.min(2000, parseInt(a.split('=')[1], 10) || 0))
+      opts.explicitScenePause = true
     } else if (a === '--dry-run') {
       opts.dryRun = true
     } else if (a === '--help' || a === '-h') {
@@ -684,7 +689,7 @@ const muxBatchTwoPass = async ({
   })
 }
 
-const isBatchUpToDate = async (videoDir, batchCode, batchIdxNum, totalScenes, imagesDir) => {
+const isBatchUpToDate = async (videoDir, batchCode, batchIdxNum, totalScenes, imagesDir, audioPath = null, srtPath = null, settingsSig = null) => {
   const candidate = path.join(videoDir, `01_Episode_Batch_${batchCode}_Preview.mp4`)
   if (!fsSync.existsSync(candidate)) return false
   try {
@@ -692,6 +697,25 @@ const isBatchUpToDate = async (videoDir, batchCode, batchIdxNum, totalScenes, im
     if (stat.size < 100000) return false
     const dur = await VideoService.getVideoDuration(candidate)
     if (!dur) return false
+
+    if (audioPath && fsSync.existsSync(audioPath)) {
+      const aStat = await fs.stat(audioPath)
+      if (aStat.mtimeMs > stat.mtimeMs) return false
+    }
+    if (srtPath && fsSync.existsSync(srtPath)) {
+      const sStat = await fs.stat(srtPath)
+      if (sStat.mtimeMs > stat.mtimeMs) return false
+    }
+    if (settingsSig) {
+      const metaPath = path.join(videoDir, `.batch_${batchCode}_meta.json`)
+      if (!fsSync.existsSync(metaPath)) return false
+      try {
+        const meta = JSON.parse(await fs.readFile(metaPath, 'utf-8'))
+        if (meta.settingsSig !== settingsSig) return false
+      } catch (_) {
+        return false
+      }
+    }
 
     const startScene = batchIdxNum * 24 + 1
     const endScene = Math.min((batchIdxNum + 1) * 24, totalScenes)
@@ -1086,12 +1110,16 @@ if (isMainThread) {
     const masterAudioPath = path.join(audioDir, '01_Episode_Master.mp3')
     const srtPath = path.join(subtitlesDir, '01_Episode_Subtitles.srt')
 
+    const effectivePauseMs = opts.explicitScenePause
+      ? (opts.scenePauseMs || 0)
+      : await TtsService.getCanonicalScenePauseMs(franchiseId)
+
     if (opts.withAudio) {
       const st = await getEpisodeReadiness(franchiseId, episodeId)
-      if (!st.hasAudio || !st.hasSrt || st.audioStale || opts.scenePauseMs > 0) {
+      if (!st.hasAudio || !st.hasSrt || st.audioStale) {
         const voice = await resolveBibleVoice(franchiseId)
-        console.log(`\n🎙️ [--with-audio] Generating Edge-TTS audio + SRT (voice: ${voice}${opts.scenePauseMs > 0 ? `, pause: ${opts.scenePauseMs}ms` : ''})...`)
-        await generateAudioAndTelemetry(franchiseId, episodeId, voice, Boolean(st.audioStale), opts.scenePauseMs)
+        console.log(`\n🎙️ [--with-audio] Generating Edge-TTS audio + SRT (voice: ${voice}${effectivePauseMs > 0 ? `, pause: ${effectivePauseMs}ms` : ''})...`)
+        await generateAudioAndTelemetry(franchiseId, episodeId, voice, Boolean(st.audioStale), effectivePauseMs)
       } else {
         console.log('\n🎙️ [--with-audio] Master audio & SRT already up to date -> proceeding to compilation.')
       }
@@ -1174,12 +1202,27 @@ if (isMainThread) {
     }
     const usePanelScroll = Boolean(opts.enableImpactMotion && isVerticalDeck)
 
+    const batchSettingsSig = crypto.createHash('sha1').update(JSON.stringify({
+      sfx: opts.enableSfx,
+      sfxVol: opts.sfxVolume,
+      sfxCd: opts.sfxCooldownSec,
+      fx: opts.enableImpactMotion,
+      fxCd: opts.motionCooldownSec,
+      bgm: opts.bgmTrack,
+      bgmVol: opts.bgmVolume,
+      wm: opts.watermark,
+      sp: opts.singlePass,
+      enc: muxEncoder.name,
+      eng: opts.engine === 'skia' ? 'skia' : (gpuProbe.available ? 'gpu' : 'skia')
+    })).digest('hex').slice(0, 10)
+
     const makeCacheKey = (beat, globalIdx, sceneCues, wmSig, fxEntry = null) => {
       const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
         ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
         : ''
       const psSuffix = usePanelScroll ? '_ps' : ''
-      const base = `${beat.tag}_f${beat.frames}_m${opts.kenBurns ? globalIdx : 0}${fxSuffix}${psSuffix}`
+      const encTag = `${opts.engine === 'skia' ? 'sk' : (gpuProbe.available ? 'gl' : 'sk')}_${muxEncoder.name}`
+      const base = `${beat.tag}_f${beat.frames}_m${opts.kenBurns ? globalIdx : 0}_${encTag}${fxSuffix}${psSuffix}`
       if (!opts.singlePass) return `${base}_2p.mp4`
       const cueHash = crypto
         .createHash('sha1')
@@ -1275,7 +1318,7 @@ if (isMainThread) {
           const outputFilename = `01_Episode_Batch_${batchCode}_Preview.mp4`
           const targetVideoPath = path.join(videoDir, outputFilename)
 
-          if (opts.skipExisting && await isBatchUpToDate(videoDir, batchCode, bIdx, fullBeats.length, imagesDir)) {
+          if (opts.skipExisting && await isBatchUpToDate(videoDir, batchCode, bIdx, fullBeats.length, imagesDir, masterAudioPath, hasSrt ? srtPath : null, batchSettingsSig)) {
             console.log(`⏩ [Batch ${batchCode}] Up to date on disk — skipping.`)
             continue
           }
@@ -1354,6 +1397,7 @@ if (isMainThread) {
                     batchDuration,
                     targetVideoPath
                   })
+                  await fs.writeFile(path.join(videoDir, `.batch_${batchCode}_meta.json`), JSON.stringify({ settingsSig: batchSettingsSig, builtAt: new Date().toISOString() }), 'utf-8').catch(() => {})
                 } else {
                   let effectiveSrtPath = srtPath
                   if (opts.burnSubtitles) {

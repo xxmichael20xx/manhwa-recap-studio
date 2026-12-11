@@ -117,7 +117,7 @@ The goal of this Codex is to eliminate all forms of **"narrative slop"**—plot 
 * **Defect:** Protagonists and key characters randomly mutate their appearance between scenes—changing eye colour, hairstyles, clothing, and weapon dimensions from panel to panel, completely breaking audience immersion.
 * **Fix (The Mandatory Pre-Flight Character Vault Standard):**
   - Strictly forbidden from generating episodic prompt matrices until the franchise repository maintains a populated `character_vault/` directory containing:
-    1. `characters.json`: Structured DNA tokens specifying master prompt anchors, exact facial structure, hair undertones, signature attire, and weapon loadouts (e.g. `@{Kaelen Thorne - Dual Bronco Regressor}`).
+    1. `characters.json`: Structured DNA tokens specifying master prompt anchors, exact facial structure, hair undertones, signature attire, and weapon loadouts using pure `@{Entity Name}` tokens (e.g. `@{Kaelen Thorne}`).
     2. Master Visual Reference Plates (`01_Protagonist_Master_Plate.jpg`, `02_Antagonist_Master_Plate.jpg`): High-fidelity, textless concept plates matching Midjourney `--cref [URL] --cw 80` standards.
   - 100% of episodic prompt entries must inject locked character tokens (`@{Character}`) to eliminate diffusion attention splitting and guarantee facial/outfit consistency across all 24-scene batches.
 
@@ -191,7 +191,7 @@ The goal of this Codex is to eliminate all forms of **"narrative slop"**—plot 
 ## 20. The V2.0 Inline Script Staging & Deterministic Matrix Architecture
 * **Defect:** Autoregressive token dilution in manual 5-layer prompt writing, dialogue teleportation where mentioned characters are placed physically into scenes, and premature rendering of future-plan structures.
 * **Fix (V2.0 Staging Headers & Deterministic Compilation):**
-  1. **Inline Staging Headers:** Every `[IMG_XXX]` tag in the script must be paired with `<!-- ZONE: ... | STAGE: ... | ACTOR: ... | CAST: [...] | PROPS: [...] | TECH_STAGE: ... | PLAN_TALK: ... -->`.
+  1. **Inline Staging Headers:** Every `[IMG_XXX]` tag in the script must be paired with `<!-- ZONE: ... | STAGE: ... | ACTOR: ... | CAST: [...]| PROPS: [...]| TECH_STAGE: ...| PLAN_TALK: ... -->` (zero whitespace between `]` and `|`).
   2. **Anti-Dialogue-Teleportation Rule:** Characters mentioned only inside spoken quotation marks (`"..."`) are strictly prohibited from `CAST` and `<character_refs>`.
   3. **Gate G28 (Vantage & Elevation Lock):** Respect locked zone elevation and line-of-sight vantage rules (e.g., camera on a mountain trail cannot view valley-floor buildings).
   4. **Gate G29 (Spoken Future-Plan Blocker):** When `PLAN_TALK: true`, scenes depicting characters talking about tomorrow's inventions must frame blueprints or raw materials—never the finished structure.

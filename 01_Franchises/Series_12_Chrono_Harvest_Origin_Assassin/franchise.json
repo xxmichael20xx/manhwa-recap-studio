@@ -3,6 +3,7 @@
   "code": "FRAN-CHO-012",
   "title": "Every Kill Feeds My Talent: I Burn Stolen Chrono to Break the Server",
   "format": "16:9",
+  "prompt_mode": "lean",
   "aspect_token": "horizontal 16:9 (1920x1080)",
   "rpg_mechanics": true,
   "dual_world": true,
@@ -19,8 +20,16 @@
   "voice": {
     "id": "en-GB-RyanNeural"
   },
+  "pacing_profile": "storyteller_velocity",
   "pacing": {
-    "max_scene_seconds": 8,
+    "target_words_per_scene": [26, 28],
+    "max_words_per_scene": 34,
+    "target_scene_seconds": 10.8,
+    "max_scene_seconds": 15.5,
+    "scene_pause_ms": 350,
+    "episodes_per_act": [5, 6],
+    "scenes_per_episode": [120, 144, 168],
+    "min_act_minutes": 120,
     "tts_wpm_measured": 155
   },
   "tier_distribution": {
@@ -35,7 +44,7 @@
     "base": "Vibrant bright modern 2026 & sunlit storybook high-fantasy RPG manhwa webtoon art style, full adult manhwa proportions, sharp black ink linework, crisp daylight illumination, high-contrast 2D cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed)",
     "lighting_modes": {
       "day_sunlit": {
-        "text": "",
+        "text": "illuminated by bright natural daylight",
         "time_class": "day",
         "forbidden_tokens": [
           "pitch black midnight",
@@ -44,7 +53,7 @@
         ]
       },
       "night_moonlit": {
-        "text": "",
+        "text": "illuminated by cool silver moonlight under a dark night sky",
         "time_class": "night",
         "forbidden_tokens": [
           "bright blue sky",
@@ -53,7 +62,7 @@
         ]
       },
       "interior_warm": {
-        "text": "",
+        "text": "illuminated by warm ambient interior lighting",
         "time_class": "day",
         "forbidden_tokens": [
           "pitch black midnight",

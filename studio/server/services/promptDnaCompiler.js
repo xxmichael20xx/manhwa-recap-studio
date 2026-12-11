@@ -13,7 +13,7 @@ export class PromptDnaCompiler {
 
   static BIO_ROLE_TITLE_RE = /\b(?:duelist|captain|commander|dean|archmage|prodigy|scion|examiner|battlemage|student|instructor|headmaster|headmistress|principal|vice-commander|knight|mage|alchemist|merchant|noble|heir|prince|princess|emperor|king|queen|duke|count|baron|warden|guildmaster|quartermaster|assassin|mercenary|scholar|elder|patriarch|matriarch|circle|academy|guild|council|imperial|frontline|vanguard|flanker|cadet|cadets)\b/i
 
-  static BIO_VISUAL_KEEP_RE = /\b(?:hair|eyes?|build|builds|skin|scar|beard|mustache|wearing|coat|jacket|robe|robes|armor|tunic|dress|skirt|uniform|boots?|cloak|mantle|hat|hood|mask|glasses|monocle|blade|sword|dagger|shield|staff|spear|bow|ring|buckler|quadrupedal|beast|hound|wolf|dragon|goblin|spider|serpent|golem|monster|pair|two|three|group|squad|crowd|tall|lean|slender|broad-shouldered|muscular|petite|athletic|stout|wiry|bearing|posture|expression)\b/i
+  static BIO_VISUAL_KEEP_RE = /\b(?:hair|eyes?|build|builds|skin|scar|beard|mustache|wearing|coat|jacket|robe|robes|armor|tunic|dress|skirt|uniform|boots?|cloak|mantle|hat|hood|mask|glasses|monocle|blade|sword|dagger|shield|staff|spear|bow|ring|buckler|quadrupedal|beast|hound|wolf|dragon|goblin|spider|serpent|golem|monster|pair|two|three|group|squad|crowd|tall|lean|slender|broad-shouldered|muscular|petite|athletic|stout|chubby|heavyset|plump|stocky|rotund|portly|double-chin|wiry|bearing|posture|expression)\b/i
 
   static stripBioTitlePrefix(dnaStr = '') {
     const clean = String(dnaStr || '')
@@ -102,7 +102,8 @@ export class PromptDnaCompiler {
     'subterranean_amber_hive',
     'subterranean_magma_rift',
     'night_floodlit',
-    'night_celestial'
+    'night_celestial',
+    'night_moonlit'
   ])
 
   /**
@@ -149,7 +150,7 @@ export class PromptDnaCompiler {
       z => z && typeof z.scene_anchor === 'string' && z.scene_anchor.trim().length > 0
     )
     if (hasEntityAnchor || hasZoneAnchor) return true
-    return /^Series_(?:1\d|[2-9]\d)_/i.test(String(franchise?.id || ''))
+    return /^Series_(?:1\d|[2-9]\d)(?:_|$)/i.test(String(franchise?.id || ''))
   }
 
   /**
@@ -568,11 +569,12 @@ export class PromptDnaCompiler {
       typeof lightingModeObj === 'string' ? lightingModeObj : lightingModeObj.text
 
     const styleAndTail = [
-      `${franchise.style.base}, ${lightingText}, ${franchise.aspect_token}`,
+      [franchise.style.base, lightingText, franchise.aspect_token].map(s => String(s || '').trim()).filter(Boolean).join(', '),
       franchise.style.tail_positive,
       franchise.style.tail_negative
     ]
-      .map(s => s.trim().replace(/\.$/, ''))
+      .map(s => String(s || '').trim().replace(/\.$/, ''))
+      .filter(Boolean)
       .join(', ') + '.'
 
     const fullPrompt = [

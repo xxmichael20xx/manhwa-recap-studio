@@ -684,7 +684,7 @@
             <span>Multi-Episode Master Compiler (Arc Features & Season Movies)</span>
           </h2>
           <p class="text-xs text-slate-500 dark:text-slate-400">
-            Concatenate multiple completed episode master MP4s into standalone 45–60 minute Arc Features or 2-hour Season Movies with automatic chapter markers.
+            Concatenate multiple completed episode master MP4s into standalone 2-hour+ (≥ 120m) Act Features or Season Movies with automatic chapter markers.
           </p>
         </div>
 
@@ -701,8 +701,16 @@
               >
                 {{ showIncompleteCompiler ? 'Hide Missing & Pruned' : `Show Missing & Pruned (${hiddenCompilerCount})` }}
               </button>
+              <label class="inline-flex items-center gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300 cursor-pointer select-none px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+                <input type="checkbox" v-model="omnibusEnableSfx" class="rounded border-slate-300 text-purple-600 focus:ring-purple-500" />
+                <span>--sfx</span>
+              </label>
+              <label class="inline-flex items-center gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300 cursor-pointer select-none px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+                <input type="checkbox" v-model="omnibusEnableImpactMotion" class="rounded border-slate-300 text-purple-600 focus:ring-purple-500" />
+                <span>--impact-motion</span>
+              </label>
               <code v-if="detectedSelectedAct" class="text-[11px] font-mono bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-emerald-700 dark:text-emerald-300 px-2.5 py-1 rounded-lg select-all">
-                CLI: node studio/scripts/fast-compile.mjs {{ route.params.id }} --act {{ detectedSelectedAct.actNumber }}
+                CLI: node studio/scripts/fast-compile.mjs {{ route.params.id }} --act {{ detectedSelectedAct.actNumber }}{{ omnibusEnableSfx ? ' --sfx' : '' }}{{ omnibusEnableImpactMotion ? ' --impact-motion' : '' }}
               </code>
             </div>
           </div>
@@ -1824,6 +1832,8 @@ const selectedEpisodes = ref([])
 const isCompilingOmnibus = ref(false)
 const isOmnibusModalOpen = ref(false)
 const isOmnibusModalMinimized = ref(false)
+const omnibusEnableSfx = ref(false)
+const omnibusEnableImpactMotion = ref(false)
 const omnibusCompileStatus = ref('idle')
 const omnibusProgress = ref(0)
 const omnibusStage = ref('discovery')
@@ -2820,7 +2830,9 @@ const triggerOmnibusCompile = async () => {
         outputFilename,
         compileEpisodes: isCompileEpisodes,
         freshCompile: isFreshCompile,
-        actNumber: actNum
+        actNumber: actNum,
+        enableSfx: omnibusEnableSfx.value,
+        enableImpactMotion: omnibusEnableImpactMotion.value
       })
     })
     const data = await res.json()

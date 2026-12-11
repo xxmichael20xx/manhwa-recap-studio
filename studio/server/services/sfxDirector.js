@@ -235,6 +235,7 @@ export class SfxDirector {
       }
       return {
         events: [],
+        activeEvents: [],
         plannedEvents: [],
         missingFiles: [],
         totalScenes: 0,
@@ -259,6 +260,7 @@ export class SfxDirector {
       }
       return {
         events: [],
+        activeEvents: [],
         plannedEvents: [],
         missingFiles: [],
         totalScenes: 0,

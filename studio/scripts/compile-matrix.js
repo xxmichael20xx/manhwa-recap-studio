@@ -79,25 +79,34 @@ while ((pm = plateChunkRegex.exec(scriptText)) !== null) {
   }
 }
 
-// Parse V2.0 Staging Headers (supports both @{Prop} and explicit inline @{Owner}:@{Prop})
-const headerRegex = /\[(IMG_\d+)\][^\n]*\n?\s*<!--\s*ZONE:\s*([^|]+?)\s*\|\s*STAGE:\s*([^|]+?)\s*\|\s*ACTOR:\s*([^|]+?)\s*\|\s*CAST:\s*\[([^\]]*)\]\s*\|\s*PROPS:\s*\[([^\]]*)\](?:\s*\|\s*TECH_STAGE:\s*([^|]+?))?(?:\s*\|\s*PLAN_TALK:\s*([^>]+?))?\s*-->/gi
+// Parse V2.0 Staging Headers (supports multi-comment headers + @{Prop} / @{Owner}:@{Prop})
 const scriptHeaders = new Map()
+const headerBlockRe = /(?:^|\n)\s*\[(IMG_\d+)\]\s*([\s\S]*?)(?=(?:\n\s*\[IMG_\d+\]|$))/gi
 let hm
-while ((hm = headerRegex.exec(scriptText)) !== null) {
+while ((hm = headerBlockRe.exec(scriptText)) !== null) {
   const id = hm[1].toUpperCase()
-  const cast = hm[5].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
-  const propBindings = PromptDnaCompiler.parsePropBindings(hm[6])
+  const comments = (hm[2].match(/<!--[\s\S]*?-->/g) || []).join(' | ')
+  const zoneM = comments.match(/\bZONE:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+  const stageM = comments.match(/\bSTAGE:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+  const actorM = comments.match(/\bACTOR:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+  const castM = comments.match(/\bCAST:\s*\[([^\]]*)\]/i)
+  const propsM = comments.match(/\bPROPS:\s*\[([^\]]*)\]/i)
+  const techM = comments.match(/\bTECH_STAGE:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+  const planM = comments.match(/\bPLAN_TALK:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+  if (!zoneM || !stageM || !actorM || !castM || !propsM) continue
+  const cast = castM[1].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
+  const propBindings = PromptDnaCompiler.parsePropBindings(propsM[1])
   const props = propBindings.map(b => b.prop)
   scriptHeaders.set(id, {
-    zone: hm[2].trim(),
-    stage: hm[3].trim(),
+    zone: zoneM[1].trim(),
+    stage: stageM[1].trim(),
     beat: plateBeatMap.get(id) || '',
-    actor: hm[4].trim(),
+    actor: actorM[1].trim(),
     cast,
     props,
     propBindings,
-    techStage: hm[7] ? hm[7].trim() : 'ep01_stage1',
-    planTalk: hm[8] ? hm[8].trim().toLowerCase() === 'true' : false
+    techStage: techM ? techM[1].trim() : 'ep01_stage1',
+    planTalk: planM ? planM[1].trim().toLowerCase() === 'true' : false
   })
 }
 
@@ -119,6 +128,7 @@ const LIGHTING_PHRASES = {
   subterranean_magma_rift: 'illuminated by glowing crimson magma fissures inside a dark obsidian subterranean chamber',
   night_floodlit: 'illuminated by high-intensity nocturnal security floodlights under dark night sky',
   night_celestial: 'illuminated by ethereal cosmic starlight and glowing celestial auroras under deep night sky',
+  night_moonlit: 'illuminated by cool silver moonlight under a dark night sky',
   dusk: 'illuminated by dramatic crimson and amber sunset dusk lighting',
   dawn: 'illuminated by pale cool early morning dawn light'
 }
@@ -608,7 +618,10 @@ for (let i = 0; i < sceneIds.length; i++) {
     )
   )
   const earlyTextlessCue = (!isHudSceneEarly && activeCast.length >= 2) ? ', pure textless artwork' : ''
-  const layer1 = `${isLeanMode ? leanStyleBase : rawBaseStyle}, ${aspectFullBleed}${earlyTextlessCue}, ${safeLens}`
+  const tierLayoutHeader = (franchise.format === '9:16' && franchise.tier_distribution?.layout_headers?.[tier])
+    ? `${franchise.tier_distribution.layout_headers[tier].replace(/\.$/, '')}, `
+    : ''
+  const layer1 = `${tierLayoutHeader}${isLeanMode ? leanStyleBase : rawBaseStyle}, ${aspectFullBleed}${earlyTextlessCue}, ${safeLens}`
 
   // Sanitize action layer from parsedScene or script
   actionLayer = sanitizeActionLayer(actionLayer || (scriptClauses.get(sId) || ''))
@@ -1408,7 +1421,11 @@ if (compiledPromptWordCounts.length > 0) {
 }
 console.log('')
 
-// Execute pre-flight audit
+// Execute pre-flight audit (skip when --no-audit is passed by run-ep-pipeline.js before healers run)
+if (process.argv.includes('--no-audit')) {
+  console.log(`\x1b[32m[COMPILED]\x1b[0m Matrix compiled (--no-audit; deferring authoritative gate check to pipeline Step 7).`)
+  process.exit(0)
+}
 const audioTelemetry = readJsonSafe(path.join(epDir, 'audio_telemetry.json'), false)
 const auditReport = AntiSlopValidator.auditPromptMatrix(
   scriptText,

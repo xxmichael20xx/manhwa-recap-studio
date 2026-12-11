@@ -1304,7 +1304,7 @@ export class VideoService {
               await ReleaseLogService.recordEpisodeCompile({
                 franchiseId,
                 episodeId,
-                videoPath: finalOutputPath
+                videoPath: targetVideoPath
               })
             } catch (logErr) {
               console.warn('[VideoService] Failed to update RELEASE_LOG.md:', logErr.message)
@@ -1698,7 +1698,10 @@ export class VideoService {
             fastCompileScript,
             franchiseId,
             epId,
-            ...(freshCompile ? ['--fresh'] : ['--skip-existing'])
+            ...(freshCompile ? ['--fresh'] : ['--skip-existing']),
+            ...(options.enableSfx ? ['--sfx'] : []),
+            ...(options.enableImpactMotion ? ['--impact-motion'] : []),
+            ...(options.scenePauseMs !== undefined && Number(options.scenePauseMs) > 0 ? ['--scene-pause', String(Math.round(Number(options.scenePauseMs)))] : [])
           ]
           await new Promise((resolveFast, rejectFast) => {
             const fcProc = spawn('node', fcArgs, { cwd: projectRoot })
@@ -2395,13 +2398,6 @@ export class VideoService {
       })
       throw err
     }
-  }
-
-  static formatTimestamp(seconds) {
-    const s = Math.max(0, Math.floor(seconds))
-    const m = Math.floor(s / 60)
-    const remainderSec = s % 60
-    return `${String(m).padStart(2, '0')}:${String(remainderSec).padStart(2, '0')}`
   }
 
   /**

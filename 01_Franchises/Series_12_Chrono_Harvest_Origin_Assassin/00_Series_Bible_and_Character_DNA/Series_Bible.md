@@ -1,13 +1,13 @@
 # 🎬 Series Bible: Series 12 — Chrono Harvest Origin Assassin
 
 > **[CHECKPOINT 1 — WORLD ARCHITECTURE & STAGE 1 VAULT LOCK]**  
-> Canonical world architecture, grounded RPG progression math, causal lore, unified entity roster, and 18-episode 5-Act roadmap for `Series_12_Chrono_Harvest_Origin_Assassin` (`series_12` / `FRAN-CHO-012`).
+> Canonical world architecture, grounded RPG progression math, causal lore, unified entity roster, and 20-episode 4-Act (`5` eps/Act, `>= 120m` compiled floor) `storyteller_velocity` roadmap for `Series_12_Chrono_Harvest_Origin_Assassin` (`series_12` / `FRAN-CHO-012`).
 
 > **Series ID:** `Series_12_Chrono_Harvest_Origin_Assassin` (`series_12` / `FRAN-CHO-012`)  
-> **Canonical Title:** *Every Kill Feeds My Talent: I Burn Stolen Chrono to Break the Server*  
+> **Official Title:** *Every Kill Feeds My Talent: I Burn Stolen Chrono to Break the Server*  
 > **Format:** 16:9 Full-Bleed Landscape (`1920x1080`) | Discrete Act / Part Release Cadence (`(Part 1)`..`(Complete)`)  
 > **Narrative Archetype:** Open-Power Feared RPG Assassin • Public Auction-House Loot Merchant • Day-1 Launch -> `Lv.10+` Reality Extraction  
-> **Visual Standard:** Bright Modern 2026 Nature/City (IRL) + Vibrant Sunlit Coastal/Storybook High-Fantasy VR (*Luna*-inspired biomes, full-proportion sleek Manhwa characters, zero chibi)
+> **Visual Standard:** Bright Modern 2026 Nature/City (IRL) + Vibrant Sunlit Coastal/Storybook High-Fantasy VR (pastel storybook MMORPG biomes, full-proportion sleek Manhwa characters, zero chibi)
 
 ---
 
@@ -108,19 +108,23 @@ All arithmetic enforces `00_Engine/05_Universal_Arithmetic_and_Economy_Codex.md`
 
 ---
 
-## 🗺️ Master Multi-Episode Arc Roadmap (18 Episodes / 5 Discrete Acts)
+## 🗺️ Master Multi-Episode Arc Roadmap (20 Episodes / 4 Discrete Acts — `5` Eps/Act, `>= 120m` Each)
 
-### Act I (`Part 1`, EP01–EP04 | Timeline: Day 1 -> Weeks 1–2) — Beta Mastery, Hidden Code & Race to Lv.10
+### Act I: Beta Mastery, Hidden Code & Race to Lv.10 (EP01–EP05)
 * **EP01 — *`???` Beta Token, Origin Sovereign & First Harbor Sale* (Day 1):** Global Launch Day 1 (`Lv.1` everyone together) -> Closed Beta Assassin veteran Dax logs in and his carry-over **`???` Beta Emblem** unlocks at Public Launch, awakening the betrayed developer's hidden **`Eye of Authority`** (maxes Class -> `Origin Shadow Sovereign`) + `Plunderer's Mark` and revealing the `Lv.10` Reality Extraction secret -> hunts `@{Tideclaw Shore Crab}` & `@{Verdant Razor Lynx}` using secret Beta EXP spots, equips a low-level `Lv.5` Origin dagger upgrade, and openly sells a surplus Gold shield at `@{Azure Harbor Market}` to `@{Elena Voss}`, paying 2026 rent.
 * **EP02 — *The Highlands Blockade & Granite Golem* (Week 1):** `@{Captain Bram Calder}`'s Solaris squad blockades `@{Emerald Ruin Highlands}` for their billionaire sponsor's carry raid -> Dax slips past via `Origin Veil`, solos Lv.15 `@{Mossback Granite Golem}` (`100%` solo `Plunderer's Mark` bonus, burns `25` Harvested Chrono to upgrade skills), and triggers a server-first announcement as **Sable**.
 * **EP03 — *First Blood Outside Safe Zone & Market Surge* (Week 1–2):** Calder's ambush squad flags PK outside `@{Azure Harbor Market}` to steal Sable's boss drop -> Dax slaughters the hostile squad (`Sovereign Execution` + `Shadow Echo`), loots their `Harvested Chrono` + 1 PK-dropped Gold item each, and auctions off-class haul publicly while `@{Commander Viktor Hayes}` recognizes Sable's Beta-veteran caliber and sparks a friendly Rank #1 rivalry.
-* **EP04 — *Sponsor's Dungeon Trap, Lv.10 Extraction & The Chronos Ping* (Week 2):** Solaris's billionaire sponsor (pushed to `Lv.10` in Week 2 via 24/7 guild `70%` Last-Hit carry funneling) hires an elite hit-squad behind `@{Commander Viktor Hayes}`'s back to trap Sable in a dungeon boss room -> Dax dismantles the ambush, hits **`Lv.12+`** solo (months ahead of average players), and unlocks **Reality Extraction** (spending `Tradeable Chrono` to manifest `Origin Neural Reflex` & daggers into 2026 reality), while `@{Dr. Aris Chen}` flags an impossible, unpatchable `Eye of Authority` anomaly under `IGN: Sable` (unable to see Dax's real name due to the Privacy Charter).
+* **EP04 — *Sponsor's Dungeon Trap & The Hidden Tier-2 Boss* (Week 2):** Solaris's billionaire sponsor hires an elite hit-squad behind `@{Commander Viktor Hayes}`'s back to trap Sable inside an instanced coastal cavern raid -> Dax turns the dungeon hazard on the ambushers, burns Harvested Chrono to evolve `Plunderer's Mark` to Rank 2, and claims a Server-First dungeon boss clear while pushing to `Lv.10`.
+* **EP05 — *Lv.10 Reality Extraction & The Chronos Ping* (Week 2 Finale):** Dax spends `250 Tradeable Chrono` to trigger **Reality Extraction** (manifesting `Origin Neural Reflex` & daggers into 2026 reality), survives a surprise sponsor-hired IRL ambush on `@{Sunlit Waterfront Promenade}`, and hits `Lv.12+` solo while `@{Dr. Aris Chen}` flags an impossible, unpatchable `Eye of Authority` anomaly under `IGN: Sable` (unable to see Dax's real name due to the Privacy Charter).
 
-### Acts II–V (EP05–EP18)
-2. **Act II (`Part 2`, EP05–EP08) — Guild Bounties & `Lv.10+` IRL Clashes:** Top guilds extract skills into 2026 reality and hunt Sable in both worlds; Dax farms hostile squads for **Harvested Chrono**, promotes `Plunderer's Mark` & gear to Adamantite/Origin, and begins high-level Adamantite auctions.
-3. **Act III (`Part 3`, EP09–EP12) — Title Hoarder & The Panicked Referee:** `@{Dr. Aris Chen}` and Chronos AI try and fail to patch or trace the betrayed developer's hidden code while Dax exploits Beta secrets to sweep World Bosses and stack **Server-First Titles** across continents, crushing 2026 syndicate hit-squads as `Lv.50+` extractions unlock.
-4. **Act IV (`Part 4`, EP13–EP16) — Continental Dominance & Sovereign Extraction:** Billionaire coalitions and Chronos executives deploy elite raid armies and IRL mercenaries to stop Sable's monopoly—Dax obliterates every blockade, hoards every mythic/regional title, and scales Reality Extraction to superhuman levels in 2026 cities.
-5. **Act V (`Part 5`, EP17–EP18) — Overlord of Both Worlds:** Dax claims the final `Lv.100` Cataclysm World Boss & Server-First Crown, shatters Chronos AI's last corporate containment attempt, and stands openly as the undisputed **Overlord** ruling both *Aethelis Online* and the new 2026 reality.
+### Act II: Guild Bounties & Lv.10+ IRL Clashes (EP06–EP10)
+* Top guilds extract skills into 2026 reality and hunt Sable across both worlds; Dax farms hostile PK squads for **Harvested Chrono**, promotes `Plunderer's Mark` & gear to Adamantite/Origin, begins high-level Adamantite auctions with `@{Elena Voss}`, and breaks a coalition raid lock alongside/against `@{Commander Viktor Hayes}`.
+
+### Act III: Title Hoarder & The Panicked Referee (EP11–EP15)
+* `@{Dr. Aris Chen}` and Chronos AI try and fail to patch or trace the betrayed developer's hidden code while Dax exploits Beta secrets to sweep World Bosses and stack **Server-First Titles** across continents, crushing 2026 syndicate hit-squads as `Lv.50+` extractions unlock.
+
+### Act IV: Continental Dominance & Overlord of Both Worlds (EP16–EP20)
+* Billionaire coalitions and Chronos executives deploy elite raid armies and IRL mercenaries to stop Sable's monopoly—Dax obliterates every blockade, claims the final `Lv.100` Cataclysm World Boss & Server-First Crown, shatters Chronos AI's last corporate containment attempt, and stands openly as the undisputed **Overlord** ruling both *Aethelis Online* and 2026 reality.
 
 ```yaml
 ACT_NOVELTY_LEDGER:
@@ -139,6 +143,7 @@ ACT_NOVELTY_LEDGER:
   "styleName": "Chrono Harvest Origin Assassin (Bright 2026 & Sunlit Fantasy VR)",
   "format": "16:9",
   "voiceId": "en-GB-RyanNeural",
+  "pacingProfile": "storyteller_velocity",
   "genreRule": "Vibrant bright modern 2026 and sunlit coastal high-fantasy RPG manhwa webtoon art style, full adult manhwa proportions, sharp black ink linework, crisp daylight illumination, high-contrast 2D cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed).",
   "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Zero chibi or super-deformed proportions, zero 3D CGI, zero photorealism, zero split panels or comic borders. Never mix modern 2026 streetwear into VR fantasy scenes, and never render medieval armor in 2026 real-world scenes (Lv.10+ IRL extraction manifests weapons/skills subtly in modern 2026 attire).",
   "crowdRule": "Soft depth-of-field background townsfolk/players permitted ONLY in Azure Harbor Market and Sunlit Waterfront Promenade. Enforce strict solo or named-duet isolation in Emerald Ruin Highlands and Dax Moreau Apartment.",

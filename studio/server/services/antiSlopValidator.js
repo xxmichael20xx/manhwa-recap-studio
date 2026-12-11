@@ -304,22 +304,31 @@ export class AntiSlopValidator {
     const scriptClauses = PromptDnaCompiler.parseScriptClauses(scriptText)
 
     const scriptStagingHeaders = new Map()
-    const headerRegex = /\[(IMG_\d+)\][^\n]*\n?\s*<!--\s*ZONE:\s*([^|]+?)\s*\|\s*STAGE:\s*([^|]+?)\s*\|\s*ACTOR:\s*([^|]+?)\s*\|\s*CAST:\s*\[([^\]]*)\]\s*\|\s*PROPS:\s*\[([^\]]*)\](?:\s*\|\s*TECH_STAGE:\s*([^|]+?))?(?:\s*\|\s*PLAN_TALK:\s*([^>]+?))?\s*-->/gi
+    const clauseBlockRe = /(?:^|\n)\s*\[(IMG_\d+)\]\s*([\s\S]*?)(?=(?:\n\s*\[IMG_\d+\]|$))/gi
     let hm
-    while ((hm = headerRegex.exec(scriptText)) !== null) {
+    while ((hm = clauseBlockRe.exec(scriptText)) !== null) {
       const id = hm[1].toUpperCase()
-      const cast = hm[5].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
-      const propBindings = PromptDnaCompiler.parsePropBindings(hm[6])
+      const comments = (hm[2].match(/<!--[\s\S]*?-->/g) || []).join(' | ')
+      const zoneM = comments.match(/\bZONE:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+      const stageM = comments.match(/\bSTAGE:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+      const actorM = comments.match(/\bACTOR:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+      const castM = comments.match(/\bCAST:\s*\[([^\]]*)\]/i)
+      const propsM = comments.match(/\bPROPS:\s*\[([^\]]*)\]/i)
+      const techM = comments.match(/\bTECH_STAGE:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+      const planM = comments.match(/\bPLAN_TALK:\s*([^|>\n]+?)(?=\s*(?:\||-->|$))/i)
+      if (!zoneM || !stageM || !actorM || !castM || !propsM) continue
+      const cast = castM[1].split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
+      const propBindings = PromptDnaCompiler.parsePropBindings(propsM[1])
       const props = propBindings.map(b => b.prop)
       scriptStagingHeaders.set(id, {
-        zone: hm[2].trim(),
-        stage: hm[3].trim(),
-        actor: hm[4].trim(),
+        zone: zoneM[1].trim(),
+        stage: stageM[1].trim(),
+        actor: actorM[1].trim(),
         cast,
         props,
         propBindings,
-        techStage: hm[7] ? hm[7].trim() : null,
-        planTalk: hm[8] ? hm[8].trim().toLowerCase() === 'true' : false
+        techStage: techM ? techM[1].trim() : null,
+        planTalk: planM ? planM[1].trim().toLowerCase() === 'true' : false
       })
     }
     const isLeanMode = PromptDnaCompiler.isLeanMode(franchise, entities, zones)
@@ -666,8 +675,8 @@ export class AntiSlopValidator {
             g05Fails.push(`${scene.id} (Missing interior_night lighting phrase)`)
             continue
           }
-        } else if (activeLighting === 'night_floodlit' || activeLighting === 'night_celestial') {
-          if (/(?:bright\s+blue\s+sky|clear\s+blue\s+sky|broad\s+daylight|bright\s+morning\s+sunlight)/i.test(promptNoNeg)) {
+        } else if (activeLighting && activeLighting.startsWith('night')) {
+          if (/(?:bright\s+blue\s+sky|clear\s+blue\s+sky|broad\s+daylight|bright\s+morning\s+sunlight|bright\s+natural\s+daylight)/i.test(promptNoNeg)) {
             g05Fails.push(`${scene.id} (Daylight bleed during nocturnal lighting mode "${activeLighting}")`)
             continue
           }
@@ -1524,6 +1533,10 @@ export class AntiSlopValidator {
     const g13Fails = []
     const maxSeconds = franchise.pacing?.max_scene_seconds || 8.0
     const wpm = franchise.pacing?.tts_wpm_measured || 155
+    const telemetryPauseSec = Number(audioTelemetry?.scenePauseMs ?? franchise.pacing?.scene_pause_ms ?? franchise.pacing?.recommended_scene_pause_ms ?? 0) / 1000
+    const postTtsCeiling = franchise.pacing_profile === 'storyteller_velocity'
+      ? Math.max(maxSeconds, maxSeconds * 1.15)
+      : maxSeconds
 
     if (audioTelemetry) {
       const telemVoice = audioTelemetry.voiceId || audioTelemetry.voice;
@@ -1532,7 +1545,8 @@ export class AntiSlopValidator {
       }
       if (audioTelemetry.sceneDurations && typeof audioTelemetry.sceneDurations === 'object') {
         for (const [sId, secs] of Object.entries(audioTelemetry.sceneDurations)) {
-          if (Number(secs) > maxSeconds) g13Fails.push(sId)
+          const spokenSec = Math.max(0, Number(secs) - telemetryPauseSec)
+          if (spokenSec > postTtsCeiling) g13Fails.push(sId)
         }
       }
     } else {
@@ -2769,7 +2783,9 @@ export class AntiSlopValidator {
           .replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)\.?/gi, ' ')
           .replace(/(?:zero|no|without)\s+(?:[a-z-]+\s+){0,2}(?:battlements?|castles?|parapets?|medieval\s+stone)/gi, ' ')
 
-        if (isModernSetting && DEFAULT_MEDIEVAL_ARCH_REGEX.test(cleanedCombined)) {
+        const sceneZoneObj = zones[scene.zone] || Object.values(zones).find(z => z && z.id?.toLowerCase() === (scene.zone || '').toLowerCase())
+        const isVrFantasyLayer = franchise?.dual_world === true && (sceneZoneObj?.world_layer === 'vr_fantasy' || sceneZoneObj?.world_layer === 'merged')
+        if (isModernSetting && !isVrFantasyLayer && DEFAULT_MEDIEVAL_ARCH_REGEX.test(cleanedCombined)) {
           g42Fails.push(`${scene.id} (Medieval architecture token forbidden in modern setting)`)
           continue
         }

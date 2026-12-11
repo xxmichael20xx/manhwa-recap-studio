@@ -1,10 +1,10 @@
 # 🎬 Series Bible: Series 13 — Infinite Devourer Archer
 
 > **[CHECKPOINT 1 — WORLD ARCHITECTURE & PLANNING LOCK]**  
-> Canonical world architecture, grounded Base-100 RPG progression math, causal lore, unified entity roster, and 18-episode 5-Act roadmap for `Series_13_Infinite_Devourer_Archer` (`series_13` / `FRAN-IDA-013`).
+> Canonical world architecture, grounded Base-100 RPG progression math, causal lore, unified entity roster, and 20-episode 4-Act (`5` eps/Act, `>= 120m` compiled floor) `storyteller_velocity` roadmap for `Series_13_Infinite_Devourer_Archer` (`series_13` / `FRAN-IDA-013`).
 
 > **Series ID:** `Series_13_Infinite_Devourer_Archer` (`series_13` / `FRAN-IDA-013`)  
-> **Canonical Title:** *I Awakened a Basic Archer Talent, But My Infinite Bloodline Devours Monster Stats*  
+> **Official Title:** *I Awakened a Basic Archer Talent, But My Infinite Bloodline Devours Monster Stats*  
 > **Format:** 16:9 Full-Bleed Landscape (`1920x1080`) | Discrete Act / Part Release Cadence (`(Part 1)`..`(Complete)`)  
 > **Narrative Archetype:** LitRPG Transmigration • Shadow Solo Archer • Bloodline Stat Siphoning • Level 100 Sovereign Race  
 > **Visual Standard:** Vibrant Sunlit High-Fantasy RPG World + Crisp 2026 Earth Prologue/Dual-World Finale (full-proportion sleek Manhwa characters, zero chibi)
@@ -48,7 +48,7 @@
 
 ## ⚡ Grounded Base-100 RPG Progression, Skills & Economy
 
-All arithmetic enforces `rpg_mechanics: true`:
+All arithmetic enforces `rpg_mechanics: true` (explicitly overriding `00_Engine/05_Universal_Arithmetic_and_Economy_Codex.md` baseline defaults with Series 13's Base-100 `CP/SP/GP/PP`, Base-100 Soul Essence, and `+6` free points/level):
 1. **Starter Loadout:** Villager Pack (**Cotton Shirt**, **Leather Pants**, **Leather Shoes**), **`@{Basic Bow}`**, and **`100 Copper (1 Silver)`**.
 2. **Base-100 Currency:** `100 Copper (CP) = 1 Silver (SP)` | `100 Silver (SP) = 1 Gold (GP)` | `100 Gold (GP) = 1 Platinum (PP)`.
 3. **Base-100 Soul Essence EXP Thresholds:**
@@ -79,13 +79,19 @@ All arithmetic enforces `rpg_mechanics: true`:
 
 ---
 
-## 🗺️ Master Multi-Episode Arc Roadmap (18 Episodes / 5 Discrete Acts)
+## 🗺️ Master Multi-Episode Arc Roadmap (20 Episodes / 4 Discrete Acts — `5` Eps/Act, `>= 120m` Each)
 
-1. **Act I (`Part 1`, EP01–EP04) — Awakening, First Siphons & The Wilderness Anchor:** Transmigration into the RPG world -> Ronan awakens `[Basic Marksman]` + hidden `[Infinite Devourer Bloodline]` -> farms Starter Plains & clears his first Solo Rift, sniping a contested Rare Boss's fatal blow while a rival guild takes the aggro -> binds Safe Point 2 in the wilderness and cashes out off-class boss loot anonymously on the Global Market.
-2. **Act II (`Part 2`, EP05–EP08) — Elemental Infusions & The Market Manhunt:** Rival guilds trace Ronan's anonymous Global Market listings via Region of Origin -> Ronan unlocks `[Shadow Step]` & `[Rain Arrow]`, slots Frost/Lightning Elemental Cores into his evolving bow, and dismantles guild bounty squads across 4-Man/10-Man Rifts.
-3. **Act III (`Part 3`, EP09–EP12) — Greater Essence & Leaderboard Wars:** Crossing Lv.31+ into Greater Essence regions -> Ronan upgrades skills to Tier III–IV, hunts Unique/Legendary Field Bosses, and exploits the `-2` Level / unbanked coin death penalty to bankrupt hostile PK coalitions climbing the Global Top 100 Leaderboard.
-4. **Act IV (`Part 4`, EP13–EP16) — Divine Essence & The Sealing Conspiracy:** Entering Lv.71+ regions -> Ronan uncovers top guild leaders plotting the **Path of Sealing** to rule humanity permanently -> races through Mythic bosses and Waypoint-locked abyssal zones toward the Abyssal Core.
-5. **Act V (`Part 5`, EP17–EP18) — Ascension Spire & Sovereign of Two Realms:** Ronan storms the Ascension Spire, defeats the Path of Sealing vanguard to claim **Level 100** first, unlocks the 4 **First Sovereign Rewards**, and chooses the **Path of Connection**—opening permanent two-way Transit Gates to Earth.
+### Act I: Awakening, First Siphons & The Wilderness Anchor (EP01–EP05)
+* Transmigration into the RPG world -> Ronan awakens `[Basic Marksman]` + hidden `[Infinite Devourer Bloodline]` -> farms Starter Plains & clears his first Solo Rift, sniping a contested Rare Boss's fatal blow while a rival guild takes the aggro -> binds Safe Point 2 in the wilderness, cashes out off-class boss loot anonymously on the Global Market, and escapes his first guild encirclement at the Safe-Zone boundary.
+
+### Act II: Elemental Infusions & The Market Manhunt (EP06–EP10)
+* Rival guilds trace Ronan's anonymous Global Market listings via Region of Origin -> Ronan unlocks `[Shadow Step]` & `[Rain Arrow]`, slots Frost/Lightning Elemental Cores into his evolving bow, dismantles guild bounty squads across 4-Man/10-Man Rifts, and crosses the Lv.30 region threshold.
+
+### Act III: Greater Essence & Leaderboard Wars (EP11–EP15)
+* Crossing Lv.31+ into Greater Essence regions -> Ronan upgrades skills to Tier III–IV, hunts Unique/Legendary Field Bosses, exploits the `-2` Level / unbanked coin death penalty to bankrupt hostile PK coalitions climbing the Global Top 100 Leaderboard, and uncovers the first clue to the Path of Sealing conspiracy.
+
+### Act IV: Divine Essence, Ascension Spire & Sovereign of Two Realms (EP16–EP20)
+* Entering Lv.71+ regions -> Ronan exposes top guild leaders plotting the **Path of Sealing** to trap humanity permanently, races through Mythic bosses and Waypoint-locked abyssal zones, storms the Ascension Spire to claim **Level 100** first, unlocks the 4 **First Sovereign Rewards**, and chooses the **Path of Connection**—opening permanent two-way Transit Gates to Earth.
 
 ```yaml
 ACT_NOVELTY_LEDGER:
@@ -104,6 +110,7 @@ ACT_NOVELTY_LEDGER:
   "styleName": "Infinite Devourer Archer (Sunlit LitRPG & 2026 Dual-World)",
   "format": "16:9",
   "voiceId": "en-GB-RyanNeural",
+  "pacingProfile": "storyteller_velocity",
   "genreRule": "Vibrant sunlit high-fantasy LitRPG manhwa webtoon art style with crisp modern 2026 Earth contrast, full adult manhwa proportions, sharp black ink linework, crisp daylight illumination, high-contrast 2D cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed).",
   "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Zero chibi or super-deformed proportions, zero 3D CGI, zero photorealism, zero split panels or comic borders. Never render physical back quivers on Ronan Mercer once Mana Arrows are active.",
   "crowdRule": "Soft depth-of-field background players/merchants permitted ONLY in Safe-Zone City Plaza and Global Market hubs. Enforce strict solo or named-squad isolation in Starter Plains, Wilderness Safe House, and Rift dungeons.",

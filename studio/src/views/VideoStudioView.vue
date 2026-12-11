@@ -2174,7 +2174,15 @@ const loadFlowEntities = async () => {
 }
 
 
-const cliCompileCommand = computed(() => `node studio/scripts/fast-compile.mjs ${route.params.franchiseId} ${route.params.episodeId}`)
+const enableSfx = ref(false)
+const enableImpactMotion = ref(false)
+
+const cliCompileCommand = computed(() => {
+  const flags = []
+  if (enableSfx.value) flags.push('--sfx')
+  if (enableImpactMotion.value) flags.push('--impact-motion')
+  return `node studio/scripts/fast-compile.mjs ${route.params.franchiseId} ${route.params.episodeId}${flags.length ? ' ' + flags.join(' ') : ''}`
+})
 
 const modalState = ref({
   show: false,
@@ -4236,6 +4244,8 @@ const compileGroupedBatchesAction = async () => {
       watermark: burnWatermark.value,
       watermarkOpacity: watermarkOpacity.value,
       watermarkPosition: watermarkPosition.value,
+      enableSfx: enableSfx.value,
+      enableImpactMotion: enableImpactMotion.value,
       force: true
     }
 

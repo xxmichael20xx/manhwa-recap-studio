@@ -96,13 +96,48 @@ function main() {
     ? '`rpg_mechanics: true` -> HUD scenes MUST include `<hud_text>` matching `state_events.jsonl` (`LV`/`HP`/`MP`).'
     : '`rpg_mechanics: false` -> NEVER emit `LV`/`HP`/`MP`/`EXP` stats; use world-native `<hud_text>` if needed.'
 
+  const pacingProfile = franchise.pacing_profile || 'classic_runic'
+  const isVelocity = pacingProfile === 'storyteller_velocity'
   const wpm = franchise.pacing?.tts_wpm_measured || 155
+  const rawScenes = franchise.pacing?.scenes_per_episode || franchise.pacing?.target_scenes || 120
+  const sceneRangeLabel = Array.isArray(rawScenes) ? rawScenes.join(' / ') : String(rawScenes)
+  const nominalScenes = Array.isArray(rawScenes) ? rawScenes[Math.floor(rawScenes.length / 2)] : Number(rawScenes)
+  const targetBatches = franchise.pacing?.target_batches || Math.ceil(nominalScenes / 24)
+  const rawWords = franchise.pacing?.target_words_per_scene || (isVelocity ? [26, 28] : 39)
+  const targetWordsLabel = Array.isArray(rawWords) ? `${rawWords[0]}–${rawWords[1]}` : String(rawWords)
+  const maxWords = franchise.pacing?.max_words_per_scene || (isVelocity ? 34 : 45)
+  const targetSec = franchise.pacing?.target_scene_seconds || (isVelocity ? 10.8 : 15)
+  const maxSec = franchise.pacing?.max_scene_seconds || (isVelocity ? 15.5 : 20)
+  const epsPerAct = Array.isArray(franchise.pacing?.episodes_per_act) ? franchise.pacing.episodes_per_act.join('–') : String(franchise.pacing?.episodes_per_act || 4)
+  const minActMins = franchise.pacing?.min_act_minutes || 120
+  const minMins = franchise.pacing?.min_episode_minutes || Math.round(minActMins / (Array.isArray(franchise.pacing?.episodes_per_act) ? franchise.pacing.episodes_per_act[franchise.pacing.episodes_per_act.length - 1] : 4))
+  const pauseMs = franchise.pacing?.scene_pause_ms ?? franchise.pacing?.recommended_scene_pause_ms ?? (isVelocity ? 350 : 0)
+  const wavesPerEp = Math.ceil(nominalScenes / 6)
+  const isVertical = franchise.format === '9:16'
+  const formatDesc = isVertical && franchise.tier_distribution?.target_ratios
+    ? `\`9:16\` 3-tier vertical webtoon (Tier A: ${Math.round((franchise.tier_distribution.target_ratios.A || 0.25) * 100)}% single / Tier B: ${Math.round((franchise.tier_distribution.target_ratios.B || 0.45) * 100)}% dual-panel / Tier C: ${Math.round((franchise.tier_distribution.target_ratios.C || 0.30) * 100)}% three-panel)`
+    : `\`${franchise.format || '16:9'}\` single-panel full-bleed`
+  const pauseNote = pauseMs > 0 ? ` | **TTS Pause:** \`--scene-pause ${pauseMs}\` (${pauseMs}ms auto breath pause)` : ''
+  const pacingLine = isVelocity
+    ? `> **Pacing Profile (\`storyteller_velocity\`):** **${targetSec}s avg/scene (${targetWordsLabel}w, max ${maxWords}w / <= ${maxSec}s)** -> organic **${sceneRangeLabel} scenes/ep** (\`5–7\` x 24-scene batches) across **${epsPerAct} eps/Act** (**>= ${minActMins}m** compiled Act floor; \`~21–30m/ep\`).`
+    : `> **Pacing Target (\`classic_runic\`):** **${targetSec}s avg/scene (~${targetWordsLabel}w/scene)** -> **${sceneRangeLabel} scenes** per ${minMins}-min episode (\`${targetBatches}\` x 24-scene batches; \`${wavesPerEp}\` Wave-of-6 cycles).`
+  const velocitySection = isVelocity
+    ? [
+        ``,
+        `## 4. Storyteller Velocity Rules (Section E — Mandatory for \`${franchise.id}\`)`,
+        `- **Conversational Recap Voice:** Narrate like an engaged human storyteller recapping a wild webtoon (2–3 crisp sentences <= 22w each; ZERO multi-title cast roll calls in one breath; ZERO dry treaty/legal walls).`,
+        `- **Micro-Payoff Loop (Every 15–20 Scenes):** Land a concrete dopamine payoff (stolen skill, clever exploit, rival humiliated, tier breakthrough, or plot reversal) every 15–20 scenes; cap non-combat exposition/setup at <= 4 consecutive scenes.`,
+        `- **EP01 Cold-Open Hook (Opt-In):** On EP01 ONLY, a 2–3 scene (~20s) premise-and-cheat hook is permitted before Minute 1 survival; EP02+ stay strictly linear.`,
+        `- **Boss-Scoped COST_PAID:** Mandatory \`COST_PAID\` before \`DECISIVE_STRIKE\` on named bosses/rivals/leaders; crisp 3–6 scene breezy monster-farming sweeps are allowed between boss fights.`,
+        `- **Visual Turnover:** Alternate shot scale/angle every 1–2 plates (wide -> tight 50mm/85mm reaction -> low-angle impact -> HUD punch) and compile with \`--sfx --impact-motion\`.`
+      ]
+    : []
   const card = [
     `# Safe Drafting & Visual Grammar Card — ${franchise.title}`,
     ``,
-    `> **Format:** \`${franchise.format || '16:9'}\` single-panel full-bleed | **Voice:** \`${franchise.voice?.id || 'en-GB-RyanNeural'}\` (${wpm} wpm)`,
-    `> **Pacing Target:** **15s avg/scene (~38–40w/scene)** -> **120 scenes** per 30-min (\`1,800s\`) episode (\`5\` x 24-scene batches; \`20\` Wave-of-6 cycles; \`480\` plates / \`80\` waves per 4-ep 120-min Act). Use **8–10s rapid cuts** for combat, reveals & \`<!-- CLIMAX_START -->\`, and **16–20s holds** for dialogue, exposition & establishing narration.`,
-    `> **Diagnostic Gate:** \`12\` plates (\`2\` complete Google Flow Waves of 6: \`10\` hardest combat/prop/creature/damage scenes + \`2\` HUD scenes).`,
+    `> **Format:** ${formatDesc} | **Voice:** \`${franchise.voice?.id || 'en-GB-RyanNeural'}\` (${wpm} wpm)${pauseNote}`,
+    pacingLine,
+    `> **Diagnostic Gate:** \`${Math.min(30, Math.max(12, Math.ceil((targetBatches * 3) / 6) * 6))}\` plates (\`3\` scenes per 24-scene batch, Wave-of-6 multiple).`,
     `> **RPG Contract:** ${hudRule}`,
     ``,
     `## 1. Approved Vault Tokens (Use ONLY These in CAST / PROPS / action_layer)`,
@@ -125,7 +160,8 @@ function main() {
     `- **Multi-Cast Separation:** If \`CAST.length >= 3\`, use \`<lens>28mm wide multi-character ensemble framing</lens>\` (never \`two-shot\`) with explicit horizontal anchors (\`far left\`, \`center\`, \`far right\`).`,
     `- **Wearable Medallions/Rings:** Write \`wearing @{Medallion}\` unless physically holding it out.`,
     `- **Grounded Postures:** Kneeling/collapsed scenes MUST use \`35mm high-angle perspective looking down\` + \`grounded directly on floor\`.`,
-    `- **Lighting Lock:** Never write \`night\`, \`stars\`, \`sunlit\`, or \`midnight-navy\` (use \`deep-navy\`) against a conflicting zone lighting mode.`
+    `- **Lighting Lock:** Never write \`night\`, \`stars\`, \`sunlit\`, or \`midnight-navy\` (use \`deep-navy\`) against a conflicting zone lighting mode.`,
+    ...velocitySection
   ].join('\n')
 
   if (customOut || shouldWrite) {

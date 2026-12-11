@@ -33,7 +33,7 @@ EP[XX]_[Episode_Slug]/
      * **Golden Ratio Target:** 40% High-Stakes Action & Physical Stakes / 35% Purposeful Forward Dialogue / 20% Active In-Transit Worldbuilding / 5% Cliffhanger Climax.
      * **The 8-to-10 Scene Ceiling:** Strictly forbidden from allowing consecutive dialogue or static exposition to exceed 8–10 consecutive scenes without a physical action, scene transition, or fresh environmental conflict.
      * **Multi-Stage Detailed Action (18–26 scenes per major fight):** Action sequences must follow a 3-Phase progression (Phase 1: Tactical Probe & Hazard Identification -> Phase 2: Counter & Escalation -> Phase 3: Decisive Lethal Strike) to ensure fights are deep, tactical, and visually stunning without bloating the overarching story.
-     * **Reaction Echo Cap:** Spectator and bystander shock is strictly capped at 1 to 2 sharp panels before moving immediately to consequences and next objectives.
+     * **Reaction Echo Cap:** Spectator and bystander shock is strictly capped at **max 1 sharp plate per beat** (`D-03`) before moving immediately to consequences and next objectives.
 
 ---
 
@@ -45,7 +45,9 @@ $$\text{Prompt} = \text{[Style Anchor]} + \text{[Character Reference Seed]} + \t
 
 ### Universal Rules for Prompt Matrices:
 1. **Dynamic Format Fidelity (9:16 Vertical vs 16:9 Landscape):** All prompts must specify the exact franchise format (`9:16 vertical format` or `horizontal 16:9 widescreen full-bleed landscape`). Never mix conflicting aspect ratio tokens.
-2. **5.0s – 7.5s Measured Pacing Law:** Visual plate cuts are paced at 5.0s–7.5s holds (hard ceiling 8.0s) matching real Edge-TTS audio telemetry for peak retention.
+2. **Dual-Profile Pacing Law (`classic_runic` vs. `storyteller_velocity`):**
+   - **`classic_runic` (Default for Existing Active Series `04/10/11/14`):** Preserves each franchise's established `franchise.json` cadence (`~15s` / `38–40w` on existing `16:9` acts; `168`-plate `~10.7s` Tier A/B/C spec on `Series_04`).
+   - **`storyteller_velocity` (Opt-In for Unlaunched `Series 12/13` & Future `Series 15+`):** Consistent **`26–28w/scene`** (max `34w`, **`~10.8s`** avg beat / **`13.5s`** ceiling with `--scene-pause 350`), organic **`120–168` scenes/ep** across **`5–6` episodes per Act** (`>= 120m` / `2h+` compiled Act floor), conversational storyteller voice, and `15–20` scene micro-payoff cadence.
 3. **Mandatory Anatomical Negative Directives:** Every prompt MUST include:
    ```text
    cleanly rendered hand linework, distinct individual fingers, detailed knuckles, perfectly drawn footwear, crisp pupil reflections, no character cloning, no duplicate protagonist, no foreground strangers stealing focus, natural blurred background crowd in public spaces, strictly private interior room with zero extra characters, no floating hands, no detached hands, no disembodied hands touching screens, no morphing artifacts, no missing fingers, no extra limbs, complete limbs, no split-room perspectives, pure 100% textless artwork, no speech bubbles, no comic SFX, no photorealistic 3D CGI
@@ -68,7 +70,7 @@ IMG001, @{Ethan Drake - Outcast}, 9:16 vertical format, wide subterranean dungeo
 2. **Combat Cadence:**
    * Use staccato, punchy sentences during high-action combat (e.g. *"Step. Pivot. Strike."*).
 4. **The 4 High-Retention Storytelling Directives:**
-   * **Strict Linear Chronological Continuity (Zero In Medias Res / Flash-Forward Loops):** Strictly forbidden from opening episodic scripts with flash-forwards to future crises (*in medias res*, *"X Days Earlier..."*, *"12 Hours Earlier..."*). Seamless chronological 1:1 continuation across all episodes.
+   * **Linear Chronological Continuity (with Opt-In `EP01` Premise Hook for `storyteller_velocity`):** All `classic_runic` episodes and all `EP02+` scripts maintain strict 1:1 linear chronology (zero *"X Days Earlier..."* loops). On `EP01` ONLY of a `"storyteller_velocity"` franchise, a `2–3` scene (`15–25s`) premise-and-cheat cold-open hook is permitted before cutting directly into Minute 1 survival.
    * **Punchy System HUD Voiceovers:** Keep spoken holographic system notices under 12 words with crisp impact and zero academic jargon (e.g. `[SYSTEM: CALCULATION RATE 10,000x. ENEMY TRAJECTORY PREDICTED.]`).
    * **Smart, Reactive Protagonist (Zero Deadpan Slop):** Replace unbothered/deadpan tropes with sharp, calculating, visibly engaged protagonist reactions and decisive tactical counterplay.
    * **Ticking Clock & Looming Threat Outro Hook:** End the episode with an unresolved external crisis in the final 30–45s to maximize binge-watching.
@@ -80,7 +82,7 @@ IMG001, @{Ethan Drake - Outcast}, 9:16 vertical format, wide subterranean dungeo
 Prior to drafting any episodic prompt matrix, every franchise must initialize its **Character Vault** in `/01_Franchises/Series_XX/character_vault/` containing:
 
 1. **Character DNA Sheets (`characters.json`):**
-   - **Protagonist (Tier 1):** Master prompt anchor, facial features, hair undertones, signature attire, and weapon loadout (e.g. `@{Kaelen Thorne - Dual Bronco Regressor}`).
+   - **Protagonist (Tier 1):** Master prompt anchor, facial features, hair undertones, signature attire, and weapon loadout using pure `@{Entity Name}` tokens (e.g. `@{Kaelen Thorne}`).
    - **Primary Antagonist (Tier 2):** Arrogant noble scions, corrupt guild captains, and syndicate executives.
    - **Supporting Evaluators (Tier 3):** Senior academy examiners, forensic proctors, and alchemist scholars.
 2. **Master Character Reference Plates (16:9 / 9:16):**
@@ -148,7 +150,7 @@ Whenever any prompt correction, visual slop defect, diffusion anomaly, or new ge
 ### 1. Mandatory Script Staging Headers (Phase 2 Invariant):
 Every `[IMG_XXX]` tag in `01_Episode_Script.md` must include an inline HTML comment staging header (100% ignored by Edge-TTS audio synthesis):
 ```markdown
-[IMG_001] <!-- ZONE: zone_id | STAGE: [establishing|solo|entrance|interaction] | ACTOR: @{Name} | CAST: [@{Name1}, ...] | PROPS: [...] | TECH_STAGE: [ep01_stage1|ep02_stage2|arc3_stage3] | PLAN_TALK: [true|false] -->
+[IMG_001] <!-- ZONE: zone_id | STAGE: [establishing|solo|entrance|interaction|combat|prop] | ACTOR: @{Name} | CAST: [@{Name1}, ...]| PROPS: [...]| TECH_STAGE: [ep01_stage1|ep02_stage2|arc3_stage3]| PLAN_TALK: [true|false] -->
 ```
 - **CAST Isolation:** Characters merely mentioned inside spoken dialogue quotes (`"..."`) MUST be excluded from `CAST` to prevent dialogue teleportation.
 - **PLAN_TALK Guard:** When characters discuss future plans or unbuilt structures (glass kilns, water-wheels), set `PLAN_TALK: true` to prevent rendering unbuilt structures.

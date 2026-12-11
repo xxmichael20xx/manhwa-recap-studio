@@ -839,7 +839,9 @@ static formatTimestamp(seconds) {
     const epNum = epNumMatch ? parseInt(epNumMatch[1], 10) : 1
     const seriesNumMatch = franchiseId.match(/Series_0*(\d+)/i)
     const isActPartModel = seriesNumMatch ? parseInt(seriesNumMatch[1], 10) >= 7 : false
-    const partNum = Math.ceil(epNum / 3)
+    const defaultEpsPerAct = this.getDefaultEpisodesPerAct(franchiseId)
+    const detectedAct = await this.detectActForEpisodes(franchiseId, [episodeId]).catch(() => null)
+    const partNum = detectedAct?.actNumber || Math.ceil(epNum / defaultEpsPerAct)
     const partTag = isActPartModel ? `Part ${partNum}` : `Episode ${epNum}`
 
     let titles = []
@@ -989,12 +991,12 @@ static formatTimestamp(seconds) {
       }
     }
 
-    // 2. Safe Dynamic Fallbacks if Markdown is pending (Single Locked Canonical Title Standard)
+    // 2. Safe Dynamic Fallbacks if Markdown is pending (Single Locked Hook-First Suffix Title Standard)
     const rangeTag = isActPartModel ? `Part ${partNum}` : (epNum > 1 ? `Episode 1-${epNum}` : 'Episode 1')
     if (titles.length === 0) {
-      const lockedTitle = `(${rangeTag}) ${canonicalTitle}`
+      const lockedTitle = `${canonicalTitle} (${rangeTag})`
       titles = [
-        { archetype: 'Locked Canonical Title (Accumulative Standard)', title: lockedTitle, ctrScore: '99%', charCount: lockedTitle.length, isCompliant: lockedTitle.length <= 100 }
+        { archetype: 'Locked Canonical Title (Hook-First Suffix Standard)', title: lockedTitle, ctrScore: '99%', charCount: lockedTitle.length, isCompliant: lockedTitle.length <= 100 }
       ]
     }
 
@@ -1062,6 +1064,23 @@ static formatTimestamp(seconds) {
   }
 
   /**
+   * Resolve default episodes-per-Act chunk size from franchise.json (5 for storyteller_velocity, 3 legacy).
+   */
+  static getDefaultEpisodesPerAct(franchiseId) {
+    try {
+      const fJsonPath = path.join(franchisesDir, franchiseId, 'franchise.json')
+      if (fsSync.existsSync(fJsonPath)) {
+        const fj = JSON.parse(fsSync.readFileSync(fJsonPath, 'utf-8'))
+        if (Array.isArray(fj.pacing?.episodes_per_act) && fj.pacing.episodes_per_act[0]) {
+          return Number(fj.pacing.episodes_per_act[0])
+        }
+        if (fj.pacing_profile === 'storyteller_velocity') return 5
+      }
+    } catch (_) {}
+    return 3
+  }
+
+  /**
    * Parse canonical Act structure dynamically from Series_Bible.md + existing EP folders.
    */
   static async parseSeriesActs(franchiseId) {
@@ -1111,19 +1130,19 @@ static formatTimestamp(seconds) {
         })
       }
 
-      const actRe = /^#{2,4}\s*(?:[^\w\sA-Za-z0-9#]*\s*)?(?:Part\s+(?:[IVXLCDM]+|\d+)\s*[/|–—:-]\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\s*[:–—-]\s*([^(\r\n]+?)\s*\(`?(?:EP|Episodes?)\s*0*(\d+)(?:\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+))?`?[^)\r\n]*\)/gim
+      const actRe = /^#{2,4}\s*(?:[^\w\sA-Za-z0-9#]*\s*)?(?:Part\s+(?:[IVXLCDM]+|\d+)\s*[/|–—:-]\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\s*(?:[:–—-]\s*([^(\r\n]+?))?\s*\((?:`?Part\s+\d+`?\s*[,|–—:-]\s*)?`?(?:EP|Episodes?)\s*0*(\d+)(?:\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+))?`?[^)\r\n]*\)/gim
       let m
       while ((m = actRe.exec(bibleText)) !== null) {
         const actNumber = this.parseRomanOrInt(m[1])
-        const title = m[2].trim()
+        const title = (m[2] || `Act ${actNumber}`).trim()
         const startEp = parseInt(m[3], 10)
         const endEp = m[4] ? parseInt(m[4], 10) : startEp
         registerAct(actNumber, title, startEp, endEp)
       }
 
-      // Secondary fallback: bullet/table Act ranges (e.g. "- **Act 1 (`EP01–EP03`):** ..." or "| **Act 1 (EP01–EP03)** |")
+      // Secondary fallback: bullet, numbered list, or table Act ranges (e.g. "1. **Act I (`Part 1`, EP01–EP05)**" or "- **Act 1 (`EP01–EP05`):**")
       if (parsedActs.length === 0) {
-        const fallbackActRe = /^\s*(?:[-*]|(?:\|))\s*\*{0,2}(?:Part\s+(?:[IVXLCDM]+|\d+)\s*[/|–—:-]\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\b[^(\r\n]*\(`?(?:EP|Episodes?)\s*0*(\d+)(?:\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+))?`?[^)\r\n]*\)/gim
+        const fallbackActRe = /^\s*(?:[-*]|(?:\|)|(?:\d+\.))\s*\*{0,2}(?:Part\s+(?:[IVXLCDM]+|\d+)\s*[/|–—:-]\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\b[^(\r\n]*\((?:`?Part\s+\d+`?\s*[,|–—:-]\s*)?`?(?:EP|Episodes?)\s*0*(\d+)(?:\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+))?`?[^)\r\n]*\)/gim
         while ((m = fallbackActRe.exec(bibleText)) !== null) {
           const actNumber = this.parseRomanOrInt(m[1])
           const startEp = parseInt(m[2], 10)
@@ -1133,10 +1152,11 @@ static formatTimestamp(seconds) {
       }
     }
 
+    const defaultChunkSize = this.getDefaultEpisodesPerAct(franchiseId)
     if (parsedActs.length === 0 && epDirs.length > 0) {
-      for (let i = 0; i < epDirs.length; i += 3) {
-        const chunk = epDirs.slice(i, i + 3)
-        const actNumber = Math.floor(i / 3) + 1
+      for (let i = 0; i < epDirs.length; i += defaultChunkSize) {
+        const chunk = epDirs.slice(i, i + defaultChunkSize)
+        const actNumber = Math.floor(i / defaultChunkSize) + 1
         const startEp = parseInt((chunk[0].match(/^EP0*(\d+)/i) || [0, i + 1])[1], 10)
         const endEp = parseInt((chunk[chunk.length - 1].match(/^EP0*(\d+)/i) || [0, i + chunk.length])[1], 10)
         parsedActs.push({
@@ -1221,7 +1241,8 @@ static formatTimestamp(seconds) {
     }
     if (bestOverlap) return { ...bestOverlap, startEp, endEp }
 
-    const inferredAct = Math.max(1, Math.ceil(startEp / 3))
+    const fallbackChunk = this.getDefaultEpisodesPerAct(franchiseId)
+    const inferredAct = Math.max(1, Math.ceil(startEp / fallbackChunk))
     return {
       actNumber: inferredAct,
       title: `Act ${inferredAct}`,
@@ -1473,7 +1494,8 @@ static formatTimestamp(seconds) {
       '#manhwarecap #webtoon #animerecap #manhwa #actionmanhwa'
     ].join('\n')
 
-    const pinnedCommentBody = `🔥 Part ${actNumber} (${actInfo.title} — Episodes ${pad2(startEp)}–${pad2(endEp)}) is live! Drop your favourite scene timestamp below and subscribe for Part ${actNumber + 1}! ⚔️`
+    const pinnedPartNum = cadence.partNumber || actNumber
+    const pinnedCommentBody = `🔥 Part ${pinnedPartNum} (${actInfo.title} — Episodes ${pad2(startEp)}–${pad2(endEp)}) is live! Drop your favourite scene timestamp below and subscribe for Part ${pinnedPartNum + 1}! ⚔️`
     const epBulletList = (metadata.chapters || []).map((c, idx) => `\`EP${pad2(startEp + idx)}\` (${c.durationFormatted})`).join(', ')
     const actMd = [
       `# 🚀 YouTube & Shorts Release Launchpad — ${franchiseId.replace(/_/g, ' ')} (Act ${actNumber}: Episodes ${startEp}–${endEp})`,
@@ -2060,11 +2082,12 @@ static formatTimestamp(seconds) {
     }
 
     const acts = await this.parseSeriesActs(franchiseId)
+    const fallbackEps = this.getDefaultEpisodesPerAct(franchiseId)
     const actInfo = acts.find(a => a.actNumber === actNum) || {
       actNumber: actNum,
       title: `Act ${actNum}`,
-      startEp: (actNum - 1) * 3 + 1,
-      endEp: actNum * 3,
+      startEp: (actNum - 1) * fallbackEps + 1,
+      endEp: actNum * fallbackEps,
       episodeIds: []
     }
     const pad2 = n => String(n).padStart(2, '0')

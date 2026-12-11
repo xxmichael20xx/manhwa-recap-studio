@@ -8,36 +8,26 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 
 const args = process.argv.slice(2)
-let scenePauseMs = 0
+let scenePauseMs = undefined
+let explicitScenePause = false
 const positionalArgs = []
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--scene-pause' && args[i + 1]) {
     scenePauseMs = Math.max(0, Math.min(2000, parseInt(args[++i], 10) || 0))
+    explicitScenePause = true
   } else if (args[i].startsWith('--scene-pause=')) {
     scenePauseMs = Math.max(0, Math.min(2000, parseInt(args[i].split('=')[1], 10) || 0))
+    explicitScenePause = true
   } else if (!args[i].startsWith('--')) {
     positionalArgs.push(args[i])
   }
 }
 const franchiseId = positionalArgs[0] || 'Series_04_The_Billion_Year_Sovereign'
 const episodeId = positionalArgs[1] || 'EP02_The_Campus_Appraisal_and_The_Celestial_Countdown'
-let defaultBibleVoice = 'en-GB-RyanNeural'
-try {
-  const fJsonFile = path.resolve(__dirname, '../../01_Franchises', franchiseId, 'franchise.json')
-  if (fs.existsSync(fJsonFile)) {
-    const fj = JSON.parse(fs.readFileSync(fJsonFile, 'utf8'))
-    if (fj.voice && fj.voice.id) defaultBibleVoice = fj.voice.id
-  }
-  const bibleFile = path.resolve(__dirname, '../../01_Franchises', franchiseId, '00_Series_Bible_and_Character_DNA/Series_Bible.md')
-  if (fs.existsSync(bibleFile)) {
-    const bText = fs.readFileSync(bibleFile, 'utf8')
-    const m = bText.match(/<!--\s*STUDIO_BIBLE_DIRECTIVES_START\s*([\s\S]*?)\s*STUDIO_BIBLE_DIRECTIVES_END\s*-->/)
-    if (m && m[1]) {
-      const parsed = JSON.parse(m[1].trim())
-      if (parsed.voiceId) defaultBibleVoice = parsed.voiceId
-    }
-  }
-} catch (_) {}
+if (!explicitScenePause) {
+  scenePauseMs = await TtsService.getCanonicalScenePauseMs(franchiseId)
+}
+const defaultBibleVoice = await TtsService.getCanonicalVoice(franchiseId)
 const voice = positionalArgs[2] || defaultBibleVoice
 const force = args.includes('--force')
 
@@ -48,7 +38,7 @@ console.log(`Franchise : ${franchiseId}`)
 console.log(`Episode   : ${episodeId}`)
 console.log(`Voice     : ${voice}`)
 console.log(`Force     : ${force}`)
-console.log(`Scene Gap : ${scenePauseMs > 0 ? `${scenePauseMs}ms breath pause` : '0ms (default)'}`)
+console.log(`Scene Gap : ${scenePauseMs > 0 ? `${scenePauseMs}ms breath pause${explicitScenePause ? ' (CLI)' : ' (franchise.json auto)'}` : '0ms (default)'}`)
 console.log('-'.repeat(78))
 
 try {
@@ -61,11 +51,12 @@ try {
     sceneDurations[sKey] = Number((durMs / 1000).toFixed(3))
   }
   const telemetryPath = path.join(epDir, 'audio_telemetry.json')
-  const narrativeHash = await TtsService.computeNarrativeHash(franchiseId, episodeId)
+  const narrativeHash = await TtsService.computeNarrativeHash(franchiseId, episodeId, { voice: result.voice || voice, scenePauseMs })
   fs.writeFileSync(telemetryPath, JSON.stringify({
     franchiseId,
     episodeId,
     voiceId: result.voice || voice,
+    scenePauseMs,
     totalDurationSeconds: Number(((result.totalDurationMs || 0) / 1000).toFixed(3)),
     generatedCount: result.generatedCount,
     narrativeHash,

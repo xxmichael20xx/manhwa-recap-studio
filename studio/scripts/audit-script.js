@@ -148,6 +148,7 @@ const issues = {
   continuityLeaks: [],
   rpgLedgerDrift: [],
   breathRhythm: [],
+  velocityPacing: [],
   pacingWarnings: [],
   batches: []
 }
@@ -846,8 +847,32 @@ if (isHeal) {
 const batchHeaders = [...scriptText.matchAll(/##\s+.*?BATCH\s+(\d+)/gi)].map(m => m[0])
 const batchCount = batchHeaders.length
 const expectedBatches = Math.ceil(sceneTags.length / 24)
-const wordCount = scriptText.trim().split(/\s+/).length
-const estimatedMinutes = Math.round(wordCount / 155)
+const pacingProfile = franchise.pacing_profile || 'classic_runic'
+const isStorytellerVelocity = pacingProfile === 'storyteller_velocity'
+const measuredWpm = Number(franchise.pacing?.tts_wpm_measured || 155)
+const configuredPauseMs = Number(franchise.pacing?.scene_pause_ms ?? franchise.pacing?.recommended_scene_pause_ms ?? (isStorytellerVelocity ? 350 : 0))
+
+const cleanSpokenClause = (raw) => {
+  return String(raw || '')
+    .split('\n')
+    .filter(l => {
+      const t = l.trim()
+      return t && !t.startsWith('#') && !t.startsWith('>') && !t.startsWith('---') && !t.startsWith('```')
+    })
+    .join(' ')
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/\[IMG_\d+\]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+const spokenClauses = clauses.map(cl => ({
+  id: cl.id,
+  spoken: cleanSpokenClause(cl.rawText)
+}))
+const wordCount = spokenClauses.reduce((acc, c) => acc + (c.spoken ? c.spoken.split(/\s+/).filter(Boolean).length : 0), 0)
+const rawEstimatedSeconds = (wordCount / measuredWpm) * 60 + Math.max(0, spokenClauses.length - 1) * (configuredPauseMs / 1000)
+const estimatedMinutes = Math.round((rawEstimatedSeconds / 60) * 10) / 10
 
 // Cross-Episode RPG State Ledger Continuity Gate (prefix-safe EPXX keys, all stats & pools)
 const rpgLedgerPath = path.join(path.dirname(path.dirname(scriptPath)), 'rpg_state_ledger.json')
@@ -933,51 +958,105 @@ if (fs.existsSync(rpgLedgerPath)) {
 }
 
 // 10. Breath-Rhythm / Run-On Sentence Gate (prevents breathless Edge-TTS sprints)
+//     + Opt-in storyteller_velocity ceiling check (parsed over full spoken clauses: inline AND multi-line)
+const velocityMaxWords = Number(franchise.pacing?.max_words_per_scene || 34)
+const velocityTargetRange = Array.isArray(franchise.pacing?.target_words_per_scene) ? franchise.pacing.target_words_per_scene : [26, 28]
+const sentenceWordCap = isStorytellerVelocity ? 22 : 26
 {
-  let curImgId = null
+  const tagLineMap = new Map()
   for (let i = 0; i < lines.length; i++) {
-    const rawLine = lines[i].trim()
-    const tagM = rawLine.match(/^\[(IMG_\d+)\]/)
-    if (tagM) {
-      curImgId = tagM[1]
-      continue
-    }
-    if (!curImgId || !rawLine || rawLine.startsWith('#') || rawLine.startsWith('>') || rawLine.startsWith('<!--') || rawLine.startsWith('```')) continue
-    const spoken = rawLine.replace(/<!--[\s\S]*?-->/g, '').replace(/\[IMG_\d+\]/g, '').trim()
+    const m = lines[i].trim().match(/^\[(IMG_\d+)\]/)
+    if (m && !tagLineMap.has(m[1].toUpperCase())) tagLineMap.set(m[1].toUpperCase(), i + 1)
+  }
+  for (const sc of spokenClauses) {
+    const spoken = sc.spoken
     if (!spoken) continue
+    const lineNum = tagLineMap.get(sc.id) || 0
     const sents = spoken.split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean)
     const totalWords = spoken.split(/\s+/).filter(Boolean).length
-    if (sents.length === 1 && totalWords >= 30) {
-      issues.breathRhythm.push({
-        id: curImgId,
-        line: i + 1,
+    if (isStorytellerVelocity && totalWords > velocityMaxWords) {
+      issues.velocityPacing.push({
+        id: sc.id,
+        line: lineNum,
         words: totalWords,
-        issue: `Single unbroken ${totalWords}-word sentence (Edge-TTS breathless sprint; split into 2-3 sentences with periods)`,
-        text: spoken.slice(0, 90)
+        issue: `Exceeds storyteller_velocity ceiling (${totalWords}w > ${velocityMaxWords}w / ~13.5s max; target ${velocityTargetRange[0]}-${velocityTargetRange[1]}w)`
       })
-    } else {
+    }
+    if (sents.length === 1 && totalWords >= 30) {
+      if (isStorytellerVelocity) {
+        issues.breathRhythm.push({
+          id: sc.id,
+          line: lineNum,
+          words: totalWords,
+          issue: `Single unbroken ${totalWords}-word sentence (Edge-TTS breathless sprint; split into 2-3 sentences with periods)`,
+          text: spoken.slice(0, 90)
+        })
+      } else {
+        issues.pacingWarnings.push({
+          startScene: sc.id,
+          currentScene: sc.id,
+          count: totalWords,
+          note: `[${sc.id} L${lineNum}] Single unbroken ${totalWords}-word sentence (breath advisory)`
+        })
+      }
+    } else if (sents.length > 0) {
       for (const sent of sents) {
         const sw = sent.split(/\s+/).filter(Boolean).length
-        if (sw > 26) {
-          issues.breathRhythm.push({
-            id: curImgId,
-            line: i + 1,
-            words: sw,
-            issue: `Run-on sentence (${sw}w > 26w breath ceiling; split with a period instead of em-dash/comma chain)`,
-            text: sent.slice(0, 90)
-          })
+        if (sw > sentenceWordCap) {
+          if (isStorytellerVelocity) {
+            issues.breathRhythm.push({
+              id: sc.id,
+              line: lineNum,
+              words: sw,
+              issue: `Run-on sentence (${sw}w > ${sentenceWordCap}w storyteller_velocity breath ceiling; split with a period)`,
+              text: sent.slice(0, 90)
+            })
+          } else {
+            issues.pacingWarnings.push({
+              startScene: sc.id,
+              currentScene: sc.id,
+              count: sw,
+              note: `[${sc.id} L${lineNum}] Long sentence (${sw}w > ${sentenceWordCap}w breath advisory)`
+            })
+          }
           break
         }
       }
     }
-    curImgId = null
+  }
+  if (isStorytellerVelocity && spokenClauses.length >= 24) {
+    const epAvgW = wordCount / spokenClauses.length
+    if (epAvgW > 30 || epAvgW < 22) {
+      issues.pacingWarnings.push({
+        startScene: spokenClauses[0].id,
+        currentScene: spokenClauses[spokenClauses.length - 1].id,
+        count: Math.round(epAvgW * 10) / 10,
+        note: `Episode avg ${epAvgW.toFixed(1)}w/scene drifts outside storyteller_velocity band (22-30w; target ${velocityTargetRange[0]}-${velocityTargetRange[1]}w)`
+      })
+    }
+    let expRun = 0
+    parsedMetaClauses.forEach((mc, idx) => {
+      if (mc.stage === 'establishing' || mc.stage === 'solo' || mc.stage === 'prop') {
+        expRun++
+        if (expRun === 5) {
+          issues.pacingWarnings.push({
+            startScene: clauses[idx - 4].id,
+            currentScene: mc.id,
+            count: expRun,
+            note: `Exposition run (${clauses[idx - 4].id}..${mc.id}, >4 consecutive solo/establishing scenes under storyteller_velocity)`
+          })
+        }
+      } else {
+        expRun = 0
+      }
+    })
   }
 }
 
-const totalIssues = issues.atTokens.length + issues.sceneTags.length + issues.stagingHeaders.length + issues.bannedJargon.length + issues.unanchoredNouns.length + issues.missingProps.length + issues.synonymDrift.length + issues.continuityLeaks.length + issues.rpgLedgerDrift.length + issues.breathRhythm.length
+const totalIssues = issues.atTokens.length + issues.sceneTags.length + issues.stagingHeaders.length + issues.bannedJargon.length + issues.unanchoredNouns.length + issues.missingProps.length + issues.synonymDrift.length + issues.continuityLeaks.length + issues.rpgLedgerDrift.length + issues.breathRhythm.length + issues.velocityPacing.length
 
 const avgWordsPerScene = sceneTags.length > 0 ? Math.round((wordCount / sceneTags.length) * 10) / 10 : 0
-const avgSecPerScene = sceneTags.length > 0 ? Math.round(((estimatedMinutes * 60) / sceneTags.length) * 10) / 10 : 0
+const avgSecPerScene = sceneTags.length > 0 ? Math.round((rawEstimatedSeconds / sceneTags.length) * 10) / 10 : 0
 
 if (jsonOnly) {
   console.log(JSON.stringify({
@@ -1003,7 +1082,8 @@ console.log(`Franchise    : ${franchiseId}`)
 console.log(`Episode      : ${episodeId}`)
 console.log(`Scenes Found : ${sceneTags.length} line-anchored [IMG_XXX] tags`)
 console.log(`Batches      : ${batchCount} modular batches (Expected: ~${expectedBatches} at 24 scenes/batch)`)
-console.log(`Words / Est. : ${wordCount} words (~${estimatedMinutes} mins @ 155 WPM | avg ${avgWordsPerScene}w / ${avgSecPerScene}s per scene)`)
+console.log(`Words / Est. : ${wordCount} spoken words (~${estimatedMinutes} mins @ ${measuredWpm} WPM${configuredPauseMs > 0 ? ` + ${configuredPauseMs}ms pause` : ''} | avg ${avgWordsPerScene}w / ${avgSecPerScene}s per scene)`)
+console.log(`Pacing Mode  : ${pacingProfile}${isStorytellerVelocity ? ` (target ${velocityTargetRange[0]}-${velocityTargetRange[1]}w / ~10.8s, max ${velocityMaxWords}w / 13.5s)` : ' (legacy untouched)'}`)
 console.log('-'.repeat(78))
 
 if (issues.unanchoredNouns.length > 0) {
@@ -1048,10 +1128,15 @@ if (issues.breathRhythm.length > 0) {
   issues.breathRhythm.slice(0, 12).forEach(b => console.log(`  [${b.id} L${b.line}] ${b.issue} -> "${b.text}..."`));
   if (issues.breathRhythm.length > 12) console.log(`  ... and ${issues.breathRhythm.length - 12} more.`);
 }
+if (issues.velocityPacing.length > 0) {
+  console.log(`\x1b[31m[FAIL]\x1b[0m Storyteller Velocity Ceiling Violations (${issues.velocityPacing.length}):`);
+  issues.velocityPacing.slice(0, 12).forEach(v => console.log(`  [${v.id} L${v.line}] ${v.issue}`));
+  if (issues.velocityPacing.length > 12) console.log(`  ... and ${issues.velocityPacing.length - 12} more.`);
+}
 if (issues.pacingWarnings.length > 0) {
-  console.log('\x1b[33m[WARN]\x1b[0m Pacing Stagnation Alert (>12 consecutive static interaction scenes):');
+  console.log('\x1b[33m[WARN]\x1b[0m Pacing & Rhythm Warnings:');
   issues.pacingWarnings.forEach(w => {
-    console.log(`  Scenes ${w.startScene} to ${w.currentScene}: Excessive static dialogue with zero action/movement.`);
+    console.log(`  ${w.note || `Scenes ${w.startScene} to ${w.currentScene}: Excessive static dialogue with zero action/movement.`}`);
   });
 }
 

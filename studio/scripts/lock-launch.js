@@ -196,7 +196,9 @@ if (!fs.existsSync(masterLockedPkgPath)) {
 }
 
 const currentBible = fs.readFileSync(masterLockedPkgPath, 'utf-8')
-const lockedBaseMatch = currentBible.match(/\*\*Base Locked Title[^\n]*\*\*:?\s*\r?\n```(?:text)?\r?\n([\s\S]*?)\r?\n```/i)
+const lockedBaseMatch =
+  currentBible.match(/\*\*Base Locked Title[^\n]*:?\*\*:?\s*\r?\n```(?:text)?\r?\n([\s\S]*?)\r?\n```/i) ||
+  currentBible.match(/>\s*\*\*Canonical Series Title:\*\*\s*([^\r\n]+)/i)
 const activeLockedBase = lockedBaseMatch
   ? lockedBaseMatch[1].trim()
   : (inputTitle
@@ -206,6 +208,34 @@ const activeLockedBase = lockedBaseMatch
           .trim()
       : null)
 
+// Resolve true Act/Part mapping from Series_Bible.md / franchise.json so Act 2+ never gets overwritten as Part 1
+const fJsonPath = path.join(franchiseDir, 'franchise.json')
+let defaultEpsPerAct = 3
+try {
+  if (fs.existsSync(fJsonPath)) {
+    const fj = JSON.parse(fs.readFileSync(fJsonPath, 'utf-8'))
+    if (Array.isArray(fj.pacing?.episodes_per_act) && fj.pacing.episodes_per_act[0]) {
+      defaultEpsPerAct = Number(fj.pacing.episodes_per_act[0])
+    } else if (fj.pacing_profile === 'storyteller_velocity') {
+      defaultEpsPerAct = 5
+    }
+  }
+} catch (_) {}
+const bibleActs = []
+const biblePathForActs = path.join(franchiseDir, '00_Series_Bible_and_Character_DNA', 'Series_Bible.md')
+if (fs.existsSync(biblePathForActs)) {
+  const bTxt = fs.readFileSync(biblePathForActs, 'utf-8')
+  const romanMap = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10 }
+  const bActRe = /(?:^|\n)\s*(?:#{2,4}|[-*]|\||\d+\.)\s*\*{0,2}(?:Part\s+(?:[IVXLCDM]+|\d+)\s*[/|–—:-]\s*)?(?:Act|Arc)\s+([IVXLCDM]+|\d+)\b[^(\r\n]*\((?:`?Part\s+\d+`?\s*[,|–—:-]\s*)?`?(?:EP|Episodes?)\s*0*(\d+)(?:\s*[–—-]\s*(?:EP|Episodes?\s*)?0*(\d+))?`?[^)\r\n]*\)/gi
+  let bm
+  while ((bm = bActRe.exec(bTxt)) !== null) {
+    const actNum = romanMap[bm[1].toUpperCase()] || parseInt(bm[1], 10) || 1
+    const sEp = parseInt(bm[2], 10)
+    const eEp = bm[3] ? parseInt(bm[3], 10) : sEp
+    if (!bibleActs.some(a => a.actNum === actNum)) bibleActs.push({ actNum, startEp: sEp, endEp: eEp })
+  }
+}
+
 // 2.1 Update Episodic Packages to Lock Title and Thumbnail Exclusively
 for (const epName of epEntries) {
   const epPkgPath = path.join(franchiseDir, epName, '03_YouTube_Package.md')
@@ -214,21 +244,25 @@ for (const epName of epEntries) {
     const epNumMatch = epName.match(/EP0*(\d+)/i)
     const epNum = epNumMatch ? parseInt(epNumMatch[1], 10) : 1
     const epCleanBase = activeLockedBase
+    const matchedAct = bibleActs.find(a => epNum >= a.startEp && epNum <= a.endEp)
+    const resolvedPartNum = matchedAct ? matchedAct.actNum : Math.max(1, Math.ceil(epNum / defaultEpsPerAct))
+    const actStart = matchedAct ? matchedAct.startEp : ((resolvedPartNum - 1) * defaultEpsPerAct + 1)
+    const actEnd = matchedAct ? matchedAct.endEp : Math.max(epEntries.length, resolvedPartNum * defaultEpsPerAct)
 
     if (epCleanBase) {
       // Lock to single hook-first title based on series cadence
       let epSuffix = `(Episode ${epNum})`
       if (isActPartModel) {
-        epSuffix = `(Part 1)`
+        epSuffix = `(Part ${resolvedPartNum})`
       } else {
         epSuffix = epNum > 1 && epEntries.length > 1 && epName === epEntries[epEntries.length - 1] ? `(Episode 1-${epNum})` : `(Episode ${epNum})`
       }
       const singleTitleSection = `## 🎯 1. High-CTR Title Options (<= 100 Characters)\n\n1. ${epCleanBase} ${epSuffix}\n`
       epContent = epContent.replace(/##\s*[^\n]*(?:High-CTR Title Options|Master Title Kit)[^\n]*[\s\S]*?(?=##\s+|$)/i, singleTitleSection)
 
-      // Ensure description reflects Part/Act structure and states episode boundary
+      // Ensure description reflects Part/Act structure and states true episode boundary
       if (isActPartModel) {
-        epContent = epContent.replace(/🎬 (?:Episode|Release|Compilation):[^\n]+/i, `🎬 Release: Part 1 — Act 1 Feature (Covers Episodes 01 - ${String(epEntries.length).padStart(2, '0')})`)
+        epContent = epContent.replace(/🎬 (?:Episode|Release|Compilation):[^\n]+/i, `🎬 Release: Part ${resolvedPartNum} — Act ${resolvedPartNum} Feature (Covers Episodes ${String(actStart).padStart(2, '0')} - ${String(actEnd).padStart(2, '0')})`)
       }
 
       // Lock thumbnail to single concept

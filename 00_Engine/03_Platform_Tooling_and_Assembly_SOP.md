@@ -1,5 +1,7 @@
-# 🛠️ Universal Platform Tooling & Assembly SOP
-## Complete Operational Manual for Midjourney, Fooocus, ElevenLabs & CapCut
+# 🛠️ Universal Platform Tooling & Assembly SOP (Legacy Reference — Superseded by Studio Engine v2)
+
+> [!WARNING]
+> **Archived Legacy Manual (`Midjourney / Fooocus / ElevenLabs / CapCut 60fps`):** Active production runs on **Manhwa Recap Studio** (`Google Flow Wave-of-6` single-subject plates — turnaround sheets are BANNED per `AGENTS.md` §1.22, **Edge-TTS** + `--scene-pause 350`, **FFmpeg + `gpu-kenburns.py`** locked to **`1920x1080 @ 24 fps`, `-crf 20 -preset veryfast -movflags +faststart`, `-14 LUFS / -1.5 dBTP`** per `manhwa-compiler/SKILL.md` G22). Retained only for Section 0 brand identity & audio bus target notes (`-22 dB` BGM ducking, SFX bus, 6-frame impact shake).
 
 > **Module:** Engine Core (`00_Engine/03_Platform_Tooling_and_Assembly_SOP.md`)  
 > **Target Audience:** Video Editors, Audio Engineers, and AI Agents

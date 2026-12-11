@@ -89,12 +89,23 @@ export class FileService {
             // Bible might not exist yet
           }
 
-          // Extract video format and human-readable franchise title if available
+          // Extract video format, pacing profile, and human-readable franchise title (prefer franchise.json)
           let franchiseDisplayName = entry.name.replace(/^Series_\d+_/, '').replace(/_/g, ' ')
           let videoFormat = 'Format 1: 9:16 Webtoon'
+          let franchiseConfig = null
+          try {
+            const fJsonPath = path.join(franchisePath, 'franchise.json')
+            if (fsSync.existsSync(fJsonPath)) {
+              franchiseConfig = JSON.parse(await fs.readFile(fJsonPath, 'utf-8'))
+              if (franchiseConfig?.title) franchiseDisplayName = franchiseConfig.title
+              if (franchiseConfig?.format) {
+                videoFormat = String(franchiseConfig.format).includes('16:9') ? 'Format 2: 16:9 Landscape' : 'Format 1: 9:16 Webtoon'
+              }
+            }
+          } catch (_) {}
 
           const directives = FileService.parseBibleDirectives(seriesBibleContent)
-          if (directives?.format) {
+          if (!franchiseConfig?.format && directives?.format) {
             videoFormat = directives.format.includes('16:9') ? 'Format 2: 16:9 Landscape' : 'Format 1: 9:16 Webtoon'
           }
 
@@ -232,6 +243,8 @@ export class FileService {
             name: franchiseDisplayName,
             folder: entry.name,
             format: videoFormat,
+            pacingProfile: franchiseConfig?.pacing_profile || 'classic_runic',
+            pacing: franchiseConfig?.pacing || null,
             characterAnchor,
             tracker: ReleaseLogService.getSeriesTrackerSummary(releaseLog, trackerMeta, entry.name),
             bibleContent: seriesBibleContent,

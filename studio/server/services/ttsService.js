@@ -50,15 +50,20 @@ export class TtsService {
   }
 
   /**
-   * Compute SHA-256 hash of pure spoken narration (ignoring staging comments/headers).
+   * Compute SHA-256 hash of pure spoken narration + effective voice/pause settings
+   * (ignoring staging comments/headers) so voice or pause changes invalidate stale audio.
    */
-  static async computeNarrativeHash(franchiseId, episodeId) {
+  static async computeNarrativeHash(franchiseId, episodeId, opts = {}) {
     const scriptPath = path.join(franchisesDir, franchiseId, episodeId, '01_Episode_Script.md')
     if (!fsSync.existsSync(scriptPath)) return null
     try {
       const scriptText = await fs.readFile(scriptPath, 'utf-8')
       const clauses = PromptDnaCompiler.parseScriptClauses(scriptText)
-      const normalized = Array.from(clauses.entries()).map(([k, v]) => `${k}:${v}`).join('\n')
+      const voice = opts.voice || await this.getCanonicalVoice(franchiseId)
+      const pauseMs = opts.scenePauseMs !== undefined
+        ? Math.max(0, Math.min(2000, Math.round(Number(opts.scenePauseMs) || 0)))
+        : await this.getCanonicalScenePauseMs(franchiseId)
+      const normalized = `voice:${voice}|pause:${pauseMs}\n` + Array.from(clauses.entries()).map(([k, v]) => `${k}:${v}`).join('\n')
       return PromptDnaCompiler.sha256(normalized, 24)
     } catch (_) {
       return null
@@ -119,12 +124,30 @@ export class TtsService {
     return 'en-GB-RyanNeural'
   }
 
+  static async getCanonicalScenePauseMs(franchiseId) {
+    try {
+      const fJsonFile = path.join(franchisesDir, franchiseId, 'franchise.json')
+      if (fsSync.existsSync(fJsonFile)) {
+        const fj = JSON.parse(await fs.readFile(fJsonFile, 'utf8'))
+        const raw = fj.pacing?.scene_pause_ms ?? fj.pacing?.recommended_scene_pause_ms
+        if (raw !== undefined && Number.isFinite(Number(raw))) {
+          return Math.max(0, Math.min(2000, Math.round(Number(raw))))
+        }
+        if (fj.pacing_profile === 'storyteller_velocity') return 350
+      }
+    } catch (_) {}
+    return 0
+  }
+
   static async generateEpisodeAudio(franchiseId, episodeId, customVoice = null, options = {}) {
     // Strictly resolve canonical voice from active franchise Series_Bible.md (Zero voice drift invariant)
     const voice = await this.getCanonicalVoice(franchiseId)
-    const { force = false, batchIndex = null, scenePauseMs = 0 } = options
-    const safePauseMs = Number.isFinite(Number(scenePauseMs))
-      ? Math.max(0, Math.min(2000, Math.round(Number(scenePauseMs))))
+    const { force = false, batchIndex = null } = options
+    const rawPause = options.scenePauseMs !== undefined
+      ? options.scenePauseMs
+      : await this.getCanonicalScenePauseMs(franchiseId)
+    const safePauseMs = Number.isFinite(Number(rawPause))
+      ? Math.max(0, Math.min(2000, Math.round(Number(rawPause))))
       : 0
     const epPath = path.join(franchisesDir, franchiseId, episodeId)
     const scriptPath = path.join(epPath, '01_Episode_Script.md')
@@ -693,18 +716,32 @@ export class TtsService {
     const mins = Math.floor(totalSeconds / 60)
     const secs = totalSeconds % 60
     const formattedDuration = `${mins}m ${secs}s`
-    const narrativeHash = await this.computeNarrativeHash(franchiseId, episodeId)
+    const narrativeHash = await this.computeNarrativeHash(franchiseId, episodeId, { voice, scenePauseMs: safePauseMs })
+    const sceneDurations = {}
+    for (const f of results) {
+      const sKey = `IMG_${String(f.scene).padStart(3, '0')}`
+      const durMs = f.effectiveDurationMs || f.durationMs || 0
+      sceneDurations[sKey] = Number((durMs / 1000).toFixed(3))
+    }
+    const telemetryPayload = {
+      franchiseId,
+      episodeId,
+      voiceId: voice,
+      voice,
+      totalSeconds,
+      totalDurationSeconds: Number((globalTimeMs / 1000).toFixed(3)),
+      formattedDuration,
+      trackCount: results.length,
+      generatedCount: results.length,
+      scenePauseMs: safePauseMs,
+      actualPauseMs,
+      narrativeHash,
+      measuredAt: new Date().toISOString(),
+      sceneDurations
+    }
     try {
-      await fs.writeFile(telemetryPath, JSON.stringify({
-        totalSeconds,
-        formattedDuration,
-        trackCount: results.length,
-        voice,
-        scenePauseMs: safePauseMs,
-        actualPauseMs,
-        narrativeHash,
-        measuredAt: new Date().toISOString()
-      }, null, 2), 'utf-8')
+      await fs.writeFile(telemetryPath, JSON.stringify(telemetryPayload, null, 2), 'utf-8')
+      await fs.writeFile(path.join(epPath, 'audio_telemetry.json'), JSON.stringify(telemetryPayload, null, 2), 'utf-8')
     } catch (e) {}
 
     this.updateStatus(franchiseId, episodeId, {

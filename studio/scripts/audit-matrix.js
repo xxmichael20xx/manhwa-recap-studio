@@ -367,7 +367,7 @@ for (const m of sceneBlocks) {
   }
   prevZoneForPingPong = sceneZone
   const zoneObj = zones[sceneZone] || Object.values(zones).find(z => z.id?.toLowerCase() === sceneZone)
-  if (zoneObj && /^(?:night_floodlit|night_celestial|subterranean_sconce)$/i.test(zoneObj.lighting || '') && /illuminated by bright morning sunlight/i.test(promptText)) {
+  if (zoneObj && /^(?:night_[a-z0-9_]+|subterranean_sconce)$/i.test(zoneObj.lighting || '') && /(?:illuminated by bright morning sunlight|illuminated by bright natural daylight)/i.test(promptText)) {
     c11Fails.push(`${sId} (nocturnal/subterranean zone "${sceneZone}" conflicts with daylight prompt)`)
   }
 

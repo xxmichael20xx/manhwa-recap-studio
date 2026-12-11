@@ -107,7 +107,7 @@ app.get('/api/franchises', async (req, res) => {
 const handleStitchMasterOmnibus = async (req, res) => {
   try {
     const { franchiseId } = req.params
-    const { masterFilePaths = [], outputFilename, selectedEpisodes = [], compileEpisodes = false, freshCompile = false, actNumber = null } = req.body || {}
+    const { masterFilePaths = [], outputFilename, selectedEpisodes = [], compileEpisodes = false, freshCompile = false, actNumber = null, enableSfx = false, enableImpactMotion = false, scenePauseMs = undefined } = req.body || {}
     if (req.setTimeout) req.setTimeout(1800000)
     if (res.setTimeout) res.setTimeout(1800000)
     const result = await VideoService.stitchMasterOmnibus(franchiseId, masterFilePaths, outputFilename, {
@@ -115,7 +115,10 @@ const handleStitchMasterOmnibus = async (req, res) => {
       compileEpisodes: compileEpisodes === true,
       freshCompile: freshCompile === true,
       skipExisting: freshCompile !== true,
-      actNumber
+      actNumber,
+      enableSfx: enableSfx === true,
+      enableImpactMotion: enableImpactMotion === true,
+      scenePauseMs
     })
     res.json(result)
   } catch (err) {
@@ -611,8 +614,8 @@ app.post('/api/episodes/:franchiseId/:episodeId/generate-prompts', async (req, r
 app.post('/api/episodes/:franchiseId/:episodeId/generate-tts', async (req, res) => {
   try {
     const { franchiseId, episodeId } = req.params
-    const { voice, force, batchIndex } = req.body || {}
-    const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, { force, batchIndex })
+    const { voice, force, batchIndex, scenePauseMs } = req.body || {}
+    const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, { force, batchIndex, scenePauseMs })
     res.json(result)
   } catch (err) {
     res.status(500).json({ error: err.message })

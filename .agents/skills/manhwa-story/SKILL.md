@@ -20,8 +20,8 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
 6. **Dynamic Pulse Pacing Standard (Anti-Stagnation Law):**
    - **Dynamic Episode & Act Sizing (Zero Fixed Tiers):** Choose episode length dynamically in 24-scene batches (`small`, `medium`, `large`, or extended) based purely on what the story needs—shorter when a beat is tight, longer when a climax or multi-turn arc needs room—without ever rushing or padding to hit a fixed tier or asking the operator for scene counts. Never retroactively rewrite completed episodes.
    - **Target Tripartite Ratio:** 40% High-Stakes Action / 35% Forward-Moving Dialogue / 20% Active In-Transit World-Building / 5% Climax Delivery.
-   - **The 8-to-10 Scene Ceiling:** Strictly ban consecutive static dialogue or exposition exceeding 10 panels without an action beat or scene change.
-   - **3-Phase Action Engine:** Major fights must feature Probe -> Escalation -> Decisive Spellcraft Strike (18–26 scenes total). Cap spectator reaction echo at 1–2 sharp panels.
+   - **The 8-to-10 Scene Ceiling (`classic_runic`) / 4-Scene Cap (`storyteller_velocity`):** Strictly ban consecutive static dialogue or exposition exceeding 10 panels (`classic_runic`) or `4` consecutive non-combat exposition panels (`storyteller_velocity`, Section E) without an action beat, payoff, or scene change.
+   - **3-Phase Action Engine:** Major boss fights follow Probe -> Escalation -> Decisive Strike (`18–26` scenes total; under `storyteller_velocity`, crisp `3–6` scene breezy monster-farming/skill-harvest sweeps are permitted between bosses). Cap spectator reaction echo at **max 1 sharp plate per beat** (`D-03`).
 7. **Institutional Realism & Context-Aware Crowds:** Ground media blackouts and treaties; weave peer whispers in public spaces while keeping private sanctuaries isolated.
 8. **5 Slow-Burn Realism Laws:** (a) Active in-transit craft step-by-step realism; (b) Sentient companion/spirit co-pilot where established by `Series_Bible.md` (zero real-world IP mentions); (c) Child Vessel Awakening Fever (Safe Mode 10% throttle + Live-Observation Affinity Gate); (d) Credible Artisan Family Lineage + honest past-life confession; (e) Strict Tech-Tree Chronology (water filtration/soap/masonry in Arc I before gears/electricity in Arcs III–IV).
 9. **The Combat Enclosure & Action Immersion Law (Zero Mid-Battle Errands & Prop Flickering Invariant):**
@@ -35,7 +35,7 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
 1. **Zero 1,000-Year Brain-Dead Civilizations:** Ancient mages never fail basic physics; ground mundane-object victories strictly in the protagonist's unique numerical enhancement engine.
 2. **Credible Motive & Anti-Trauma-Dump:** Elites never reveal state secrets to commoners without a calculated sting, probe, or coercion.
 3. **Anti-Deus-Ex-Machina Admin Gate:** Ancient hypervisors never hand over root access; the MC must earn access via exploit deduction or reverse-engineering.
-4. **Open Talent, Solo Grinding & Immediate Causal/Failure Lore:** The MC operates openly without hiding powers, grinds/levels solo by default (rare justified alliances only), and every newly deployed government/guild system or rejected/failed talent test MUST receive an immediate (or near-immediate) logical explanation of *how* and *why* it occurred.
+4. **Open Talent, Solo Grinding & Immediate Causal/Failure Lore:** The MC never fakes weakness to bait noble insults, grinds/levels solo by default (rare justified alliances only), and every newly deployed government/guild system or rejected/failed talent test MUST receive an immediate (or near-immediate) logical explanation of *how* and *why* it occurred. *(Note: Series-Bible-sanctioned passive stealth/concealment mechanics—such as Appraisal-invisible bloodlines where the MC still operates at full lethality without playing helpless—are explicitly permitted.)*
 5. **Active External Ticking Clock:** Establish an inescapable crisis (90-day entropy crash, blood-core siege) proving why the MC cannot walk away.
 
 ## 4. Spoken-Prose Sanitization, 1:1 Tagging & Edge-TTS Synthesis
@@ -43,13 +43,13 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
    - **Natural YouTube Recap Storytelling (Zero Prompt-DNA Bleed):** Spoken prose MUST read like a brisk, natural human narrator—NEVER an image prompt. Strictly forbid visual-DNA filler (`bare`, `ungloved`, `white-gloved`, hairline/eye/coat-hem descriptions, lighting reflections) and robotic full database titles (`Church Saboteur Envoy`, `Vaelgard Silver Training Rapier`, `Academy Dueling Amphitheater`) in spoken lines/dialogue; use natural short nouns (`"his rapier"`, `"the envoy"`, `"Malakor"`, `"the arena"`).
    - **Zero Step-by-Step Over-Explanation:** Cut unnecessary play-by-play padding and after-beat inner monologues explaining what the viewer already sees or why a basic move worked. Keep narration direct, causal, and free of repetitive filler adverbs (`cleanly`, `calmly`, `quietly`, `smoothly`).
    - **Plain-English Everyday Narration (Grade-6/8 Clarity):** Write for an average YouTube viewer, not a textbook. Replace dense, formal, or scientific words (*reservoir, volatile, calibration, amplitude, harmonic, telemetry, structural constant, clerical archiving*) with punchy everyday English (*hidden power, test orb, magic shield, 8x boost, desk job*).
-   - **10-Second Setup -> Instant Awakening -> Brief Lore Hook (Zero 30s+ Lore Dumps):** Limit the opening setup (`0:00–0:10`, 1–2 cuts) strictly to what is happening *right now* (zero ancient history). Cut straight to the instant-touch Awakening (`0:10–0:20`), give a brief 1–2 line plain-English lore explanation (`0:20–0:30`), and dive straight into live action—drip deeper world-building only when triggered by live events.
+   - **10-Second Setup -> Instant Awakening -> Brief Lore Hook (`classic_runic`) / Opt-In `EP01` Cold-Open (`storyteller_velocity`):** On `classic_runic` series (and all `EP02+`), limit the opening setup (`0:00–0:10`, 1–2 cuts) strictly to what is happening *right now* (zero ancient history). On **`EP01` ONLY** of a `storyteller_velocity` series, an opt-in `2–3` scene (`15–25s`) premise-and-cheat cold-open hook is permitted before cutting straight into Minute 1 live survival (Section E).
    - **Zero `@` Tokens in Script:** Never write `@` or `@{...}` in `01_Episode_Script.md` or `<narrative_sync>` (TTS reads `@` as *"at"*). Use natural spoken names/pronouns.
    - **Zero Trademarks, LaTeX/Math Operators, Meta-Jargon, or Clinical Technobabble:** Ban real-world brands (*"Solo Leveling"*, *"Glock"*), raw math (`<=`, `+3`, `$...$`), engine terms (*"Invariant"*, *"Batch"*), broadcast breaks (*"Episode 1"*, *"Next week"*), and dry textbook physics/engineering jargon (*"kinetic force"*, *"vectors"*, *"telemetry"*, *"cellular lattice"*, *"calibration"*). Spoken voiceovers must use visceral, punchy, natural sensory language.
    - **Prompt-Safe Lexicon & Continuous Weapon Tracking:** Use high-fantasy terms (`thermal spring basin`, `botanical cleansing bar`, `mana crystal dust`) over policy-triggering domestic terms (`hot bath`, `soap`, `white powder`). Explicitly track drawn/sheathed/shattered weapon states and fixed debris coordinates across consecutive sentences.
    - **Punchy HUDs (<12 words), Sharp Tactical Comebacks (zero nonchalant/deadpan clichés), Ticking-Clock Cliffhangers (final 30–45s), & Viral Shorts Tags (`<!-- CLIMAX_START/END -->`, `<!-- SHORT_EARLY_START/END -->`).**
 2. **Strict 1:1 Clause-to-Plate Tagging (`[IMG_XXX]`) & V2.0 Inline Staging Headers:**
-   - Place `[IMG_XXX]` (only on narrative lines, never in headers) immediately before the exact spoken clause where that visual action begins (1–2 sentences, 15–30 words, max 8.0s hold). Split compound multi-action sentences into separate `[IMG_XXX]` clauses so actions never bleed across cuts.
+   - Place `[IMG_XXX]` (only on narrative lines, never in headers) immediately before the exact spoken clause where that visual action begins, matching the franchise's active `pacing_profile` (`classic_runic`: `~38–40w / ~15s`; `storyteller_velocity`: `2–3` crisp sentences, `26–28w / ~10.8s`, ceiling `34w / <= 15.5s` post-TTS; legacy `9:16`: per `franchise.json`). Split compound multi-action sentences into separate `[IMG_XXX]` clauses so actions never bleed across cuts.
    - **V2.0 Staging Header Invariant & Explicit Prop Ownership:** Directly underneath (or inline with) each `[IMG_XXX]`, embed a non-spoken staging header using HTML comment syntax (100% ignored by Edge-TTS audio synthesis):
      `[IMG_XXX] <!-- ZONE: [zone_id] | STAGE: [establishing|solo|entrance|interaction|combat|prop] | ACTOR: @{Name} | CAST: [@{Name1}, ...]| PROPS: [@{Prop} or @{Owner}:@{Prop}, ...]| TECH_STAGE: [ep01_stage1|ep02_stage2|arc3_stage3]| PLAN_TALK: [true|false] -->`
      - **Explicit Prop Ownership Syntax:** In multi-character scenes (`CAST.length >= 2`), any handheld prop that does NOT have a single fixed `owner` in `vault/entities.json` (or `held_weapon` in `state_events.jsonl`) MUST use explicit inline ownership syntax `@{Owner}:@{Prop}` inside `PROPS: [...]` (e.g., `PROPS: [@{Ronan Hale}:@{Arcane Fang Twin Daggers}, @{Gideon Sterling}:@{Aegis Tortoise Bulwark Ring}]`). `compile-matrix.js` fails fast on unowned multi-cast handheld props.
@@ -59,6 +59,8 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
        - `STAGE: solo`: Exactly 1 character in `CAST`.
        - `STAGE: interaction`: 2 or more characters in `CAST`.
        - `STAGE: entrance`: Character physically arriving/stepping into the zone for the first time in this scene.
+       - `STAGE: combat`: Active kinetic battle, spellcast, strike, parry, or hostile boss/monster clash.
+       - `STAGE: prop`: Unpopulated inanimate relic/weapon/artifact still-life showcase (`CAST: []`, Gate G37).
      - **CAST Isolation Law:** Characters merely mentioned inside spoken dialogue quotes (`"..."`) MUST be excluded from `CAST` to prevent dialogue teleportation.
      - **Protagonist Visual Anchor Law:** During spectator reactions immediately following a major feat, stage the protagonist in `CAST` and `<action_layer>` (e.g. composed in the foreground) rather than cutting away to isolated strings of solo spectator cuts where the protagonist vanishes.
      - **PLAN_TALK Guard:** Set `PLAN_TALK: true` when characters discuss future unbuilt blueprints or inventions.
@@ -120,7 +122,7 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
 4. **The "Open-Wound" Episode Ending (`D-05`):**
    - Episodes are banned from ending on loot counting, stat screens, or the MC walking away smiling.
    - The final `4–6` `[IMG_XXX]` plates must introduce a **new, unresolved threat, betrayal, or ticking clock** triggered directly by the MC's actions in this episode.
-   - Keep `STAGE: [establishing|solo|entrance|interaction|prop]` intact for `G31` compatibility, and tag the closing threat plate with:
+   - Keep `STAGE: [establishing|solo|entrance|interaction|combat|prop]` intact for `G31` compatibility, and tag the closing threat plate with:
      `<!-- BEAT: HOOK_THREAT | DAMAGE_STATE: ... -->`
 
 5. **Single-Keyframe Action Lock & `DAMAGE_STATE` Tracking (`D-08`):**
@@ -130,3 +132,24 @@ description: Senior Manhwa Lore Auditor & Lead Script Doctor. Enforces 100% Seri
      - **Plate B:** Point of Impact
      - **Plate C:** Physical Aftermath / Displacement
    - **Persistent `DAMAGE_STATE` Field:** Add `<!-- BEAT: [PROBE|ESCALATION|DECISIVE_STRIKE|REACTION|HOOK_THREAT] | DAMAGE_STATE: ... -->` on every combat/threat plate to carry forward broken terrain, torn gear, wounds, and displaced weapons until the `ZONE` changes or a heal/repair beat occurs.
+
+---
+
+## Section E: `storyteller_velocity` Profile (Opt-In Only — Unlaunched `Series 12/13` & Future `Series 15+`)
+
+> **Activation Gate:** Apply Section E **ONLY** when `franchise.json` sets `"pacing_profile": "storyteller_velocity"`. Existing active series (`Series_04`, `Series_10`, `Series_11`, `Series_14`) omit this flag and remain 100% on `"classic_runic"` rules above.
+
+1. **Locked Beat Speed + Organic `5–6` Ep Act Floor (`>= 120m`):**
+   - Keep **beat speed consistent** across every scene: **`26–28` spoken words per scene** (hard ceiling **`34` words** -> `<= 13.5s` including `350ms` `--scene-pause 350`; target **`~10.8s`** avg beat at `155 WPM`). Split every scene into 2–3 crisp, rhythmic spoken sentences (`<= 18–22w` per sentence).
+   - Flex **episode length organically** in 24-scene batches (`120` tight setup, `144` standard, `168` boss finale) across **`5–6` episodes per Act** (`~125–135 mins` compiled Act, guaranteeing the `120m` / 2h+ YouTube floor without filler padding).
+2. **Conversational Recap Storyteller Voice (Manhwa Enjoyer Benchmark):**
+   - Narrate like an engaged, fast-moving human storyteller recapping an addictive webtoon — never like formal fantasy prose or movie stage blocking.
+   - Ban multi-title cast roll calls in one breath (e.g., never list 3–4 full titles like *"Archscholar X, Lady Y, and Magister Z hold their ground"*), ban formal treaty/legal exposition walls, and lead each scene with the active conflict, reaction, or clever twist.
+3. **3–5 Minute Micro-Payoff Loop (`Every 15–20 Scenes`):**
+   - Every `15–20` scenes (`~3–4 mins`) MUST land a concrete audience payoff: a stolen skill, a clever cheat exploit, an arrogant rival humiliated, a stat/tier breakthrough, or a decisive plot reversal.
+   - Compress non-combat politics, travel, or world lore to `<= 4` consecutive scenes before returning to live stakes.
+4. **Opt-In `EP01` Premise Cold-Open (`15–25s`, `2–3` Scenes Only):**
+   - On **`EP01` ONLY** of a `storyteller_velocity` franchise, you may open with a crisp `2–3` scene (`~20s`) premise-and-cheat hook teasing the protagonist's absurd disadvantage and broken system loop before cutting straight into Minute 1 survival. `EP02+` remain strictly linear chronological continuations.
+5. **Breezy Progression vs. Boss-Scoped `COST_PAID`:**
+   - Keep `COST_PAID` (`D-04`) strictly mandatory before every `BEAT: DECISIVE_STRIKE` against **named bosses, named rivals, or faction leaders** (preventing AI-slop effortless wins).
+   - Allow snappy **`3–6` scene** breezy monster-farming, dungeon-clearing, or skill-harvest sequences between major boss confrontations without forcing artificial 20-scene tactical bleeds on fodder mobs.

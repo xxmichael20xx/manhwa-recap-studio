@@ -2,7 +2,7 @@
 ## Studio Engine Standard — Multi-Franchise Economy & Progression Scaling
 
 > **Location:** `00_Engine/05_Universal_Arithmetic_and_Economy_Codex.md`  
-> **Status:** Universal Engine Standard (Inherited by all Studio Series)
+> **Status:** Universal Default Baseline (Inherited unless explicitly overridden by a franchise's `Series_Bible.md`, e.g., Series 12 Chrono Economy or Series 13 Base-100 Soul Essence)
 
 ---
 
