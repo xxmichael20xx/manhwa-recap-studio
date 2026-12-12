@@ -20,23 +20,67 @@ Modes:
 
 import argparse
 import glob
+import io
 import json
 import os
 import re
+import subprocess
 import sys
 from PIL import Image, ImageDraw, ImageFont
 
 
+VIDEO_EXTS = (".mp4", ".webm", ".mov")
+
+
+def is_video_file(fp):
+    return os.path.splitext(fp)[1].lower() in VIDEO_EXTS
+
+
+def load_scene_pil_image(fp):
+    if not is_video_file(fp):
+        return Image.open(fp).convert("RGB")
+    # Extract a crisp representative frame via FFmpeg for action video scenes
+    proc = subprocess.run(
+        ["ffmpeg", "-v", "error", "-ss", "0.5", "-i", fp, "-frames:v", "1", "-f", "image2pipe", "-vcodec", "png", "-"],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        timeout=15,
+    )
+    if proc.returncode != 0 or not proc.stdout:
+        proc = subprocess.run(
+            ["ffmpeg", "-v", "error", "-i", fp, "-frames:v", "1", "-f", "image2pipe", "-vcodec", "png", "-"],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            timeout=15,
+        )
+    return Image.open(io.BytesIO(proc.stdout)).convert("RGB")
+
+
 def find_scene_files(src_dir):
-    patterns = ("*.jpg", "*.jpeg", "*.png", "*.webp")
-    found = []
-    for pat in patterns:
-        found.extend(glob.glob(os.path.join(src_dir, pat)))
-    indexed = []
-    for fp in found:
-        m = re.search(r"IMG_(\d+)", os.path.basename(fp), re.IGNORECASE)
-        if m:
-            indexed.append((int(m.group(1)), f"IMG_{int(m.group(1)):03d}", fp))
+    img_patterns = ("*.jpg", "*.jpeg", "*.png", "*.webp")
+    vid_patterns = ("*.mp4", "*.webm", "*.mov")
+    by_num = {}
+
+    for pat in img_patterns:
+        for fp in glob.glob(os.path.join(src_dir, pat)):
+            m = re.search(r"IMG_(\d+)", os.path.basename(fp), re.IGNORECASE)
+            if m:
+                num = int(m.group(1))
+                by_num[num] = (num, f"IMG_{num:03d}", fp)
+
+    # Prefer native action video clips in images/ or sibling clips/
+    search_vid_dirs = [src_dir, os.path.join(os.path.dirname(os.path.normpath(src_dir)), "clips")]
+    for vdir in search_vid_dirs:
+        if not os.path.isdir(vdir):
+            continue
+        for pat in vid_patterns:
+            for fp in glob.glob(os.path.join(vdir, pat)):
+                m = re.search(r"IMG_(\d+)", os.path.basename(fp), re.IGNORECASE)
+                if m:
+                    num = int(m.group(1))
+                    by_num[num] = (num, f"IMG_{num:03d}", fp)
+
+    indexed = list(by_num.values())
     indexed.sort(key=lambda t: t[0])
     return indexed
 
@@ -79,12 +123,16 @@ def build_sheets(src_dir, out_dir, prefix="sheet_B", cols=3, rows=4, tw=640, th=
             x = pad + c * (tw + pad)
             y = pad + r * (th + pad)
             try:
-                im = Image.open(fp).convert("RGB").resize((tw, th), Image.Resampling.LANCZOS)
+                im = load_scene_pil_image(fp).resize((tw, th), Image.Resampling.LANCZOS)
                 canvas.paste(im, (x, y))
             except Exception:
                 draw.rectangle([x, y, x + tw, y + th], fill=(80, 20, 20))
-            draw.rectangle([x + 4, y + 4, x + 98, y + 28], fill=(0, 0, 0))
-            draw.text((x + 10, y + 7), label, fill=(255, 240, 80), font=font)
+            if is_video_file(fp):
+                draw.rectangle([x + 4, y + 4, x + 150, y + 28], fill=(16, 110, 65))
+                draw.text((x + 10, y + 7), f"{label} [VID]", fill=(255, 255, 255), font=font)
+            else:
+                draw.rectangle([x + 4, y + 4, x + 98, y + 28], fill=(0, 0, 0))
+                draw.text((x + 10, y + 7), label, fill=(255, 240, 80), font=font)
 
         num = (sheet_idx // per_sheet) + 1
         out_path = os.path.join(out_dir, f"{prefix}{num:02d}.jpg")
@@ -115,7 +163,7 @@ def annotate_issues(src_dir, out_dir, issues_path):
             print(f"[WARN] Source image not found for {img_id}", file=sys.stderr)
             continue
 
-        im = Image.open(fp).convert("RGB")
+        im = load_scene_pil_image(fp)
         w, h = im.size
         draw = ImageDraw.Draw(im)
         stroke = max(6, int(min(w, h) * 0.009))

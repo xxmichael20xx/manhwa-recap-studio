@@ -272,8 +272,8 @@ for (let i = 0; i < sceneTags.length; i++) {
 if (duplicateTags.length > 0) issues.sceneTags.push({ type: 'duplicates', tags: duplicateTags })
 if (gaps.length > 0) issues.sceneTags.push({ type: 'sequence_gaps', gaps: gaps.slice(0, 5) })
 
-// 3. Check V2.0 Inline Staging Headers
-const headerRegex = /<!--\s*ZONE:\s*([^|]+?)\s*\|\s*STAGE:\s*([^|]+?)\s*\|\s*ACTOR:\s*([^|]+?)\s*\|\s*CAST:\s*\[([^\]]*)\]\s*\|\s*PROPS:\s*\[([^\]]*)\](?:\s*\|\s*TECH_STAGE:\s*([^|]+?))?(?:\s*\|\s*PLAN_TALK:\s*([^>]+?))?\s*-->/i
+// 3. Check V2.0 Inline Staging Headers (supports optional TECH_STAGE, PLAN_TALK, and VOICE: SYSTEM)
+const headerRegex = /<!--\s*ZONE:\s*([^|]+?)\s*\|\s*STAGE:\s*([^|]+?)\s*\|\s*ACTOR:\s*([^|]+?)\s*\|\s*CAST:\s*\[([^\]]*)\]\s*\|\s*PROPS:\s*\[([^\]]*)\](?:\s*\|\s*TECH_STAGE:\s*([^|>]+?))?(?:\s*\|\s*PLAN_TALK:\s*([^|>]+?))?(?:\s*\|\s*VOICE:\s*([^|>]+?))?\s*-->/i
 
 const clauses = []
 const clauseSplitRegex = /(?:^|\n)\s*\[(IMG_\d+)\]\s*([\s\S]*?)(?=(?:\n\s*\[IMG_\d+\]|$))/gi

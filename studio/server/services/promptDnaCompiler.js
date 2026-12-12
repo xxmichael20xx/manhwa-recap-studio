@@ -230,6 +230,7 @@ export class PromptDnaCompiler {
         .replace(/\*\*(?:Runtime|Word Count|Visual Plates):\*\*.*$/gm, '')
         .replace(/```[\s\S]*?```/g, '')
         .replace(/<!--[\s\S]*?-->/g, '')
+        .replace(/\[\/?SYSTEM\]\s*:?\s*/gi, '')
         .replace(/\[END OF .*?\]/gi, '')
         .replace(/---+/g, '')
         .trim()

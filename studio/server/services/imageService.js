@@ -38,9 +38,13 @@ export class ImageService {
   }
 
   /**
-   * Resolves the best matching physical image file on disk for a given scene tag,
-   * supporting underscores, non-underscores, zero-padding, lowercase, PNG, JPG, JPEG, and WEBP.
+   * Resolves the best matching physical media file on disk for a given scene tag,
+   * preferring native action video clips (MP4, WEBM, MOV) and falling back to PNG, JPG, JPEG, WEBP.
    */
+  static isVideoFilename(filename) {
+    return /\.(mp4|webm|mov)$/i.test(String(filename || ''))
+  }
+
   static resolveImageFilename(tag, existingFiles) {
     if (!tag || !Array.isArray(existingFiles) || existingFiles.length === 0) return null
     const numMatch = tag.match(/\d+/)
@@ -49,6 +53,14 @@ export class ImageService {
     const numStr = String(num)
     const padded = numStr.padStart(3, '0')
     const candidates = [
+      `IMG_${padded}.mp4`,
+      `IMG_${padded}.webm`,
+      `IMG_${padded}.mov`,
+      `IMG${padded}.mp4`,
+      `IMG${padded}.webm`,
+      `IMG${padded}.mov`,
+      `IMG_${numStr}.mp4`,
+      `IMG${numStr}.mp4`,
       `IMG_${padded}.jpg`,
       `IMG_${padded}.png`,
       `IMG_${padded}.jpeg`,
@@ -68,7 +80,11 @@ export class ImageService {
       if (idx !== -1) return existingFiles[idx]
     }
 
-    // Fallback: match prefix if browser or downloader appended timestamps (e.g. IMG_025.jpg_20261019215929.jpg or IMG_025 (1).jpg)
+    // Fallback: match prefix if browser or downloader appended timestamps (e.g. IMG_025.mp4 or IMG_025 (1).jpg)
+    const regexVidPattern = new RegExp(`^IMG_?0*${num}(?:[._-].*)?\\.(mp4|webm|mov)$`, 'i')
+    const regexVidMatch = existingFiles.find(f => regexVidPattern.test(f))
+    if (regexVidMatch) return regexVidMatch
+
     const regexPattern = new RegExp(`^IMG_?0*${num}(?:[._-].*)?\\.(jpg|jpeg|png|webp)$`, 'i')
     const regexMatch = existingFiles.find(f => regexPattern.test(f))
     if (regexMatch) return regexMatch
@@ -92,15 +108,30 @@ export class ImageService {
     }
 
     const imagesDir = this.getImagesDir(franchiseId, episodeId)
+    const clipsDir = path.join(epPath, 'clips')
     await fs.mkdir(imagesDir, { recursive: true })
 
     let existingImages = []
     const imageStatsMap = new Map()
     try {
-      existingImages = await fs.readdir(imagesDir)
-      await Promise.all(existingImages.map(async (filename) => {
+      const imgDirFiles = await fs.readdir(imagesDir)
+      const clipDirFiles = fsSync.existsSync(clipsDir)
+        ? (await fs.readdir(clipsDir)).filter(f => this.isVideoFilename(f))
+        : []
+      existingImages = [...new Set([...clipDirFiles, ...imgDirFiles])]
+      await Promise.all(imgDirFiles.map(async (filename) => {
         try {
           const st = await fs.stat(path.join(imagesDir, filename))
+          imageStatsMap.set(filename.toLowerCase(), {
+            mtime: st.mtime.toISOString(),
+            mtimeMs: st.mtimeMs,
+            size: st.size
+          })
+        } catch (_) {}
+      }))
+      await Promise.all(clipDirFiles.map(async (filename) => {
+        try {
+          const st = await fs.stat(path.join(clipsDir, filename))
           imageStatsMap.set(filename.toLowerCase(), {
             mtime: st.mtime.toISOString(),
             mtimeMs: st.mtimeMs,
@@ -135,6 +166,7 @@ export class ImageService {
         const matchedFilename = this.resolveImageFilename(tag, existingImages)
         const hasImage = Boolean(matchedFilename)
         const filename = matchedFilename || `${tag}.jpg`
+        const isVideo = hasImage && this.isVideoFilename(filename)
         const imgStat = matchedFilename ? imageStatsMap.get(matchedFilename.toLowerCase()) : null
 
         const mtime = imgStat ? imgStat.mtime : null
@@ -161,6 +193,8 @@ export class ImageService {
           description,
           prompt,
           hasImage,
+          isVideo,
+          mediaType: isVideo ? 'video' : 'image',
           url: hasImage ? `/api/episodes/${franchiseId}/${episodeId}/images/${filename}` : null,
           mtime,
           mtimeMs,
@@ -201,6 +235,7 @@ export class ImageService {
         const matchedFilename = this.resolveImageFilename(tag, existingImages)
         const hasImage = Boolean(matchedFilename)
         const filename = matchedFilename || `${tag}.jpg`
+        const isVideo = hasImage && this.isVideoFilename(filename)
         const imgStat = matchedFilename ? imageStatsMap.get(matchedFilename.toLowerCase()) : null
 
         const mtime = imgStat ? imgStat.mtime : null
@@ -225,6 +260,8 @@ export class ImageService {
           description: `${layoutOrDesc} • ${anchor}`,
           prompt,
           hasImage,
+          isVideo,
+          mediaType: isVideo ? 'video' : 'image',
           url: hasImage ? `/api/episodes/${franchiseId}/${episodeId}/images/${filename}` : null,
           mtime,
           mtimeMs,
@@ -248,6 +285,7 @@ export class ImageService {
         const matchedFilename = this.resolveImageFilename(tag, existingImages)
         const hasImage = Boolean(matchedFilename)
         const filename = matchedFilename || `${tag}.jpg`
+        const isVideo = hasImage && this.isVideoFilename(filename)
         const imgStat = matchedFilename ? imageStatsMap.get(matchedFilename.toLowerCase()) : null
 
         const mtime = imgStat ? imgStat.mtime : null
@@ -272,6 +310,8 @@ export class ImageService {
           description,
           prompt,
           hasImage,
+          isVideo,
+          mediaType: isVideo ? 'video' : 'image',
           url: hasImage ? `/api/episodes/${franchiseId}/${episodeId}/images/${filename}` : null,
           mtime,
           mtimeMs,
@@ -626,17 +666,17 @@ export class ImageService {
     const zip = new AdmZip(buffer)
     const zipEntries = zip.getEntries()
 
-    // Filter valid image files, ignore OS meta / hidden files
+    // Filter valid image and action-video files, ignore OS meta / hidden files
     const imageEntries = zipEntries.filter(entry => {
       if (entry.isDirectory) return false
       const name = entry.entryName.toLowerCase()
       if (name.includes('__macosx') || name.startsWith('.') || path.basename(name).startsWith('.')) return false
-      return /\.(png|jpe?g|webp)$/i.test(name)
+      return /\.(png|jpe?g|webp|mp4|webm|mov)$/i.test(name)
     })
 
     if (imageEntries.length === 0) {
-      ActivityLogService.warn('visuals', 'ZIP Archive Empty', `No valid image files found in ${originalFilename}.`, { filename: originalFilename }, franchiseId, episodeId)
-      throw new Error('No valid image files (PNG, JPG, WEBP) found inside ZIP archive.')
+      ActivityLogService.warn('visuals', 'ZIP Archive Empty', `No valid image or video files found in ${originalFilename}.`, { filename: originalFilename }, franchiseId, episodeId)
+      throw new Error('No valid image or video files (PNG, JPG, WEBP, MP4, WEBM, MOV) found inside ZIP archive.')
     }
 
     // Sort entries naturally
@@ -663,15 +703,17 @@ export class ImageService {
 
     for (const m of mappings) {
       const targetTag = m.scene.tag
-      const extMatch = m.file.name.match(/\.(png|jpe?g|webp)$/i)
+      const extMatch = m.file.name.match(/\.(png|jpe?g|webp|mp4|webm|mov)$/i)
       const ext = extMatch ? (extMatch[1].toLowerCase() === 'jpeg' ? 'jpg' : extMatch[1].toLowerCase()) : 'jpg'
+      const isVideo = this.isVideoFilename(`.${ext}`)
       const filename = `${targetTag}.${ext}`
       const targetPath = path.join(imagesDir, filename)
       const data = m.file.getData()
       await fs.writeFile(targetPath, data)
 
-      // Clean up alternate extensions to prevent ghost plate masking
-      const allExts = ['jpg', 'jpeg', 'png', 'webp']
+      // Clean up conflicting image/video extensions across images/ and clips/ to prevent ghost shadowing
+      const epClipsDir = path.join(imagesDir, '..', 'clips')
+      const allExts = ['jpg', 'jpeg', 'png', 'webp', 'mp4', 'webm', 'mov']
       for (const altExt of allExts) {
         if (altExt !== ext) {
           const altPath = path.join(imagesDir, `${targetTag}.${altExt}`)
@@ -681,27 +723,39 @@ export class ImageService {
             }
           } catch (_) {}
         }
+        const staleClipPath = path.join(epClipsDir, `${targetTag}.${altExt}`)
+        try {
+          if (fsSync.existsSync(staleClipPath)) {
+            await fs.unlink(staleClipPath)
+          }
+        } catch (_) {}
       }
 
-      // Automatically verify and sanitize image against Studio Quality / Anti-Clutter Criteria
+      // Automatically verify and sanitize still images (skip image-crop QA on native action videos)
       let qaReport = null
-      try {
-        qaReport = await VisualQaService.verifyImage(targetPath, { autoFix: true, backupDir })
-      } catch (err) {
-        console.warn(`[VisualQA] Verification error on ${targetTag}:`, err.message)
+      if (isVideo) {
+        qaReport = { passed: true, skippedForVideo: true, mediaType: 'video' }
+      } else {
+        try {
+          qaReport = await VisualQaService.verifyImage(targetPath, { autoFix: true, backupDir })
+        } catch (err) {
+          console.warn(`[VisualQA] Verification error on ${targetTag}:`, err.message)
+        }
       }
 
       extracted.push({
         tag: targetTag,
         sourceName: m.file.name,
-        savedAs: `${targetTag}.jpg`,
+        savedAs: filename,
+        mediaType: isVideo ? 'video' : 'image',
+        isVideo,
         score: m.score,
         matchSlug: m.slug,
         qa: qaReport
       })
     }
 
-    ActivityLogService.success('visuals', 'ZIP Archive Ingested & QA Verified', `Unpacked, mapped & visual-QA audited ${extracted.length} scene images from "${originalFilename}".`, { count: extracted.length, archiveName: originalFilename }, franchiseId, episodeId)
+    ActivityLogService.success('visuals', 'ZIP Archive Ingested & QA Verified', `Unpacked & auto-assigned ${extracted.length} scene media files from "${originalFilename}".`, { count: extracted.length, archiveName: originalFilename }, franchiseId, episodeId)
 
     return {
       success: true,
@@ -713,8 +767,8 @@ export class ImageService {
 
   static cleanSlug(filename) {
     return filename
-      .replace(/_\d{10,18}(?:_\d+)?\.(jpe?g|png|webp)$/i, '')
-      .replace(/\.(jpe?g|png|webp)$/i, '')
+      .replace(/_\d{10,18}(?:_\d+)?\.(jpe?g|png|webp|mp4|webm|mov)$/i, '')
+      .replace(/\.(jpe?g|png|webp|mp4|webm|mov)$/i, '')
       .toLowerCase()
       .replace(/[._-]/g, ' ')
       .replace(/[^a-z0-9\s]/g, '')
@@ -859,9 +913,14 @@ export class ImageService {
       }
     } catch (_) {}
 
+    const clipsDir = path.join(epPath, 'clips')
     let existingImageFiles = []
     try {
-      existingImageFiles = await fs.readdir(imagesDir)
+      const imgList = await fs.readdir(imagesDir)
+      const clipList = fsSync.existsSync(clipsDir)
+        ? (await fs.readdir(clipsDir)).filter(f => this.isVideoFilename(f))
+        : []
+      existingImageFiles = [...new Set([...clipList, ...imgList])]
     } catch (_) {}
 
     // Extract tags present in script
@@ -889,21 +948,22 @@ export class ImageService {
       const inScript = scriptTags.has(tag)
       const inTts = ttsTags.size > 0 ? ttsTags.has(tag) : null
 
-      // Check physical files on disk
+      // Check physical files on disk (images/ + clips/)
       const foundFile = this.resolveImageFilename(tag, existingImageFiles)
+      const isVideo = Boolean(foundFile && this.isVideoFilename(foundFile))
       let fileSize = 0
       let fileExt = null
       let isHighFidelity = false
 
       if (foundFile) {
-        const full = path.join(imagesDir, foundFile)
+        const full = this.getImagePath(franchiseId, episodeId, foundFile)
         try {
           const stat = fsSync.statSync(full)
           if (stat.size > 0) {
             fileSize = stat.size
             fileExt = path.extname(foundFile).replace('.', '').toLowerCase()
-            // > 60KB typically indicates authentic high-fidelity raster artwork vs lightweight storyboard SVG/placeholder
-            isHighFidelity = stat.size >= 60000
+            // Native action videos and >= 60KB raster plates count as high-fidelity assets
+            isHighFidelity = isVideo || stat.size >= 60000
           }
         } catch (_) {}
       }
@@ -952,6 +1012,8 @@ export class ImageService {
         act: scene.act,
         prompt: scene.prompt,
         hasImage: Boolean(foundFile),
+        isVideo,
+        mediaType: isVideo ? 'video' : 'image',
         filename: foundFile,
         url: foundFile ? `/api/episodes/${franchiseId}/${episodeId}/images/${foundFile}` : null,
         fileSize,
@@ -1112,6 +1174,10 @@ export class ImageService {
   }
 
   static getImagePath(franchiseId, episodeId, filename) {
-    return path.join(this.getImagesDir(franchiseId, episodeId), filename)
+    const imgPath = path.join(this.getImagesDir(franchiseId, episodeId), filename)
+    if (fsSync.existsSync(imgPath)) return imgPath
+    const clipPath = path.join(franchisesDir, franchiseId, episodeId, 'clips', filename)
+    if (fsSync.existsSync(clipPath)) return clipPath
+    return imgPath
   }
 }

@@ -811,24 +811,45 @@ app.get('/api/episodes/:franchiseId/:episodeId/tts-status', (req, res) => {
 })
 
 // Helper to detect extension, sanitize, and clean older conflicting extensions for same tag
-const saveUploadedImage = async (imagesDir, tag, base64Data, franchiseId, episodeId) => {
+const saveUploadedImage = async (imagesDir, tag, base64Data, franchiseId, episodeId, originalFilename = '') => {
   const cleanTag = tag.toUpperCase()
   let ext = 'png'
-  const match = base64Data.match(/^data:image\/([a-zA-Z0-9+]+);base64,/)
-  if (match) {
-    const sub = match[1].toLowerCase()
-    if (sub === 'jpeg' || sub === 'jpg') ext = 'jpg'
-    else if (sub === 'webp') ext = 'webp'
+  let isVideo = false
+  const mimeMatch = base64Data.match(/^data:(image|video)\/([a-zA-Z0-9.+-]+);base64,/i)
+  if (mimeMatch) {
+    const kind = mimeMatch[1].toLowerCase()
+    const sub = mimeMatch[2].toLowerCase()
+    if (kind === 'video') {
+      isVideo = true
+      if (sub.includes('webm')) ext = 'webm'
+      else if (sub.includes('quicktime') || sub.includes('mov')) ext = 'mov'
+      else ext = 'mp4'
+    } else {
+      if (sub === 'jpeg' || sub === 'jpg') ext = 'jpg'
+      else if (sub === 'webp') ext = 'webp'
+      else ext = 'png'
+    }
+  } else if (originalFilename) {
+    const fnExt = path.extname(originalFilename).toLowerCase().replace('.', '')
+    if (['mp4', 'webm', 'mov'].includes(fnExt)) {
+      isVideo = true
+      ext = fnExt
+    } else if (['jpg', 'jpeg', 'png', 'webp'].includes(fnExt)) {
+      ext = fnExt === 'jpeg' ? 'jpg' : fnExt
+    }
   }
 
   const filename = `${cleanTag}.${ext}`
   const targetPath = path.join(imagesDir, filename)
-  const cleanBase64 = base64Data.replace(/^data:image\/\w+;base64,/, '')
+  const cleanBase64 = base64Data.includes(';base64,')
+    ? base64Data.split(';base64,')[1]
+    : base64Data.replace(/^data:[^;]+;base64,/, '')
   const buffer = Buffer.from(cleanBase64, 'base64')
   await fs.promises.writeFile(targetPath, buffer)
 
-  // Remove conflicting alternate extensions to prevent caching / shadowing
-  const allExts = ['jpg', 'jpeg', 'png', 'webp']
+  // Remove conflicting alternate image/video extensions across images/ and clips/ to prevent shadowing
+  const epClipsDir = path.join(imagesDir, '..', 'clips')
+  const allExts = ['jpg', 'jpeg', 'png', 'webp', 'mp4', 'webm', 'mov']
   for (const altExt of allExts) {
     if (altExt !== ext) {
       const altPath = path.join(imagesDir, `${cleanTag}.${altExt}`)
@@ -836,36 +857,46 @@ const saveUploadedImage = async (imagesDir, tag, base64Data, franchiseId, episod
         try { await fs.promises.unlink(altPath) } catch (_) {}
       }
     }
+    const staleClipPath = path.join(epClipsDir, `${cleanTag}.${altExt}`)
+    if (fs.existsSync(staleClipPath)) {
+      try { await fs.promises.unlink(staleClipPath) } catch (_) {}
+    }
   }
 
-  // Automatically run Visual QA & Anti-Clutter Sanitization
+  // Run Visual QA & Anti-Clutter Sanitization on still images only (skip on native action video clips)
   let qaReport = null
-  const backupDir = path.join(imagesDir, '..', 'images_original_backup')
-  try {
-    qaReport = await VisualQaService.verifyImage(targetPath, { autoFix: true, backupDir })
-  } catch (err) {
-    console.warn(`[VisualQA] QA error on ${cleanTag}:`, err.message)
+  if (isVideo) {
+    qaReport = { passed: true, skippedForVideo: true, mediaType: 'video' }
+  } else {
+    const backupDir = path.join(imagesDir, '..', 'images_original_backup')
+    try {
+      qaReport = await VisualQaService.verifyImage(targetPath, { autoFix: true, backupDir })
+    } catch (err) {
+      console.warn(`[VisualQA] QA error on ${cleanTag}:`, err.message)
+    }
   }
 
-  return { filename, url: filename, qa: qaReport }
+  return { filename, url: filename, mediaType: isVideo ? 'video' : 'image', isVideo, qa: qaReport }
 }
 
-// Manual Image Upload / Dropzone (Base64) with Auto Visual-QA Verification
+// Manual Scene Media Upload / Dropzone (Image or Action Video Base64)
 app.post('/api/episodes/:franchiseId/:episodeId/images/upload', async (req, res) => {
   try {
     const { franchiseId, episodeId } = req.params
-    const { tag, base64Data } = req.body
+    const { tag, base64Data, filename: originalFilename } = req.body
     if (!tag || !base64Data) {
       return res.status(400).json({ error: 'tag and base64Data are required.' })
     }
 
     const imagesDir = ImageService.getImagesDir(franchiseId, episodeId)
     await fs.promises.mkdir(imagesDir, { recursive: true })
-    const { filename, qa } = await saveUploadedImage(imagesDir, tag, base64Data, franchiseId, episodeId)
+    const { filename, mediaType, isVideo, qa } = await saveUploadedImage(imagesDir, tag, base64Data, franchiseId, episodeId, originalFilename || '')
 
     res.json({
       success: true,
       filename,
+      mediaType,
+      isVideo,
       url: `/api/episodes/${franchiseId}/${episodeId}/images/${filename}`,
       qa
     })
@@ -874,7 +905,7 @@ app.post('/api/episodes/:franchiseId/:episodeId/images/upload', async (req, res)
   }
 })
 
-// Batch Image Upload (Multiple images at once)
+// Batch Scene Media Upload (Mixed Images & Action Videos at once)
 app.post('/api/episodes/:franchiseId/:episodeId/images/batch-upload', async (req, res) => {
   try {
     const { franchiseId, episodeId } = req.params
@@ -889,8 +920,8 @@ app.post('/api/episodes/:franchiseId/:episodeId/images/batch-upload', async (req
     const uploaded = []
     for (const item of items) {
       if (!item.tag || !item.base64Data) continue
-      const { filename, qa } = await saveUploadedImage(imagesDir, item.tag, item.base64Data, franchiseId, episodeId)
-      uploaded.push({ tag: item.tag.toUpperCase(), filename, qa })
+      const { filename, mediaType, isVideo, qa } = await saveUploadedImage(imagesDir, item.tag, item.base64Data, franchiseId, episodeId, item.filename || '')
+      uploaded.push({ tag: item.tag.toUpperCase(), filename, mediaType, isVideo, qa })
     }
 
     res.json({
@@ -953,6 +984,18 @@ app.post('/api/episodes/:franchiseId/:episodeId/images/clear-batch', async (req,
       }
     }
 
+    const epClipsDir = path.join(imagesDir, '..', 'clips')
+    if (fs.existsSync(epClipsDir)) {
+      const clipFiles = await fs.promises.readdir(epClipsDir)
+      for (const file of clipFiles) {
+        const m = file.match(/^(IMG_\d+)/i)
+        if (m && targetTags.has(m[1].toUpperCase())) {
+          await fs.promises.unlink(path.join(epClipsDir, file))
+          deletedFiles.push(`clips/${file}`)
+        }
+      }
+    }
+
     const remainingFiles = await fs.promises.readdir(imagesDir)
 
     res.json({
@@ -967,18 +1010,24 @@ app.post('/api/episodes/:franchiseId/:episodeId/images/clear-batch', async (req,
   }
 })
 
-// Single Image QA Verification on Demand
+// Single Scene Media QA Verification on Demand (Still Image or Action Video)
 app.post('/api/episodes/:franchiseId/:episodeId/images/verify', async (req, res) => {
   try {
     const { franchiseId, episodeId } = req.params
     const { filename, tag, autoFix } = req.body || {}
-    const targetName = filename || (tag ? `${tag.toUpperCase()}.jpg` : null)
+    const imagesDir = ImageService.getImagesDir(franchiseId, episodeId)
+    const clipsDir = path.join(imagesDir, '..', 'clips')
+    let targetName = filename || null
+    if (!targetName && tag) {
+      const imgList = fs.existsSync(imagesDir) ? await fs.promises.readdir(imagesDir) : []
+      const clipList = fs.existsSync(clipsDir) ? await fs.promises.readdir(clipsDir) : []
+      targetName = ImageService.resolveImageFilename(tag, [...clipList, ...imgList]) || `${tag.toUpperCase()}.jpg`
+    }
     if (!targetName) {
       return res.status(400).json({ error: 'filename or tag is required' })
     }
 
-    const imagesDir = ImageService.getImagesDir(franchiseId, episodeId)
-    const filePath = path.join(imagesDir, targetName)
+    const filePath = ImageService.getImagePath(franchiseId, episodeId, targetName)
     const backupDir = path.join(imagesDir, '..', 'images_original_backup')
 
     const report = await VisualQaService.verifyImage(filePath, { autoFix: Boolean(autoFix), backupDir })
@@ -1064,19 +1113,52 @@ app.post('/api/episodes/:franchiseId/:episodeId/images/upload-zip', async (req, 
   }
 })
 
-// Stream Scene Image (Must be AFTER all specific /images/* sub-routes)
+// Stream Scene Media — Image or Action Video with Range support (Must be AFTER all specific /images/* sub-routes)
 app.get('/api/episodes/:franchiseId/:episodeId/images/:filename', (req, res) => {
   const { franchiseId, episodeId, filename } = req.params
   const filePath = ImageService.getImagePath(franchiseId, episodeId, filename)
 
   if (fs.existsSync(filePath)) {
     const ext = path.extname(filename).toLowerCase()
-    const contentType = ext === '.jpg' || ext === '.jpeg' ? 'image/jpeg' : (ext === '.webp' ? 'image/webp' : 'image/png')
+    const mimeMap = {
+      '.jpg': 'image/jpeg',
+      '.jpeg': 'image/jpeg',
+      '.png': 'image/png',
+      '.webp': 'image/webp',
+      '.mp4': 'video/mp4',
+      '.webm': 'video/webm',
+      '.mov': 'video/quicktime'
+    }
+    const contentType = mimeMap[ext] || 'application/octet-stream'
+    if (ext === '.mp4' || ext === '.webm' || ext === '.mov') {
+      const stat = fs.statSync(filePath)
+      const fileSize = stat.size
+      const range = req.headers.range
+      if (range) {
+        const parts = range.replace(/bytes=/, '').split('-')
+        const start = parseInt(parts[0], 10)
+        const end = parts[1] ? parseInt(parts[1], 10) : fileSize - 1
+        res.writeHead(206, {
+          'Content-Range': `bytes ${start}-${end}/${fileSize}`,
+          'Accept-Ranges': 'bytes',
+          'Content-Length': (end - start) + 1,
+          'Content-Type': contentType
+        })
+        fs.createReadStream(filePath, { start, end }).pipe(res)
+      } else {
+        res.writeHead(200, {
+          'Content-Length': fileSize,
+          'Accept-Ranges': 'bytes',
+          'Content-Type': contentType
+        })
+        fs.createReadStream(filePath).pipe(res)
+      }
+      return
+    }
     res.setHeader('Content-Type', contentType)
-    const readStream = fs.createReadStream(filePath)
-    readStream.pipe(res)
+    fs.createReadStream(filePath).pipe(res)
   } else {
-    res.status(404).send('Image file not found')
+    res.status(404).send('Scene media file not found')
   }
 })
 

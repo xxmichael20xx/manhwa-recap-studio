@@ -1,4 +1,4 @@
-# 📚 Manhwa Recap Studio — Series Ideas Backlog (30 Story Blueprints)
+# 📚 Manhwa Recap Studio — Series Ideas Backlog (31 Story Blueprints)
 
 > **Source Archive:** [`assets/recap_runic_30_fantasy_story_blueprints.md`](file:///C:/Users/MIchaelangelo/Documents/My%20Brand/02_Ventures%20&%20Digital%20Products/Manhwa%20Recap%20Studio/assets/recap_runic_30_fantasy_story_blueprints.md)  
 > **Legacy Notes Archive:** [`assets/# Manhwa Ideas.txt`](file:///C:/Users/MIchaelangelo/Documents/My%20Brand/02_Ventures%20&%20Digital%20Products/Manhwa%20Recap%20Studio/assets/%23%20Manhwa%20Ideas.txt)  
@@ -24,7 +24,7 @@
 
 ---
 
-## ✅ Available Series Ideas (30 Blueprints — All Unproduced)
+## ✅ Available Series Ideas (31 Blueprints — All Unproduced)
 
 ### Part 1: Original High-Retention Fantasy & Magic Blueprints (`#1–#10`)
 
@@ -88,3 +88,11 @@
 | **28** | The Academy Ranked My 5x-To-10x Drop Talent As Useless Logistics, Until I Fed 10x Boss Cores To My Soul-Bound Sword | Academy Drop + Ego Sword | Renard Cross | `Rarity-Scaled Spoils (5x/8x/10x)` + `Soul-Devouring Sword` (`Nyx`) | `AVAILABLE` |
 | **29** | My Non-Upgradable EXP Multiplier Works On Spell Proficiency Too, So One Classroom Practice Cast Maxed Forbidden Magic | Academy Proficiency EXP | Cassian Vale | `Absolute Sovereign Comprehension` — applies fixed EXP multiplier to spell mastery | `PLANNING (Series_11)` |
 | **30** | Locked In The Academy's Punishment Gate, My +35% Hit Multiplier And 5x-10x Drop Talent Turned The Endless Horde Into My Personal Armory | Academy Survival / Dual Multiplier | Darian Cole | `Dual-Engine Escalation` — `+35%` consecutive-hit stack + `5x–10x` drops | `AVAILABLE` |
+
+---
+
+### Cluster E: Viral Reference & Custom Brainstorm Blueprints (`#31+`)
+
+| # | Working Title | Subgenre | Protagonist | Core Cheat Mechanic | Status |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| **31** | Everyone Skipped The VR Tutorial, So I Got The Only Awakening Stone And Became Sling Master (*IRONFIELD* — 100% Original IP) | Dark Gothic Pure Grind/Action 1:1 Cash VR MMORPG (Hybrid Action Video Clips + Dual-Voice Chibi Fairy AI System, Lively Crowds, Zero Politics) | Grant Hollis (`BLANK`) | `Origin Class: Sling Master` (Past Global #4 `Horizon Strider`) — **Dual-voice (`Ryan` + Female Chibi Fairy `Pip` [`Sonia`])**, pure grind & nonstop action, `$100k` surgery stakes, locked **11-char cast** (incl. Mom `Elemental Master` post-surgery & Dad low-key Master Blacksmith), past-life **secret events & area-wipe Hidden Variant Bosses**, 18-Zone Atlas (`Lv.150` Cap / `Lv.183` Mob), Enchant (`+1..+6` 100% -> `+10` 5% + `100%` Perfect Scroll) & Slot-Reinforce, `4:1` time, `2h` out-of-combat logout, uncapped PvE `+Max HP`/kill (`>10` LV gap blocked), **`100%` Max-HP `1:1` Absolute Damage**, `>=85%` loot, `1 G = $1` ([v14 Master MMORPG Spec](file:///C:/Users/MIchaelangelo/Documents/My%20Brand/02_Ventures%20&%20Digital%20Products/Manhwa%20Recap%20Studio/assets/blueprint_31_origin_sling_master_brainstorm.md)) | `AVAILABLE` |

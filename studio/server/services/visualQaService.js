@@ -106,6 +106,19 @@ foreach ($line in $result.Lines) {
       }
     }
 
+    if (/\.(mp4|webm|mov)$/i.test(filePath)) {
+      return {
+        isValid: true,
+        status: 'pass',
+        score: 100,
+        skippedForVideo: true,
+        mediaType: 'video',
+        message: 'Native action video clip (still-image OCR/crop QA skipped)',
+        issues: [],
+        checks: {}
+      }
+    }
+
     const metadata = await sharp(filePath).metadata()
     const width = metadata.width || 1080
     const height = metadata.height || 1920

@@ -304,7 +304,7 @@
                   class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center space-x-1.5 transition cursor-pointer disabled:opacity-50"
                 >
                   <Image class="w-3.5 h-3.5 text-indigo-500" />
-                  <span>Select Image Files</span>
+                  <span>Select Images / Videos</span>
                 </button>
               </div>
 
@@ -329,7 +329,7 @@
                 ref="batchFileInput" 
                 type="file" 
                 multiple 
-                accept="image/*,.zip,application/zip,application/x-zip-compressed,application/octet-stream" 
+                accept="image/*,video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov,.zip,application/zip,application/x-zip-compressed,application/octet-stream" 
                 class="hidden" 
                 @change="handleBatchFileInput" 
               />
@@ -337,7 +337,7 @@
                 ref="batchScopedFileInput" 
                 type="file" 
                 multiple 
-                accept="image/*,.zip,application/zip,application/x-zip-compressed,application/octet-stream" 
+                accept="image/*,video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov,.zip,application/zip,application/x-zip-compressed,application/octet-stream" 
                 class="hidden" 
                 @change="handleBatchScopedFileInput" 
               />
@@ -695,17 +695,34 @@
                     @drop.prevent="handleFileDrop($event, scene.tag)"
                     class="aspect-video w-full rounded-lg overflow-hidden bg-slate-900/80 border border-slate-200 dark:border-slate-800 relative flex items-center justify-center"
                   >
+                    <video
+                      v-if="scene.hasImage && (scene.isVideo || /\.(mp4|webm|mov)$/i.test(scene.filename || ''))"
+                      :src="`${scene.url}?t=${cacheBuster}`"
+                      class="w-full h-full object-cover"
+                      muted
+                      loop
+                      autoplay
+                      playsinline
+                    />
                     <img 
-                      v-if="scene.hasImage" 
+                      v-else-if="scene.hasImage" 
                       :src="`${scene.url}?t=${cacheBuster}`" 
                       class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" 
                       :alt="scene.tag"
                     />
                     <div v-else class="text-center p-4 space-y-2">
                       <Image class="w-7 h-7 mx-auto text-slate-600" />
-                      <div class="text-xs font-mono text-slate-400">No Image Rendered</div>
-                      <div class="text-[11px] text-slate-500">Drag & drop PNG/JPG here</div>
+                      <div class="text-xs font-mono text-slate-400">No Media Rendered</div>
+                      <div class="text-[11px] text-slate-500">Drag & drop PNG/JPG/MP4 here</div>
                     </div>
+
+                    <!-- Action Video Badge (Zero Ken Burns, Subtitles Kept) -->
+                    <span
+                      v-if="scene.hasImage && (scene.isVideo || /\.(mp4|webm|mov)$/i.test(scene.filename || ''))"
+                      class="absolute top-2 right-2 z-10 px-2 py-0.5 rounded-md bg-emerald-600/90 text-white font-mono font-bold text-[10px] tracking-wide shadow-xs pointer-events-none"
+                    >
+                      VIDEO • NO ANIM
+                    </span>
 
                     <!-- Upload Overlay on Hover -->
                     <label
@@ -715,7 +732,8 @@
                     >
                       <Upload class="w-6 h-6 text-white mb-1" />
                       <span class="text-xs font-semibold text-white">Drop or Click to Replace</span>
-                      <input type="file" accept="image/*" class="hidden" @change="handleFileInput($event, scene.tag)" />
+                      <span class="text-[10px] font-mono text-slate-300 mt-0.5">PNG / JPG / MP4</span>
+                      <input type="file" accept="image/*,video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" class="hidden" @change="handleFileInput($event, scene.tag)" />
                     </label>
                   </div>
 
@@ -1601,8 +1619,17 @@
             >
               <!-- Thumbnail & Badges -->
               <div class="aspect-[9/16] rounded-xl overflow-hidden bg-slate-900 relative group border border-slate-200 dark:border-slate-800">
+                <video
+                  v-if="scene.hasImage && (scene.isVideo || /\.(mp4|webm|mov)$/i.test(scene.filename || ''))"
+                  :src="`${scene.url}?t=${cacheBuster}`"
+                  class="w-full h-full object-cover"
+                  muted
+                  loop
+                  autoplay
+                  playsinline
+                />
                 <img 
-                  v-if="scene.hasImage" 
+                  v-else-if="scene.hasImage" 
                   :src="`${scene.url}?t=${cacheBuster}`" 
                   class="w-full h-full object-cover group-hover:scale-105 transition duration-300"
                   alt="scene preview" 
@@ -1631,8 +1658,14 @@
 
                 <!-- Bottom Status Overlay -->
                 <div class="absolute bottom-2 left-2 right-2 flex items-center justify-between pointer-events-none text-[10px] font-mono">
+                  <span
+                    v-if="scene.hasImage && (scene.isVideo || /\.(mp4|webm|mov)$/i.test(scene.filename || ''))"
+                    class="px-2 py-0.5 rounded-md bg-emerald-600/90 text-white font-bold border border-emerald-400/40"
+                  >
+                    VIDEO • NO ANIM
+                  </span>
                   <span 
-                    v-if="scene.hasImage"
+                    v-else-if="scene.hasImage"
                     class="px-2 py-0.5 rounded-md bg-slate-950/80 backdrop-blur-xs"
                     :class="scene.isHighFidelity ? 'text-emerald-400 border border-emerald-500/30' : 'text-purple-300 border border-purple-500/30'"
                   >
@@ -1922,29 +1955,38 @@
                     @dragover.prevent
                     @drop.prevent="handleFileDrop($event, scene.tag)"
                   >
+                    <video
+                      v-if="scene.hasImage && (scene.isVideo || /\.(mp4|webm|mov)$/i.test(scene.filename || ''))"
+                      :src="`${scene.url}?t=${cacheBuster}`"
+                      class="w-full h-full object-cover"
+                      muted
+                      loop
+                      autoplay
+                      playsinline
+                    />
                     <img 
-                      v-if="scene.hasImage" 
+                      v-else-if="scene.hasImage" 
                       :src="`${scene.url}?t=${cacheBuster}`" 
                       class="w-full h-full object-cover" 
                       :alt="scene.tag"
                     />
                     <div v-else class="text-center p-3 space-y-1">
                       <Image class="w-5 h-5 mx-auto text-slate-600" />
-                      <div class="text-[10px] font-mono text-slate-400 font-semibold">No Image</div>
+                      <div class="text-[10px] font-mono text-slate-400 font-semibold">No Media</div>
                     </div>
 
                     <!-- Upload Loading Overlay -->
                     <div v-if="uploadingCardTags.has(scene.tag)" class="absolute inset-0 bg-slate-950/90 flex flex-col items-center justify-center space-y-1 text-white z-10">
                       <Loader2 class="w-5 h-5 text-purple-400 animate-spin" />
-                      <span class="text-[10px] font-mono">Verifying QA...</span>
+                      <span class="text-[10px] font-mono">Uploading...</span>
                     </div>
 
                     <!-- Hover Replace Overlay -->
                     <label v-else class="absolute inset-0 bg-slate-950/80 backdrop-blur-xs opacity-0 group-hover:opacity-100 flex flex-col items-center justify-center transition cursor-pointer p-2 text-center">
                       <Upload class="w-4 h-4 text-purple-300 mb-1" />
                       <span class="text-[11px] font-bold text-white">Drop or Click to Replace</span>
-                      <span class="text-[9px] font-mono text-slate-300">Auto-sanitizes on drop</span>
-                      <input type="file" accept="image/*" class="hidden" @change="handleFileInput($event, scene.tag)" />
+                      <span class="text-[9px] font-mono text-slate-300">Image or Action Video (MP4)</span>
+                      <input type="file" accept="image/*,video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" class="hidden" @change="handleFileInput($event, scene.tag)" />
                     </label>
                   </div>
 
@@ -1969,8 +2011,8 @@
 
                       <label class="text-purple-700 dark:text-purple-400 hover:text-purple-900 dark:hover:text-purple-300 hover:underline font-bold cursor-pointer flex items-center space-x-1.5">
                         <Upload class="w-3.5 h-3.5" />
-                        <span>Replace Image</span>
-                        <input type="file" accept="image/*" class="hidden" @change="handleFileInput($event, scene.tag)" />
+                        <span>Replace Media</span>
+                        <input type="file" accept="image/*,video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" class="hidden" @change="handleFileInput($event, scene.tag)" />
                       </label>
                     </div>
                   </div>
@@ -3364,7 +3406,7 @@ const handleZipUpload = async (file, targetBatchIndex = null) => {
     const data = await res.json()
     if (data.success) {
       const extractedLogs = Array.isArray(data.extracted) 
-        ? data.extracted.map(e => `[${e.tag}] ← ${e.sourceName} (Score: ${e.score})`) 
+        ? data.extracted.map(e => `[${e.tag}] ← ${e.sourceName} (${e.isVideo ? 'VIDEO • No Anim ✓' : `Score: ${e.score}`})`) 
         : []
 
       modalState.value = {
@@ -3409,16 +3451,22 @@ const handleZipUpload = async (file, targetBatchIndex = null) => {
 }
 
 const processBatchFiles = async (files, targetBatchIndex = null) => {
-  const imageFiles = files.filter(f => /\.(png|jpe?g|webp)$/i.test(f.name))
-  if (imageFiles.length === 0) {
-    triggerToast('Upload Notice', 'No PNG, JPG, or WEBP images found in selection.', 'error')
-    batchUploadFeedback.value = 'No PNG, JPG, or WEBP images found in selection.'
+  const mediaFiles = files.filter(f => /\.(png|jpe?g|webp|mp4|webm|mov)$/i.test(f.name))
+  if (mediaFiles.length === 0) {
+    triggerToast('Upload Notice', 'No PNG, JPG, WEBP images or MP4/WEBM/MOV videos found in selection.', 'error')
+    batchUploadFeedback.value = 'No PNG, JPG, WEBP images or MP4/WEBM/MOV videos found in selection.'
     setTimeout(() => { batchUploadFeedback.value = '' }, 4000)
     return
   }
 
+  const videoCount = mediaFiles.filter(f => /\.(mp4|webm|mov)$/i.test(f.name)).length
+  const imageCount = mediaFiles.length - videoCount
+  const summaryLabel = videoCount > 0 && imageCount > 0
+    ? `${imageCount} images + ${videoCount} action videos`
+    : (videoCount > 0 ? `${videoCount} action videos` : `${imageCount} images`)
+
   batchUploading.value = true
-  triggerToast('Analyzing Panels', `Analyzing and matching ${imageFiles.length} images...`, 'info', true)
+  triggerToast('Analyzing Scene Media', `Auto-matching ${summaryLabel}...`, 'info', true)
 
   modalState.value = {
     show: true,
@@ -3426,8 +3474,8 @@ const processBatchFiles = async (files, targetBatchIndex = null) => {
     activeStage: 'visuals',
     status: 'running',
     progress: 15,
-    message: `Analyzing and mapping ${imageFiles.length} images...`,
-    logs: [`Processing ${imageFiles.length} loose images...`]
+    message: `Auto-detecting & mapping ${summaryLabel}...`,
+    logs: [`Processing ${summaryLabel}...`]
   }
 
   try {
@@ -3438,7 +3486,15 @@ const processBatchFiles = async (files, targetBatchIndex = null) => {
     const usedTags = new Set()
     const mappedItems = []
 
-    for (const file of imageFiles) {
+    // Prefer action video clips first when both IMG_XXX.mp4 and IMG_XXX.jpg are dropped together
+    const orderedFiles = [...mediaFiles].sort((a, b) => {
+      const aVid = /\.(mp4|webm|mov)$/i.test(a.name) ? 0 : 1
+      const bVid = /\.(mp4|webm|mov)$/i.test(b.name) ? 0 : 1
+      return aVid - bVid
+    })
+
+    for (const file of orderedFiles) {
+      const isVideoFile = /\.(mp4|webm|mov)$/i.test(file.name)
       const fileNameClean = file.name.toLowerCase().replace(/[^a-z0-9_]/g, ' ')
 
       // 1. Deterministic Tag Match: Check for exact scene index in filename (e.g. IMG001, IMG_001)
@@ -3450,9 +3506,9 @@ const processBatchFiles = async (files, targetBatchIndex = null) => {
         targetScene = candidateScenes.find(s => s.tag === formattedTag && !usedTags.has(s.tag))
       }
 
-      // 2. Number in filename match (e.g. 01.png, scene_1.jpg)
+      // 2. Number in filename match (e.g. 01.mp4, scene_1.jpg)
       if (!targetScene) {
-        const numMatch = file.name.match(/(?:scene|panel|image|shot|cut)?[-_ ]*0*(\d+)/i)
+        const numMatch = file.name.match(/(?:scene|panel|image|video|clip|shot|cut)?[-_ ]*0*(\d+)/i)
         if (numMatch) {
           const num = parseInt(numMatch[1], 10)
           const formattedTag = `IMG_${String(num).padStart(3, '0')}`
@@ -3492,7 +3548,7 @@ const processBatchFiles = async (files, targetBatchIndex = null) => {
           reader.onload = () => resolve(reader.result)
           reader.readAsDataURL(file)
         })
-        mappedItems.push({ tag: targetScene.tag, base64Data, filename: file.name })
+        mappedItems.push({ tag: targetScene.tag, base64Data, filename: file.name, isVideo: isVideoFile })
       }
     }
 
@@ -3500,18 +3556,18 @@ const processBatchFiles = async (files, targetBatchIndex = null) => {
     mappedItems.sort((a, b) => a.tag.localeCompare(b.tag, undefined, { numeric: true }))
 
     modalState.value.progress = 40
-    modalState.value.message = `Uploading ${mappedItems.length} matched panels...`
+    modalState.value.message = `Uploading ${mappedItems.length} matched scene assets...`
 
-    // Chunk upload in batches of 4 to guarantee payload safety
-    const chunkSize = 4
+    // Use smaller chunk size when video clips are included to keep JSON payloads safe
+    const chunkSize = videoCount > 0 ? 2 : 4
     let totalUploaded = 0
 
     for (let i = 0; i < mappedItems.length; i += chunkSize) {
       const chunk = mappedItems.slice(i, i + chunkSize)
       const currentProgress = Math.round(40 + (i / mappedItems.length) * 55)
       modalState.value.progress = currentProgress
-      modalState.value.message = `Uploading panels ${i + 1} to ${Math.min(i + chunkSize, mappedItems.length)} of ${mappedItems.length}...`
-      batchUploadFeedback.value = `Uploading panels ${i + 1} to ${Math.min(i + chunkSize, mappedItems.length)} of ${mappedItems.length}...`
+      modalState.value.message = `Uploading scenes ${i + 1} to ${Math.min(i + chunkSize, mappedItems.length)} of ${mappedItems.length}...`
+      batchUploadFeedback.value = `Uploading scenes ${i + 1} to ${Math.min(i + chunkSize, mappedItems.length)} of ${mappedItems.length}...`
 
       const res = await fetchWithRetry(`/api/episodes/${route.params.franchiseId}/${route.params.episodeId}/images/batch-upload`, {
         method: 'POST',
@@ -3528,7 +3584,7 @@ const processBatchFiles = async (files, targetBatchIndex = null) => {
       if (data.success) {
         totalUploaded += data.count
         chunk.forEach(c => {
-          modalState.value.logs.push(`[${c.tag}] ← ${c.filename} (Assigned ✓)`)
+          modalState.value.logs.push(`[${c.tag}] ← ${c.filename} (${c.isVideo ? 'VIDEO • No Anim ✓' : 'IMAGE ✓'})`)
         })
       } else {
         throw new Error(data.error || 'Upload chunk failed')
@@ -3922,11 +3978,12 @@ const generateStoryboards = async () => {
 const handleFileInput = async (event, tag) => {
   const file = event.target.files[0]
   if (!file) return
+  const isVid = /\.(mp4|webm|mov)$/i.test(file.name) || (file.type || '').startsWith('video/')
   uploadingCardTags.value = new Set(uploadingCardTags.value).add(tag)
-  triggerToast('Uploading Panel', `Uploading image for [${tag}]...`, 'info', true)
+  triggerToast(isVid ? 'Uploading Action Video' : 'Uploading Panel', `Uploading ${isVid ? 'video clip' : 'image'} for [${tag}]...`, 'info', true)
   const reader = new FileReader()
   reader.onload = async (e) => {
-    await uploadBase64(tag, e.target.result)
+    await uploadBase64(tag, e.target.result, file.name)
   }
   reader.readAsDataURL(file)
 }
@@ -3993,33 +4050,40 @@ const handleFileDrop = async (event, tag) => {
     return
   }
 
-  // 3. Single image file dropped on this specific scene card
-  const imageFile = files.find(f => /\.(png|jpe?g|webp)$/i.test(f.name))
-  if (!imageFile) {
-    triggerToast('Upload Notice', 'Please drop a PNG, JPG, WEBP image or ZIP archive.', 'warning')
+  // 3. Single image or action-video file dropped on this specific scene card
+  const mediaFile = files.find(f => /\.(png|jpe?g|webp|mp4|webm|mov)$/i.test(f.name))
+  if (!mediaFile) {
+    triggerToast('Upload Notice', 'Please drop a PNG, JPG, WEBP image, MP4/WEBM/MOV video, or ZIP archive.', 'warning')
     return
   }
 
+  const isVid = /\.(mp4|webm|mov)$/i.test(mediaFile.name) || (mediaFile.type || '').startsWith('video/')
   uploadingCardTags.value = new Set(uploadingCardTags.value).add(tag)
-  triggerToast('Uploading Panel', `Uploading image for [${tag}]...`, 'info', true)
+  triggerToast(isVid ? 'Uploading Action Video' : 'Uploading Panel', `Uploading ${isVid ? 'video clip' : 'image'} for [${tag}]...`, 'info', true)
   const reader = new FileReader()
   reader.onload = async (e) => {
-    await uploadBase64(tag, e.target.result)
+    await uploadBase64(tag, e.target.result, mediaFile.name)
   }
-  reader.readAsDataURL(imageFile)
+  reader.readAsDataURL(mediaFile)
 }
 
-const uploadBase64 = async (tag, base64Data) => {
+const uploadBase64 = async (tag, base64Data, filename = '') => {
   uploadingCardTags.value = new Set(uploadingCardTags.value).add(tag)
   try {
     const res = await fetch(`/api/episodes/${route.params.franchiseId}/${route.params.episodeId}/images/upload`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ tag, base64Data })
+      body: JSON.stringify({ tag, base64Data, filename })
     })
     const data = await res.json()
     if (data.success) {
-      triggerToast('Panel Updated', `✓ [${tag}] visual panel successfully updated!`, 'success')
+      triggerToast(
+        data.isVideo ? 'Action Video Assigned' : 'Panel Updated',
+        data.isVideo
+          ? `✓ [${tag}] action video assigned (no Ken Burns animation; subtitles preserved)!`
+          : `✓ [${tag}] visual panel successfully updated!`,
+        'success'
+      )
       cacheBuster.value = Date.now()
       await loadScenes()
       await loadPipelineStatus()

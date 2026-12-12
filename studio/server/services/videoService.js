@@ -619,6 +619,115 @@ export class VideoService {
     }
   }
 
+  static async probeMediaDurationSec(mediaPath) {
+    return new Promise((resolve) => {
+      const proc = spawn('ffprobe', [
+        '-v', 'error',
+        '-show_entries', 'format=duration',
+        '-of', 'default=noprint_wrappers=1:nokey=1',
+        mediaPath.replace(/\\/g, '/')
+      ])
+      let out = ''
+      proc.stdout.on('data', d => { out += d.toString() })
+      proc.on('close', (code) => {
+        const sec = code === 0 ? parseFloat(out.trim()) : 0
+        resolve(Number.isFinite(sec) && sec > 0 ? sec : 0)
+      })
+      proc.on('error', () => resolve(0))
+    })
+  }
+
+  /**
+   * Resolve a beat's visual source: checks native action video clips first (`clips/IMG_XXX.mp4` then `images/IMG_XXX.mp4`),
+   * falling back cleanly to static panel stills (`images/IMG_XXX.jpg|png`).
+   */
+  static findSceneMedia(beatTag, globalBeatIdx, imagesDir, existingImageFiles, clipsDir, existingClipFiles, existingImagesVideoFiles) {
+    const compactTag = beatTag.replace('_', '')
+    const videoVariants = [
+      `${beatTag}.mp4`, `${beatTag}.webm`, `${beatTag}.mov`,
+      `${compactTag}.mp4`, `${compactTag}.webm`, `${compactTag}.mov`
+    ]
+    const clipHit = videoVariants.find(v => existingClipFiles.includes(v))
+    if (clipHit) {
+      return { mediaType: 'video', mediaFilename: clipHit, mediaPath: path.join(clipsDir, clipHit) }
+    }
+    const imgVidHit = videoVariants.find(v => existingImagesVideoFiles.includes(v))
+    if (imgVidHit) {
+      return { mediaType: 'video', mediaFilename: imgVidHit, mediaPath: path.join(imagesDir, imgVidHit) }
+    }
+
+    const imageVariants = [
+      `${beatTag}.jpg`, `${beatTag}.jpeg`, `${beatTag}.png`, `${beatTag}.webp`,
+      `${compactTag}.jpg`, `${compactTag}.jpeg`, `${compactTag}.png`, `${compactTag}.webp`
+    ]
+    let imageFilename = imageVariants.find(v => existingImageFiles.includes(v))
+    if (!imageFilename && existingImageFiles.length > 0) {
+      imageFilename = existingImageFiles[globalBeatIdx % existingImageFiles.length]
+    }
+    if (!imageFilename) {
+      imageFilename = `${beatTag}.png`
+    }
+    return { mediaType: 'image', mediaFilename: imageFilename, mediaPath: path.join(imagesDir, imageFilename) }
+  }
+
+  /**
+   * Normalize a native action video clip (`IMG_XXX.mp4|webm|mov`) to exact Studio 1920x1080 24fps yuv420p H.264
+   * silent beat duration so it concatenates losslessly alongside Skia Ken Burns still clips.
+   */
+  static async renderActionVideoClip(videoPath, framesCount, outputPath) {
+    const fps = 24
+    const durationSec = Math.max(1.0, framesCount / 30)
+    const srcDur = await this.probeMediaDurationSec(videoPath)
+
+    const shouldLoop = srcDur > 0 && srcDur < durationSec * 0.6
+    const shouldTempoFit = !shouldLoop && srcDur > 0 && srcDur < durationSec * 1.25
+    const ptsFactor = shouldTempoFit ? (durationSec / srcDur) : 1.0
+
+    const filters = [
+      'scale=1920:1080:force_original_aspect_ratio=increase',
+      'crop=1920:1080',
+      'setsar=1'
+    ]
+    if (shouldTempoFit && Math.abs(ptsFactor - 1.0) > 0.01) {
+      filters.push(`setpts=${ptsFactor.toFixed(5)}*PTS`)
+    }
+    filters.push(`fps=${fps}`, 'format=yuv420p')
+
+    const ffArgs = ['-y']
+    if (shouldLoop) {
+      ffArgs.push('-stream_loop', '-1')
+    }
+    ffArgs.push(
+      '-i', videoPath,
+      '-an',
+      '-vf', filters.join(','),
+      '-t', durationSec.toFixed(3),
+      '-c:v', 'libx264',
+      '-profile:v', 'high',
+      '-level', '4.1',
+      '-preset', 'veryfast',
+      '-crf', '19',
+      '-r', String(fps),
+      '-fps_mode', 'cfr',
+      '-video_track_timescale', '12288',
+      '-pix_fmt', 'yuv420p',
+      '-movflags', '+faststart',
+      outputPath
+    )
+
+    await new Promise((resolve, reject) => {
+      const proc = spawn('ffmpeg', ffArgs)
+      let stderr = ''
+      proc.stderr.on('data', d => { stderr += d.toString() })
+      proc.on('close', (code) => {
+        if (code === 0) resolve(outputPath)
+        else reject(new Error(`Action video clip normalize failed (${code}) for ${path.basename(videoPath)}: ${stderr.slice(-400)}`))
+      })
+      proc.on('error', reject)
+    })
+    return outputPath
+  }
+
   static async getVideoFiles(franchiseId, episodeId) {
     const videoDir = this.getVideoDir(franchiseId, episodeId)
     if (!fsSync.existsSync(videoDir)) return []
@@ -817,10 +926,16 @@ export class VideoService {
       ]
     })
 
-    // Get list of existing images on disk
-    const existingFiles = fsSync.existsSync(imagesDir) ? await fs.readdir(imagesDir) : []
+    // Get list of existing still images and optional native action video clips on disk
+    const rawImagesEntries = fsSync.existsSync(imagesDir) ? await fs.readdir(imagesDir) : []
+    const existingImageFiles = rawImagesEntries.filter(f => /\.(jpg|jpeg|png|webp)$/i.test(f))
+    const existingImagesVideoFiles = rawImagesEntries.filter(f => /\.(mp4|webm|mov)$/i.test(f))
+    const clipsDir = path.join(epPath, 'clips')
+    const existingClipFiles = fsSync.existsSync(clipsDir)
+      ? (await fs.readdir(clipsDir)).filter(f => /\.(mp4|webm|mov)$/i.test(f))
+      : []
 
-    // 3. Render Ken Burns clips in managed concurrency (4 parallel native Skia worker threads)
+    // 3. Render Ken Burns clips (or normalize native IMG_XXX.mp4 action video clips) in managed concurrency
     const clipFiles = []
     const concurrency = 2
     let completedClips = 0
@@ -843,25 +958,20 @@ export class VideoService {
         const beatIndex = i + batchIdx
         const globalBeatIdx = isBatchCompile ? (batchIdxNum * 24 + beatIndex) : beatIndex
         const clipPath = path.join(tempClipsDir, `clip_${String(beatIndex).padStart(3, '0')}.mp4`)
-        
-        // Find best matching image file (IMG_001.jpg, IMG_001.png, IMG001.jpg, IMG001.png)
-        const tagVariants = [
-          `${beat.tag}.jpg`,
-          `${beat.tag}.png`,
-          `${beat.tag.replace('_', '')}.jpg`,
-          `${beat.tag.replace('_', '')}.png`
-        ]
-        let imageFilename = tagVariants.find(v => existingFiles.includes(v))
-        if (!imageFilename && existingFiles.length > 0) {
-          imageFilename = existingFiles[globalBeatIdx % existingFiles.length]
-        }
-        if (!imageFilename) {
-          imageFilename = `${beat.tag}.png`
-        }
 
-        let imagePath = path.join(imagesDir, imageFilename)
+        const media = VideoService.findSceneMedia(
+          beat.tag,
+          globalBeatIdx,
+          imagesDir,
+          existingImageFiles,
+          clipsDir,
+          existingClipFiles,
+          existingImagesVideoFiles
+        )
+        const isActionVideo = media.mediaType === 'video'
+        let imagePath = media.mediaPath
 
-        if (!fsSync.existsSync(imagePath)) {
+        if (!isActionVideo && !fsSync.existsSync(imagePath)) {
           // Fallback to auto-generated storyboard still
           await ImageService.generateStoryboardStills(franchiseId, episodeId)
           imagePath = path.join(imagesDir, `${beat.tag}.png`)
@@ -869,29 +979,33 @@ export class VideoService {
 
         // Determine if image is a vertical manhwa strip or landscape panel
         let isVertical = false
-        try {
-          const meta = await sharp(imagePath).metadata()
-          isVertical = (meta.width / meta.height) < 0.95
-        } catch (e) {
-          isVertical = false
+        if (!isActionVideo) {
+          try {
+            const meta = await sharp(imagePath).metadata()
+            isVertical = (meta.width / meta.height) < 0.95
+          } catch (e) {
+            isVertical = false
+          }
         }
 
-        // Check Smart Clip Cache for GPU engine
-        const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
-        const usePanelScroll = Boolean(enableImpactMotion && isVertical)
+        // Check Smart Clip Cache for GPU engine / Action Video clips
+        const fxEntry = isActionVideo ? null : (motionPlan?.byTag?.get(beat.tag) || null)
+        const usePanelScroll = Boolean(!isActionVideo && enableImpactMotion && isVertical)
         const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
           ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
           : ''
         const psSuffix = usePanelScroll ? '_ps' : ''
-        const cacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}${psSuffix}_sp20.mp4`
+        const cacheKey = isActionVideo
+          ? `${beat.tag}_f${beat.frames}_actionvid_v1.mp4`
+          : `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}${psSuffix}_sp20.mp4`
         const cachedClipPath = path.join(clipCacheDir, cacheKey)
         let isCachedValid = false
 
         if (engine !== 'old_cpu' && !fresh && fsSync.existsSync(cachedClipPath)) {
           try {
-            const imgStat = await fs.stat(imagePath)
+            const srcStat = await fs.stat(imagePath)
             const cacheStat = await fs.stat(cachedClipPath)
-            if (cacheStat.size > 5000 && cacheStat.mtimeMs >= imgStat.mtimeMs) {
+            if (cacheStat.size > 5000 && cacheStat.mtimeMs >= srcStat.mtimeMs) {
               isCachedValid = true
             }
           } catch (_) {}
@@ -907,21 +1021,32 @@ export class VideoService {
 
         const clipStart = Date.now()
         if (!isCachedValid) {
-          // Render pristine Full-Bleed Pan & Scan Ken Burns clip with target encoder
-          try {
-            await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, clipPath, engine, { ...(fxEntry || {}), panelScroll: usePanelScroll })
-            if (engine !== 'old_cpu') {
-              await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
-            }
-          } catch (renderErr) {
-            console.warn(`[VideoService] Clip render error for ${beat.tag}, retrying:`, renderErr.message)
+          if (isActionVideo) {
             try {
-              await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, 0, clipPath, engine, { ...(fxEntry || {}), panelScroll: usePanelScroll })
+              await VideoService.renderActionVideoClip(imagePath, beat.frames, clipPath)
               if (engine !== 'old_cpu') {
                 await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
               }
-            } catch (retryErr) {
-              console.error(`[VideoService] Clip retry failed for ${beat.tag}:`, retryErr.message)
+            } catch (vidErr) {
+              console.error(`[VideoService] Action video clip failed for ${beat.tag}:`, vidErr.message)
+            }
+          } else {
+            // Render pristine Full-Bleed Pan & Scan Ken Burns clip with target encoder
+            try {
+              await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, clipPath, engine, { ...(fxEntry || {}), panelScroll: usePanelScroll })
+              if (engine !== 'old_cpu') {
+                await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
+              }
+            } catch (renderErr) {
+              console.warn(`[VideoService] Clip render error for ${beat.tag}, retrying:`, renderErr.message)
+              try {
+                await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, 0, clipPath, engine, { ...(fxEntry || {}), panelScroll: usePanelScroll })
+                if (engine !== 'old_cpu') {
+                  await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
+                }
+              } catch (retryErr) {
+                console.error(`[VideoService] Clip retry failed for ${beat.tag}:`, retryErr.message)
+              }
             }
           }
         }
@@ -935,7 +1060,8 @@ export class VideoService {
           durationSec: beat.duration,
           elapsedSec: clipElapsedSec,
           fps: clipFps,
-          isCached: isCachedValid
+          isCached: isCachedValid,
+          mediaType: isActionVideo ? 'video' : 'image'
         })
         telemetry.completedCount = completedClips + 1
         telemetry.totalCuts = targetBeats.length
@@ -947,14 +1073,15 @@ export class VideoService {
         completedClips++
 
         const progressPct = Math.round(25 + (completedClips / targetBeats.length) * 45)
+        const modeTag = isActionVideo ? 'Action Video' : 'GPU Engine'
         this.updateStatus(franchiseId, episodeId, {
           progress: progressPct,
           message: isBatchCompile
-            ? `[GPU Engine] [Batch ${batchCode}] ${completedClips}/${targetBeats.length} cuts ([${beat.tag}]: ${clipElapsedSec}s @ ${clipFps} FPS)...`
-            : `[GPU Engine] ${completedClips}/${targetBeats.length} cuts ([${beat.tag}]: ${clipElapsedSec}s @ ${clipFps} FPS)...`,
+            ? `[${modeTag}] [Batch ${batchCode}] ${completedClips}/${targetBeats.length} cuts ([${beat.tag}]: ${clipElapsedSec}s @ ${clipFps} FPS)...`
+            : `[${modeTag}] ${completedClips}/${targetBeats.length} cuts ([${beat.tag}]: ${clipElapsedSec}s @ ${clipFps} FPS)...`,
           log: [
             ...(this.compilationState[key].log || []).slice(-25),
-            `⏱ [GPU Engine] Clip ${beatIndex + 1}/${targetBeats.length} [${beat.tag}] (${beat.duration.toFixed(1)}s) ${isCachedValid ? '⚡ Reused from cache' : `rendered in ${clipElapsedSec}s [${clipFps} FPS]`}`
+            `⏱ [${modeTag}] Clip ${beatIndex + 1}/${targetBeats.length} [${beat.tag}] (${beat.duration.toFixed(1)}s) ${isCachedValid ? '⚡ Reused from cache' : `rendered in ${clipElapsedSec}s [${clipFps} FPS]`}`
           ]
         })
       }))
@@ -977,42 +1104,43 @@ export class VideoService {
       if (!isValid) {
         const beat = targetBeats[beatIndex]
         const globalBeatIdx = isBatchCompile ? (batchIdxNum * 24 + beatIndex) : beatIndex
-        const tagVariants = [
-          `${beat.tag}.jpg`,
-          `${beat.tag}.png`,
-          `${beat.tag.replace('_', '')}.jpg`,
-          `${beat.tag.replace('_', '')}.png`
-        ]
-        let imageFilename = tagVariants.find(v => existingFiles.includes(v))
-        if (!imageFilename && existingFiles.length > 0) {
-          imageFilename = existingFiles[globalBeatIdx % existingFiles.length]
-        }
-        if (!imageFilename) {
-          imageFilename = `${beat.tag}.png`
-        }
-
-        let imagePath = path.join(imagesDir, imageFilename)
-        if (!fsSync.existsSync(imagePath)) {
-          imagePath = path.join(imagesDir, `${beat.tag}.jpg`)
-        }
-
-        let isVertical = false
-        try {
-          const meta = await sharp(imagePath).metadata()
-          isVertical = (meta.width / meta.height) < 0.95
-        } catch (_) {}
-
-        const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
-        const usePanelScroll = Boolean(enableImpactMotion && isVertical)
-        const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
-          ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
-          : ''
-        const psSuffix = usePanelScroll ? '_ps' : ''
+        const media = VideoService.findSceneMedia(
+          beat.tag,
+          globalBeatIdx,
+          imagesDir,
+          existingImageFiles,
+          clipsDir,
+          existingClipFiles,
+          existingImagesVideoFiles
+        )
         const reClipPath = path.join(tempClipsDir, `clip_${String(beatIndex).padStart(3, '0')}.mp4`)
-        console.warn(`[Auto-Heal] Re-rendering corrupt/missing clip ${beatIndex + 1}/${targetBeats.length} (${beat.tag})...`)
-        await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, reClipPath, 'auto', { ...(fxEntry || {}), panelScroll: usePanelScroll })
-        const healCacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}${psSuffix}_sp20.mp4`
-        await fs.copyFile(reClipPath, path.join(clipCacheDir, healCacheKey)).catch(() => {})
+        console.warn(`[Auto-Heal] Re-rendering corrupt/missing clip ${beatIndex + 1}/${targetBeats.length} (${beat.tag}, ${media.mediaType})...`)
+
+        if (media.mediaType === 'video') {
+          await VideoService.renderActionVideoClip(media.mediaPath, beat.frames, reClipPath)
+          const healCacheKey = `${beat.tag}_f${beat.frames}_actionvid_v1.mp4`
+          await fs.copyFile(reClipPath, path.join(clipCacheDir, healCacheKey)).catch(() => {})
+        } else {
+          let imagePath = media.mediaPath
+          if (!fsSync.existsSync(imagePath)) {
+            imagePath = path.join(imagesDir, `${beat.tag}.jpg`)
+          }
+          let isVertical = false
+          try {
+            const meta = await sharp(imagePath).metadata()
+            isVertical = (meta.width / meta.height) < 0.95
+          } catch (_) {}
+
+          const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
+          const usePanelScroll = Boolean(enableImpactMotion && isVertical)
+          const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
+            ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
+            : ''
+          const psSuffix = usePanelScroll ? '_ps' : ''
+          await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, reClipPath, 'auto', { ...(fxEntry || {}), panelScroll: usePanelScroll })
+          const healCacheKey = `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}${psSuffix}_sp20.mp4`
+          await fs.copyFile(reClipPath, path.join(clipCacheDir, healCacheKey)).catch(() => {})
+        }
         validatedClipFiles.push(reClipPath)
       } else {
         validatedClipFiles.push(clipPath)
@@ -1112,9 +1240,9 @@ export class VideoService {
         `${sampleTag.replace('_', '')}.jpg`,
         `${sampleTag.replace('_', '')}.png`
       ]
-      let sampleFile = tagVariants.find(v => existingFiles.includes(v))
-      if (!sampleFile && existingFiles.length > 0) {
-        sampleFile = existingFiles[0]
+      let sampleFile = tagVariants.find(v => existingImageFiles.includes(v))
+      if (!sampleFile && existingImageFiles.length > 0) {
+        sampleFile = existingImageFiles[0]
       }
       if (sampleFile) {
         try {
@@ -1239,8 +1367,11 @@ export class VideoService {
       ffmpegArgs.push(...audioPlan.sfxInputArgs)
     }
 
-    // Step 6 Muxing: Use veryfast + stillimage tuning for crisp 2D manhwa linework at ~3-5x smaller bitrates than ultrafast
-    const muxVideoEncoderArgs = ['-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'stillimage', '-crf', isBatchCompile ? '22' : '21', '-pix_fmt', 'yuv420p']
+    // Step 6 Muxing: Use stillimage tuning ONLY for pure-still decks; drop it when native action video clips exist to prevent motion smearing
+    const hasActionVideos = telemetry.clips.some(c => c.mediaType === 'video')
+    const muxVideoEncoderArgs = hasActionVideos
+      ? ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', isBatchCompile ? '21' : '20', '-pix_fmt', 'yuv420p']
+      : ['-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'stillimage', '-crf', isBatchCompile ? '22' : '21', '-pix_fmt', 'yuv420p']
 
     if (audioPlan.activeSfxCount > 0) {
       const filterScriptPath = path.join(tempClipsDir, 'filter_complex.txt')
@@ -2355,18 +2486,29 @@ export class VideoService {
                 const endScene = Math.min((b + 1) * chunkSize, totalScenes)
                 let hasNewerImage = false
               
-              if (fsSync.existsSync(imagesDir)) {
-                for (let s = startScene; s <= endScene; s++) {
-                  const imgNum = String(s).padStart(3, '0')
-                  const imgPath = path.join(imagesDir, `IMG_${imgNum}.jpg`)
-                  if (fsSync.existsSync(imgPath)) {
-                    const imgStat = await fs.stat(imgPath)
-                    if (imgStat.mtimeMs > stat.mtimeMs) {
+              const epClipsDir = path.join(franchisesDir, franchiseId, episodeId, 'clips')
+              for (let s = startScene; s <= endScene; s++) {
+                const imgNum = String(s).padStart(3, '0')
+                const candidatePaths = [
+                  path.join(imagesDir, `IMG_${imgNum}.jpg`),
+                  path.join(imagesDir, `IMG_${imgNum}.png`),
+                  path.join(imagesDir, `IMG_${imgNum}.mp4`),
+                  path.join(imagesDir, `IMG_${imgNum}.webm`),
+                  path.join(imagesDir, `IMG_${imgNum}.mov`),
+                  path.join(epClipsDir, `IMG_${imgNum}.mp4`),
+                  path.join(epClipsDir, `IMG_${imgNum}.webm`),
+                  path.join(epClipsDir, `IMG_${imgNum}.mov`)
+                ]
+                for (const cPath of candidatePaths) {
+                  if (fsSync.existsSync(cPath)) {
+                    const cStat = await fs.stat(cPath)
+                    if (cStat.mtimeMs > stat.mtimeMs) {
                       hasNewerImage = true
                       break
                     }
                   }
                 }
+                if (hasNewerImage) break
               }
 
               if (!hasNewerImage) {
@@ -2679,43 +2821,79 @@ export class VideoService {
       // 2. Query timeline beats for the climax window
       const fullBeats = await this.parseDynamicTimeline(franchiseId, episodeId, dur)
       const climaxBeats = fullBeats.filter(b => b.tag >= window.startTag && b.tag <= window.endTag)
-      const existingImages = fsSync.existsSync(imagesDir) ? await fs.readdir(imagesDir) : []
+      const rawClimaxEntries = fsSync.existsSync(imagesDir) ? await fs.readdir(imagesDir) : []
+      const existingImages = rawClimaxEntries.filter(f => /\.(jpg|jpeg|png|webp)$/i.test(f))
+      const existingImagesVideos = rawClimaxEntries.filter(f => /\.(mp4|webm|mov)$/i.test(f))
+      const climaxClipsDir = path.join(franchisesDir, franchiseId, episodeId, 'clips')
+      const existingClipVideos = fsSync.existsSync(climaxClipsDir)
+        ? (await fs.readdir(climaxClipsDir)).filter(f => /\.(mp4|webm|mov)$/i.test(f))
+        : []
 
       let visualBaseVideo = null
 
-      if (climaxBeats.length > 0 && existingImages.length > 0) {
-        // Native 1080x1920 Clean Scene Rendering (Zero stretching, Zero distorted pre-burned subtitles)
+      if (climaxBeats.length > 0 && (existingImages.length > 0 || existingImagesVideos.length > 0 || existingClipVideos.length > 0)) {
+        // Native 1080x1920 Clean Scene Rendering (supports both static stills & native IMG_XXX.mp4 action videos)
         const renderedClipPaths = []
         for (let i = 0; i < climaxBeats.length; i++) {
           const beat = climaxBeats[i]
-          const imgFile = existingImages.find(f => f.startsWith(beat.tag)) || `${beat.tag}.jpg`
-          const imgPath = path.join(imagesDir, imgFile)
+          const media = VideoService.findSceneMedia(
+            beat.tag,
+            i,
+            imagesDir,
+            existingImages,
+            climaxClipsDir,
+            existingClipVideos,
+            existingImagesVideos
+          )
           const clipOut = path.join(tempDir, `clip_${String(i).padStart(2, '0')}.mp4`)
 
-          let isLandscape = false
-          if (fsSync.existsSync(imgPath)) {
-            try {
-              const meta = await sharp(imgPath).metadata()
-              isLandscape = (meta.width / meta.height) > 1.2
-            } catch (_) {}
-          }
-
-          const vf = isLandscape
-            ? 'split[bg][fg];[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=20[bg_blur];[fg]scale=1080:-1[fg_scaled];[bg_blur][fg_scaled]overlay=(W-w)/2:(H-h)/2,setsar=1'
-            : 'scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1'
-
-          await new Promise((resolve, reject) => {
-            const proc = spawn('ffmpeg', [
-              '-y', '-loop', '1', '-t', String(beat.duration),
-              '-i', imgPath,
-              '-vf', vf,
-              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '24',
+          if (media.mediaType === 'video' && fsSync.existsSync(media.mediaPath)) {
+            const srcDur = await this.probeMediaDurationSec(media.mediaPath)
+            const shouldLoop = srcDur > 0 && srcDur < beat.duration
+            const vfVid = 'split[bg][fg];[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=20[bg_blur];[fg]scale=1080:-2[fg_scaled];[bg_blur][fg_scaled]overlay=(W-w)/2:(H-h)/2,setsar=1,fps=24,format=yuv420p'
+            const ffArgs = ['-y']
+            if (shouldLoop) ffArgs.push('-stream_loop', '-1')
+            ffArgs.push(
+              '-i', media.mediaPath,
+              '-an',
+              '-t', String(beat.duration),
+              '-vf', vfVid,
+              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '24', '-fps_mode', 'cfr', '-pix_fmt', 'yuv420p',
               clipOut
-            ])
-            let err = ''
-            proc.stderr.on('data', d => { err += d.toString() })
-            proc.on('close', c => c === 0 ? resolve() : reject(new Error(`Clip render failed: ${err.slice(-300)}`)))
-          })
+            )
+            await new Promise((resolve, reject) => {
+              const proc = spawn('ffmpeg', ffArgs)
+              let err = ''
+              proc.stderr.on('data', d => { err += d.toString() })
+              proc.on('close', c => c === 0 ? resolve() : reject(new Error(`Video climax clip render failed: ${err.slice(-300)}`)))
+            })
+          } else {
+            const imgPath = media.mediaPath
+            let isLandscape = false
+            if (fsSync.existsSync(imgPath)) {
+              try {
+                const meta = await sharp(imgPath).metadata()
+                isLandscape = (meta.width / meta.height) > 1.2
+              } catch (_) {}
+            }
+
+            const vf = isLandscape
+              ? 'split[bg][fg];[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=20[bg_blur];[fg]scale=1080:-2[fg_scaled];[bg_blur][fg_scaled]overlay=(W-w)/2:(H-h)/2,setsar=1,fps=24,format=yuv420p'
+              : 'scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=24,format=yuv420p'
+
+            await new Promise((resolve, reject) => {
+              const proc = spawn('ffmpeg', [
+                '-y', '-loop', '1', '-t', String(beat.duration),
+                '-i', imgPath,
+                '-vf', vf,
+                '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '24', '-fps_mode', 'cfr', '-pix_fmt', 'yuv420p',
+                clipOut
+              ])
+              let err = ''
+              proc.stderr.on('data', d => { err += d.toString() })
+              proc.on('close', c => c === 0 ? resolve() : reject(new Error(`Clip render failed: ${err.slice(-300)}`)))
+            })
+          }
           renderedClipPaths.push(clipOut)
         }
 

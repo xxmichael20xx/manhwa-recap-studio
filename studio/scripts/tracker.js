@@ -71,9 +71,9 @@ const SERIES_META = {
     notes: 'Blueprint #15 planning dossier ready for review (zero episodes/images).',
   },
   'Series_10_Consecutive_Hit_Resonance': {
-    status: 'ACTIVE',
+    status: 'DROPPED',
     format: '16:9',
-    notes: 'Act 1 (Part 1, EP01–EP04, 01:15:22, Concept C PART 1 thumb locked) compiled & packaged Nov 25. Next up: EP05 (Act 2 — 72h Academy Ranked Duels vs Freya Ashworth & Lord Julian Mercer; Tier 2 1,500% Crit).',
+    notes: 'Dropped after Act 1 (EP01–EP04, 01:15:22; 157->48->60 views, 0 comments — lost head-to-head 2.5x to Series 11).',
   },
   'Series_11_Proficiency_Multiplier_Archmage': {
     status: 'ACTIVE',
@@ -285,15 +285,24 @@ const formatEpisodeRangeFromChapters = (chapters) => {
 }
 
 const getLatestImageStats = (imgDir) => {
-  if (!fs.existsSync(imgDir)) return { count: 0, latestMtime: null }
-  const files = fs.readdirSync(imgDir).filter(f => /^IMG_\d+\.(jpg|png|webp)$/i.test(f))
-  if (files.length === 0) return { count: 0, latestMtime: null }
+  const epDir = path.dirname(imgDir)
+  const clipsDir = path.join(epDir, 'clips')
+  const seenTags = new Set()
   let maxMs = 0
-  for (const f of files) {
-    const ms = fs.statSync(path.join(imgDir, f)).mtimeMs
-    if (ms > maxMs) maxMs = ms
+  const scanDir = (dir, rx) => {
+    if (!fs.existsSync(dir)) return
+    for (const f of fs.readdirSync(dir)) {
+      const m = f.match(rx)
+      if (!m) continue
+      seenTags.add(m[1].toUpperCase())
+      const ms = fs.statSync(path.join(dir, f)).mtimeMs
+      if (ms > maxMs) maxMs = ms
+    }
   }
-  return { count: files.length, latestMtime: new Date(maxMs) }
+  scanDir(imgDir, /^(IMG_\d+)\.(jpe?g|png|webp|mp4|webm|mov)$/i)
+  scanDir(clipsDir, /^(IMG_\d+)\.(mp4|webm|mov)$/i)
+  if (seenTags.size === 0) return { count: 0, latestMtime: null }
+  return { count: seenTags.size, latestMtime: new Date(maxMs) }
 }
 
 const getEpisodeVideoStats = (epPath) => {

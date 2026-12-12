@@ -28,6 +28,7 @@ if (!explicitScenePause) {
   scenePauseMs = await TtsService.getCanonicalScenePauseMs(franchiseId)
 }
 const defaultBibleVoice = await TtsService.getCanonicalVoice(franchiseId)
+const defaultSystemVoice = await TtsService.getCanonicalSystemVoice(franchiseId)
 const voice = positionalArgs[2] || defaultBibleVoice
 const force = args.includes('--force')
 
@@ -36,7 +37,7 @@ console.log('  MANHWA RECAP STUDIO — AUTOMATED EDGETTS EPISODE AUDIO SYNTHESIZ
 console.log('='.repeat(78))
 console.log(`Franchise : ${franchiseId}`)
 console.log(`Episode   : ${episodeId}`)
-console.log(`Voice     : ${voice}`)
+console.log(`Voice     : ${voice}${defaultSystemVoice ? ` | System Voice: ${defaultSystemVoice}` : ''}`)
 console.log(`Force     : ${force}`)
 console.log(`Scene Gap : ${scenePauseMs > 0 ? `${scenePauseMs}ms breath pause${explicitScenePause ? ' (CLI)' : ' (franchise.json auto)'}` : '0ms (default)'}`)
 console.log('-'.repeat(78))
@@ -51,11 +52,16 @@ try {
     sceneDurations[sKey] = Number((durMs / 1000).toFixed(3))
   }
   const telemetryPath = path.join(epDir, 'audio_telemetry.json')
-  const narrativeHash = await TtsService.computeNarrativeHash(franchiseId, episodeId, { voice: result.voice || voice, scenePauseMs })
+  const narrativeHash = await TtsService.computeNarrativeHash(franchiseId, episodeId, {
+    voice: result.voice || voice,
+    systemVoice: defaultSystemVoice,
+    scenePauseMs
+  })
   fs.writeFileSync(telemetryPath, JSON.stringify({
     franchiseId,
     episodeId,
     voiceId: result.voice || voice,
+    systemVoiceId: defaultSystemVoice || null,
     scenePauseMs,
     totalDurationSeconds: Number(((result.totalDurationMs || 0) / 1000).toFixed(3)),
     generatedCount: result.generatedCount,
