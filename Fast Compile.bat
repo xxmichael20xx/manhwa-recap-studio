@@ -5,6 +5,7 @@ cd /d "%~dp0"
 
 echo ===================================================
 echo   Manhwa Recap Studio - Fast Compile Wizard
+echo   Active Series Mode (pass --all for archived)
 echo ===================================================
 
 node studio/scripts/fast-compile.mjs %*

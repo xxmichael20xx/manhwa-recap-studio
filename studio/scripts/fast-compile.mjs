@@ -43,6 +43,7 @@ if (!isMainThread) {
   const renderTask = async (task) => {
     const {
       imagePath,
+      isActionVideo = false,
       frames,
       motionIndex,
       clipPath,
@@ -77,7 +78,7 @@ if (!isMainThread) {
     if (isCachedValid) {
       try {
         await fs.copyFile(cachedClipPath, clipPath)
-        return { tag, frames, elapsedSec: 0.01, isCached: true }
+        return { tag, frames, elapsedSec: 0.01, isCached: true, isActionVideo }
       } catch (_) {
         isCachedValid = false
       }
@@ -85,6 +86,95 @@ if (!isMainThread) {
 
     const start = Date.now()
     const targetEncoder = encoder || 'new_gpu'
+    if (isActionVideo) {
+      // Native action video clip: ZERO Ken Burns / shake animation; preserve watermark & synced subtitles in single-pass!
+      const srcDur = await VideoService.probeMediaDurationSec(imagePath)
+      const shouldLoop = srcDur > 0 && srcDur < durationSec * 0.6
+      const shouldTempoFit = !shouldLoop && srcDur > 0 && srcDur < durationSec * 1.25
+      const ptsFactor = shouldTempoFit ? (durationSec / srcDur) : 1.0
+
+      const baseFilters = [
+        'scale=1920:1080:force_original_aspect_ratio=increase',
+        'crop=1920:1080',
+        'setsar=1'
+      ]
+      if (shouldTempoFit && Math.abs(ptsFactor - 1.0) > 0.01) {
+        baseFilters.push(`setpts=${ptsFactor.toFixed(5)}*PTS`)
+      }
+      baseFilters.push(`fps=${fps}`)
+
+      const hasWm = Boolean(singlePass && watermarkPath && fsSync.existsSync(watermarkPath))
+      const hasSubs = Boolean(singlePass && Array.isArray(subtitleCues) && subtitleCues.length > 0)
+      const sceneSrtPath = hasSubs ? `${clipPath}.scene.srt` : null
+
+      if (hasSubs) {
+        const fmt = (sec) => {
+          const s = Math.max(0, Number(sec) || 0)
+          const h = String(Math.floor(s / 3600)).padStart(2, '0')
+          const m = String(Math.floor((s % 3600) / 60)).padStart(2, '0')
+          const ss = String(Math.floor(s % 60)).padStart(2, '0')
+          const ms = String(Math.floor((s % 1) * 1000)).padStart(3, '0')
+          return `${h}:${m}:${ss},${ms}`
+        }
+        const srtBody = subtitleCues.map((c, idx) => `${idx + 1}\n${fmt(c.startSec)} --> ${fmt(c.endSec)}\n${c.text}`).join('\n\n')
+        await fs.writeFile(sceneSrtPath, srtBody, 'utf-8')
+      }
+
+      try {
+        const ffArgs = ['-y']
+        if (shouldLoop) ffArgs.push('-stream_loop', '-1')
+        ffArgs.push('-i', imagePath)
+        if (hasWm) ffArgs.push('-i', watermarkPath)
+
+        const subFilter = hasSubs
+          ? `subtitles='${sceneSrtPath.replace(/\\/g, '/').replace(/:/g, '\\:')}':force_style='FontName=Arial,FontSize=20,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BackColour=&H64000000,BorderStyle=1,Outline=2.5,Shadow=1.5,Alignment=2,MarginV=42'`
+          : null
+
+        if (hasWm) {
+          const wmX = Math.round(watermarkPos?.x ?? 1644)
+          const wmY = Math.round(watermarkPos?.y ?? 36)
+          const fc = `[0:v]${baseFilters.join(',')}[v0];[v0][1:v]overlay=${wmX}:${wmY}${subFilter ? `,${subFilter}` : ''},format=yuv420p[vout]`
+          ffArgs.push('-filter_complex', fc, '-map', '[vout]')
+        } else {
+          if (subFilter) baseFilters.push(subFilter)
+          baseFilters.push('format=yuv420p')
+          ffArgs.push('-vf', baseFilters.join(','))
+        }
+
+        ffArgs.push(
+          '-an',
+          '-t', durationSec.toFixed(3),
+          '-c:v', 'libx264',
+          '-profile:v', 'high',
+          '-level', '4.1',
+          '-preset', 'veryfast',
+          '-crf', '19',
+          '-r', String(fps),
+          '-fps_mode', 'cfr',
+          '-video_track_timescale', '12288',
+          '-pix_fmt', 'yuv420p',
+          '-movflags', '+faststart',
+          clipPath
+        )
+
+        await new Promise((resolve, reject) => {
+          const proc = spawn('ffmpeg', ffArgs)
+          let stderr = ''
+          proc.stderr.on('data', d => { stderr += d.toString() })
+          proc.on('close', code => code === 0 ? resolve() : reject(new Error(`Action video render failed (${code}): ${stderr.slice(-300)}`)))
+          proc.on('error', reject)
+        })
+      } finally {
+        if (sceneSrtPath) await fs.unlink(sceneSrtPath).catch(() => {})
+      }
+
+      if (cachedClipPath) {
+        await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
+      }
+      const elapsedSec = Number(((Date.now() - start) / 1000).toFixed(2))
+      return { tag, frames, elapsedSec, isCached: false, isActionVideo: true }
+    }
+
     try {
       await MotionEngine.renderSceneClip({
         imagePath,
@@ -397,18 +487,67 @@ const detectMuxEncoder = async (cpuOnly = false) => {
 }
 
 const resolveBeatImagePath = (tag, globalBeatIdx, existingFiles, imagesDir) => {
+  const imageOnly = existingFiles.filter(f => /\.(jpe?g|png|webp)$/i.test(f))
   const variants = [
     `${tag}.jpg`,
     `${tag}.png`,
+    `${tag}.jpeg`,
+    `${tag}.webp`,
     `${tag.replace('_', '')}.jpg`,
     `${tag.replace('_', '')}.png`
   ]
-  let filename = variants.find(v => existingFiles.includes(v))
-  if (!filename && existingFiles.length > 0) {
-    filename = existingFiles[globalBeatIdx % existingFiles.length]
+  let filename = variants.find(v => imageOnly.includes(v))
+  if (!filename && imageOnly.length > 0) {
+    filename = imageOnly[globalBeatIdx % imageOnly.length]
   }
   if (!filename) filename = `${tag}.jpg`
   return path.join(imagesDir, filename)
+}
+
+/**
+ * Dynamically read series lifecycle status from `studio/scripts/tracker.js` (`SERIES_META`)
+ * and optional per-series `franchise.json` (`status`) so Fast Compile shows ONLY active series by default.
+ */
+const loadSeriesLifecycleStatuses = async () => {
+  const statusMap = new Map()
+  const trackerPath = path.join(__dirname, 'tracker.js')
+  if (fsSync.existsSync(trackerPath)) {
+    try {
+      const src = await fs.readFile(trackerPath, 'utf-8')
+      const blockMatch = src.match(/const\s+SERIES_META\s*=\s*\{([\s\S]*?)\n\}/)
+      if (blockMatch) {
+        const entryRegex = /['"](Series_\d+[^'"]+)['"]\s*:\s*\{[\s\S]*?status\s*:\s*['"]([A-Z_]+)['"]/g
+        let m
+        while ((m = entryRegex.exec(blockMatch[1])) !== null) {
+          statusMap.set(m[1], m[2].toUpperCase())
+        }
+      }
+    } catch (_) {}
+  }
+  return statusMap
+}
+
+const isFranchiseActive = async (franchiseId, trackerStatuses) => {
+  const inactiveStates = new Set(['DROPPED', 'COMPLETED', 'PAUSED', 'PLANNING', 'ARCHIVED'])
+  const trackerStatus = trackerStatuses.get(franchiseId)
+  if (trackerStatus) {
+    return trackerStatus === 'ACTIVE'
+  }
+  const fJsonPath = path.join(franchisesDir, franchiseId, 'franchise.json')
+  if (fsSync.existsSync(fJsonPath)) {
+    try {
+      const fj = JSON.parse(await fs.readFile(fJsonPath, 'utf-8'))
+      const s = String(fj.status || fj.lifecycle || '').toUpperCase()
+      if (s && inactiveStates.has(s)) return false
+    } catch (_) {}
+  }
+  // New series not yet listed in tracker.js are active if they have at least one EP* folder on disk
+  try {
+    const entries = await fs.readdir(path.join(franchisesDir, franchiseId), { withFileTypes: true })
+    return entries.some(e => e.isDirectory() && /^EP\d+/i.test(e.name))
+  } catch (_) {
+    return false
+  }
 }
 
 const buildBatchSrt = async (rawCues, batchStartTime, batchDuration, outSrtPath) => {
@@ -727,13 +866,24 @@ const isBatchUpToDate = async (videoDir, batchCode, batchIdxNum, totalScenes, im
 
     const startScene = batchIdxNum * 24 + 1
     const endScene = Math.min((batchIdxNum + 1) * 24, totalScenes)
+    const clipsDir = path.resolve(imagesDir, '..', 'clips')
+    const hasClipsDir = fsSync.existsSync(clipsDir)
     for (let s = startScene; s <= endScene; s++) {
       const imgNum = String(s).padStart(3, '0')
-      for (const ext of ['.jpg', '.png']) {
+      for (const ext of ['.jpg', '.jpeg', '.png', '.webp', '.mp4', '.webm', '.mov']) {
         const imgPath = path.join(imagesDir, `IMG_${imgNum}${ext}`)
         if (fsSync.existsSync(imgPath)) {
           const imgStat = await fs.stat(imgPath)
           if (imgStat.mtimeMs > stat.mtimeMs) return false
+        }
+      }
+      if (hasClipsDir) {
+        for (const ext of ['.mp4', '.webm', '.mov']) {
+          const clipPath = path.join(clipsDir, `IMG_${imgNum}${ext}`)
+          if (fsSync.existsSync(clipPath)) {
+            const clipStat = await fs.stat(clipPath)
+            if (clipStat.mtimeMs > stat.mtimeMs) return false
+          }
         }
       }
     }
@@ -773,15 +923,27 @@ const getEpisodeReadiness = async (franchiseId, episodeId) => {
 
   const matrixScenes = await ImageService.getPromptMatrixScenes(franchiseId, episodeId).catch(() => [])
   const expectedCount = matrixScenes.length
-  const existingFiles = fsSync.existsSync(imagesDir) ? await fs.readdir(imagesDir) : []
-  const imgFiles = existingFiles.filter(f => /\.(jpg|jpeg|png)$/i.test(f))
+  const clipsDir = path.join(epDir, 'clips')
+  const imgEntries = fsSync.existsSync(imagesDir) ? await fs.readdir(imagesDir) : []
+  const clipEntries = fsSync.existsSync(clipsDir)
+    ? (await fs.readdir(clipsDir)).filter(f => /\.(mp4|webm|mov)$/i.test(f))
+    : []
+  const existingFiles = [...new Set([...clipEntries, ...imgEntries])]
+  const seenMediaTags = new Set()
+  let videoCount = 0
+  for (const f of existingFiles) {
+    const m = f.match(/^(IMG_?\d+)\.(jpe?g|png|webp|mp4|webm|mov)$/i)
+    if (!m) continue
+    const num = m[1].replace(/[^0-9]/g, '').padStart(3, '0')
+    seenMediaTags.add(`IMG_${num}`)
+    if (/\.(mp4|webm|mov)$/i.test(f)) videoCount++
+  }
 
   const missingTags = []
   for (const s of matrixScenes) {
-    const tag = s.tag
-    const variants = [`${tag}.jpg`, `${tag}.png`, `${tag.replace('_', '')}.jpg`, `${tag.replace('_', '')}.png`]
-    if (!variants.some(v => existingFiles.includes(v))) {
-      missingTags.push(tag)
+    const found = ImageService.resolveImageFilename(s.tag, existingFiles)
+    if (!found) {
+      missingTags.push(s.tag)
     }
   }
 
@@ -814,7 +976,8 @@ const getEpisodeReadiness = async (franchiseId, episodeId) => {
     hasScript,
     hasMatrix: fsSync.existsSync(path.join(epDir, '02_Prompt_Matrix.md')),
     expectedCount,
-    imageCount: imgFiles.length,
+    imageCount: seenMediaTags.size,
+    videoCount,
     missingTags,
     hasAudio: hasAudioFile && !audioStale,
     hasSrt: hasSrtFile && !audioStale,
@@ -892,39 +1055,60 @@ const runInteractiveWizard = async (opts) => {
     console.log('⚡ MANHWA FAST-COMPILE WIZARD (Headless Worker Threads)')
     console.log('════════════════════════════════════════════════════════════════')
 
-    const franchiseDirs = (await fs.readdir(franchisesDir, { withFileTypes: true }))
+    const allFranchiseDirs = (await fs.readdir(franchisesDir, { withFileTypes: true }))
       .filter(d => d.isDirectory() && d.name.startsWith('Series_'))
       .map(d => d.name)
       .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
 
-    if (franchiseDirs.length === 0) throw new Error(`No Series_* folders found in ${franchisesDir}`)
+    if (allFranchiseDirs.length === 0) throw new Error(`No Series_* folders found in ${franchisesDir}`)
 
-    const retiredSeriesPrefixes = ['Series_01_', 'Series_02_', 'Series_03_']
-    const releaseLog = await ReleaseLogService.loadLog()
-
-    console.log('\nSelect Series:')
-    for (let i = 0; i < franchiseDirs.length; i++) {
-      const fId = franchiseDirs[i]
-      const isRetired = retiredSeriesPrefixes.some(p => fId.startsWith(p))
-      let pendingCount = 0
-      if (!isRetired) {
-        const epEntries = (await fs.readdir(path.join(franchisesDir, fId), { withFileTypes: true }))
-          .filter(e => e.isDirectory() && /^EP\d+/i.test(e.name))
-        for (const ep of epEntries) {
-          const imgs = fsSync.existsSync(path.join(franchisesDir, fId, ep.name, 'images'))
-            ? (await fs.readdir(path.join(franchisesDir, fId, ep.name, 'images'))).filter(f => /\.(jpg|jpeg|png)$/i.test(f)).length
-            : 0
-          const hasMaster = fsSync.existsSync(VideoService.getMasterVideoPath(fId, ep.name))
-          const epLog = ReleaseLogService.getEpisodeEntry(releaseLog, fId, ep.name)
-          if (imgs > 0 && !hasMaster && !epLog?.isLoggedCompiled) pendingCount++
+    const trackerStatuses = await loadSeriesLifecycleStatuses()
+    let franchiseDirs = []
+    if (opts.showAll) {
+      franchiseDirs = allFranchiseDirs
+    } else {
+      for (const fId of allFranchiseDirs) {
+        if (await isFranchiseActive(fId, trackerStatuses)) {
+          franchiseDirs.push(fId)
         }
       }
+      if (franchiseDirs.length === 0) franchiseDirs = allFranchiseDirs
+    }
+    const hiddenSeriesCount = allFranchiseDirs.length - franchiseDirs.length
+    const releaseLog = await ReleaseLogService.loadLog()
+
+    console.log(opts.showAll ? '\nSelect Series (All):' : '\nSelect Active Series:')
+    if (hiddenSeriesCount > 0) {
+      console.log(`  (${hiddenSeriesCount} archived/dropped/planning series hidden; run with --all to show all)`)
+    }
+    let defaultSeriesIdx = 0
+    let foundPendingSeries = false
+    for (let i = 0; i < franchiseDirs.length; i++) {
+      const fId = franchiseDirs[i]
+      let pendingCount = 0
+      const epEntries = (await fs.readdir(path.join(franchisesDir, fId), { withFileTypes: true }))
+        .filter(e => e.isDirectory() && /^EP\d+/i.test(e.name))
+      for (const ep of epEntries) {
+        const imgDir = path.join(franchisesDir, fId, ep.name, 'images')
+        const clipsDir = path.join(franchisesDir, fId, ep.name, 'clips')
+        const mediaCount =
+          (fsSync.existsSync(imgDir) ? (await fs.readdir(imgDir)).filter(f => /\.(jpe?g|png|webp|mp4|webm|mov)$/i.test(f)).length : 0) +
+          (fsSync.existsSync(clipsDir) ? (await fs.readdir(clipsDir)).filter(f => /\.(mp4|webm|mov)$/i.test(f)).length : 0)
+        const hasMaster = fsSync.existsSync(VideoService.getMasterVideoPath(fId, ep.name))
+        const epLog = ReleaseLogService.getEpisodeEntry(releaseLog, fId, ep.name)
+        if (mediaCount > 0 && !hasMaster && !epLog?.isLoggedCompiled) pendingCount++
+      }
+      if (pendingCount > 0 && !foundPendingSeries) {
+        defaultSeriesIdx = i
+        foundPendingSeries = true
+      }
+      const stTag = opts.showAll ? ` (${trackerStatuses.get(fId) || 'ACTIVE'})` : ''
       const badge = pendingCount > 0 ? ` [⏳ ${pendingCount} pending]` : ''
-      console.log(`  [${i + 1}] ${fId}${badge}`)
+      console.log(`  [${i + 1}] ${fId}${stTag}${badge}`)
     }
 
-    const sAns = (await prompt.ask('\nEnter Series # (e.g. 7): ')).trim()
-    const sIdx = parseInt(sAns, 10) - 1
+    const sAns = (await prompt.ask(`\nEnter Series # [default ${defaultSeriesIdx + 1}]: `)).trim()
+    const sIdx = sAns === '' ? defaultSeriesIdx : (parseInt(sAns, 10) - 1)
     if (isNaN(sIdx) || sIdx < 0 || sIdx >= franchiseDirs.length) {
       throw new Error(`Invalid series selection: "${sAns}"`)
     }
@@ -960,7 +1144,8 @@ const runInteractiveWizard = async (opts) => {
     let defaultEpIdx = epDirs.length - 1
     for (let i = 0; i < visibleEntries.length; i++) {
       const { epId, st, epLog } = visibleEntries[i]
-      const imgLabel = st.expectedCount > 0 ? `${st.imageCount}/${st.expectedCount}` : `${st.imageCount}`
+      const imgBase = st.expectedCount > 0 ? `${st.imageCount}/${st.expectedCount}` : `${st.imageCount}`
+      const imgLabel = st.videoCount > 0 ? `${imgBase} (${st.videoCount} vid)` : imgBase
       const audLabel = st.hasAudio && st.hasSrt ? 'audio=OK' : 'audio=MISSING'
       const masterLabel = st.hasMaster
         ? 'master=OK'
@@ -981,7 +1166,7 @@ const runInteractiveWizard = async (opts) => {
 
     console.log('\n── Pre-Flight Validation ───────────────────────────────────────')
     console.log(`Script : ${status.hasScript ? 'OK' : 'MISSING'} | Matrix: ${status.hasMatrix ? 'OK' : 'MISSING'}`)
-    console.log(`Images : ${status.imageCount}/${status.expectedCount || '?'} plates`)
+    console.log(`Images : ${status.imageCount}/${status.expectedCount || '?'} scenes${status.videoCount > 0 ? ` (${status.videoCount} action video)` : ''}`)
     console.log(`Audio  : ${status.hasAudio ? 'OK' : 'MISSING'} | SRT: ${status.hasSrt ? 'OK' : 'MISSING'}`)
 
     if (!status.hasScript || !status.hasMatrix) {
@@ -1070,6 +1255,7 @@ Examples:
   node studio/scripts/fast-compile.mjs Series_07 EP07 --engine skia
 
 Options:
+  --all                Show all series & archived episodes in the interactive wizard (default: ACTIVE only)
   --act N              Compile & stitch all episodes in Act N + auto-update launch package
   --workers N          Parallel worker threads (default: min(6, cpus-2), max: 10)
   --nvenc-sessions N   Max concurrent NVENC encodes (default: 3, max: 8)
@@ -1139,9 +1325,15 @@ if (isMainThread) {
     }
 
     const existingImages = fsSync.existsSync(imagesDir) ? await fs.readdir(imagesDir) : []
-    const imgFilesOnly = existingImages.filter(f => /\.(jpg|jpeg|png)$/i.test(f))
-    if (imgFilesOnly.length === 0) {
-      throw new Error(`No scene images found in ${imagesDir}. Generate/save scene plates first.`)
+    const imgFilesOnly = existingImages.filter(f => /\.(jpe?g|png|webp)$/i.test(f))
+    const imagesVideoFiles = existingImages.filter(f => /\.(mp4|webm|mov)$/i.test(f))
+    const clipsDir = path.join(franchisesDir, franchiseId, episodeId, 'clips')
+    const clipVideoFiles = fsSync.existsSync(clipsDir)
+      ? (await fs.readdir(clipsDir)).filter(f => /\.(mp4|webm|mov)$/i.test(f))
+      : []
+    const totalActionVideos = new Set([...imagesVideoFiles, ...clipVideoFiles]).size
+    if (imgFilesOnly.length === 0 && totalActionVideos === 0) {
+      throw new Error(`No scene images or action videos found in ${imagesDir}. Assign scene media first.`)
     }
 
     const totalDuration = await VideoService.getAudioDuration(masterAudioPath)
@@ -1200,7 +1392,7 @@ if (isMainThread) {
     console.log('════════════════════════════════════════════════════════════════')
     console.log(`Franchise : ${franchiseId}`)
     console.log(`Episode   : ${episodeId}`)
-    console.log(`Images    : ${imgFilesOnly.length} files | Timeline Cuts: ${fullBeats.length} (${totalBatches} batches)`)
+    console.log(`Images    : ${imgFilesOnly.length} stills${totalActionVideos > 0 ? ` + ${totalActionVideos} action video(s)` : ''} | Timeline Cuts: ${fullBeats.length} (${totalBatches} batches)`)
     console.log(`Audio     : ${totalDuration.toFixed(1)}s | SRT: ${hasSrt ? `${rawSrtCues.length} cues` : 'MISSING'}`)
     console.log(`SFX Layer : ${opts.enableSfx ? `ON (${sfxPlan.activeEvents.length} ready / ${sfxPlan.plannedEvents.length} matched, cooldown ${sfxPlan.cooldownSec}s, ${sfxPlan.sfxVolume}dB)` : 'OFF (disabled via --no-sfx)'}`)
     console.log(`Motion FX : ${opts.enableImpactMotion ? `ON (${motionPlan.events.length} accented scenes, cooldown ${motionPlan.cooldownSec}s)` : 'OFF (disabled via --no-impact-motion)'}`)
@@ -1236,7 +1428,13 @@ if (isMainThread) {
       eng: opts.engine === 'skia' ? 'skia' : (gpuProbe.available ? 'gpu' : 'skia')
     })).digest('hex').slice(0, 10)
 
-    const makeCacheKey = (beat, globalIdx, sceneCues, wmSig, fxEntry = null) => {
+    const makeCacheKey = (beat, globalIdx, sceneCues, wmSig, fxEntry = null, isActionVideo = false) => {
+      if (isActionVideo) {
+        const cueHash = opts.singlePass
+          ? crypto.createHash('sha1').update(JSON.stringify({ sceneCues, wmSig: wmSig || 'none' })).digest('hex').slice(0, 8)
+          : '2p'
+        return `${beat.tag}_f${beat.frames}_actionvid_${cueHash}.mp4`
+      }
       const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
         ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
         : ''
@@ -1274,8 +1472,17 @@ if (isMainThread) {
             const beat = slice[i]
             const globalIdx = start + i
             const sceneCues = opts.singlePass ? sliceSceneSubtitles(rawSrtCues, beat.startTime, beat.endTime) : []
+            const media = VideoService.findSceneMedia(
+              beat.tag,
+              globalIdx,
+              imagesDir,
+              imgFilesOnly,
+              clipsDir,
+              clipVideoFiles,
+              imagesVideoFiles
+            )
             const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
-            const cacheKey = makeCacheKey(beat, globalIdx, sceneCues, bakedWatermark?.signature, fxEntry)
+            const cacheKey = makeCacheKey(beat, globalIdx, sceneCues, bakedWatermark?.signature, fxEntry, media.mediaType === 'video')
             if (fsSync.existsSync(path.join(clipCacheDir, cacheKey))) cacheHits++
           }
         }
@@ -1362,17 +1569,28 @@ if (isMainThread) {
           await Promise.all(targetBeats.map(async (beat, localIdx) => {
             const globalBeatIdx = startIdx + localIdx
             const clipPath = path.join(tempClipsDir, `clip_${String(localIdx).padStart(3, '0')}.mp4`)
-            const imagePath = resolveBeatImagePath(beat.tag, globalBeatIdx, existingImages, imagesDir)
+            const media = VideoService.findSceneMedia(
+              beat.tag,
+              globalBeatIdx,
+              imagesDir,
+              imgFilesOnly,
+              clipsDir,
+              clipVideoFiles,
+              imagesVideoFiles
+            )
+            const isActionVideo = media.mediaType === 'video'
+            const imagePath = media.mediaPath
             const sceneCues = (opts.singlePass && opts.burnSubtitles)
               ? sliceSceneSubtitles(rawSrtCues, beat.startTime, beat.endTime)
               : []
-            const fxEntry = motionPlan?.byTag?.get(beat.tag) || null
-            const cacheKey = makeCacheKey(beat, globalBeatIdx, sceneCues, bakedWatermark?.signature, fxEntry)
+            const fxEntry = isActionVideo ? null : (motionPlan?.byTag?.get(beat.tag) || null)
+            const cacheKey = makeCacheKey(beat, globalBeatIdx, sceneCues, bakedWatermark?.signature, fxEntry, isActionVideo)
             const cachedClipPath = path.join(clipCacheDir, cacheKey)
 
             // Gate NVENC sessions via shared semaphore so workers never trip consumer GPU session caps
             const res = await nvencSem.run(() => pool.run({
               imagePath,
+              isActionVideo,
               frames: beat.frames,
               motionIndex: opts.kenBurns ? globalBeatIdx : 0,
               clipPath,
@@ -1387,13 +1605,14 @@ if (isMainThread) {
               subtitleCues: sceneCues,
               effectType: fxEntry?.effectType || 'none',
               flashColor: fxEntry?.flashColor || 'white',
-              panelScroll: usePanelScroll
+              panelScroll: isActionVideo ? false : usePanelScroll
             }))
 
             clipPaths[localIdx] = clipPath
             doneCount++
             const statusLabel = res.isCached ? '⚡ cached' : `${res.elapsedSec}s`
-            process.stdout.write(`  [${batchCode}] ${doneCount}/${targetBeats.length} ${res.tag} (${statusLabel})\n`)
+            const vidTag = res.isActionVideo ? ' [VIDEO]' : ''
+            process.stdout.write(`  [${batchCode}] ${doneCount}/${targetBeats.length} ${res.tag}${vidTag} (${statusLabel})\n`)
           }))
 
           const concatListPath = path.join(tempClipsDir, 'concat_list.txt')
