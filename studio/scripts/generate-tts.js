@@ -10,6 +10,8 @@ const __dirname = path.dirname(__filename)
 const args = process.argv.slice(2)
 let scenePauseMs = undefined
 let explicitScenePause = false
+let rateOverride = undefined
+let pitchOverride = undefined
 const positionalArgs = []
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--scene-pause' && args[i + 1]) {
@@ -18,6 +20,14 @@ for (let i = 0; i < args.length; i++) {
   } else if (args[i].startsWith('--scene-pause=')) {
     scenePauseMs = Math.max(0, Math.min(2000, parseInt(args[i].split('=')[1], 10) || 0))
     explicitScenePause = true
+  } else if (args[i] === '--rate' && args[i + 1]) {
+    rateOverride = args[++i]
+  } else if (args[i].startsWith('--rate=')) {
+    rateOverride = args[i].split('=')[1]
+  } else if (args[i] === '--pitch' && args[i + 1]) {
+    pitchOverride = args[++i]
+  } else if (args[i].startsWith('--pitch=')) {
+    pitchOverride = args[i].split('=')[1]
   } else if (!args[i].startsWith('--')) {
     positionalArgs.push(args[i])
   }
@@ -29,6 +39,13 @@ if (!explicitScenePause) {
 }
 const defaultBibleVoice = await TtsService.getCanonicalVoice(franchiseId)
 const defaultSystemVoice = await TtsService.getCanonicalSystemVoice(franchiseId)
+const canonicalProsody = await TtsService.getCanonicalProsody(franchiseId)
+const effectiveProsody = TtsService.normalizeProsodyOptions({
+  ...canonicalProsody,
+  ...(rateOverride !== undefined ? { rate: rateOverride } : {}),
+  ...(pitchOverride !== undefined ? { pitch: pitchOverride } : {})
+})
+const allowCustomVoice = Boolean(positionalArgs[2])
 const voice = positionalArgs[2] || defaultBibleVoice
 const force = args.includes('--force')
 
@@ -37,13 +54,19 @@ console.log('  MANHWA RECAP STUDIO — AUTOMATED EDGETTS EPISODE AUDIO SYNTHESIZ
 console.log('='.repeat(78))
 console.log(`Franchise : ${franchiseId}`)
 console.log(`Episode   : ${episodeId}`)
-console.log(`Voice     : ${voice}${defaultSystemVoice ? ` | System Voice: ${defaultSystemVoice}` : ''}`)
+console.log(`Voice     : ${voice}${allowCustomVoice ? ' (CLI override)' : ''}${defaultSystemVoice ? ` | System Voice: ${defaultSystemVoice}` : ''}`)
+console.log(`Prosody   : ${TtsService.serializeProsodyKey(effectiveProsody) || 'default'} | Source Bitrate: 96kbps`)
 console.log(`Force     : ${force}`)
 console.log(`Scene Gap : ${scenePauseMs > 0 ? `${scenePauseMs}ms breath pause${explicitScenePause ? ' (CLI)' : ' (franchise.json auto)'}` : '0ms (default)'}`)
 console.log('-'.repeat(78))
 
 try {
-  const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, { force, scenePauseMs })
+  const result = await TtsService.generateEpisodeAudio(franchiseId, episodeId, voice, {
+    force,
+    scenePauseMs,
+    allowCustomVoice,
+    prosody: effectiveProsody
+  })
   const epDir = path.resolve(__dirname, '../../01_Franchises', franchiseId, episodeId)
   const sceneDurations = {}
   for (const f of result.files || []) {
@@ -55,13 +78,17 @@ try {
   const narrativeHash = await TtsService.computeNarrativeHash(franchiseId, episodeId, {
     voice: result.voice || voice,
     systemVoice: defaultSystemVoice,
-    scenePauseMs
+    scenePauseMs,
+    prosody: effectiveProsody
   })
   fs.writeFileSync(telemetryPath, JSON.stringify({
     franchiseId,
     episodeId,
     voiceId: result.voice || voice,
     systemVoiceId: defaultSystemVoice || null,
+    voiceRate: effectiveProsody.rate || null,
+    voicePitch: effectiveProsody.pitch || null,
+    outputBitrate: '96k',
     scenePauseMs,
     totalDurationSeconds: Number(((result.totalDurationMs || 0) / 1000).toFixed(3)),
     generatedCount: result.generatedCount,

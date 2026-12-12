@@ -810,7 +810,7 @@
               <span>Master Voiceover Audio Track Ready</span>
             </div>
             <div class="text-[11px] font-mono text-purple-700 dark:text-purple-300">
-              audio/01_Episode_Master.mp3 • 48kbps Mono MP3
+              audio/01_Episode_Master.mp3 • 192kbps Stereo MP3 (96k Neural Source)
             </div>
           </div>
           <audio 
@@ -2267,7 +2267,7 @@ const openProgressModal = () => {
   modalState.value.isMinimized = false
 }
 
-const selectedVoice = ref('en-GB-RyanNeural')
+const selectedVoice = ref('en-US-AndrewMultilingualNeural')
 const synthesizingAudio = ref(false)
 const masterAudioPlayer = ref(null)
 

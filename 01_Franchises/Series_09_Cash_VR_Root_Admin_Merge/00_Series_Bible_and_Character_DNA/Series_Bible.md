@@ -143,7 +143,8 @@ flowchart TD
 {
   "styleName": "Zero Crown (Modern Dark Urban Fantasy & Cyber-VR Convergence)",
   "format": "16:9",
-  "voiceId": "en-US-ChristopherNeural",
+  "voiceId": "en-US-AndrewMultilingualNeural",
+  "voiceRate": "-4%",
   "genreRule": "Modern dark urban fantasy and sci-fi VR action manhwa webtoon art style, sharp black ink linework, crisp atmospheric illumination, vibrant high-contrast cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed). Neo-Seoul concrete and glass high-rise metropolis transformed by glowing cyan Crucible Aegis-Rune pylons, fractured golden-code sky convergences, abyssal obsidian VR sanctums, and high-tech military containment perimeters.",
   "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Never generate medieval knights, peasant villages, parchment scrolls, or Victorian doublets in modern Neo-Seoul scenes. Never depict Shin Kang smiling nonchalantly with hands in pockets during lethal crises. Never inject raw algebraic math, LaTeX formulas, or developer meta-jargon into spoken scripts. Never render floating disembodied hands touching holographic Admin screens.",
   "crowdRule": "Softly blurred diverse background soldiers, panicked commuters, or corporate operators permitted ONLY in public Neo-Seoul plazas, raid blockades, and K-Aegis command halls. In Shin's apartment, Chronos's 100th-Floor throne chamber, and solo dungeon runs, enforce strict isolation with zero extraneous bystanders.",

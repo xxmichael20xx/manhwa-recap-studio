@@ -142,7 +142,8 @@ ACT_NOVELTY_LEDGER:
 {
   "styleName": "Chrono Harvest Origin Assassin (Bright 2026 & Sunlit Fantasy VR)",
   "format": "16:9",
-  "voiceId": "en-GB-RyanNeural",
+  "voiceId": "en-US-AndrewMultilingualNeural",
+  "voiceRate": "-4%",
   "pacingProfile": "storyteller_velocity",
   "genreRule": "Vibrant bright modern 2026 and sunlit coastal high-fantasy RPG manhwa webtoon art style, full adult manhwa proportions, sharp black ink linework, crisp daylight illumination, high-contrast 2D cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed).",
   "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Zero chibi or super-deformed proportions, zero 3D CGI, zero photorealism, zero split panels or comic borders. Never mix modern 2026 streetwear into VR fantasy scenes, and never render medieval armor in 2026 real-world scenes (Lv.10+ IRL extraction manifests weapons/skills subtly in modern 2026 attire).",

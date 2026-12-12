@@ -109,7 +109,8 @@ ACT_NOVELTY_LEDGER:
 {
   "styleName": "Infinite Devourer Archer (Sunlit LitRPG & 2026 Dual-World)",
   "format": "16:9",
-  "voiceId": "en-GB-RyanNeural",
+  "voiceId": "en-US-AndrewMultilingualNeural",
+  "voiceRate": "-4%",
   "pacingProfile": "storyteller_velocity",
   "genreRule": "Vibrant sunlit high-fantasy LitRPG manhwa webtoon art style with crisp modern 2026 Earth contrast, full adult manhwa proportions, sharp black ink linework, crisp daylight illumination, high-contrast 2D cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed).",
   "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Zero chibi or super-deformed proportions, zero 3D CGI, zero photorealism, zero split panels or comic borders. Never render physical back quivers on Ronan Mercer once Mana Arrows are active.",

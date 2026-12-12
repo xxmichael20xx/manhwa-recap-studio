@@ -66,6 +66,11 @@ export class TtsService {
       const pauseMs = opts.scenePauseMs !== undefined
         ? Math.max(0, Math.min(2000, Math.round(Number(opts.scenePauseMs) || 0)))
         : await this.getCanonicalScenePauseMs(franchiseId)
+      const prosody = opts.prosody !== undefined
+        ? this.normalizeProsodyOptions(opts.prosody)
+        : await this.getCanonicalProsody(franchiseId)
+      const prosodyKey = this.serializeProsodyKey(prosody)
+      const prosodyPart = prosodyKey ? `|prosody:${prosodyKey}` : ''
       const sysPart = systemVoice ? `|sysVoice:${systemVoice}` : ''
       let voiceRoutingPart = ''
       if (systemVoice) {
@@ -81,7 +86,7 @@ export class TtsService {
           voiceRoutingPart = `\nvoiceRoutes:${routedLines.join(',')}`
         }
       }
-      const normalized = `voice:${voice}${sysPart}|pause:${pauseMs}${voiceRoutingPart}\n` + Array.from(clauses.entries()).map(([k, v]) => `${k}:${v}`).join('\n')
+      const normalized = `voice:${voice}${sysPart}|pause:${pauseMs}${prosodyPart}${voiceRoutingPart}\n` + Array.from(clauses.entries()).map(([k, v]) => `${k}:${v}`).join('\n')
       return PromptDnaCompiler.sha256(normalized, 24)
     } catch (_) {
       return null
@@ -139,7 +144,7 @@ export class TtsService {
         if (mDirect && mDirect[1]) return mDirect[1].trim()
       }
     } catch (_) {}
-    return 'en-GB-RyanNeural'
+    return 'en-US-AndrewMultilingualNeural'
   }
 
   static async getCanonicalSystemVoice(franchiseId) {
@@ -165,6 +170,58 @@ export class TtsService {
       }
     } catch (_) {}
     return null
+  }
+
+  static normalizeProsodyOptions(raw = {}) {
+    const out = {}
+    if (!raw || typeof raw !== 'object') return out
+    const clean = v => (v === null || v === undefined ? '' : String(v).trim())
+    const rate = clean(raw.rate)
+    const pitch = clean(raw.pitch)
+    const volume = clean(raw.volume)
+    if (rate && rate !== '0%' && rate !== '+0%' && rate !== 'default') out.rate = rate
+    if (pitch && pitch !== '0Hz' && pitch !== '+0Hz' && pitch !== '0%' && pitch !== '+0%' && pitch !== 'default') out.pitch = pitch
+    if (volume && volume !== '0%' && volume !== '+0%' && volume !== 'default') out.volume = volume
+    return out
+  }
+
+  static serializeProsodyKey(prosody = {}) {
+    const norm = this.normalizeProsodyOptions(prosody)
+    const parts = []
+    if (norm.rate) parts.push(`r=${norm.rate}`)
+    if (norm.pitch) parts.push(`p=${norm.pitch}`)
+    if (norm.volume) parts.push(`v=${norm.volume}`)
+    return parts.join(',')
+  }
+
+  static async getCanonicalProsody(franchiseId) {
+    try {
+      const fJsonFile = path.join(franchisesDir, franchiseId, 'franchise.json')
+      if (fsSync.existsSync(fJsonFile)) {
+        const fj = JSON.parse(await fs.readFile(fJsonFile, 'utf8'))
+        const fromJson = this.normalizeProsodyOptions({
+          rate: fj.voice?.rate ?? fj.tts_rate,
+          pitch: fj.voice?.pitch ?? fj.tts_pitch,
+          volume: fj.voice?.volume ?? fj.tts_volume
+        })
+        if (Object.keys(fromJson).length > 0) return fromJson
+      }
+      const bibleFile = path.join(franchisesDir, franchiseId, '00_Series_Bible_and_Character_DNA', 'Series_Bible.md')
+      if (fsSync.existsSync(bibleFile)) {
+        const bText = await fs.readFile(bibleFile, 'utf8')
+        const m = bText.match(/<!--\s*STUDIO_BIBLE_DIRECTIVES_START\s*([\s\S]*?)\s*STUDIO_BIBLE_DIRECTIVES_END\s*-->/)
+        if (m && m[1]) {
+          const parsed = JSON.parse(m[1].trim())
+          const fromBible = this.normalizeProsodyOptions({
+            rate: parsed.voiceRate ?? parsed.rate,
+            pitch: parsed.voicePitch ?? parsed.pitch,
+            volume: parsed.voiceVolume ?? parsed.volume
+          })
+          if (Object.keys(fromBible).length > 0) return fromBible
+        }
+      }
+    } catch (_) {}
+    return {}
   }
 
   static sanitizeSpokenSegment(raw) {
@@ -268,7 +325,7 @@ export class TtsService {
         const proc = spawn('ffmpeg', [
           '-y', '-f', 'concat', '-safe', '0',
           '-i', listPath,
-          '-c:a', 'libmp3lame', '-ar', '24000', '-ac', '1', '-b:a', '48k',
+          '-c:a', 'libmp3lame', '-ar', '24000', '-ac', '1', '-b:a', '96k',
           outputPath
         ])
         let stderr = ''
@@ -301,10 +358,22 @@ export class TtsService {
 
   static async generateEpisodeAudio(franchiseId, episodeId, customVoice = null, options = {}) {
     // Strictly resolve canonical narrator & optional AI system voice from franchise.json / Series_Bible.md
-    const voice = await this.getCanonicalVoice(franchiseId)
+    // Allow explicit CLI/caller voice override only when options.allowCustomVoice === true
+    const voice = (options.allowCustomVoice && customVoice && typeof customVoice === 'string' && customVoice.trim())
+      ? customVoice.trim()
+      : await this.getCanonicalVoice(franchiseId)
     const systemVoice = options.systemVoice !== undefined
       ? options.systemVoice
       : await this.getCanonicalSystemVoice(franchiseId)
+    const canonicalProsody = await this.getCanonicalProsody(franchiseId)
+    const prosodyOptions = this.normalizeProsodyOptions({
+      ...canonicalProsody,
+      ...(options.prosody || {}),
+      ...(options.rate !== undefined ? { rate: options.rate } : {}),
+      ...(options.pitch !== undefined ? { pitch: options.pitch } : {}),
+      ...(options.volume !== undefined ? { volume: options.volume } : {})
+    })
+    const prosodyKey = this.serializeProsodyKey(prosodyOptions)
     const { force = false, batchIndex = null } = options
     const rawPause = options.scenePauseMs !== undefined
       ? options.scenePauseMs
@@ -382,7 +451,7 @@ export class TtsService {
     const results = []
     const allSubtitleEntries = []
 
-    const voiceLabel = systemVoice ? `${voice} + System:${systemVoice}` : voice
+    const voiceLabel = `${voice}${prosodyKey ? ` [${prosodyKey}]` : ''}${systemVoice ? ` + System:${systemVoice}` : ''}`
     this.updateStatus(franchiseId, episodeId, {
       status: 'running',
       progress: 5,
@@ -396,7 +465,7 @@ export class TtsService {
         try {
           const client = new MsEdgeTTS()
           await Promise.race([
-            client.setMetadata(targetVoice, OUTPUT_FORMAT.AUDIO_24KHZ_48KBITRATE_MONO_MP3, {
+            client.setMetadata(targetVoice, OUTPUT_FORMAT.AUDIO_24KHZ_96KBITRATE_MONO_MP3, {
               wordBoundaryEnabled: true,
               sentenceBoundaryEnabled: true
             }),
@@ -489,9 +558,10 @@ export class TtsService {
         }
 
         let isCacheValid = false
-        const hashPayload = voiceSegments.length === 1
+        const baseHashPayload = voiceSegments.length === 1
           ? `${voiceSegments[0].voice}:${voiceSegments[0].text}`
           : voiceSegments.map(s => `${s.voice}:${s.text}`).join('|')
+        const hashPayload = prosodyKey ? `${baseHashPayload}|prosody:${prosodyKey}` : baseHashPayload
         const sceneHash = PromptDnaCompiler.sha256(hashPayload, 32)
         const manifestEntry = ttsManifest[filename]
         if (fileExists && !force && fsSync.existsSync(metaPath)) {
@@ -513,7 +583,7 @@ export class TtsService {
                 const exactDurationSec = await this.getAudioDuration(filePath)
                 exactDurationMs = exactDurationSec > 0 
                   ? Math.round(exactDurationSec * 1000) 
-                  : Math.round((buffer.length * 8 * 1000) / 48000)
+                  : Math.round((buffer.length * 8 * 1000) / 96000)
               }
               
               if (Array.isArray(meta.relativeCues) && meta.relativeCues.length > 0) {
@@ -541,7 +611,14 @@ export class TtsService {
             const segWords = []
             try {
               const runSeg = async () => {
-                const res = await client.toStream(segText)
+                // Always send explicit SSML relative defaults (+0%/+0Hz/+0%) instead of msedge-tts numeric volume="100",
+                // which stalls Microsoft's 96kbps WebSocket endpoint on multi-sentence paragraphs.
+                const streamProsody = {
+                  rate: prosodyOptions.rate || '+0%',
+                  pitch: prosodyOptions.pitch || '+0Hz',
+                  volume: prosodyOptions.volume || '+0%'
+                }
+                const res = await client.toStream(segText, streamProsody)
                 const chunks = []
                 if (res.metadataStream) {
                   res.metadataStream.on('data', d => {
@@ -632,7 +709,7 @@ export class TtsService {
                   await fs.writeFile(segPath, segBuf)
                   tempSegPaths.push(segPath)
                   const segDurSec = await this.getAudioDuration(segPath)
-                  const segDurMs = segDurSec > 0 ? Math.round(segDurSec * 1000) : Math.round((segBuf.length * 8 * 1000) / 48000)
+                  const segDurMs = segDurSec > 0 ? Math.round(segDurSec * 1000) : Math.round((segBuf.length * 8 * 1000) / 96000)
                   for (const w of segWords) {
                     rawWords.push({
                       ttsWord: w.ttsWord,
@@ -652,7 +729,7 @@ export class TtsService {
               const exactDurationSec = await this.getAudioDuration(filePath)
               exactDurationMs = exactDurationSec > 0
                 ? Math.round(exactDurationSec * 1000)
-                : Math.round((buffer.length * 8 * 1000) / 48000)
+                : Math.round((buffer.length * 8 * 1000) / 96000)
             } catch (err) {
               const is429 = /429|Too Many Requests/i.test(err.message)
               console.warn(`Retry ${attempts}/2 for scene ${sceneIndex}: ${err.message}`)
@@ -697,7 +774,7 @@ export class TtsService {
               const exactDurationSec = await this.getAudioDuration(filePath)
               exactDurationMs = exactDurationSec > 0 
                 ? Math.round(exactDurationSec * 1000) 
-                : Math.round((buffer.length * 8 * 1000) / 48000)
+                : Math.round((buffer.length * 8 * 1000) / 96000)
             }
 
             // Reuse cached parsedSentences on cache hit instead of shadowing & re-aligning
@@ -923,7 +1000,7 @@ export class TtsService {
     const mins = Math.floor(totalSeconds / 60)
     const secs = totalSeconds % 60
     const formattedDuration = `${mins}m ${secs}s`
-    const narrativeHash = await this.computeNarrativeHash(franchiseId, episodeId, { voice, scenePauseMs: safePauseMs })
+    const narrativeHash = await this.computeNarrativeHash(franchiseId, episodeId, { voice, scenePauseMs: safePauseMs, prosody: prosodyOptions })
     const sceneDurations = {}
     for (const f of results) {
       const sKey = `IMG_${String(f.scene).padStart(3, '0')}`
@@ -935,6 +1012,9 @@ export class TtsService {
       episodeId,
       voiceId: voice,
       voice,
+      voiceRate: prosodyOptions.rate || null,
+      voicePitch: prosodyOptions.pitch || null,
+      outputBitrate: '96k',
       totalSeconds,
       totalDurationSeconds: Number((globalTimeMs / 1000).toFixed(3)),
       formattedDuration,
@@ -983,7 +1063,7 @@ export class TtsService {
         '-i', 'anullsrc=r=24000:cl=mono',
         '-t', durSec.toFixed(3),
         '-c:a', 'libmp3lame',
-        '-b:a', '48k',
+        '-b:a', '96k',
         '-ar', '24000',
         '-ac', '1',
         outputPath.replace(/\\/g, '/')

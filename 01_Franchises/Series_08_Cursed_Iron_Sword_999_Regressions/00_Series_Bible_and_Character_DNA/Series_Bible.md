@@ -151,7 +151,8 @@ flowchart TD
 {
   "styleName": "Cursed Iron Sword 999 Regressions (Grounded Dark Medieval Sword & Magic)",
   "format": "16:9",
-  "voiceId": "en-GB-RyanNeural",
+  "voiceId": "en-US-AndrewMultilingualNeural",
+  "voiceRate": "-4%",
   "genreRule": "Dark gothic medieval fantasy action manhwa webtoon art style (Concept 2 Astral Spire direction), sharp black ink linework, high-contrast chiaroscuro illumination under indigo storm-dusk skies with electric golden-crimson rim highlights, rich cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed). Grounded medieval sword-and-magic kingdom of Valenreach: rain-darkened basalt-and-limestone Royal Academy colosseums, bronze-and-obsidian leyline obelisks carved with luminous golden arcane hexagram runes, towering gothic spires encircled by colossal glowing golden-amber astrolabe rings, vaulted stone appraisal chambers, fractured subterranean mana-vein caverns, and high-altitude spire observatories.",
   "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Never generate modern streetwear, modern haircuts, hoodies, sneakers, backpacks, asphalt roads, cars, contemporary cityscapes, smartphones, or laboratory science equipment. Never portray Damon Cross as nonchalant, deadpan, or standing with hands in pockets during combat. All characters must strictly wear period-accurate medieval fantasy squire leathers, steel half-plate, or noble/archmage robes.",
   "crowdRule": "Background academy cadets, instructors, and noble spectators in soft depth-of-field blur permitted ONLY in public amphitheater duels and appraisal hall assemblies. In solo rift caverns and private council rooms, enforce strict isolation with zero extraneous background characters.",

@@ -15,11 +15,13 @@
     "vertical format"
   ],
   "voice": {
-    "id": "en-GB-RyanNeural"
+    "id": "en-US-AndrewMultilingualNeural",
+    "rate": "-4%"
   },
   "pacing": {
     "max_scene_seconds": 8,
-    "tts_wpm_measured": 155
+    "tts_wpm_measured": 155,
+    "scene_pause_ms": 350
   },
   "tier_distribution": {
     "min_multi_panel_ratio": 0,

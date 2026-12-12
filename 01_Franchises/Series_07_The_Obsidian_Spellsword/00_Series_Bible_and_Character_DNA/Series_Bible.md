@@ -124,7 +124,8 @@ To eliminate Act I visual consistency drift and static training filler, **all ep
 {
   "styleName": "The Obsidian Spellsword (High-Prestige Aristocratic Empire)",
   "format": "16:9",
-  "voiceId": "en-GB-RyanNeural",
+  "voiceId": "en-US-AndrewMultilingualNeural",
+  "voiceRate": "-4%",
   "genreRule": "High fantasy action manhwa webtoon art style, sharp black ink linework, clean crisp illumination, vibrant high-contrast cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed). The Grand Ducal Realm of House Vaelgard: an elegant, pristine aristocratic high-magic medieval palace built of polished white marble and silver granite, crowned with sapphire blue roofs and golden trim. Expansive polished stone courtyards flanked by cascading crystal-clear aqueduct fountains, manicured emerald gardens, fifty-foot ancient obsidian sword saint monument, glowing floating mana lanterns, and runic obsidian sparring arenas.",
   "forbiddenRule": "STRICTLY FORBIDDEN STYLE DRIFT: Never generate modern streetwear, modern haircuts, hoodies, sneakers, backpacks, asphalt roads, cars, contemporary cityscapes, or laboratory science equipment. Never use clinical physics jargon ('kinetic', 'vectors', 'telemetry', 'cellular lattice'). All characters must strictly wear period-accurate high-noble medieval fantasy attire (silk doublets, velvet mantles, silver-steel plate armor, tailored cravats, fine dueling leathers).",
   "crowdRule": "Background noble attendants, knights, and court scholars in soft depth-of-field blur permitted ONLY in public courtyards and exhibition banquets. In private study rotundas and master bedrooms, enforce strict isolation with zero extraneous background characters.",
