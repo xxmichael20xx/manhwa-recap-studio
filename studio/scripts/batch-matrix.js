@@ -510,10 +510,12 @@ function hydrateFromScaffoldsAndPatches(franchiseDir, epDir) {
 
   fs.writeFileSync(matrixPath, `${headerMarkdown}\n${allScenes.map(s => s.xml).join('\n\n')}\n`, 'utf8')
   const prioCount = allScenes.filter(s => /<animation_priority>PRIORITY_VIDEO<\/animation_priority>/i.test(s.xml)).length
-  if (prioCount > 24) {
-    console.warn(`[WARN] PRIORITY_VIDEO count (${prioCount}) exceeds 24-clip episode credit cap (288 Flow credits @ 12/clip). Trim lower-impact scenes to AMBIENT.`)
+  const cfgI2v = Number(franchise.max_i2v_per_episode)
+  const maxI2vCap = (!Number.isNaN(cfgI2v) && cfgI2v > 0) ? cfgI2v : 24
+  if (prioCount > maxI2vCap) {
+    console.warn(`[WARN] PRIORITY_VIDEO count (${prioCount}) exceeds ${maxI2vCap}-clip episode credit cap (${maxI2vCap * 12} Flow credits @ 12/clip). Trim lower-impact scenes to AMBIENT (or export-fix-batch.js --i2v-only will auto-cap at ${maxI2vCap}).`)
   }
-  console.log(`[HYDRATED] ${allScenes.length} scene(s) from ${patchFiles.length} patch file(s) (PRIORITY_VIDEO=${prioCount}) -> ${matrixPath}`)
+  console.log(`[HYDRATED] ${allScenes.length} scene(s) from ${patchFiles.length} patch file(s) (PRIORITY_VIDEO=${prioCount}/${maxI2vCap}) -> ${matrixPath}`)
   return allScenes.length
 }
 

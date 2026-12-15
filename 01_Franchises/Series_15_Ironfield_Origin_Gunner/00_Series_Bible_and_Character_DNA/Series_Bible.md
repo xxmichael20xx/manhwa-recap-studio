@@ -5,7 +5,7 @@
 > **Pacing Profile:** `storyteller_velocity` v2.1 (`11–16w/scene`, `~5–7s` avg cut at `128 WPM`, max `18w` / `8.5s`, `~240–288` scenes/ep, `--scene-pause 350`)  
 > **Release Cadence:** Discrete Per-Act Features (`>= 120` mins / `2h+` per Act, `5–6` episodes/Act; `(Part 1)`, `(Part 2)`, `(Part 3)`, `(Complete)`)  
 > **Audio Engine:** Narrator `en-US-AndrewNeural` (`rate: "-4%"`) + Chibi System Fairy Pip `en-GB-MaisieNeural` (`pitch: "+0Hz"`, `rate: "+2%"`)  
-> **Visual Engine:** Bright Sunlit Digital VRMMO Aesthetic + Hybrid Skia Canvas VR Combat HUD (`<vr_overlay>` live Monster `LV + HP` bars & every-hit floating damage numbers) + Play-Once Smooth `Static <-> Animated` Transitions (`<= 24` Veo clips/ep, held strictly until `100%` static plates pass `/manhwa-vision-audit`)
+> **Visual Engine:** Bright Sunlit Digital VRMMO Aesthetic + Hybrid Skia Canvas VR Combat HUD (`<vr_overlay>` live Monster `LV + HP` bars & every-hit floating damage numbers) + Play-Once Smooth `Static <-> Animated` Transitions (`<= 6` Veo clips/ep — 1 Wave of 6 pilot cap via `franchise.json max_i2v_per_episode`, reversible to `24`, held strictly until `100%` static plates pass `/manhwa-vision-audit`)
 
 <!-- STUDIO_BIBLE_DIRECTIVES_START
 {

@@ -8,6 +8,7 @@
   "rpg_mechanics": true,
   "dual_world": true,
   "hybrid_action_video": true,
+  "max_i2v_per_episode": 6,
   "vr_combat_overlay": true,
   "vr_overlay_mode": "flow_baked",
   "forbidden_aspect_tokens": [

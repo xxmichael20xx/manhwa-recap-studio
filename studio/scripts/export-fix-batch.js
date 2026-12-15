@@ -253,7 +253,7 @@ function main() {
   if (isI2vOnly) args.splice(i2vOnlyIdx, 1)
 
   const maxI2vIdx = args.indexOf('--max-i2v')
-  let maxI2v = 24
+  let maxI2v = null
   if (maxI2vIdx !== -1) {
     const parsedMax = parseInt(args[maxI2vIdx + 1], 10)
     if (!Number.isNaN(parsedMax) && parsedMax > 0) maxI2v = parsedMax
@@ -324,6 +324,10 @@ function main() {
   const franchise = fs.existsSync(franchiseJsonPath)
     ? JSON.parse(fs.readFileSync(franchiseJsonPath, 'utf8'))
     : { format: '16:9' }
+  if (maxI2v === null) {
+    const cfgMax = Number(franchise.max_i2v_per_episode)
+    maxI2v = (!Number.isNaN(cfgMax) && cfgMax > 0) ? cfgMax : 24
+  }
   const matrixText = fs.readFileSync(matrixPath, 'utf8')
   let targetIds = []
   if (sceneSpec) {

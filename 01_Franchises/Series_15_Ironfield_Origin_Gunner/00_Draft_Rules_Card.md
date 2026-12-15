@@ -1,8 +1,9 @@
 # Safe Drafting & Visual Grammar Card — I Regressed 3 Years Before The VR Game Launched To Claim The Only Awakening Stone
 
 > **Format:** `16:9` single-panel full-bleed | **Voice:** `en-US-AndrewNeural` (128 wpm) | **TTS Pause:** `--scene-pause 350` (350ms auto breath pause)
-> **Pacing Profile (`storyteller_velocity`):** **6s avg/scene (11–16w, max 18w / <= 8.5s)** -> organic **240 / 264 / 288 scenes/ep** (`5–7` x 24-scene batches) across **5–6 eps/Act** (**>= 120m** compiled Act floor; `~21–30m/ep`).
+> **Pacing Profile (`storyteller_velocity`):** **6s avg/scene (11–16w, max 18w / <= 8.5s)** -> organic **240 / 264 / 288 scenes/ep** (`11` x 24-scene batches) across **5–6 eps/Act** (**>= 120m** compiled Act floor; `~21–30m/ep`).
 > **Diagnostic Gate:** `30` plates (`3` scenes per 24-scene batch, Wave-of-6 multiple).
+> **I2V Animated Clip Cap:** `<= 6` `PRIORITY_VIDEO` clips/ep (`1` Wave(s) of 6, `72` Flow credits; configurable via `franchise.json max_i2v_per_episode`).
 > **RPG Contract:** `rpg_mechanics: true` -> HUD scenes MUST include `<hud_text>` matching `state_events.jsonl` (`LV`/`HP`/`MP`).
 
 ## 1. Approved Vault Tokens (Use ONLY These in CAST / PROPS / action_layer)

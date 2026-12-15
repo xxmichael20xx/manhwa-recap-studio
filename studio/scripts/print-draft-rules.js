@@ -119,8 +119,12 @@ function main() {
     : `\`${franchise.format || '16:9'}\` single-panel full-bleed`
   const pauseNote = pauseMs > 0 ? ` | **TTS Pause:** \`--scene-pause ${pauseMs}\` (${pauseMs}ms auto breath pause)` : ''
   const pacingLine = isVelocity
-    ? `> **Pacing Profile (\`storyteller_velocity\`):** **${targetSec}s avg/scene (${targetWordsLabel}w, max ${maxWords}w / <= ${maxSec}s)** -> organic **${sceneRangeLabel} scenes/ep** (\`5–7\` x 24-scene batches) across **${epsPerAct} eps/Act** (**>= ${minActMins}m** compiled Act floor; \`~21–30m/ep\`).`
+    ? `> **Pacing Profile (\`storyteller_velocity\`):** **${targetSec}s avg/scene (${targetWordsLabel}w, max ${maxWords}w / <= ${maxSec}s)** -> organic **${sceneRangeLabel} scenes/ep** (\`${targetBatches}\` x 24-scene batches) across **${epsPerAct} eps/Act** (**>= ${minActMins}m** compiled Act floor; \`~21–30m/ep\`).`
     : `> **Pacing Target (\`classic_runic\`):** **${targetSec}s avg/scene (~${targetWordsLabel}w/scene)** -> **${sceneRangeLabel} scenes** per ${minMins}-min episode (\`${targetBatches}\` x 24-scene batches; \`${wavesPerEp}\` Wave-of-6 cycles).`
+  const maxI2v = (!Number.isNaN(Number(franchise.max_i2v_per_episode)) && Number(franchise.max_i2v_per_episode) > 0) ? Number(franchise.max_i2v_per_episode) : 24
+  const i2vLine = franchise.hybrid_action_video === true
+    ? `> **I2V Animated Clip Cap:** \`<= ${maxI2v}\` \`PRIORITY_VIDEO\` clips/ep (\`${Math.ceil(maxI2v / 6)}\` Wave(s) of 6, \`${maxI2v * 12}\` Flow credits; configurable via \`franchise.json max_i2v_per_episode\`).`
+    : null
   const velocitySection = isVelocity
     ? [
         ``,
@@ -138,6 +142,7 @@ function main() {
     `> **Format:** ${formatDesc} | **Voice:** \`${franchise.voice?.id || 'en-GB-RyanNeural'}\` (${wpm} wpm)${pauseNote}`,
     pacingLine,
     `> **Diagnostic Gate:** \`${Math.min(30, Math.max(12, Math.ceil((targetBatches * 3) / 6) * 6))}\` plates (\`3\` scenes per 24-scene batch, Wave-of-6 multiple).`,
+    ...(i2vLine ? [i2vLine] : []),
     `> **RPG Contract:** ${hudRule}`,
     ``,
     `## 1. Approved Vault Tokens (Use ONLY These in CAST / PROPS / action_layer)`,
