@@ -1,0 +1,468 @@
+{
+  "episodeId": "EP05_The_Ashen_Market",
+  "franchiseId": "Series_14_Crown_Fall_Bare_Handed_Overlord",
+  "generatedAt": "2026-12-12T04:30:27.972Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "crimson_rift_sky",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "storm_cinder_monarch": "towering 4.5-meter bipedal storm-forged obsidian-and-ivory bone Rift warlord titan, sweeping serrated ivory-white bone crest crowning a horned armored skull with four glowing violet-blue eyes, jagged bone-ribbed volcanic carapace crackling with electric-blue storm arcs and furnace-amber chest vents, tattered dark storm-grey mantle, two massive clawed arms, two heavy digitigrade bone-plated legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "cole_harker_ep02": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "commander_cassian_vane": "long matte-black armored Ashen Crown warlord greatcoat with crimson-gold lapel clasps and heavy silver-ribbed steel shoulder pauldrons, black steel gauntlets, dark armored trousers, heavy war boots",
+    "ashen_crown_enforcers": "matte-black armored hooded greatcoats, crimson-slit tactical face masks, dark iron-plated chest rigs",
+    "mina_cho": "heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots",
+    "sovereign_gauntleted_cole": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek ivory-bone and matte-obsidian fingerless forearm gauntlets etched with glowing cyan-gold rune channels leaving fingers bare for grip, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "iron_ledger_auditors": "dark slate-grey hooded coats with opaque black visors"
+  },
+  "held_props": {
+    "cracked_iron_ring": {
+      "canonical_name": "Cracked Iron Ring",
+      "container": null,
+      "visual_form": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "runic_obsidian_knuckle_bands": {
+      "canonical_name": "Runic Obsidian Knuckle-Bands",
+      "container": null,
+      "visual_form": "single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "mythic_crown_shard": {
+      "canonical_name": "Mythic Crown Shard",
+      "container": null,
+      "visual_form": "single solitary palm-sized jagged crimson-and-gold crystalline crown fragment with a dark obsidian core and hairline radiant pale-gold energy veins, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashen_sovereign_halberd": {
+      "canonical_name": "Ashen Sovereign Halberd",
+      "container": null,
+      "visual_form": "single solitary long dark-steel war halberd with a sweeping crescent axe head, tapered iron spear tip, and a fissured crimson-violet crystal core socketed below the collar on a matte-black iron shaft, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "thunder_cleaver_bone_glaive": {
+      "canonical_name": "Thunder-Cleaver Bone Glaive",
+      "container": null,
+      "visual_form": "single solitary colossal jagged ivory-bone and dark-obsidian war glaive with crackling electric-blue storm runes along its broad hooked blade and heavy bone-spined shaft, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "sovereign_bone_fingerless_gauntlets": {
+      "canonical_name": "Sovereign-Bone Fingerless Gauntlets",
+      "container": null,
+      "visual_form": "single solitary sleek fingerless forearm gauntlet and knuckle-guard crafted from layered ivory Monarch bone and matte-black obsidian etched with glowing cyan-gold rune seams, leaving fingers open and bare, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashen_tribute_manifest": {
+      "canonical_name": "Ashen Tribute Manifest",
+      "container": null,
+      "visual_form": "single solitary battered matte-black armored hexagonal metal data-slate stamped with an inverted seven-point crimson crown emblem and a glowing red-amber encrypted lattice screen, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_003",
+      "to_scene": "IMG_007",
+      "holder_id": "commander_cassian_vane",
+      "prop_id": "ashen_sovereign_halberd",
+      "prop_name": "Ashen Sovereign Halberd",
+      "prop_token": "@{Ashen Sovereign Halberd}"
+    },
+    {
+      "from_scene": "IMG_018",
+      "to_scene": "IMG_019",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_021",
+      "to_scene": "IMG_022",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_026",
+      "to_scene": "IMG_027",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_029",
+      "to_scene": "IMG_030",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_032",
+      "to_scene": "IMG_033",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_031",
+      "to_scene": "IMG_034",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "runic_obsidian_knuckle_bands",
+      "prop_name": "Runic Obsidian Knuckle-Bands",
+      "prop_token": "@{Runic Obsidian Knuckle-Bands}"
+    },
+    {
+      "from_scene": "IMG_036",
+      "to_scene": "IMG_037",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_039",
+      "to_scene": "IMG_042",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_041",
+      "to_scene": "IMG_043",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "runic_obsidian_knuckle_bands",
+      "prop_name": "Runic Obsidian Knuckle-Bands",
+      "prop_token": "@{Runic Obsidian Knuckle-Bands}"
+    },
+    {
+      "from_scene": "IMG_048",
+      "to_scene": "IMG_049",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_052",
+      "to_scene": "IMG_064",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_068",
+      "to_scene": "IMG_070",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_075",
+      "to_scene": "IMG_087",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    },
+    {
+      "from_scene": "IMG_096",
+      "to_scene": "IMG_097",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "cracked_iron_ring",
+      "prop_name": "Cracked Iron Ring",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_104",
+      "to_scene": "IMG_105",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "mythic_crown_shard",
+      "prop_name": "Mythic Crown Shard",
+      "prop_token": "@{Mythic Crown Shard}"
+    },
+    {
+      "from_scene": "IMG_110",
+      "to_scene": "IMG_111",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_114",
+      "to_scene": "IMG_117",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "ashen_tribute_manifest",
+      "prop_name": "Ashen Tribute Manifest",
+      "prop_token": "@{Ashen Tribute Manifest}"
+    },
+    {
+      "from_scene": "IMG_117",
+      "to_scene": "IMG_118",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_120",
+      "to_scene": "IMG_121",
+      "holder_id": "commander_cassian_vane",
+      "prop_id": "ashen_sovereign_halberd",
+      "prop_name": "Ashen Sovereign Halberd",
+      "prop_token": "@{Ashen Sovereign Halberd}"
+    },
+    {
+      "from_scene": "IMG_134",
+      "to_scene": "IMG_135",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_132",
+      "to_scene": "IMG_146",
+      "holder_id": "commander_cassian_vane",
+      "prop_id": "ashen_sovereign_halberd",
+      "prop_name": "Ashen Sovereign Halberd",
+      "prop_token": "@{Ashen Sovereign Halberd}"
+    },
+    {
+      "from_scene": "IMG_143",
+      "to_scene": "IMG_147",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_149",
+      "to_scene": "IMG_150",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_152",
+      "to_scene": "IMG_153",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "cracked_iron_ring",
+      "prop_name": "Cracked Iron Ring",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_156",
+      "to_scene": "IMG_157",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "ashen_tribute_manifest",
+      "prop_name": "Ashen Tribute Manifest",
+      "prop_token": "@{Ashen Tribute Manifest}"
+    },
+    {
+      "from_scene": "IMG_166",
+      "to_scene": "IMG_168",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 1,
+        "to_scene": 41,
+        "state": "viaduct_scorched",
+        "dna_append": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 1,
+        "to_scene": 41,
+        "state": "viaduct_scorched",
+        "dna_append": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 42,
+        "to_scene": 49,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 42,
+        "to_scene": 49,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 50,
+        "to_scene": 56,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 50,
+        "to_scene": 56,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 57,
+        "to_scene": 100,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 57,
+        "to_scene": 100,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "sovereign_gauntleted_cole",
+        "from_scene": 139,
+        "to_scene": 168,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 139,
+        "to_scene": 168,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 139,
+        "to_scene": 168,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "commander_cassian_vane",
+        "from_scene": 151,
+        "to_scene": 168,
+        "state": "warlord_battered",
+        "dna_append": "fractured silver-ribbed pauldrons, scorched matte-black greatcoat hem, torn lapels, and bruised temple",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "thunder_cleaver_bone_glaive",
+        "from_scene": 88,
+        "to_scene": 168,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ashen_sovereign_halberd",
+        "from_scene": 147,
+        "to_scene": 168,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

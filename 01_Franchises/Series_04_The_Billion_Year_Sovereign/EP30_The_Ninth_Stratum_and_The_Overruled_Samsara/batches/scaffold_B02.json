@@ -1,0 +1,455 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "Without wasting a breath, Yuan Heng snaps his intact left wrist back along an intersecting diagonal arc. A wider second Ninth-Stratum silver wave peels cleanly off his knuckles, sweeping across the marble floor to seal off Lu Chen's left retreat completely.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "One billion years of combat memory lets Lu Chen read Yuan Heng's shoulder shift half a heartbeat early. Rather than retreating outward into the trap, his eyes lock onto the narrow blind angle tucked directly inside Yuan Heng's sweeping left elbow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Driving his back sneaker hard off cracked stone, Lu Chen rockets forward directly inside the blind inner arc. Four metres to his left, Yuan Heng's second silver shockwave pulverises the lower base of a fluted white-marble pillar into drifting pale dust.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "Surprised by the fearless charge into his guard, Yuan Heng reverses his momentum mid-stride and drives his intact left palm sharply downward. Concentrated Ninth-Stratum gravity gathers across his flat hand, aiming to hammer Lu Chen straight through the brushed-silver rings below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Dropping low until his shredded hoodie hem nearly brushes polished marble, Lu Chen slips cleanly beneath the falling white judicial sleeve. As his right heel anchors inside Yuan Heng's stance, condensed pale-silver Stratum Eight starlight tightens razor-sharp along his right palm edge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Exploding upward from beneath Yuan Heng's arm, Lu Chen whips his condensed right palm edge across the narrow gap. His Stratum Eight counter slices clean through the outer Ninth-Stratum barrier and grazes squarely across Yuan Heng's high silver-trimmed left coat collar.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "A crisp thread of silver-white geometric trim parts cleanly off Yuan Heng's high left collar in a sudden flash of pale sparks. Shock ripples through his personal barrier as the sharp upward palm pulse snaps the austere Chief Justice's chin slightly back.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "Compact Stratum Eight recoil drives the towering Chief Justice skidding two heavy metres backward across spotless white marble. His dark slate-silver boot heels carve twin pale skid marks right across the seventh brushed-silver ring before he forcefully arrests his own retreat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Landing five metres clear on steady sneakers, Lu Chen flicks fading white starlight embers off his bare right knuckles. His bruised ribs throb with every breath, yet his eyes stay icy calm. Even unbound Stratum Nine slips when its rhythm is exposed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "Cold pale-silver eyes tightening into narrow blades, Yuan Heng touches two left fingers against the freshly severed trim along his high collar. Twice now—first on Floor Four, now on Floor Nine—this lower-world mortal has humiliated a Chief Justice of the Tribunal.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "Casting aside every shred of restraint, Yuan Heng vaults back onto the ninth inner brushed-silver ring directly before the towering Supreme Verdict Seal. His boot heels hammer the stepped slate-silver plinth hard enough to send spiderweb fractures darting across the white stone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "For the first time since Floor Four, Yuan Heng slams both palms violently outward—straining even his jagged torn right sleeve—toward the open summit. Blinding silver authority surges out of his stance straight into the Supreme Verdict Seal's floating pale-silver prism core.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor nine.",
+    "narrative_sync": "With a deafening metallic toll rolling out across white starlight mist, all nine interlocking brushed-silver decree rings unlock in unison. Expanding swiftly outward, the massive silver halos detach clean off the octagonal marble monolith and surge skyward in blinding radiance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "Widening past the fluted marble pillars themselves, all nine colossal concentric brushed-silver decree rings glide smoothly overhead and lock directly above Lu Chen. Under Yuan Heng's outstretched palms, stacked rings of pure judicial gravity hover poised to slam downward as one.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Nine Summit",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "[SUPREME VERDICT CRUSH: ARMED | NINE-RING SEAL UNLOCKED | SAMSARA RESET: 01:12:00]",
+    "visual_literal": "NONE in sky.tribunal floor nine.",
+    "narrative_sync": "Before Lu Chen's gaze, the translucent simulator interface flashes sharp warning white across the blinding mist. Unlocking all nine rings accelerates Earth's planetary drain catastrophically, slashing Blue Star's remaining Samsara Reset clock straight down to a terrifying one hour and twelve minutes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "With barely an hour left for Earth, Lu Chen drops into his bare-handed Stratum Eight stance beneath nine colossal hanging silver rings. Across the cracked summit, Yuan Heng commands the Supreme Verdict Crush downward—ready to pulverise Floor Nine's lone challenger whole.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "With one hour and twelve minutes left on Earth's countdown, Chief Justice Yuan Heng drives both judicial palms downward. Behind his torn right sleeve, the towering Supreme Verdict Seal blazes cold silver, locking all nine concentric decree rings above Lu Chen.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor nine.",
+    "narrative_sync": "All nine colossal brushed-silver decree rings plunge straight downward from the Supreme Verdict Seal in stacked, roaring pressure waves. Bright daylight-white mist compresses into razor-thin white bands beneath their descent, turning the entire marble ceiling into a falling guillotine of pure law.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "The cascading nine-ring verdict hammers squarely onto Lu Chen's Stratum-Eight guard with the weight of a collapsing continent. Pure white-marble slabs explode outward in concentric spiderweb fractures around his planted white sneakers, spraying stone grit across the glowing brushed-silver floor channels.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Crushed by full Tier-Four Ninth-Stratum authority slamming down onto his bruised Stratum-Eight frame, Lu Chen's right knee hits fractured white marble hard. He catches himself on both scarred palms while relentless silver pressure pins his shoulders toward the cracking stone floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Both scarred palms dig stubbornly into the split white-marble channels while howling silver authority tears across his straining shoulders. His jaw locks tight beneath the brutal disparity between unbound Stratum Eight and a fully enthroned Chief Justice wielding Floor Nine's law.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "Hovering unmoved above the shattered floor tiles, Yuan Heng lowers his intact left palm another sharp handbreadth. All nine interlocking brushed-silver rings cinch violently inward around the kneeling challenger, driving fractured marble slabs inches deeper beneath Lu Chen's straining forearms and sneakers.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Shearing silver force slices across Lu Chen's pinned frame, ripping his left charcoal hoodie collar seam wide open and bruising his shoulder raw. His thin left cheek cut splits fresh again while bright crimson smears across both palms bracing against splintered marble.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "Looking coldly down upon the bleeding challenger, Yuan Heng finally drops every hollow judicial pretence. Their provincial Tribunal does not rule the heavens alone. It answers to an apex realm towering high above Floor Nine that demands harvested lower-world Strata as quota.",
+    "locked_state_clauses": []
+  }
+]

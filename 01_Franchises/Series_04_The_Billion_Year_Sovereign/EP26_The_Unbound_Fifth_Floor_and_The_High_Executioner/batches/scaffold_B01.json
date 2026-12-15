@@ -1,0 +1,458 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Stepping off the floating marble stairway onto Floor Five, Lu Chen plants both sneakers squarely on polished stone. Beneath his torn left sleeve, bruised ribs throb beside scraped knuckles, a thin cheek cut, and his crimson-stained right cuff.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "Ahead stretches a vast white marble hall bathed in cold daylight mist without a scrap of royal gold. Silver lanes stripe the wide floor toward an octagonal slate platform flanked by towering buttress piers carved with vertical slits.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal",
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "Directly behind the open stairway threshold, a broad octagonal marble and slate pedestal rises swiftly out of the floor. Nine interlocking silver sealing rings spin faster around its floating white sphere, flooding the entryway with sharp judicial pressure.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal",
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "A blinding pulse of silver light snaps outward from those spinning rings, folding every floating marble step shut into thick mist. Floor Five has completely sealed the stairway threshold shut, leaving zero retreat path back down toward Earth.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Turning straight down the vast marble hall, Lu Chen draws one measured breath across his bruised left ribs. His cracked jade tablet stays stowed deep inside his pocket, carrying all four glowing silver stars unlocked from below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "[FLOOR FIVE: EQUAL FOOTING DISABLED | STRATUM 4 VS UNBOUND STRATUM 5 | SAMSARA RESET: 90 DAYS]",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Beside Lu Chen's shoulder, a dark translucent system window snaps sharply open in warning crimson light. Equal Footing is dead on Floor Five, leaving his fourth stratum facing an unbound fifth-stratum examiner with ninety days on Earth's clock.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Lu Chen sweeps his scraped right hand straight through the flashing alert, shutting the red screen down in one sharp stroke. No Equalisation Bell restricts Floor Five's executioner here, meaning every incoming blow will land at full deadly weight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "Silver enforcement light suddenly ignites inside every vertical slit along the massive flanking marble buttress piers. Cold white starlight mist swirls tighter across the silver floor lanes as crushing unbound pressure settles heavy over the entire hall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "Back near the sealed entrance, the nine-ring pedestal hums louder, drawing bright silver currents across the etched floor lines. Every sharp pulse beneath that floating white sphere feeds directly off Blue Star's ninety-day countdown far below the clouds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Bracing both sneakers firmly along the silver boundary lane, Lu Chen keeps his dark eyes locked down the hall. Ninety days may sound long from above the clouds, yet down on Earth the storm is already tearing Jiangnan apart.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Down in sunlit Jiangnan Transit Plaza, the secondary reset pylon roars aloud at full ninety-day orbital overdrive. Violent wind shears lash cracked concrete beneath the high steel overpasses, rattling empty glass towers all around the besieged city square.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Fifty paces away, Wang Bao keeps both palms pressed tight against the dormant primary pylon's marble base. His sixty-five-year cultivation holds zero energy worth draining, jamming that first spire dead even as flying grit stings his face.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Closer to the roaring secondary spire, Jiang Qingxue plants her heels in split asphalt and throws up a shimmering frost barrier. Right beside her, Commander Han Feng braces behind mangled steel barricades against the blistering ninety-day gale.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ye Xingchen",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Blood still darkens the torn left shoulder of Ye Xingchen's dark suit as howling winds whip his long hair sideways. Refusing to give ground, he sweeps his intact right arm outward to shatter incoming concrete shards with violet starlight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Along the eastern plaza lane, Grandmaster Shen widens his boots and anchors a fierce golden wind wall across the road. Even his peak mortal power groans under the strain while the secondary pylon's silver rings spin faster overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "Far beneath the city in the Defense Council war room, Marshal Lei Gang leans heavily over the glowing glass console. Flaring crimson rings climb straight off his command screens, confirming Earth's power drain just locked harder onto ninety days.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "Clicking his tactical earpiece open, Marshal Lei Gang orders every evacuation route held open while keeping surface troops clear of the plaza. No missile or tank on Earth can cut through a beam anchored above the clouds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Ye Xingchen",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Back across the battered transit square, Jiang Qingxue and wounded Ye Xingchen anchor the central front line side by side. Neither knows what awaits Lu Chen upstairs, yet neither will yield one step before he breaks Floor Five.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Sweat soaks Wang Bao's red shirt as crushing pressure hammers down across his shoulders beside the silent primary spire. Gritting his teeth hard, he locks both arms tighter around the white stone, refusing to drop his hold.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "High above Jiangnan's bright towers, the secondary spire punches a blinding silver beam straight through the midday clouds. That relentless river of stolen Earth energy surges straight upward past the sky, feeding directly into Floor Five's waiting hall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "High atop the octagonal slate enforcement platform at the far end of Floor Five stands Tribunal Executioner Qiu Zheng. Beneath a five-segment silver halo, the towering Fifth-Stratum enforcer plants his tall silver halberd upright beside his armoured boot.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Lifting his long two-handed halberd off the stone, Qiu Zheng steps down from the octagonal platform onto the wide marble hall. Braided silver-grey hair sways over his broad pauldrons as ice-white eyes lock coldly onto Lu Chen ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Halting along the central silver lane with his two-handed halberd angled across his chest, Qiu Zheng pronounces Floor Five's cold decree. Equal Footing is completely dead here, he states flatly, and no bell restrains his full Fifth-Stratum strength.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Twenty paces opposite, Lu Chen shifts his sneakers wide across the marble and lifts both bruised, empty hands into an open guard. His crimson-stained right cuff and torn left sleeve stay steady while his jade tablet remains stowed.",
+    "locked_state_clauses": []
+  }
+]

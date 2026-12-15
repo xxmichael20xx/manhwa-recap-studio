@@ -1,0 +1,479 @@
+[
+  {
+    "id": "IMG_217",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook limestone quarry.",
+    "narrative_sync": "Across Amberbrook Limestone Quarry, pale-ochre terraces gleam with amber crystal veins under late afternoon sunlight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_218",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant draws his glowing plus-six scattergun again, its electric-cyan breech humming softly against his gloves.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_219",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Zero syndicate trackers up here! We beat their entire guild to the hidden arch!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_220",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Climbing the familiar stepped limestone ledges from yesterday's raid, Grant heads toward the upper cliff wall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_221",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook limestone quarry.",
+    "narrative_sync": "Cut into the sunlit golden cliff stands the collapsed stone archway Grant uncovered during yesterday's clash.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_222",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Faint cyan-and-amber runes pulse across the recessed stone keyhole waiting right beside the sealed arch.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_223",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Here it goes, partner! That Crystal Cavern Key-Seal opens a dungeon nobody else discovered!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_224",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Keeping his scattergun poised in his right hand, Grant presses the glowing Key-Seal into the stone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_225",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "A deep harmonic chime shakes the cliffside as the shimmering barrier dissolves into floating golden light!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_226",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Cool glowing air drifts outward from the open archway—Grant steps calmly over the ancient threshold.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_227",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Crystal Cavern"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook crystal cavern.",
+    "narrative_sync": "Beyond the arch stretches Amberbrook Crystal Cavern, a vast underground sanctuary carved in pale limestone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_228",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Crystal Cavern"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook crystal cavern.",
+    "narrative_sync": "Towering electric-cyan and warm-amber crystal spires rise beside glowing bronze braziers ringing flat ancient flagstones.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_229",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant's boots echo across the wide stone arena as crystal light glints off his barrels.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_230",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Whoa! Look at those crystal pillars! This hidden chamber screams world-first hidden boss loot!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_231",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant scans every perimeter column and sightline, already mapping firing angles across the flat arena floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_232",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "In his past life, top guilds never cracked this hidden quarry boss until month three.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_233",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Wait a second, Grant—your dive pod just pushed a priority real-world family message through!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_234",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "IRL ALERT: HANNAH — CLINIC SLOT IN 48 HRS | LV 12",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "A soft amber priority window chimes in Grant's vision—an urgent relay straight from his sister Hannah.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_235",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "IRL ALERT: HANNAH — CLINIC SLOT IN 48 HRS | LV 12",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Mom's preventative specialist just called—an early curative surgery slot opens in exactly forty-eight hours!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_236",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "IRL ALERT: HANNAH — CLINIC SLOT IN 48 HRS | LV 12",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Forty-eight hours?! That means the clinic deposit deadline just jumped way ahead of schedule!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_237",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook limestone quarry.",
+    "narrative_sync": "High above on sunlit limestone ledges, the quiet afternoon breeze sweeps past the hidden cavern entrance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_238",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Down inside the glowing chamber, Grant's pale-amber eyes harden with quiet, unshakable resolve.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_239",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Eight hundred twenty Gold already sits ready—clearing this World-First boss funds Ruth's cure completely!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_240",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] One hidden boss clear pays for everything! Take a breath, partner—let's bring Mom home!",
+    "locked_state_clauses": []
+  }
+]

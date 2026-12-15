@@ -36,7 +36,9 @@
       "hasPlate": true,
       "episodes": [
         "EP02_The_Weapon_Trap",
-        "EP03_First_Throne_Down"
+        "EP03_First_Throne_Down",
+        "EP04_The_Dual_Element_Heir",
+        "EP05_The_Ashen_Market"
       ]
     },
     {
@@ -200,6 +202,168 @@
       "hasPlate": true,
       "episodes": [
         "EP03_First_Throne_Down"
+      ]
+    },
+    {
+      "id": "sovereign_gauntleted_cole",
+      "name": "Sovereign-Gauntleted Cole",
+      "token": "@{Sovereign-Gauntleted Cole}",
+      "flowName": "Sovereign-Gauntleted Cole",
+      "tier": 1,
+      "role": "Protagonist (EP05+ Sovereign-Bone Fingerless Gauntlets Variant)",
+      "age": 28,
+      "dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek ivory-bone and matte-obsidian fingerless forearm gauntlets etched with glowing cyan-gold rune channels leaving fingers bare for grip",
+      "dna_prompt_anchor": "@{Sovereign-Gauntleted Cole}, lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek ivory-bone and matte-obsidian fingerless forearm gauntlets etched with glowing cyan-gold rune channels leaving fingers bare for grip",
+      "visual_dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek ivory-bone and matte-obsidian fingerless forearm gauntlets etched with glowing cyan-gold rune channels leaving fingers bare for grip, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Episode 5+ wardrobe upgrade of Cole Harker wearing Mina Cho's Sovereign-Bone Fingerless Gauntlets forged from Storm-Cinder Regional Monarch bone plates.",
+      "reference_plate": "22_Protagonist_Cole_Harker_Sovereign_Gauntlets.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP05_The_Ashen_Market",
+        "EP06_Five_Shards_and_the_Fallen_Crown"
+      ]
+    },
+    {
+      "id": "kaelen_drake",
+      "name": "Kaelen Drake",
+      "token": "@{Kaelen Drake}",
+      "flowName": "Kaelen Drake",
+      "tier": 1,
+      "role": "Nine-Blade Covenant Dual-Element Clan Heir (A-Rank Grandmaster)",
+      "age": 26,
+      "dna": "mid-20s lean aristocratic athletic man, swept-back crimson-streaked black hair, cold amber eyes, sharp angular features, tailored white-and-crimson high-collared Nine-Blade Covenant dueling longcoat with gold filigree cuffs over fitted black combat armor, dark fitted combat trousers, polished armored boots",
+      "dna_prompt_anchor": "@{Kaelen Drake}, mid-20s Nine-Blade Covenant dual-element clan heir, lean aristocratic athletic build, swept-back crimson-streaked black hair, cold amber eyes, sharp angular features, tailored white-and-crimson high-collared Nine-Blade Covenant dueling longcoat with gold filigree cuffs over fitted black combat armor, dark fitted combat trousers, polished armored boots",
+      "visual_dna": "mid-20s Nine-Blade Covenant dual-element clan heir, lean aristocratic athletic build, swept-back crimson-streaked black hair, cold amber eyes, sharp angular features, tailored white-and-crimson high-collared Nine-Blade Covenant dueling longcoat with gold filigree cuffs over fitted black combat armor, dark fitted combat trousers, polished armored boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "A-Rank Grandmaster (22,500 CP) Nine-Blade Covenant Dual-Element Heir wielding Fire and Lightning through his Tempest-Pyre Longsword.",
+      "reference_plate": "23_Antagonist_Kaelen_Drake.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04_The_Dual_Element_Heir"
+      ]
+    },
+    {
+      "id": "broker_marcus_reed",
+      "name": "Broker Marcus Reed",
+      "token": "@{Broker Marcus Reed}",
+      "flowName": "Broker Marcus Reed",
+      "tier": 2,
+      "role": "Iron Ledger Senior Exchange Broker",
+      "age": 52,
+      "dna": "early-50s sharp-faced lean upright man, receding slicked-back silver-streaked dark hair, wire-rimmed half-moon spectacles, shrewd narrow grey eyes, immaculate dark charcoal-and-brass Iron Ledger broker coat with heavy gold lapel chain over crisp dark waistcoat, tailored charcoal trousers, polished dark leather shoes",
+      "dna_prompt_anchor": "@{Broker Marcus Reed}, early-50s sharp-faced Iron Ledger senior exchange broker, lean upright build, receding slicked-back silver-streaked dark hair, wire-rimmed half-moon spectacles, shrewd narrow grey eyes, immaculate dark charcoal-and-brass Iron Ledger broker coat with heavy gold lapel chain over crisp dark waistcoat, tailored charcoal trousers, polished dark leather shoes",
+      "visual_dna": "early-50s sharp-faced Iron Ledger senior exchange broker, lean upright build, receding slicked-back silver-streaked dark hair, wire-rimmed half-moon spectacles, shrewd narrow grey eyes, immaculate dark charcoal-and-brass Iron Ledger broker coat with heavy gold lapel chain over crisp dark waistcoat, tailored charcoal trousers, polished dark leather shoes, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Senior Iron Ledger Exchange Broker operating Bastion 3's Rift Exchange Hall whose 40%-loss refining monopoly Cole shatters.",
+      "reference_plate": "24_Supporting_Broker_Marcus_Reed.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04_The_Dual_Element_Heir"
+      ]
+    },
+    {
+      "id": "commander_cassian_vane",
+      "name": "Commander Cassian Vane",
+      "token": "@{Commander Cassian Vane}",
+      "flowName": "Commander Cassian Vane",
+      "tier": 1,
+      "role": "Ashen Crown Sector Warlord (S-Rank)",
+      "age": 42,
+      "dna": "early-40s tall imposing athletic man, slicked-back platinum-grey hair, pale angular face, faint violet burn scar across right temple, cold piercing eyes, long matte-black armored Ashen Crown warlord greatcoat with crimson-gold collar clasps and heavy silver-ribbed steel shoulder pauldrons, black steel gauntlets, dark armored trousers, heavy war boots",
+      "dna_prompt_anchor": "@{Commander Cassian Vane}, early-40s ruthless Ashen Crown sector warlord, tall imposing athletic build, slicked-back platinum-grey hair, pale angular face, faint violet burn scar across right temple, cold piercing eyes, long matte-black armored Ashen Crown warlord greatcoat with crimson-gold collar clasps and heavy silver-ribbed steel shoulder pauldrons, black steel gauntlets, dark armored trousers, heavy war boots",
+      "visual_dna": "early-40s ruthless Ashen Crown sector warlord, tall imposing athletic build, slicked-back platinum-grey hair, pale angular face, faint violet burn scar across right temple, cold piercing eyes, long matte-black armored Ashen Crown warlord greatcoat with crimson-gold collar clasps and heavy silver-ribbed steel shoulder pauldrons, black steel gauntlets, dark armored trousers, heavy war boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "S-Rank Warlord (54,000 CP) running the Ashen Crown tribute pipeline between Bastion 3 and the Regional Monarchs.",
+      "reference_plate": "25_Antagonist_Commander_Cassian_Vane.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04_The_Dual_Element_Heir",
+        "EP05_The_Ashen_Market"
+      ]
+    },
+    {
+      "id": "ashen_crown_enforcers",
+      "name": "Ashen Crown Enforcers",
+      "token": "@{Ashen Crown Enforcers}",
+      "flowName": "Ashen Crown Enforcers",
+      "tier": 3,
+      "role": "Background Mob Group",
+      "dna": "small squad of masked men in identical matte-black armored hooded greatcoats, crimson-slit tactical face masks, and dark iron-plated chest rigs",
+      "dna_prompt_anchor": "@{Ashen Crown Enforcers}, small squad of disciplined Ashen Crown mercenary soldiers in identical matte-black armored hooded greatcoats, crimson-slit tactical face masks, and dark iron-plated chest rigs",
+      "visual_dna": "small squad of disciplined Ashen Crown mercenary soldiers in identical matte-black armored hooded greatcoats, crimson-slit tactical face masks, and dark iron-plated chest rigs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Uniformed Ashen Crown relay guards and vault convoy mercenaries stationed across the Bastion 3 corridor.",
+      "reference_plate": "26_Mob_Ashen_Crown_Enforcers.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04_The_Dual_Element_Heir",
+        "EP05_The_Ashen_Market"
+      ]
+    },
+    {
+      "id": "storm_cinder_monarch",
+      "name": "Storm-Cinder Regional Monarch",
+      "token": "@{Storm-Cinder Regional Monarch}",
+      "flowName": "Storm-Cinder Regional Monarch",
+      "tier": 1,
+      "role": "Regional Monarch Rift Boss",
+      "dna": "towering 4.5-meter bipedal storm-forged obsidian-and-ivory bone Rift warlord titan, sweeping serrated ivory-white bone crest crowning a horned armored skull with four glowing violet-blue eyes, jagged bone-ribbed volcanic carapace crackling with electric-blue storm arcs and furnace-amber chest vents, tattered dark storm-grey mantle, two massive clawed arms, two heavy digitigrade bone-plated legs",
+      "dna_prompt_anchor": "@{Storm-Cinder Regional Monarch}, towering 4.5-meter bipedal storm-forged obsidian-and-ivory bone Rift warlord titan, sweeping serrated ivory-white bone crest crowning a horned armored skull with four glowing violet-blue eyes, jagged bone-ribbed volcanic carapace crackling with electric-blue storm arcs and furnace-amber chest vents, tattered dark storm-grey mantle, two massive clawed arms, two heavy digitigrade bone-plated legs",
+      "visual_dna": "towering 4.5-meter bipedal storm-forged obsidian-and-ivory bone Rift warlord titan, sweeping serrated ivory-white bone crest crowning a horned armored skull with four glowing violet-blue eyes, jagged bone-ribbed volcanic carapace crackling with electric-blue storm arcs and furnace-amber chest vents, tattered dark storm-grey mantle, two massive clawed arms, two heavy digitigrade bone-plated legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Phase 2 Regional Monarch (95,000 CP) whose ivory-bone carapace supplies the plates for Cole's Sovereign-Bone Fingerless Gauntlets.",
+      "reference_plate": "27_Creature_Storm_Cinder_Regional_Monarch.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04_The_Dual_Element_Heir",
+        "EP05_The_Ashen_Market"
+      ]
+    },
+    {
+      "id": "high_regent_malrik_thorne",
+      "name": "High Regent Malrik Thorne",
+      "token": "@{High Regent Malrik Thorne}",
+      "flowName": "High Regent Malrik Thorne",
+      "tier": 1,
+      "role": "Ashen Crown King-Tier Patron (Calamity Rank)",
+      "age": 51,
+      "dna": "early-50s commanding austere Ashen Crown King-tier patron, tall broad iron-framed build, long slicked-back charcoal-white hair, stern scarred cheekbones, cold crimson-flecked grey eyes, heavy charcoal-and-crimson Ashen Crown regent war-mantle over segmented dark obsidian-steel plate armor with seven-point crimson crown shoulder pauldrons, armored obsidian gauntlets, dark reinforced war trousers, heavy armored boots",
+      "dna_prompt_anchor": "@{High Regent Malrik Thorne}, early-50s commanding austere Ashen Crown King-tier patron, tall broad iron-framed build, long slicked-back charcoal-white hair, stern scarred cheekbones, cold crimson-flecked grey eyes, heavy charcoal-and-crimson Ashen Crown regent war-mantle over segmented dark obsidian-steel plate armor with seven-point crimson crown shoulder pauldrons, armored obsidian gauntlets, dark reinforced war trousers, heavy armored boots",
+      "visual_dna": "early-50s commanding austere Ashen Crown King-tier patron, tall broad iron-framed build, long slicked-back charcoal-white hair, stern scarred cheekbones, cold crimson-flecked grey eyes, heavy charcoal-and-crimson Ashen Crown regent war-mantle over segmented dark obsidian-steel plate armor with seven-point crimson crown shoulder pauldrons, armored obsidian gauntlets, dark reinforced war trousers, heavy armored boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Ashen Crown King-tier (Calamity, 185,000 CP) secret human patron orchestrating the Bastion 3 purge and wielding a tribute Crown Shard socketed in his greatsword.",
+      "reference_plate": "33_Antagonist_High_Regent_Malrik_Thorne.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP06_Five_Shards_and_the_Fallen_Crown"
+      ]
+    },
+    {
+      "id": "frost_vein_monarch",
+      "name": "Frost-Vein Regional Monarch",
+      "token": "@{Frost-Vein Regional Monarch}",
+      "flowName": "Frost-Vein Regional Monarch",
+      "tier": 1,
+      "role": "Regional Monarch Rift Boss",
+      "dna": "towering 4.5-meter bipedal glacial-obsidian and pale-ice Rift warlord titan, sweeping jagged translucent cyan-ice antler crest crowning an armored frost-bitten skull with glowing pale-cyan eyes, cracked slate-black carapace laced with freezing blue rime veins, tattered frost-stiffened dark war mantle, two massive clawed arms, two heavy digitigrade armored legs",
+      "dna_prompt_anchor": "@{Frost-Vein Regional Monarch}, towering 4.5-meter bipedal glacial-obsidian and pale-ice Rift warlord titan, sweeping jagged translucent cyan-ice antler crest crowning an armored frost-bitten skull with glowing pale-cyan eyes, cracked slate-black carapace laced with freezing blue rime veins, tattered frost-stiffened dark war mantle, two massive clawed arms, two heavy digitigrade armored legs",
+      "visual_dna": "towering 4.5-meter bipedal glacial-obsidian and pale-ice Rift warlord titan, sweeping jagged translucent cyan-ice antler crest crowning an armored frost-bitten skull with glowing pale-cyan eyes, cracked slate-black carapace laced with freezing blue rime veins, tattered frost-stiffened dark war mantle, two massive clawed arms, two heavy digitigrade armored legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Phase 2 Twin Regional Monarch (112,000 CP) leading the glacial assault on Bastion 3's Outer Siege Causeway.",
+      "reference_plate": "34_Creature_Frost_Vein_Regional_Monarch.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP06_Five_Shards_and_the_Fallen_Crown"
+      ]
+    },
+    {
+      "id": "iron_maw_monarch",
+      "name": "Iron-Maw Regional Monarch",
+      "token": "@{Iron-Maw Regional Monarch}",
+      "flowName": "Iron-Maw Regional Monarch",
+      "tier": 1,
+      "role": "Regional Monarch Rift Boss",
+      "dna": "towering 4.8-meter bipedal slag-iron and volcanic-basalt Rift juggernaut titan, broad flat riveted iron jaw-helm skull with furnace-red visor slits, thick jagged obsidian-iron torso plates venting molten orange steam, heavy chain-draped iron shoulder guards, two massive armored clawed arms, two pillar-thick digitigrade iron-plated legs",
+      "dna_prompt_anchor": "@{Iron-Maw Regional Monarch}, towering 4.8-meter bipedal slag-iron and volcanic-basalt Rift juggernaut titan, broad flat riveted iron jaw-helm skull with furnace-red visor slits, thick jagged obsidian-iron torso plates venting molten orange steam, heavy chain-draped iron shoulder guards, two massive armored clawed arms, two pillar-thick digitigrade iron-plated legs",
+      "visual_dna": "towering 4.8-meter bipedal slag-iron and volcanic-basalt Rift juggernaut titan, broad flat riveted iron jaw-helm skull with furnace-red visor slits, thick jagged obsidian-iron torso plates venting molten orange steam, heavy chain-draped iron shoulder guards, two massive armored clawed arms, two pillar-thick digitigrade iron-plated legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+      "description": "Phase 2 Twin Regional Monarch (125,000 CP) slag-iron juggernaut that shatters Bastion 3's causeway into a sunken crater.",
+      "reference_plate": "35_Creature_Iron_Maw_Regional_Monarch.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP06_Five_Shards_and_the_Fallen_Crown"
       ]
     }
   ]

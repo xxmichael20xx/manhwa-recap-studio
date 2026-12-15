@@ -1,0 +1,543 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Cinder-Basin Rift Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in cinder basin quarry.",
+    "narrative_sync": "Across the wide volcanic bowl of Cinder-Basin Rift Quarry, jagged obsidian ore pillars frame a deadly chase above glowing orange magma vents. Far above the smoking cliffs, Bastion 3's sheared rail viaduct hangs broken against the crimson sky.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_026",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Vaulting cleanly over a bright orange magma trench in pure Physical Mode, Cole pushes off a tilted excavator bucket without breaking stride. His focused eyes track the Monarch's massive right shoulder joint, feeding fresh blade angles straight into the Crucible.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_027",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Pivoting effortlessly across the cracked basalt floor, the Regional Monarch lashes its bone glaive low through the rusted excavator crane behind Cole. Heavy iron crane legs shear cleanly in half under blinding blue arcs, crashing down in roaring sparks.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_028",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Sprinting hard between two tall obsidian ore pillars while burning crane wreckage collapses behind his back, Cole watches his Crucible scan cross forty percent. Eighteen seconds still remain on the survival timer, and the open trench ahead offers zero cover.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_029",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Cornering Cole along a wide basalt trench rimmed with glowing magma vents, the Regional Monarch strides closer with booming steps. Thick bands of electric-blue storm fire coil tightly around the notched bone glaive drawn back in its massive right claw.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_030",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "The Monarch tears its heavy bone glaive sideways in a fierce sweeping strike across the trench. A howling electric-blue shockwave roars straight at Cole's chest, lifting loose obsidian rubble off the stone floor and shattering it in midair.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_031",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "With bubbling magma blocking every retreat behind him, Cole plants both boots deep into basalt gravel. He draws his right palm tight beside his hip as razor-white air rings and glowing molten ember trails ignite fiercely around his obsidian knuckle-bands.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_032",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Cinder-Basin Rift Quarry",
+      "Runic Obsidian Knuckle-Bands",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Driving his full A-Rank Grandmaster power forward, Cole slams a crisp Tempest-Zero Palm directly into the roaring storm-glaive shockwave. Whirling razor-white wind and molten embers collide head-on against the blinding electric-blue storm arc in a thunderous flash of sparks.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_033",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Cinder-Basin Rift Quarry",
+      "Runic Obsidian Knuckle-Bands",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Gritting his teeth against crushing storm pressure, Cole twists his bare wrist hard at the impact point to redirect the lethal force. Even his strongest A-Rank fusion palm barely shoves the giant bone glaive half a foot off line past his shoulder.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_034",
+    "zone": "cinder_basin_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Skidding ten feet backward across hot basalt gravel, Cole carves twin trenches behind his heels and shakes stinging electric numbness from his fingers. Burning one hundred ten mana barely deflected a Phase Two Regional Monarch's casual opening sweep.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_035",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Cinder-Basin Rift Quarry",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 8 | HP 520/520 | MP 290/400 | CE 7500",
+    "visual_literal": "NONE in cinder basin quarry.",
+    "narrative_sync": "Hanging sharp above the smoking basalt trench, the translucent System HUD Panel flashes warning amber down Cole's mana bar. Level eight health stays full at five hundred twenty, mana drops sharply to two hundred ninety, and seven thousand five hundred essence remains.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_036",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Having its sweeping bone glaive nudged aside by a small bare-handed human sends the proud Regional Monarch into an instant fury. A thunderous metallic roar blasts from its horned jaws while blazing electric-blue rings double around its broad shoulders.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_037",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Keeping its towering bone glaive locked high in its right claw, the enraged Monarch drops its left shoulder. Its bare left claw slams straight into an open magma vent beside its talons, erupting boiling orange lava and cinder plumes across the quarry.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_038",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Forced back by the sudden curtain of erupting magma spray, Cole whips behind a thick obsidian ore pillar to shield his chest. Orbiting slate-grey stone grit swirls tightly around his shoulders as he braces hard for the hidden follow-up.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_039",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Bursting straight through the blazing cinder curtain, the Regional Monarch hauls its massive bone glaive high overhead in its right claw. Blinding electric-blue lightning welds tightly along the notched bone blade, turning the entire weapon into a jagged falling thunderbolt.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_040",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "The Monarch brings its storm-charged glaive crashing straight down onto the thick obsidian ore pillar shielding Cole. A deafening electric thunderclap cleaves the towering dark stone cleanly down its vertical core in a blinding burst of blue lightning and flying glass.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_041",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Cinder-Basin Rift Quarry",
+      "Runic Obsidian Knuckle-Bands",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Throwing both forearms hard across his chest, Cole braces as the sheared obsidian pillar explodes into jagged black shards. He takes the raw electric-blue glaive shockwave squarely on guard while blinding sparks burst off his runic knuckle-bands under crushing weight.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_042",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Cinder-Basin Rift Quarry",
+      "Runic Obsidian Knuckle-Bands",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Cracks spiderweb across Cole's obsidian knuckle-bands as the storm shockwave rips his charcoal coat lapels apart. The blast hurls him backward into a jagged ore pillar, hammering his ribs hard and dropping his health straight to two hundred thirty-five.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_043",
+    "zone": "cinder_basin_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Slumping heavily onto fractured basalt rubble beneath the cracked pillar, Cole spits a bright streak of blood beside his scuffed boots. Broken obsidian chips flake from his fractured knuckle-bands while sharp pain burns deep through his bruised ribs.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_044",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Cinder-Basin Rift Quarry",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 8 | HP 235/520 | MP 290/400 | CE 7500",
+    "visual_literal": "NONE in cinder basin quarry.",
+    "narrative_sync": "Flashing urgent crimson beside Cole's bleeding shoulder, the System HUD Panel logs the brutal cost of one Monarch strike. Health drops to two hundred thirty-five of five hundred twenty, mana holds at two hundred ninety, and essence stays seven thousand five hundred.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_045",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Cinder-Basin Rift Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in cinder basin quarry.",
+    "narrative_sync": "Across the torn terrace of Cinder-Basin Rift Quarry, shattered obsidian ore pillars smoke beside glowing orange magma vents. Violet lightning dances above broken excavator steel while every loose volcanic stone trembles under the slow, heavy footsteps of its apex monster.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_046",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Stalking through drifting cinder smoke toward the bleeding human pinned against fractured basalt, the Regional Monarch drags its bone glaive low. Bright orange sparks spray from the heavy blade tip across cracked dark stones with every ground-shaking step.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_047",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Bracing one torn coat sleeve against the jagged pillar behind him, Cole forces himself upright despite his aching ribs. His Cracked Iron Ring flares icy blue as the Crucible download surges to eighty percent with only three seconds left.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_048",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Closing the final gap over the pinned A-Rank fighter, the four-and-a-half-meter Monarch plants its burning storm talons straight into the smoking basalt dust. Its massive horned shadow swallows Cole's torn trench coat completely as thick blue static crackles overhead.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  }
+]

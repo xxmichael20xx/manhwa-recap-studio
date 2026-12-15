@@ -84,11 +84,13 @@ function extractSceneBlock(matrixText, sceneId) {
   const itemRefs = readTag('item_refs').split(',').map(s => s.trim()).filter(Boolean)
   const hudText = readTag('hud_text')
   const actionLayer = readTag('action_layer')
+  const animationPriority = (readTag('animation_priority') || '').toUpperCase()
+  const animationPrompt = readTag('animation_prompt')
   const promptBody = scrubFlowPrompt(readTag('prompt'))
   const stageMeta = (fullBlock.match(/<layout>([\s\S]*?)<\/layout>/i)?.[1] || '')
   const isCombat = /dynamic action plate|\bslice|\bslash|\bstrike|\bparry|\blunge|\bclash|\bcharge|\bimpact/i.test(`${stageMeta} ${actionLayer}`)
 
-  return { sceneId, charRefs, itemRefs, hudText, promptBody, isCombat }
+  return { sceneId, charRefs, itemRefs, hudText, animationPriority, animationPrompt, promptBody, isCombat }
 }
 
 /** Build lean per-message header (global rules live in Flow Agent Instructions). */
@@ -105,9 +107,28 @@ WAVE EXECUTION: ${totalScenes} scenes (process in waves of ${FLOW_WAVE_SIZE} -> 
 ${textLine}`
 }
 
+/** Format canonical Flow filename for a given version (v1 -> IMG_001.jpg, v2 -> IMG_001_v2.jpg). */
+function formatFlowFilename(sceneId, version = 1) {
+  const cleanId = String(sceneId || '').toUpperCase()
+  const v = Math.max(1, Number(version || 1))
+  return v > 1 ? `${cleanId}_v${v}.jpg` : `${cleanId}.jpg`
+}
+
+/** Read episode plate_versions.json ledger safely. */
+function loadPlateVersions(episodeDir) {
+  try {
+    const vp = path.join(episodeDir, 'plate_versions.json')
+    if (fs.existsSync(vp)) {
+      const parsed = JSON.parse(fs.readFileSync(vp, 'utf8'))
+      if (parsed && typeof parsed === 'object') return parsed
+    }
+  } catch (_) {}
+  return {}
+}
+
 /** Serialize one <scene> block identically to entityMapper.js format. */
 function formatFlowSceneXml(scene) {
-  const filename = `${scene.sceneId}.jpg`
+  const filename = scene.exportFilename || `${scene.sceneId}.jpg`
   let openTag = `<scene id="${scene.sceneId}" filename="${filename}"`
   if (scene.charRefs.length === 1) {
     openTag += ` character_ref="${scene.charRefs[0]}"`
@@ -223,6 +244,22 @@ function main() {
   const isDiagnostic = diagFlagIdx !== -1
   if (isDiagnostic) args.splice(diagFlagIdx, 1)
 
+  const includeI2vIdx = args.indexOf('--include-i2v')
+  const includeI2v = includeI2vIdx !== -1
+  if (includeI2v) args.splice(includeI2vIdx, 1)
+
+  const i2vOnlyIdx = args.indexOf('--i2v-only')
+  const isI2vOnly = i2vOnlyIdx !== -1
+  if (isI2vOnly) args.splice(i2vOnlyIdx, 1)
+
+  const maxI2vIdx = args.indexOf('--max-i2v')
+  let maxI2v = 24
+  if (maxI2vIdx !== -1) {
+    const parsedMax = parseInt(args[maxI2vIdx + 1], 10)
+    if (!Number.isNaN(parsedMax) && parsedMax > 0) maxI2v = parsedMax
+    args.splice(maxI2vIdx, 2)
+  }
+
   const labelFlagIdx = args.indexOf('--label')
   let customLabel = null
   if (labelFlagIdx !== -1) {
@@ -237,9 +274,32 @@ function main() {
     args.splice(outFlagIdx, 2)
   }
 
+  const verFlagIdx = args.indexOf('--version')
+  let forcedVersion = null
+  if (verFlagIdx !== -1) {
+    const parsedVer = parseInt(args[verFlagIdx + 1], 10)
+    if (!Number.isNaN(parsedVer) && parsedVer >= 1) forcedVersion = parsedVer
+    args.splice(verFlagIdx, 2)
+  }
+
+  const srcColFlagIdx = args.indexOf('--source-collection')
+  let customSourceCollection = null
+  if (srcColFlagIdx !== -1) {
+    customSourceCollection = args[srcColFlagIdx + 1]
+    args.splice(srcColFlagIdx, 2)
+  }
+
+  const chunkFlagIdx = args.indexOf('--chunk-size')
+  let customChunkSize = null
+  if (chunkFlagIdx !== -1) {
+    const parsedChunk = parseInt(args[chunkFlagIdx + 1], 10)
+    if (!Number.isNaN(parsedChunk) && parsedChunk >= 1 && parsedChunk <= 12) customChunkSize = parsedChunk
+    args.splice(chunkFlagIdx, 2)
+  }
+
   const [franchiseArg, episodeArg, sceneSpec] = args
-  if (!franchiseArg || !episodeArg || (!sceneSpec && !isDiagnostic)) {
-    console.error('Usage: node studio/scripts/export-fix-batch.js <franchiseId> <episodeId> <IMG_021,IMG_029|IMG_021-029> [--diagnostic] [--out <path>]')
+  if (!franchiseArg || !episodeArg || (!sceneSpec && !isDiagnostic && !isI2vOnly)) {
+    console.error('Usage: node studio/scripts/export-fix-batch.js <franchiseId> <episodeId> <IMG_021,IMG_029|IMG_021-029> [--diagnostic] [--i2v-only] [--include-i2v] [--out <path>]')
     process.exit(1)
   }
 
@@ -265,13 +325,39 @@ function main() {
     ? JSON.parse(fs.readFileSync(franchiseJsonPath, 'utf8'))
     : { format: '16:9' }
   const matrixText = fs.readFileSync(matrixPath, 'utf8')
-  const targetIds = sceneSpec
-    ? parseTargetSceneIds(sceneSpec)
-    : selectDiagnosticSceneIds(matrixText)
+  let targetIds = []
+  if (sceneSpec) {
+    targetIds = parseTargetSceneIds(sceneSpec)
+  } else if (isI2vOnly) {
+    const allMatches = [...matrixText.matchAll(/<scene\s+id="(IMG_\d+)"([\s\S]*?)<\/scene>/gi)]
+    const allPriority = allMatches
+      .map(m => m[1].toUpperCase())
+      .filter(id => {
+        const parsed = extractSceneBlock(matrixText, id)
+        return parsed && parsed.animationPriority === 'PRIORITY_VIDEO' && Boolean(parsed.animationPrompt)
+      })
+    if (allPriority.length > maxI2v) {
+      // Stratify evenly across the episode to honor the <= maxI2v Flow credit cap
+      const step = allPriority.length / maxI2v
+      const picked = []
+      for (let k = 0; k < maxI2v; k++) {
+        picked.push(allPriority[Math.min(allPriority.length - 1, Math.floor(k * step))])
+      }
+      targetIds = [...new Set(picked)]
+      console.log(`[I2V CAP] Capped PRIORITY_VIDEO export to ${targetIds.length}/${allPriority.length} scenes (--max-i2v ${maxI2v}, <=${targetIds.length * 12} Flow credits)`)
+    } else {
+      targetIds = allPriority
+    }
+  } else {
+    targetIds = selectDiagnosticSceneIds(matrixText)
+  }
   if (targetIds.length === 0) {
     console.error('[ERROR] No valid scene IDs parsed.')
     process.exit(1)
   }
+
+  const plateVersions = loadPlateVersions(episodeDir)
+  const imagesDir = path.join(episodeDir, 'images')
 
   const scenes = []
   const missing = []
@@ -282,6 +368,14 @@ function main() {
       missing.push(id)
       continue
     }
+    const existingOnDisk = ['jpg', 'jpeg', 'png', 'webp'].some(ext => fs.existsSync(path.join(imagesDir, `${id}.${ext}`)))
+    const recordedVer = Number(plateVersions[id] || (existingOnDisk ? 1 : 0))
+    const currentVer = Math.max(1, recordedVer)
+    const nextFixVer = forcedVersion || Math.max(2, recordedVer + 1)
+    parsed.currentVersion = currentVer
+    parsed.currentFlowFilename = formatFlowFilename(id, currentVer)
+    parsed.exportVersion = (isDiagnostic || isI2vOnly) ? currentVer : nextFixVer
+    parsed.exportFilename = formatFlowFilename(id, parsed.exportVersion)
     scenes.push(parsed)
     for (const r of [...parsed.charRefs, ...parsed.itemRefs]) allRefSet.add(r)
   }
@@ -300,8 +394,8 @@ function main() {
   const sceneSlug = scenes.length <= 4
     ? scenes.map(s => s.sceneId).join('_')
     : `${scenes[0].sceneId}_to_${scenes[scenes.length - 1].sceneId}`
-  const modeLabel = customLabel || (isDiagnostic ? 'Diagnostic Test' : `Fix ${stamp}`)
-  const fileSlug = (customLabel || (isDiagnostic ? 'Diagnostic_Test' : 'Fix')).replace(/\s+/g, '_')
+  const modeLabel = customLabel || (isI2vOnly ? 'Stage 2 I2V Animation' : (isDiagnostic ? 'Diagnostic Test' : `Fix ${stamp}`))
+  const fileSlug = (customLabel || (isI2vOnly ? 'Stage2_I2V_Priority' : (isDiagnostic ? 'Diagnostic_Test' : 'Fix'))).replace(/\s+/g, '_')
   const collectionTitle = `${seriesLabel} ${epCode} - ${modeLabel} (${sceneSlug})`
 
   const outPath = customOut
@@ -309,7 +403,7 @@ function main() {
     : path.join(os.homedir(), 'Downloads', `${epCode}_${fileSlug}_${sceneSlug}_${stamp}.md`)
   fs.mkdirSync(path.dirname(outPath), { recursive: true })
 
-  const exportChunkSize = 12
+  const exportChunkSize = customChunkSize || 12
   const waveChunks = []
   for (let i = 0; i < scenes.length; i += exportChunkSize) {
     waveChunks.push(scenes.slice(i, i + exportChunkSize))
@@ -318,22 +412,95 @@ function main() {
   const diegeticRe = /\b(?:hud\s+(?:panel|window|display|banner|toasts?)|status\s+(?:panel|window|tab|readout|screen|board)|inventory\s+(?:grid|tab|panel)|item\s+inspection\s+card|multiplier\s+(?:panel|window|tab|bar|readout)|(?:mana|cooldown)\s+strip|hp\s+bar|mp\s+bar|damage\s+(?:number|popup)|level\s+up\s+(?:banner|notification)|auto-loot|spatial\s+purse\s+readout|scoreboard)\b|\[(?:status|inventory|skills|level up|added to inventory)/i
   const headingTitle = customLabel
     ? `${customLabel} (${scenes.length} Scenes in ${waveChunks.length} Blocks of <=${exportChunkSize})`
-    : isDiagnostic
-      ? `Diagnostic Test Plates (${scenes.length} Scenes in ${waveChunks.length} Blocks of <=${exportChunkSize})`
-      : `Fix & Re-Generate Blocks (${scenes.length} Scenes in ${waveChunks.length} Blocks of <=${exportChunkSize})`
+    : isI2vOnly
+      ? `Stage 2 Priority I2V Animation Deck (${scenes.length} Clips — Post-Vision-Audit)`
+      : isDiagnostic
+        ? `Diagnostic Test Plates (${scenes.length} Scenes in ${waveChunks.length} Blocks of <=${exportChunkSize} — Static Images Only)`
+        : `Fix & Re-Generate Blocks (${scenes.length} Scenes in ${waveChunks.length} Blocks of <=${exportChunkSize})`
   const sections = [`# ${seriesLabel} ${epCode} — ${headingTitle}\n`]
-  waveChunks.forEach((chunk, wIdx) => {
-    const diegeticIds = chunk.filter(s => Boolean(s.hudText) || diegeticRe.test(s.promptBody)).map(s => s.sceneId)
-    const requiredElements = [...new Set(chunk.flatMap(s => [...(s.charRefs || []), ...(s.itemRefs || [])]).filter(Boolean))]
-    const waveHeader = buildFlowDirectiveHeader({
-      collectionTitle,
-      totalScenes: chunk.length,
-      diegeticIds,
-      requiredElements
+  if (!isI2vOnly) {
+    waveChunks.forEach((chunk, wIdx) => {
+      const diegeticIds = chunk.filter(s => Boolean(s.hudText) || diegeticRe.test(s.promptBody)).map(s => s.sceneId)
+      const requiredElements = [...new Set(chunk.flatMap(s => [...(s.charRefs || []), ...(s.itemRefs || [])]).filter(Boolean))]
+      const waveHeader = buildFlowDirectiveHeader({
+        collectionTitle,
+        totalScenes: chunk.length,
+        diegeticIds,
+        requiredElements
+      })
+      const xmlBlocks = chunk.map(formatFlowSceneXml).join('\n\n')
+      sections.push(`## Block ${wIdx + 1} (${chunk.map(s => s.sceneId).join(', ')})\n\n\`\`\`xml\n${waveHeader}\n\n${xmlBlocks}\n\`\`\``)
     })
-    const xmlBlocks = chunk.map(formatFlowSceneXml).join('\n\n')
-    sections.push(`## Block ${wIdx + 1} (${chunk.map(s => s.sceneId).join(', ')})\n\n\`\`\`xml\n${waveHeader}\n\n${xmlBlocks}\n\`\`\``)
-  })
+  }
+
+  const animatedScenes = scenes.filter(s => Boolean(s.animationPrompt))
+  const shouldEmitI2v = animatedScenes.length > 0 && (isI2vOnly || includeI2v)
+  if (shouldEmitI2v) {
+    const priorityCount = animatedScenes.filter(s => s.animationPriority === 'PRIORITY_VIDEO').length
+    const ambientCount = animatedScenes.length - priorityCount
+    const formatRatio = franchise.format === '9:16' ? '9:16 (1080x1920)' : '16:9 (1920x1080)'
+    const formatAnimateXml = s => {
+      const prio = s.animationPriority || 'AMBIENT'
+      const srcFile = s.currentFlowFilename || `${s.sceneId}.jpg`
+      const outVer = forcedVersion && forcedVersion > 1 ? `_v${forcedVersion}` : ''
+      return `<animate id="${s.sceneId}" source="${srcFile}" output="${s.sceneId}${outVer}.mp4" priority="${prio}">\n${s.animationPrompt}\n</animate>`
+    }
+    sections.push(
+      `---\n\n## Stage 2: Image-to-Video (I2V) Animation Prompts (${animatedScenes.length} Scenes — ${priorityCount} PRIORITY_VIDEO, ${ambientCount} AMBIENT)\n\n` +
+      `> **Hybrid I2V Workflow (Post-Vision-Audit Only):** Upload each verified \`IMG_XXX.jpg\` (or latest \`IMG_XXX_v2.jpg\` / \`_v3.jpg\`) as the **Start Frame** in Google Flow (Veo / Image-to-Video, \`${formatRatio}\`, zero text morphing). Save rendered clips as \`IMG_XXX.mp4\` inside the episode \`clips/\` or \`images/\` folder — Studio \`videoService.js\` automatically prefers \`IMG_XXX.mp4\` over \`IMG_XXX.jpg\`.\n` +
+      `> **Priority Guide:** Animate \`PRIORITY_VIDEO\` plates first. \`AMBIENT\` plates are optional subtle camera/atmosphere passes (Ken Burns fallback works cleanly on static \`.jpg\`).`
+    )
+    const i2vCollectionTitle = customLabel ? `${epCode} ${customLabel}` : `${epCode} Priority I2V`
+    const priorityScenes = animatedScenes.filter(s => s.animationPriority === 'PRIORITY_VIDEO')
+    const ambientScenes = animatedScenes.filter(s => s.animationPriority !== 'PRIORITY_VIDEO')
+    const sourceCollectionTotal = priorityScenes.length > 0 ? priorityScenes.length : animatedScenes.length
+    const sourceCollectionTitle = customSourceCollection || `${epCode} I2V Source Frames (${sourceCollectionTotal})`
+    const outPattern = forcedVersion && forcedVersion > 1 ? `IMG_XXX_v${forcedVersion}.mp4` : 'IMG_XXX.mp4'
+    const buildI2vHeader = list => `TARGET COLLECTION: "${i2vCollectionTitle}" (create upfront if missing, place every generated video clip directly into this collection)\nSOURCE COLLECTION: Use Start Frames strictly from "${sourceCollectionTitle}" (never grab older duplicates outside this collection)\nMODE: Stage 2 Image-to-Video (Veo / I2V) - ${formatRatio}\nDURATION: 8s continuous play-once motion (Veo default, zero looping)\nWAVE EXECUTION: ${list.length} clips (process in waves of ${FLOW_WAVE_SIZE} -> use source="IMG_XXX[_vN].jpg" as Start Frame -> rename each output video to output="${outPattern}" -> place into TARGET COLLECTION)\nSOURCE START FRAMES: [${list.map(s => s.currentFlowFilename || `${s.sceneId}.jpg`).join(', ')}]\nCONSISTENCY LOCK: 2D Korean manhwa living-illustration motion; strictly lock Start Frame character poses/faces/weapons and all existing UI text frozen in place; subtle camera push-in/drift only (zero orbits or pullbacks); firearms emit only a tiny brief cyan muzzle spark and thin pale-blue smoke wisp (zero flamethrower, zero sustained laser/lightning beam); zero added PVP top health bars, portraits, or VICTORY/CRITICAL HIT banners; zero model or shape morphing`
+    const stagingTargets = priorityScenes.length > 0 ? priorityScenes : animatedScenes
+    const stagingFileList = stagingTargets.map(s => s.currentFlowFilename || `${s.sceneId}.jpg`).join(', ')
+    if (!customSourceCollection) {
+      sections.push(
+        `### Step 1: Stage I2V Source Frames (0 Credits — Run Once First)\n\n\`\`\`text\n` +
+        `[COMMAND: ORGANIZE INTO COLLECTION ONLY - ZERO GENERATION, ZERO DELETION]\n` +
+        `1. Create a new collection named "${sourceCollectionTitle}" (if it does not already exist).\n` +
+        `2. Add ONLY ONE copy (strictly ${stagingTargets.length} images total) of each exact filename below into "${sourceCollectionTitle}":\n` +
+        `   ${stagingFileList}\n` +
+        `3. DUPLICATE TIE-BREAKER (CRITICAL):\n` +
+        `   - Versioned filenames (e.g. IMG_165_v2.jpg, IMG_165_v3.jpg) are unique and MUST match their exact _vN suffix.\n` +
+        `   - If any unversioned IMG_XXX.jpg filename still has duplicates in this project, ALWAYS pick the copy from the "Vision Fix" collection (or the most recently generated/uploaded copy).\n` +
+        `   - Never add two copies for the same scene into "${sourceCollectionTitle}".\n` +
+        `4. DO NOT delete any images and DO NOT generate any videos yet. Report the final count (${stagingTargets.length}/${stagingTargets.length}) and flag any missing or ambiguous filenames.\n` +
+        `\`\`\``
+      )
+    } else {
+      sections.push(`> **Source Frames Already Staged (0 Credits Saved):** Reuses existing Google Flow collection \`"${sourceCollectionTitle}"\` — skip Step 1 and paste Block 1 directly.`)
+    }
+    if (priorityScenes.length > 0) {
+      const priorityBlocks = []
+      for (let i = 0; i < priorityScenes.length; i += exportChunkSize) {
+        priorityBlocks.push(priorityScenes.slice(i, i + exportChunkSize))
+      }
+      priorityBlocks.forEach((chunk, bIdx) => {
+        sections.push(`### Step 2.${bIdx + 1}: Priority Action Video Clips — Block ${bIdx + 1}/${priorityBlocks.length} (${chunk.length} Clips: ${chunk[0].sceneId}–${chunk[chunk.length - 1].sceneId})\n\n\`\`\`xml\n${buildI2vHeader(chunk)}\n\n${chunk.map(formatAnimateXml).join('\n\n')}\n\`\`\``)
+      })
+    }
+    if (ambientScenes.length > 0) {
+      const ambientBlocks = []
+      for (let i = 0; i < ambientScenes.length; i += exportChunkSize) {
+        ambientBlocks.push(ambientScenes.slice(i, i + exportChunkSize))
+      }
+      ambientBlocks.forEach((chunk, bIdx) => {
+        sections.push(`### Optional Ambient Clips — Block ${bIdx + 1}/${ambientBlocks.length} (${chunk.length} Clips: ${chunk[0].sceneId}–${chunk[chunk.length - 1].sceneId})\n\n\`\`\`xml\n${buildI2vHeader(chunk)}\n\n${chunk.map(formatAnimateXml).join('\n\n')}\n\`\`\``)
+      })
+    }
+  } else if (animatedScenes.length > 0 && isDiagnostic) {
+    const priorityCount = animatedScenes.filter(s => s.animationPriority === 'PRIORITY_VIDEO').length
+    sections.push(
+      `---\n\n> **Credit-Saver Gate (Stage 2 I2V Held Off):** \`${priorityCount}\` \`PRIORITY_VIDEO\` animation prompts in this diagnostic slice (and all \`168\` episode I2V prompts in \`02_Prompt_Matrix.md\`) are **intentionally held back** to save Google Flow video credits. Generate static \`.jpg\` plates first -> apply all episode plates in Studio -> pass \`/vision-audit\` -> then export the final Priority I2V deck via:\n` +
+      `> \`node studio/scripts/export-fix-batch.js ${path.basename(franchiseDir)} ${path.basename(episodeDir)} --i2v-only\``
+    )
+  }
 
   fs.writeFileSync(outPath, sections.join('\n\n') + '\n', 'utf8')
   console.log(`[EXPORTED] ${scenes.length} scene(s) (${waveChunks.length} block(s) of <=${exportChunkSize}) -> ${outPath}`)

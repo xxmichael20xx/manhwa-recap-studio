@@ -1,0 +1,462 @@
+[
+  {
+    "id": "IMG_193",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "OUT OF COMBAT | LV 16 | HP 560/560 | MP 155/155",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Checking his panel, Grant sees his combat tag completely cleared with full health and mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_194",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Before touching any warp scroll, Grant cleanly stows his twelve-percent-durability scattergun out of sight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_195",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Region Teleport Scroll"
+    ],
+    "item_refs": [
+      "Region Teleport Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "He draws one cream-ivory Region Teleport Scroll from his coat, keeping one emergency backup saved.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_196",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Region Teleport Scroll"
+    ],
+    "item_refs": [
+      "Region Teleport Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Snapping the glowing cyan compass seal cleanly, Grant locks his warp coordinates onto Suncrest Arrival Plaza.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_197",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Cool cyan light folds around him as Grant materializes empty-handed beneath Suncrest Plaza's sunlit arches!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_198",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest arrival plaza.",
+    "narrative_sync": "Thousands of players pack the marble promenade, shouting wildly over that anonymous Level Twenty-Two solo clear.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_199",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Hands tucked casually away with zero weapon showing, BLANK walks right past everyone completely unrecognized.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_200",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Every guild broker on the square is hunting BLANK while you stroll past smiling!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_201",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ZERO-KNOWLEDGE CLEARING | ENCRYPTED AUCTION ACTIVE",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Stopping beside a quiet marble pillar, Grant opens IRONFIELD's encrypted Zero-Knowledge Clearing exchange window.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_202",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ZERO-KNOWLEDGE CLEARING | +500 GOLD | TOTAL: 2,800 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "He drops the Sunforge Core Relic into blind auction—five hundred gold clears instantly, hitting twenty-eight hundred!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_203",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "TOTAL GOLD: 2,800 GOLD ($5,600 USD) | BLUEPRINTS LISTED",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Two thousand eight hundred gold equals five thousand six hundred dollars—now watch those blueprints fly!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_204",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BLUEPRINT ESCROW: $18,500 USD | TOTAL: $24,100 USD",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Institutional guild clearing desks snap up his Rare Tier-Two Blueprints immediately for $18,500 direct escrow!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_205",
+    "zone": "hollis_family_apartment",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in hollis family apartment.",
+    "narrative_sync": "In the sunlit Hollis apartment, the sleek matte dive pod hums softly beside the breakfast table.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_206",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "CLINIC ESCROW PAID IN FULL | $24,100 USD | ZERO TRAIL",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Combined with his cleared gold, $24,100 routes straight into Ruth's clinic escrow with zero identity trail!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_207",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Zero paper trail linking BLANK to Grant Hollis—now fix that poor twelve-percent shotgun!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_208",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Walking straight into sunlit Suncrest Forge Hall, Grant books a private enclosed mana-anvil booth immediately.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_209",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Once the heavy privacy shutter locks behind him, Grant finally draws his scorched plus-six scattergun.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_210",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "+6 SCATTERGUN REPAIRED | DURABILITY 100% | 2/2 BARRELS",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Blue anvil-flames wash across the twin steel barrels, restoring his gem-socketed weapon to one hundred percent!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_211",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Grant snaps the fresh breech shut with both mana chambers topped off and humming cleanly again.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_212",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Stowing his gleaming plus-six scattergun cleanly into inventory, Grant keeps both hands empty for town security.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_213",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest forge hall.",
+    "narrative_sync": "[SYSTEM] Fresh barrels, full health, and twenty-four thousand bucks cleared! Go see your mom, partner!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_214",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Grant steps out of the private smithy booth into bright sunlight with a rare warm smile.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_215",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LOGOUT CONFIRMED | SAFE ZONE | LV 16 | 2,800 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Inside Suncrest's safe zone, he taps the clean logout confirmation across his translucent system panel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_216",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Soft blue pixels dissolve around Grant's scout coat as he returns smoothly to the real world.",
+    "locked_state_clauses": []
+  }
+]

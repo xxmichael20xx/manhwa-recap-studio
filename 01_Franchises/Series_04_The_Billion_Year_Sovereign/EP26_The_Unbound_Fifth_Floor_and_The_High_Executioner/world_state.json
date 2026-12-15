@@ -1,0 +1,234 @@
+{
+  "episodeId": "EP26_The_Unbound_Fifth_Floor_and_The_High_Executioner",
+  "franchiseId": "Series_04_The_Billion_Year_Sovereign",
+  "generatedAt": "2026-12-10T02:55:29.772Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "daylight-white",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "lu_chen": "clean signature standard attire",
+    "wang_bao": "clean signature standard attire",
+    "jiang_qingxue": "clean signature standard attire",
+    "han_feng": "clean signature standard attire",
+    "ye_xingchen": "clean signature standard attire",
+    "grandmaster_shen": "clean signature standard attire",
+    "marshal_lei_gang": "clean signature standard attire",
+    "tribunal_executioner_qiu_zheng": "38-year-old towering broad-shouldered East Asian male enforcer, sharp angular jawline, waist-length braided charcoal-silver hair bound by a plain brushed-silver clasp, cold ice-white eyes with faint silver vertical slit reflections, severe ruthless expression, heavy sleeveless slate-grey and pearl-white layered tribunal war-tunic over fitted dark-slate long sleeves, broad angular brushed-silver shoulder pauldrons etched with five vertical Stratum notches, wide slate-silver chest harness, pleated charcoal-white martial waist-wrap, dark-slate combat trousers, silver-trimmed white leather combat boots, five-segmented semi-circular silver halo arc floating behind shoulders, zero gold, zero crowns"
+  },
+  "held_props": {
+    "heavenly_dao_simulator_hud": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes.",
+      "notes": "Locked across all episode scenes: Heavenly Dao Simulator Interface."
+    },
+    "ascension_summons_token": {
+      "canonical_name": "Ascension Summons Token",
+      "container": null,
+      "visual_form": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "white_marble_ascension_stairway": {
+      "canonical_name": "White-Marble Ascension Stairway",
+      "container": null,
+      "visual_form": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "samsara_reset_pylon": {
+      "canonical_name": "Samsara Reset Pylon",
+      "container": null,
+      "visual_form": "single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "silver_verdict_halberd": {
+      "canonical_name": "Silver Verdict Halberd",
+      "container": null,
+      "visual_form": "single tall two-handed brushed-silver and white-jade tribunal halberd, sleek single-pointed crescent silver-steel axe blade paired with a vertical white-jade spine and slender spear finial, long fluted slate-silver hexagonal shaft wrapped with dark-grey cord grip, faceted silver pommel spike, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "nine_ring_grand_seal_pedestal": {
+      "canonical_name": "Nine-Ring Grand Seal Pedestal",
+      "container": null,
+      "visual_form": "single broad waist-height octagonal stepped white-marble and slate-silver judicial pedestal inlaid with pale-silver circuit lines, suspending nine interlocking concentric brushed-silver sealing rings rotating quietly around a small floating translucent silver-white sphere, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "heavenly_dao_simulator_interface": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_021",
+      "to_scene": "IMG_023",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_025",
+      "to_scene": "IMG_027",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_031",
+      "to_scene": "IMG_033",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_040",
+      "to_scene": "IMG_043",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_047",
+      "to_scene": "IMG_049",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_061",
+      "to_scene": "IMG_067",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_067",
+      "to_scene": "IMG_068",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_069",
+      "to_scene": "IMG_070",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_070",
+      "to_scene": "IMG_071",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_073",
+      "to_scene": "IMG_074",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_076",
+      "to_scene": "IMG_077",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_078",
+      "to_scene": "IMG_081",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_086",
+      "to_scene": "IMG_087",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_089",
+      "to_scene": "IMG_092",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_094",
+      "to_scene": "IMG_095",
+      "holder_id": "tribunal_executioner_qiu_zheng",
+      "prop_token": "@{Silver Verdict Halberd}"
+    },
+    {
+      "from_scene": "IMG_100",
+      "to_scene": "IMG_102",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_106",
+      "to_scene": "IMG_107",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_111",
+      "to_scene": "IMG_112",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 1,
+        "to_scene": 120,
+        "state": "torn_left_sleeve_and_cheek_cut",
+        "dna_append": "intact right charcoal hoodie sleeve, torn jagged left charcoal hoodie sleeve exposing forearm, thin crimson cut on left cheek",
+        "strip_patterns": [
+          "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
+        ]
+      },
+      {
+        "entity_id": "ye_xingchen",
+        "from_scene": 14,
+        "to_scene": 120,
+        "state": "torn_left_shoulder_bleeding",
+        "dna_append": "both arms fully intact, torn fabric scuff on left suit shoulder with dark crimson sleeve stain, intact right sleeve",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "tribunal_executioner_qiu_zheng",
+        "from_scene": 97,
+        "to_scene": 120,
+        "state": "cracked_chest_harness_halo",
+        "dna_append": "cracked slate-silver chest harness, chipped left pauldron, intact right pauldron",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "nine_ring_grand_seal_pedestal",
+        "from_scene": 97,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "rotating quietly"
+        ],
+        "dna_append": "broken outermost brushed-silver sealing ring lying cracked beside the scorched octagonal marble pedestal with silver light leaking upward",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

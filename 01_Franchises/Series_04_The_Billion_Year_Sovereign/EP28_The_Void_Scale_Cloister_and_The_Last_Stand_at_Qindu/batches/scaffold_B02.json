@@ -1,0 +1,487 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Cloister Warden Xie Jiu",
+      "Lu Chen",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Cloister Warden Xie Jiu} in sky.tribunal floor seven.",
+    "narrative_sync": "Above in the Void-Scale Cloister, Xie Jiu lifts two fingers beside his silver chain and snaps once. Instant silver runes flare down every flanking gravity anchor monolith in the mist. Across the cloister, the marble deck hums with crushing downward pressure.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor Seven Cloister"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor seven.",
+    "narrative_sync": "Twin thunderous cracks split the white starlight mist on both sides of the main bridge. Two flanking white-marble spans tear completely free from their silver anchor joints. Both massive stone walkways tilt sideways and plummet into the swirling abyssal void below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor Seven Cloister"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor seven.",
+    "narrative_sync": "Brutal weight slams straight onto the central bridge, driving bruised Mu Liuli onto one knee across cracked marble. Beside her, Zhan Kuo grunts fiercely under his dented shoulder plate as his boots skid. Both injured allies struggle just to draw steady breath.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Seven Cloister"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor seven.",
+    "narrative_sync": "Refusing to kneel beneath the press, Lu Chen drives one boot forward past both struggling allies to take the front edge. His widened torn left sleeve snaps tightly against the downward gale. Stratum Six power coils cleanly around his bruised ribs, steadying his frame.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cloister Warden Xie Jiu",
+      "Lu Chen",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Cloister Warden Xie Jiu} in sky.tribunal floor seven.",
+    "narrative_sync": "Xie Jiu drops into a wide stance and coils his heavy white-jade chain low behind his right hip. All seven brushed-silver halo segments flare crisp white behind his shoulders. With one steady breath, he winds up a sweeping strike across the bridge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cloister Warden Xie Jiu",
+      "Lu Chen",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Cloister Warden Xie Jiu} in sky.tribunal floor seven.",
+    "narrative_sync": "With an explosive snap of his forearm, Xie Jiu hurls the heavy white-jade counterweight in a flat, whistling horizontal arc. Thick interlocking silver chain links whip straight across the narrow bridge toward Lu Chen's scorched flank. Warped air screams along the blade-bright trajectory.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Cloister Warden Xie Jiu",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor seven.",
+    "narrative_sync": "Instead of backing into his allies, Lu Chen steps inside the sweeping arc and plants his left heel. He slams his left palm sideways against the spinning silver links behind the jade head. Stratum Six force crashes hard against Stratum Seven weight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Cloister Warden Xie Jiu",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor seven.",
+    "narrative_sync": "Sparks burst across marble as the deflected chain rips sideways off Lu Chen's palm. The heavy jade head smashes cleanly through an outer balustrade post, spraying white stone splinters into mist. Even bruised and bleeding, Lu Chen stays rooted dead centre.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cloister Warden Xie Jiu",
+      "Lu Chen",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Cloister Warden Xie Jiu} in sky.tribunal floor seven.",
+    "narrative_sync": "Xie Jiu's halo rings flicker once as he jerks the heavy silver chain taut beside his coat. His pale eyes narrow in cold calculation across the marble. A bruised Stratum Six challenger just deflected an unbound Stratum Seven strike without sliding back.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Cloister Warden Xie Jiu",
+      "Lu Chen",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Cloister Warden Xie Jiu} in sky.tribunal floor seven.",
+    "narrative_sync": "Wasting zero breath, Xie Jiu whips the weighted white-jade head straight downward into the marble slab beside his boots. Stone cracks in a clean silver ring beneath the impact. A heavy concentric gravity wave races down the bridge deck, doubling the downward pull underfoot.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Cloister Warden Xie Jiu",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor seven.",
+    "narrative_sync": "Before the pulse pins his ankles down, Lu Chen drives one boot forward and sweeps his left palm low. A sharp crescent of compressed Stratum Six wind slices along the deck. His strike splits Xie Jiu's heavy shockwave clean down the centre.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Seven Cloister"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor seven.",
+    "narrative_sync": "Glancing over his shoulder, Lu Chen tells Mu Liuli and Zhan Kuo to push forward while the path stays clear. Gripping his dented shoulder plate, Zhan Kuo hauls bruised Mu Liuli upright beside him. Both battered fighters surge ahead behind Lu Chen's lead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Forge Core"
+    ],
+    "item_refs": [
+      "Void-Scale Forge Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor seven.",
+    "narrative_sync": "All three fighters race forward along the narrowing middle marble span toward the towering Void-Scale Forge Core ahead. Pale silver light flares brighter around its two tilted gimbal rings with every metre they close. Harvested power whines violently inside the central crystal housing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Cloister Warden Xie Jiu",
+      "Lu Chen",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Cloister Warden Xie Jiu} in sky.tribunal floor seven.",
+    "narrative_sync": "Vaulting onto a surviving silver anchor rail, Xie Jiu slams one palm squarely onto the pulsing gravity scale line. His severe gaze drops toward the three charging fighters below. Nobody crosses his cloister without losing the ground beneath their boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Forge Core"
+    ],
+    "item_refs": [
+      "Void-Scale Forge Core"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor seven.",
+    "narrative_sync": "With a loud screech, the rear half of the central bridge tilts sharply forty-five degrees sideways. Heavy white-marble slabs snap loose from their silver joints and drop into thick white mist. Every retreat path behind the advancing forge core has vanished completely.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "sky.tribunal_floor_seven",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Cloister Warden Xie Jiu",
+      "Tribunal Floor Seven Cloister",
+      "Void-Scale Gravity Chain",
+      "Void-Scale Forge Core"
+    ],
+    "item_refs": [
+      "Void-Scale Gravity Chain",
+      "Void-Scale Forge Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor seven.",
+    "narrative_sync": "Both outer spans lie shattered, and the rear walkway has sheared cleanly into mist. Lu Chen holds the central deck beside bruised Mu Liuli and Zhan Kuo. Ahead beneath the humming Void-Scale Forge Core, Xie Jiu raises his heavy silver chain.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "cut",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Jiang Qingxue",
+      "Commander Han Feng",
+      "Qindu Collegiate Stadium Daylight",
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "item_refs": [
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "Three towering marble constructs drop straight out of the bright afternoon sky above Qindu Stadium. Down beside the cracked turf, Jiang Qingxue braces her stance against the rushing wind. Beside her, Commander Han Feng raises his alloy longsword across the red track.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Grandmaster Shen",
+      "Wang Bao",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "All three white stone giants slam onto the red athletic track in one thunderous drop. Wide concrete slabs split outward beneath their heavy marble boots. Across the shaking perimeter, shockwaves shove Grandmaster Shen and Wang Bao backward away from the broken lanes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in stadium.clean arena daylight.",
+    "narrative_sync": "Deep fractures race outward from the shattered concrete track perimeter across the sunlit grass. Right beneath centre field, split green turf parts wide around Qindu's pulsing planetary leyline root. Bright pale-blue veins throb openly beneath the midday glare, drawing every sentinel's lock.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Han Feng",
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight",
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "item_refs": [
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in stadium.clean arena daylight.",
+    "narrative_sync": "Refusing to surrender centre field, Commander Han Feng grips his alloy longsword tightly in both hands. He sprints straight across the torn red track toward the left marble giant. Leaping low inside its reach, he drives steel hard toward the towering stone knee.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Han Feng",
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight",
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "item_refs": [
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in stadium.clean arena daylight.",
+    "narrative_sync": "Sharp white sparks burst along the Sentinel's knee where Han Feng's blade bites home. Yet with Lu Chen's Earth authority still suspended, mortal steel loses its edge against higher-dimension stone. The heavy alloy blade skids shallowly aside, leaving barely a faint white scratch.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Tribunal Marble Sentinel",
+      "Commander Han Feng",
+      "Qindu Collegiate Stadium Daylight",
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "item_refs": [
+      "Bureau Tactical Alloy Longsword"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in stadium.clean arena daylight.",
+    "narrative_sync": "Covering Han Feng's exposed flank, Grandmaster Shen vaults straight into the breach beside him. Swirling pale-blue wind coils tightly around both bare fists as Shen closes distance in mid-air. He pulls his right shoulder back, lining up a shattering strike against the right construct.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Grandmaster Shen",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in stadium.clean arena daylight.",
+    "narrative_sync": "Before Shen's wind fist lands, the right Sentinel pivots with frightening speed. One six-metre marble forearm sweeps cleanly through Shen's pale defensive guard. The brutal side-arm impact catches Shen squarely across his chest in a sickening crack of stone meeting bruised ribs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "stadium.clean_arena_daylight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Tribunal Marble Sentinel",
+      "Qindu Collegiate Stadium Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in stadium.clean arena daylight.",
+    "narrative_sync": "Hurled violently backward through the afternoon air, Grandmaster Shen skips twice across the split green turf. He skids for ten metres along the red running lanes, clutching his ribs while coughing hard. Overhead, the towering marble construct steps unharmed past the broken track.",
+    "locked_state_clauses": []
+  }
+]

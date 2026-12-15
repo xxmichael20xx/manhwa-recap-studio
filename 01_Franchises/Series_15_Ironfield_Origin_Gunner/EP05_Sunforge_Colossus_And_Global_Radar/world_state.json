@@ -1,0 +1,272 @@
+{
+  "episodeId": "EP05_Sunforge_Colossus_And_Global_Radar",
+  "franchiseId": "Series_15_Ironfield_Origin_Gunner",
+  "generatedAt": "2026-12-14T19:49:10.306Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "bright_morning_sunlight",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "grant_hollis_vr": "horizontal 16:9 widescreen character sheet, full-body standing front-three-quarter view of a lean-athletic 22-year-old man with customized anonymous VR avatar features, neat silver-streaked slate-black hair, sharp pale-amber eyes, composed focused expression, tailored cobalt-blue and white digital-fantasy VR scout coat with subtle glowing cyan seam trim over a dark charcoal fitted combat shirt, sleek dark leather fingerless shooter gloves, dark tailored tactical trousers, white-and-navy laced ranger boots, clean neutral light-gray studio background, zero weapons held, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+    "sunforge_colossus": "horizontal 16:9 widescreen boss creature concept sheet, single solitary monumental sixteen-foot armored bipedal golden-limestone and radiant sun-amber crystal colossus guardian with a blazing cyan-and-gold solar furnace core embedded in its broad chest, massive faceted crystal-armored forearms and bare stone fists, golden runic crest shoulders, and piercing white-gold visor eyes, centered on a clean neutral light-gray studio background, zero swords, zero handheld weapons, zero extra limbs, 100% textless artwork, sharp black ink linework, vibrant digital VRMMO manhwa cel-shading",
+    "system_fairy_pip": "palm-sized stylized chibi fairy with luminous translucent pale-gold filigree wings, silver-white hair with twin tiny dark ribbons, bright pale-gold eyes, lively expressive face, tiny charcoal-and-gold layered ribboned fairy dress, floating cheerfully, clean neutral light-gray studio background, sharp black ink linework, vibrant digital VRMMO manhwa cel-shading",
+    "amber_golem": "horizontal 16:9 widescreen creature concept sheet, single solitary eight-foot towering bipedal sunlit golden-limestone quarry construct monster with jagged translucent glowing amber crystal clusters jutting from its massive shoulders and chest core, heavy blocky bare stone fists, and a single horizontal glowing amber eye slit, standing squarely on a clean neutral light-gray studio background, zero weapons, zero extra limbs, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+    "grant_hollis_irl": "lean-athletic 22-year-old man, tousled dark-brown hair, sharp resolute hazel-grey eyes, determined expression, dark-grey zip hoodie over a worn charcoal crew-neck tee, dark jeans, scuffed sneakers, clean neutral light-gray studio background, sharp black ink linework, modern 2033-2036 manhwa cel-shading",
+    "ruth_hollis_irl": "warm-featured 49-year-old woman, shoulder-length silver-streaked dark hair, tired kind hazel eyes, gentle pale expression, pale blue hospital gown beneath a neatly folded light-grey clinical blanket, clean neutral light-gray studio background, sharp black ink linework, modern 2036 manhwa cel-shading",
+    "hannah_hollis_irl": "slender 25-year-old woman, dark-brown hair tied in a neat low bun, sharp protective hazel eyes, tired resolute expression, muted olive-green knit cardigan over navy hospital scrubs, practical dark sneakers, clean neutral light-gray studio background, sharp black ink linework, modern 2036 manhwa cel-shading",
+    "frank_hollis_irl": "broad-shouldered 52-year-old man, short salt-and-pepper hair, trimmed grey stubble, calm steady eyes, weathered craftsman hands, worn dark-navy canvas work jacket over a muted charcoal flannel shirt, sturdy dark work trousers, scuffed brown leather work boots, clean neutral light-gray studio background, sharp black ink linework, modern 2036 manhwa cel-shading"
+  },
+  "held_props": {
+    "break_action_mana_scattergun": {
+      "canonical_name": "Break-Action Mana Scattergun",
+      "container": null,
+      "visual_form": "horizontal 16:9 widescreen product concept plate, single solitary compact break-action side-by-side dual-barrel short mana shotgun with matte blued-steel twin barrels, a luminous electric-cyan mana-crystal breech capacitor glowing between the hinge and receiver, silver filigree lockplate, and a carved dark walnut curved pistol-grip stock, floating cleanly in side-three-quarter profile on a clean neutral light-gray studio background, zero hands, zero ammo shells, zero turnaround copies, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "region_teleport_scroll": {
+      "canonical_name": "Region Teleport Scroll",
+      "container": null,
+      "visual_form": "horizontal 16:9 widescreen product concept plate, single solitary rolled cream-ivory parchment teleport scroll tied with a navy silk cord and sealed by a luminous glowing cyan wax compass-star rune emblem, centered cleanly on a neutral light-gray studio background, zero hands, zero turnaround copies, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing dark-gothic translucent charcoal-slate glass system window frame with pale-gold geometric filigree corner borders and clean unobstructed dark interior, centered on neutral dark-slate background, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ironfield_neural_dive_pod": {
+      "canonical_name": "Ironfield Neural Dive Pod",
+      "container": null,
+      "visual_form": "single solitary sleek matte charcoal-slate 2036 ergonomic full-dive VR capsule pod with tinted curved glass visor canopy and subtle pale-gold status strip, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "blue_mana_flask": {
+      "canonical_name": "Blue Mana Flask",
+      "container": null,
+      "visual_form": "horizontal 16:9 widescreen product concept plate, single solitary compact faceted crystal glass potion flask filled with bright glowing electric-cerulean mana liquid and sealed with a snug dark-oak cork stopper, centered cleanly on a neutral light-gray studio background, zero hands, zero extra vials, zero turnaround copies, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_002",
+      "to_scene": "IMG_024",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_026",
+      "to_scene": "IMG_048",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_050",
+      "to_scene": "IMG_072",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_074",
+      "to_scene": "IMG_088",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_090",
+      "to_scene": "IMG_092",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_098",
+      "to_scene": "IMG_101",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_103",
+      "to_scene": "IMG_104",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_107",
+      "to_scene": "IMG_109",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_111",
+      "to_scene": "IMG_112",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_117",
+      "to_scene": "IMG_118",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_123",
+      "to_scene": "IMG_129",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_133",
+      "to_scene": "IMG_134",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "blue_mana_flask",
+      "prop_name": "Blue Mana Flask",
+      "prop_token": "@{Blue Mana Flask}"
+    },
+    {
+      "from_scene": "IMG_137",
+      "to_scene": "IMG_144",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_148",
+      "to_scene": "IMG_152",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_154",
+      "to_scene": "IMG_157",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_162",
+      "to_scene": "IMG_165",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_167",
+      "to_scene": "IMG_168",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_170",
+      "to_scene": "IMG_172",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_178",
+      "to_scene": "IMG_185",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_187",
+      "to_scene": "IMG_193",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_195",
+      "to_scene": "IMG_196",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "region_teleport_scroll",
+      "prop_name": "Region Teleport Scroll",
+      "prop_token": "@{Region Teleport Scroll}"
+    },
+    {
+      "from_scene": "IMG_209",
+      "to_scene": "IMG_211",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_263",
+      "to_scene": "IMG_264",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "grant_hollis_vr",
+        "from_scene": 123,
+        "to_scene": 125,
+        "state": "cavern_scorched",
+        "dna_append": "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "grant_hollis_vr",
+        "from_scene": 126,
+        "to_scene": 170,
+        "state": "cavern_scorched",
+        "dna_append": "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

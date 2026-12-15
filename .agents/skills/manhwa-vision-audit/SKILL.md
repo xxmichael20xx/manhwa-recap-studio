@@ -1,6 +1,6 @@
 ---
 name: manhwa-vision-audit
-description: Read-only 3x4 (12 scenes @ 640x360) AI Vision contact-sheet auditor with anatomy/weapon-silhouette/prop-cardinality sweep, local Pillow red-circle annotation, plain-list defect reporting, in-studio 02_Prompt_Matrix.md sync, and targeted Vision Fix Wave-of-6 Markdown export. Trigger with /vision-audit.
+description: 3x4 (12 scenes @ 640x360) AI Vision contact-sheet auditor with anatomy/weapon-silhouette/prop-cardinality sweep, local Pillow red-circle annotation, plain-list defect reporting, unified EP_N plate fix + Vision Fix Wave-of-6 export, and automatic forward propagation to Series_Bible.md, Vault DNA, and unrendered EP_N+1..EP_last matrices. Trigger with /vision-audit.
 ---
 
 # 👁️ Manhwa Post-Render AI Vision Audit (`/vision-audit`)
@@ -10,8 +10,8 @@ Before running any audit or touching any files:
 1. If the target **Series**, **Episode**, **rendered image folder** (default `EPXX/images/` or operator-supplied `Downloads/...` path), or **action mode** is unspecified, inspect active franchises/episodes on disk and **HALT** to invoke `ask_question`:
    - **Question 1 — Target Series & Episode:** List the most recent active franchises/episodes on disk (recommended latest first).
    - **Question 2 — Audit Mode:**
-     1. `(Recommended) Audit + Fix Flagged Scenes (sync in-studio 02_Prompt_Matrix.md + export Markdown Vision Fix Wave-of-6 deck with exact TARGET COLLECTION placement)`
-     2. `Read-Only Audit Only (zero edits to current episode; log prevention rules strictly to that series's Series_Bible.md for EP_N+1 onward)`
+     1. `(Recommended) Full Unified Audit: Fix EP_N + Propagate to Future Episodes (patch flagged EP_N scenes + sync 02_Prompt_Matrix.md + export Vision Fix Wave-of-6 deck + lock prevention rules in Series_Bible.md + ripple-fix matching Vault/unrendered EP_N+1..EP_last matrices)`
+     2. `Report Only (no EP_N fix deck; inspect & report defects + log prevention rules to Series_Bible.md)`
 2. If the operator gave a custom folder path (e.g., `Downloads/Episode 4`), treat that folder as **100% read-only** — never move, rename, or overwrite original renders.
 
 ## 2. Contact-Sheet Build & Medium-Tier AI Vision Sweep
@@ -35,7 +35,7 @@ Before running any audit or touching any files:
 ## 3. Simple Plain-List Report & Targeted Vision Fix Handoff
 1. **Plain Numbered List Only (No Markdown Tables):** Output every flagged scene as one clean numbered line with a clickable `file:///` link to its red-circled image:
    - `1. IMG_073 — Solid boss instead of cyan wireframe -> [IMG_073_issue.jpg](file:///...)`
-2. **If Mode = Fix Flagged Scenes:**
+2. **If Mode = Full Unified Audit (Default):**
    - Patch **ONLY** the flagged scene IDs in `batches/patch_BXX.json` (never rewrite clean scenes).
    - Re-run `node studio/scripts/run-ep-pipeline.js <franchiseId> <episodeId> --compile` to sync the **in-studio `02_Prompt_Matrix.md`** (Exit Code `0`).
    - Export **ONLY** the flagged scenes into a ready-to-paste Markdown Wave-of-6 deck with exact `TARGET COLLECTION` placement at the top of each block:
@@ -43,4 +43,7 @@ Before running any audit or touching any files:
      node studio/scripts/export-fix-batch.js <franchiseId> <episodeId> <FLAGGED_IDS> --label "Vision Fix"
      ```
    - Mirror the full copy-pasteable Markdown Fix Deck into a clickable `UserFacing: true` Artifact card and link it directly on Line 1 of the response.
-3. **Series-Isolated Prevention Lock (`EP_N+1` Onward):** Append any recurring systemic prevention rules strictly inside that franchise's `Series_Bible.md` (`EP_N+1` onward) so rules never bleed into other series.
+3. **Automatic Forward Propagation & Series-Isolated Prevention (`EP_N+1..EP_last` — Always Runs in Unified Mode):**
+   - **Bible Lock:** Append every recurring/systemic prevention rule strictly inside that franchise's `Series_Bible.md` (`EP_N+1` onward; never bleed into other series).
+   - **Vault & Downstream Ripple-Compile:** If a defect stems from recurring entity/zone DNA (`vault/entities.json`, `vault/zones.json`, `00_Draft_Rules_Card.md`), fix the Vault JSON once (without breaking approved Stage 1 plates), regenerate `00_Draft_Rules_Card.md`, and run `node studio/scripts/run-ep-pipeline.js <franchiseId> <EP_next> --compile` (`< 3s` each, Exit Code `0`) on every already-drafted **unrendered** future episode (`EP_N+1..EP_last`; never touch already-compiled/completed episodes).
+   - **Unrendered Future-Episode Patch Sweep:** Scan already-drafted unrendered `EP_N+1..EP_last` `batches/patch_BXX.json` files for the exact same flagged defect patterns (e.g., banned phrasing, bad camera elevation, wrong prop hand/ownership, HUD typo), diff-patch matching scenes, re-compile (`100/100`), and list the proactively hardened future episode/scene IDs in a concise 1–3 line bullet at the end of the report.

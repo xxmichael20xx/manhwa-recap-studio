@@ -1,0 +1,478 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Archive Warden Bai Lian",
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Lian} in sky.tribunal floor six.",
+    "narrative_sync": "Bai Lian's mirror bursts apart into a dazzling blizzard of falling silver fragments. The violent rebound tears open her right sleeve in smoking tatters and splits the halo behind her head. Across Floor Six, the twin wardens' combined lock finally snaps.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_098",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Archive Warden Bai Lian",
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Lian} in sky.tribunal floor six.",
+    "narrative_sync": "Swept off her feet by the shattering shockwave, Bai Lian skids across the littered marble and drops onto one knee beside her fallen brother. Her scorched right arm hangs limp as silver dust settles around both defeated wardens.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_099",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Six Archive",
+      "Silver Containment Column"
+    ],
+    "item_refs": [
+      "Silver Containment Column"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor six.",
+    "narrative_sync": "With both archive mirrors broken, a violent ripple tears outward across the entire chamber. Deep fissures race up the towering silver containment pillars from marble plinth to vaulted ceiling. Their humming prison seals flare wildly before losing every shred of stability.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_100",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Floor Six Archive",
+      "Silver Containment Column"
+    ],
+    "item_refs": [
+      "Silver Containment Column"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor six.",
+    "narrative_sync": "Both Silver Containment Columns implode for a heartbeat as glass burst outward into cascading sheets of glittering silver glass. Fading rune rings dissolve into drifting sparks across the hall, permanently snapping the Tribunal's cage open after days of silent captivity.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_101",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Six Archive",
+      "Silver Containment Column"
+    ],
+    "item_refs": [
+      "Silver Containment Column"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor six.",
+    "narrative_sync": "Freed from suspended stillness, Mu Liuli and Zhan Kuo tumble straight out of the collapsing pillars onto the polished marble floor. Bruised, pale, and soaked in cold sweat, both captives gasp greedily for air amid piles of harmless, fading silver glass.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_102",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Lu Chen crosses the shard-strewn marble in three strides, dropping beside his rescued allies to steady Mu Liuli's bruised shoulder. Beside her, Zhan Kuo forces himself upright on trembling fists, coughing hard and wiping fresh blood from his lip.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_103",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Zhan Kuo",
+      "Mu Liuli",
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor six.",
+    "narrative_sync": "Looking up through a bruised brow, Zhan Kuo grips Lu Chen's torn left sleeve and rasps out a grim warning. The twin wardens were not merely holding them hostage; they were draining both prisoners' spiritual veins to feed the tribute siphon below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_104",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "A deep, resonant bell tone rolls down from the vaulted ceiling of Floor Six, signalling the chamber's formal defeat. Lu Chen reaches inside his coat and draws his triple-fractured jade summons token, holding the cracked relic level as silver light gathers overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_105",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "A sharp beam of silver authority drops straight onto the fractured jade face. With a crisp ringing chime, a sixth glowing silver star stamps beside the five existing marks. Lu Chen claims Stratum-Six clearance despite the jade tablet's deep hairline fractures.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_106",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Six Archive",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Warm silver light ripples outward from the newly stamped sixth star, washing over Lu Chen, Mu Liuli, and Zhan Kuo. Across the devastated hall, heavy marble locks groan open, acknowledging Floor Six has officially fallen to the challenger.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_107",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Stowing his six-star token, Lu Chen turns as kneeling Bai Jing lets out a cold, blood-stained laugh from the broken glass. The defeated warden warns quietly that shattering Floor Six's archive lock does not save Blue Star—it automatically triggers the Backlash Purge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_108",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Archive Warden Bai Jing",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Lu Chen's expression hardens instantly as Bai Jing delivers the rest of the sentence. Whenever an outside counter-signal tampers with the Tribunal's mirror array, the broken archive strikes back. It traces that signal straight to its origin and erases the source without mercy.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_109",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor six.",
+    "narrative_sync": "High above the ruined hall, every fractured mirror monolith erupts in blinding white-silver brilliance. The glowing tribute siphon at the chamber's centre violently reverses direction. It condenses into a roaring pillar of searing judgment aimed straight downward through the drifting cloud sea.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_110",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "The marble floor trembles violently underfoot as the blinding purge wave blasts straight down the siphon toward Blue Star. Lu Chen stares down into the searing shaft, fully aware he cannot intercept a retaliatory strike plunging toward Earth at light speed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_111",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in starfall.penthouse daylight.",
+    "narrative_sync": "Back on Blue Star in Starfall's sunlit penthouse, the white-silver backlash spears straight through the reinforced ceiling without warning. It strikes the red-hot Starfall relay core dead centre, detonating Earth's prized counter-signal engine into a blinding eruption of shattered, smoking obsidian wreckage.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_112",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ye Xingchen",
+      "Marshal Lei Gang",
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in starfall.penthouse daylight.",
+    "narrative_sync": "The violent shockwave hurls Ye Xingchen and Marshal Lei Gang backward across the glass-strewn penthouse floor. Both commanders slam hard against overturned consoles, left bleeding and dazed amid sparking cables, cracked marble tiles, and thick coils of acrid black smoke.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_113",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ye Xingchen",
+      "Marshal Lei Gang",
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in starfall.penthouse daylight.",
+    "narrative_sync": "Coughing through the smoke as Lei Gang drags himself upright beside him, Ye Xingchen stares in grim silence at the molten obsidian crater. Every monitor in the room goes permanently black—Blue Star's orbital counter-signal network has just been wiped out forever.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_114",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Miles away across Jiangnan's sunlit transit plaza, the backlash immediately surges into the secondary Samsara Reset Pylon. Standing directly beneath its shadow, Jiang Qingxue and Wang Bao stagger back as the colossal spire roars into blinding overdrive, its glowing rings spinning furiously.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_115",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Wang Bao",
+      "Jiang Qingxue",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Shielding his eyes against the howling wind, Wang Bao points upward in alarm as twin white-marble apertures high above the city crack noticeably wider. Beside him, Jiang Qingxue's face drains of colour as heavier, suffocating pressure presses down over all of Jiangnan.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_116",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "[STRATUM 6 UNLOCKED | STARFALL RELAY PURGED | FLOOR SEVEN: VOID-SCALE CLOISTER OPEN | SAMSARA RESET: 80 DAYS]",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Back atop Floor Six, Lu Chen's Heavenly Dao interface snaps open in harsh crimson light before his eyes. The stark readout confirms Stratum Six unlocked, the Starfall relay purged, Floor Seven's Void-Scale Cloister open, and the Samsara Reset slashed to eighty days.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_117",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "[STRATUM 6 UNLOCKED | STARFALL RELAY PURGED | FLOOR SEVEN: VOID-SCALE CLOISTER OPEN | SAMSARA RESET: 80 DAYS]",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Eight full days vanished in a single retaliation. Not only did the Tribunal's purge erase Ye Xingchen's entire orbital shield, it proved a brutal truth. Every floor Lu Chen breaks from here on accelerates Blue Star's countdown even faster.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_118",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Six Archive",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Beyond the shattered containment pillars, the colossal White-Marble Ascension Stairway unfolds step by slow step into the swirling, gravity-warped mist of Floor Seven. Loose shards of broken glass lift lazily off the floor, pulled upward by the Void-Scale Cloister's strange, inverted weight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_119",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor Six Archive",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor six.",
+    "narrative_sync": "Bruised, bloodied, and unsteady, Mu Liuli and Zhan Kuo rise stubbornly beside Lu Chen at the stairway base. Neither ally backs down, locking their gaze on the rising mist above as drifting stone fragments float past their shoulders.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_120",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Six Archive",
+      "White-Marble Ascension Stairway"
+    ],
+    "item_refs": [
+      "White-Marble Ascension Stairway"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "With only eighty days left on Blue Star's clock and Earth's orbital shield reduced to ash, retreat is impossible. Lu Chen plants his boot onto the first floating marble stair, leading his bruised allies straight into the Void-Scale Cloister.",
+    "locked_state_clauses": []
+  }
+]

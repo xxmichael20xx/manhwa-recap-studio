@@ -1,0 +1,459 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Chief Justice Yuan Heng",
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Chief Justice Yuan Heng} in sky.tribunal floor nine.",
+    "narrative_sync": "Yuan Heng spells out the ugly bargain without a flicker of guilt. If Blue Star breaks free and escapes its harvest quota, Floor Nine itself faces ruthless sanction from above. Erasing one stubborn world keeps his entire court standing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_050",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "Far below in the trembling Defence Council command bunker, concrete dust pours steadily off groaning steel rafters. Marshal Lei Gang grips the vibrating obsidian console beside Commander Han Feng and Grandmaster Shen as deep subterranean rumbles rattle every armoured bulkhead around them.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_051",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Han Feng",
+      "Marshal Lei Gang",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Commander Han Feng} in bureau.command room.",
+    "narrative_sync": "Leaning urgently across the curved diagnostic console, Commander Han Feng barks out the collapsing readings to Marshal Lei Gang. Blue Star's orbital countdown just tore clean beneath forty-five minutes while violent seismic fissures rip straight open along the eastern offshore continental shelves.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_052",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in bureau.command room.",
+    "narrative_sync": "A brutal subterranean shockwave slams through the bunker, snapping overhead work lamps dark before backup emergency lights flicker harsh crimson. Every officer freezes for one breathless instant as the glowing holographic countdown lurches violently downward again, plunging below twelve remaining minutes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_053",
+    "zone": "bureau.command_room",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grandmaster Shen",
+      "Defense Council War Room"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Grandmaster Shen} in bureau.command room.",
+    "narrative_sync": "Grandmaster Shen plants both heavy boots into the bucking bunker floor, his long martial duster snapping in the dust-choked tremor. Bathed in pulsing crimson warning light, the veteran warrior steadies his breathing; if the sky falls, Earth's defenders will meet it standing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_054",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Ye Xingchen",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Out across Jiangnan's sun-bleached noon plaza, the Samsara Reset Pylon spins all three slotted marble rings into a blinding white blur. Along the cracked pavement perimeter, drained Jiang Qingxue, wounded Ye Xingchen, and dusty Wang Bao brace grimly against the shrieking gale.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_055",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Jagged white sky fractures tear wider directly above the screaming pylon, sending blunt acoustic shockwaves hammering outward across the downtown skyline. High along the surrounding flat-topped office towers, entire rows of upper glass windows explode outward into glittering waterfalls of falling shards.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_056",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Pushing past utter exhaustion inside her frost-cracked white trench coat, Jiang Qingxue sweeps both trembling palms skyward. One final razor-thin veil of pale ice blooms overhead, ringing sharply as it deflects cascading sheets of jagged tower glass away from the exposed square.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_057",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ye Xingchen",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Beside her, Ye Xingchen locks his polished shoes onto splitting stone despite heavy crimson soaking his torn left coat shoulder. Dusty, scuffed Wang Bao steps squarely alongside him, planting himself shoulder-to-shoulder around the buckled plaza perimeter without taking a single backward step.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_058",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Ye Xingchen",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Upward gravity tear rips loose gravel, dust clouds, and shattered glass skyward toward the pylon's blinding white core. Even as the plaza fractures beneath their heels, all three battered defenders dig in around the perimeter, staking everything on Lu Chen's return above.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_059",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "High above Earth on Floor Nine, Lu Chen remains pinned on one knee beneath the roaring nine-ring crush with crimson tracking his cheek and torn collar. Lifting his calm obsidian gaze toward the Chief Justice, he refuses to fold an inch.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_060",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Defying the crushing Ninth-Stratum gravity pinning his bruised shoulders, Lu Chen pries his crimson-streaked right hand cleanly off the fractured marble. Reaching inside his shredded charcoal hoodie, he draws out his triple-fractured eight-star white-jade summons token gleaming faintly in the white mist.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_061",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Spotting the cracked eight-star jade slab inside Lu Chen's bloodied fingers, Yuan Heng lets a cold smirk touch his mouth, expecting a desperate shield. Instead of raising the token upward, Lu Chen reverses his grip and aims straight down.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_062",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "With one decisive downward snap, Lu Chen drives the triple-fractured white-jade tablet squarely into the ninth brushed-silver floor channel directly beneath his palm. Silver arcs burst cleanly around his knuckles as the notched token locks flush into Floor Nine's master circuit.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_063",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "One billion years of primordial Dao comprehension hijacks the entire Tribunal lattice in a single breath. Rather than wasting strength resisting Yuan Heng's Ninth-Stratum Verdict head-on, Lu Chen reverses the floor's silver conduit and turns his enemy's own authority into live fuel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_064",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit",
+      "Ascension Summons Token",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "All nine colossal brushed-silver rings wrench violently inward like a spinning vortex above the white marble. Yuan Heng's crushing Ninth-Stratum Verdict cascade pours backward through the token's carved open-eye circuit, funnelling relentless sovereign pressure straight into Lu Chen's final sealed Tier-Two archive.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_065",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Blinding silver-white currents scream through the triple-fractured jade slab beneath Lu Chen's bloodied palm, pushing the fragile relic past its breaking point. Deep glowing fissures race from rim to centre as the final Tier-Two barrier inside his chest cracks open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_066",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "A blinding ninth silver star burns cleanly onto the jade face—and in the same heartbeat, the overloaded summons token explodes beneath his palm. Its carved white-jade hull shatters permanently into drifting luminous silver shards, sacrificed forever to break his final seal.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_067",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Stratum Nine erupts completely unbound. Every last lock on Lu Chen's Tier-Two archive vanishes in one blinding instant. Over nine billion years of condensed sovereign Dao pour through his battered, crimson-streaked frame in a roaring column of crisp silver-white starlight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_068",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Pushing smoothly upward off the fractured white-marble tiles, Lu Chen rises straight to his full height amidst swirling pale-silver starlight. His shredded charcoal hoodie snaps back cleanly as every crushing weight from Floor Nine's decree peels harmlessly off his bruised shoulders.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_069",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Standing tall beneath the descending tribunal rings, Lu Chen sweeps both scarred open palms cleanly outward. A blinding silver-and-white shockwave detonates upward from his stance, slamming straight through all nine concentric brushed-silver decree rings and blowing them apart into cascading metallic fragments.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_070",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Chief Justice Yuan Heng",
+      "Tribunal Floor Nine Summit",
+      "Supreme Verdict Seal"
+    ],
+    "item_refs": [
+      "Supreme Verdict Seal"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "The unleashed Stratum-Nine blast tears across Floor Nine's entire expanse, hurling dense white starlight mist back against the soaring colonnades. Caught square in the roaring counter-wave, Chief Justice Yuan Heng throws his intact left forearm up as shattered silver sparks engulf him.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_071",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Nine Summit",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "[STRATUM 9 UNLOCKED | TIER II ARCHIVE: 100% RELEASED | SAMSARA RESET: 00:02:18]",
+    "visual_literal": "NONE in sky.tribunal floor nine.",
+    "narrative_sync": "Across the cleared white hall, crisp gold-and-white holographic glass blazes sharply into view, confirming Stratum Nine unlocked and his entire Tier-Two archive completely released. Directly beneath that glowing readout, Blue Star's relentless Samsara Reset timer drops to two minutes and eighteen seconds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_072",
+    "zone": "sky.tribunal_floor_nine",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Nine Summit"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor nine.",
+    "narrative_sync": "Unbothered by the frantic final countdown ticking beside his shoulder, Lu Chen lowers both bruised hands. Crisp pale-silver starlight settles tight around his tattered frame. His calm obsidian gaze locks straight onto Chief Justice Yuan Heng. Two minutes is plenty.",
+    "locked_state_clauses": []
+  }
+]

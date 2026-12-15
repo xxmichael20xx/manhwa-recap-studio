@@ -1,0 +1,8 @@
+{"s":177,"e":"grant_hollis_vr","set":{"lv":6,"hp":215,"max_hp":215,"mp":68,"max_mp":68,"attire_damage":"none","held_weapon":"break_action_mana_scattergun"},"reason":"Chunk 3 entry state in Suncrest Emerald Wilds after Bramwell respawns to town"}
+{"s":178,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Grant stows Break-Action Mana Scattergun after victory"}
+{"s":179,"e":"grant_hollis_vr","set":{"held_weapon":"region_teleport_scroll"},"reason":"Grant draws Region Teleport Scroll to warp back to unlocked Suncrest Arrival Plaza"}
+{"s":181,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Region Teleport Scroll consumed upon arriving in Suncrest Arrival Plaza"}
+{"s":217,"e":"ruth_hollis_irl","set":{"outfit":"home_casual"},"reason":"Ruth Hollis is alive at home wearing her soft pale-blue knit sweater"}
+{"s":245,"e":"grant_hollis_vr","set":{"lv":6,"hp":215,"max_hp":215,"mp":68,"max_mp":68,"attire_damage":"none","held_weapon":"none"},"reason":"Day 2 morning dive re-entry into Suncrest Arrival Plaza at full Lv.6 stats"}
+{"s":256,"e":"bramwell_cole","set":{"attire_damage":"none"},"reason":"Bramwell Cole freshly respawned in spotless vanguard plate outside Suncrest Gate Meadow"}
+{"s":263,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Grant draws Break-Action Mana Scattergun for EP03 hook to break through Ironcrown blockade toward Amberbrook Quarry"}

@@ -238,10 +238,10 @@
       "type": "Weapon",
       "apparent_rank": "Threat Bureau Service Longsword",
       "true_rank": "Commander Han Feng's Brushed Gunmetal Tactical Blade",
-      "description": "Straight dark gunmetal-silver steel double-edged tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard.",
-      "dna_prompt_anchor": "@{Bureau Tactical Alloy Longsword}, straight dark gunmetal-silver steel double-edged tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
-      "dna": "straight dark gunmetal-silver steel double-edged tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard",
-      "visual_dna": "Straight dark gunmetal-silver steel double-edged tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard",
+      "description": "Straight dark gunmetal-silver steel single-pointed tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard.",
+      "dna_prompt_anchor": "@{Bureau Tactical Alloy Longsword}, straight dark gunmetal-silver steel single-pointed tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "dna": "straight dark gunmetal-silver steel single-pointed tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard",
+      "visual_dna": "Straight dark gunmetal-silver steel single-pointed tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard",
       "reference_plate": "39_Weapon_Bureau_Alloy_Longsword.jpg",
       "episodes": [
         "EP06",
@@ -747,6 +747,284 @@
       "reference_plate": "82_Location_Tribunal_Floor_Three_Sanctum.jpg",
       "episodes": [
         "EP24"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_tribunal_floor_five",
+      "name": "Tribunal Floor Five Hall",
+      "token": "@{Tribunal Floor Five Hall}",
+      "flowName": "Tribunal Floor Five Hall",
+      "type": "Location",
+      "kind": "location",
+      "description": "Long rectangular white-marble judicial execution hall on Floor Five of the Higher-Dimension Ascension Tribunal with brushed-silver floor lanes and flanking marble buttress piers.",
+      "dna": "strict human eye-level ground perspective inside the spacious Tribunal Floor Five Hall, wide open polished white-marble floor inlaid with brushed-silver geometric boundary lanes filling the bottom half of the frame, flanking massive rectangular white-marble buttress piers carved with vertical slate-silver slit channels leading toward a stepped octagonal slate-silver enforcement platform at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "visual_dna": "strict human eye-level ground perspective inside the spacious Tribunal Floor Five Hall, wide open polished white-marble floor inlaid with brushed-silver geometric boundary lanes filling the bottom half of the frame, flanking massive rectangular white-marble buttress piers carved with vertical slate-silver slit channels leading toward a stepped octagonal slate-silver enforcement platform at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "dna_prompt_anchor": "@{Tribunal Floor Five Hall}, strict human eye-level ground perspective inside the spacious Tribunal Floor Five Hall, wide open polished white-marble floor inlaid with brushed-silver geometric boundary lanes filling the bottom half of the frame, flanking massive rectangular white-marble buttress piers carved with vertical slate-silver slit channels leading toward a stepped octagonal slate-silver enforcement platform at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "scene_anchor": "eye-level white-marble enforcement hall with brushed-silver floor lanes, marble buttress piers, starlight mist",
+      "reference_plate": "85_Location_Tribunal_Floor_Five_Hall.jpg",
+      "episodes": [
+        "EP26"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "silver_verdict_halberd",
+      "name": "Silver Verdict Halberd",
+      "token": "@{Silver Verdict Halberd}",
+      "flowName": "Silver Verdict Halberd",
+      "type": "Weapon",
+      "kind": "item",
+      "placement": "handheld",
+      "owner": "tribunal_executioner_qiu_zheng",
+      "description": "Two-handed brushed-silver and white-jade tribunal execution halberd wielded by Tribunal Executioner Qiu Zheng.",
+      "dna": "single tall two-handed brushed-silver and white-jade tribunal halberd, sleek single-pointed crescent silver-steel axe blade paired with a vertical white-jade spine and slender spear finial, long fluted slate-silver hexagonal shaft wrapped with dark-grey cord grip, faceted silver pommel spike, isolated on clean neutral studio background",
+      "visual_dna": "single tall two-handed brushed-silver and white-jade tribunal halberd, sleek single-pointed crescent silver-steel axe blade paired with a vertical white-jade spine and slender spear finial, long fluted slate-silver hexagonal shaft wrapped with dark-grey cord grip, faceted silver pommel spike, isolated on clean neutral studio background",
+      "dna_prompt_anchor": "@{Silver Verdict Halberd}, single tall two-handed brushed-silver and white-jade tribunal halberd, sleek single-pointed crescent silver-steel axe blade paired with a vertical white-jade spine and slender spear finial, long fluted slate-silver hexagonal shaft wrapped with dark-grey cord grip, faceted silver pommel spike, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "scene_anchor": "tall two-handed brushed-silver and white-jade halberd with crescent axe head and fluted slate shaft",
+      "reference_plate": "87_Weapon_Silver_Verdict_Halberd.jpg",
+      "episodes": [
+        "EP26"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "nine_ring_grand_seal_pedestal",
+      "name": "Nine-Ring Grand Seal Pedestal",
+      "token": "@{Nine-Ring Grand Seal Pedestal}",
+      "flowName": "Nine-Ring Grand Seal Pedestal",
+      "type": "Prop",
+      "kind": "item",
+      "placement": "stationary",
+      "owner": null,
+      "description": "Broad octagonal white-marble and slate-silver Floor Five pedestal suspending nine rotating brushed-silver sealing rings.",
+      "dna": "single broad waist-height octagonal stepped white-marble and slate-silver judicial pedestal inlaid with pale-silver circuit lines, suspending nine interlocking concentric brushed-silver sealing rings rotating quietly around a small floating translucent silver-white sphere, isolated on clean neutral studio background",
+      "visual_dna": "single broad waist-height octagonal stepped white-marble and slate-silver judicial pedestal inlaid with pale-silver circuit lines, suspending nine interlocking concentric brushed-silver sealing rings rotating quietly around a small floating translucent silver-white sphere, isolated on clean neutral studio background",
+      "dna_prompt_anchor": "@{Nine-Ring Grand Seal Pedestal}, single broad waist-height octagonal stepped white-marble and slate-silver judicial pedestal inlaid with pale-silver circuit lines, suspending nine interlocking concentric brushed-silver sealing rings rotating quietly around a small floating translucent silver-white sphere, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "scene_anchor": "octagonal white-marble and slate-silver judicial pedestal suspending nine concentric brushed-silver sealing rings",
+      "reference_plate": "88_Prop_Nine_Ring_Grand_Seal_Pedestal.jpg",
+      "episodes": [
+        "EP26"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_tribunal_floor_six",
+      "name": "Tribunal Floor Six Archive",
+      "token": "@{Tribunal Floor Six Archive}",
+      "flowName": "Tribunal Floor Six Archive",
+      "type": "Location",
+      "kind": "location",
+      "placement": "stationary",
+      "owner": null,
+      "description": "Mirror-walled white-marble archive chamber on Floor Six of the Higher-Dimension Ascension Tribunal lined with silver-framed mirror monoliths and stasis alcoves.",
+      "dna": "strict human eye-level ground perspective inside the spacious Tribunal Floor Six Archive, wide open polished white-marble floor inlaid with brushed-silver mirror-rail lanes filling the bottom half of the frame, flanking tall vertical silver-framed mirror monoliths and translucent silver stasis alcoves receding toward a raised circular silver archive dais at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "visual_dna": "strict human eye-level ground perspective inside the spacious Tribunal Floor Six Archive, wide open polished white-marble floor inlaid with brushed-silver mirror-rail lanes filling the bottom half of the frame, flanking tall vertical silver-framed mirror monoliths and translucent silver stasis alcoves receding toward a raised circular silver archive dais at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "dna_prompt_anchor": "@{Tribunal Floor Six Archive}, strict human eye-level ground perspective inside the spacious Tribunal Floor Six Archive, wide open polished white-marble floor inlaid with brushed-silver mirror-rail lanes filling the bottom half of the frame, flanking tall vertical silver-framed mirror monoliths and translucent silver stasis alcoves receding toward a raised circular silver archive dais at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "scene_anchor": "eye-level white-marble mirror archive hall with silver-framed mirror monoliths, brushed-silver floor lanes, starlight mist",
+      "reference_plate": "89_Location_Tribunal_Floor_Six_Archive.jpg",
+      "episodes": [
+        "EP27"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "archive_resonance_mirror",
+      "name": "Archive Resonance Mirror",
+      "token": "@{Archive Resonance Mirror}",
+      "flowName": "Archive Resonance Mirror",
+      "type": "Weapon",
+      "kind": "item",
+      "placement": "handheld",
+      "owner": "archive_warden_bai_jing",
+      "description": "Octagonal handheld brushed-silver and polished white-mirror tribunal focus plate.",
+      "dna": "single octagonal handheld brushed-silver and polished white-mirror tribunal focus plate, bevelled slate-silver frame etched with fine geometric constellation notches, smooth silver-white reflective crystal face, short wrapped dark-slate rear grip bar, isolated on clean neutral studio background",
+      "visual_dna": "single octagonal handheld brushed-silver and polished white-mirror tribunal focus plate, bevelled slate-silver frame etched with fine geometric constellation notches, smooth silver-white reflective crystal face, short wrapped dark-slate rear grip bar, isolated on clean neutral studio background",
+      "dna_prompt_anchor": "@{Archive Resonance Mirror}, single octagonal handheld brushed-silver and polished white-mirror tribunal focus plate, bevelled slate-silver frame etched with fine geometric constellation notches, smooth silver-white reflective crystal face, short wrapped dark-slate rear grip bar, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "scene_anchor": "octagonal handheld brushed-silver and polished white-mirror tribunal focus plate with bevelled slate frame",
+      "reference_plate": "92_Weapon_Archive_Resonance_Mirror.jpg",
+      "episodes": [
+        "EP27"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "silver_containment_column",
+      "name": "Silver Containment Column",
+      "token": "@{Silver Containment Column}",
+      "flowName": "Silver Containment Column",
+      "type": "Prop",
+      "kind": "item",
+      "placement": "stationary",
+      "owner": null,
+      "description": "Tall cylindrical translucent pale-silver glass and white-marble Tribunal stasis containment pillar with three brushed-silver locking rings.",
+      "dna": "single tall cylindrical translucent pale-silver glass and white-marble Tribunal stasis containment pillar, octagonal white-marble base and cap linked by three thin horizontal brushed-silver locking rings around a clear hollow glass chamber, isolated on clean neutral studio background",
+      "visual_dna": "single tall cylindrical translucent pale-silver glass and white-marble Tribunal stasis containment pillar, octagonal white-marble base and cap linked by three thin horizontal brushed-silver locking rings around a clear hollow glass chamber, isolated on clean neutral studio background",
+      "dna_prompt_anchor": "@{Silver Containment Column}, single tall cylindrical translucent pale-silver glass and white-marble Tribunal stasis containment pillar, octagonal white-marble base and cap linked by three thin horizontal brushed-silver locking rings around a clear hollow glass chamber, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "scene_anchor": "tall cylindrical translucent pale-silver glass and white-marble stasis containment column with brushed-silver locking rings",
+      "reference_plate": "93_Prop_Silver_Containment_Column.jpg",
+      "episodes": [
+        "EP27"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_tribunal_floor_seven",
+      "name": "Tribunal Floor Seven Cloister",
+      "token": "@{Tribunal Floor Seven Cloister}",
+      "flowName": "Tribunal Floor Seven Cloister",
+      "type": "Location",
+      "kind": "location",
+      "placement": "stationary",
+      "owner": null,
+      "description": "Gravity-warped white-marble cloister of floating bridge spans and brushed-silver gravity monoliths on Floor Seven of the Higher-Dimension Ascension Tribunal.",
+      "dna": "strict human eye-level ground perspective standing directly on a wide suspended white-marble bridge walkway inside the Tribunal Floor Seven Void-Scale Cloister, open polished white-marble walkway floor inlaid with brushed-silver gravity-scale lines filling the bottom half of the frame, flanking floating white-marble bridge spans and vertical brushed-silver gravity anchor monoliths suspended in bright daylight-white starlight mist leading toward a distant stepped white-marble forge platform, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "visual_dna": "strict human eye-level ground perspective standing directly on a wide suspended white-marble bridge walkway inside the Tribunal Floor Seven Void-Scale Cloister, open polished white-marble walkway floor inlaid with brushed-silver gravity-scale lines filling the bottom half of the frame, flanking floating white-marble bridge spans and vertical brushed-silver gravity anchor monoliths suspended in bright daylight-white starlight mist leading toward a distant stepped white-marble forge platform, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "dna_prompt_anchor": "@{Tribunal Floor Seven Cloister}, strict human eye-level ground perspective standing directly on a wide suspended white-marble bridge walkway inside the Tribunal Floor Seven Void-Scale Cloister, open polished white-marble walkway floor inlaid with brushed-silver gravity-scale lines filling the bottom half of the frame, flanking floating white-marble bridge spans and vertical brushed-silver gravity anchor monoliths suspended in bright daylight-white starlight mist leading toward a distant stepped white-marble forge platform, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "scene_anchor": "eye-level white-marble floating bridge cloister with brushed-silver gravity monoliths, silver floor lines, white starlight mist",
+      "reference_plate": "94_Location_Tribunal_Floor_Seven_Cloister.jpg",
+      "episodes": [
+        "EP28"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "void_scale_gravity_chain",
+      "name": "Void-Scale Gravity Chain",
+      "token": "@{Void-Scale Gravity Chain}",
+      "flowName": "Void-Scale Gravity Chain",
+      "type": "Weapon",
+      "kind": "item",
+      "placement": "handheld",
+      "owner": "cloister_warden_xie_jiu",
+      "description": "Single heavy brushed-silver and white-jade weighted Tribunal meteor-chain with hexagonal counterweight head and flat interlocking slate-silver links.",
+      "dna": "single heavy brushed-silver and white-jade weighted Tribunal meteor-chain weapon, faceted hexagonal white-jade counterweight head bound in brushed-silver bands, thick interlocking flat slate-silver chain links, wrapped dark-slate grip pommel rod, isolated on clean neutral studio background",
+      "visual_dna": "single heavy brushed-silver and white-jade weighted Tribunal meteor-chain weapon, faceted hexagonal white-jade counterweight head bound in brushed-silver bands, thick interlocking flat slate-silver chain links, wrapped dark-slate grip pommel rod, isolated on clean neutral studio background",
+      "dna_prompt_anchor": "@{Void-Scale Gravity Chain}, single heavy brushed-silver and white-jade weighted Tribunal meteor-chain weapon, faceted hexagonal white-jade counterweight head bound in brushed-silver bands, thick interlocking flat slate-silver chain links, wrapped dark-slate grip pommel rod, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "scene_anchor": "heavy brushed-silver weighted Tribunal chain with faceted white-jade hexagonal counterweight head",
+      "reference_plate": "96_Weapon_Void_Scale_Gravity_Chain.jpg",
+      "episodes": [
+        "EP28"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "void_scale_forge_core",
+      "name": "Void-Scale Forge Core",
+      "token": "@{Void-Scale Forge Core}",
+      "flowName": "Void-Scale Forge Core",
+      "type": "Prop",
+      "kind": "item",
+      "placement": "stationary",
+      "owner": null,
+      "description": "Tall faceted white-marble and brushed-silver hexagonal gravity forge core monolith on an octagonal marble plinth suspending a pale-silver condensed sphere inside two tilted silver gimbal rings.",
+      "dna": "single tall faceted white-marble and brushed-silver hexagonal gravity forge core monolith mounted on a stepped octagonal white-marble plinth, four vertical slate-silver containment ribs suspending a luminous pale-silver sphere inside two tilted brushed-silver gimbal rings, isolated on clean neutral studio background",
+      "visual_dna": "single tall faceted white-marble and brushed-silver hexagonal gravity forge core monolith mounted on a stepped octagonal white-marble plinth, four vertical slate-silver containment ribs suspending a luminous pale-silver sphere inside two tilted brushed-silver gimbal rings, isolated on clean neutral studio background",
+      "dna_prompt_anchor": "@{Void-Scale Forge Core}, single tall faceted white-marble and brushed-silver hexagonal gravity forge core monolith mounted on a stepped octagonal white-marble plinth, four vertical slate-silver containment ribs suspending a luminous pale-silver sphere inside two tilted brushed-silver gimbal rings, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "scene_anchor": "tall hexagonal white-marble and brushed-silver gravity forge core monolith with tilted silver gimbal rings",
+      "reference_plate": "97_Prop_Void_Scale_Forge_Core.jpg",
+      "episodes": [
+        "EP28"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_tribunal_floor_eight",
+      "name": "Tribunal Floor Eight Anvil",
+      "token": "@{Tribunal Floor Eight Anvil}",
+      "flowName": "Tribunal Floor Eight Anvil",
+      "type": "Location",
+      "kind": "location",
+      "placement": "stationary",
+      "owner": null,
+      "description": "Vast white-marble anvil sanctum on Floor Eight of the Higher-Dimension Ascension Tribunal framed by hammer-arch colonnades and concentric brushed-silver crucible channels.",
+      "dna": "strict human eye-level ground perspective inside the vast white-marble Tribunal Floor Eight Sovereign Anvil sanctum, wide open polished white-marble forge floor inlaid with concentric brushed-silver crucible channels filling the bottom half of the frame, flanking towering white-marble hammer-arch colonnades and slate-silver pressure pillars framing a central stepped octagonal white-marble anvil dais in bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "visual_dna": "strict human eye-level ground perspective inside the vast white-marble Tribunal Floor Eight Sovereign Anvil sanctum, wide open polished white-marble forge floor inlaid with concentric brushed-silver crucible channels filling the bottom half of the frame, flanking towering white-marble hammer-arch colonnades and slate-silver pressure pillars framing a central stepped octagonal white-marble anvil dais in bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "dna_prompt_anchor": "@{Tribunal Floor Eight Anvil}, strict human eye-level ground perspective inside the vast white-marble Tribunal Floor Eight Sovereign Anvil sanctum, wide open polished white-marble forge floor inlaid with concentric brushed-silver crucible channels filling the bottom half of the frame, flanking towering white-marble hammer-arch colonnades and slate-silver pressure pillars framing a central stepped octagonal white-marble anvil dais in bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "scene_anchor": "eye-level white-marble Sovereign Anvil hall with brushed-silver crucible floor channels, marble hammer-arch pillars, white starlight mist",
+      "reference_plate": "98_Location_Tribunal_Floor_Eight_Anvil.jpg",
+      "episodes": [
+        "EP29"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sovereign_anvil_maul",
+      "name": "Sovereign Anvil Maul",
+      "token": "@{Sovereign Anvil Maul}",
+      "flowName": "Sovereign Anvil Maul",
+      "type": "Weapon",
+      "kind": "item",
+      "placement": "handheld",
+      "owner": "anvil_warden_meng_zhe",
+      "description": "Single heavy two-handed brushed-silver and white-marble Tribunal war-maul with octagonal riveted hammer head, fluted dark-slate haft, and blunt brushed-silver counterweight pommel.",
+      "dna": "single heavy two-handed brushed-silver and white-marble Tribunal war-maul, blocky octagonal white-marble hammer head banded in riveted slate-silver plates, thick fluted dark-slate steel haft wrapped in charcoal grip cord, blunt brushed-silver counterweight pommel, isolated on clean neutral studio background",
+      "visual_dna": "single heavy two-handed brushed-silver and white-marble Tribunal war-maul, blocky octagonal white-marble hammer head banded in riveted slate-silver plates, thick fluted dark-slate steel haft wrapped in charcoal grip cord, blunt brushed-silver counterweight pommel, isolated on clean neutral studio background",
+      "dna_prompt_anchor": "@{Sovereign Anvil Maul}, single heavy two-handed brushed-silver and white-marble Tribunal war-maul, blocky octagonal white-marble hammer head banded in riveted slate-silver plates, thick fluted dark-slate steel haft wrapped in charcoal grip cord, blunt brushed-silver counterweight pommel, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "scene_anchor": "heavy two-handed octagonal white-marble and brushed-silver Tribunal war-maul with dark-slate steel haft",
+      "reference_plate": "100_Weapon_Sovereign_Anvil_Maul.jpg",
+      "episodes": [
+        "EP29"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sovereign_refinement_crucible",
+      "name": "Sovereign Refinement Crucible",
+      "token": "@{Sovereign Refinement Crucible}",
+      "flowName": "Sovereign Refinement Crucible",
+      "type": "Prop",
+      "kind": "item",
+      "placement": "stationary",
+      "owner": null,
+      "description": "Colossal octagonal white-marble and brushed-silver Tribunal refinement crucible vat on a stepped marble plinth encased in eight vertical slate-silver compression ribs.",
+      "dna": "single colossal octagonal white-marble and brushed-silver Tribunal refinement crucible vat mounted on a stepped octagonal white-marble plinth, eight vertical slate-silver compression ribs encircling the carved marble casing around an open silver-rimmed top basin, isolated on clean neutral studio background",
+      "visual_dna": "single colossal octagonal white-marble and brushed-silver Tribunal refinement crucible vat mounted on a stepped octagonal white-marble plinth, eight vertical slate-silver compression ribs encircling the carved marble casing around an open silver-rimmed top basin, isolated on clean neutral studio background",
+      "dna_prompt_anchor": "@{Sovereign Refinement Crucible}, single colossal octagonal white-marble and brushed-silver Tribunal refinement crucible vat mounted on a stepped octagonal white-marble plinth, eight vertical slate-silver compression ribs encircling the carved marble casing around an open silver-rimmed top basin, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "scene_anchor": "colossal octagonal white-marble and brushed-silver refinement crucible vat with eight slate-silver compression ribs",
+      "reference_plate": "101_Prop_Sovereign_Refinement_Crucible.jpg",
+      "episodes": [
+        "EP29"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "sky_tribunal_floor_nine",
+      "name": "Tribunal Floor Nine Summit",
+      "token": "@{Tribunal Floor Nine Summit}",
+      "flowName": "Tribunal Floor Nine Summit",
+      "type": "Location",
+      "kind": "location",
+      "placement": "stationary",
+      "owner": null,
+      "description": "Open-air circular white-marble Supreme Summit platform atop Floor Nine of the Higher-Dimension Ascension Tribunal ringed by nine fluted white-marble pillars and nine concentric brushed-silver Stratum rings.",
+      "dna": "strict human eye-level ground perspective standing directly on the vast open-air white-marble circular platform of the Tribunal Floor Nine Supreme Summit, wide open polished white-marble floor inlaid with nine concentric brushed-silver Stratum rings filling the bottom half of the frame, nine towering fluted white-marble judicial pillars spaced around the open sky edge framing a stepped slate-silver Supreme Verdict dais at the far end beneath boundless bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "visual_dna": "strict human eye-level ground perspective standing directly on the vast open-air white-marble circular platform of the Tribunal Floor Nine Supreme Summit, wide open polished white-marble floor inlaid with nine concentric brushed-silver Stratum rings filling the bottom half of the frame, nine towering fluted white-marble judicial pillars spaced around the open sky edge framing a stepped slate-silver Supreme Verdict dais at the far end beneath boundless bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+      "dna_prompt_anchor": "@{Tribunal Floor Nine Summit}, strict human eye-level ground perspective standing directly on the vast open-air white-marble circular platform of the Tribunal Floor Nine Supreme Summit, wide open polished white-marble floor inlaid with nine concentric brushed-silver Stratum rings filling the bottom half of the frame, nine towering fluted white-marble judicial pillars spaced around the open sky edge framing a stepped slate-silver Supreme Verdict dais at the far end beneath boundless bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+      "scene_anchor": "eye-level open-air white-marble Floor Nine summit with nine concentric silver rings and nine fluted marble pillars in daylight mist",
+      "reference_plate": "102_Location_Tribunal_Floor_Nine_Summit.jpg",
+      "episodes": [
+        "EP30"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "supreme_verdict_seal",
+      "name": "Supreme Verdict Seal",
+      "token": "@{Supreme Verdict Seal}",
+      "flowName": "Supreme Verdict Seal",
+      "type": "Prop",
+      "kind": "item",
+      "placement": "stationary",
+      "owner": null,
+      "description": "Colossal octagonal white-marble and brushed-silver Tribunal Verdict Seal monolith with nine interlocking silver verdict rings orbiting a pale-silver faceted prism core.",
+      "dna": "single colossal octagonal white-marble and brushed-silver Supreme Verdict Seal monolith mounted on a stepped slate-silver summit dais, nine interlocking concentric brushed-silver verdict rings orbiting a floating pale-silver faceted prism core etched with crisp geometric balance-scale lines, isolated on clean neutral studio background, zero gold, zero readable text",
+      "visual_dna": "single colossal octagonal white-marble and brushed-silver Supreme Verdict Seal monolith mounted on a stepped slate-silver summit dais, nine interlocking concentric brushed-silver verdict rings orbiting a floating pale-silver faceted prism core etched with crisp geometric balance-scale lines, isolated on clean neutral studio background, zero gold, zero readable text",
+      "dna_prompt_anchor": "@{Supreme Verdict Seal}, single colossal octagonal white-marble and brushed-silver Supreme Verdict Seal monolith mounted on a stepped slate-silver summit dais, nine interlocking concentric brushed-silver verdict rings orbiting a floating pale-silver faceted prism core etched with crisp geometric balance-scale lines, isolated on clean neutral studio background, zero gold, zero readable text, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "scene_anchor": "colossal octagonal white-marble Supreme Verdict Seal with nine silver verdict rings around a pale-silver prism core",
+      "reference_plate": "103_Prop_Supreme_Verdict_Seal.jpg",
+      "episodes": [
+        "EP30"
       ],
       "hasPlate": true
     }

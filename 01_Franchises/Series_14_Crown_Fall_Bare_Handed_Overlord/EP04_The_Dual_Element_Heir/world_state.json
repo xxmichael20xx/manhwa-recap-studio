@@ -1,0 +1,344 @@
+{
+  "episodeId": "EP04_The_Dual_Element_Heir",
+  "franchiseId": "Series_14_Crown_Fall_Bare_Handed_Overlord",
+  "generatedAt": "2026-12-12T03:36:46.564Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "crimson_rift_sky",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "cole_harker_ep02": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "ashen_crown_enforcers": "matte-black armored hooded greatcoats, crimson-slit tactical face masks, dark iron-plated chest rigs",
+    "rust_wall_scavengers": "tattered charcoal hooded cloaks and dark dust-goggles",
+    "iron_ledger_auditors": "dark slate-grey hooded coats with opaque black visors",
+    "broker_marcus_reed": "immaculate dark charcoal-and-brass Iron Ledger broker coat with heavy gold lapel chain over crisp dark waistcoat, tailored charcoal trousers, polished dark leather shoes",
+    "kaelen_drake": "tailored white-and-crimson high-collared Nine-Blade Covenant dueling longcoat with gold filigree cuffs over fitted black combat armor, dark fitted combat trousers, polished armored boots",
+    "commander_cassian_vane": "long matte-black armored Ashen Crown warlord greatcoat with crimson-gold lapel clasps and heavy silver-ribbed steel shoulder pauldrons, black steel gauntlets, dark armored trousers, heavy war boots",
+    "storm_cinder_monarch": "towering 4.5-meter bipedal storm-forged obsidian-and-ivory bone Rift warlord titan, sweeping serrated ivory-white bone crest crowning a horned armored skull with four glowing violet-blue eyes, jagged bone-ribbed volcanic carapace crackling with electric-blue storm arcs and furnace-amber chest vents, tattered dark storm-grey mantle, two massive clawed arms, two heavy digitigrade bone-plated legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading"
+  },
+  "held_props": {
+    "cracked_iron_ring": {
+      "canonical_name": "Cracked Iron Ring",
+      "container": null,
+      "visual_form": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "runic_obsidian_knuckle_bands": {
+      "canonical_name": "Runic Obsidian Knuckle-Bands",
+      "container": null,
+      "visual_form": "single solitary matte-black obsidian knuckle-guard strap etched with glowing cyan hairline runes and dark grey athletic wrap, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "mythic_crown_shard": {
+      "canonical_name": "Mythic Crown Shard",
+      "container": null,
+      "visual_form": "single solitary palm-sized jagged crimson-and-gold crystalline crown fragment with a dark obsidian core and hairline radiant pale-gold energy veins, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashen_crown_breach_beacon": {
+      "canonical_name": "Ashen Crown Breach Beacon",
+      "container": null,
+      "visual_form": "single solitary scorched matte-black metallic collar clasp etched with an inverted seven-point crown sigil and a fissured pulsing crimson-violet crystal relay core, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "tempest_pyre_longsword": {
+      "canonical_name": "Tempest-Pyre Longsword",
+      "container": null,
+      "visual_form": "single solitary ornate curved dark-obsidian and gold Covenant dueling saber with twin parallel glowing ember-orange and electric-blue elemental fuller channels along the single blade and an intricate brass handguard hilt, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashen_sovereign_halberd": {
+      "canonical_name": "Ashen Sovereign Halberd",
+      "container": null,
+      "visual_form": "single solitary long dark-steel war halberd with a sweeping crescent axe head, tapered iron spear tip, and a fissured crimson-violet crystal core socketed below the collar on a matte-black iron shaft, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "thunder_cleaver_bone_glaive": {
+      "canonical_name": "Thunder-Cleaver Bone Glaive",
+      "container": null,
+      "visual_form": "single solitary colossal jagged ivory-bone and dark-obsidian war glaive with crackling electric-blue storm runes along its broad hooked blade and heavy bone-spined shaft, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashen_tribute_manifest": {
+      "canonical_name": "Ashen Tribute Manifest",
+      "container": null,
+      "visual_form": "single solitary battered matte-black armored hexagonal metal data-slate stamped with an inverted seven-point crimson crown emblem and a glowing red-amber encrypted lattice screen, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_003",
+      "to_scene": "IMG_006",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "cracked_iron_ring",
+      "prop_name": "Cracked Iron Ring",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_004",
+      "to_scene": "IMG_006",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "mythic_crown_shard",
+      "prop_name": "Mythic Crown Shard",
+      "prop_token": "@{Mythic Crown Shard}"
+    },
+    {
+      "from_scene": "IMG_035",
+      "to_scene": "IMG_036",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "cracked_iron_ring",
+      "prop_name": "Cracked Iron Ring",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_039",
+      "to_scene": "IMG_042",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "ashen_tribute_manifest",
+      "prop_name": "Ashen Tribute Manifest",
+      "prop_token": "@{Ashen Tribute Manifest}"
+    },
+    {
+      "from_scene": "IMG_052",
+      "to_scene": "IMG_054",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "cracked_iron_ring",
+      "prop_name": "Cracked Iron Ring",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_064",
+      "to_scene": "IMG_072",
+      "holder_id": "kaelen_drake",
+      "prop_id": "tempest_pyre_longsword",
+      "prop_name": "Tempest-Pyre Longsword",
+      "prop_token": "@{Tempest-Pyre Longsword}"
+    },
+    {
+      "from_scene": "IMG_077",
+      "to_scene": "IMG_079",
+      "holder_id": "kaelen_drake",
+      "prop_id": "tempest_pyre_longsword",
+      "prop_name": "Tempest-Pyre Longsword",
+      "prop_token": "@{Tempest-Pyre Longsword}"
+    },
+    {
+      "from_scene": "IMG_084",
+      "to_scene": "IMG_089",
+      "holder_id": "kaelen_drake",
+      "prop_id": "tempest_pyre_longsword",
+      "prop_name": "Tempest-Pyre Longsword",
+      "prop_token": "@{Tempest-Pyre Longsword}"
+    },
+    {
+      "from_scene": "IMG_091",
+      "to_scene": "IMG_093",
+      "holder_id": "kaelen_drake",
+      "prop_id": "tempest_pyre_longsword",
+      "prop_name": "Tempest-Pyre Longsword",
+      "prop_token": "@{Tempest-Pyre Longsword}"
+    },
+    {
+      "from_scene": "IMG_095",
+      "to_scene": "IMG_102",
+      "holder_id": "kaelen_drake",
+      "prop_id": "tempest_pyre_longsword",
+      "prop_name": "Tempest-Pyre Longsword",
+      "prop_token": "@{Tempest-Pyre Longsword}"
+    },
+    {
+      "from_scene": "IMG_111",
+      "to_scene": "IMG_118",
+      "holder_id": "kaelen_drake",
+      "prop_id": "tempest_pyre_longsword",
+      "prop_name": "Tempest-Pyre Longsword",
+      "prop_token": "@{Tempest-Pyre Longsword}"
+    },
+    {
+      "from_scene": "IMG_121",
+      "to_scene": "IMG_124",
+      "holder_id": "kaelen_drake",
+      "prop_id": "tempest_pyre_longsword",
+      "prop_name": "Tempest-Pyre Longsword",
+      "prop_token": "@{Tempest-Pyre Longsword}"
+    },
+    {
+      "from_scene": "IMG_129",
+      "to_scene": "IMG_136",
+      "holder_id": "kaelen_drake",
+      "prop_id": "tempest_pyre_longsword",
+      "prop_name": "Tempest-Pyre Longsword",
+      "prop_token": "@{Tempest-Pyre Longsword}"
+    },
+    {
+      "from_scene": "IMG_144",
+      "to_scene": "IMG_145",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "cracked_iron_ring",
+      "prop_name": "Cracked Iron Ring",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_149",
+      "to_scene": "IMG_152",
+      "holder_id": "cole_harker_ep02",
+      "prop_id": "ashen_tribute_manifest",
+      "prop_name": "Ashen Tribute Manifest",
+      "prop_token": "@{Ashen Tribute Manifest}"
+    },
+    {
+      "from_scene": "IMG_154",
+      "to_scene": "IMG_160",
+      "holder_id": "commander_cassian_vane",
+      "prop_id": "ashen_sovereign_halberd",
+      "prop_name": "Ashen Sovereign Halberd",
+      "prop_token": "@{Ashen Sovereign Halberd}"
+    },
+    {
+      "from_scene": "IMG_162",
+      "to_scene": "IMG_164",
+      "holder_id": "storm_cinder_monarch",
+      "prop_id": "thunder_cleaver_bone_glaive",
+      "prop_name": "Thunder-Cleaver Bone Glaive",
+      "prop_token": "@{Thunder-Cleaver Bone Glaive}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 1,
+        "to_scene": 42,
+        "state": "emperor_battered",
+        "dna_append": "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 1,
+        "to_scene": 42,
+        "state": "emperor_battered",
+        "dna_append": "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 102,
+        "to_scene": 108,
+        "state": "viaduct_scorched",
+        "dna_append": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 102,
+        "to_scene": 108,
+        "state": "viaduct_scorched",
+        "dna_append": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 109,
+        "to_scene": 112,
+        "state": "viaduct_scorched",
+        "dna_append": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 109,
+        "to_scene": 112,
+        "state": "viaduct_scorched",
+        "dna_append": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker_ep02",
+        "from_scene": 113,
+        "to_scene": 168,
+        "state": "viaduct_scorched",
+        "dna_append": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 113,
+        "to_scene": 168,
+        "state": "viaduct_scorched",
+        "dna_append": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "kaelen_drake",
+        "from_scene": 142,
+        "to_scene": 168,
+        "state": "duel_scuffed",
+        "dna_append": "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "tempest_pyre_longsword",
+        "from_scene": 137,
+        "to_scene": 168,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

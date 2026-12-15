@@ -1,0 +1,462 @@
+[
+  {
+    "id": "IMG_241",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant materializes empty-handed inside sunlit Suncrest Arrival Plaza beneath bright cyan holographic spawn arches!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_242",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Welcome back, legend! You were barely offline an hour and the global server just exploded!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_243",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Raising one eyebrow calmly, Grant keeps both gloved hands relaxed as Pip zips past his cheek.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_244",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "GLOBAL RANKING: TOP 100 | HANDLE: BLANK | LV 16",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Look there! Launch Week Day Seven just closed and BLANK cracked the World Top 100!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_245",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "GLOBAL RANKING: TOP 100 | HANDLE: BLANK | LV 16",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Floating in bright gold script, BLANK sits among billionaire-backed guild elites after just seven launch days!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_246",
+    "zone": "suncrest_gate_meadow",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest gate meadow.",
+    "narrative_sync": "Outside the white fortress gate, players point upward at global rankings arguing who BLANK really is.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_247",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 16 | HP 560/560 | MP 155/155 | 2,800 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Level Sixteen, five hundred sixty health, twenty-eight hundred gold—and still nobody knows his real face!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_248",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "In his previous timeline, it took Grant six grueling months just to touch those rankings.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_249",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Wait—celebration paused! My guild-market ticker just picked up huge Ironcrown movement up north!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_250",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "GUILD ALERT: IRONCROWN SYNDICATE | DESTINATION: SKYPORT VERIDIAN",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Pip waves a glowing amber market alert open beside Grant's shoulder, her tiny brow furrowed tight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_251",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook limestone quarry.",
+    "narrative_sync": "Out across sunlit Amberbrook Limestone Quarry, humiliated Ironcrown scouts are abandoning every terrace after two defeats.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_252",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ALERT: IRONCROWN MOBILIZING -> SKYPORT VERIDIAN (LV 20+)",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Raymond Hargrave is furious! Ironcrown is rushing every elite squad straight toward Skyport Veridian!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_253",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant's pale-amber eyes narrow—Skyport Veridian is the Level Twenty-plus floating citadel controlling tier-two trade!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_254",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SKYPORT VERIDIAN | HIGH-TIER AUCTION HOUSE | MONOPOLY RISK",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "If Ironcrown locks down Veridian's high-tier Auction House first, they'll choke out every independent player alive!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_255",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Hold everything! An ultra-rare golden whisper just bypassed your privacy shield straight to your inbox!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_256",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook limestone quarry.",
+    "narrative_sync": "High beyond the golden quarry cliffs, distant silver clouds part beneath the floating Skyport trade lanes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_257",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "WHISPER: RANK #1 KENJI MORITA | SKYPORT VERIDIAN",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "A dazzling golden system whisper slices straight across Grant's HUD, stopping him cold in his tracks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_258",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "WHISPER: RANK #1 KENJI MORITA | SKYPORT VERIDIAN",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "The sender badge glows pure gold—Global Rank One himself, Kenji Morita, just messaged BLANK directly!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_259",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "WHISPER: RANK #1 KENJI MORITA | SKYPORT VERIDIAN",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Kenji Morita?! The number-one player on the entire planet is whispering you personally?!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_260",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SOLO LV 22 AT LV 12 — MEET ME AT SKYPORT VERIDIAN",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Kenji's message is razor-sharp: you soloed a Level Twenty-Two hidden boss at Level Twelve.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_261",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "MEET ME BEFORE IRONCROWN LOCKS THE TRADE GATES",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Meet me at Skyport Veridian before Ironcrown locks the trade gates—Global Rank One wants BLANK!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_262",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant closes the golden whisper with a fierce calm smile—his real war is just beginning!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_263",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Outside town atop sunlit Amberbrook Quarry's golden crest, Grant draws his repaired gem-socketed plus-six scattergun!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_264",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "DESTINATION: SKYPORT VERIDIAN | LV 16 | HP 560/560 | MP 155/155 | 2,800 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Both barrels click locked toward floating Skyport Veridian—Ruth is safe; now BLANK claims the throne!",
+    "locked_state_clauses": []
+  }
+]

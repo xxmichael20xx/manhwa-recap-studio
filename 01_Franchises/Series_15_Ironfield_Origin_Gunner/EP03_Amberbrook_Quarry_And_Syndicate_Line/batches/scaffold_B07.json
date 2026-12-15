@@ -1,0 +1,537 @@
+[
+  {
+    "id": "IMG_145",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Bramwell slams both iron gauntlets into the cliff face, sending thunder booming straight down the canyon!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_146",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "Two towering level-twelve Amber Golems wake inside both alcoves, their glowing amber chest cores igniting fiercely!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_147",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "Colossal blocky stone giants stomp out on both ends, sealing the narrow ledge in a pincer!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_148",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant snaps Basic Shot for one mana straight into Bramwell's chest to stall his forward rush!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_149",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Pivoting smoothly, Grant blasts Spread Shot across Bramwell's raised gauntlets, chipping sixty off the left golem!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_150",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Ducking beneath the right golem's sweeping granite forearm, Grant cracks his breech for a swift reload!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_151",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Reload complete, Grant banks Ricochet Shot off the cliff—glancing sixty armor damage off both giants!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_152",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "His second barrel snaps Rank Two Anchoring Shot—sixty ankle damage roots the right golem solid!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_153",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Bramwell charges straight through Grant's one-point-eight second reload, body-blocking clean sightlines to their amber cores!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_154",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Six-second cooldown clear, Grant whips Spread Shot into Bramwell's raised steel gauntlets, staggering him back!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_155",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant snaps Basic Shot into Bramwell's armored flank, forcing the captain half a pace sideways!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_156",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Breaking his hot breech open mid-stride, Grant slips sideways past Bramwell's furious vanguard shoulder rush!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_157",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Ten-second cooldown clear, Grant fires Ricochet Shot off Bramwell's gauntlets—barely grazing dust off stone!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_158",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Bramwell presses relentlessly down the narrow stone while both three-hundred-health golems close the ledge!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_159",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Six-second cooldown clear, Spread Shot stalls Bramwell at fifty-one mana as both barrels click empty!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_160",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Mid-reload with barrels hinged open, Grant slips left to evade Bramwell's sudden iron-gauntlet feint along stone!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_161",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "The lead Amber Golem slams both massive stone fists downward, cracking limestone and pitching Grant off-balance!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_162",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Seizing Grant's stumble, Bramwell's steel gauntlet smashes him into the cliff rim—minus ninety-six health!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots"
+    ]
+  },
+  {
+    "id": "IMG_163",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant skids hard across limestone dust, his left cobalt coat hem ripping open against jagged rock!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots"
+    ]
+  },
+  {
+    "id": "IMG_164",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Crushed against his side pouch, two Blue Mana Flasks shatter into bright blue puddles on stone!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots"
+    ]
+  },
+  {
+    "id": "IMG_165",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 8 | HP 172/268 | MP 51/84",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] One hundred seventy-two health, fifty-one mana left, and two flasks smashed! We are pinned!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots"
+    ]
+  },
+  {
+    "id": "IMG_166",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Bramwell stalks forward behind both looming stone giants, smiling coldly as dust settles over bruised Grant.",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots"
+    ]
+  },
+  {
+    "id": "IMG_167",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Refusing to flinch, Grant calmly slings his smoking scattergun behind his back onto its leather strap.",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots"
+    ]
+  },
+  {
+    "id": "IMG_168",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Blue Mana Flask"
+    ],
+    "item_refs": [
+      "Blue Mana Flask"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Pushing upright off cracked stone, Grant pulls an intact Blue Mana Flask from his right pocket!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots"
+    ]
+  }
+]

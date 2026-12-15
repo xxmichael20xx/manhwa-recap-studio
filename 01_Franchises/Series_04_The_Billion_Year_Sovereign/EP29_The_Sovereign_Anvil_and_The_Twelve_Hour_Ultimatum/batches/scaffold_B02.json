@@ -1,0 +1,465 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Anvil Warden Meng Zhe",
+      "Tribunal Marble Sentinel",
+      "Lu Chen",
+      "Tribunal Floor Eight Anvil",
+      "Sovereign Anvil Maul"
+    ],
+    "item_refs": [
+      "Sovereign Anvil Maul"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Anvil Warden Meng Zhe} in sky.tribunal floor eight.",
+    "narrative_sync": "Above in Floor Eight's marble sanctum, Meng Zhe drops into a heavy stance and flicks two fingers outward. Answering instantly, both towering Tribunal Marble Sentinels rumble forward from his flanks. They fan across outer channels to clamp all three challengers inside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in sky.tribunal floor eight.",
+    "narrative_sync": "Heavy stone bootfalls shake brushed-silver channels as both six-metre constructs close inward from left and right. Broad white-marble shoulders seal the flanking hammer-arch lanes cleanly. Bare marble fists tighten, herding Lu Chen, Mu Liuli, and Zhan Kuo toward centre.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Anvil Warden Meng Zhe",
+      "Lu Chen",
+      "Tribunal Floor Eight Anvil",
+      "Sovereign Anvil Maul"
+    ],
+    "item_refs": [
+      "Sovereign Anvil Maul"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Anvil Warden Meng Zhe} in sky.tribunal floor eight.",
+    "narrative_sync": "Down the middle lane, Meng Zhe plants both boots firmly and twists his broad torso sideways. He hauls his massive two-handed war-maul low behind his right hip. Eight silver halo segments flare blinding white as he winds up an explosive sweep.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Anvil Warden Meng Zhe",
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Eight Anvil",
+      "Sovereign Anvil Maul"
+    ],
+    "item_refs": [
+      "Sovereign Anvil Maul"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Anvil Warden Meng Zhe} in sky.tribunal floor eight.",
+    "narrative_sync": "Meng Zhe whips the octagonal marble hammer forward in a howling flat arc across the floor. Unbound Stratum Eight pressure parts white starlight mist ahead of the riveted steel head. The massive sweep tears toward Lu Chen's bruised chest at lethal speed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Anvil Warden Meng Zhe",
+      "Tribunal Floor Eight Anvil",
+      "Sovereign Anvil Maul"
+    ],
+    "item_refs": [
+      "Sovereign Anvil Maul"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor eight.",
+    "narrative_sync": "Lu Chen shoves Mu Liuli and Zhan Kuo sideways off the middle channel and vaults backward one pace. The screaming war-maul misses his ribs by inches and smashes straight into an outer pressure pillar. White stone chips erupt violently across the polished silver floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Lu Chen",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in sky.tribunal floor eight.",
+    "narrative_sync": "Dust barely clears before the left Tribunal Marble Sentinel closes silently across Lu Chen's flank. Towering six metres overhead, the faceless construct draws its heavy marble fist high behind its shoulder. Its vertical silver slit flares brightly above Lu Chen's neck.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Lu Chen",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in sky.tribunal floor eight.",
+    "narrative_sync": "The Sentinel's colossal stone fist drives straight down with thunderous weight. Dropping into a tight low crouch, Lu Chen slips cleanly beneath the rushing marble forearm. Compressed wind whips his messy raven hair sideways as his torn left cuff brushes the cold stone floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor eight.",
+    "narrative_sync": "Planting his left sneaker inside the construct's wide stride, Lu Chen pivots upward from his crouch. Stratum Seven power coils around his right shin in clean silver pressure. He snaps a focused heel kick toward the Sentinel's left marble knee joint.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor eight.",
+    "narrative_sync": "Lu Chen's white sneaker detonates squarely against the stone hinge with a sharp crack. Stratum Seven force blasts outward from the point of impact. Deep jagged fractures split across the left Sentinel's marble knee, spilling pale silver light into white mist.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Lu Chen",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in sky.tribunal floor eight.",
+    "narrative_sync": "With its stone hinge split wide, the six-metre Sentinel lurches violently sideways off balance. Its heavy trailing fist crashes straight into the marble floor channel, spraying dust across the silver inlays. Skipping cleanly backward, Lu Chen lands light on both feet outside its reach.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor eight.",
+    "narrative_sync": "Catching that split-second stagger, Lu Chen flicks two fingers sharply outward toward both flanks. His eyes snap between bruised Mu Liuli and Zhan Kuo without wasting a single word. Both allies read his signal instantly and surge forward to split the flanking constructs apart.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mu Liuli",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor eight.",
+    "narrative_sync": "Gliding lightly across the scarred floor channel, Mu Liuli sweeps both frayed azure water-silk sleeves wide. Luminous sea-blue water threads erupt from her cuffs and coil tightly around the wounded Sentinel's stumbling wrists. She braces her soft-soled boots hard against the brushed-silver groove.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mu Liuli",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor eight.",
+    "narrative_sync": "Dropping her balance low, Mu Liuli snaps both elbows back with sharp azure force. The tight water-silk binds jerk the knee-cracked Sentinel sideways off its weak leg. Its massive stone frame stumbles out toward the left colonnade, clearing the inner lane.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor eight.",
+    "narrative_sync": "Across the right lane, Zhan Kuo ignores the ache beneath his cracked shoulder plate. Coiling bronze-iron strength through wrapped fists and calves, he explodes forward in a low sprint. He drives his armoured right shoulder straight into the second Sentinel's stone thigh.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor eight.",
+    "narrative_sync": "Iron bone crashes against white marble in a deafening boom that shakes the surrounding colonnades. The intact right Sentinel skids four metres sideways across the brushed-silver floor channels before planting its heels. In one synchronised push, both towering constructs are forced wide apart.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Anvil Warden Meng Zhe",
+      "Lu Chen",
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Eight Anvil",
+      "Sovereign Anvil Maul",
+      "Sovereign Refinement Crucible"
+    ],
+    "item_refs": [
+      "Sovereign Anvil Maul",
+      "Sovereign Refinement Crucible"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Anvil Warden Meng Zhe} in sky.tribunal floor eight.",
+    "narrative_sync": "With one Sentinel's knee cracked and both guards forced wide, the centre lane opens cleanly. Unfazed, Meng Zhe steps straight into the gap before the roaring crucible. Hoisting his colossal war-maul high overhead, he gathers full Stratum Eight power for a crushing slam.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Anvil Warden Meng Zhe",
+      "Lu Chen",
+      "Tribunal Floor Eight Anvil",
+      "Sovereign Anvil Maul",
+      "Sovereign Refinement Crucible"
+    ],
+    "item_refs": [
+      "Sovereign Anvil Maul",
+      "Sovereign Refinement Crucible"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Anvil Warden Meng Zhe} in sky.tribunal floor eight.",
+    "narrative_sync": "High before the roaring refinement crucible, Anvil Warden Meng Zhe locks both gauntlets around his heavy war-maul shaft. Pale-silver sparks flare violently across his eight-segment halo. Turning full Stratum-Eight weight behind his shoulders, he drags the massive stone hammer head plunging straight down.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Anvil Warden Meng Zhe",
+      "Tribunal Floor Eight Anvil",
+      "Sovereign Anvil Maul"
+    ],
+    "item_refs": [
+      "Sovereign Anvil Maul"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Anvil Warden Meng Zhe} in sky.tribunal floor eight.",
+    "narrative_sync": "The octagonal war-maul slams squarely onto the concentric silver floor channels with deafening thunder. Pure Stratum-Eight force bursts downward straight through the inlaid conduits. Deep fractures spiderweb instantly across the polished white marble right beneath Meng Zhe's heavy white boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor eight.",
+    "narrative_sync": "A blistering radial shockwave erupts outward across the vast forge deck in one blinding silver ring. Heavy white-marble floor tiles rip completely loose from their inlaid channels. Jagged stone slabs tilt upward, hurling sharp chips and bright mist through the trembling hall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Zhan Kuo",
+      "Lu Chen",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor eight.",
+    "narrative_sync": "That roaring floor blast hits squarely beneath Zhan Kuo's heavy iron-toed boots before he can anchor his stance. Even with his bronze-hardened frame braced beside Lu Chen, the sudden upward kick splits the slabs underneath him. His footing snaps free off the rising stone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Zhan Kuo",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Zhan Kuo} in sky.tribunal floor eight.",
+    "narrative_sync": "Zhan Kuo is flung eight metres backward across the forge floor, dropping into a low skidding crouch. His boots carve twin grey streaks past torn marble tiles as friction slows him down. Fresh bruises sting violently beneath his cracked gunmetal shoulder armour.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Mu Liuli",
+      "Tribunal Marble Sentinel",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor eight.",
+    "narrative_sync": "Across the opposite flank, the violent shockwave tears straight through Mu Liuli's anchored azure water-silk bind. She digs both soft boots against tilting floor marble, pulling her frayed left sleeve taut. Inside those glowing blue coils, the cracked-knee stone guard thrashes upward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Tribunal Marble Sentinel",
+      "Mu Liuli",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Marble Sentinel} in sky.tribunal floor eight.",
+    "narrative_sync": "With the shaking floor ruining her leverage, the cracked-knee Sentinel wrenches both squared stone shoulders violently outward. Mu Liuli's strained azure water-silk bind snaps straight down the centre in one bright burst. Pale mist scatters harmlessly as both towering marble arms break free.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "sky.tribunal_floor_eight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Mu Liuli",
+      "Tribunal Floor Eight Anvil"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor eight.",
+    "narrative_sync": "Broken recoil whips Mu Liuli backward off balance, dropping her heavily onto one knee across scattered marble rubble. She catches her weight with one palm pressed flat against trembling stone. Winded and bruised, she watches her torn water-silk ribbons fade around her wrists.",
+    "locked_state_clauses": []
+  }
+]

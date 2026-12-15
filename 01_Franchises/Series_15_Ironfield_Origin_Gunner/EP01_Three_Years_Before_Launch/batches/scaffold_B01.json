@@ -1,0 +1,422 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "grant_bedroom_irl",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Grant Bedroom (IRL)"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in grant bedroom irl.",
+    "narrative_sync": "Grant jolts awake gasping on his sunlit bed, hands shaking as morning light hits him.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "grant_bedroom_irl",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Grant Bedroom (IRL)"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in grant bedroom irl.",
+    "narrative_sync": "He clutches his chest in shock, finding smooth skin instead of a bleeding fatal wound.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "grant_bedroom_irl",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Grant Bedroom (IRL)"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in grant bedroom irl.",
+    "narrative_sync": "Grant lunges off the mattress and snatches his phone off the bedside stand immediately.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "grant_bedroom_irl",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Grant Bedroom (IRL)"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in grant bedroom irl.",
+    "narrative_sync": "May 14, 2033—three years before IRONFIELD launches—as agonizing memories of 2041 slam back!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "vr_arena_flashback_2041",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "2041 Shattered VR Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in vr arena flashback 2041.",
+    "narrative_sync": "Eight years in the future, Grant's open defiance of billionaire Raymond Hargrave triggered total war.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "vr_arena_flashback_2041",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "2041 Shattered VR Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in vr arena flashback 2041.",
+    "narrative_sync": "Inside IRONFIELD, Hargrave's Ironcrown Syndicate PK squads ambushed and shattered Grant's original avatar on sight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "vr_arena_flashback_2041",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "2041 Shattered VR Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in vr arena flashback 2041.",
+    "narrative_sync": "With his real face exposed in-game, the ruthless oligarch tracked Grant straight into real life.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "rainy_alley_flashback_2041",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "2041 Rainy Alley"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in rainy alley flashback 2041.",
+    "narrative_sync": "Hargrave crushed the Hollis family's real-world finances overnight, freezing every clinic and bank account.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "rainy_alley_flashback_2041",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Frank Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "2041 Rainy Alley"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frank Hollis (IRL)} in rainy alley flashback 2041.",
+    "narrative_sync": "Days later, a staged syndicate ambush on a rainy street took Frank and Hannah forever.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "rainy_alley_flashback_2041",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "2041 Rainy Alley"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in rainy alley flashback 2041.",
+    "narrative_sync": "That brutal strike shattered Grant's entire world and left nobody left to shield Ruth.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "st_jude_general_icu",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "St. Jude General ICU"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in st jude general icu.",
+    "narrative_sync": "With zero money for treatment, Grant stood broken inside St. Jude ICU beside dying Ruth.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "st_jude_general_icu",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "St. Jude General ICU"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in st jude general icu.",
+    "narrative_sync": "Rain lashed the dark glass as Grant gripped Ruth's cold hand beside the fading monitor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "st_jude_general_icu",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "St. Jude General ICU"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ruth Hollis (IRL)} in st jude general icu.",
+    "narrative_sync": "Ruth gave one weak, gentle smile before her bedside heart monitor faded into silence.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "st_jude_general_icu",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "St. Jude General ICU"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in st jude general icu.",
+    "narrative_sync": "Grant knelt silently beside Ruth's hospital bed, swearing revenge with nothing left to lose.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "rainy_alley_flashback_2041",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "2041 Rainy Alley"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in rainy alley flashback 2041.",
+    "narrative_sync": "When Grant hunted Hargrave's enforcers alone through rainy streets, they cornered him cold.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "rainy_alley_flashback_2041",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "2041 Rainy Alley"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in rainy alley flashback 2041.",
+    "narrative_sync": "Outnumbered in the dark alley, a sudden ambush blow drove him crashing onto wet asphalt.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "rainy_alley_flashback_2041",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "2041 Rainy Alley"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in rainy alley flashback 2041.",
+    "narrative_sync": "His 2041 life ended bleeding out on rain-slick pavement before blinding morning light surged.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "grant_bedroom_irl",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Grant Bedroom (IRL)"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in grant bedroom irl.",
+    "narrative_sync": "Warm May 2033 morning sunlight snaps Grant back into his bedroom, alive and breathing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "grant_bedroom_irl",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Grant Bedroom (IRL)"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in grant bedroom irl.",
+    "narrative_sync": "Warm laughter and clinking dishes drift cheerfully through the closed bedroom door from outside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Frank Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Grant pulls the door open into the sunlit living room and stops completely still.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "His chest locks tight as golden morning light pours across the familiar breakfast table.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Frank Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frank Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Frank pours hot coffee while Hannah grins beside Ruth, every one of them alive.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Grant blinks hard against stinging tears, terrified this quiet morning might shatter like glass.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Frank Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Hannah Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Hannah waves her fork playfully, asking why Grant looks like he just saw ghosts.",
+    "locked_state_clauses": []
+  }
+]

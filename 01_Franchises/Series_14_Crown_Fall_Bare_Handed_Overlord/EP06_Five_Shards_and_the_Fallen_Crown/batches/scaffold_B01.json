@@ -1,0 +1,565 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Iron Ledger Auditors",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Tribute Manifest"
+    ],
+    "item_refs": [
+      "Ashen Tribute Manifest"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Beneath shrieking red klaxons inside the vault dock, Cole flashes the decrypted tribute manifest toward the visored Iron Ledger auditors to confirm their relay upload, then tucks it back into his coat. He commands them to seal every stolen vault immediately.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_002",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Iron Ledger Auditors",
+      "Commander Cassian Vane",
+      "Bastion 3 — Ashen Vault Dock"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron Ledger Auditors} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Three armored Iron Ledger auditors pin beaten Commander Cassian Vane against a cracked loading pillar as heavy shock-shackles clamp around his wrists. Even coughing blood in chains, Vane grins coldly because his shattered collar beacon already doomed this entire bastion.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_003",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Ashen Vault Dock"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 ashen vault dock.",
+    "narrative_sync": "Above the underground terminal, a colossal impact hammers the reinforced concrete ceiling hard enough to shear heavy steel bolts off the overhead girders. Thick gray dust cascades over hanging cargo cranes as Bastion 3's outer defense wall groans under siege.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_004",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Turning away from the trembling vaults, Cole takes stock of his battered frame: four hundred sixty health, two hundred ninety mana, ninety thousand essence, and two Crown Shards claimed. No bunker door will hold back what is tearing down the gate.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_005",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Dropping into a sharp sprinter's drive, Cole charges up the slanted concrete exit ramp straight toward the roaring outer blast doors. Bright cyan-gold rune seams flare steady across his ivory-bone gauntlets while freezing wind and furnace heat bleed under the steel frame.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_006",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Slamming both gauntleted palms hard against the warped steel blast bulkhead, Cole shoves the screaming heavy gate wide open with raw warlord force. Blinding crimson sky light and bitter ash wind pour violently down into the dark underground loading tunnel.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_007",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Outer Siege Causeway"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 outer siege causeway.",
+    "narrative_sync": "Outside on Day 440, Bastion 3's cracked Outer Siege Causeway stretches beneath boiling crimson Rift clouds while two thousand one hundred eighty-eight Emperors remain alive across Earth. High overhead, the bastion's glowing blue protective energy dome fractures violently with jagged lightning cracks.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_008",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Vaulting out onto the fractured concrete causeway apron, Cole skids to a hard stop beside a crumpled defense barricade. Two monstrous Emperor-class pressure zones slam together across the broad highway ahead, making his bruised lungs tighten before a single blow flies.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_009",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Along the west approach lane, the towering Frost-Vein Regional Monarch plants its jagged hooves as pale cyan-ice antlers crackle through the freezing haze. Rated at one hundred twelve thousand combat power, it hoists its massive crystalline Glacial-Cleaver War Axe high overhead.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_010",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Driving that immense crystalline war axe downward in a merciless overhead chop, the Frost-Vein Monarch cleaves deep into Bastion 3's shimmering shield wall. Exploding sheets of razor rime-ice burst outward across the barrier, shattering an entire blue hexagonal ward into fading dust.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_011",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "On the eastern highway approach, the hulking Iron-Maw Regional Monarch vents blazing white steam through its riveted slag-iron jaw-helm. Boasting one hundred twenty-five thousand combat power, the colossus grips its glowing Molten-Core Siege Hammer tightly inside one armored right claw.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_012",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Swinging that colossal molten siege hammer squarely into the cracked energy dome, the Iron-Maw Monarch unleashes a volcanic blast wave that rips two heavy defense turrets straight off their mounts. Burning slag rains down across the fractured asphalt toward the inner gate.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_013",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "High Regent Malrik Thorne",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Outer Siege Causeway",
+      "Ashen Dominion Greatsword"
+    ],
+    "item_refs": [
+      "Ashen Dominion Greatsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{High Regent Malrik Thorne} in bastion 3 outer siege causeway.",
+    "narrative_sync": "High above the road on the ruined concrete overpass, High Regent Malrik Thorne surveys the carnage with his Ashen Dominion Greatsword resting calmly in his right hand. At one hundred eighty-five thousand combat power, the Ashen Crown's King-tier Patron directs this slaughter.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_014",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "High Regent Malrik Thorne",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Outer Siege Causeway",
+      "Ashen Dominion Greatsword"
+    ],
+    "item_refs": [
+      "Ashen Dominion Greatsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{High Regent Malrik Thorne} in bastion 3 outer siege causeway.",
+    "narrative_sync": "With one crisp flick of his dark-gloved left hand, Thorne commands the armored Ashen Crown enforcers lining the elevated highway railing to sever Bastion 3's outer dome pylons. Once that shield falls completely, both Monarchs will erase every witness inside the city.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_015",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Outer Siege Causeway"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Dropping into a tight firing line along the broken overpass ledge, the masked enforcers unleash synchronized crimson sabotage bolts straight into Bastion 3's glowing shield conduits. Violent blue sparks erupt across the severed relays as the overhead dome flickers and collapses fast.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_016",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Down on the trembling causeway deck, Cole reads the killing ground in half a heartbeat—taking both Regional Monarchs together in open concrete means instant death. His sharp gaze locks straight onto a fissured highway support pylon towering above the eastern approach.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_017",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Sprinting low beneath falling debris, Cole plants his boots beside the strained pylon base and coils heavy earthen shockwave aura around his right ivory-bone gauntlet. He drives a concentrated tectonic straight punch clean into the deepest fault across the cracked concrete column.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_018",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Molten-Core Siege Hammer",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "The severed highway pylon shears clean through, collapsing hundreds of tons of twisted steel girders and broken deck slabs straight across the eastern approach. That thunderous barricade temporarily pins the roaring Iron-Maw Monarch behind wreckage while splitting the Frost-Vein Monarch off alone.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_019",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Dropping straight down into the recessed concrete flood-trench splitting the causeway, Cole snaps a sharp taunt to pull the isolated Frost-Vein Monarch into the narrow chute. Inside his sharp vision, the Sovereign Arena combat download gauge sparks awake at zero percent.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_020",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Leaping heavily into the concrete flood-trench with pale frost streaming off its jagged antlers, the Frost-Vein Monarch whips its crystalline war axe horizontally from wall to wall. A howling wave of razor frost-wind tears down the narrow chute straight toward Cole's chest.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_021",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Dropping flat into a razor-low slide beneath the screaming frost-edge, Cole lets the lethal draft hiss inches above his scarred trench coat. Bitter glacial chill numbs his shoulder joints instantly as his Sovereign Arena combat download ticks steadily past eighteen percent.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_022",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Rising inside the titan's wide follow-through, Cole snaps a tight knuckle jab directly against the Frost-Vein Monarch's armored knee joint to gauge its hide. His ivory-bone gauntlet rings sharply like iron striking granite, chipping away only a thin splinter of white rime.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_023",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Barely flinching from the probing blow, the Frost-Vein Monarch twists its colossal torso and whips the heavy spiked pommel of its war axe straight toward Cole's ribs. Jagged ice needles erupt across the slick concrete floor, sealing off Cole's left escape lane.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_024",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Crossing both ivory-bone forearms into a hard tight guard, Cole absorbs the whistling axe shaft and skids three full meters backward across the frozen concrete trough. White frost creeps aggressively across his bruised knuckles while the download counter reaches thirty-four percent.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  }
+]

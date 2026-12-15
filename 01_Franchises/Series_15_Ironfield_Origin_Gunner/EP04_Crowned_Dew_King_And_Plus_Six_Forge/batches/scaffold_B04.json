@@ -1,0 +1,506 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant steps boldly into bright afternoon light at the very rim of the ridge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "He lifts his luminous gold-etched Break-Action Mana Scattergun plus-six cleanly into firing stance!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 299/299 | MP 92/92 | RELOAD 1.45S",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Two ninety-nine health, ninety-two mana, both barrels loaded—light that giant slime up!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "He snaps the twin blued-steel barrels down toward the towering sapphire base fifty feet below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Feet planted steady on mossy stone, BLANK squeezes Barrel One—Rank Two Anchoring Shot!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ANCHORING SHOT II (-7 MP) | MP 85/92 | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Seven mana flares through the plus-six barrel, blasting a razor-bright tether bolt straight down!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "-155 RESONANT! | DEW KING: 1,505/1,850 HP | ROOTED 3.0S",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "KABOOM! One hundred fifty-five Resonant Mana damage blasts deep into the boss's lower flank!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "Blazing electric-cyan chains burst from wet mud, pinning the nine-foot slime solid for three seconds!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "Unable to dodge or bounce away, its radiant turquoise vortex core pulses dead center!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Zero hesitation—Grant shifts his sights one inch higher and pulls Barrel Two immediately!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SPREAD SHOT II (-4 MP) | MP 81/92 | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Rank Two Spread Shot burns four mana, unleashing five superheated cyan pellets across open air!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "-195 RESONANT! | DEW KING: 1,310/1,850 HP | AGGRO: BLANK",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "All five plus-six bolts rip through the vortex core for one hundred ninety-five damage!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "Massive sapphire shockwaves ripple outward as the boss plunges straight to thirteen hundred ten health!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "2-SHOT TOTAL: 350 DMG | MP 81/92 | RELOAD 1.45S",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Three hundred fifty damage in two seconds! You nearly doubled their entire five-minute raid!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Bramwell Cole",
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Down in soggy grass, Bramwell Cole snaps his head upward—his face twisting in disbelief!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "Fierce amber boss eyes lock straight onto BLANK as his spent barrels hinge open smoothly!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant snaps his smoking breech shut, finishing a blazing one point four five second reload!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "Towering at thirteen hundred ten health, the Crowned Dew King lunges across sunlit willow roots!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant fires Ricochet Shot off a mossy boulder, whipping a bright cyan bolt upward fast!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "CRITICAL HIT! -240 | BOSS HP: 1,070/1,850 | MP 75/92",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "That boosted rebound smashes straight into its golden crown for two hundred forty critical damage!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Before the giant recovers, Grant triggers barrel two with a razor Basic Shot straight ahead!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "RESONANT HIT! -145 | BOSS HP: 925/1,850 (50% ENRAGE!) | MP 74/92",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "One hundred forty-five resonant damage drops it to exact half health—triggering full boss enrage!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 299/299 | MP 74/92 | BOSS 925/1,850",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Fifty percent enrage just triggered! Its golden crown is pulsing bright across the whole basin!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "The colossal Crowned Dew King swells violently, sending bright golden ripples crashing across the brook!",
+    "locked_state_clauses": []
+  }
+]

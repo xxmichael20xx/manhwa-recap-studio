@@ -180,7 +180,7 @@
         "EP23",
         "EP24"
       ],
-      "dna": "20-year-old chubby East Asian male university student, round friendly face, messy spiky dark hair, expressive panicked dark eyes",
+      "dna": "20-year-old stout chubby heavyset East Asian male university student, round friendly face with double chin, broad plump stout build, messy spiky dark hair, expressive panicked dark eyes",
       "outfits": {
         "red_gaming_tee": "signature red graphic gaming t-shirt, beige cargo shorts, sneakers",
         "red_plain_tee": "plain matte crimson cotton crew-neck t-shirt with zero text or graphics, beige cargo shorts, casual athletic sneakers"
@@ -207,7 +207,8 @@
       },
       "default_state": {
         "posture": "standing_animated"
-      }
+      },
+      "combat_silhouette_dna": "stout chubby heavyset man, round double-chin face, broad plump frame, messy spiky dark hair, plain matte crimson t-shirt, beige cargo shorts"
     },
     {
       "id": "gu_tianyu",
@@ -1465,6 +1466,96 @@
       "reference_plate": "80_Antagonist_Tribunal_Warden_Shi_Hong.jpg",
       "episodes": [
         "EP23"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "tribunal_executioner_qiu_zheng",
+      "name": "Tribunal Executioner Qiu Zheng",
+      "token": "@{Tribunal Executioner Qiu Zheng}",
+      "flowName": "Tribunal Executioner Qiu Zheng",
+      "tier": 3,
+      "role": "Tier III — Stratum 5 Tribunal High Executioner presiding over Floor Five without Equal Footing dampening.",
+      "category": "antagonist",
+      "age": 38,
+      "dna": "38-year-old towering broad-shouldered East Asian male enforcer, sharp angular jawline, waist-length braided charcoal-silver hair bound by a plain brushed-silver clasp, cold ice-white eyes with faint silver vertical slit reflections, severe ruthless expression",
+      "visual_dna": "38-year-old towering broad-shouldered East Asian male enforcer, sharp angular jawline, waist-length braided charcoal-silver hair bound by a plain brushed-silver clasp, cold ice-white eyes with faint silver vertical slit reflections, severe ruthless expression, heavy sleeveless slate-grey and pearl-white layered tribunal war-tunic over fitted dark-slate long sleeves, broad angular brushed-silver shoulder pauldrons etched with five vertical Stratum notches, wide slate-silver chest harness, pleated charcoal-white martial waist-wrap, dark-slate combat trousers, silver-trimmed white leather combat boots, five-segmented semi-circular silver halo arc floating behind shoulders, zero gold, zero crowns",
+      "dna_prompt_anchor": "@{Tribunal Executioner Qiu Zheng}, 38-year-old towering broad-shouldered East Asian male enforcer, sharp angular jawline, waist-length braided charcoal-silver hair bound by a plain brushed-silver clasp, cold ice-white eyes with faint silver vertical slit reflections, severe ruthless expression, heavy sleeveless slate-grey and pearl-white layered tribunal war-tunic over fitted dark-slate long sleeves, broad angular brushed-silver shoulder pauldrons etched with five vertical Stratum notches, wide slate-silver chest harness, pleated charcoal-white martial waist-wrap, dark-slate combat trousers, silver-trimmed white leather combat boots, five-segmented semi-circular silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "reference_plate": "86_Antagonist_Tribunal_Executioner_Qiu_Zheng.jpg",
+      "episodes": [
+        "EP26"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "archive_warden_bai_jing",
+      "name": "Archive Warden Bai Jing",
+      "token": "@{Archive Warden Bai Jing}",
+      "flowName": "Archive Warden Bai Jing",
+      "tier": 3,
+      "role": "Tier III — Stratum 6 Twin Archive Warden guarding Floor Six Star-Scale Archive under the Double-Examiner Convergence Lock.",
+      "category": "antagonist",
+      "age": 34,
+      "dna": "34-year-old tall austere East Asian male archive warden, lean upright build, sharp narrow cheekbones, short side-parted snow-silver hair, cold pale-silver eyes with crisp concentric white halo rings, composed emotionless expression",
+      "visual_dna": "34-year-old tall austere East Asian male archive warden, lean upright build, sharp narrow cheekbones, short side-parted snow-silver hair, cold pale-silver eyes with crisp concentric white halo rings, composed emotionless expression, tailored pearl-white high-collared Tribunal archive long-coat with crisp brushed-silver vertical seam piping, structured dark-slate asymmetric shoulder capelet over left shoulder, wide brushed-silver wrist cuffs, slim slate-silver waist belt, charcoal-slate tailored trousers, silver-trimmed white leather boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+      "dna_prompt_anchor": "@{Archive Warden Bai Jing}, 34-year-old tall austere East Asian male archive warden, lean upright build, sharp narrow cheekbones, short side-parted snow-silver hair, cold pale-silver eyes with crisp concentric white halo rings, composed emotionless expression, tailored pearl-white high-collared Tribunal archive long-coat with crisp brushed-silver vertical seam piping, structured dark-slate asymmetric shoulder capelet over left shoulder, wide brushed-silver wrist cuffs, slim slate-silver waist belt, charcoal-slate tailored trousers, silver-trimmed white leather boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "reference_plate": "90_Antagonist_Archive_Warden_Bai_Jing.jpg",
+      "episodes": [
+        "EP27"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "archive_warden_bai_lian",
+      "name": "Archive Warden Bai Lian",
+      "token": "@{Archive Warden Bai Lian}",
+      "flowName": "Archive Warden Bai Lian",
+      "tier": 3,
+      "role": "Tier III — Stratum 6 Twin Archive Warden guarding Floor Six Star-Scale Archive under the Double-Examiner Convergence Lock.",
+      "category": "antagonist",
+      "age": 32,
+      "dna": "32-year-old tall poised East Asian female archive warden, slender upright build, sharp angular brows, waist-length straight snow-silver hair gathered into a low brushed-silver clasp tail, cold pale-silver eyes with crisp concentric white halo rings, aloof unreadable expression",
+      "visual_dna": "32-year-old tall poised East Asian female archive warden, slender upright build, sharp angular brows, waist-length straight snow-silver hair gathered into a low brushed-silver clasp tail, cold pale-silver eyes with crisp concentric white halo rings, aloof unreadable expression, fitted pearl-white and slate-silver split-hem Tribunal archive coat over a dark-slate high-collared sleeveless inner tunic, symmetrical narrow brushed-silver shoulder tabs, long fitted white sleeves with brushed-silver forearm guards, dark-slate fitted martial trousers, silver-trimmed white soft-soled boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+      "dna_prompt_anchor": "@{Archive Warden Bai Lian}, 32-year-old tall poised East Asian female archive warden, slender upright build, sharp angular brows, waist-length straight snow-silver hair gathered into a low brushed-silver clasp tail, cold pale-silver eyes with crisp concentric white halo rings, aloof unreadable expression, fitted pearl-white and slate-silver split-hem Tribunal archive coat over a dark-slate high-collared sleeveless inner tunic, symmetrical narrow brushed-silver shoulder tabs, long fitted white sleeves with brushed-silver forearm guards, dark-slate fitted martial trousers, silver-trimmed white soft-soled boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "reference_plate": "91_Antagonist_Archive_Warden_Bai_Lian.jpg",
+      "episodes": [
+        "EP27"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "cloister_warden_xie_jiu",
+      "name": "Cloister Warden Xie Jiu",
+      "token": "@{Cloister Warden Xie Jiu}",
+      "flowName": "Cloister Warden Xie Jiu",
+      "tier": 3,
+      "role": "Tier III — Stratum 7 Void-Scale Cloister Forge-Warden presiding over Floor Seven without Equal Footing dampening.",
+      "category": "antagonist",
+      "age": 44,
+      "dna": "44-year-old tall lean sinewy East Asian male Tribunal forge-warden, angular gaunt cheekbones, long swept-back iron-silver hair bound high with a plain brushed-silver pin, cold pale-silver eyes with crisp concentric white halo rings, severe calculating expression",
+      "visual_dna": "44-year-old tall lean sinewy East Asian male Tribunal forge-warden, angular gaunt cheekbones, long swept-back iron-silver hair bound high with a plain brushed-silver pin, cold pale-silver eyes with crisp concentric white halo rings, severe calculating expression, heavy sleeveless slate-silver lamellar forge apron-coat over crisp pearl-white long sleeves with dark-slate forearm bracers, wide brushed-silver waist sash etched with seven vertical Stratum notches, charcoal-slate tailored combat trousers, silver-trimmed white leather boots, seven-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+      "dna_prompt_anchor": "@{Cloister Warden Xie Jiu}, 44-year-old tall lean sinewy East Asian male Tribunal forge-warden, angular gaunt cheekbones, long swept-back iron-silver hair bound high with a plain brushed-silver pin, cold pale-silver eyes with crisp concentric white halo rings, severe calculating expression, heavy sleeveless slate-silver lamellar forge apron-coat over crisp pearl-white long sleeves with dark-slate forearm bracers, wide brushed-silver waist sash etched with seven vertical Stratum notches, charcoal-slate tailored combat trousers, silver-trimmed white leather boots, seven-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "reference_plate": "95_Antagonist_Cloister_Warden_Xie_Jiu.jpg",
+      "episodes": [
+        "EP28"
+      ],
+      "hasPlate": true
+    },
+    {
+      "id": "anvil_warden_meng_zhe",
+      "name": "Anvil Warden Meng Zhe",
+      "token": "@{Anvil Warden Meng Zhe}",
+      "flowName": "Anvil Warden Meng Zhe",
+      "tier": 3,
+      "role": "Tier III — Stratum 8 Sovereign Anvil Warden defending Floor Eight's refinement crucible without Equal Footing dampening.",
+      "category": "antagonist",
+      "age": 48,
+      "dna": "48-year-old towering broad-shouldered East Asian male Tribunal anvil-warden, square weathered jawline, short swept-back white-silver hair, cold pale-silver eyes with crisp concentric white halo rings, austere unyielding expression",
+      "visual_dna": "48-year-old towering broad-shouldered East Asian male Tribunal anvil-warden, square weathered jawline, short swept-back white-silver hair, cold pale-silver eyes with crisp concentric white halo rings, austere unyielding expression, heavy layered pearl-white and dark-slate plated anvil-warden battle-coat with broad ridged brushed-silver shoulder guards etched with eight vertical Stratum notches, reinforced slate-silver gauntlet cuffs, wide silver-buckled waist belt, dark-slate combat trousers, silver-trimmed white leather combat boots, eight-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+      "dna_prompt_anchor": "@{Anvil Warden Meng Zhe}, 48-year-old towering broad-shouldered East Asian male Tribunal anvil-warden, square weathered jawline, short swept-back white-silver hair, cold pale-silver eyes with crisp concentric white halo rings, austere unyielding expression, heavy layered pearl-white and dark-slate plated anvil-warden battle-coat with broad ridged brushed-silver shoulder guards etched with eight vertical Stratum notches, reinforced slate-silver gauntlet cuffs, wide silver-buckled waist belt, dark-slate combat trousers, silver-trimmed white leather combat boots, eight-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+      "reference_plate": "99_Antagonist_Anvil_Warden_Meng_Zhe.jpg",
+      "episodes": [
+        "EP29"
       ],
       "hasPlate": true
     }

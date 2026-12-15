@@ -1,0 +1,533 @@
+[
+  {
+    "id": "IMG_217",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SEALED: CRYSTAL CAVERN | KEY: LV.10 FIELD BOSS | LV 9",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "Pip flutters right against the translucent outer seal, projecting the glowing crest onto his window.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_218",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SEALED: CRYSTAL CAVERN | KEY: LV.10 FIELD BOSS | LV 9",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Barrier locked tight! The seal key only drops from Suncrest Meadow's Level Ten Field Boss!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_219",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SEALED: CRYSTAL CAVERN | KEY: LV.10 FIELD BOSS | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Every piece clicks cleanly—the stirring meadow field boss holds the sole key to this cavern!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_220",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Claiming that world-first quarry boss means massive gold, rare gear, and insane progression!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_221",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant's gaze turns ice-sharp—before scrambling down the scree slope, Bramwell definitely spotted this arch!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_222",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Trouble! Once Ironcrown links this hidden arch to the meadow boss, they will swarm it!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_223",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Stepping back onto sunlit quarry stone, Grant checks his belt—only one Blue Mana Flask remains.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_224",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Even worse, a Common plus-zero scattergun will never out-damage an entire Ironcrown boss raid alone.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_225",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Back to town fast! Buy mana flasks and push that scattergun straight to plus-six!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_226",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant nods once—safe-zone enchanting up to plus-six carries zero break risk and huge bonus power!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_227",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Before warping home, Grant carefully stows his Mana Scattergun away so town hunters see nothing.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_228",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Region Teleport Scroll"
+    ],
+    "item_refs": [
+      "Region Teleport Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "He draws one of two remaining Region Teleport Scrolls, saving his final scroll for emergencies.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_229",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Region Teleport Scroll"
+    ],
+    "item_refs": [
+      "Region Teleport Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant snaps the glowing cyan wax compass seal, locking cleanly onto unlocked Suncrest Arrival Plaza!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_230",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Bright cyan compass rings dissolve as Grant steps onto sunlit white marble—bare hands, completely hidden!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_231",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] One teleport scroll left! Zero bounty hunters glanced twice with your scattergun safely stowed!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_232",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Slipping smoothly through the bright sunlit crowd, Grant walks straight to a zero-tax plaza stall.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_233",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 295/295 | MP 92/92 | 460 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "He trades spare quarry Amber Cores for crisp coins, confirming four hundred sixty Gold cumulative!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_234",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 295/295 | MP 92/92 | 460 GOLD",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Four hundred sixty Gold earned—nine hundred twenty real dollars generated in just three days!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_235",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "CLINIC RESERVE +$300 | LIQUID: 100 GOLD | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Out of two hundred fifty fresh Gold, he routes one hundred fifty toward Ruth's clinic reserve.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_236",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "CLINIC RESERVE +$300 | LIQUID: 100 GOLD | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "That leaves one hundred liquid Gold in his pouch—more than enough for boss-tier gear upgrades!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_237",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "Blue Mana Flask"
+    ],
+    "item_refs": [
+      "Blue Mana Flask"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Spending six Gold, Grant buys six Blue Mana Flasks—seven total filling his recovery belt!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_238",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Next stop, sixty Gold for six Golden Enchant Scrolls—guaranteed safe upgrades straight to plus-six!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_239",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Thirty-four liquid Gold stays tucked away as Grant pockets the luminous amber-sealed enchanting scrolls cleanly.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_240",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Hands empty inside safe-zone marble, Grant turns calmly toward Suncrest Forge Hall—ready for serious power.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  }
+]

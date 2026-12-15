@@ -1,0 +1,516 @@
+[
+  {
+    "id": "IMG_121",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Checking the overhead crane hooks, Vane orders his masked enforcers to bolt down the final shard vaults before the tunnel gates open. He assumes the scarred outer-district scavenger died days ago under the Storm-Cinder Monarch's bone glaive.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_122",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "With a thunderous metallic boom, the heavy steel access hatch blasts straight off its iron hinges onto the loading floor. Cole steps calmly through drifting concrete dust, bare knuckles curled behind his new ivory-bone fingerless gauntlets under the floodlights.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_123",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Ashen Crown Enforcers",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Every enforcer along the freight track whips around toward the blown doorway while Vane's pale face stiffens in sharp disbelief. Barking a furious kill order, the S-Rank Warlord waves his masked soldiers straight at the unarmed intruder.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_124",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Six masked Ashen Crown Enforcers charge across the concrete apron in a tight wedge, drawing steel blades to trap Cole near the doorway. Heavy boots pound across the dock floor as bright crimson aura flares down every raised edge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_125",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Ashen Vault Dock"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Careful not to crack the stolen Bastion shard vaults behind them, Cole drops his shoulders low and bursts straight into the rushing wedge. His dark trench coat whips flat as his heavy boots close twenty yards in one heartbeat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_126",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Ashen Vault Dock"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Slipping cleanly inside the front guard's downward slash, Cole steps chest-to-chest with his bare right fist pulled tight beside his waist. Bright golden Weak-Point lines flash sharply across the mercenary's iron chest rig and locked forward knee.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_127",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Ashen Vault Dock",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Cole snaps a short ivory-gauntleted right hook directly into the lead enforcer's iron chest plate at close range. Heavy armor caves inward under compact S-Rank bare-handed force, knocking every ounce of breath out of the masked soldier instantly.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_128",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Blasted clean off both boots by that short punch, the lead guard sails sideways across the apron and bowls over two rushing flankers. All three masked enforcers skid hard across bare concrete well clear of the steel shard vaults.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_129",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Vaulting over their downed squadmates, the remaining three enforcers lunge at Cole's open flank with tight crisscrossing slashes meant to corner him fast. Glowing crimson blades whistle past his rolled coat sleeves in harsh industrial floodlight glare.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_130",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Ashen Vault Dock"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Pivoting crisply off his front boot, Cole checks the closest guard's blade wrist aside with his bare left palm. Tight translucent wind rings whip cleanly around his right wrist as he coils low without rattling the stacked cargo.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_131",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Ashen Vault Dock"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Focused wind blasts snap outward from Cole's bare palms, sweeping the final three masked enforcers flat across the concrete floor. Every mercenary drops disarmed and groaning while the riveted steel cargo vaults behind them stay completely untouched.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_132",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Striding straight into the harsh center floodlights over his downed squad, Commander Cassian Vane spins his war halberd into a low stance. Furious that Cole survived the Storm-Cinder Regional Monarch, the S-Rank Warlord drops all calm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_133",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Corrupted crimson-violet mana surges from the fissured crystal core beneath Vane's crescent axe head, flooding the dock with fifty-four thousand combat power. Loose steel bolts jitter across the concrete while violent violet glare paints his silver-ribbed armor pauldrons.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_134",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Lunging forward in a dark armored blur, Vane drives the tapered iron spear tip of his halberd straight toward Cole's throat. Screaming crimson-violet pressure rips thin scorch tracks along the concrete deck beneath the roaring blade tip.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_135",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Commander Cassian Vane",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Slipping his jaw barely two inches clear of the screaming steel point, Cole steps sharply onto Vane's outer flank. He drives a rising ivory-bone forearm check straight against the iron shaft, scattering bright sparks across the floodlit air.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_136",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Refusing to lose leverage to bare fists, Vane snaps both wrists over and whips the sweeping crescent axe head in a savage backhand arc. Heavy overhead crane chains shear cleanly apart, raining bright steel sparks down onto the floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_137",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Commander Cassian Vane",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Ducking beneath severed iron chain links clattering past his boots, Cole plants both heels and shoots a crisp bare-fisted cross toward Vane's ribs. The S-Rank Warlord shifts fast, catching Cole's knuckles hard against the thick iron halberd shaft.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_138",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Overcharging the fissured crimson-violet core at full warlord output, Vane coils backward and unleashes a massive sweeping halberd arc straight across Cole's guard. A blinding violet crescent shockwave tears loose dust across twenty yards of concrete floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_139",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Vane's savage crimson-violet halberd shockwave slashes across Cole's coat lapels and slams him hard against a riveted steel cargo vault. Heavy iron dents behind his bruised spine as his health drops to four hundred sixty and mana falls to three hundred eighty.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_140",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Commander Cassian Vane",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Bracing one boot against the dented cargo vault with torn coat lapels and fresh ash across his bruised cheek, Cole steadies his breathing. That corrupted mana core turns Vane's long war halberd into a brutal mid-range meat grinder.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_141",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Marching steadily across the cracked loading floor with a cold smirk, Vane lifts his blazing halberd high above both armored shoulders. He builds a crushing vertical execution chop meant to cleave straight through Cole and the vault behind him.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_142",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Commander Cassian Vane",
+      "Bastion 3 — Ashen Vault Dock",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Locking calm dark eyes onto the descending war halberd, Cole triggers Weak-Point Overlay across the matte-black shaft just beneath the crystal collar. Right where corrupted violet mana overloads the steel socket, a sharp golden stress crack flashes open.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_143",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Commander Cassian Vane",
+      "Bastion 3 — Ashen Vault Dock",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Pushing sharply off the dented steel vault, Cole awakens his new ivory-bone fingerless gauntlets in full Magical Mode for the very first time. Glowing cyan-gold rune seams flare along his forearms, slicing his elemental mana drain cleanly in half.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_144",
+    "zone": "bastion_3_ashen_vault_dock",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Commander Cassian Vane",
+      "Bastion 3 — Ashen Vault Dock",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ashen vault dock.",
+    "narrative_sync": "Blinding pale-gold light blazes around Cole's bare fingers while razor-white wind rings spin rapidly around both wrists. His mana drops to two hundred ninety as Light and Wind braid cleanly together without stalling his footwork for a second.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  }
+]

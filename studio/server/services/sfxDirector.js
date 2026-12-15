@@ -10,9 +10,10 @@ const franchisesDir = path.resolve(projectRoot, '01_Franchises')
 const sfxDir = path.resolve(projectRoot, 'assets/audio/sfx')
 
 const SUPPORTED_EXTS = ['.wav', '.mp3', '.ogg', '.flac', '.m4a']
-const DEFAULT_SFX_VOLUME_DB = -3
-const DEFAULT_COOLDOWN_SEC = 20
-const DEFAULT_SAME_CUE_COOLDOWN_SEC = 45
+const MANIFEST_REF_VOLUME_DB = -3
+const DEFAULT_SFX_VOLUME_DB = 0
+const DEFAULT_COOLDOWN_SEC = 12
+const DEFAULT_SAME_CUE_COOLDOWN_SEC = 25
 
 const escapeRegex = (str) => String(str).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
@@ -151,7 +152,9 @@ export class SfxDirector {
     }
 
     const epDir = path.join(franchisesDir, franchiseId, episodeId)
-    const telemetryPath = path.join(epDir, 'audio_telemetry.json')
+    const rootTelemetryPath = path.join(epDir, 'audio_telemetry.json')
+    const nestedTelemetryPath = path.join(epDir, 'audio', 'audio_telemetry.json')
+    const telemetryPath = fsSync.existsSync(rootTelemetryPath) ? rootTelemetryPath : nestedTelemetryPath
     if (fsSync.existsSync(telemetryPath)) {
       try {
         const telemetry = JSON.parse(await fs.readFile(telemetryPath, 'utf-8'))
@@ -225,8 +228,8 @@ export class SfxDirector {
 
     const safeCooldown = Number.isFinite(Number(cooldownSec)) ? Math.max(0, Number(cooldownSec)) : DEFAULT_COOLDOWN_SEC
     const safeSameCueCooldown = Number.isFinite(Number(sameCueCooldownSec)) ? Math.max(0, Number(sameCueCooldownSec)) : DEFAULT_SAME_CUE_COOLDOWN_SEC
-    const safeVolume = Number.isFinite(Number(sfxVolume)) ? Math.max(-24, Math.min(6, Number(sfxVolume))) : DEFAULT_SFX_VOLUME_DB
-    const volumeDeltaDb = safeVolume - DEFAULT_SFX_VOLUME_DB
+    const safeVolume = Number.isFinite(Number(sfxVolume)) ? Math.max(-24, Math.min(10, Number(sfxVolume))) : DEFAULT_SFX_VOLUME_DB
+    const volumeDeltaDb = safeVolume - MANIFEST_REF_VOLUME_DB
 
     const manifest = await this.loadManifest()
     if (manifest.length === 0) {
@@ -313,7 +316,7 @@ export class SfxDirector {
         matchedKeyword = hit.keyword
       }
 
-      const effectiveGainDb = Number(Math.max(-24, Math.min(6, selectedCue.gainDb + volumeDeltaDb)).toFixed(1))
+      const effectiveGainDb = Number(Math.max(-24, Math.min(10, selectedCue.gainDb + volumeDeltaDb)).toFixed(1))
 
       // Track full planned cue sheet (used by --dry-run --sfx even before audio files are sourced)
       const passesPlannedCooldown = source === 'manual' || (triggerSec - lastPlannedSec) >= safeCooldown

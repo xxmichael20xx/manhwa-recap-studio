@@ -125,6 +125,21 @@
             {{ freshCount }}
           </span>
         </button>
+        <button 
+          v-if="priorityI2vCount > 0"
+          @click="filterMode = 'priority_i2v'"
+          class="px-3 py-1.5 rounded-lg transition-all cursor-pointer font-medium flex items-center space-x-1.5"
+          :class="filterMode === 'priority_i2v' 
+            ? 'bg-white dark:bg-slate-900 text-rose-600 dark:text-rose-400 font-bold shadow-xs' 
+            : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
+          title="Filter high-impact Priority Video scenes for Image-to-Video animation"
+        >
+          <Film class="w-3 h-3 text-rose-500" />
+          <span>Priority I2V</span>
+          <span class="px-1.5 py-0.2 rounded-full text-[10px] font-bold bg-rose-500/20 text-rose-600 dark:text-rose-400">
+            {{ priorityI2vCount }}
+          </span>
+        </button>
       </div>
 
       <!-- Quick Selection Actions -->
@@ -162,6 +177,54 @@
           <Check v-if="activeCopiedKey === 'SELECTED'" class="w-3.5 h-3.5 text-emerald-300" />
           <Zap v-else class="w-3.5 h-3.5 text-purple-200" />
           <span>{{ activeCopiedKey === 'SELECTED' ? 'Selected XML Copied!' : `Copy Selected (${selectedTags.size} Scenes)` }}</span>
+        </button>
+
+        <!-- Copy Selected I2V Animation Prompts Button -->
+        <button 
+          v-if="selectedTags.size > 0 && selectedI2vCount > 0"
+          @click="copySelectedI2vPrompts"
+          class="px-3.5 py-1.5 rounded-xl bg-slate-900 dark:bg-rose-600 hover:bg-slate-800 dark:hover:bg-rose-500 text-white text-xs font-bold font-mono flex items-center space-x-1.5 transition shadow-sm cursor-pointer"
+          title="Copy Image-to-Video animation prompts for selected scenes"
+        >
+          <Check v-if="activeCopiedKey === 'SELECTED_I2V'" class="w-3.5 h-3.5 text-emerald-300" />
+          <Film v-else class="w-3.5 h-3.5 text-rose-200" />
+          <span>{{ activeCopiedKey === 'SELECTED_I2V' ? 'Selected I2V Copied!' : `Copy Selected I2V (${selectedI2vCount})` }}</span>
+        </button>
+
+        <!-- Step 1: Stage I2V Source Frames Button (0-Credit Flow Collection Organizer) -->
+        <button 
+          v-if="priorityI2vCount > 0 && selectedTags.size === 0"
+          @click="copyStageI2vSourcesPrompt"
+          :disabled="missingCount > 0"
+          class="px-3.5 py-1.5 rounded-xl text-xs font-bold font-mono flex items-center space-x-1.5 transition shadow-sm border"
+          :class="missingCount > 0
+            ? 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border-slate-300 dark:border-slate-700 cursor-not-allowed'
+            : 'bg-slate-900 dark:bg-slate-800 hover:bg-indigo-600 dark:hover:bg-indigo-600 text-white border-indigo-500/40 cursor-pointer'"
+          :title="missingCount > 0
+            ? `Apply all ${parsedPrompts.length} static plates (${readyCount}/${parsedPrompts.length} ready) first`
+            : `Step 1 (0 credits): Copy Google Flow prompt to move the ${priorityI2vCount} clean Start Frames into a dedicated source collection`"
+        >
+          <Check v-if="activeCopiedKey === 'STAGE_I2V'" class="w-3.5 h-3.5 text-emerald-400" />
+          <Layers v-else class="w-3.5 h-3.5" :class="missingCount > 0 ? 'text-slate-400' : 'text-indigo-300'" />
+          <span>{{ activeCopiedKey === 'STAGE_I2V' ? 'Staging Prompt Copied!' : `1. Stage I2V Sources (${priorityI2vCount})` }}</span>
+        </button>
+
+        <!-- Step 2: Copy Priority I2V Animation Prompts Button (Credit-Saver Gated until 100% static plates on disk) -->
+        <button 
+          v-if="priorityI2vCount > 0 && selectedTags.size === 0"
+          @click="copyPriorityI2vPrompts"
+          :disabled="missingCount > 0"
+          class="px-3.5 py-1.5 rounded-xl text-xs font-bold font-mono flex items-center space-x-1.5 transition shadow-sm"
+          :class="missingCount > 0
+            ? 'bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border border-slate-300 dark:border-slate-700 cursor-not-allowed'
+            : 'bg-rose-600 hover:bg-rose-500 text-white cursor-pointer'"
+          :title="missingCount > 0
+            ? `Credit-Saver Lock: Apply all ${parsedPrompts.length} static plates (${readyCount}/${parsedPrompts.length} ready) and pass Vision Audit before animating I2V clips`
+            : `Step 2: Copy all ${priorityI2vCount} PRIORITY_VIDEO Image-to-Video animation prompts (reads from staged source collection)`"
+        >
+          <Check v-if="activeCopiedKey === 'PRIORITY_I2V'" class="w-3.5 h-3.5 text-emerald-300" />
+          <Film v-else class="w-3.5 h-3.5" :class="missingCount > 0 ? 'text-slate-400' : 'text-rose-100'" />
+          <span>{{ activeCopiedKey === 'PRIORITY_I2V' ? 'Priority I2V Copied!' : (missingCount > 0 ? `I2V Locked (${readyCount}/${parsedPrompts.length} Plates)` : `2. Copy Priority I2V (${priorityI2vCount})`) }}</span>
         </button>
 
         <!-- Direct Copy Missing Button -->
@@ -473,6 +536,13 @@
                 <Check class="w-3.5 h-3.5 text-emerald-500" />
                 <span>Ready</span>
               </span>
+              <span
+                v-if="p.hasImage && (p.version || 1) > 1"
+                class="text-xs font-mono px-2 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-300 dark:border-indigo-500/40 font-bold"
+                :title="`Active Flow Start Frame: ${getCurrentFlowFilename(p)}`"
+              >
+                v{{ p.version }}
+              </span>
               <span 
                 v-else 
                 class="text-xs font-mono px-2.5 py-1 rounded-lg bg-amber-50 dark:bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-300 dark:border-amber-500/30 font-semibold flex items-center space-x-1.5"
@@ -580,6 +650,53 @@
             <p class="text-sm font-mono text-slate-800 dark:text-slate-200 bg-slate-50 dark:bg-slate-950 p-4 rounded-xl border border-slate-200 dark:border-slate-800 break-words select-all leading-relaxed">
               {{ getDisplayPrompt(p) }}
             </p>
+
+            <!-- Image-to-Video (I2V) Animation Prompt Card -->
+            <div 
+              v-if="p.animationPrompt"
+              class="rounded-xl border p-3.5 space-y-2 transition-colors"
+              :class="p.animationPriority === 'PRIORITY_VIDEO'
+                ? 'bg-rose-50/50 dark:bg-rose-950/20 border-rose-200 dark:border-rose-500/30'
+                : 'bg-slate-50/70 dark:bg-slate-900/70 border-slate-200 dark:border-slate-800'"
+            >
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="inline-flex items-center space-x-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-slate-700 dark:text-slate-200">
+                    <Film class="w-3.5 h-3.5" :class="p.animationPriority === 'PRIORITY_VIDEO' ? 'text-rose-500' : 'text-cyan-500'" />
+                    <span>Stage 2: Animate (I2V)</span>
+                  </span>
+                  <span 
+                    class="text-[10px] font-mono font-bold px-2 py-0.5 rounded-md border"
+                    :class="p.animationPriority === 'PRIORITY_VIDEO'
+                      ? 'bg-rose-500/15 text-rose-700 dark:text-rose-300 border-rose-300 dark:border-rose-500/40'
+                      : 'bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border-cyan-300 dark:border-cyan-500/30'"
+                  >
+                    {{ p.animationPriority === 'PRIORITY_VIDEO' ? 'PRIORITY VIDEO' : 'AMBIENT' }}
+                  </span>
+                  <span class="text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                    {{ getCurrentFlowFilename(p) }} -> {{ p.tag.replace(/[[\]]/g, '') }}.mp4
+                  </span>
+                </div>
+                <button 
+                  @click="copySingleI2vPrompt(p, index)"
+                  :disabled="!p.hasImage"
+                  class="px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold flex items-center space-x-1.5 border transition"
+                  :class="!p.hasImage
+                    ? 'bg-slate-100 dark:bg-slate-900 text-slate-400 border-slate-200 dark:border-slate-800 cursor-not-allowed'
+                    : (copiedI2vIndex === index
+                      ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-400 cursor-pointer'
+                      : 'bg-white dark:bg-slate-950 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-rose-500 hover:text-rose-600 dark:hover:text-rose-400 cursor-pointer')"
+                  :title="p.hasImage ? 'Copy Stage 2 Image-to-Video animation prompt' : 'Apply static IMG_XXX.jpg plate first before animating'"
+                >
+                  <Check v-if="copiedI2vIndex === index" class="w-3 h-3 text-emerald-500" />
+                  <Copy v-else class="w-3 h-3" />
+                  <span>{{ !p.hasImage ? 'Needs Plate' : (copiedI2vIndex === index ? 'Copied I2V' : 'Copy I2V') }}</span>
+                </button>
+              </div>
+              <p class="text-xs font-mono text-slate-700 dark:text-slate-300 break-words select-all leading-relaxed">
+                {{ p.animationPrompt }}
+              </p>
+            </div>
           </div>
 
           <!-- Actions Column -->
@@ -593,6 +710,19 @@
               <Check v-if="copiedIndex === index" class="w-3.5 h-3.5 text-emerald-500" />
               <Copy v-else class="w-3.5 h-3.5 text-slate-400" />
               <span>{{ copiedIndex === index ? 'Copied XML' : 'Copy <scene>' }}</span>
+            </button>
+            <button 
+              v-if="p.animationPrompt && p.hasImage"
+              @click="copySingleI2vPrompt(p, index)"
+              class="px-3 py-2 rounded-xl border text-xs font-mono font-bold flex items-center space-x-1.5 transition cursor-pointer w-full justify-center"
+              :class="p.animationPriority === 'PRIORITY_VIDEO'
+                ? 'bg-rose-50 dark:bg-rose-950/40 border-rose-300 dark:border-rose-500/40 text-rose-700 dark:text-rose-300 hover:bg-rose-600 hover:text-white'
+                : 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-cyan-600 hover:text-white'"
+              title="Copy Image-to-Video animation prompt for this scene"
+            >
+              <Check v-if="copiedI2vIndex === index" class="w-3.5 h-3.5 text-emerald-500" />
+              <Film v-else class="w-3.5 h-3.5" />
+              <span>{{ copiedI2vIndex === index ? 'Copied I2V' : 'Copy I2V' }}</span>
             </button>
             <button 
               v-if="p.hasImage && p.imageUrl"
@@ -1878,6 +2008,7 @@ const parsedPrompts = ref([])
 const rawMarkdown = ref('')
 const generating = ref(false)
 const copiedIndex = ref(null)
+const copiedI2vIndex = ref(null)
 const batchCompilingIndex = ref(null)
 const compileBatchPreview = async (index) => {
   batchCompilingIndex.value = index
@@ -2031,12 +2162,17 @@ const filteredPrompts = computed(() => {
   if (filterMode.value === 'fresh') {
     return list.filter(p => p.hasImage && p.freshness === 'fresh')
   }
+  if (filterMode.value === 'priority_i2v') {
+    return list.filter(p => p.animationPriority === 'PRIORITY_VIDEO' && Boolean(p.animationPrompt))
+  }
   return list
 })
 
 const missingCount = computed(() => parsedPrompts.value.filter(p => !p.hasImage).length)
 const readyCount = computed(() => parsedPrompts.value.filter(p => p.hasImage).length)
 const freshCount = computed(() => parsedPrompts.value.filter(p => p.hasImage && p.freshness === 'fresh').length)
+const priorityI2vCount = computed(() => parsedPrompts.value.filter(p => p.animationPriority === 'PRIORITY_VIDEO' && Boolean(p.animationPrompt)).length)
+const selectedI2vCount = computed(() => parsedPrompts.value.filter(p => selectedTags.value.has(p.tag) && Boolean(p.animationPrompt)).length)
 
 const extractTokensFromText = (text) => {
   if (!text) return []
@@ -2724,6 +2860,9 @@ const getCollectionName = (batchName, batchIndex = null) => {
   if (batchName === 'Missing') return `EP${epNum} Missing`
   if (batchName === 'Selected') return `EP${epNum} Selected`
   if (batchName === 'Master_Deck') return `EP${epNum} Master Deck`
+  if (batchName === 'Priority_I2V') return `EP${epNum} Priority I2V`
+  if (batchName === 'Selected_I2V') return `EP${epNum} Selected I2V`
+  if (batchName === 'I2V_Sources') return `EP${epNum} I2V Source Frames${batchIndex ? ` (${batchIndex})` : ''}`
 
   const bNum = getBatchNumFormatted(batchName, batchIndex)
   return `EP${epNum} Batch ${bNum}`
@@ -2763,7 +2902,7 @@ const copyChunk = async (batch, bIdx, chunk, cIdx) => {
     const rawId = p.tag.replace(/[^A-Za-z0-9]/g, '')
     const num = rawId.replace(/IMG/i, '').padStart(3, '0')
     const tag = `IMG_${num}`
-    const filename = `${tag}.jpg`
+    const filename = getNextFixFlowFilename(p)
     return buildSceneXmlNode(tag, filename, p.prompt, parsedEntities.value, promptTagMode.value, {
       character_ref: p.character_ref,
       character_refs: p.character_refs,
@@ -2866,7 +3005,7 @@ const copyBatchFullXml = async (batch, bIdx) => {
     const rawId = p.tag.replace(/[^A-Za-z0-9]/g, '')
     const num = rawId.replace(/IMG/i, '').padStart(3, '0')
     const tag = `IMG_${num}`
-    const filename = `${tag}.jpg`
+    const filename = getNextFixFlowFilename(p)
     return buildSceneXmlNode(tag, filename, p.prompt, parsedEntities.value, promptTagMode.value, {
       character_ref: p.character_ref,
       character_refs: p.character_refs,
@@ -2923,7 +3062,7 @@ const copySelectedPrompts = async () => {
     const rawId = p.tag.replace(/[^A-Za-z0-9]/g, '')
     const num = rawId.replace(/IMG/i, '').padStart(3, '0')
     const tag = `IMG_${num}`
-    const filename = `${tag}.jpg`
+    const filename = getNextFixFlowFilename(p)
     return buildSceneXmlNode(tag, filename, p.prompt, parsedEntities.value, promptTagMode.value, {
       character_ref: p.character_ref,
       character_refs: p.character_refs,
@@ -2971,7 +3110,7 @@ const copyMissingPrompts = async () => {
     const rawId = p.tag.replace(/[^A-Za-z0-9]/g, '')
     const num = rawId.replace(/IMG/i, '').padStart(3, '0')
     const tag = `IMG_${num}`
-    const filename = `${tag}.jpg`
+    const filename = getNextFixFlowFilename(p)
     return buildSceneXmlNode(tag, filename, p.prompt, parsedEntities.value, promptTagMode.value, {
       character_ref: p.character_ref,
       character_refs: p.character_refs,
@@ -3018,7 +3157,7 @@ const copyAllMaster = async () => {
     const rawId = p.tag.replace(/[^A-Za-z0-9]/g, '')
     const num = rawId.replace(/IMG/i, '').padStart(3, '0')
     const tag = `IMG_${num}`
-    const filename = `${tag}.jpg`
+    const filename = getNextFixFlowFilename(p)
     return buildSceneXmlNode(tag, filename, p.prompt, parsedEntities.value, promptTagMode.value, {
       character_ref: p.character_ref,
       character_refs: p.character_refs,
@@ -3160,7 +3299,7 @@ const handlePromptPlateDrop = async (event, tag) => {
       const res = await fetch(`/api/episodes/${route.params.franchiseId}/${route.params.episodeId}/images/upload`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ tag, base64Data })
+        body: JSON.stringify({ tag, base64Data, filename: imageFile.name })
       })
       const data = await res.json()
       if (data.success) {
@@ -3239,6 +3378,8 @@ const parseMarkdownPrompts = (markdown, imageMap = new Map()) => {
     const itemRefsMatch = attrs.match(/\bitem_refs=["']([^"']+)["']/i) || innerContent.match(/<item_refs>([^<]+)<\/item_refs>/i)
     const layoutMatch = innerContent.match(/<layout>([^<]+)<\/layout>/i)
     const narrativeMatch = innerContent.match(/<narrative_sync>([\s\S]*?)<\/narrative_sync>/i)
+    const animPriorityMatch = innerContent.match(/<animation_priority>([\s\S]*?)<\/animation_priority>/i)
+    const animPromptMatch = innerContent.match(/<animation_prompt>([\s\S]*?)<\/animation_prompt>/i)
 
     let promptText = innerContent
     const promptTagMatch = innerContent.match(/<prompt>([\s\S]*?)<\/prompt>/i)
@@ -3255,6 +3396,8 @@ const parseMarkdownPrompts = (markdown, imageMap = new Map()) => {
       tag,
       description: layoutMatch ? layoutMatch[1].trim() : `Scene Panel ${rawTag}`,
       narrativeSync: narrativeMatch ? narrativeMatch[1].trim() : null,
+      animationPriority: animPriorityMatch ? animPriorityMatch[1].trim().toUpperCase() : '',
+      animationPrompt: animPromptMatch ? animPromptMatch[1].trim() : '',
       characterAnchor: anchors,
       prompt: promptText,
       character_ref: charRefMatch ? charRefMatch[1].trim() : null,
@@ -3262,6 +3405,8 @@ const parseMarkdownPrompts = (markdown, imageMap = new Map()) => {
       item_ref: itemRefMatch ? itemRefMatch[1].trim() : null,
       item_refs: itemRefsMatch ? itemRefsMatch[1].trim() : null,
       hasImage: imgInfo ? imgInfo.hasImage : false,
+      version: imgInfo ? Number(imgInfo.version || (imgInfo.hasImage ? 1 : 0)) : 0,
+      flowFilename: imgInfo?.flowFilename || `${cleanTag}.jpg`,
       imageUrl: imgInfo ? imgInfo.url : null,
       mtime: imgInfo ? imgInfo.mtime : null,
       mtimeMs: imgInfo ? imgInfo.mtimeMs : null,
@@ -3367,7 +3512,7 @@ const copySinglePrompt = async (item, index) => {
     : `IMG${String(index + 1).padStart(3, '0')}`
   const num = rawId.replace(/IMG/i, '').padStart(3, '0')
   const tag = `IMG_${num}`
-  const filename = `${tag}.jpg`
+  const filename = typeof item === 'object' ? getNextFixFlowFilename(item) : `${tag}.jpg`
   const promptText = typeof item === 'object' && item.prompt ? item.prompt : item
   const sceneXml = buildSceneXmlNode(tag, filename, promptText, parsedEntities.value, promptTagMode.value, {
     character_ref: typeof item === 'object' ? item.character_ref : null,
@@ -3400,6 +3545,131 @@ const copySinglePrompt = async (item, index) => {
   }
 }
 
+
+const getCurrentFlowFilename = (item) => {
+  const cleanTag = String(item?.tag || '').replace(/[[\]]/g, '').toUpperCase()
+  if (item?.flowFilename) return item.flowFilename
+  const ver = Math.max(1, Number(item?.version || 1))
+  return ver > 1 ? `${cleanTag}_v${ver}.jpg` : `${cleanTag}.jpg`
+}
+
+const getNextFixFlowFilename = (item) => {
+  const cleanTag = String(item?.tag || '').replace(/[[\]]/g, '').toUpperCase()
+  if (!item?.hasImage) return `${cleanTag}.jpg`
+  const nextVer = Math.max(1, Number(item?.version || 1)) + 1
+  return `${cleanTag}_v${nextVer}.jpg`
+}
+
+const formatAnimateXmlNode = (item) => {
+  const cleanTag = String(item.tag || '').replace(/[[\]]/g, '').toUpperCase()
+  const sourceFile = getCurrentFlowFilename(item)
+  const prio = item.animationPriority || 'AMBIENT'
+  return `<animate id="${cleanTag}" source="${sourceFile}" output="${cleanTag}.mp4" priority="${prio}">\n${item.animationPrompt}\n</animate>`
+}
+
+const getI2vFlowDirectiveHeader = (collectionTitle, format = '16:9', items = [], sourceCollectionTitle = '') => {
+  const ratio = format === '9:16' ? '9:16 (1080x1920)' : '16:9 (1920x1080)'
+  const sourceList = items.map(p => getCurrentFlowFilename(p)).join(', ')
+  const sourceLine = sourceCollectionTitle
+    ? `\nSOURCE COLLECTION: Use Start Frames strictly from "${sourceCollectionTitle}" (never grab older duplicates outside this collection)`
+    : ''
+  return `TARGET COLLECTION: "${collectionTitle}" (create upfront if missing, place every generated video clip directly into this collection)${sourceLine}
+MODE: Stage 2 Image-to-Video (Veo / I2V) - ${ratio}
+WAVE EXECUTION: ${items.length} clips (process in waves of 6 -> use source="IMG_XXX[_vN].jpg" as Start Frame -> rename each output video to output="IMG_XXX.mp4" -> place into TARGET COLLECTION)
+SOURCE START FRAMES: [${sourceList}]
+CONSISTENCY LOCK: 2D Korean manhwa animation, smooth cel-shaded motion, preserve exact character design and crisp HUD text, zero morphing`
+}
+
+const copyStageI2vSourcesPrompt = async () => {
+  if (missingCount.value > 0) {
+    showToast(`Apply all ${parsedPrompts.value.length} static plates (${readyCount.value}/${parsedPrompts.value.length} ready) before staging I2V sources.`)
+    return
+  }
+  const items = parsedPrompts.value.filter(p => p.animationPriority === 'PRIORITY_VIDEO' && Boolean(p.animationPrompt))
+  if (!items.length) return
+  const sourceCollection = getCollectionName('I2V_Sources', items.length)
+  const fileList = items.map(p => getCurrentFlowFilename(p)).join(', ')
+  const payload = `[COMMAND: ORGANIZE INTO COLLECTION ONLY - ZERO GENERATION, ZERO DELETION]
+1. Create a new collection named "${sourceCollection}" (if it does not already exist).
+2. Add ONLY ONE copy (strictly ${items.length} images total) of each exact filename below into "${sourceCollection}":
+   ${fileList}
+3. DUPLICATE TIE-BREAKER (CRITICAL):
+   - Versioned filenames (e.g. IMG_165_v2.jpg, IMG_165_v3.jpg) are unique and MUST match their exact _vN suffix.
+   - If any unversioned IMG_XXX.jpg filename still has duplicates in this project, ALWAYS pick the copy from the "Vision Fix" collection (or the most recently generated/uploaded copy).
+   - Never add two copies for the same scene into "${sourceCollection}".
+4. DO NOT delete any images and DO NOT generate any videos yet. Report the final count (${items.length}/${items.length}) and flag any missing or ambiguous filenames.`
+  try {
+    await writeToClipboardSafe(payload)
+    activeCopiedKey.value = 'STAGE_I2V'
+    showToast(`Copied Staging Prompt for "${sourceCollection}" (0 credits)!`)
+    setTimeout(() => {
+      if (activeCopiedKey.value === 'STAGE_I2V') activeCopiedKey.value = null
+    }, 2500)
+  } catch (err) {
+    console.error('Failed to copy stage I2V sources prompt:', err)
+  }
+}
+
+const copySingleI2vPrompt = async (item, index) => {
+  if (!item || !item.animationPrompt) return
+  const cleanTag = String(item.tag || '').replace(/[[\]]/g, '').toUpperCase()
+  const sourceFile = getCurrentFlowFilename(item)
+  try {
+    await writeToClipboardSafe(item.animationPrompt)
+    copiedI2vIndex.value = index
+    showToast(`Copied I2V Animation Prompt for ${cleanTag} (${sourceFile} -> ${cleanTag}.mp4)!`)
+    setTimeout(() => {
+      if (copiedI2vIndex.value === index) {
+        copiedI2vIndex.value = null
+      }
+    }, 2000)
+  } catch (err) {
+    console.error('Failed to copy I2V prompt:', err)
+  }
+}
+
+const copySelectedI2vPrompts = async () => {
+  const items = parsedPrompts.value.filter(p => selectedTags.value.has(p.tag) && Boolean(p.animationPrompt))
+  if (!items.length) return
+  const collectionTitle = getCollectionName('Selected_I2V')
+  const is16x9 = activeDirectiveFormat.value === '16:9'
+  const header = getI2vFlowDirectiveHeader(collectionTitle, is16x9 ? '16:9' : '9:16', items)
+  const payload = `${header}\n\n${items.map(formatAnimateXmlNode).join('\n\n')}`
+  try {
+    await writeToClipboardSafe(payload)
+    activeCopiedKey.value = 'SELECTED_I2V'
+    showToast(`Copied ${items.length} Selected I2V Prompts! Target Collection: "${collectionTitle}"`)
+    setTimeout(() => {
+      if (activeCopiedKey.value === 'SELECTED_I2V') activeCopiedKey.value = null
+    }, 2500)
+  } catch (err) {
+    console.error('Failed to copy selected I2V prompts:', err)
+  }
+}
+
+const copyPriorityI2vPrompts = async () => {
+  if (missingCount.value > 0) {
+    showToast(`Credit-Saver Lock: Apply all ${parsedPrompts.value.length} static plates (${readyCount.value}/${parsedPrompts.value.length} ready) and pass Vision Audit before bulk I2V animation.`)
+    return
+  }
+  const items = parsedPrompts.value.filter(p => p.animationPriority === 'PRIORITY_VIDEO' && Boolean(p.animationPrompt))
+  if (!items.length) return
+  const collectionTitle = getCollectionName('Priority_I2V')
+  const sourceCollectionTitle = getCollectionName('I2V_Sources', items.length)
+  const is16x9 = activeDirectiveFormat.value === '16:9'
+  const header = getI2vFlowDirectiveHeader(collectionTitle, is16x9 ? '16:9' : '9:16', items, sourceCollectionTitle)
+  const payload = `${header}\n\n${items.map(formatAnimateXmlNode).join('\n\n')}`
+  try {
+    await writeToClipboardSafe(payload)
+    activeCopiedKey.value = 'PRIORITY_I2V'
+    showToast(`Copied ${items.length} Priority I2V Prompts! Target Collection: "${collectionTitle}"`)
+    setTimeout(() => {
+      if (activeCopiedKey.value === 'PRIORITY_I2V') activeCopiedKey.value = null
+    }, 2500)
+  } catch (err) {
+    console.error('Failed to copy priority I2V prompts:', err)
+  }
+}
 
 onMounted(() => {
   loadEpisode()

@@ -1,0 +1,505 @@
+[
+  {
+    "id": "IMG_121",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Gate Meadow",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest gate meadow.",
+    "narrative_sync": "He draws his mana scattergun cleanly and walks onto the pale bridge over sparkling turquoise water.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_122",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Gate Meadow",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dew Slime} in suncrest gate meadow.",
+    "narrative_sync": "Translucent sky-blue Dew Slimes bounce happily through sunlit wildflowers across the open starter meadow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_123",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant narrows his gaze onto the nearest bouncing slime, triggering a live target scan.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_124",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dew Slime} in suncrest emerald wilds.",
+    "narrative_sync": "A crisp target bar flashes overhead: level one Dew Slime, forty-five full health points!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_125",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant shoulders his mana scattergun, lining its glowing cyan sights onto the trembling slime.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_126",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "He fires Basic Shot for one mana, unleashing a tight cyan burst straight ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_127",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dew Slime} in suncrest emerald wilds.",
+    "narrative_sync": "Twenty-eight mana damage pops above its glowing dome, dropping its health bar to seventeen!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_128",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dew Slime} in suncrest emerald wilds.",
+    "narrative_sync": "The wounded Dew Slime flattens low in the clover and springs straight toward Grant.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_129",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant sidesteps the watery lunge smoothly while snapping his hot shotgun breech wide open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_130",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Bright blue sparks cycle inside the chamber during his crisp one-point-eight-second mana reload.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_131",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "He snaps the twin barrels shut, locking fresh charge onto the rebounding slime.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_132",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant pulls the trigger again, spending another single mana point on a clean follow-up.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_133",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dew Slime} in suncrest emerald wilds.",
+    "narrative_sync": "Twenty-eight damage pops overhead again as the defeated slime bursts into glowing blue motes!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_134",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 1 | HP 121/121 | MP 38/40",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Vital Harvest triggers immediately, permanently adding one max health point to his status bar.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_135",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Clean kill, partner! Every solo monster defeat feeds your permanent health pool forever!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_136",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Even better, his Resonant Chamber converts ten percent of bonus health straight into firepower.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_137",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dew Slime} in suncrest emerald wilds.",
+    "narrative_sync": "A second Dew Slime bounces out behind mossy rocks with all forty-five health intact.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_138",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Instead of shooting wide, Grant aims directly at its glowing turquoise inner aqua core.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_139",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "He fires a precision Basic Shot dead center, dipping his mana down to thirty-seven.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_140",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dew Slime} in suncrest emerald wilds.",
+    "narrative_sync": "Critical hit! Forty-six damage explodes above the core, vaporizing the slime in one blast!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_141",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 1 | HP 122/122 | MP 37/40",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "One shot, one kill, raising his max health to one hundred twenty-two with thirty-seven mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_142",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant snaps his barrels fresh and pushes deeper into the sunlit emerald grass ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_143",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Cap Mushroom",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cap Mushroom} in suncrest emerald wilds.",
+    "narrative_sync": "Three stout red-spotted Cap Mushrooms burst from tall grass, charging forward in tight formation.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_144",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Cap Mushroom",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cap Mushroom} in suncrest emerald wilds.",
+    "narrative_sync": "Floating combat bars tag each charging mushroom at level two with seventy-two full health.",
+    "locked_state_clauses": []
+  }
+]

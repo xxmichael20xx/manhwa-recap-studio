@@ -1,0 +1,182 @@
+[
+  {
+    "id": "IMG_073",
+    "lens": "85mm tight portrait single-character close-up framing",
+    "action_layer": "@{Grant Hollis (VR)} standing poised on the sunlit pale-marble cobblestones of the plaza, focused gaze fixed forward along a faint shimmering trail of cyan holographic light motes hovering near a luminous spawn arch, right gloved hand raised poised at chest height in crisp midday sunlight.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Slow cinematic push-in as faint cyan holographic light motes drift upward across sunlit cobblestones and breeze gently lifts his cobalt coat hem."
+  },
+  {
+    "id": "IMG_074",
+    "lens": "50mm tight close-up single-character portrait framing",
+    "action_layer": "@{Grant Hollis (VR)} leaning slightly forward with sharp pale-amber eyes locked onto the floating @{System HUD Panel} angled cleanly in front of his face, cool cyan holographic world-lore volume index illuminating his composed angular jawline and gloved fingers poised beside the translucent frame, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Subtle micro camera drift as cyan holographic lore index light flickers across his focused pale-amber eyes while silver-streaked hair sways lightly."
+  },
+  {
+    "id": "IMG_075",
+    "lens": "35mm medium two-shot framing",
+    "action_layer": "On the left, @{Grant Hollis (VR)} holds his right gloved fingertip poised inches from the opening world-lore chapter icon inside the floating @{System HUD Panel}; on the right, @{System Fairy Pip} hovers close beside his shoulder with wide luminous pale-gold eyes and fluttering translucent filigree wings, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Gentle parallax sway as luminous fairy wings flutter rapidly beside his shoulder and holographic cyan light ripples across the translucent interface."
+  },
+  {
+    "id": "IMG_076",
+    "lens": "40mm over-shoulder single-character framing",
+    "action_layer": "Over the right shoulder of @{Grant Hollis (VR)}, his gloved right hand extends cleanly toward the translucent @{System HUD Panel} hovering mid-air above the sunlit white-stone plaza, displaying crisp cyan holographic columns of world history text aligned along a glowing gold filigree border, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Steady over-shoulder tracking push as the floating holographic lore chapters shimmer gently and sunlit plaza banners ripple in the warm breeze."
+  },
+  {
+    "id": "IMG_077",
+    "lens": "28mm low-angle full-body single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} tapping the glowing cyan completion checkmark at the bottom of the first lore chapter on @{System HUD Panel} at chest level while a crisp luminous cyan geometric archive ring glows brightly around his white-and-navy laced ranger boots on the sunlit cobblestones, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Crisp upward camera tilt as the bright cyan ring encircling his boots pulses outward with sparkling digital light motes."
+  },
+  {
+    "id": "IMG_078",
+    "lens": "50mm dynamic medium close-up single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} swiping his right gloved hand smoothly across glowing luminous blue-white holographic world-lore pages beside @{System HUD Panel}, sharp pale-amber eyes calmly reading crisp digital columns and progress bars in bright midday sunlight, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Smooth lateral camera glide following glowing cyan page-turn trails shimmering softly across the translucent holographic panels in bright sunlit air."
+  },
+  {
+    "id": "IMG_079",
+    "lens": "35mm angled two-shot framing",
+    "action_layer": "On the right, @{Grant Hollis (VR)} stands calmly centered inside three stacked spinning cyan holographic archive halos glowing around his ranger boots while his right gloved hand scrolls @{System HUD Panel}; on the left foreground, @{System Fairy Pip} floats mid-air with tiny hands pressed to her cheeks and bright pale-gold eyes wide in stunned amazement, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Three concentric cyan halos rotate steadily around his boots while luminous filigree wings beat rapidly and golden sparkles drift upward."
+  },
+  {
+    "id": "IMG_080",
+    "lens": "28mm medium-wide single-character framing",
+    "action_layer": "Centered on the wide sunlit pale-marble promenade, @{Grant Hollis (VR)} stands composed inside four concentric glowing blue-white lore archive rings hovering around his cobalt-blue scout coat while reading @{System HUD Panel} with his right gloved hand, gleaming white-stone guild halls and glowing blue-white spawn arches stretching cleanly behind him, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Slow wide arc across the sunlit plaza as four luminous cyan archive rings levitate smoothly around his cobalt scout coat."
+  },
+  {
+    "id": "IMG_081",
+    "lens": "50mm tight single-character side-profile framing",
+    "action_layer": "Seen in crisp sunlit profile, @{Grant Hollis (VR)} holds unshaken posture reading the hovering @{System HUD Panel} with four bright blue-white archive halos softly reflecting off his silver-streaked slate-black hair and bright blue-white collar trim against sunlit white-stone arches in bright midday depth, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Subtle handheld breathing drift as glowing cyan light sweeps gently across his calm profile and distant plaza pennants flutter lightly."
+  },
+  {
+    "id": "IMG_082",
+    "lens": "40mm medium close-up single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} expanding a bright cyan-and-gold holographic footnote drawer from the lower corner of @{System HUD Panel} with his right gloved fingers, exposing illuminated digital lore entries against the bright sunlit white-stone plaza backdrop, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Focused slight zoom-in as the glowing digital footnote drawer expands across the translucent dark-glass interface with sparkling cyan filigree dust."
+  },
+  {
+    "id": "IMG_083",
+    "lens": "35mm low-angle dynamic two-shot framing",
+    "action_layer": "On the left, @{Grant Hollis (VR)} stands braced within five glowing blue-white archive rings hovering from boots to shoulders beside @{System HUD Panel}, cobalt-blue coat tails lifted by swirling sunlit gusts; on the right, @{System Fairy Pip} darts swiftly past his shoulder trailing sparkling pale-gold light streaks, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Dynamic slight upward drift as five radiant cyan rings pulse brightly and sparkling pale-gold trails swirl behind fluttering fairy wings."
+  },
+  {
+    "id": "IMG_084",
+    "lens": "50mm tight action close-up single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} pressing his right gloved index fingertip decisively onto the glowing sixth lore chapter completion checkmark across @{System HUD Panel}, crisp concentric ripples of electric cyan light flaring outward across the translucent dark-glass surface beneath intense pale-amber eyes, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Punchy micro push-in as electric cyan completion ripples radiate across the dark-glass panel and sharp sunlight glints off his gloves."
+  },
+  {
+    "id": "IMG_085",
+    "lens": "50mm close-up macro product still-life framing",
+    "action_layer": "Solitary translucent dark-slate glass @{System HUD Panel} floating centered in crisp sunlit plaza air, six luminous completed cyan-gold chapter crests arrayed cleanly around one blazing central pale-gold final epilogue emblem, bright white-stone spires softly blurred behind, zero physical books, zero humans, zero warriors, zero hands, zero characters.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Slow hypnotic macro push-in as the central pale-gold Genesis Epilogue emblem pulses rhythmically and completed cyan chapter crests shimmer with bright particles."
+  },
+  {
+    "id": "IMG_086",
+    "lens": "35mm medium environmental framing",
+    "action_layer": "On the left, @{Grant Hollis (VR)} holds his right gloved index fingertip poised inches from the blazing golden completion button at the end of the final lore chapter on @{System HUD Panel} with unwavering composure; on the right, @{System Fairy Pip} hovers completely still mid-air with translucent pale-gold wings spread wide and warm golden radiance glowing across her amazed face, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Tense slow camera creep as warm golden radiance pulses off the final lore chapter button across his poised gloved fingertip and hovering fairy."
+  },
+  {
+    "id": "IMG_087",
+    "lens": "28mm low-angle heroic single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} pressing his right gloved fingertip firmly onto the blazing golden completion crest of @{System HUD Panel}, all concentric archive rings surrounding his cobalt-blue scout coat flashing into dazzling molten gold light beams surging upward against the bright cerulean sky, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Dramatic upward camera sweep as every concentric archive ring flashes radiant gold and dense golden light embers surge skyward around him."
+  },
+  {
+    "id": "IMG_088",
+    "lens": "24mm low-angle wide establishing framing",
+    "action_layer": "Expansive upward vista across the gleaming white-stone guild spires and sunlit marble plaza beneath a radiant cerulean sky parted cleanly by a colossal glowing fissure of divine golden light and translucent holographic sky-screen radiance, with natural-tall-adult-scale sunlit adventurers far below pausing on the sunlit plaza cobblestones gazing skyward in awe, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Majestic slow upward crane reveal as radiant golden clouds part overhead and shimmering golden rays pour down across gleaming white spires."
+  },
+  {
+    "id": "IMG_089",
+    "lens": "40mm medium two-shot framing",
+    "action_layer": "Bathed in dazzling overhead golden sky-light on the sunlit white-stone plaza, @{Grant Hollis (VR)} stands calmly on the right with face tilted slightly skyward as golden rays illuminate his cobalt coat; on the left foreground, @{System Fairy Pip} hovers mid-air with both tiny arms flung wide and bright pale-gold eyes wide in breathless awe.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Warm golden light shafts shimmer downward as fairy wings flutter excitedly and silver-streaked hair blows softly in the radiant updraft."
+  },
+  {
+    "id": "IMG_090",
+    "lens": "24mm dramatic low-angle full-body single-character framing",
+    "action_layer": "A colossal blinding vertical pillar of divine golden light blasts straight down from the parted cerulean sky onto @{Grant Hollis (VR)} standing solitary at the radiant epicenter on the sunlit marble plaza, brilliant golden shockwave rings expanding across white cobblestones as swirling updraft gusts whip his cobalt-blue scout coat outward.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Steady slow low-angle push-in keeping Grant centered at the exact same scale and forward stance. His cobalt-blue scout coat hem and hair ripple steadily in the upward golden draft while shimmering golden light motes rise smoothly inside the vertical sunbeam; sunlit white-marble plaza and blue sky stay clean and intact. Zero camera pullback, zero character turning or shrinking, zero exploding rocks or dust clouds."
+  },
+  {
+    "id": "IMG_091",
+    "lens": "24mm wide angle establishing framing",
+    "action_layer": "Sweeping panoramic view across the sunlit white-stone guild towers, luminous cyan spawn arches, and gleaming marble expanse of the arrival plaza as a monumental translucent golden holographic sky-screen blazes majestically across the wide cerulean heavens above the vertical golden sky-pillar, while natural-tall-adult-scale sunlit adventurers across the plaza gaze skyward in stunned awe, zero physical books.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Very slow subtle horizontal pan across the sunlit arrival plaza. Tiny plaza adventurers shift subtly while glowing cyan spawn arches shimmer gently, golden light motes float softly upward along the distant sky-pillar, and white clouds drift slowly across the bright blue sky. Keep the translucent golden GLOBAL ANNOUNCEMENT banner and all its text 100% steady, readable, and in place; zero storm clouds, zero lightning bolts, zero vanishing text.",
+    "vr_overlay": {
+      "banner": "GLOBAL ANNOUNCEMENT: ANONYMOUS PLAYER CLAIMED THE ONE-AND-ONLY AWAKENING STONE!"
+    }
+  },
+  {
+    "id": "IMG_092",
+    "lens": "50mm tight single-character framing",
+    "action_layer": "@{System Fairy Pip} hovering dynamically center-frame against the blazing golden sunlit sky and towering white guild spires, translucent pale-gold filigree wings spread radiant and wide while tiny hands cup proudly near her smiling face amid drifting golden holographic light sparks.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Lively gentle bobbing motion as luminous filigree wings shimmer brilliantly and sparkling golden broadcast embers drift across the azure sky.",
+    "vr_overlay": {
+      "banner": "GLOBAL ANNOUNCEMENT: ANONYMOUS PLAYER CLAIMED THE ONE-AND-ONLY AWAKENING STONE!"
+    }
+  },
+  {
+    "id": "IMG_093",
+    "lens": "35mm low-angle heroic two-shot framing",
+    "action_layer": "On the left, @{Grant Hollis (VR)} stands steady on the sunlit white-stone plaza with radiant golden wind sweeping his cobalt-blue scout coat tails dramatically behind him; hovering high to his right, @{System Fairy Pip} tilts her silver-white head upward toward the blazing golden sky overhead.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Slow heroic upward push as golden plaza gusts billow his cobalt scout coat and shimmering light motes sweep past fluttering fairy wings.",
+    "vr_overlay": {
+      "banner": "GLOBAL ANNOUNCEMENT: ANONYMOUS PLAYER CLAIMED THE ONE-AND-ONLY AWAKENING STONE!"
+    }
+  },
+  {
+    "id": "IMG_094",
+    "lens": "24mm wide angle establishing framing",
+    "action_layer": "Wide sunlit eye-level vista across the expansive pale-marble cobblestones lined with glowing cyan spawn arches and white-stone guild halls, where natural-tall-adult-scale sunlit adventurers raise open hands to shield their eyes while gazing upward in silent awe toward the blinding golden sky-pillar and radiant translucent holographic sky-screen blazing across the cerulean sky, zero physical books.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Slow cinematic wide dolly across the sunlit plaza as golden sky-light washes over gleaming cobblestones and sunlit banners ripple brightly overhead.",
+    "vr_overlay": {
+      "banner": "GLOBAL ANNOUNCEMENT: ANONYMOUS PLAYER CLAIMED THE ONE-AND-ONLY AWAKENING STONE!"
+    }
+  },
+  {
+    "id": "IMG_095",
+    "lens": "85mm tight close-up portrait framing",
+    "action_layer": "Intimate sunlit close-up of @{Grant Hollis (VR)} gazing calmly forward beneath warm overhead golden sky-light, crisp silver-streaked slate-black hair framing sharp unreadable pale-amber eyes and composed anonymous avatar features with zero floating nameplates above his head.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Subtle slow portrait push-in as warm golden skylight glints across his calm pale-amber eyes and silver-streaked hair shifts softly."
+  },
+  {
+    "id": "IMG_096",
+    "lens": "50mm close-up macro product still-life framing",
+    "action_layer": "Solitary rough-cut dark-slate octahedral @{One-and-Only Awakening Stone} resting centered in midair inside a narrowing vertical beam of radiant golden sky-light above blurred sunlit pale-marble plaza architecture, blinding pale-gold runic fracture seams pulsing brilliantly from its crystalline core amid swirling golden dust motes, zero humans, zero warriors, zero hands, zero characters.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Smooth slow macro push-in as the solitary octahedral dark-slate stone hovers in place with a gentle 15-degree slow rotation, its pale-gold carved runic cracks pulsing softly while tiny golden dust motes drift upward through the bright sunbeam. Strictly preserve the bright sunlit white-marble plaza columns and cerulean sky behind it; zero darkening background, zero black void, zero fire rings."
+  }
+]

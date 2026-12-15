@@ -74,13 +74,19 @@
           "phrase": "standing completely still mid-stride gazing coldly forward while releasing faint golden aura"
         },
         "combat_ready": {
-          "phrase": "poised upright in balanced martial readiness with bare hands raised"
+          "phrase": "alert with both arms and open hands free outside pockets"
         },
         "pinching_bell_clapper": {
           "phrase": "stepping inside close range and pinching the silver bell clapper dead still between two fingers of right hand"
         },
         "ascending_stairway": {
           "phrase": "striding steadily upward along the floating white-marble steps"
+        },
+        "kneeling_verdict_crush": {
+          "phrase": "forced down onto one knee on cracked white marble with both scarred palms bracing against crushing downward silver pressure"
+        },
+        "stratum_nine_ascendant": {
+          "phrase": "standing tall and unbowed amidst swirling pale-silver and golden-white Dao starlight with calm focused obsidian gaze"
         }
       },
       "attire_damage": {
@@ -99,6 +105,24 @@
           "strip_patterns": [
             "clean oversized charcoal-black streetwear pullover hoodie with sleeves covering wrists"
           ]
+        },
+        "widened_torn_left_sleeve_slashed_right_forearm_crimson_cuff_cheek_cut": {
+          "dna_append": "wearer's own widened torn left charcoal hoodie sleeve, slashed crimson-streaked right forearm, intact right sleeve with crimson-stained right cuff, thin left cheek cut"
+        },
+        "burned_slashed_right_forearm_torn_left_sleeve_cheek_cut": {
+          "dna_append": "wearer's own widened torn left charcoal hoodie sleeve, scorched slashed right forearm, crimson-stained right cuff, thin left cheek cut"
+        },
+        "scorched_right_forearm_torn_left_sleeve_cheek_cut": {
+          "dna_append": "wearer's own widened torn left charcoal hoodie sleeve, scorched slashed right forearm, crimson-stained right cuff, thin left cheek cut"
+        },
+        "torn_both_cuffs_bruised_shoulder_cheek_cut": {
+          "dna_append": "wearer's own ragged torn left charcoal hoodie sleeve with scuffed bruised left shoulder, scorched slashed right forearm with frayed crimson-stained right cuff, thin left cheek cut"
+        },
+        "shredded_hoodie_hem_bleeding_ribs_cheek_cut": {
+          "dna_append": "wearer's own ragged torn left charcoal hoodie sleeve with shredded left hoodie torso hem revealing dark inner fabric, scorched slashed right forearm with frayed crimson-stained right cuff, thin left cheek cut"
+        },
+        "shredded_ninth_stratum_battle": {
+          "dna_append": "wearer's own ragged torn left charcoal hoodie sleeve and shredded left hoodie torso hem revealing dark inner fabric, torn left collar seam with bruised shoulder, scorched slashed right forearm with frayed crimson-stained right cuff, crimson-streaked left cheek cut"
         }
       }
     },
@@ -116,11 +140,16 @@
       "EP10",
       "EP22",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29",
+      "EP30"
     ],
     "scene_anchor": "20-year-old student in oversized charcoal-black hoodie, dark utility trousers, white sneakers",
     "name": "Lu Chen",
-    "flowName": "Lu Chen"
+    "flowName": "Lu Chen",
+    "combat_silhouette_dna": "20-year-old East Asian male student, messy raven-black hair, obsidian eyes, oversized charcoal-black hoodie, dark utility trousers, white sneakers"
   },
   "wang_bao": {
     "id": "wang_bao",
@@ -132,7 +161,7 @@
     ],
     "status": "approved",
     "age_class": "adult",
-    "dna": "20-year-old chubby East Asian male university student, round friendly face, messy spiky dark hair, expressive panicked dark eyes",
+    "dna": "20-year-old stout chubby heavyset East Asian male university student, round friendly face with double chin, broad plump stout build, messy spiky dark hair, expressive panicked dark eyes",
     "default_outfit": "red_gaming_tee",
     "outfits": {
       "red_gaming_tee": "signature red graphic gaming t-shirt, beige cargo shorts, sneakers",
@@ -158,6 +187,14 @@
         },
         "standing_stunned": {
           "phrase": "standing frozen with dropped jaw and wide terrified eyes"
+        },
+        "standing_relieved": {
+          "phrase": "standing relaxed with shoulders dropped and relieved expression"
+        }
+      },
+      "attire_damage": {
+        "dusty_scuffed_red_tee": {
+          "dna_append": "dust-streaked torn left shoulder seam on plain red t-shirt, intact right sleeve, scraped forearms"
         }
       }
     },
@@ -175,10 +212,15 @@
       "EP10",
       "EP22",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29",
+      "EP30"
     ],
     "name": "Wang Bao",
-    "flowName": "Wang Bao"
+    "flowName": "Wang Bao",
+    "combat_silhouette_dna": "stout chubby heavyset man, round double-chin face, broad plump frame, messy spiky dark hair, plain matte crimson t-shirt, beige cargo shorts"
   },
   "gu_tianyu": {
     "id": "gu_tianyu",
@@ -240,19 +282,27 @@
     "state_lexicon": {
       "posture": {
         "standing_aloof": {
-          "phrase": "standing aloof with frost mist in palm"
+          "phrase": "standing aloof with pale cyan frost vapor in palm"
         },
         "lotus_channelling": {
-          "phrase": "posing gracefully while channelling shimmering cyan frost mist"
+          "phrase": "posing gracefully while channelling shimmering pale cyan frost vapor"
         },
         "observing_sky": {
           "phrase": "standing composed on overpass railing gazing upward at dark crimson rift clouds"
         },
         "kneeling": {
-          "phrase": "dropping gracefully onto one knee on stone pavement with frost mist swirling"
+          "phrase": "dropping gracefully onto one knee on stone pavement with pale cyan frost vapor swirling"
         },
         "observing_sky_plaza": {
           "phrase": "standing poised on fissured stone pavement in bright daylight gazing calmly skyward"
+        },
+        "standing_relieved": {
+          "phrase": "standing composed on cracked plaza pavement exhaling softly in relief"
+        }
+      },
+      "attire_damage": {
+        "frost_cracked_trench_hem": {
+          "dna_append": "frost-singed torn left hem on white designer trench coat, intact right coat lapel, pale strained expression with thin crimson trace at lip"
         }
       }
     },
@@ -270,11 +320,16 @@
       "EP10",
       "EP22",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29",
+      "EP30"
     ],
     "scene_anchor": "21-year-old woman with long flowing silk-black hair with frosted silver tips, ice-blue eyes, white designer trench coat over pale cyan dress",
     "name": "Jiang Qingxue",
-    "flowName": "Jiang Qingxue"
+    "flowName": "Jiang Qingxue",
+    "combat_silhouette_dna": "21-year-old woman, long silver-tipped black hair, ice-blue eyes, white trench coat over pale cyan silk dress"
   },
   "han_feng": {
     "id": "han_feng",
@@ -324,6 +379,12 @@
           "contradicts": [
             "glowing tactical talisman"
           ]
+        },
+        "standing_relieved": {
+          "phrase": "standing steady beside command display with shoulders relaxed in relief",
+          "contradicts": [
+            "glowing tactical talisman"
+          ]
         }
       }
     },
@@ -341,11 +402,16 @@
       "EP10",
       "EP22",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29",
+      "EP30"
     ],
     "scene_anchor": "42-year-old commander with short grizzled dark hair, left-cheek scar, olive-drab trench coat over black armored vest, fingerless tactical gloves",
     "name": "Commander Han Feng",
-    "flowName": "Commander Han Feng"
+    "flowName": "Commander Han Feng",
+    "combat_silhouette_dna": "42-year-old man, short grizzled dark hair, left cheek scar, dark olive-drab tactical trench coat"
   },
   "ye_xingchen": {
     "id": "ye_xingchen",
@@ -376,12 +442,17 @@
         },
         "stunned_recoil": {
           "phrase": "stepping back stiffly in cold disbelief with widened golden eyes"
+        },
+        "standing_relieved": {
+          "phrase": "standing upright with lowered guard and composed relief"
         }
       },
       "attire_damage": {
         "torn_left_shoulder_bleeding": {
-          "dna_append": "torn jagged left combat jacket shoulder with crimson cut, intact right sleeve",
-          "strip_patterns": []
+          "dna_append": "both arms fully intact, torn fabric scuff on left suit shoulder with dark crimson sleeve stain, intact right sleeve"
+        },
+        "torn_left_shoulder_bleeding_severe": {
+          "dna_append": "wearer's own wide torn crimson-stained left coat shoulder, intact right shoulder"
         }
       }
     },
@@ -396,11 +467,15 @@
       "EP09",
       "EP10",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP29",
+      "EP30"
     ],
     "scene_anchor": "28-year-old aristocrat with long waist-length jet-black hair with silver streaks, golden eyes, charcoal bespoke three-piece suit",
     "name": "Ye Xingchen",
-    "flowName": "Ye Xingchen"
+    "flowName": "Ye Xingchen",
+    "combat_silhouette_dna": "28-year-old man, long silver-streaked dark hair, golden eyes, tailored charcoal three-piece suit, violet starlight halo"
   },
   "asura_blood_sovereign": {
     "id": "asura_blood_sovereign",
@@ -779,7 +854,10 @@
       "EP10",
       "EP22",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29"
     ],
     "name": "Heavenly Dao Simulator Interface",
     "flowName": "Heavenly Dao Simulator Interface"
@@ -806,7 +884,8 @@
       "EP02",
       "EP03",
       "EP04",
-      "EP10"
+      "EP10",
+      "EP30"
     ],
     "name": "Heaven-Earth Golden Stele",
     "flowName": "Heaven-Earth Golden Stele"
@@ -1415,7 +1494,7 @@
     ],
     "status": "approved",
     "age_class": "non_living",
-    "dna": "straight dark gunmetal-silver steel double-edged tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard",
+    "dna": "straight dark gunmetal-silver steel single-pointed tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard",
     "dna_prompt_anchor": "straight dark gunmetal-silver steel double-edged tactical longsword, matte black ribbed grip, silver pommel, angular brass-collar guard, charcoal scabbard",
     "lifecycle": [
       "equipped",
@@ -1464,6 +1543,9 @@
         },
         "tense_observation": {
           "phrase": "standing rigidly silent with fists clenched in shock"
+        },
+        "standing_relieved": {
+          "phrase": "standing steady beside war-room console with lowered fists and relieved gaze"
         }
       }
     },
@@ -1474,7 +1556,11 @@
       "EP09",
       "EP10",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29",
+      "EP30"
     ],
     "scene_anchor": "48-year-old commander with short silver-streaked black hair, dark charcoal-navy double-breasted trench coat with gold epaulettes",
     "flowName": "Marshal Lei Gang"
@@ -1506,7 +1592,7 @@
           "phrase": "balanced empty-handed martial stance with faint golden wind aura around shoulders"
         },
         "airborne_assault": {
-          "phrase": "lunging forward through swirling azure wind aura with bare fists raised"
+          "phrase": "lunging forward through swirling pale-cyan wind aura with bare fists raised"
         },
         "reeling_shocked": {
           "phrase": "staggering backward across cracked asphalt clutching bruised ribs in awe"
@@ -1524,10 +1610,15 @@
       "EP10",
       "EP22",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29",
+      "EP30"
     ],
     "scene_anchor": "45-year-old clean-shaven grandmaster with long silver-white low ponytail, midnight-navy gold-trim duster over black zip-turtleneck",
-    "flowName": "Grandmaster Shen"
+    "flowName": "Grandmaster Shen",
+    "combat_silhouette_dna": "45-year-old man, silver-white low ponytail, amber eyes, deep-navy tailored martial duster coat with gold lapels"
   },
   "aegis_hover_tank": {
     "id": "aegis_hover_tank",
@@ -1651,7 +1742,8 @@
       "EP08",
       "EP09",
       "EP10",
-      "EP24"
+      "EP24",
+      "EP27"
     ],
     "flowName": "Defense Council War Room"
   },
@@ -1753,7 +1845,8 @@
     "plate": "51_Location_Starfall_Penthouse_Daylight.jpg",
     "episodes": [
       "EP10",
-      "EP24"
+      "EP24",
+      "EP27"
     ],
     "flowName": "Starfall Penthouse Suite Daylight"
   },
@@ -1774,7 +1867,8 @@
     "episodes": [
       "EP10",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27"
     ],
     "flowName": "Jiangnan Transit Plaza Morning"
   },
@@ -1804,7 +1898,8 @@
     "default_lifecycle": "active",
     "plate": "53_Prop_Starfall_Telemetry_Relay_Core.jpg",
     "episodes": [
-      "EP11"
+      "EP11",
+      "EP27"
     ],
     "scene_anchor": "tall octagonal matte obsidian-black telemetry monolith with brushed-gold gimbal rings and violet prism",
     "flowName": "Starfall Telemetry Relay Core"
@@ -2417,7 +2512,9 @@
       "EP21",
       "EP22",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP28",
+      "EP29"
     ]
   },
   "ascension_summons_token": {
@@ -2443,7 +2540,8 @@
     "visual_dna": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
     "lifecycle": [
       "active",
-      "dormant"
+      "dormant",
+      "shattered"
     ],
     "default_lifecycle": "active",
     "plate": "71_Prop_Ascension_Summons_Token.jpg",
@@ -2451,7 +2549,11 @@
       "EP21",
       "EP22",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29",
+      "EP30"
     ],
     "state_lexicon": {
       "attire_damage": {
@@ -2459,6 +2561,11 @@
           "dna_append": "hairline diagonal fracture crack across the white-jade face with faint silver-white light leaking from the fissure",
           "strip_patterns": []
         }
+      },
+      "shattered": {
+        "dna_append": "white-jade tablet shattering cleanly into drifting luminous silver-white shards and nine starlight sparks",
+        "strip_patterns": [],
+        "forbidden_terms": []
       }
     }
   },
@@ -2484,12 +2591,18 @@
     "visual_dna": "single small white-jade hand bell with flared rim, slender brushed-silver handle capped by a tiny silver halo ring, engraved band of fine geometric balance-scale glyphs around its waist, visible silver clapper",
     "lifecycle": [
       "active",
-      "silenced"
+      "silenced",
+      "reversed"
     ],
     "default_lifecycle": "active",
     "state_lexicon": {
       "silenced": {
         "dna_append": "silver clapper pinched still between two fingers, bell motionless",
+        "strip_patterns": [],
+        "forbidden_terms": []
+      },
+      "reversed": {
+        "dna_append": "white-jade hand bell ringing outward in bright concentric silver shockwaves aimed away from wielder",
         "strip_patterns": [],
         "forbidden_terms": []
       }
@@ -2499,7 +2612,8 @@
       "EP21",
       "EP22",
       "EP23",
-      "EP24"
+      "EP24",
+      "EP30"
     ]
   },
   "white_marble_ascension_stairway": {
@@ -2530,7 +2644,11 @@
     "plate": "73_Prop_White_Marble_Ascension_Stairway.jpg",
     "episodes": [
       "EP21",
-      "EP24"
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29",
+      "EP30"
     ]
   },
   "sky_ascension_tribunal": {
@@ -2616,18 +2734,27 @@
           "phrase": "standing upright with calm poised balance and flowing sheer azure sleeves resting at sides"
         },
         "combat_stance": {
-          "phrase": "stepping lightly into a fluid martial palm stance with sheer azure sleeves sweeping behind wrists"
+          "phrase": "stepping lightly into a poised flowing-palm posture with sheer azure sleeves sweeping behind wrists"
         },
         "kneeling_winded": {
           "phrase": "dropped onto one knee on the white-marble floor with one hand steadying against the stone"
+        }
+      },
+      "attire_damage": {
+        "frayed_azure_sleeve_bruised": {
+          "dna_append": "frayed torn left sheer azure water-silk forearm sleeve, intact right azure sleeve, faint cheek bruise"
         }
       }
     },
     "plate": "76_Rival_Mu_Liuli.jpg",
     "episodes": [
       "EP22",
-      "EP23"
-    ]
+      "EP23",
+      "EP27",
+      "EP28",
+      "EP29"
+    ],
+    "combat_silhouette_dna": "sleek female cultivator with waist-length deep-indigo high half-up ponytail, cerulean eyes, sleeveless deep-azure high-collared martial tunic, sheer azure water-silk forearm sleeves, dark-navy split skirt, dark-blue martial boots"
   },
   "zhan_kuo": {
     "id": "zhan_kuo",
@@ -2659,18 +2786,27 @@
           "phrase": "standing wide-stanced with heavy wrapped fists clenched at sides and fierce confident grin"
         },
         "charging_strike": {
-          "phrase": "lunging forward low with heavy wrapped right fist cocked back for a thunderous strike"
+          "phrase": "striding forward low with heavy wrapped right fist drawn back for a thunderous strike"
         },
         "knocked_back": {
           "phrase": "skidding backward across the white-marble floor in a low braced crouch"
+        }
+      },
+      "attire_damage": {
+        "cracked_shoulder_plate_bruised": {
+          "dna_append": "cracked dented left gunmetal shoulder plate, intact right shoulder plate, scuffed charcoal cloth wrist bindings"
         }
       }
     },
     "plate": "77_Rival_Zhan_Kuo.jpg",
     "episodes": [
       "EP22",
-      "EP23"
-    ]
+      "EP23",
+      "EP27",
+      "EP28",
+      "EP29"
+    ],
+    "combat_silhouette_dna": "towering broad-shouldered male brawler with spiky charcoal hair, amber-gold eyes, bronze-iron forearms, sleeveless dark-iron martial vest with riveted gunmetal shoulder plates, charcoal cloth wrist bindings, slate-grey combat trousers"
   },
   "samsara_reset_pylon": {
     "id": "samsara_reset_pylon",
@@ -2696,8 +2832,24 @@
     "episodes": [
       "EP22",
       "EP23",
-      "EP24"
-    ]
+      "EP24",
+      "EP27",
+      "EP28",
+      "EP29",
+      "EP30"
+    ],
+    "lifecycle": [
+      "active",
+      "cracked",
+      "shattered"
+    ],
+    "state_lexicon": {
+      "shattered": {
+        "dna_append": "crumbling into harmless rising plumes of fine white-marble dust and fading pale-silver sparks above fissured asphalt",
+        "strip_patterns": [],
+        "forbidden_terms": []
+      }
+    }
   },
   "sky_tribunal_floor_one": {
     "id": "sky_tribunal_floor_one",
@@ -2848,8 +3000,31 @@
     },
     "plate": "83_Chief_Justice_Yuan_Heng.jpg",
     "episodes": [
-      "EP25"
-    ]
+      "EP25",
+      "EP29",
+      "EP30"
+    ],
+    "state_lexicon": {
+      "attire_damage": {
+        "torn_right_judicial_sleeve": {
+          "dna_append": "jagged torn right white-and-slate-silver judicial coat sleeve from prior tribunal combat, intact left judicial sleeve, zero gold"
+        },
+        "shattered_judicial_coat_kneeling": {
+          "dna_append": "jagged torn right white-and-slate-silver judicial coat sleeve from prior tribunal combat, split silver chest trim and fractured left coat lapel, crimson trace at lip, intact left judicial sleeve, zero gold"
+        }
+      },
+      "posture": {
+        "judicial_command": {
+          "phrase": "poised with austere authority, intact left hand raised projecting crisp silver geometric verdict rings"
+        },
+        "combat_strike": {
+          "phrase": "driving an open palm forward in a sweeping Ninth-Stratum silver judicial shockwave"
+        },
+        "kneeling_defeated": {
+          "phrase": "collapsed onto both knees on shattered white-marble floor tiles with head bowed and hands braced against broken stone"
+        }
+      }
+    }
   },
   "sky_tribunal_floor_four": {
     "id": "sky_tribunal_floor_four",
@@ -2874,6 +3049,787 @@
     "plate": "84_Location_Tribunal_Floor_Four_Court.jpg",
     "episodes": [
       "EP25"
+    ]
+  },
+  "sky_tribunal_floor_five": {
+    "id": "sky_tribunal_floor_five",
+    "name": "Tribunal Floor Five Hall",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tribunal Floor Five Hall}",
+    "flowName": "Tribunal Floor Five Hall",
+    "aliases": [
+      "Tribunal Floor Five Hall",
+      "sky.tribunal_floor_five",
+      "Floor Five Hall",
+      "Floor Five"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Floor Five Hall of Unbound Enforcement inside the Higher-Dimension Ascension Tribunal where Equal Footing is stripped.",
+    "description": "Long rectangular white-marble judicial execution hall on Floor Five of the Higher-Dimension Ascension Tribunal with brushed-silver floor lanes and flanking marble buttress piers.",
+    "dna": "strict human eye-level ground perspective inside the spacious Tribunal Floor Five Hall, wide open polished white-marble floor inlaid with brushed-silver geometric boundary lanes filling the bottom half of the frame, flanking massive rectangular white-marble buttress piers carved with vertical slate-silver slit channels leading toward a stepped octagonal slate-silver enforcement platform at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "visual_dna": "strict human eye-level ground perspective inside the spacious Tribunal Floor Five Hall, wide open polished white-marble floor inlaid with brushed-silver geometric boundary lanes filling the bottom half of the frame, flanking massive rectangular white-marble buttress piers carved with vertical slate-silver slit channels leading toward a stepped octagonal slate-silver enforcement platform at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "dna_prompt_anchor": "@{Tribunal Floor Five Hall}, strict human eye-level ground perspective inside the spacious Tribunal Floor Five Hall, wide open polished white-marble floor inlaid with brushed-silver geometric boundary lanes filling the bottom half of the frame, flanking massive rectangular white-marble buttress piers carved with vertical slate-silver slit channels leading toward a stepped octagonal slate-silver enforcement platform at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "scene_anchor": "eye-level white-marble enforcement hall with brushed-silver floor lanes, marble buttress piers, starlight mist",
+    "lighting": "daylight-white",
+    "forbidden": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "gold trim",
+      "bird's-eye view",
+      "aerial view",
+      "top-down view",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "plate": "85_Location_Tribunal_Floor_Five_Hall.jpg",
+    "hasPlate": true,
+    "episodes": [
+      "EP26"
+    ]
+  },
+  "tribunal_executioner_qiu_zheng": {
+    "id": "tribunal_executioner_qiu_zheng",
+    "name": "Tribunal Executioner Qiu Zheng",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 38,
+    "token": "@{Tribunal Executioner Qiu Zheng}",
+    "flowName": "Tribunal Executioner Qiu Zheng",
+    "aliases": [
+      "Tribunal Executioner Qiu Zheng",
+      "Executioner Qiu Zheng",
+      "Qiu Zheng",
+      "High Executioner"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "role": "Tier III — Stratum 5 Tribunal High Executioner presiding over Floor Five without Equal Footing dampening.",
+    "description": "Tier III Stratum 5 Tribunal High Executioner enforcing Floor Five without Equal Footing restraint.",
+    "dna": "38-year-old towering broad-shouldered East Asian male enforcer, sharp angular jawline, waist-length braided charcoal-silver hair bound by a plain brushed-silver clasp, cold ice-white eyes with faint silver vertical slit reflections, severe ruthless expression",
+    "visual_dna": "38-year-old towering broad-shouldered East Asian male enforcer, sharp angular jawline, waist-length braided charcoal-silver hair bound by a plain brushed-silver clasp, cold ice-white eyes with faint silver vertical slit reflections, severe ruthless expression, heavy sleeveless slate-grey and pearl-white layered tribunal war-tunic over fitted dark-slate long sleeves, broad angular brushed-silver shoulder pauldrons etched with five vertical Stratum notches, wide slate-silver chest harness, pleated charcoal-white martial waist-wrap, dark-slate combat trousers, silver-trimmed white leather combat boots, five-segmented semi-circular silver halo arc floating behind shoulders, zero gold, zero crowns",
+    "dna_prompt_anchor": "@{Tribunal Executioner Qiu Zheng}, 38-year-old towering broad-shouldered East Asian male enforcer, sharp angular jawline, waist-length braided charcoal-silver hair bound by a plain brushed-silver clasp, cold ice-white eyes with faint silver vertical slit reflections, severe ruthless expression, heavy sleeveless slate-grey and pearl-white layered tribunal war-tunic over fitted dark-slate long sleeves, broad angular brushed-silver shoulder pauldrons etched with five vertical Stratum notches, wide slate-silver chest harness, pleated charcoal-white martial waist-wrap, dark-slate combat trousers, silver-trimmed white leather combat boots, five-segmented semi-circular silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "combat_silhouette_dna": "38-year-old towering male, braided charcoal-silver hair, cold ice-white eyes, sleeveless slate-grey and white tribunal war-tunic over dark-slate sleeves, brushed-silver shoulder pauldrons, slate-silver chest harness, five-segment silver halo arc",
+    "default_outfit": "executioner_plate",
+    "outfits": {
+      "executioner_plate": "heavy sleeveless slate-grey and pearl-white layered tribunal war-tunic over fitted dark-slate long sleeves, broad angular brushed-silver shoulder pauldrons etched with five vertical Stratum notches, wide slate-silver chest harness, pleated charcoal-white martial waist-wrap, dark-slate combat trousers, silver-trimmed white leather combat boots, five-segmented semi-circular silver halo arc floating behind shoulders"
+    },
+    "default_state": {
+      "posture": "standing_imperious"
+    },
+    "state_lexicon": {
+      "posture": {
+        "standing_imperious": {
+          "phrase": "standing broad-stanced atop the octagonal enforcement platform with ruthless cold gaze"
+        },
+        "halberd_ready": {
+          "phrase": "stepping forward in balanced polearm readiness with broad shoulders squared"
+        },
+        "kneeling_cracked": {
+          "phrase": "dropped onto one knee beside the fractured pedestal with narrowed ice-white eyes"
+        }
+      },
+      "attire_damage": {
+        "cracked_chest_harness_halo": {
+          "dna_append": "cracked slate-silver chest harness, chipped left pauldron, intact right pauldron"
+        }
+      }
+    },
+    "plate": "86_Antagonist_Tribunal_Executioner_Qiu_Zheng.jpg",
+    "hasPlate": true,
+    "episodes": [
+      "EP26"
+    ]
+  },
+  "silver_verdict_halberd": {
+    "id": "silver_verdict_halberd",
+    "name": "Silver Verdict Halberd",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "tribunal_executioner_qiu_zheng",
+    "token": "@{Silver Verdict Halberd}",
+    "flowName": "Silver Verdict Halberd",
+    "aliases": [
+      "Silver Verdict Halberd",
+      "Verdict Halberd"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Signature two-handed Stratum-5 execution polearm wielded by Tribunal Executioner Qiu Zheng on Floor Five.",
+    "description": "Two-handed brushed-silver and white-jade tribunal execution halberd wielded by Tribunal Executioner Qiu Zheng.",
+    "dna": "single tall two-handed brushed-silver and white-jade tribunal halberd, sleek single-pointed crescent silver-steel axe blade paired with a vertical white-jade spine and slender spear finial, long fluted slate-silver hexagonal shaft wrapped with dark-grey cord grip, faceted silver pommel spike, isolated on clean neutral studio background",
+    "visual_dna": "single tall two-handed brushed-silver and white-jade tribunal halberd, sleek single-pointed crescent silver-steel axe blade paired with a vertical white-jade spine and slender spear finial, long fluted slate-silver hexagonal shaft wrapped with dark-grey cord grip, faceted silver pommel spike, isolated on clean neutral studio background",
+    "dna_prompt_anchor": "@{Silver Verdict Halberd}, single tall two-handed brushed-silver and white-jade tribunal halberd, sleek single-pointed crescent silver-steel axe blade paired with a vertical white-jade spine and slender spear finial, long fluted slate-silver hexagonal shaft wrapped with dark-grey cord grip, faceted silver pommel spike, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "scene_anchor": "tall two-handed brushed-silver and white-jade halberd with crescent axe head and fluted slate shaft",
+    "negative_guard": "zero hands, zero humans, zero warriors, zero gold trim, zero double-headed blades, zero multiple weapons, zero turnaround sheets, zero text",
+    "lifecycle": [
+      "equipped",
+      "destroyed"
+    ],
+    "default_lifecycle": "equipped",
+    "plate": "87_Weapon_Silver_Verdict_Halberd.jpg",
+    "hasPlate": true,
+    "episodes": [
+      "EP26"
+    ]
+  },
+  "nine_ring_grand_seal_pedestal": {
+    "id": "nine_ring_grand_seal_pedestal",
+    "name": "Nine-Ring Grand Seal Pedestal",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "owner": null,
+    "token": "@{Nine-Ring Grand Seal Pedestal}",
+    "flowName": "Nine-Ring Grand Seal Pedestal",
+    "aliases": [
+      "Nine-Ring Grand Seal Pedestal",
+      "Grand Seal Pedestal"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Stationary Floor Five judicial anchor enforcing the Nine-Ring Grand Seal suppression field and funnelling Blue Star's drained vitality upward past Floor Nine.",
+    "description": "Broad octagonal white-marble and slate-silver Floor Five pedestal suspending nine rotating brushed-silver sealing rings.",
+    "dna": "single broad waist-height octagonal stepped white-marble and slate-silver judicial pedestal inlaid with pale-silver circuit lines, suspending nine interlocking concentric brushed-silver sealing rings rotating quietly around a small floating translucent silver-white sphere, isolated on clean neutral studio background",
+    "visual_dna": "single broad waist-height octagonal stepped white-marble and slate-silver judicial pedestal inlaid with pale-silver circuit lines, suspending nine interlocking concentric brushed-silver sealing rings rotating quietly around a small floating translucent silver-white sphere, isolated on clean neutral studio background",
+    "dna_prompt_anchor": "@{Nine-Ring Grand Seal Pedestal}, single broad waist-height octagonal stepped white-marble and slate-silver judicial pedestal inlaid with pale-silver circuit lines, suspending nine interlocking concentric brushed-silver sealing rings rotating quietly around a small floating translucent silver-white sphere, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "scene_anchor": "octagonal white-marble and slate-silver judicial pedestal suspending nine concentric brushed-silver sealing rings",
+    "negative_guard": "zero humans, zero hands, zero swords, zero gold trim, zero multiple pedestals, zero text",
+    "lifecycle": [
+      "active",
+      "damaged"
+    ],
+    "default_lifecycle": "active",
+    "state_lexicon": {
+      "damaged": {
+        "dna_append": "broken outermost brushed-silver sealing ring lying cracked beside the scorched octagonal marble pedestal with silver light leaking upward",
+        "strip_patterns": [
+          "rotating quietly"
+        ]
+      }
+    },
+    "plate": "88_Prop_Nine_Ring_Grand_Seal_Pedestal.jpg",
+    "hasPlate": true,
+    "episodes": [
+      "EP26"
+    ]
+  },
+  "sky_tribunal_floor_six": {
+    "id": "sky_tribunal_floor_six",
+    "name": "Tribunal Floor Six Archive",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tribunal Floor Six Archive}",
+    "flowName": "Tribunal Floor Six Archive",
+    "aliases": [
+      "Tribunal Floor Six Archive",
+      "sky.tribunal_floor_six",
+      "Floor Six Archive",
+      "Star-Scale Archive",
+      "Floor Six"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Floor Six Star-Scale Archive inside the Higher-Dimension Ascension Tribunal housing confiscated lower-world ledgers and stasis containment columns.",
+    "description": "Mirror-walled white-marble archive chamber on Floor Six of the Higher-Dimension Ascension Tribunal lined with silver-framed mirror monoliths and stasis alcoves.",
+    "dna": "strict human eye-level ground perspective inside the spacious Tribunal Floor Six Archive, wide open polished white-marble floor inlaid with brushed-silver mirror-rail lanes filling the bottom half of the frame, flanking tall vertical silver-framed mirror monoliths and translucent silver stasis alcoves receding toward a raised circular silver archive dais at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "visual_dna": "strict human eye-level ground perspective inside the spacious Tribunal Floor Six Archive, wide open polished white-marble floor inlaid with brushed-silver mirror-rail lanes filling the bottom half of the frame, flanking tall vertical silver-framed mirror monoliths and translucent silver stasis alcoves receding toward a raised circular silver archive dais at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "dna_prompt_anchor": "@{Tribunal Floor Six Archive}, strict human eye-level ground perspective inside the spacious Tribunal Floor Six Archive, wide open polished white-marble floor inlaid with brushed-silver mirror-rail lanes filling the bottom half of the frame, flanking tall vertical silver-framed mirror monoliths and translucent silver stasis alcoves receding toward a raised circular silver archive dais at the far end, bright daylight-white illumination and pure white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "scene_anchor": "eye-level white-marble mirror archive hall with silver-framed mirror monoliths, brushed-silver floor lanes, starlight mist",
+    "lighting": "daylight-white",
+    "forbidden": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "gold trim",
+      "bird's-eye view",
+      "aerial view",
+      "top-down view",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "plate": "89_Location_Tribunal_Floor_Six_Archive.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP27"
+    ]
+  },
+  "archive_warden_bai_jing": {
+    "id": "archive_warden_bai_jing",
+    "name": "Archive Warden Bai Jing",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 34,
+    "token": "@{Archive Warden Bai Jing}",
+    "flowName": "Archive Warden Bai Jing",
+    "aliases": [
+      "Archive Warden Bai Jing",
+      "Warden Bai Jing",
+      "Bai Jing"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "role": "Tier III — Stratum 6 Twin Archive Warden guarding Floor Six Star-Scale Archive under the Double-Examiner Convergence Lock.",
+    "description": "Tier III Stratum 6 male Twin Archive Warden presiding over Floor Six Star-Scale Archive with synchronised mirror resonance.",
+    "dna": "34-year-old tall austere East Asian male archive warden, lean upright build, sharp narrow cheekbones, short side-parted snow-silver hair, cold pale-silver eyes with crisp concentric white halo rings, composed emotionless expression",
+    "visual_dna": "34-year-old tall austere East Asian male archive warden, lean upright build, sharp narrow cheekbones, short side-parted snow-silver hair, cold pale-silver eyes with crisp concentric white halo rings, composed emotionless expression, tailored pearl-white high-collared Tribunal archive long-coat with crisp brushed-silver vertical seam piping, structured dark-slate asymmetric shoulder capelet over left shoulder, wide brushed-silver wrist cuffs, slim slate-silver waist belt, charcoal-slate tailored trousers, silver-trimmed white leather boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+    "dna_prompt_anchor": "@{Archive Warden Bai Jing}, 34-year-old tall austere East Asian male archive warden, lean upright build, sharp narrow cheekbones, short side-parted snow-silver hair, cold pale-silver eyes with crisp concentric white halo rings, composed emotionless expression, tailored pearl-white high-collared Tribunal archive long-coat with crisp brushed-silver vertical seam piping, structured dark-slate asymmetric shoulder capelet over left shoulder, wide brushed-silver wrist cuffs, slim slate-silver waist belt, charcoal-slate tailored trousers, silver-trimmed white leather boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "outfits": {
+      "archive_robe": "tailored pearl-white high-collared Tribunal archive long-coat with crisp brushed-silver vertical seam piping, structured dark-slate asymmetric shoulder capelet over left shoulder, wide brushed-silver wrist cuffs, slim slate-silver waist belt, charcoal-slate tailored trousers, silver-trimmed white leather boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders"
+    },
+    "default_outfit": "archive_robe",
+    "state_lexicon": {
+      "posture": {
+        "standing_poised": {
+          "phrase": "standing upright beside the raised circular archive dais with cold impassive gaze"
+        },
+        "mirror_ready": {
+          "phrase": "pivoting in synchronised combat stance with narrow shoulders angled forward"
+        },
+        "kneeling_shattered": {
+          "phrase": "dropped onto one knee across cracked white marble with narrowed pale-silver eyes"
+        }
+      },
+      "attire_damage": {
+        "cracked_capelet_and_halo": {
+          "dna_append": "scorched torn dark-slate left shoulder capelet, intact pearl-white right sleeve, flickering cracked six-segment silver halo"
+        }
+      }
+    },
+    "plate": "90_Antagonist_Archive_Warden_Bai_Jing.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP27"
+    ]
+  },
+  "archive_warden_bai_lian": {
+    "id": "archive_warden_bai_lian",
+    "name": "Archive Warden Bai Lian",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 32,
+    "token": "@{Archive Warden Bai Lian}",
+    "flowName": "Archive Warden Bai Lian",
+    "aliases": [
+      "Archive Warden Bai Lian",
+      "Warden Bai Lian",
+      "Bai Lian"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "role": "Tier III — Stratum 6 Twin Archive Warden guarding Floor Six Star-Scale Archive under the Double-Examiner Convergence Lock.",
+    "description": "Tier III Stratum 6 female Twin Archive Warden coordinating synchronised mirror convergence across Floor Six.",
+    "dna": "32-year-old tall poised East Asian female archive warden, slender upright build, sharp angular brows, waist-length straight snow-silver hair gathered into a low brushed-silver clasp tail, cold pale-silver eyes with crisp concentric white halo rings, aloof unreadable expression",
+    "visual_dna": "32-year-old tall poised East Asian female archive warden, slender upright build, sharp angular brows, waist-length straight snow-silver hair gathered into a low brushed-silver clasp tail, cold pale-silver eyes with crisp concentric white halo rings, aloof unreadable expression, fitted pearl-white and slate-silver split-hem Tribunal archive coat over a dark-slate high-collared sleeveless inner tunic, symmetrical narrow brushed-silver shoulder tabs, long fitted white sleeves with brushed-silver forearm guards, dark-slate fitted martial trousers, silver-trimmed white soft-soled boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+    "dna_prompt_anchor": "@{Archive Warden Bai Lian}, 32-year-old tall poised East Asian female archive warden, slender upright build, sharp angular brows, waist-length straight snow-silver hair gathered into a low brushed-silver clasp tail, cold pale-silver eyes with crisp concentric white halo rings, aloof unreadable expression, fitted pearl-white and slate-silver split-hem Tribunal archive coat over a dark-slate high-collared sleeveless inner tunic, symmetrical narrow brushed-silver shoulder tabs, long fitted white sleeves with brushed-silver forearm guards, dark-slate fitted martial trousers, silver-trimmed white soft-soled boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "outfits": {
+      "archive_coat": "fitted pearl-white and slate-silver split-hem Tribunal archive coat over a dark-slate high-collared sleeveless inner tunic, symmetrical narrow brushed-silver shoulder tabs, long fitted white sleeves with brushed-silver forearm guards, dark-slate fitted martial trousers, silver-trimmed white soft-soled boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders"
+    },
+    "default_outfit": "archive_coat",
+    "state_lexicon": {
+      "posture": {
+        "standing_poised": {
+          "phrase": "standing calmly beside the mirror monolith lane with aloof silver stare"
+        },
+        "mirror_ready": {
+          "phrase": "gliding forward in synchronised flanking stance with poised precision"
+        },
+        "kneeling_shattered": {
+          "phrase": "braced on one knee on fractured marble tiles with parted pale-silver gaze"
+        }
+      },
+      "attire_damage": {
+        "scorched_right_sleeve_and_halo": {
+          "dna_append": "scorched torn pearl-white right sleeve cuff, intact left sleeve, flickering cracked six-segment silver halo"
+        }
+      }
+    },
+    "plate": "91_Antagonist_Archive_Warden_Bai_Lian.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP27"
+    ]
+  },
+  "archive_resonance_mirror": {
+    "id": "archive_resonance_mirror",
+    "name": "Archive Resonance Mirror",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "archive_warden_bai_jing",
+    "token": "@{Archive Resonance Mirror}",
+    "flowName": "Archive Resonance Mirror",
+    "aliases": [
+      "Archive Resonance Mirror",
+      "Resonance Mirror"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Handheld octagonal Stratum-6 tribunal resonance mirror wielded by the Twin Archive Wardens to project convergence locks.",
+    "description": "Octagonal handheld brushed-silver and polished white-mirror tribunal focus plate.",
+    "dna": "single octagonal handheld brushed-silver and polished white-mirror tribunal focus plate, bevelled slate-silver frame etched with fine geometric constellation notches, smooth silver-white reflective crystal face, short wrapped dark-slate rear grip bar, isolated on clean neutral studio background",
+    "visual_dna": "single octagonal handheld brushed-silver and polished white-mirror tribunal focus plate, bevelled slate-silver frame etched with fine geometric constellation notches, smooth silver-white reflective crystal face, short wrapped dark-slate rear grip bar, isolated on clean neutral studio background",
+    "dna_prompt_anchor": "@{Archive Resonance Mirror}, single octagonal handheld brushed-silver and polished white-mirror tribunal focus plate, bevelled slate-silver frame etched with fine geometric constellation notches, smooth silver-white reflective crystal face, short wrapped dark-slate rear grip bar, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "scene_anchor": "octagonal handheld brushed-silver and polished white-mirror tribunal focus plate with bevelled slate frame",
+    "negative_guard": "zero hands, zero humans, zero warriors, zero gold trim, zero multiple mirrors, zero turnaround sheets, zero text",
+    "lifecycle": [
+      "equipped",
+      "cracked",
+      "shattered"
+    ],
+    "default_lifecycle": "equipped",
+    "state_lexicon": {
+      "cracked": {
+        "dna_append": "spiderweb hairline cracks crossing the silver-white mirror face"
+      },
+      "shattered": {
+        "dna_append": "splintered octagonal slate-silver frame emptied into scattered silver glass shards"
+      }
+    },
+    "plate": "92_Weapon_Archive_Resonance_Mirror.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP27"
+    ]
+  },
+  "silver_containment_column": {
+    "id": "silver_containment_column",
+    "name": "Silver Containment Column",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "owner": null,
+    "token": "@{Silver Containment Column}",
+    "flowName": "Silver Containment Column",
+    "aliases": [
+      "Silver Containment Column",
+      "Containment Column",
+      "Stasis Column"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Tall cylindrical silver-glass Tribunal stasis pillar suspending disqualified lower-world candidates on Floor Six.",
+    "description": "Tall cylindrical translucent pale-silver glass and white-marble Tribunal stasis containment pillar with three brushed-silver locking rings.",
+    "dna": "single tall cylindrical translucent pale-silver glass and white-marble Tribunal stasis containment pillar, octagonal white-marble base and cap linked by three thin horizontal brushed-silver locking rings around a clear hollow glass chamber, isolated on clean neutral studio background",
+    "visual_dna": "single tall cylindrical translucent pale-silver glass and white-marble Tribunal stasis containment pillar, octagonal white-marble base and cap linked by three thin horizontal brushed-silver locking rings around a clear hollow glass chamber, isolated on clean neutral studio background",
+    "dna_prompt_anchor": "@{Silver Containment Column}, single tall cylindrical translucent pale-silver glass and white-marble Tribunal stasis containment pillar, octagonal white-marble base and cap linked by three thin horizontal brushed-silver locking rings around a clear hollow glass chamber, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "scene_anchor": "tall cylindrical translucent pale-silver glass and white-marble stasis containment column with brushed-silver locking rings",
+    "negative_guard": "zero humans, zero hands, zero gold trim, zero multiple columns, zero turnaround sheets, zero text",
+    "lifecycle": [
+      "sealed",
+      "cracked",
+      "shattered"
+    ],
+    "default_lifecycle": "sealed",
+    "state_lexicon": {
+      "cracked": {
+        "dna_append": "webbed fractures splitting the translucent silver glass cylinder with pale stasis mist venting out"
+      },
+      "shattered": {
+        "dna_append": "splintered silver glass shards strewn around the empty octagonal white-marble containment base"
+      }
+    },
+    "plate": "93_Prop_Silver_Containment_Column.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP27"
+    ]
+  },
+  "sky_tribunal_floor_seven": {
+    "id": "sky_tribunal_floor_seven",
+    "name": "Tribunal Floor Seven Cloister",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tribunal Floor Seven Cloister}",
+    "flowName": "Tribunal Floor Seven Cloister",
+    "aliases": [
+      "Tribunal Floor Seven Cloister",
+      "sky.tribunal_floor_seven",
+      "Floor Seven Cloister",
+      "Void-Scale Cloister",
+      "Floor Seven"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Floor Seven Void-Scale Cloister inside the Higher-Dimension Ascension Tribunal where gravity-warped marble bridges surround the central qi-refining forge core.",
+    "description": "Gravity-warped white-marble cloister of floating bridge spans and brushed-silver gravity monoliths on Floor Seven of the Higher-Dimension Ascension Tribunal.",
+    "dna": "strict human eye-level ground perspective standing directly on a wide suspended white-marble bridge walkway inside the Tribunal Floor Seven Void-Scale Cloister, open polished white-marble walkway floor inlaid with brushed-silver gravity-scale lines filling the bottom half of the frame, flanking floating white-marble bridge spans and vertical brushed-silver gravity anchor monoliths suspended in bright daylight-white starlight mist leading toward a distant stepped white-marble forge platform, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "visual_dna": "strict human eye-level ground perspective standing directly on a wide suspended white-marble bridge walkway inside the Tribunal Floor Seven Void-Scale Cloister, open polished white-marble walkway floor inlaid with brushed-silver gravity-scale lines filling the bottom half of the frame, flanking floating white-marble bridge spans and vertical brushed-silver gravity anchor monoliths suspended in bright daylight-white starlight mist leading toward a distant stepped white-marble forge platform, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "dna_prompt_anchor": "@{Tribunal Floor Seven Cloister}, strict human eye-level ground perspective standing directly on a wide suspended white-marble bridge walkway inside the Tribunal Floor Seven Void-Scale Cloister, open polished white-marble walkway floor inlaid with brushed-silver gravity-scale lines filling the bottom half of the frame, flanking floating white-marble bridge spans and vertical brushed-silver gravity anchor monoliths suspended in bright daylight-white starlight mist leading toward a distant stepped white-marble forge platform, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "scene_anchor": "eye-level white-marble floating bridge cloister with brushed-silver gravity monoliths, silver floor lines, white starlight mist",
+    "lighting": "daylight-white",
+    "forbidden": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "gold trim",
+      "bird's-eye view",
+      "aerial view",
+      "top-down view",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "plate": "94_Location_Tribunal_Floor_Seven_Cloister.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP28"
+    ]
+  },
+  "cloister_warden_xie_jiu": {
+    "id": "cloister_warden_xie_jiu",
+    "name": "Cloister Warden Xie Jiu",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 44,
+    "token": "@{Cloister Warden Xie Jiu}",
+    "flowName": "Cloister Warden Xie Jiu",
+    "aliases": [
+      "Cloister Warden Xie Jiu",
+      "Warden Xie Jiu",
+      "Xie Jiu"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "role": "Tier III — Stratum 7 Void-Scale Cloister Forge-Warden presiding over Floor Seven without Equal Footing dampening.",
+    "description": "Tier III Stratum 7 male Tribunal Forge-Warden commanding gravity anchors and the Void-Scale Gravity Chain on Floor Seven.",
+    "dna": "44-year-old tall lean sinewy East Asian male Tribunal forge-warden, angular gaunt cheekbones, long swept-back iron-silver hair bound high with a plain brushed-silver pin, cold pale-silver eyes with crisp concentric white halo rings, severe calculating expression",
+    "visual_dna": "44-year-old tall lean sinewy East Asian male Tribunal forge-warden, angular gaunt cheekbones, long swept-back iron-silver hair bound high with a plain brushed-silver pin, cold pale-silver eyes with crisp concentric white halo rings, severe calculating expression, heavy sleeveless slate-silver lamellar forge apron-coat over crisp pearl-white long sleeves with dark-slate forearm bracers, wide brushed-silver waist sash etched with seven vertical Stratum notches, charcoal-slate tailored combat trousers, silver-trimmed white leather boots, seven-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+    "dna_prompt_anchor": "@{Cloister Warden Xie Jiu}, 44-year-old tall lean sinewy East Asian male Tribunal forge-warden, angular gaunt cheekbones, long swept-back iron-silver hair bound high with a plain brushed-silver pin, cold pale-silver eyes with crisp concentric white halo rings, severe calculating expression, heavy sleeveless slate-silver lamellar forge apron-coat over crisp pearl-white long sleeves with dark-slate forearm bracers, wide brushed-silver waist sash etched with seven vertical Stratum notches, charcoal-slate tailored combat trousers, silver-trimmed white leather boots, seven-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "outfits": {
+      "cloister_apron_coat": "heavy sleeveless slate-silver lamellar forge apron-coat over crisp pearl-white long sleeves with dark-slate forearm bracers, wide brushed-silver waist sash etched with seven vertical Stratum notches, charcoal-slate tailored combat trousers, silver-trimmed white leather boots, seven-segmented semi-circular brushed-silver halo arc floating behind shoulders"
+    },
+    "default_outfit": "cloister_apron_coat",
+    "state_lexicon": {
+      "posture": {
+        "standing_poised": {
+          "phrase": "standing upright on the suspended white-marble bridge span with calculating pale-silver gaze"
+        },
+        "chain_combat": {
+          "phrase": "braced in wide low poised guard anchoring his suspended silver links"
+        },
+        "kneeling_shattered": {
+          "phrase": "crashed onto one knee across cracked white marble with shattered forearm bracer"
+        }
+      },
+      "attire_damage": {
+        "shattered_bracer_and_halo": {
+          "dna_append": "cracked shattered left dark-slate forearm bracer, intact right pearl-white sleeve, flickering fractured seven-segment silver halo"
+        }
+      }
+    },
+    "plate": "95_Antagonist_Cloister_Warden_Xie_Jiu.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP28"
+    ]
+  },
+  "void_scale_gravity_chain": {
+    "id": "void_scale_gravity_chain",
+    "name": "Void-Scale Gravity Chain",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "cloister_warden_xie_jiu",
+    "token": "@{Void-Scale Gravity Chain}",
+    "flowName": "Void-Scale Gravity Chain",
+    "aliases": [
+      "Void-Scale Gravity Chain",
+      "Gravity Chain",
+      "Weighted Tribunal Chain"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Weighted brushed-silver and white-jade Tribunal meteor-chain wielded by Cloister Warden Xie Jiu on Floor Seven.",
+    "description": "Single heavy brushed-silver and white-jade weighted Tribunal meteor-chain with hexagonal counterweight head and flat interlocking slate-silver links.",
+    "dna": "single heavy brushed-silver and white-jade weighted Tribunal meteor-chain weapon, faceted hexagonal white-jade counterweight head bound in brushed-silver bands, thick interlocking flat slate-silver chain links, wrapped dark-slate grip pommel rod, isolated on clean neutral studio background",
+    "visual_dna": "single heavy brushed-silver and white-jade weighted Tribunal meteor-chain weapon, faceted hexagonal white-jade counterweight head bound in brushed-silver bands, thick interlocking flat slate-silver chain links, wrapped dark-slate grip pommel rod, isolated on clean neutral studio background",
+    "dna_prompt_anchor": "@{Void-Scale Gravity Chain}, single heavy brushed-silver and white-jade weighted Tribunal meteor-chain weapon, faceted hexagonal white-jade counterweight head bound in brushed-silver bands, thick interlocking flat slate-silver chain links, wrapped dark-slate grip pommel rod, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "scene_anchor": "heavy brushed-silver weighted Tribunal chain with faceted white-jade hexagonal counterweight head",
+    "plate": "96_Weapon_Void_Scale_Gravity_Chain.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP28"
+    ]
+  },
+  "void_scale_forge_core": {
+    "id": "void_scale_forge_core",
+    "name": "Void-Scale Forge Core",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "owner": null,
+    "token": "@{Void-Scale Forge Core}",
+    "flowName": "Void-Scale Forge Core",
+    "aliases": [
+      "Void-Scale Forge Core",
+      "Cloister Forge Core",
+      "Floor Seven Core"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Central hexagonal white-marble and brushed-silver gravity forge monolith refining harvested lower-world Qi on Floor Seven.",
+    "description": "Tall faceted white-marble and brushed-silver hexagonal gravity forge core monolith on an octagonal marble plinth suspending a pale-silver condensed sphere inside two tilted silver gimbal rings.",
+    "dna": "single tall faceted white-marble and brushed-silver hexagonal gravity forge core monolith mounted on a stepped octagonal white-marble plinth, four vertical slate-silver containment ribs suspending a luminous pale-silver sphere inside two tilted brushed-silver gimbal rings, isolated on clean neutral studio background",
+    "visual_dna": "single tall faceted white-marble and brushed-silver hexagonal gravity forge core monolith mounted on a stepped octagonal white-marble plinth, four vertical slate-silver containment ribs suspending a luminous pale-silver sphere inside two tilted brushed-silver gimbal rings, isolated on clean neutral studio background",
+    "dna_prompt_anchor": "@{Void-Scale Forge Core}, single tall faceted white-marble and brushed-silver hexagonal gravity forge core monolith mounted on a stepped octagonal white-marble plinth, four vertical slate-silver containment ribs suspending a luminous pale-silver sphere inside two tilted brushed-silver gimbal rings, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "scene_anchor": "tall hexagonal white-marble and brushed-silver gravity forge core monolith with tilted silver gimbal rings",
+    "plate": "97_Prop_Void_Scale_Forge_Core.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP28"
+    ]
+  },
+  "sky_tribunal_floor_eight": {
+    "id": "sky_tribunal_floor_eight",
+    "name": "Tribunal Floor Eight Anvil",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tribunal Floor Eight Anvil}",
+    "flowName": "Tribunal Floor Eight Anvil",
+    "aliases": [
+      "Tribunal Floor Eight Anvil",
+      "sky.tribunal_floor_eight",
+      "Floor Eight Anvil",
+      "Sovereign Anvil",
+      "Floor Eight"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Floor Eight Sovereign Anvil sanctum inside the Higher-Dimension Ascension Tribunal housing the central refinement crucible.",
+    "description": "Vast white-marble anvil sanctum on Floor Eight of the Higher-Dimension Ascension Tribunal framed by hammer-arch colonnades and concentric brushed-silver crucible channels.",
+    "dna": "strict human eye-level ground perspective inside the vast white-marble Tribunal Floor Eight Sovereign Anvil sanctum, wide open polished white-marble forge floor inlaid with concentric brushed-silver crucible channels filling the bottom half of the frame, flanking towering white-marble hammer-arch colonnades and slate-silver pressure pillars framing a central stepped octagonal white-marble anvil dais in bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "visual_dna": "strict human eye-level ground perspective inside the vast white-marble Tribunal Floor Eight Sovereign Anvil sanctum, wide open polished white-marble forge floor inlaid with concentric brushed-silver crucible channels filling the bottom half of the frame, flanking towering white-marble hammer-arch colonnades and slate-silver pressure pillars framing a central stepped octagonal white-marble anvil dais in bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "dna_prompt_anchor": "@{Tribunal Floor Eight Anvil}, strict human eye-level ground perspective inside the vast white-marble Tribunal Floor Eight Sovereign Anvil sanctum, wide open polished white-marble forge floor inlaid with concentric brushed-silver crucible channels filling the bottom half of the frame, flanking towering white-marble hammer-arch colonnades and slate-silver pressure pillars framing a central stepped octagonal white-marble anvil dais in bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "scene_anchor": "eye-level white-marble Sovereign Anvil hall with brushed-silver crucible floor channels, marble hammer-arch pillars, white starlight mist",
+    "lighting": "daylight-white",
+    "forbidden": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "gold trim",
+      "bird's-eye view",
+      "aerial view",
+      "top-down view",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "plate": "98_Location_Tribunal_Floor_Eight_Anvil.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP29"
+    ]
+  },
+  "anvil_warden_meng_zhe": {
+    "id": "anvil_warden_meng_zhe",
+    "name": "Anvil Warden Meng Zhe",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 48,
+    "token": "@{Anvil Warden Meng Zhe}",
+    "flowName": "Anvil Warden Meng Zhe",
+    "aliases": [
+      "Anvil Warden Meng Zhe",
+      "Warden Meng Zhe",
+      "Meng Zhe"
+    ],
+    "status": "approved",
+    "age_class": "adult",
+    "role": "Tier III — Stratum 8 Sovereign Anvil Warden defending Floor Eight's refinement crucible without Equal Footing dampening.",
+    "description": "Tier III Stratum 8 towering broad-shouldered male Tribunal warden commanding the Sovereign Anvil Maul and sentinel formation on Floor Eight.",
+    "dna": "48-year-old towering broad-shouldered East Asian male Tribunal anvil-warden, square weathered jawline, short swept-back white-silver hair, cold pale-silver eyes with crisp concentric white halo rings, austere unyielding expression",
+    "visual_dna": "48-year-old towering broad-shouldered East Asian male Tribunal anvil-warden, square weathered jawline, short swept-back white-silver hair, cold pale-silver eyes with crisp concentric white halo rings, austere unyielding expression, heavy layered pearl-white and dark-slate plated anvil-warden battle-coat with broad ridged brushed-silver shoulder guards etched with eight vertical Stratum notches, reinforced slate-silver gauntlet cuffs, wide silver-buckled waist belt, dark-slate combat trousers, silver-trimmed white leather combat boots, eight-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+    "dna_prompt_anchor": "@{Anvil Warden Meng Zhe}, 48-year-old towering broad-shouldered East Asian male Tribunal anvil-warden, square weathered jawline, short swept-back white-silver hair, cold pale-silver eyes with crisp concentric white halo rings, austere unyielding expression, heavy layered pearl-white and dark-slate plated anvil-warden battle-coat with broad ridged brushed-silver shoulder guards etched with eight vertical Stratum notches, reinforced slate-silver gauntlet cuffs, wide silver-buckled waist belt, dark-slate combat trousers, silver-trimmed white leather combat boots, eight-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "outfits": {
+      "anvil_battle_coat": "heavy layered pearl-white and dark-slate plated anvil-warden battle-coat with broad ridged brushed-silver shoulder guards etched with eight vertical Stratum notches, reinforced slate-silver gauntlet cuffs, wide silver-buckled waist belt, dark-slate combat trousers, silver-trimmed white leather combat boots, eight-segmented semi-circular brushed-silver halo arc floating behind shoulders"
+    },
+    "default_outfit": "anvil_battle_coat",
+    "state_lexicon": {
+      "posture": {
+        "standing_poised": {
+          "phrase": "standing upright before the octagonal white-marble crucible dais with austere pale-silver gaze"
+        },
+        "maul_combat": {
+          "phrase": "planted low with squared shoulders hefting his two-handed war-maul"
+        },
+        "kneeling_shattered": {
+          "phrase": "dropped onto one knee across fractured white marble with split left shoulder guard"
+        }
+      },
+      "attire_damage": {
+        "cracked_shoulder_guard_and_halo": {
+          "dna_append": "cracked split left ridged brushed-silver shoulder guard, intact right shoulder guard, flickering fractured eight-segment silver halo"
+        }
+      }
+    },
+    "plate": "99_Antagonist_Anvil_Warden_Meng_Zhe.jpg",
+    "hasPlate": true,
+    "episodes": [
+      "EP29"
+    ],
+    "combat_silhouette_dna": "towering broad-shouldered male anvil-warden with short white-silver hair, pale-silver haloed eyes, pearl-white and dark-slate plated anvil-warden battle-coat with eight-notched ridged silver shoulder guards, eight-segment floating silver halo arc, zero gold"
+  },
+  "sovereign_anvil_maul": {
+    "id": "sovereign_anvil_maul",
+    "name": "Sovereign Anvil Maul",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "anvil_warden_meng_zhe",
+    "token": "@{Sovereign Anvil Maul}",
+    "flowName": "Sovereign Anvil Maul",
+    "aliases": [
+      "Sovereign Anvil Maul",
+      "Anvil Maul",
+      "Tribunal War-Maul"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Heavy two-handed white-marble and brushed-silver Tribunal war-maul wielded by Anvil Warden Meng Zhe on Floor Eight.",
+    "description": "Single heavy two-handed brushed-silver and white-marble Tribunal war-maul with octagonal riveted hammer head, fluted dark-slate haft, and blunt brushed-silver counterweight pommel.",
+    "dna": "single heavy two-handed brushed-silver and white-marble Tribunal war-maul, blocky octagonal white-marble hammer head banded in riveted slate-silver plates, thick fluted dark-slate steel haft wrapped in charcoal grip cord, blunt brushed-silver counterweight pommel, isolated on clean neutral studio background",
+    "visual_dna": "single heavy two-handed brushed-silver and white-marble Tribunal war-maul, blocky octagonal white-marble hammer head banded in riveted slate-silver plates, thick fluted dark-slate steel haft wrapped in charcoal grip cord, blunt brushed-silver counterweight pommel, isolated on clean neutral studio background",
+    "dna_prompt_anchor": "@{Sovereign Anvil Maul}, single heavy two-handed brushed-silver and white-marble Tribunal war-maul, blocky octagonal white-marble hammer head banded in riveted slate-silver plates, thick fluted dark-slate steel haft wrapped in charcoal grip cord, blunt brushed-silver counterweight pommel, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "scene_anchor": "heavy two-handed octagonal white-marble and brushed-silver Tribunal war-maul with dark-slate steel haft",
+    "plate": "100_Weapon_Sovereign_Anvil_Maul.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP29"
+    ]
+  },
+  "sovereign_refinement_crucible": {
+    "id": "sovereign_refinement_crucible",
+    "name": "Sovereign Refinement Crucible",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "owner": null,
+    "token": "@{Sovereign Refinement Crucible}",
+    "flowName": "Sovereign Refinement Crucible",
+    "aliases": [
+      "Sovereign Refinement Crucible",
+      "Refinement Crucible",
+      "Floor Eight Crucible"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Colossal octagonal white-marble and brushed-silver refinement crucible on Floor Eight compressing harvested lower-world energy into Tier-II tribute Strata.",
+    "description": "Colossal octagonal white-marble and brushed-silver Tribunal refinement crucible vat on a stepped marble plinth encased in eight vertical slate-silver compression ribs.",
+    "dna": "single colossal octagonal white-marble and brushed-silver Tribunal refinement crucible vat mounted on a stepped octagonal white-marble plinth, eight vertical slate-silver compression ribs encircling the carved marble casing around an open silver-rimmed top basin, isolated on clean neutral studio background",
+    "visual_dna": "single colossal octagonal white-marble and brushed-silver Tribunal refinement crucible vat mounted on a stepped octagonal white-marble plinth, eight vertical slate-silver compression ribs encircling the carved marble casing around an open silver-rimmed top basin, isolated on clean neutral studio background",
+    "dna_prompt_anchor": "@{Sovereign Refinement Crucible}, single colossal octagonal white-marble and brushed-silver Tribunal refinement crucible vat mounted on a stepped octagonal white-marble plinth, eight vertical slate-silver compression ribs encircling the carved marble casing around an open silver-rimmed top basin, isolated on clean neutral studio background, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "scene_anchor": "colossal octagonal white-marble and brushed-silver refinement crucible vat with eight slate-silver compression ribs",
+    "plate": "101_Prop_Sovereign_Refinement_Crucible.jpg",
+    "hasPlate": false,
+    "episodes": [
+      "EP29"
+    ]
+  },
+  "sky_tribunal_floor_nine": {
+    "id": "sky_tribunal_floor_nine",
+    "name": "Tribunal Floor Nine Summit",
+    "kind": "location",
+    "isAnimate": false,
+    "token": "@{Tribunal Floor Nine Summit}",
+    "flowName": "Tribunal Floor Nine Summit",
+    "aliases": [
+      "Tribunal Floor Nine Summit",
+      "sky.tribunal_floor_nine",
+      "Floor Nine Summit"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Sky-piercing open-air Floor Nine Supreme Summit crowning the Higher-Dimension Ascension Tribunal where Chief Justice Yuan Heng enforces the Supreme Verdict Seal.",
+    "description": "Open-air circular white-marble Supreme Summit platform atop Floor Nine of the Higher-Dimension Ascension Tribunal ringed by nine fluted white-marble pillars and nine concentric brushed-silver Stratum rings.",
+    "dna": "strict human eye-level ground perspective standing directly on the vast open-air white-marble circular platform of the Tribunal Floor Nine Supreme Summit, wide open polished white-marble floor inlaid with nine concentric brushed-silver Stratum rings filling the bottom half of the frame, nine towering fluted white-marble judicial pillars spaced around the open sky edge framing a stepped slate-silver Supreme Verdict dais at the far end beneath boundless bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "visual_dna": "strict human eye-level ground perspective standing directly on the vast open-air white-marble circular platform of the Tribunal Floor Nine Supreme Summit, wide open polished white-marble floor inlaid with nine concentric brushed-silver Stratum rings filling the bottom half of the frame, nine towering fluted white-marble judicial pillars spaced around the open sky edge framing a stepped slate-silver Supreme Verdict dais at the far end beneath boundless bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view",
+    "dna_prompt_anchor": "@{Tribunal Floor Nine Summit}, strict human eye-level ground perspective standing directly on the vast open-air white-marble circular platform of the Tribunal Floor Nine Supreme Summit, wide open polished white-marble floor inlaid with nine concentric brushed-silver Stratum rings filling the bottom half of the frame, nine towering fluted white-marble judicial pillars spaced around the open sky edge framing a stepped slate-silver Supreme Verdict dais at the far end beneath boundless bright daylight-white starlight mist, zero gold, zero gilded thrones, zero bird's-eye view, zero aerial view, zero top-down view, modern 2025 urban cultivation manhwa art style, sharp ink linework, vertical 9:16",
+    "scene_anchor": "eye-level open-air white-marble Floor Nine summit with nine concentric silver rings and nine fluted marble pillars in daylight mist",
+    "lighting": "daylight-white",
+    "forbidden": [
+      "night",
+      "nighttime",
+      "dark night sky",
+      "golden throne",
+      "gilded gold",
+      "gold trim",
+      "bird's-eye view",
+      "aerial view",
+      "top-down view",
+      "violet rift",
+      "crimson storm",
+      "medieval castle",
+      "muddy ground"
+    ],
+    "plate": "102_Location_Tribunal_Floor_Nine_Summit.jpg",
+    "hasPlate": true,
+    "episodes": [
+      "EP30"
+    ]
+  },
+  "supreme_verdict_seal": {
+    "id": "supreme_verdict_seal",
+    "name": "Supreme Verdict Seal",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "stationary",
+    "owner": null,
+    "token": "@{Supreme Verdict Seal}",
+    "flowName": "Supreme Verdict Seal",
+    "aliases": [
+      "Supreme Verdict Seal",
+      "Floor Nine Verdict Seal",
+      "Verdict Seal"
+    ],
+    "status": "approved",
+    "age_class": "non_living",
+    "role": "Colossal nine-ring white-marble and brushed-silver Supreme Verdict Seal anchoring Floor Nine and driving Blue Star's twelve-hour Samsara Reset countdown.",
+    "description": "Colossal octagonal white-marble and brushed-silver Tribunal Verdict Seal monolith with nine interlocking silver verdict rings orbiting a pale-silver faceted prism core.",
+    "dna": "single colossal octagonal white-marble and brushed-silver Supreme Verdict Seal monolith mounted on a stepped slate-silver summit dais, nine interlocking concentric brushed-silver verdict rings orbiting a floating pale-silver faceted prism core etched with crisp geometric balance-scale lines, isolated on clean neutral studio background, zero gold, zero readable text",
+    "visual_dna": "single colossal octagonal white-marble and brushed-silver Supreme Verdict Seal monolith mounted on a stepped slate-silver summit dais, nine interlocking concentric brushed-silver verdict rings orbiting a floating pale-silver faceted prism core etched with crisp geometric balance-scale lines, isolated on clean neutral studio background, zero gold, zero readable text",
+    "dna_prompt_anchor": "@{Supreme Verdict Seal}, single colossal octagonal white-marble and brushed-silver Supreme Verdict Seal monolith mounted on a stepped slate-silver summit dais, nine interlocking concentric brushed-silver verdict rings orbiting a floating pale-silver faceted prism core etched with crisp geometric balance-scale lines, isolated on clean neutral studio background, zero gold, zero readable text, modern 2025 urban cultivation manhwa art style, sharp ink linework, bright crisp lighting, vertical 9:16",
+    "scene_anchor": "colossal octagonal white-marble Supreme Verdict Seal with nine silver verdict rings around a pale-silver prism core",
+    "negative_guard": "zero humans, zero hands, zero gold trim, zero readable text, zero dark stone",
+    "lifecycle": [
+      "active",
+      "cracked",
+      "shattered"
+    ],
+    "default_lifecycle": "active",
+    "state_lexicon": {
+      "cracked": {
+        "dna_append": "jagged silver-white fissures splitting across the octagonal white-marble dais and warped outer brushed-silver verdict rings",
+        "strip_patterns": [],
+        "forbidden_terms": []
+      },
+      "shattered": {
+        "dna_append": "broken octagonal white-marble fragments and snapped brushed-silver verdict ring arcs scattered across cracked marble with pale-silver prism core dissolving into rising starlight motes",
+        "strip_patterns": [],
+        "forbidden_terms": []
+      }
+    },
+    "plate": "103_Prop_Supreme_Verdict_Seal.jpg",
+    "hasPlate": true,
+    "episodes": [
+      "EP30"
     ]
   }
 }

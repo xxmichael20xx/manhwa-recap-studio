@@ -1,0 +1,17 @@
+{"s":177,"e":"grant_hollis_vr","set":{"lv":8,"hp":172,"max_hp":268,"mp":64,"max_mp":84,"held_weapon":"break_action_mana_scattergun","attire_damage":"quarry_battered"},"reason":"Chunk 3 entry state in Amberbrook Limestone Quarry facing Bramwell Cole and two bruised Amber Golems"}
+{"s":177,"e":"bramwell_cole","set":{"attire_damage":"none"},"reason":"Bramwell Cole Lv.9 enters final quarry showdown in intact gunmetal-and-crimson vanguard plate"}
+{"s":181,"e":"grant_hollis_vr","set":{"lv":8,"hp":172,"max_hp":268,"mp":57,"max_mp":84},"reason":"Fires Anchoring Shot II (7 MP, 14s CD) rooting lead Amber Golem for 3.0s across Bramwell escape lane"}
+{"s":187,"e":"grant_hollis_vr","set":{"lv":8,"hp":172,"max_hp":268,"mp":53,"max_mp":84},"reason":"After 1.8s breech reload, fires Spread Shot II (4 MP, 6s CD) into overhead golden-amber crystal seam"}
+{"s":191,"e":"bramwell_cole","set":{"attire_damage":"quarry_scuffed"},"reason":"Collapsing quarry limestone smashes Bramwell Cole left iron-crown pauldron and crimson trim"}
+{"s":195,"e":"grant_hollis_vr","set":{"lv":8,"hp":172,"max_hp":268,"mp":47,"max_mp":84},"reason":"After 1.8s reload, fires Ricochet Shot II (6 MP, 10s CD, +15% bounce) off fallen amber slab through both weakened Amber Golems"}
+{"s":198,"e":"grant_hollis_vr","set":{"lv":8,"hp":174,"max_hp":270,"mp":47,"max_mp":84},"reason":"Both 420 HP Amber Golems shattered (-152 and -175 crits), adding +2 permanent PvE Vital Harvest Max HP"}
+{"s":200,"e":"grant_hollis_vr","set":{"lv":8,"hp":174,"max_hp":270,"mp":46,"max_mp":84},"reason":"After 1.8s reload, fires Basic Shot II (1 MP, 0s CD) knocking bruised Bramwell Cole into critical red health"}
+{"s":203,"e":"grant_hollis_vr","set":{"lv":9,"hp":295,"max_hp":295,"mp":92,"max_mp":92,"attire_damage":"none"},"reason":"Level up to Lv.9 full restore (295/295 HP, 92/92 MP) clears quarry_battered damage and mends cobalt scout coat"}
+{"s":227,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Stows Break-Action Mana Scattergun before teleporting to safe-zone Suncrest Arrival Plaza (OPSEC)"}
+{"s":228,"e":"grant_hollis_vr","set":{"held_weapon":"region_teleport_scroll"},"reason":"Draws one of two remaining Region Teleport Scrolls in Amberbrook Limestone Quarry"}
+{"s":230,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Arrives in sunlit Suncrest Arrival Plaza empty-handed (1 Region Teleport Scroll left, scattergun stowed)"}
+{"s":237,"e":"grant_hollis_vr","set":{"held_weapon":"blue_mana_flask"},"reason":"Buys 6 Blue Mana Flasks (6 Gold) at Suncrest Plaza stall after routing 150 Gold ($300 USD) to Ruth clinic reserve"}
+{"s":238,"e":"grant_hollis_vr","set":{"held_weapon":"golden_enchant_scroll"},"reason":"Buys 6 Golden Enchant Scrolls (60 Gold) for safe +1..+6 forge enchanting (34 Gold liquid left, 460 Gold / $920 USD cumulative)"}
+{"s":240,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Tucks scrolls safely away, keeping scattergun stowed inside safe-zone marble"}
+{"s":242,"e":"bramwell_cole","set":{"attire_damage":"none"},"reason":"Repaired Bramwell Cole rallies Ironcrown raid squad across Suncrest Gate Meadow bridge"}
+{"s":264,"e":"grant_hollis_vr","set":{"lv":9,"hp":295,"max_hp":295,"mp":92,"max_mp":92,"held_weapon":"none","attire_damage":"none"},"reason":"EP03 exit state in Suncrest Forge Hall: weapon stowed for safe-zone OPSEC, holding Golden Enchant Scroll ready for +6 upgrade before EP04 Crowned Dew King raid"}

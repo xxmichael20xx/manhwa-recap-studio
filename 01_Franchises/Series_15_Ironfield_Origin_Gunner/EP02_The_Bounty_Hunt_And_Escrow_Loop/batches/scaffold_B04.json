@@ -1,0 +1,514 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Pebble Turtle} in suncrest emerald wilds.",
+    "narrative_sync": "Three armored level-three Pebble Turtles rumble across wet brook stones, packing one-ten health each!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant refuses another bruised shin—he sights dead-center on the charging lead turtle first!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Seven mana flares bright as Anchoring Shot fires glowing cyan tether chains straight ahead!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Pebble Turtle} in suncrest emerald wilds.",
+    "narrative_sync": "Sixty-four boosted damage slams the lead turtle, pinning it frozen for two-point-five long seconds!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Both flanking turtles bunch tightly—Grant fires Spread Shot, blasting half their granite shells away!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant stays calm, snapping his hinge open for one crisp one-point-eight second mana reload.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Barrels locked steady, he fires Ricochet Shot for six mana straight into the rooted leader!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Pebble Turtle} in suncrest emerald wilds.",
+    "narrative_sync": "Resonant Chamber empowers the blast—shattering the weakened leader before rebounding fifteen percent stronger!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Pebble Turtle} in suncrest emerald wilds.",
+    "narrative_sync": "That escalating cyan bolt whips across both softened flank turtles, shattering their cracked stone shells!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "All three guardians dissolve into sparks, feeding Vital Harvest three permanent max health points!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant steps beside the willow roots and flips open the hidden moss-covered iron chest.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LOOT: +24 GOLD (32 GOLD) | RICOCHET MASTERY SCROLL",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Jackpot, partner! Twenty-four Gold coins plus a rare Ricochet Mastery Scroll sitting right inside!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "PURSE: 32 GOLD | LV 4 | HP 169/169 | MP 44/56",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "His health climbs to one hundred sixty-nine while thirty-two Gold fills his belt pouch.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "CONSUMING: RICOCHET MASTERY SCROLL | LV 4 | HP 169/169 | MP 44/56",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant taps the mastery scroll icon immediately, sending glowing cyan runes across his menu!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 169/169 | MP 44/56 | RICOCHET II",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Ricochet Shot just reached Rank Two! Faster rebounds and even deadlier chain bounce scaling!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant snaps his twin barrels locked and gazes deeper east—real hunting starts right now.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest emerald wilds.",
+    "narrative_sync": "Past the willow brook bend, sunlight hits a green clearing holding three meadow monsters together.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Cap Mushroom",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant opens with Spread Shot, softening the Cap Mushroom and armored Pebble Turtle's health bars!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Cap Mushroom",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "After a crisp one-point-eight second reload, he unleashes Rank Two Ricochet Shot for six mana!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Dew Slime",
+      "Cap Mushroom",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Dew Slime} in suncrest emerald wilds.",
+    "narrative_sync": "Forty-six damage bursts the full-health Dew Slime into sparks as the cyan slug deflects sideways!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Cap Mushroom",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cap Mushroom} in suncrest emerald wilds.",
+    "narrative_sync": "Gaining fifteen percent bounce power, fifty-three damage finishes the already weakened Cap Mushroom cleanly!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Pebble Turtle} in suncrest emerald wilds.",
+    "narrative_sync": "One final rebound slams the wounded Pebble Turtle for sixty-one damage, shattering its cracked shell!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 4 | HP 172/172 | MP 34/56 | 41 GOLD",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Three kills banked cleanly! Vital Harvest just pushed you to one hundred seventy-two health!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant pops his smoking breech open, letting passive mana recover while saving every blue flask.",
+    "locked_state_clauses": []
+  }
+]

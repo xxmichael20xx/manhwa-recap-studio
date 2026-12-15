@@ -1,0 +1,170 @@
+[
+  {
+    "id": "IMG_097",
+    "lens": "35mm medium environmental framing",
+    "action_layer": "@{Grant Hollis (VR)} stands in the sunlit white-marble plaza, holding @{One-and-Only Awakening Stone} in right gloved hand with empty open left hand lowered at his side, warm pale-gold light from its runic fracture seams illuminating his steady pale-amber eyes and glowing cyan scout coat collar, zero other weapons.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Gentle 8-second push-in as warm pale-gold runic light pulses steadily inside the dark-slate relic resting on his gloved right palm while silver-streaked hair shifts softly."
+  },
+  {
+    "id": "IMG_098",
+    "lens": "35mm medium two-shot framing",
+    "action_layer": "On the left, @{Grant Hollis (VR)} holds @{One-and-Only Awakening Stone} in right gloved hand with empty open left hand lowered, gaze angled toward the glowing relic; on the right, unarmed @{System Fairy Pip} hovers at shoulder height with empty open hands outstretched, bright wide pale-gold eyes, and fluttering translucent wings across the sunlit pale-marble plaza.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second gentle arc around the hovering fairy as her translucent pale-gold wings shimmer rapidly beside the glowing octahedral relic while bright daylight glints across marble tiles."
+  },
+  {
+    "id": "IMG_099",
+    "lens": "85mm tight portrait single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} gazes down with narrowed, resolute pale-amber eyes while holding @{One-and-Only Awakening Stone} in right gloved hand raised near chest height with empty open left hand lowered, warm golden reflections from the runic seams highlighting his silver-streaked slate-black hair beneath the sunlit cerulean plaza sky.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Subtle 8-second slow zoom onto narrowed pale-amber eyes as golden reflections ripple across his jawline and silver-streaked hair lifts faintly in the sunlit plaza breeze."
+  },
+  {
+    "id": "IMG_100",
+    "lens": "35mm low-angle dynamic single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} plants his white-and-navy ranger boots firmly on the pale-marble plaza floor, clenching @{One-and-Only Awakening Stone} tightly in right gloved hand at chest height while pressing his empty open left hand toward the glowing runic core, bright electric-cyan and pale-gold light arcs flaring outward between his fingerless gloves.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second steady low-angle hold as bright cyan-and-gold runic arcs intensify between clenched fingerless leather gloves and cobalt coat hems flutter gently in rising drafts."
+  },
+  {
+    "id": "IMG_101",
+    "lens": "24mm dramatic low-angle wide hero single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} stands braced at center frame on the sunlit pale-marble plaza, holding @{One-and-Only Awakening Stone} in right gloved hand at chest height with empty open left hand angled outward as dazzling spiral ribbons of electric-cyan and radiant gold mana light erupt outward from the relic, whipping his cobalt-blue scout coat hem and silver-streaked hair upward.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Steady close-medium slight push-in keeping Grant grounded firmly on the sunlit marble plaza at his exact Start Frame size and braced stance. His cobalt coat tails and hair whip gently as translucent cyan-and-gold energy ribbons glide smoothly around him and tiny golden sparks drift upward. Zero camera pullback, zero shrinking, zero levitating off the floor, preserve exact face and outfit."
+  },
+  {
+    "id": "IMG_102",
+    "lens": "50mm medium-tight single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} stands upright with both empty gloved hands relaxed at his sides as shimmering streams of radiant golden light motes and faint electric-cyan sparks converge cleanly into the center of his dark charcoal combat shirt and glowing cyan coat collar beneath the bright sunlit plaza sky.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second smooth upward tilt as dense streams of luminous golden light motes drift steadily into his chest and dissolve cleanly across his glowing cyan collar."
+  },
+  {
+    "id": "IMG_103",
+    "lens": "35mm medium two-shot framing",
+    "action_layer": "On the left, @{Grant Hollis (VR)} stands composed with empty gloved hands relaxed beside a floating translucent @{System HUD Panel} angled cleanly at chest height; on the right, unarmed @{System Fairy Pip} twirls high in midair with both tiny empty arms raised high and golden sparkles trailing her luminous wings across the sunlit white-marble plaza.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second lively medium hold as the floating fairy spins happily with shimmering pale-gold wing trails while the translucent slate window pulses with crisp cyan filigree glow."
+  },
+  {
+    "id": "IMG_104",
+    "lens": "50mm over-the-shoulder single-character HUD framing",
+    "action_layer": "Framed cleanly past his right cobalt coat shoulder, @{Grant Hollis (VR)} stands still with empty gloved hands lowered on the bright sunlit marble plaza, gazing squarely at the floating front-facing @{System HUD Panel} glowing with crisp cyan-and-gold filigree borders against distant white city spires and bright cerulean sky.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Subtle 8-second parallax drift past his cobalt coat shoulder as translucent cyan-and-gold holographic borders shimmer gently on the floating slate glass window beneath bright daylight skies."
+  },
+  {
+    "id": "IMG_105",
+    "lens": "85mm tight close-up single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} faces forward in crisp three-quarter tight framing with empty gloved hands out of frame below, lingering specks of golden light drifting past his cobalt shoulder as his sharp pale-amber eyes hold calm, steady focus against the sunlit white-stone guild halls behind.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second ultra-subtle push-in onto focused pale-amber eyes as the last faint golden light motes float upward and dissipate cleanly against the sunlit marble background."
+  },
+  {
+    "id": "IMG_106",
+    "lens": "24mm wide establishing panoramic framing",
+    "action_layer": "Ground eye-level wide sunlit panorama across the gleaming pale-marble promenade, where lively natural-tall-adult-scale novice adventurers in varied cobalt, leather, and linen starter gear stand turned skyward with raised hands pointing toward fading golden light above white-stone guild halls and glowing cyan spawn arches.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second slow wide pan across the sunlit pale-marble plaza promenade as distant novice adventurers point skyward and luminous cyan holographic spawn arches hum under bright clouds."
+  },
+  {
+    "id": "IMG_107",
+    "lens": "35mm medium single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} stands calmly along the quiet edge of the sunlit pale-marble walkway with empty gloved hands relaxed at his sides, scanning the floating translucent @{System HUD Panel} positioned at chest height while bright sunlit white-stone arches stretch behind him.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second steady medium frame with gentle camera drift as luminous cyan-and-gold filigree borders glimmer softly on the translucent holographic status window in crisp morning daylight."
+  },
+  {
+    "id": "IMG_108",
+    "lens": "35mm medium-tight two-shot framing",
+    "action_layer": "On the left, @{Grant Hollis (VR)} stands attentive with empty gloved hands lowered beside a floating translucent @{System HUD Panel}; on the right, unarmed @{System Fairy Pip} leans forward in midair with one empty tiny hand pointing brightly toward the glowing icon on the glass frame against the sunlit marble plaza.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second gentle zoom onto the glowing holographic weapon icon as the tiny fairy bobs cheerfully beside the translucent slate window with fluttering pale-gold filigree wings."
+  },
+  {
+    "id": "IMG_109",
+    "lens": "28mm medium-wide single-character framing",
+    "action_layer": "@{Grant Hollis (VR)} strides steadily with empty gloved hands relaxed at his sides into a quiet sunlit white-stone colonnade flanked by pale marble pillars beside wooden merchant stalls, bright golden daylight casting crisp geometric shadows along the clean pale-marble floor.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second smooth tracking glide alongside his cobalt scout coat as crisp daylight shifts across tall white-marble colonnade pillars and breezy sunlit merchant stall banners."
+  },
+  {
+    "id": "IMG_110",
+    "lens": "50mm tight single-character action framing",
+    "action_layer": "Standing inside the sunlit white-marble colonnade, @{Grant Hollis (VR)} extends his open right gloved hand forward at chest height with empty open left hand lowered at his hip as dense swirling streams of radiant golden embers and bright electric-cyan sparks coalesce tightly directly above his upturned palm.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second crisp push-in onto his outstretched dark fingerless glove as radiant golden embers and electric-cyan sparks whirl tighter and brighter directly above his upturned palm."
+  },
+  {
+    "id": "IMG_111",
+    "lens": "50mm close-up macro product still-life framing",
+    "action_layer": "Resting centered in side-three-quarter profile inside the bright sunlit white-marble colonnade, @{Break-Action Mana Scattergun} hangs surrounded by swirling golden forging sparks, its matte blued-steel twin barrels, carved dark walnut pistol-grip stock, silver filigree lockplate, and glowing electric-cyan mana-crystal breech capacitor gleaming sharply in daylight, zero humans, zero warriors, zero hands, zero physical brass shotgun shells.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Smooth slow macro drift right-to-left around the floating Break-Action Mana Scattergun hovering gently by a few millimeters. Only the small electric-cyan crystal embedded in the breech pulses with a soft steady glow as a few tiny faint blue mana motes drift slowly upward in bright sunlight; barrels stay completely cold, un-fired, and dark blued-steel. Zero muzzle flames, zero firing, zero fire sparks, zero smoke."
+  },
+  {
+    "id": "IMG_112",
+    "lens": "35mm medium single-character hero framing",
+    "action_layer": "@{Grant Hollis (VR)} stands balanced inside the sunlit white-marble colonnade, gripping @{Break-Action Mana Scattergun} with both gloved hands across his torso, right hand locked firmly on the carved dark walnut grip and left hand cradling the matte blued-steel twin barrels as electric-cyan hinge light glints cleanly along his cobalt scout coat, bare leather waist belt with zero hip scabbards, zero waist blades, zero floating weapons, zero physical brass shotgun shells.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second steady medium hero hold with slight upward tilt as electric-cyan light hums inside the breech hinge and sunlit dust motes drift across the white-marble colonnade."
+  },
+  {
+    "id": "IMG_113",
+    "lens": "35mm medium two-shot framing",
+    "action_layer": "On the left inside the sunlit marble colonnade, @{Grant Hollis (VR)} stands angled cleanly while gripping @{Break-Action Mana Scattergun} with both gloved hands lowered across his chest, bare leather waist belt with zero hip scabbards, zero waist blades, zero floating weapons, zero physical brass shotgun shells; on the right, unarmed @{System Fairy Pip} hovers cheerfully with empty open hands beside the floating translucent @{System HUD Panel} glowing with cyan-and-gold filigree.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second gentle medium drift as the tiny hovering fairy gestures brightly beside the luminous holographic spec window while the electric-cyan breech crystal glows steadily in daylight."
+  },
+  {
+    "id": "IMG_114",
+    "lens": "50mm medium-tight two-shot HUD framing",
+    "action_layer": "On the left, @{Grant Hollis (VR)} focuses keenly onto the floating translucent @{System HUD Panel} while holding @{Break-Action Mana Scattergun} in right gloved hand with empty open left hand raised near his chin, bare leather waist belt with zero hip scabbards, zero waist blades, zero floating weapons, zero physical brass shotgun shells; on the right, unarmed @{System Fairy Pip} hovers with bright wide eyes and empty hands clasped cheerfully beside the glowing gold-and-cyan window border.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second tight gentle push-in onto the radiant cyan-and-gold holographic trait frame as pale-amber eyes scan steadily and translucent fairy wings flutter softly in sunlit air."
+  },
+  {
+    "id": "IMG_115",
+    "lens": "85mm tight close-up HUD profile framing",
+    "action_layer": "@{Grant Hollis (VR)} inspects the front-facing translucent @{System HUD Panel} while holding @{Break-Action Mana Scattergun} in right gloved hand with empty open left hand lowered at his side, bare leather waist belt with zero hip scabbards.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second subtle over-the-shoulder shift as crisp luminous cyan icon borders gleam across the floating holographic window while warm daylight reflects along the blued-steel twin barrels."
+  },
+  {
+    "id": "IMG_116",
+    "lens": "24mm wide sunlit colonnade two-character framing",
+    "action_layer": "On the left inside the sunlit marble colonnade, @{Grant Hollis (VR)} holds the break-action hinge tightly locked shut while gripping @{Break-Action Mana Scattergun} with both gloved hands, bright electric-cyan mana light flaring cleanly along the receiver seam, bare leather waist belt with zero hip scabbards, zero waist blades, zero floating weapons, zero physical brass shotgun shells; on the right, unarmed @{System Fairy Pip} hovers with both empty tiny hands raised high in daylight.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second crisp low-angle push-in as bright electric-cyan mana light pulses through the closed breech capacitor seam and the tiny fairy zips enthusiastically beside his cobalt shoulder."
+  },
+  {
+    "id": "IMG_117",
+    "lens": "85mm tight portrait single-character close-up framing",
+    "action_layer": "@{Grant Hollis (VR)} stands at a sunlit wooden merchant stall counter along the white-marble plaza, reaching his right gloved hand cleanly toward a neat row of luminous sapphire-blue glass mana flasks while keeping his empty open left hand resting lightly at his hip, cobalt scout coat gleaming under warm morning daylight.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second smooth medium pan across the sunlit wooden stall counter as luminous sapphire-blue glass flasks sparkle in warm daylight while his gloved hand rests calmly nearby."
+  },
+  {
+    "id": "IMG_118",
+    "lens": "50mm close-up macro product still-life framing",
+    "action_layer": "Resting cleanly at center frame on a sunlit polished timber merchant stall counter in the white-marble plaza, a single solitary @{Region Teleport Scroll} displays its rolled cream-ivory parchment, navy silk cord, and luminous glowing cyan wax compass-star rune emblem under bright morning daylight, zero humans, zero warriors, zero hands, zero extra scrolls.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second slow macro dolly-in over the polished timber counter as the luminous cyan wax compass-star seal glows softly on the rolled cream parchment in sunlit air."
+  },
+  {
+    "id": "IMG_119",
+    "lens": "35mm medium environmental framing",
+    "action_layer": "On the left beside the sunlit stall counter, @{Grant Hollis (VR)} examines the glowing cyan wax compass-star seal while holding @{Region Teleport Scroll} in right gloved hand with empty open left hand lowered at his side; on the right, unarmed @{System Fairy Pip} hovers attentively with empty open hands beside the floating translucent @{System HUD Panel} glowing with crisp cyan-and-gold filigree borders.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Four-second gentle medium focus shift between the glowing cyan wax seal in his gloved hand and the shimmering holographic tooltip window floating beside the attentive fairy."
+  },
+  {
+    "id": "IMG_120",
+    "lens": "24mm wide establishing panoramic framing",
+    "action_layer": "Ground eye-level wide sunlit panorama looking out from the bright paved stone-concrete outer gate apron of @{Suncrest Gate Meadow}, framing the clean pale-stone arched footbridge spanning a sparkling crystal turquoise brook into a lush sunlit emerald starter meadow dotted with wildflowers and gentle rolling hills beneath fluffy white clouds in a cerulean sky, with lively natural-tall-adult-scale novice adventurers in varied leather and tunic starter gear striding across the arched footbridge toward the meadow.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Sweeping 8-second wide glide across the sunlit gate apron as turquoise brook water shimmers beneath the arched footbridge and novice adventurers stream toward swaying emerald hills."
+  }
+]

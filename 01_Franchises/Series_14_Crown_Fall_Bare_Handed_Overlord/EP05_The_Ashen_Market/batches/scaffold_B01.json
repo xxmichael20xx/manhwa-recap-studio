@@ -1,0 +1,520 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "High above a smoking volcanic gorge, Bastion 3's elevated rail viaduct buckles beneath swirling crimson storm clouds. Armored bridge gates seal the northern approach completely shut, while jagged blue lightning rips across bent steel tracks down the broken southern span.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_002",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in bastion 3 rail viaduct.",
+    "narrative_sync": "Towering four-and-a-half meters above the warped steel rails, the Storm-Cinder Regional Monarch grips its jagged bone glaive in its right claw. Ninety-five thousand combat power crushes the bridge air flat while violent electric-blue arcs spit right across Cole's path.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_003",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Ashen Crown Enforcers",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Standing beyond the smoke at the northern bridge lip, Commander Cassian Vane narrows his cold eyes at the raging monster ahead. He is far too smart to trade blows with an A-Rank witness right beside a live Regional Monarch.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_004",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Holding his tall Ashen Sovereign Halberd locked in his right hand, Vane snaps a crisp withdrawal gesture with his left gauntlet. His black-armored Ashen Crown Enforcers pivot instantly, sprinting in tight formation behind Bastion 3's east steel blast doors.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_005",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Commander Cassian Vane",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Watching the armored squad seal thick blast doors shut while Vane stays planted alone behind the northern joint, Cole reads the trap cleanly. Vane never planned to fight here; he intends to drop this whole span into the canyon.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_006",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Bracing both armored boots firmly behind the intact northern bridge seam, Commander Vane draws his heavy halberd high beside his right shoulder. Searing crimson-violet flame coils tight along the broad war-blade, turning the damp canyon air scorching hot.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_007",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Commander Vane whips his blazing halberd downward in a savage sweeping arc aimed straight at the viaduct's weakened support girders beneath Cole. A razor-thin crescent of crimson-violet energy screams along the steel rails toward the main bridge trusses.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_008",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "The blazing crimson-violet wave cleaves cleanly through four thick steel support girders beneath the center bridge span in a deafening shriek of torn iron. White-hot rivets shear loose into the wind as the concrete deck splits straight across.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_009",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "With a thunderous metallic groan, sixty yards of concrete rail deck drop straight out from beneath Cole's boots toward the smoking canyon below. Even the towering Regional Monarch feels the southern rail trestle tilt violently under its heavy storm-plated claws.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_010",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Standing completely unbothered on the intact northern bridge lip, Vane plants his halberd upright in his right hand. He gazes coldly down into the smoke. Letting the canyon Monarch erase the witness and tribute ledger costs him zero soldiers.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_011",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "Massive slabs of sheared bridge concrete and twisted iron rails plunge end-over-end down the sheer black canyon cliffs toward the glowing volcanic floor below. Rising waves of orange cinder haze rush straight up from the deep chasm to swallow them.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_012",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Plunging rapidly beside a tumbling slab of rail concrete, Cole tucks his scorched coat tight and flares razor-white air rings around his boots. Calmly twisting mid-drop, he steers his descent straight toward a wide volcanic terrace rushing up below.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_013",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in bastion 3 rail viaduct.",
+    "narrative_sync": "Refusing to let its marked human target escape down the gorge alive, the Regional Monarch kicks hard off the crumbling southern trestle. It plunges straight downward after Cole as blinding electric-blue arcs stream behind its jagged bone glaive.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_014",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Both the unarmed outlaw and the raging Regional Monarch vanish deep into the glowing cinder trench far below. Commander Vane turns cleanly away from the sheared viaduct edge. In his cold view, no A-Rank human survives thirty seconds down there.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_015",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Cinder-Basin Rift Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in cinder basin quarry.",
+    "narrative_sync": "Deep beneath the sheared bridge stretches the Cinder-Basin Rift Quarry, a brutal volcanic bowl carved with terraced basalt ledges and towering obsidian ore pillars. Rusted excavator cranes loom beside glowing orange magma vents pulsing beneath the crimson Rift sky.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_016",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Cole slams both boots hard across a terraced basalt ledge inside the quarry, driving straight into a tight shoulder roll over loose volcanic gravel. His forged A-Rank frame absorbs the brutal canyon drop in a sharp ring of kicked cinder dust.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_017",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Rising quickly into a low bare-handed stance between two jagged obsidian ore pillars, Cole catches his balance. The Cracked Iron Ring on his left finger pulses ice-cold as the Zero-Throne Crucible locks onto the descending Monarch's crushing presence.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_018",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Three seconds later, the Storm-Cinder Regional Monarch crashes straight onto the central quarry floor, gripping its towering bone glaive in its right claw. Thick basalt plates fracture in violent spiderweb cracks fifty yards wide across the smoking volcanic basin.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_019",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Boiling cinder smoke and orange lava sparks whip outward as the four-and-a-half-meter Monarch straightens above its impact crater, locking electric eyes onto Cole's terrace. Every crackling surge of blue lightning along its spine shakes rusted crane chains nearby.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_020",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "An Emperor-class thirty-second survival timer flares sharply inside Cole's vision while the Crucible combat download begins climbing from zero. He cannot break a ninety-five-thousand-power Regional Monarch blind; his sole job right now is staying alive long enough to learn.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_021",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Lunging forward with terrifying speed for a giant monster, the Regional Monarch whips its massive bone glaive sideways straight across Cole's basalt ledge. Blinding electric-blue storm trails carve through the hot quarry air behind the notched bone edge.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_022",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Staying strictly in Physical Mode to guard every drop of mana, Cole launches sideways off the splitting terrace ahead of the blade. The bone glaive shears that basalt ledge cleanly into flying volcanic rock dust right behind his boots.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_023",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in cinder basin quarry.",
+    "narrative_sync": "Touching down lightly behind a towering obsidian ore pillar, Cole sprints straight around the dark jagged column to cut the monster's sightline. Inside his mind, the Crucible download climbs smoothly past fifteen percent while twenty-five seconds remain on the clock.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_024",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Snarling in crackling static, the Regional Monarch drives its jagged bone glaive straight through the thick obsidian pillar in one brutal sweeping chop. Exploding shards of black volcanic glass shower the quarry floor as Cole darts behind a rusted excavator.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards"
+    ]
+  }
+]

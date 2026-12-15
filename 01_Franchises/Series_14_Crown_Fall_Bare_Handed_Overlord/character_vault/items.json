@@ -174,7 +174,147 @@
       "reference_plate": "21_Item_Ashen_Crown_Breach_Beacon.jpg",
       "hasPlate": true,
       "episodes": [
-        "EP03_First_Throne_Down"
+        "EP03_First_Throne_Down",
+        "EP04_The_Dual_Element_Heir"
+      ]
+    },
+    {
+      "id": "tempest_pyre_longsword",
+      "name": "Tempest-Pyre Longsword",
+      "token": "@{Tempest-Pyre Longsword}",
+      "flowName": "Tempest-Pyre Longsword",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "Kaelen Drake's Epic A-Rank dual-element Covenant saber channeling Fire and Lightning.",
+      "dna": "single solitary ornate curved dark-obsidian and gold Covenant dueling saber with twin parallel glowing ember-orange and electric-blue elemental fuller channels along the single blade and an intricate brass handguard hilt, textless artwork",
+      "dna_prompt_anchor": "@{Tempest-Pyre Longsword}, single solitary ornate curved dark-obsidian and gold Covenant dueling saber with twin parallel glowing ember-orange and electric-blue elemental fuller channels along the single blade and an intricate brass handguard hilt, textless artwork",
+      "visual_dna": "single solitary ornate curved dark-obsidian and gold Covenant dueling saber with twin parallel glowing ember-orange and electric-blue elemental fuller channels along the single blade and an intricate brass handguard hilt, textless artwork",
+      "reference_plate": "28_Item_Tempest_Pyre_Longsword.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04_The_Dual_Element_Heir"
+      ]
+    },
+    {
+      "id": "ashen_sovereign_halberd",
+      "name": "Ashen Sovereign Halberd",
+      "token": "@{Ashen Sovereign Halberd}",
+      "flowName": "Ashen Sovereign Halberd",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "Commander Cassian Vane's Epic S-Rank Ashen Crown war halberd.",
+      "dna": "single solitary long dark-steel war halberd with a sweeping crescent axe head, tapered iron spear tip, and a fissured crimson-violet crystal core socketed below the collar on a matte-black iron shaft, textless artwork",
+      "dna_prompt_anchor": "@{Ashen Sovereign Halberd}, single solitary long dark-steel war halberd with a sweeping crescent axe head, tapered iron spear tip, and a fissured crimson-violet crystal core socketed below the collar on a matte-black iron shaft, textless artwork",
+      "visual_dna": "single solitary long dark-steel war halberd with a sweeping crescent axe head, tapered iron spear tip, and a fissured crimson-violet crystal core socketed below the collar on a matte-black iron shaft, textless artwork",
+      "reference_plate": "29_Item_Ashen_Sovereign_Halberd.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04_The_Dual_Element_Heir",
+        "EP05_The_Ashen_Market"
+      ]
+    },
+    {
+      "id": "thunder_cleaver_bone_glaive",
+      "name": "Thunder-Cleaver Bone Glaive",
+      "token": "@{Thunder-Cleaver Bone Glaive}",
+      "flowName": "Thunder-Cleaver Bone Glaive",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "The Storm-Cinder Regional Monarch's massive bone-and-obsidian storm glaive wielded single-handedly in its right claw.",
+      "dna": "single solitary colossal jagged ivory-bone and dark-obsidian war glaive with crackling electric-blue storm runes along its broad hooked blade and heavy bone-spined shaft, textless artwork",
+      "dna_prompt_anchor": "@{Thunder-Cleaver Bone Glaive}, single solitary colossal jagged ivory-bone and dark-obsidian war glaive with crackling electric-blue storm runes along its broad hooked blade and heavy bone-spined shaft, textless artwork",
+      "visual_dna": "single solitary colossal jagged ivory-bone and dark-obsidian war glaive with crackling electric-blue storm runes along its broad hooked blade and heavy bone-spined shaft, textless artwork",
+      "reference_plate": "30_Item_Thunder_Cleaver_Bone_Glaive.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04_The_Dual_Element_Heir",
+        "EP05_The_Ashen_Market"
+      ]
+    },
+    {
+      "id": "sovereign_bone_fingerless_gauntlets",
+      "name": "Sovereign-Bone Fingerless Gauntlets",
+      "token": "@{Sovereign-Bone Fingerless Gauntlets}",
+      "flowName": "Sovereign-Bone Fingerless Gauntlets",
+      "type": "Conduit",
+      "category": "Accessories",
+      "description": "Epic-to-Legendary ivory-bone and obsidian fingerless forearm vambraces forged by Mina Cho from Storm-Cinder Regional Monarch bone plates.",
+      "dna": "single solitary sleek fingerless forearm gauntlet and knuckle-guard crafted from layered ivory Monarch bone and matte-black obsidian etched with glowing cyan-gold rune seams, leaving fingers open and bare, textless artwork",
+      "dna_prompt_anchor": "@{Sovereign-Bone Fingerless Gauntlets}, single solitary sleek fingerless forearm gauntlet and knuckle-guard crafted from layered ivory Monarch bone and matte-black obsidian etched with glowing cyan-gold rune seams, leaving fingers open and bare, textless artwork",
+      "visual_dna": "single solitary sleek fingerless forearm gauntlet and knuckle-guard crafted from layered ivory Monarch bone and matte-black obsidian etched with glowing cyan-gold rune seams, leaving fingers open and bare, textless artwork",
+      "reference_plate": "31_Item_Sovereign_Bone_Fingerless_Gauntlets.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP05_The_Ashen_Market"
+      ]
+    },
+    {
+      "id": "ashen_tribute_manifest",
+      "name": "Ashen Tribute Manifest",
+      "token": "@{Ashen Tribute Manifest}",
+      "flowName": "Ashen Tribute Manifest",
+      "type": "Artifact",
+      "category": "Artifacts",
+      "description": "Encrypted Ashen Crown convoy ledger recovered from the Ashen Ridge Relay Outpost detailing Bastion 3 tribute shipments.",
+      "dna": "single solitary battered matte-black armored hexagonal metal data-slate stamped with an inverted seven-point crimson crown emblem and a glowing red-amber encrypted lattice screen, textless artwork",
+      "dna_prompt_anchor": "@{Ashen Tribute Manifest}, single solitary battered matte-black armored hexagonal metal data-slate stamped with an inverted seven-point crimson crown emblem and a glowing red-amber encrypted lattice screen, textless artwork",
+      "visual_dna": "single solitary battered matte-black armored hexagonal metal data-slate stamped with an inverted seven-point crimson crown emblem and a glowing red-amber encrypted lattice screen, textless artwork",
+      "reference_plate": "32_Item_Ashen_Tribute_Manifest.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04_The_Dual_Element_Heir",
+        "EP05_The_Ashen_Market"
+      ]
+    },
+    {
+      "id": "ashen_dominion_greatsword",
+      "name": "Ashen Dominion Greatsword",
+      "token": "@{Ashen Dominion Greatsword}",
+      "flowName": "Ashen Dominion Greatsword",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "High Regent Malrik Thorne's Legendary King-tier greatsword powered by a tribute Mythic Crown Shard socketed inside its seven-point crossguard.",
+      "dna": "single solitary colossal dark-obsidian steel King-tier greatsword with a broad jagged single-pointed blade laced with glowing ash-crimson rune channels and a heavy seven-point dark iron crossguard housing a palm-sized glowing crimson-gold triangular crystal shard in its center socket, textless artwork",
+      "dna_prompt_anchor": "@{Ashen Dominion Greatsword}, single solitary colossal dark-obsidian steel King-tier greatsword with a broad jagged single-pointed blade laced with glowing ash-crimson rune channels and a heavy seven-point dark iron crossguard housing a palm-sized glowing crimson-gold triangular crystal shard in its center socket, textless artwork",
+      "visual_dna": "single solitary colossal dark-obsidian steel King-tier greatsword with a broad jagged single-pointed blade laced with glowing ash-crimson rune channels and a heavy seven-point dark iron crossguard housing a palm-sized glowing crimson-gold triangular crystal shard in its center socket, textless artwork",
+      "reference_plate": "36_Item_Ashen_Dominion_Greatsword.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP06_Five_Shards_and_the_Fallen_Crown"
+      ]
+    },
+    {
+      "id": "glacial_cleaver_war_axe",
+      "name": "Glacial-Cleaver War Axe",
+      "token": "@{Glacial-Cleaver War Axe}",
+      "flowName": "Glacial-Cleaver War Axe",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "The Frost-Vein Regional Monarch's colossal glacial war axe wielded single-handedly in its right claw.",
+      "dna": "single solitary massive jagged translucent cyan-ice and dark slate-obsidian battle axe with a sweeping frost-serrated crescent head and frost-veined obsidian haft, textless artwork",
+      "dna_prompt_anchor": "@{Glacial-Cleaver War Axe}, single solitary massive jagged translucent cyan-ice and dark slate-obsidian battle axe with a sweeping frost-serrated crescent head and frost-veined obsidian haft, textless artwork",
+      "visual_dna": "single solitary massive jagged translucent cyan-ice and dark slate-obsidian battle axe with a sweeping frost-serrated crescent head and frost-veined obsidian haft, textless artwork",
+      "reference_plate": "37_Item_Glacial_Cleaver_War_Axe.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP06_Five_Shards_and_the_Fallen_Crown"
+      ]
+    },
+    {
+      "id": "molten_core_siege_hammer",
+      "name": "Molten-Core Siege Hammer",
+      "token": "@{Molten-Core Siege Hammer}",
+      "flowName": "Molten-Core Siege Hammer",
+      "type": "Weapon",
+      "category": "Weapons",
+      "description": "The Iron-Maw Regional Monarch's gravity-heavy molten slag siege warhammer wielded single-handedly in its right claw.",
+      "dna": "single solitary colossal square-headed slag-iron and volcanic-basalt warhammer vented with glowing molten-orange furnace cracks across its heavy striking block on a thick riveted black iron shaft, textless artwork",
+      "dna_prompt_anchor": "@{Molten-Core Siege Hammer}, single solitary colossal square-headed slag-iron and volcanic-basalt warhammer vented with glowing molten-orange furnace cracks across its heavy striking block on a thick riveted black iron shaft, textless artwork",
+      "visual_dna": "single solitary colossal square-headed slag-iron and volcanic-basalt warhammer vented with glowing molten-orange furnace cracks across its heavy striking block on a thick riveted black iron shaft, textless artwork",
+      "reference_plate": "38_Item_Molten_Core_Siege_Hammer.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP06_Five_Shards_and_the_Fallen_Crown"
       ]
     }
   ]

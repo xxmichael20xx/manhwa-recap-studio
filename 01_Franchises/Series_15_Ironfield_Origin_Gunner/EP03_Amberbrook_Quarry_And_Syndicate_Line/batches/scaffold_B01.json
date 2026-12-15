@@ -1,0 +1,475 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 6 | HP 215/215 | MP 68/68 | 210 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Day Three morning breaks bright across the emerald ridge as BLANK locks his dual-barrel scattergun.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Heads up, partner! Heavy boots just locked down the northern highway right below us!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "suncrest_gate_meadow",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest gate meadow.",
+    "narrative_sync": "Down along Suncrest Gate Meadow, sunlight glints over Ironcrown banners lining the open quarry road.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Fresh off overnight party grinding, Level Nine Bramwell Cole strides across the road in crimson half-plate.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Flexing his riveted steel knuckle gauntlets, Bramwell deploys paid trackers watching every traveler heading north.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOUNTY: $250,000 USD CASH | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant watches calmly from above—no safe-zone tricks, just paid mercenaries chasing two hundred fifty thousand cash.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "TARGET: BRAMWELL COLE | LV 9 | ROADBLOCK ACTIVE",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Bramwell power-leveled to Nine overnight with a full squad! Charging through them wastes everything!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant agrees without blinking—fighting a full guild patrol head-on burns dive time he will not spare.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest emerald wilds.",
+    "narrative_sync": "Right beside a mossy ridge boulder below, two heavy Pebble Turtles doze on sunlit grass.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Past the ridge lies a steep sunlit eastern limestone trail climbing straight into Amberbrook Quarry.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Oh, I see that grin! One clever bank shot turns sleepy turtles into instant chaos!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Steadying his cobalt scout coat against warm stone, Grant lines up a sharp bank angle.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Ricochet Shot Rank Two cracks off the ridge boulder right behind both resting Pebble Turtles!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Pebble Turtle",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Pebble Turtle} in suncrest emerald wilds.",
+    "narrative_sync": "Spooked by the glowing cyan blast, two armored rock shells tumble wildly downhill toward the road!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "suncrest_gate_meadow",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Bramwell Cole",
+      "Pebble Turtle",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Pebble Turtle} in suncrest gate meadow.",
+    "narrative_sync": "Both startled Pebble Turtles crash straight through Bramwell's roadside checkpoint, scattering paid scouts across the meadow!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "suncrest_gate_meadow",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Bramwell Cole",
+      "Pebble Turtle",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Bramwell throws up his heavy steel gauntlets, stumbling backward in crimson plate cursing the sudden stampede!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "High on the sunlit ridge, Grant cracks his breech open cleanly for his one-point-eight second reload.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 6 | HP 215/215 | MP 62/68 | ROADBLOCK BROKEN",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Six mana to break an entire Syndicate blockade without trading a single punch! Classic BLANK!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Down on the chaotic road, Bramwell barks furious orders while scanning the wrong western treeline.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "While trackers wrestle furious turtles below, Grant sprints unseen up the steep sunlit limestone trail.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Cool morning wind sweeps his uncovered silver-streaked hair as green forest canopy drops far behind.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Bramwell wasted his whole morning guarding a dirt highway while we took the roof!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Pale ochre canyon steps rise right ahead where cautious launch-week squads still fear to climb.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Clearing the sunlit crest cleanly, BLANK steps into Zone Two—the towering Amberbrook Limestone Quarry!",
+    "locked_state_clauses": []
+  }
+]

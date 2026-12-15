@@ -1,6 +1,6 @@
 # 📜 Manhwa Recap Studio — Persistent Release & Episode Ledger
 
-> **Last Synced:** `2026-12-11 09:08` via `node studio/scripts/tracker.js`  
+> **Last Synced:** `2026-12-15 02:44` via Studio / `node studio/scripts/tracker.js`  
 > **Source of Truth:** Permanent Markdown history. Deleting local `.mp4` or `images/` files will **never** remove rows logged here.
 
 ---
@@ -9,6 +9,7 @@
 
 | Series | Release / Act | Episodes | Compiled At | Published Date | Runtime | Master File | Notes |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| `Series_14_Crown_Fall_Bare_Handed_Overlord` | Act 2 | `EP04–EP06` | 2026-12-12 13:52 | — | `02:10:59` | `Series_14_Crown_Fall_Bare_Handed_Overlord_Act2_Master_20261212_1352_1080p.mp4` | — |
 | `Series_04_The_Billion_Year_Sovereign` | Act 7 | `EP26–EP30` | 2026-12-11 02:39 | — | `02:46:43` | `Series_04_The_Billion_Year_Sovereign_Act7_Master_20261211_0237_1080p.mp4` | — |
 | `Series_10_Consecutive_Hit_Resonance` | Act 3 | `EP09–EP12` | 2026-12-10 02:14 | — | `02:02:48` | `Series_10_Consecutive_Hit_Resonance_Act3_Master_20261210_0213_1080p.mp4` | — |
 | `Series_11_Proficiency_Multiplier_Archmage` | Act 3 | `EP09–EP12` | 2026-12-09 00:28 | — | `02:04:19` | `Series_11_Proficiency_Multiplier_Archmage_Act3_Master_20261209_0027_1080p.mp4` | — |
@@ -127,3 +128,8 @@
 | `Series_14_Crown_Fall_Bare_Handed_Overlord` | `EP01` | 144 | 2026-12-07 01:09 | 2026-12-07 01:12 | `00:37:18` | **Compiled** |
 | `Series_14_Crown_Fall_Bare_Handed_Overlord` | `EP02` | 144 | 2026-12-07 01:24 | 2026-12-07 01:26 | `00:36:55` | **Compiled** |
 | `Series_14_Crown_Fall_Bare_Handed_Overlord` | `EP03` | 192 | 2026-12-07 00:49 | 2026-12-07 00:53 | `00:47:57` | **Compiled** |
+| `Series_14_Crown_Fall_Bare_Handed_Overlord` | `EP04` | 168 | 2026-12-12 11:41 | 2026-12-12 11:52 | `00:43:11` | **Compiled** |
+| `Series_14_Crown_Fall_Bare_Handed_Overlord` | `EP05` | 168 | 2026-12-12 12:32 | 2026-12-12 12:43 | `00:42:31` | **Compiled** |
+| `Series_14_Crown_Fall_Bare_Handed_Overlord` | `EP06` | 168 | 2026-12-12 13:19 | 2026-12-12 13:32 | `00:45:17` | **Compiled** |
+| `Series_15_Ironfield_Origin_Gunner` | `EP01` | 198 | 2026-12-14 17:23 | 2026-12-15 02:44 | `00:22:02` | **Compiled** |
+| `Series_15_Ironfield_Origin_Sling_Master` | `EP01` | 144 | 2026-12-13 13:42 | 2026-12-13 13:45 | `00:36:44` | **Compiled** |

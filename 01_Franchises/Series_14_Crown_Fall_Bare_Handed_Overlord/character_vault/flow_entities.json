@@ -174,6 +174,168 @@
       "token": "@{Bastion 4 — Breached Wall Plaza}",
       "flowName": "Bastion 4 — Breached Wall Plaza",
       "kind": "location"
+    },
+    "Sovereign-Gauntleted Cole": {
+      "id": "sovereign_gauntleted_cole",
+      "token": "@{Sovereign-Gauntleted Cole}",
+      "flowName": "Sovereign-Gauntleted Cole",
+      "kind": "character"
+    },
+    "Kaelen Drake": {
+      "id": "kaelen_drake",
+      "token": "@{Kaelen Drake}",
+      "flowName": "Kaelen Drake",
+      "kind": "character"
+    },
+    "Broker Marcus Reed": {
+      "id": "broker_marcus_reed",
+      "token": "@{Broker Marcus Reed}",
+      "flowName": "Broker Marcus Reed",
+      "kind": "character"
+    },
+    "Commander Cassian Vane": {
+      "id": "commander_cassian_vane",
+      "token": "@{Commander Cassian Vane}",
+      "flowName": "Commander Cassian Vane",
+      "kind": "character"
+    },
+    "Ashen Crown Enforcers": {
+      "id": "ashen_crown_enforcers",
+      "token": "@{Ashen Crown Enforcers}",
+      "flowName": "Ashen Crown Enforcers",
+      "kind": "character"
+    },
+    "Storm-Cinder Regional Monarch": {
+      "id": "storm_cinder_monarch",
+      "token": "@{Storm-Cinder Regional Monarch}",
+      "flowName": "Storm-Cinder Regional Monarch",
+      "kind": "creature"
+    },
+    "Tempest-Pyre Longsword": {
+      "id": "tempest_pyre_longsword",
+      "token": "@{Tempest-Pyre Longsword}",
+      "flowName": "Tempest-Pyre Longsword",
+      "kind": "item"
+    },
+    "Ashen Sovereign Halberd": {
+      "id": "ashen_sovereign_halberd",
+      "token": "@{Ashen Sovereign Halberd}",
+      "flowName": "Ashen Sovereign Halberd",
+      "kind": "item"
+    },
+    "Thunder-Cleaver Bone Glaive": {
+      "id": "thunder_cleaver_bone_glaive",
+      "token": "@{Thunder-Cleaver Bone Glaive}",
+      "flowName": "Thunder-Cleaver Bone Glaive",
+      "kind": "item"
+    },
+    "Sovereign-Bone Fingerless Gauntlets": {
+      "id": "sovereign_bone_fingerless_gauntlets",
+      "token": "@{Sovereign-Bone Fingerless Gauntlets}",
+      "flowName": "Sovereign-Bone Fingerless Gauntlets",
+      "kind": "item"
+    },
+    "Ashen Tribute Manifest": {
+      "id": "ashen_tribute_manifest",
+      "token": "@{Ashen Tribute Manifest}",
+      "flowName": "Ashen Tribute Manifest",
+      "kind": "item"
+    },
+    "Zero-Throne Crucible — Sovereign Arena": {
+      "id": "zero_throne_crucible_sovereign_arena",
+      "token": "@{Zero-Throne Crucible — Sovereign Arena}",
+      "flowName": "Zero-Throne Crucible — Sovereign Arena",
+      "kind": "location"
+    },
+    "Ashen Ridge Relay Outpost": {
+      "id": "ashen_ridge_relay_outpost",
+      "token": "@{Ashen Ridge Relay Outpost}",
+      "flowName": "Ashen Ridge Relay Outpost",
+      "kind": "location"
+    },
+    "Bastion 3 — Rift Exchange Hall": {
+      "id": "bastion_3_rift_exchange_hall",
+      "token": "@{Bastion 3 — Rift Exchange Hall}",
+      "flowName": "Bastion 3 — Rift Exchange Hall",
+      "kind": "location"
+    },
+    "Bastion 3 — Rift Rail Viaduct": {
+      "id": "bastion_3_rail_viaduct",
+      "token": "@{Bastion 3 — Rift Rail Viaduct}",
+      "flowName": "Bastion 3 — Rift Rail Viaduct",
+      "kind": "location"
+    },
+    "Cinder-Basin Rift Quarry": {
+      "id": "cinder_basin_quarry",
+      "token": "@{Cinder-Basin Rift Quarry}",
+      "flowName": "Cinder-Basin Rift Quarry",
+      "kind": "location"
+    },
+    "Bastion 3 — Ashen Vault Dock": {
+      "id": "bastion_3_ashen_vault_dock",
+      "token": "@{Bastion 3 — Ashen Vault Dock}",
+      "flowName": "Bastion 3 — Ashen Vault Dock",
+      "kind": "location"
+    },
+    "High Regent Malrik Thorne": {
+      "id": "high_regent_malrik_thorne",
+      "token": "@{High Regent Malrik Thorne}",
+      "flowName": "High Regent Malrik Thorne",
+      "kind": "character"
+    },
+    "Frost-Vein Regional Monarch": {
+      "id": "frost_vein_monarch",
+      "token": "@{Frost-Vein Regional Monarch}",
+      "flowName": "Frost-Vein Regional Monarch",
+      "kind": "creature"
+    },
+    "Iron-Maw Regional Monarch": {
+      "id": "iron_maw_monarch",
+      "token": "@{Iron-Maw Regional Monarch}",
+      "flowName": "Iron-Maw Regional Monarch",
+      "kind": "creature"
+    },
+    "Ashen Dominion Greatsword": {
+      "id": "ashen_dominion_greatsword",
+      "token": "@{Ashen Dominion Greatsword}",
+      "flowName": "Ashen Dominion Greatsword",
+      "kind": "item"
+    },
+    "Glacial-Cleaver War Axe": {
+      "id": "glacial_cleaver_war_axe",
+      "token": "@{Glacial-Cleaver War Axe}",
+      "flowName": "Glacial-Cleaver War Axe",
+      "kind": "item"
+    },
+    "Molten-Core Siege Hammer": {
+      "id": "molten_core_siege_hammer",
+      "token": "@{Molten-Core Siege Hammer}",
+      "flowName": "Molten-Core Siege Hammer",
+      "kind": "item"
+    },
+    "Bastion 3 — Outer Siege Causeway": {
+      "id": "bastion_3_outer_siege_causeway",
+      "token": "@{Bastion 3 — Outer Siege Causeway}",
+      "flowName": "Bastion 3 — Outer Siege Causeway",
+      "kind": "location"
+    },
+    "Bastion 3 — Sunken Breach Crater": {
+      "id": "bastion_3_sunken_breach_crater",
+      "token": "@{Bastion 3 — Sunken Breach Crater}",
+      "flowName": "Bastion 3 — Sunken Breach Crater",
+      "kind": "location"
+    },
+    "Bastion 3 — Ruined Perimeter Bridge": {
+      "id": "bastion_3_ruined_perimeter_bridge",
+      "token": "@{Bastion 3 — Ruined Perimeter Bridge}",
+      "flowName": "Bastion 3 — Ruined Perimeter Bridge",
+      "kind": "location"
+    },
+    "Zero-Throne Crucible — Astral Colosseum": {
+      "id": "zero_throne_crucible_astral_colosseum",
+      "token": "@{Zero-Throne Crucible — Astral Colosseum}",
+      "flowName": "Zero-Throne Crucible — Astral Colosseum",
+      "kind": "location"
     }
   }
 }

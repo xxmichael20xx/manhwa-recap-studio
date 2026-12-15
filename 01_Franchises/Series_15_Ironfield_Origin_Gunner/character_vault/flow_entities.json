@@ -1,0 +1,197 @@
+{
+  "franchise": "Series_15_Ironfield_Origin_Gunner",
+  "entities": {
+    "Grant Hollis (IRL)": {
+      "id": "grant_hollis_irl",
+      "token": "@{Grant Hollis (IRL)}",
+      "flowName": "Grant Hollis (IRL)",
+      "kind": "character"
+    },
+    "Grant Hollis (VR)": {
+      "id": "grant_hollis_vr",
+      "token": "@{Grant Hollis (VR)}",
+      "flowName": "Grant Hollis (VR)",
+      "kind": "character"
+    },
+    "Ruth Hollis (IRL)": {
+      "id": "ruth_hollis_irl",
+      "token": "@{Ruth Hollis (IRL)}",
+      "flowName": "Ruth Hollis (IRL)",
+      "kind": "character"
+    },
+    "Hannah Hollis (IRL)": {
+      "id": "hannah_hollis_irl",
+      "token": "@{Hannah Hollis (IRL)}",
+      "flowName": "Hannah Hollis (IRL)",
+      "kind": "character"
+    },
+    "Frank Hollis (IRL)": {
+      "id": "frank_hollis_irl",
+      "token": "@{Frank Hollis (IRL)}",
+      "flowName": "Frank Hollis (IRL)",
+      "kind": "character"
+    },
+    "Mikaela Reyes (IRL)": {
+      "id": "mikaela_reyes_irl",
+      "token": "@{Mikaela Reyes (IRL)}",
+      "flowName": "Mikaela Reyes (IRL)",
+      "kind": "character"
+    },
+    "System Fairy Pip": {
+      "id": "system_fairy_pip",
+      "token": "@{System Fairy Pip}",
+      "flowName": "System Fairy Pip",
+      "kind": "character"
+    },
+    "Dew Slime": {
+      "id": "dew_slime",
+      "token": "@{Dew Slime}",
+      "flowName": "Dew Slime",
+      "kind": "creature"
+    },
+    "Cap Mushroom": {
+      "id": "cap_mushroom",
+      "token": "@{Cap Mushroom}",
+      "flowName": "Cap Mushroom",
+      "kind": "creature"
+    },
+    "Pebble Turtle": {
+      "id": "pebble_turtle",
+      "token": "@{Pebble Turtle}",
+      "flowName": "Pebble Turtle",
+      "kind": "creature"
+    },
+    "Break-Action Mana Scattergun": {
+      "id": "break_action_mana_scattergun",
+      "token": "@{Break-Action Mana Scattergun}",
+      "flowName": "Break-Action Mana Scattergun",
+      "kind": "item"
+    },
+    "Region Teleport Scroll": {
+      "id": "region_teleport_scroll",
+      "token": "@{Region Teleport Scroll}",
+      "flowName": "Region Teleport Scroll",
+      "kind": "item"
+    },
+    "One-and-Only Awakening Stone": {
+      "id": "one_and_only_awakening_stone",
+      "token": "@{One-and-Only Awakening Stone}",
+      "flowName": "One-and-Only Awakening Stone",
+      "kind": "item"
+    },
+    "System HUD Panel": {
+      "id": "system_hud_panel",
+      "token": "@{System HUD Panel}",
+      "flowName": "System HUD Panel",
+      "kind": "item"
+    },
+    "Ironfield Neural Dive Pod": {
+      "id": "ironfield_neural_dive_pod",
+      "token": "@{Ironfield Neural Dive Pod}",
+      "flowName": "Ironfield Neural Dive Pod",
+      "kind": "item"
+    },
+    "Grant Bedroom (IRL)": {
+      "id": "grant_bedroom_irl",
+      "token": "@{Grant Bedroom (IRL)}",
+      "flowName": "Grant Bedroom (IRL)",
+      "kind": "location"
+    },
+    "Hollis Family Apartment": {
+      "id": "hollis_family_apartment",
+      "token": "@{Hollis Family Apartment}",
+      "flowName": "Hollis Family Apartment",
+      "kind": "location"
+    },
+    "St. Jude General ICU": {
+      "id": "st_jude_general_icu",
+      "token": "@{St. Jude General ICU}",
+      "flowName": "St. Jude General ICU",
+      "kind": "location"
+    },
+    "Suncrest Arrival Plaza": {
+      "id": "suncrest_arrival_plaza",
+      "token": "@{Suncrest Arrival Plaza}",
+      "flowName": "Suncrest Arrival Plaza",
+      "kind": "location"
+    },
+    "Suncrest Gate Meadow": {
+      "id": "suncrest_gate_meadow",
+      "token": "@{Suncrest Gate Meadow}",
+      "flowName": "Suncrest Gate Meadow",
+      "kind": "location"
+    },
+    "Suncrest Emerald Wilds": {
+      "id": "suncrest_emerald_wilds",
+      "token": "@{Suncrest Emerald Wilds}",
+      "flowName": "Suncrest Emerald Wilds",
+      "kind": "location"
+    },
+    "2041 Shattered VR Arena": {
+      "id": "vr_arena_flashback_2041",
+      "token": "@{2041 Shattered VR Arena}",
+      "flowName": "2041 Shattered VR Arena",
+      "kind": "location"
+    },
+    "2041 Rainy Alley": {
+      "id": "rainy_alley_flashback_2041",
+      "token": "@{2041 Rainy Alley}",
+      "flowName": "2041 Rainy Alley",
+      "kind": "location"
+    },
+    "Bramwell Cole": {
+      "id": "bramwell_cole",
+      "token": "@{Bramwell Cole}",
+      "flowName": "Bramwell Cole",
+      "kind": "character"
+    },
+    "Amber Golem": {
+      "id": "amber_golem",
+      "token": "@{Amber Golem}",
+      "flowName": "Amber Golem",
+      "kind": "creature"
+    },
+    "Crowned Dew King": {
+      "id": "crowned_dew_king",
+      "token": "@{Crowned Dew King}",
+      "flowName": "Crowned Dew King",
+      "kind": "creature"
+    },
+    "Sunforge Colossus": {
+      "id": "sunforge_colossus",
+      "token": "@{Sunforge Colossus}",
+      "flowName": "Sunforge Colossus",
+      "kind": "creature"
+    },
+    "Blue Mana Flask": {
+      "id": "blue_mana_flask",
+      "token": "@{Blue Mana Flask}",
+      "flowName": "Blue Mana Flask",
+      "kind": "item"
+    },
+    "Golden Enchant Scroll": {
+      "id": "golden_enchant_scroll",
+      "token": "@{Golden Enchant Scroll}",
+      "flowName": "Golden Enchant Scroll",
+      "kind": "item"
+    },
+    "Suncrest Forge Hall": {
+      "id": "suncrest_forge_hall",
+      "token": "@{Suncrest Forge Hall}",
+      "flowName": "Suncrest Forge Hall",
+      "kind": "location"
+    },
+    "Amberbrook Limestone Quarry": {
+      "id": "amberbrook_limestone_quarry",
+      "token": "@{Amberbrook Limestone Quarry}",
+      "flowName": "Amberbrook Limestone Quarry",
+      "kind": "location"
+    },
+    "Amberbrook Crystal Cavern": {
+      "id": "amberbrook_crystal_cavern",
+      "token": "@{Amberbrook Crystal Cavern}",
+      "flowName": "Amberbrook Crystal Cavern",
+      "kind": "location"
+    }
+  }
+}

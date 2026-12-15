@@ -1,0 +1,24 @@
+{"s":1,"e":"grant_hollis_vr","set":{"lv":9,"hp":295,"max_hp":295,"mp":92,"max_mp":92,"held_weapon":"golden_enchant_scroll","attire_damage":"none"},"reason":"EP04 Chunk 1 entry state inside sunlit Suncrest Forge Hall (460 Gold / $920 USD cumulative, 34G liquid, 7 Blue Mana Flasks, 6 Golden Enchant Scrolls, 1 Region Teleport Scroll)"}
+{"s":3,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Pays 4 liquid Gold (30G liquid left) to rent private enclosed mana-anvil booth inside Suncrest Forge Hall for OPSEC"}
+{"s":5,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Draws +0 Break-Action Mana Scattergun inside sealed private mana-anvil booth"}
+{"s":6,"e":"grant_hollis_vr","set":{"held_weapon":"golden_enchant_scroll"},"reason":"Prepares all 6 Golden Enchant Scrolls beside the glowing cyan mana anvil"}
+{"s":7,"e":"bramwell_cole","set":{"lv":9,"attire_damage":"none"},"reason":"Bramwell Cole leads Ironcrown raid squad into sunlit Suncrest Emerald Wilds toward willow basin"}
+{"s":9,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Safe enchanting Scroll 1 succeeds (100% safe): Break-Action Mana Scattergun upgraded to +1 (5 scrolls left)"}
+{"s":10,"e":"grant_hollis_vr","set":{"held_weapon":"golden_enchant_scroll"},"reason":"Draws next Golden Enchant Scroll for rapid safe +2/+3 cascade"}
+{"s":11,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Safe enchanting Scrolls 2 and 3 succeed (100% safe): Break-Action Mana Scattergun upgraded to +2 and +3 (3 scrolls left)"}
+{"s":13,"e":"grant_hollis_vr","set":{"held_weapon":"golden_enchant_scroll"},"reason":"Draws fourth Golden Enchant Scroll for guaranteed safe +4 upgrade"}
+{"s":14,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Safe enchanting Scroll 4 succeeds (100% safe): Break-Action Mana Scattergun upgraded to +4 (2 scrolls left)"}
+{"s":16,"e":"grant_hollis_vr","set":{"held_weapon":"golden_enchant_scroll"},"reason":"Snaps fifth Golden Enchant Scroll seal inside private booth"}
+{"s":17,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Safe enchanting Scrolls 5 and 6 succeed (100% safe): Break-Action Mana Scattergun reaches peak safe +6 (0 scrolls left; stops cleanly before risky +7)"}
+{"s":21,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Channels spare quarry Amber Core for Weapon Imbuing (+Mana DMG & Reload Speed), reducing breech reload from 1.8s to 1.45s"}
+{"s":23,"e":"crowned_dew_king","set":{"lv":10,"hp":1850,"max_hp":1850},"reason":"Lv.10 Field Boss Crowned Dew King (1,850 HP) erupts in Suncrest Emerald Wilds sunken willow basin against Ironcrown raid"}
+{"s":25,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Stows luminous +6 Break-Action Mana Scattergun before exiting private booth for safe-zone OPSEC"}
+{"s":30,"e":"grant_hollis_vr","set":{"held_weapon":"region_teleport_scroll"},"reason":"Buys 2 extra Region Teleport Scrolls for 4 Gold in Suncrest Arrival Plaza (3 scrolls total, 26G liquid remaining)"}
+{"s":32,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Tucks Region Teleport Scrolls away and walks empty-handed past Syndicate spotters through Suncrest Arrival Plaza and Gate Meadow"}
+{"s":50,"e":"crowned_dew_king","set":{"hp":1660,"max_hp":1850},"reason":"After 5 minutes of Ironcrown physical chips (-190 HP / 10.3%), Crowned Dew King retains 1,660/1,850 HP (89.7% intact, >=85% exclusive loot threshold open)"}
+{"s":74,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Draws +6 Imbued Break-Action Mana Scattergun on sunlit willow ridge overlooking sunken basin"}
+{"s":78,"e":"grant_hollis_vr","set":{"mp":85},"reason":"Fires Barrel 1: Anchoring Shot II (7 MP, 14s CD, 3.0s root) down at Crowned Dew King base (85/92 MP)"}
+{"s":79,"e":"crowned_dew_king","set":{"hp":1505,"max_hp":1850},"reason":"Anchoring Shot II +6 Resonant impact deals -155 damage (1,505/1,850 HP) and roots Crowned Dew King solid for 3.0s"}
+{"s":83,"e":"grant_hollis_vr","set":{"mp":81},"reason":"Fires Barrel 2: Spread Shot II (4 MP, 6s CD) across exposed turquoise vortex core (81/92 MP, both barrels now spent)"}
+{"s":84,"e":"crowned_dew_king","set":{"hp":1310,"max_hp":1850},"reason":"Spread Shot II +6 Resonant volley deals -195 damage (1,310/1,850 HP; 350 total damage by Grant flips primary aggro onto BLANK)"}
+{"s":88,"e":"grant_hollis_vr","set":{"lv":9,"hp":295,"max_hp":295,"mp":81,"max_mp":92,"held_weapon":"break_action_mana_scattergun","attire_damage":"none"},"reason":"Chunk 1 exit state on sunlit willow ridge (460 Gold / 26G liquid, 7 Blue Mana Flasks, 3 Region Teleport Scrolls, +6 Scattergun 1.45s reload both barrels spent and hinged open for IMG_089 reload)"}

@@ -1,0 +1,276 @@
+{
+  "franchise": "Series_15_Ironfield_Origin_Gunner",
+  "strict_continuity": true,
+  "episodes": {
+    "EP01_Three_Years_Before_Launch": {
+      "start_state": {
+        "level": 1,
+        "highest_level": 1,
+        "stats": {
+          "STR": 8,
+          "AGI": 12,
+          "VIT": 10,
+          "PER": 14,
+          "INT": 10
+        },
+        "pools": {
+          "max_hp": 120,
+          "max_mp": 40,
+          "gold_g": 0,
+          "cash_usd": 0
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 1 },
+            { "name": "Spread Shot", "level": 1 },
+            { "name": "Ricochet Shot", "level": 1 },
+            { "name": "Anchoring Shot", "level": 1 }
+          ]
+        }
+      },
+      "end_state": {
+        "level": 3,
+        "highest_level": 3,
+        "stats": {
+          "STR": 10,
+          "AGI": 16,
+          "VIT": 13,
+          "PER": 18,
+          "INT": 12
+        },
+        "pools": {
+          "max_hp": 145,
+          "max_mp": 50,
+          "gold_g": 18,
+          "cash_usd": 36
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 1 },
+            { "name": "Spread Shot", "level": 1 },
+            { "name": "Ricochet Shot", "level": 1 },
+            { "name": "Anchoring Shot", "level": 1 }
+          ]
+        }
+      }
+    },
+    "EP02_The_Bounty_Hunt_And_Escrow_Loop": {
+      "start_state": {
+        "level": 3,
+        "highest_level": 3,
+        "stats": {
+          "STR": 10,
+          "AGI": 16,
+          "VIT": 13,
+          "PER": 18,
+          "INT": 12
+        },
+        "pools": {
+          "max_hp": 145,
+          "max_mp": 50,
+          "gold_g": 18,
+          "cash_usd": 36
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 1 },
+            { "name": "Spread Shot", "level": 1 },
+            { "name": "Ricochet Shot", "level": 1 },
+            { "name": "Anchoring Shot", "level": 1 }
+          ]
+        }
+      },
+      "end_state": {
+        "level": 6,
+        "highest_level": 6,
+        "stats": {
+          "STR": 13,
+          "AGI": 22,
+          "VIT": 18,
+          "PER": 24,
+          "INT": 16
+        },
+        "pools": {
+          "max_hp": 215,
+          "max_mp": 68,
+          "gold_g": 210,
+          "cash_usd": 420
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 1 },
+            { "name": "Spread Shot", "level": 2 },
+            { "name": "Ricochet Shot", "level": 2 },
+            { "name": "Anchoring Shot", "level": 1 }
+          ]
+        }
+      }
+    },
+    "EP03_Amberbrook_Quarry_And_Syndicate_Line": {
+      "start_state": {
+        "level": 6,
+        "highest_level": 6,
+        "stats": {
+          "STR": 13,
+          "AGI": 22,
+          "VIT": 18,
+          "PER": 24,
+          "INT": 16
+        },
+        "pools": {
+          "max_hp": 215,
+          "max_mp": 68,
+          "gold_g": 210,
+          "cash_usd": 420
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 1 },
+            { "name": "Spread Shot", "level": 2 },
+            { "name": "Ricochet Shot", "level": 2 },
+            { "name": "Anchoring Shot", "level": 1 }
+          ]
+        }
+      },
+      "end_state": {
+        "level": 9,
+        "highest_level": 9,
+        "stats": {
+          "STR": 16,
+          "AGI": 29,
+          "VIT": 23,
+          "PER": 31,
+          "INT": 21
+        },
+        "pools": {
+          "max_hp": 295,
+          "max_mp": 92,
+          "gold_g": 460,
+          "cash_usd": 920
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 2 },
+            { "name": "Spread Shot", "level": 2 },
+            { "name": "Ricochet Shot", "level": 2 },
+            { "name": "Anchoring Shot", "level": 2 }
+          ]
+        }
+      }
+    },
+    "EP04_Crowned_Dew_King_And_Plus_Six_Forge": {
+      "start_state": {
+        "level": 9,
+        "highest_level": 9,
+        "stats": {
+          "STR": 16,
+          "AGI": 29,
+          "VIT": 23,
+          "PER": 31,
+          "INT": 21
+        },
+        "pools": {
+          "max_hp": 295,
+          "max_mp": 92,
+          "gold_g": 460,
+          "cash_usd": 920
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 2 },
+            { "name": "Spread Shot", "level": 2 },
+            { "name": "Ricochet Shot", "level": 2 },
+            { "name": "Anchoring Shot", "level": 2 }
+          ]
+        }
+      },
+      "end_state": {
+        "level": 12,
+        "highest_level": 12,
+        "stats": {
+          "STR": 20,
+          "AGI": 36,
+          "VIT": 29,
+          "PER": 39,
+          "INT": 26
+        },
+        "pools": {
+          "max_hp": 410,
+          "max_mp": 120,
+          "gold_g": 820,
+          "cash_usd": 1640
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 2 },
+            { "name": "Spread Shot", "level": 3 },
+            { "name": "Ricochet Shot", "level": 2 },
+            { "name": "Anchoring Shot", "level": 2 }
+          ]
+        }
+      }
+    },
+    "EP05_Sunforge_Colossus_And_Global_Radar": {
+      "start_state": {
+        "level": 12,
+        "highest_level": 12,
+        "stats": {
+          "STR": 20,
+          "AGI": 36,
+          "VIT": 29,
+          "PER": 39,
+          "INT": 26
+        },
+        "pools": {
+          "max_hp": 410,
+          "max_mp": 120,
+          "gold_g": 820,
+          "cash_usd": 1640
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 2 },
+            { "name": "Spread Shot", "level": 3 },
+            { "name": "Ricochet Shot", "level": 2 },
+            { "name": "Anchoring Shot", "level": 2 }
+          ]
+        }
+      },
+      "end_state": {
+        "level": 16,
+        "highest_level": 16,
+        "stats": {
+          "STR": 25,
+          "AGI": 46,
+          "VIT": 37,
+          "PER": 50,
+          "INT": 33
+        },
+        "pools": {
+          "max_hp": 560,
+          "max_mp": 155,
+          "gold_g": 2800,
+          "cash_usd": 24100
+        },
+        "skills": {
+          "equipped": [
+            { "name": "Vital Harvest", "level": 1 },
+            { "name": "Basic Shot", "level": 3 },
+            { "name": "Spread Shot", "level": 3 },
+            { "name": "Ricochet Shot", "level": 3 },
+            { "name": "Anchoring Shot", "level": 2 }
+          ]
+        }
+      }
+    }
+  }
+}

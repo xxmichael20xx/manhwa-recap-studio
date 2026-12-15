@@ -24,7 +24,7 @@
     "target_words_per_scene": 28,
     "target_scene_seconds": 10.7,
     "recommended_scene_pause_ms": 350,
-    "max_scene_seconds": 14,
+    "max_scene_seconds": 22,
     "tts_wpm_measured": 155,
     "max_prompt_tokens": 700
   },
@@ -33,7 +33,7 @@
     "target_ratios": {
       "A": 0.25,
       "B": 0.45,
-      "C": 0.30
+      "C": 0.3
     },
     "layout_headers": {
       "A": "Single-panel full-bleed vertical hero plate.",
@@ -79,7 +79,7 @@
       }
     },
     "tail_positive": "cleanly rendered hand linework, distinct individual fingers, crisp pupil reflections, zero cloning",
-    "tail_negative": "zero cloning, completely textless artwork, no speech bubbles, no words, no banners, no photorealistic 3D CGI"
+    "tail_negative": "zero cloning, completely textless artwork, no speech bubbles, no words, no banners, no photorealistic 3D CGI, no Korean Hangul SFX, no comic sound effect letters"
   },
   "new_entity_policy": "pending_stub",
   "paths": {

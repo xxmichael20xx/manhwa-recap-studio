@@ -557,6 +557,7 @@ for (let i = 0; i < sceneIds.length; i++) {
 
   // Gate G39 Automatic Lens Diversity & Anti-Stagnation Guard
   const isPropStage = header.stage === 'prop' || (activeCast.length === 0 && header.props?.length > 0)
+  const isPopulatedEstablishing = activeCast.length === 0 && !isPropStage && (zone.populated_crowd === true || header.stage === 'crowd_establishing')
   const paletteKey = isPropStage
     ? 'prop'
     : activeCast.length === 0
@@ -616,6 +617,7 @@ for (let i = 0; i < sceneIds.length; i++) {
   const safeLens = String(lens || '').replace(/\b(?:ultra-wide\s+panoramic|ultra-wide|panoramic)\b/gi, 'wide full-bleed').replace(/\s{2,}/g, ' ').trim()
   const isHudSceneEarly = Boolean(
     (parsedScene.hudText || '').trim() ||
+    (franchise.vr_overlay_mode === 'flow_baked' && (parsedScene.vrOverlay || '').trim()) ||
     [...(header.props || []), ...(parsedScene.itemRefs || [])].some(p =>
       /\b(?:hud|simulator\s+interface|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(p)
     )
@@ -742,10 +744,11 @@ for (let i = 0; i < sceneIds.length; i++) {
     if (isResting) {
       return `resting ${tokens} at side`
     }
-    const isTwoHanded = weaponProps.some(hp => {
+    const explicitSingleHand = /\b(?:strictly\s+in\s+(?:the\s+)?(?:right|left)\s+(?:hand|claw)|(?:completely\s+)?empty\s+open\s+(?:left|right)\s+(?:hand|claw))\b/i.test(localAct)
+    const isTwoHanded = !explicitSingleHand && (weaponProps.some(hp => {
       const dnaBlob = `${hp.name} ${hp.ent?.grip_style || ''} ${hp.ent?.dna || ''} ${hp.ent?.visual_dna || ''}`
       return /\b(?:two-handed|two handed|greatsword|greatblade|greataxe|halberd|polearm|scythe|longbow|colossal|massive)\b/i.test(dnaBlob)
-    }) || /\b(?:with|in)\s+both\s+(?:[a-z-]+\s+)?hands?\b|\bboth\s+(?:gloved\s+)?(?:hands|palms)\b[^.?!]{0,45}(?:@\{Carved|staff|blade|sword)/i.test(localAct)
+    }) || /\b(?:with|in)\s+both\s+(?:[a-z-]+\s+)?hands?\b|\bboth\s+(?:gloved\s+)?(?:hands|palms)\b[^.?!]{0,45}(?:@\{Carved|staff|blade|sword)/i.test(localAct))
     if (isTwoHanded) {
       return `wielding ${tokens} with both hands`
     }
@@ -846,7 +849,7 @@ for (let i = 0; i < sceneIds.length; i++) {
   }
 
   const boundHandheldTokens = new Set()
-  const isRingOrWearable = name => /\b(?:ring|signet|amulet|pendant|bracelet|necklace|circlet|crown|medallion|brooch|pin|badge|crest|insignia|knuckle-?bands?|gauntlets?|vambraces?|gloves?|hand-?wraps?|bracers?)\b/i.test(name)
+  const isRingOrWearable = name => /\b(?:ring|signet|amulet|pendant|bracelet|necklace|circlet|crown|medallion|brooch|pin|badge|crest|insignia|knuckle-?bands?|gauntlets?|vambraces?|gloves?|hand-?wraps?|bracers?)\b/i.test(name) && !/\b(?:shard|fragment|crystal|beacon|manifest|scroll|stone|core)\b/i.test(name)
 
   for (const cToken of activeCast) {
     const cleanName = cToken.replace(/[@{}]/g, '').trim()
@@ -858,10 +861,7 @@ for (let i = 0; i < sceneIds.length; i++) {
         const comp = PromptDnaCompiler.compileEntityBlock(ent, entityStates[ent.id] || {}, null, { lean: false })
         sceneDnaHashes[ent.id] = comp.dnaHash
         let block = PromptDnaCompiler.applyEntityTimelineOverride(comp.compiledBlock, ent.id, sceneNum, activeTimelineOverrides).block
-        const isCombatPruning = (livingCast.length >= 2 || (header.stage || '').toLowerCase() === 'combat') && !(/(?<!medium-)\b(?:wide|full[- ]body|establishing)\b/i.test(lens))
-        if (ent.kind === 'character' && isCombatPruning) {
-          block = pruneToCombatSilhouetteDna(block, ent, comp.activeStatePhrases || [])
-        }
+        // Always preserve 100% exact verbatim Stage 1 character DNA + outfits (zero paraphrased combat_silhouette_dna swaps).
         if (ent.kind === 'creature' && typeof ent.silhouette === 'string' && ent.silhouette.trim()) {
           const sil = ent.silhouette.trim()
           if (!block.toLowerCase().includes(sil.toLowerCase())) {
@@ -988,13 +988,15 @@ for (let i = 0; i < sceneIds.length; i++) {
     })
     layer2 = propBlocks.join(', ')
   } else {
-    layer2 = 'Completely unpopulated environment'
+    layer2 = isPopulatedEstablishing
+      ? 'Lively populated fantasy environment filled with realistic full-height adult players, merchants, and adventuring parties matching building doorway and stall height across foreground, midground, and background (zero miniature or tiny ant-sized figures)'
+      : 'Completely unpopulated environment'
   }
 
   // 3. Layer 3: Spatial Enclosure & Lighting (Respecting Zone Interior/Subterranean Lighting + Lean Anchor)
   const activeLightingMode = resolveSceneLighting(sId, scriptClauses.get(sId) || '', zone, worldState, zoneId)
-  const useCompactZone = isLeanMode && (livingCast.length >= 2 || (header.stage || '').toLowerCase() === 'combat') && typeof zone.compact_anchor === 'string' && zone.compact_anchor.trim().length > 0
-  const useLeanZone = isLeanMode && typeof zone.scene_anchor === 'string' && zone.scene_anchor.trim().length > 0
+  const useCompactZone = !isPopulatedEstablishing && isLeanMode && (livingCast.length >= 2 || (header.stage || '').toLowerCase() === 'combat') && typeof zone.compact_anchor === 'string' && zone.compact_anchor.trim().length > 0
+  const useLeanZone = !isPopulatedEstablishing && isLeanMode && typeof zone.scene_anchor === 'string' && zone.scene_anchor.trim().length > 0
   const baseZoneCanon = useCompactZone
     ? zone.compact_anchor
     : (useLeanZone ? zone.scene_anchor : resolveZoneCanon(sId, zoneId, zone, header, worldState))
@@ -1012,9 +1014,10 @@ for (let i = 0; i < sceneIds.length; i++) {
   const windowVantage = zone.window_vantage || ''
   const locEnt = Object.values(entities).find(e => e.kind === 'location' && (e.id === zoneId || (e.aliases || []).some(a => a.toLowerCase() === zoneId.toLowerCase())))
   const zoneTokenName = locEnt ? locEnt.token.replace(/^@\{|\}$/g, '') : (zone.name || zoneId.replace(/_/g, ' '))
+  const zoneLabel = isPopulatedEstablishing ? (zone.name || zoneTokenName) : `@{${zoneTokenName}}`
   const layer3 = isLeanMode
-    ? `Spatial Enclosure: @{${zoneTokenName}} (${sanitizedCanon}), ${lightingPhrase}`
-    : `Spatial Enclosure: @{${zoneTokenName}} (${sanitizedCanon}). ${lightingPhrase}${vantage ? ', ' + vantage : ''}${windowVantage ? ', ' + windowVantage : ''}`
+    ? `Spatial Enclosure: ${zoneLabel} (${sanitizedCanon}), ${lightingPhrase}`
+    : `Spatial Enclosure: ${zoneLabel} (${sanitizedCanon}). ${lightingPhrase}${vantage ? ', ' + vantage : ''}${windowVantage ? ', ' + windowVantage : ''}`
 
   // 4. Layer 4: Action Layer & Guards
   if (zoneId && zoneTokenName) {
@@ -1107,6 +1110,18 @@ for (let i = 0; i < sceneIds.length; i++) {
       .trim()
   }
 
+  // Anti-handwear-stripping guard: when an active actor wears hand-wraps, knuckle-pads, gloves, or gauntlets,
+  // normalize "bare hand/palm/fist/knuckles" in layer4 to "unarmed ..." so Google Flow never erases vaulted handwear.
+  const castHasHandwear = charDnaBlocks.some(b => /\b(?:gauntlets?|knuckle[- ]?(?:bands?|guards?|pads?)|fist[- ]?guards?|hand[- ]?wraps?|gloves?|vambraces?)\b/i.test(b))
+  if (castHasHandwear) {
+    layer4 = layer4
+      .replace(/\bunarmed\s+bare\s+(hands?|palms?|fists?|knuckles)\b/gi, 'unarmed $1')
+      .replace(/\bbare\s+(?:(left|right)\s+)?(?:(?:scarred|bruised|open|raised|bloodied|calloused|[a-z]+-[a-z]+)\s+)?(hands?|palms?|fists?|knuckles)\b/gi, (_, side, part) => `unarmed ${side ? side + ' ' : ''}${part}`)
+      .replace(/\bbare-handed\b/gi, 'unarmed')
+      .replace(/\s{2,}/g, ' ')
+      .trim()
+  }
+
   // <hud_text> Contract: fail fast if HUD/System Panel prop declared without <hud_text>, else compile into Layer 4
   const hudPropDeclared = [...(header.props || []), ...(parsedScene.itemRefs || [])].find(p =>
     /\b(?:hud|simulator\s+interface|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(p)
@@ -1190,6 +1205,8 @@ for (let i = 0; i < sceneIds.length; i++) {
     if (activeCast.length === 0) {
       if (stationaryProps.length > 0 || (header.props && header.props.length > 0) || (header.stage && header.stage.toLowerCase() === 'prop')) {
         negParts.push('solitary prop still life', 'completely unpopulated', 'zero humans', 'zero warriors', 'zero characters', 'zero hands')
+      } else if (zone.populated_crowd === true || header.stage === 'crowd_establishing') {
+        negParts.push('lively populated world atmosphere', 'realistic full-height adult players and merchants matching doorway scale', 'zero miniature or ant-sized figures')
       } else {
         negParts.push('100% unpopulated environment', 'zero humans', 'zero people', 'zero characters')
       }
@@ -1205,9 +1222,12 @@ for (let i = 0; i < sceneIds.length; i++) {
       }
       if (heldWeaponProps.length > 0) {
         const hasBladedWeapon = heldWeaponProps.some(hp => /\b(?:sword|blade|dagger|knife|knives|saber|katana|halberd|spear|axe|lance)\b/i.test(`${hp.name} ${hp.ent?.dna || ''}`))
-        const hasCrownedStaff = heldWeaponProps.some(hp => /\b(?:orb|crystal|core|crown|prong|pronged|fang|crescent|gem|archstaff)\b/i.test(`${hp.name} ${hp.ent?.dna || ''}`))
+        const hasHammerOrMace = heldWeaponProps.some(hp => /\b(?:hammer|warhammer|maul|mace|club)\b/i.test(`${hp.name} ${hp.ent?.dna || ''}`))
+        const hasCrownedStaff = heldWeaponProps.some(hp => /\b(?:staff|scepter|rod|wand|archstaff)\b/i.test(`${hp.name} ${hp.ent?.dna || ''}`) && /\b(?:orb|crystal|core|crown|prong|pronged|fang|crescent|gem|archstaff)\b/i.test(`${hp.name} ${hp.ent?.dna || ''}`))
         if (hasBladedWeapon) {
           negParts.push('plain leather waist belt with unencumbered hips, wielding only declared blades')
+        } else if (hasHammerOrMace) {
+          negParts.push('plain belt, single heavy warhammer matching reference plate, zero staffs, zero blades')
         } else if (hasCrownedStaff) {
           negParts.push('plain belt, crowned arcane staff matching reference plate, zero spearheads, zero blades')
         } else {
@@ -1215,7 +1235,7 @@ for (let i = 0; i < sceneIds.length; i++) {
         }
       }
       if (hasRingProp && !hasRingNegativeGuard) {
-        negParts.push('single slim ring on one finger only, bare knuckles, unarmored hands')
+        negParts.push(castHasHandwear ? 'single slim ring on one finger only' : 'single slim ring on one finger only, bare knuckles, unarmored hands')
       } else if (!hasRingProp && /\b(amulet|pendant|bracelet|necklace)\b/i.test(propsJoined)) {
         negParts.push('snug worn jewelry')
       }
@@ -1223,14 +1243,14 @@ for (let i = 0; i < sceneIds.length; i++) {
       const vfxBarrierShatterGuard = activeVaultEntities.map(e => e.vfx_profile?.barrier_shatter).find(Boolean) || franchise.style?.vfx_guards?.barrier_shatter
       const vfxBarrierGuard = activeVaultEntities.map(e => e.vfx_profile?.barrier).find(Boolean) || franchise.style?.vfx_guards?.barrier
       if (isNeedleCast) {
-        negParts.push(vfxNeedleGuard || 'slender glowing projectile ray only')
+        negParts.push(vfxNeedleGuard || 'slender glowing projectile ray strictly')
       } else if (/\b(bolt|arrow|lance|beam)\b/i.test(actionLower)) {
         negParts.push('slender projectile beam')
       }
       if (hasBarrierContext && hasBarrierShatter) {
         negParts.push(vfxBarrierShatterGuard || 'translucent glowing energy barrier fragments dissolving into sparks')
       } else if (hasBarrierContext) {
-        negParts.push(vfxBarrierGuard || 'translucent arcane energy barrier only')
+        negParts.push(vfxBarrierGuard || 'translucent arcane energy barrier strictly')
       }
     }
     for (const ng of entityNegativeGuards) {
@@ -1263,6 +1283,8 @@ for (let i = 0; i < sceneIds.length; i++) {
     if (activeCast.length === 0) {
       if (stationaryProps.length > 0 || (header.props && header.props.length > 0) || (header.stage && header.stage.toLowerCase() === 'prop')) {
         layer5 = SAFE_TAIL_PROP_FOCUSED + (tailNeg ? `, ${tailNeg}` : '')
+      } else if (zone.populated_crowd === true || header.stage === 'crowd_establishing') {
+        layer5 = 'lively populated world illustration with soft-focus distant background players and merchants, zero foreground focal strangers, pure 100% textless artwork, no speech bubbles, no comic SFX, no watermarks, no signatures, no photorealistic 3D CGI' + (tailNeg ? `, ${tailNeg}` : '.')
       } else {
         layer5 = '100% environment landscape illustration, completely unpopulated, zero humans, zero people, zero characters, zero pedestrians, zero figures in the sky, pristine landscape, pure 100% textless artwork, no speech bubbles, no comic SFX, no watermarks, no signatures, no photorealistic 3D CGI' + (tailNeg ? `, ${tailNeg}` : '.')
       }
@@ -1311,7 +1333,9 @@ for (let i = 0; i < sceneIds.length; i++) {
       layer5 += ' Zero duplicate weapons.'
     }
     if (hasRingProp && !hasRingNegativeGuard) {
-      layer5 += ' Single slim ring on one finger only, bare knuckles, zero gauntlets, zero armored gloves, zero multiple rings, zero floating rings.'
+      layer5 += castHasHandwear
+        ? ' Single slim ring on one finger only, zero multiple rings, zero floating rings.'
+        : ' Single slim ring on one finger only, bare knuckles, zero gauntlets, zero armored gloves, zero multiple rings, zero floating rings.'
     } else if (!hasRingProp && /\b(amulet|pendant|bracelet|necklace)\b/i.test(propsJoined)) {
       layer5 += ' Worn snugly on body, never floating, zero oversized floating jewelry.'
     }
@@ -1326,7 +1350,7 @@ for (let i = 0; i < sceneIds.length; i++) {
     if (hasBarrierContext && hasBarrierShatter) {
       layer5 += ` ${vfxBarrierShatterFull || 'Translucent glowing barrier fragments dissolving into sparks, zero solid gemstones, zero mineral crystals.'}`
     } else if (hasBarrierContext) {
-      layer5 += ` ${vfxBarrierFull || 'Translucent glowing energy barrier only.'}`
+      layer5 += ` ${vfxBarrierFull || 'Translucent glowing energy barrier strictly.'}`
     }
     if (!hasCreatureOnly && activeCast.length > 0 && (activeCast.length >= 2 || heldWeaponProps.length > 0)) {
       layer5 += ' Strictly two arms and two hands per character, zero third hands, zero severed forearms, zero merged sleeves, zero extra limbs.'
@@ -1337,9 +1361,62 @@ for (let i = 0; i < sceneIds.length; i++) {
   }
 
   const stripTrailingDot = s => String(s || '').trim().replace(/\.+$/, '')
-  let fullPrompt = `${[layer1, layer2, layer3, layer4].map(stripTrailingDot).filter(Boolean).join('. ')}. ${String(layer5 || '').trim()}`
+  const rawVrOverlayForBake = (parsedScene.vrOverlay || '').trim()
+  let bakedVrClause = ''
+  if (franchise.vr_overlay_mode === 'flow_baked' && rawVrOverlayForBake) {
+    try {
+      const ov = JSON.parse(rawVrOverlayForBake)
+      const ovParts = []
+      const targets = Array.isArray(ov.targets) ? ov.targets : (ov.target ? [ov.target] : [])
+      const hasHits = Array.isArray(ov.hits) && ov.hits.length > 0
+      const hasPlayerTarget = targets.some(t => /\b(?:blank|player)\b/i.test(String(t?.name || '')))
+      if (targets.length > 0) {
+        const tSpecs = targets.map(t => {
+          const hp = Math.max(0, Number(t.hp_after ?? t.hp_before ?? t.max_hp ?? 0))
+          const maxHp = Math.max(1, Number(t.max_hp ?? t.hp_before ?? 100))
+          const pct = Math.round((hp / maxHp) * 100)
+          const fillDesc = hp <= 0
+            ? 'completely empty dark HP bar'
+            : (pct >= 65 ? 'glowing green HP bar' : (pct >= 30 ? 'glowing amber HP bar' : 'low glowing crimson-amber HP bar'))
+          const cleanName = String(t.name || '').replace(/\s*\(HP\)\s*$/i, '').trim()
+          return `a translucent dark-slate glass VR floating nameplate with amber "LV.${t.lv || 1}" tab on top-left, crisp white "${cleanName}" below it on the left, "${hp}/${maxHp}" aligned on the right, and a ${fillDesc} spanning along the bottom`
+        })
+        ovParts.push(`${hasPlayerTarget ? 'floating cleanly above each labeled combatant appear' : 'above each opposing target strictly float'} ${tSpecs.join('; ')}`)
+      }
+      if (hasHits) {
+        const hSpecs = ov.hits.map(h => h.crit
+          ? `blazing golden popup "CRITICAL HIT! ${h.value}"`
+          : `glowing electric-cyan popup "${h.value}"`)
+        ovParts.push(`with floating damage ${hSpecs.join(', ')} popping off impact`)
+      } else if (targets.length > 0) {
+        ovParts.push('zero floating damage numbers')
+      }
+      if (targets.length > 0 && !hasPlayerTarget) {
+        ovParts.push('zero overhead player nameplate on the left side')
+      }
+      if (ov.banner) {
+        ovParts.push(`${ovParts.length > 0 ? 'and ' : ''}a translucent glowing sky-wide VR banner overhead reading "${ov.banner}"`)
+      }
+      if (ovParts.length > 0) {
+        bakedVrClause = `Floating VR UI: ${ovParts.join(', ')}, zero bottom-right skill pill`
+        const hudTailPhrase = hasHits
+          ? 'crisp legible English VR MMORPG HUD typography, floating target LV and HP bars, and glowing floating damage numbers'
+          : (targets.length > 0
+            ? 'crisp legible English VR MMORPG HUD typography and floating target LV and HP bars strictly, zero floating damage numbers'
+            : 'crisp legible English VR MMORPG HUD typography and glowing sky-wide VR banner text')
+        layer5 = String(layer5 || '')
+          .replace(/pure\s+100%\s+textless\s+artwork/gi, hudTailPhrase)
+          .replace(/zero caption boxes, zero character bio cards,\s*/gi, '')
+      }
+    } catch (_) {}
+  }
+
+  let fullPrompt = `${[layer1, layer2, layer3, layer4, bakedVrClause].map(stripTrailingDot).filter(Boolean).join('. ')}. ${String(layer5 || '').trim()}`
   if (activeCast.length >= 2) {
-    fullPrompt = enforceCombatWordCeiling(sId, layer1, layer2, layer3, layer4, layer5, 250).fullPrompt
+    // Compact Layer 1/5 boilerplate with a 25w headroom below G45 ceiling (never touches Layer 2 verbatim Stage 1 DNA)
+    const bakedBonus = bakedVrClause ? Math.min(140, bakedVrClause.split(/\s+/).length + 12) : 0
+    const g45Budget = (330 + Math.max(0, livingCast.length - 1) * 110 + bakedBonus) - 25
+    fullPrompt = enforceCombatWordCeiling(sId, layer1, layer2, layer3, [layer4, bakedVrClause].map(stripTrailingDot).filter(Boolean).join('. '), layer5, g45Budget).fullPrompt
   }
   const promptWordCount = fullPrompt.trim().split(/\s+/).filter(Boolean).length
   compiledPromptWordCounts.push({ id: sId, words: promptWordCount })
@@ -1351,7 +1428,9 @@ for (let i = 0; i < sceneIds.length; i++) {
     return findVaultEntity(rawP)?.name || rawP
   })
   const promptTokens = [...fullPrompt.matchAll(/@\{([^}]+)\}/g)].map(m => m[1].trim())
-  const allSceneRefs = [...new Set([...cleanCast, zoneTokenName, ...cleanProps, ...promptTokens])].filter(Boolean)
+  const allSceneRefs = isPopulatedEstablishing
+    ? [...new Set([...cleanCast, ...cleanProps, ...promptTokens])].filter(Boolean)
+    : [...new Set([...cleanCast, zoneTokenName, ...cleanProps, ...promptTokens])].filter(Boolean)
   const charRefsStr = allSceneRefs.join(', ')
   const itemRefsStr = [...new Set(cleanProps)].join(', ')
   const dnaHashesAttr = Object.keys(sceneDnaHashes).length > 0
@@ -1362,6 +1441,11 @@ for (let i = 0; i < sceneIds.length; i++) {
   const transitionAttr = isAdjacentOrSame ? 'adjacent' : 'cut'
   prevCompiledZoneId = zoneId
 
+  const animationPriority = (parsedScene.animationPriority || '').trim().toUpperCase()
+  const animationPrompt = (parsedScene.animationPrompt || '').trim()
+  const vrOverlay = (parsedScene.vrOverlay || '').trim()
+  const animationLines = `${animationPriority ? `  <animation_priority>${animationPriority}</animation_priority>\n` : ''}${animationPrompt ? `  <animation_prompt>${animationPrompt}</animation_prompt>\n` : ''}${vrOverlay ? `  <vr_overlay>${vrOverlay}</vr_overlay>\n` : ''}`
+
   compiledSceneNodes.push(`<scene id="${sId}" zone="${zoneId}" tier="${tier}" transition="${transitionAttr}"${dnaHashesAttr}>
   <character_refs>${charRefsStr}</character_refs>
   <item_refs>${itemRefsStr}</item_refs>
@@ -1370,7 +1454,7 @@ for (let i = 0; i < sceneIds.length; i++) {
   <visual_literal>${header.actor} in ${zoneId.replace(/_/g, ' ')}.</visual_literal>
   <narrative_sync>${cleanNarrativeClause}</narrative_sync>
   <action_layer>${actionLayer}</action_layer>
-${hudText ? `  <hud_text>${hudText}</hud_text>\n` : ''}  <prompt>
+${hudText ? `  <hud_text>${hudText}</hud_text>\n` : ''}${animationLines}  <prompt>
     ${fullPrompt}
   </prompt>
 </scene>`)

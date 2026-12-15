@@ -1,0 +1,604 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Pressing its crushing reach advantage without hesitation, the Frost-Vein Monarch storms down the flood-trench, scraping its crystalline axe blade along the reinforced concrete wall. Blinding showers of frozen sparks and razor ice shards erupt into the dark air behind its relentless stride.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_026",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Breathing pale frost vapor into the bitter chill, Cole kicks off the slanted concrete wall to vault cleanly over a low sweep aimed straight at his ankles. Every razor-close evasion feeds pure battle timing into the Sovereign Arena, climbing past fifty-one percent.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_027",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "High Regent Malrik Thorne",
+      "Bastion 3 — Outer Siege Causeway",
+      "Ashen Dominion Greatsword"
+    ],
+    "item_refs": [
+      "Ashen Dominion Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{High Regent Malrik Thorne} in bastion 3 outer siege causeway.",
+    "narrative_sync": "High above on the ruined overpass, High Regent Malrik Thorne narrows his cold pale eyes as he studies Cole's bare-handed dodging deep inside the flood-trench below. That Level 9 warlord is measuring angles deliberately rather than scrambling in mindless panic for survival.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_028",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Down inside the narrow trench, the Frost-Vein Monarch plants both clawed feet wide and slams the broad flat of its Glacial-Cleaver War Axe directly onto the concrete floor. A blinding ring of jagged glacial shockwaves bursts outward across the entire flood channel.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_029",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Stiffened by creeping frost coating his boots and knees, Cole loses half a crucial beat trying to leap clear of the surging glacial wave. He floods emergency defensive mana straight into his ivory-bone gauntlets just as the crushing frost tide hits home.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_030",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Charging directly behind its own freezing shockwave, the Frost-Vein Monarch whips both massive shoulders through a vicious diagonal axe cleave across the choked concrete channel. Condensed cyan frost-force forms an inescapable slicing wall spanning every inch of the narrow flood-trench floor.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_031",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "The glacial axe shockwave smashes through Cole's guard, slamming him against concrete with cracked ribs. Frost burns his scarred coat hem while hairline cracks spider his gauntlets, dropping him to two hundred ten health and one hundred forty mana.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_032",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Coughing red mist onto the rimed concrete as he forces himself upright off the cracked wall, Cole refuses to fold despite knives of pain slicing his ribs. Across his vision, the Sovereign Arena download bar ticks past seventy-four percent—two more swings left.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_033",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Sensing wounded prey pinned tight against the frosted trench wall, the Frost-Vein Monarch surges forward in a merciless finishing lunge. Its immense crystalline war axe drops vertically in a blinding overhead chop engineered to cleave armored blast bunkers cleanly in half.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_034",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Gritting through stabbing agony across his cracked ribs, Cole rolls shoulder-first straight toward the Monarch's planted hoof instead of backing away. The glacial axe buries deep into empty concrete behind him, spraying sharp frozen stone shrapnel past his torn coat collar.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_035",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Ripping its crystalline blade free in a roaring plume of stone dust, the Frost-Vein Monarch whips a brutal reverse backhand cleave back across the narrow channel. That desperate sweeping arc carries enough sheer glacial weight to snap Cole's bruised spine cleanly.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_036",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Ducking low beneath the screaming cyan crescent, Cole plants one cracked ivory-bone palm against the frozen floor to spin smoothly inside the blade's dead zone. Every shifting joint across the Monarch's swinging shoulders locks into his combat scanner at ninety-four percent.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_037",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Enraged by the bleeding human slipping beneath its reach once again, the Frost-Vein Monarch hauls both massive arms overhead for a trench-splitting guillotine strike. Blinding glacial pressure condenses along the jagged crystalline edge hovering directly above Cole's lifted chin.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_038",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Holding steady inside the axe's freezing shadow with bright blood streaking his lip, Cole watches the glowing counter chime one hundred percent complete. Every roaring sound across Bastion 3 cuts dead as reality snaps pure black around his battered silhouette.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_039",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in zero throne crucible sovereign arena.",
+    "narrative_sync": "Inside the pitch-black obsidian stillness of the Zero-Throne Crucible Sovereign Arena, time locks dead still across the outside siege causeway. Vast reflective obsidian floor tiles stretch beneath luminous golden constellation rings, handing Cole endless rounds of lethal sparring inside one frozen heartbeat.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_040",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Across the glossy obsidian floor, a translucent hollow glowing cyan-blue holographic wireframe lattice of the Frost-Vein Monarch materializes in combat stance. Gripping a matching hollow cyan wireframe war axe, the pure wireframe phantom mirrors every single strike tempo Cole just endured.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_041",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Frost-Vein Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Glacial-Cleaver War Axe",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frost-Vein Regional Monarch} in zero throne crucible sovereign arena.",
+    "narrative_sync": "On the opening wireframe bout, the glowing cyan holographic Monarch unleashes its overhead guillotine chop at punishing full speed. Cole steps forward to test an inside palm deflection, and the translucent wireframe blade shears clean through his bruised shoulder in blue sparks.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_042",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Reforming smoothly across the black obsidian tiles without blinking, Cole charges straight back into the translucent cyan wireframe titan. On spar eighty, he slips the overhead chop and batters the glowing wireframe shaft, only to take a brutal simulated pommel strike.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_043",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Brutal reset bleeds into brutal reset as Cole drives through hundreds of relentless high-speed exchanges against the hollow glowing cyan-blue wireframe lattice. Every simulated defeat trims away another wasted centimeter until the entire skeletal rhythm of Glacial Severance Art opens clean.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_044",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "By spar two hundred forty, Cole catches the lone structural flaw pulsing white-hot along the translucent cyan wireframe lattice. Directly beneath the war axe head sits a narrow joint-seam fault line that shudders wide open during every full-weight overhead swing.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_045",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Searing mental strain spikes behind Cole's eyes as Emperor-class Mind-Burn bleeds his mana reserve down to one hundred ten out of five hundred twenty. Fresh dark blood trickles steadily beneath his nose while his cold gaze locks squarely onto one clean kill.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_046",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Stepping into the decisive wireframe bout with zero hesitation, Cole glides cleanly inside the descending hollow cyan holographic axe's blind angle. Both cracked ivory-bone gauntlets snap upward into exact twin-clamp alignment right on the vibrating stress collar beneath the wireframe blade head.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_047",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Clamping both gauntleted palms onto that pulsing joint-seam, Cole twists his shoulders hard and snaps the translucent cyan wireframe war axe straight in two. The hollow holographic Monarch shatters instantly into drifting ribbons of blue light dust across the obsidian floor.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_048",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Golden runes flare across the obsidian chamber as Glacial Severance Art hits one hundred percent perfection. A World-First Monarch Perfection bonus floods fifteen thousand essence into Cole's ledger, surging his total to one hundred five thousand as reality snaps back.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  }
+]

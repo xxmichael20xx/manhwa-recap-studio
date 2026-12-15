@@ -1,0 +1,19 @@
+{"scene":1,"entity":"lu_chen","outfit":"hoodie_charcoal","attire_damage":"torn_left_sleeve_and_cheek_cut"}
+{"scene":8,"entity":"silver_containment_column","lifecycle":"sealed"}
+{"scene":17,"entity":"ye_xingchen","attire_damage":"torn_left_shoulder_bleeding"}
+{"scene":23,"entity":"wang_bao","outfit":"red_plain_tee"}
+{"scene":26,"entity":"archive_warden_bai_jing","outfit":"archive_robe","held_weapon":"archive_resonance_mirror"}
+{"scene":26,"entity":"archive_warden_bai_lian","outfit":"archive_coat","held_weapon":"archive_resonance_mirror"}
+{"s":50,"e":"lu_chen","set":{"attire_damage":"widened_torn_left_sleeve_slashed_right_forearm_crimson_cuff_cheek_cut","posture":"combat_ready"},"reason":"Reflected twin-mirror convergence shear slashes Lu Chen's right forearm and slams his bruised left ribs into a marble monolith"}
+{"s":67,"e":"ye_xingchen","set":{"attire_damage":"torn_left_shoulder_bleeding_severe","posture":"standing_poised"},"reason":"Ye Xingchen's left shoulder wound tears wide open firing inverted Starfall counter-signal"}
+{"s":76,"e":"archive_resonance_mirror","set":{"lifecycle":"cracked"},"reason":"Bai Jing's Archive Resonance Mirror develops jagged spiderweb cracks from inverted Starfall tether jam"}
+{"s":87,"e":"archive_warden_bai_jing","set":{"held_weapon":"none","attire_damage":"cracked_capelet_and_halo"},"reason":"Redirected mirror beam shatters Bai Jing's Archive Resonance Mirror, scorching his left shoulder capelet and cracking his halo."}
+{"s":88,"e":"archive_warden_bai_jing","set":{"posture":"kneeling_shattered"},"reason":"Bai Jing is blown backward across ten paces of scorched marble and crashes onto one knee amid shattered glass."}
+{"s":92,"e":"lu_chen","set":{"attire_damage":"scorched_right_forearm_torn_left_sleeve_cheek_cut"},"reason":"Bai Lian's close-range mirror blast scorches Lu Chen's slashed right forearm deeper and chars his right sleeve."}
+{"s":97,"e":"archive_warden_bai_lian","set":{"held_weapon":"none","attire_damage":"scorched_right_sleeve_and_halo"},"reason":"Lu Chen's Stratum-5 palm strike shatters Bai Lian's Archive Resonance Mirror, tearing her right sleeve and splitting her halo."}
+{"s":97,"e":"archive_resonance_mirror","set":{"lifecycle":"shattered"},"reason":"Both Twin Archive Warden mirrors have been shattered across Floor Six."}
+{"s":98,"e":"archive_warden_bai_lian","set":{"posture":"kneeling_shattered"},"reason":"Bai Lian skids across the littered marble and drops heavily onto one knee beside her fallen brother."}
+{"s":100,"e":"silver_containment_column","set":{"lifecycle":"shattered"},"reason":"Broken mirror resonance shatters both Silver Containment Columns, freeing Mu Liuli and Zhan Kuo onto the marble floor."}
+{"s":104,"e":"lu_chen","set":{"held_weapon":"ascension_summons_token"},"reason":"Lu Chen draws his triple-fractured Ascension Summons Token as Stratum 6 unlocks."}
+{"s":107,"e":"lu_chen","set":{"held_weapon":"none"},"reason":"Lu Chen stows his newly stamped six-star Ascension Summons Token as Bai Jing warns of the Backlash Purge."}
+{"s":111,"e":"starfall_telemetry_relay_core","set":{"lifecycle":"shattered"},"reason":"The Tribunal's Backlash Purge detonates the Starfall Telemetry Relay Core into smoking obsidian wreckage."}

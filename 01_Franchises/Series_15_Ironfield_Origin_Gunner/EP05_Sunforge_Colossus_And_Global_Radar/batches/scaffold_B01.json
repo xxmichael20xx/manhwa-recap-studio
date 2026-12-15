@@ -1,0 +1,511 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Crystal Cavern"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook crystal cavern.",
+    "narrative_sync": "Sealed deep beneath Amberbrook Quarry, luminous cyan-amber crystal spires tower over bronze dungeon braziers.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 12 | HP 410/410 | MP 120/120 | 820 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Ten levels down, Grant faces the monumental Sunforge Colossus with two fresh plus-six barrels!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOSS: SUNFORGE COLOSSUS | LV 22 | HP 5,400/5,400",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Five thousand four hundred health, sealed stone doorway, and zero teleport scrolls allowed!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant keeps his pale-amber eyes steady—Ruth's forty-eight-hour clinic slot depends on winning right now.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "The sixteen-foot colossus hammers one massive crystal forearm straight down onto ancient flagstones with thunder!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "High agility launches Grant sharply sideways as shattered limestone erupts right where he stood!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Skidding smoothly onto his ranger boots, Grant clocks the giant's slow post-slam recovery lag.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "In his past life, top guilds wiped for months before cracking this titan's rhythm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Golden-limestone chest plates slide apart slightly, baring a blazing cyan-gold solar furnace core inside!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Look straight at its chest! Every heavy strike cracks that solar vent open!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "With white-gold visor eyes flaring, the colossus sweeps a roaring crystal fist across stone!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant ducks low beneath the sweeping stone gauntlet, spotting a tall cyan spire ahead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "One clean ankle pin buys three full seconds to nail a crystal bank shot!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ANCHORING SHOT II | MP 113/120 | LV 12",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Barrel one roars! Grant fires Anchoring Shot Rank Two low, spending seven mana cleanly!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SUNFORGE COLOSSUS | HP 5,190/5,400 | ROOTED 3.0s",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Cyan mana chains bolt its crystal ankle solid—two hundred ten damage, three-second root!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Straining furiously against glowing stone chains, the pinned titan pitches its open furnace forward!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant pivots smoothly across flagstones, aiming barrel two right toward the towering cyan spire!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "RICOCHET SHOT II | MP 107/120 | LV 12",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Barrel two fires Ricochet Shot Rank Two, burning six mana off the faceted crystal!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "CRITICAL HIT! -420 | BOSS HP 4,770/5,400",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "The banked mana blast drills straight into its furnace core—four hundred twenty critical damage!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "The three-second root snaps in golden sparks as the furious titan roars across cavern stone!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Both plus-six barrels click empty—Grant darts cleanly behind a thick perimeter limestone column!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Hinging the glowing breech open, Grant nails his one-point-four-five-second reload—both barrels charged fresh!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "A massive crystal forearm shears straight across the limestone column edge in flying dust!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant rolls low beneath tumbling stone fragments, rising cleanly with both barrels gleaming bright!",
+    "locked_state_clauses": []
+  }
+]

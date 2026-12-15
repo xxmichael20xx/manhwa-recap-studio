@@ -1,0 +1,138 @@
+{
+  "id": "series_15",
+  "code": "FRAN-IOG-015",
+  "title": "I Regressed 3 Years Before The VR Game Launched To Claim The Only Awakening Stone",
+  "format": "16:9",
+  "prompt_mode": "lean",
+  "aspect_token": "horizontal 16:9 (1920x1080)",
+  "rpg_mechanics": true,
+  "dual_world": true,
+  "hybrid_action_video": true,
+  "vr_combat_overlay": true,
+  "vr_overlay_mode": "flow_baked",
+  "forbidden_aspect_tokens": [
+    "9:16",
+    "1080x1920",
+    "vertical 9:16",
+    "1:1",
+    "4:3",
+    "21:9",
+    "square 1:1",
+    "vertical format"
+  ],
+  "voice": {
+    "id": "en-US-AndrewNeural",
+    "rate": "-4%",
+    "systemVoiceId": "en-GB-MaisieNeural",
+    "systemMascot": "System Fairy Pip",
+    "system_prosody": {
+      "pitch": "+0Hz",
+      "rate": "+2%"
+    }
+  },
+  "pacing_profile": "storyteller_velocity",
+  "pacing": {
+    "target_words_per_scene": [
+      11,
+      16
+    ],
+    "max_words_per_scene": 18,
+    "target_scene_seconds": 6.0,
+    "max_scene_seconds": 8.5,
+    "scene_pause_ms": 350,
+    "episodes_per_act": [
+      5,
+      6
+    ],
+    "scenes_per_episode": [
+      240,
+      264,
+      288
+    ],
+    "min_act_minutes": 120,
+    "tts_wpm_measured": 128
+  },
+  "tier_distribution": {
+    "min_multi_panel_ratio": 0,
+    "layout_headers": {
+      "A": "Single-panel full-bleed horizontal hero plate.",
+      "B": "Single-panel full-bleed horizontal cinematic composition.",
+      "C": "Single-panel full-bleed horizontal dynamic action plate."
+    }
+  },
+  "style": {
+    "base": "Vibrant sunlit high-fantasy digital VR MMORPG and grounded modern 2033-2036 city manhwa webtoon art style, full adult manhwa proportions for all human characters, crisp clean black ink linework, bright luminous digital daylight and holographic UI glow in VR scenes, natural grounded lighting in real-world scenes, polished 2D cel shading, textless 16:9 horizontal widescreen landscape aspect ratio (1920x1080 horizontal full bleed)",
+    "lighting_modes": {
+      "vr_sunlit_digital": {
+        "text": "illuminated by bright radiant sunlit cerulean daylight with crisp translucent cyan holographic UI particles and sunlit white-stone bounce light",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "dark gothic gloom",
+          "heavy rainstorm",
+          "pitch black midnight",
+          "dreary overcast fog"
+        ]
+      },
+      "vr_meadow_daylight": {
+        "text": "illuminated by bright golden-morning sunlight across emerald grass under clear azure skies",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "dark gothic gloom",
+          "pitch black midnight",
+          "dead marsh swamp",
+          "heavy rainstorm"
+        ]
+      },
+      "vr_golden_awakening": {
+        "text": "illuminated by a colossal blinding pillar of golden divine sky-light piercing through bright clouds with floating golden runes and holographic light motes",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "pitch black midnight",
+          "dreary rain"
+        ]
+      },
+      "irl_morning_grounded": {
+        "text": "illuminated by crisp natural morning daylight streaming through apartment curtains and clean modern indoor lighting",
+        "time_class": "day",
+        "forbidden_tokens": [
+          "medieval torchlight",
+          "floating magic runes",
+          "fantasy castle"
+        ]
+      },
+      "irl_flashback_night": {
+        "text": "illuminated by tense rain-streaked night city streetlights and cold sterile hospital corridor fluorescent light",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "blazing noon sun",
+          "cheerful emerald meadow",
+          "medieval torchlight"
+        ]
+      },
+      "vr_dungeon_crystal": {
+        "text": "illuminated by luminous cyan mana-crystal veins and warm bronze dungeon braziers casting crisp volumetric light",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "blazing noon sun",
+          "clear blue sky"
+        ]
+      },
+      "vr_flashback_shattered": {
+        "text": "illuminated by ominous crimson warning-fracture light, broken digital sky-grid cracks, and smoky twilight embers",
+        "time_class": "night",
+        "forbidden_tokens": [
+          "blazing noon sun",
+          "cheerful emerald meadow",
+          "clear blue sky"
+        ]
+      }
+    },
+    "tail_positive": "",
+    "tail_negative": ""
+  },
+  "new_entity_policy": "pending_stub",
+  "paths": {
+    "entities": "vault/entities.json",
+    "zones": "vault/zones.json"
+  }
+}

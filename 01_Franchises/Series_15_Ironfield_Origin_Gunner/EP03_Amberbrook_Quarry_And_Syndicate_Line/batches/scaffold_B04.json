@@ -1,0 +1,497 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "USE ITEM: BASIC SHOT MASTERY TOME | LV 7",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Without wasting a second, Grant opens his skill menu and activates the Basic Shot Mastery Tome.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SKILL UPGRADED: BASIC SHOT RANK II (1 MP | 0S CD)",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Bright silver script spirals straight into his scattergun barrels—Basic Shot locks permanently into Rank Two!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 7 | HP 242/242 | MP 76/76 | BASIC SHOT II",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] One mana, zero cooldown, way heavier punch! Let us test that shiny upgrade right now!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Higher along the sunlit ledge, Grant spots a shadowed limestone alcove guarding an iron supply cache.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Amber Golem",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "Blocking that recessed quarry alcove stands a second Level Twelve Amber Golem, chest crystal humming steadily!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant opens sharp with Anchoring Shot, pinning the alcove golem for eighty-six resonant damage right away!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Hinging the breech open smoothly for a clean one-point-eight second reload, Grant circles left around stone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Spread Shot Rank Two blasts one hundred eight damage across its core, dropping it to two-twenty-six!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Sidestepping a wild stone swing, Grant breaks his hot breech open for another one-point-eight second reload.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Ricochet Shot Rank Two banks off the alcove arch, smashing its core for one hundred twenty-four!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "One last one-point-eight second breech reload hums cyan as the staggered giant drops to one knee!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Basic Shot Rank Two erupts brighter now, slamming one hundred eight resonant damage straight through its crystal!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "GOLEM DEFEATED! +1 VITAL HARVEST | HP 243/243 | MP 58/76",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "Four hundred twenty-six total damage shatters the second giant, lifting Vital Harvest to two hundred forty-three!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Stepping into the quiet shadowed alcove, Grant pops the rusted clasp on the Quarry Supply Cache.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Blue Mana Flask"
+    ],
+    "item_refs": [
+      "Blue Mana Flask"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Sweet haul! Two fresh Blue Mana Flasks—four total now—plus thirty Gold in cut amber shards!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 7 | HP 243/243 | MP 58/76 | 270 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "With his thirty-Gold core added, cumulative earnings hit two hundred seventy Gold—and deeper riches wait!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook limestone quarry.",
+    "narrative_sync": "Bright afternoon sunlight floods the golden-limestone terrace, illuminating dense amber veins along the cliff wall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant climbs onto the sunlit pale-ochre ledge, cradling his twin-barrel scattergun steady across both palms.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 7 | HP 243/243 | MP 58/76 | 270 GOLD",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Eyes forward, partner! Two heavy level-twelve Amber Golems are guarding those glowing amber veins!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Amber Golem",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "Both towering stone giants stomp across the sunlit limestone shelf, glowing amber chest cores pulsing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant studies the flat limestone cliff rising directly behind them—textbook geometry for devastating ricochet rebounds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "TARGET: AMBER GOLEM LV.12 | 420 HP EACH",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Four hundred twenty health each—pure living limestone built to crush ordinary frontline shields completely flat!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "With fifty-eight mana ready, Grant plants his boots on pale gravel and snaps his sights forward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "The lead Amber Golem pivots with a grinding rumble, its amber core flaring bright before charging!",
+    "locked_state_clauses": []
+  }
+]

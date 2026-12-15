@@ -1,0 +1,465 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Seeing Lu Chen raise bare, scraped knuckles against a five-notch executioner, Qiu Zheng lowers his chin in cold contempt. Unarmed skill alone might scrape through lower courts, he warns, yet unbound Fifth-Stratum power crushes weak foundations whole.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Without another word, Qiu Zheng plants his white boots hard and twists his broad shoulders back to the right. Both bare hands coil tight around the fluted slate shaft, charging blinding silver energy along its crescent steel blade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Qiu Zheng snaps his broad torso forward, whipping the silver halberd horizontally in one thunderous arc! A wide razor-sharp crescent wave of unbound Fifth-Stratum power tears free from the steel edge, howling straight toward Lu Chen's chest.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Reading the executioner's shoulder tilt half a heartbeat early, Lu Chen kicks off his front sneaker and dives sideways. Razor-cold shockwind still grazes past his torn left hoodie sleeve, stinging the thin cut across his left cheek.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "The missed Stratum-Five crescent slams straight across the polished marble floor, blasting shattered stone chips high into the mist. Where silver energy ripped down the hall, a deep, smoking first trench now splits across the inlaid silver lanes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Skidding upright three paces clear of the smoking marble trench, Lu Chen plants both sneakers and tests his aching ribs. Without Equal Footing capping the hall, even grazing wind off a casual probe packs crushing Fifth-Stratum weight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Seeing his opening slash met only by sharp footwork, Qiu Zheng narrows his pale ice-white eyes beneath the silver halo. He surges straight forward along the scarred lane, closing distance fast before Lu Chen can reclaim centre floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Stepping directly beside the smoking first floor trench, Qiu Zheng hoists the tall halberd high overhead with both arms. Fifth-Stratum force surges down the fluted slate shaft, winding up a crushing vertical strike aimed straight at Lu Chen.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Qiu Zheng brings his heavy silver halberd crashing straight down with both hands onto the lane! Unbound Fifth-Stratum shockwaves detonate inches before Lu Chen's white sneakers, blasting a blinding wall of shattered marble dust straight outward.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Raising his crimson-stained right cuff to shield his face, Lu Chen springs backward clear of the erupting stone blast. Swirling silver pressure whips his torn left sleeve sideways while flying stone grit hammers hard against his bruised ribs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "As the stone cloud thins across the hall, a second deep silver-scorched trench lies carved beside the first. Twin shattered silver gashes now split the wide marble floor lanes while pale dust drifts steadily across the ruined stone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Stepping straight over both smoking floor trenches without losing a single beat of speed, Qiu Zheng chambers his halberd low. He refuses to grant Lu Chen even one brief breath between strikes to steady his bruised ribs or counter.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "Back at the sealed entrance, the broad octagonal pedestal locks all nine spinning silver rings into sharp judicial alignment. Heavy Floor Five gravity pours down across the hall, doubling the weight against every backward step across the marble.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Surging past the twin carved trenches with his dark sleeves whipping back, Qiu Zheng sweeps the two-handed halberd horizontally! A colossal wide crescent blade of unbound Fifth-Stratum light tears outward across the entire width of the hall.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Driven steadily backward from centre court, Lu Chen plants one heel beside the flanking marble buttress piers and drops low. The screaming silver crescent wave shears past inches above his bent shoulder, scattering white mist across the towering stone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Pinned near the flanking buttress piers with his cracked tablet still stowed, Lu Chen pivots clear as wide silver energy sweeps past. Across two deep trenches scarring the floor lanes, an untouched Qiu Zheng advances steadily behind his raised halberd.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Closing the gap in two thunderous strides, Qiu Zheng plants both combat boots past the second smoking floor trench right inside striking distance. Refusing to grant Lu Chen breathing space near the piers, he snaps his broad shoulders into an immediate kill press.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Without any Equalisation Bell holding him back, the High Executioner whips his heavy two-handed halberd back beside his shoulder. Raw Stratum Five pressure crackles brightly along the crescent blade as he winds up for a ruthless sweeping strike.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Qiu Zheng rips his halberd horizontally across the white hall, firing a tearing silver shockwave straight over the scarred floor lanes. Churning white mist parts violently before that wide arc as unbound Stratum Five force screams straight toward Lu Chen's ribs.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Instead of backing into the marble piers behind him, Lu Chen drops low and dashes straight into the blade's wide arc. Guided by one billion years of spacing sense, he beats the slow outer sweep before the long shaft can turn.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "That roaring crescent edge shears only empty air behind Lu Chen's torn left hoodie sleeve, missing him by a hair's breadth. Overextended inside close range, Qiu Zheng leaves his slate-silver forearm guard wide open along the fluted halberd shaft.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Ignoring the dull throb inside his bruised left ribs, Lu Chen plants both sneakers squarely on the polished marble lane. He coils dense Stratum Four strength into his scraped right palm, winding up a crisp probing counter from zero range.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Lu Chen drives his open right palm squarely into Qiu Zheng's slate-silver forearm guard! Sharp golden sparks crack outward off the metal plating as a compact Stratum Four shock ring slams straight up the Executioner's arm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Tremors jolt violently up Qiu Zheng's wrists, wrenching his tight grip along the fluted shaft and rocking his tall shoulders backward. Cold shock narrows his pale eyes. No Stratum Four challenger has ever slipped inside to rattle his halberd hold.",
+    "locked_state_clauses": []
+  }
+]

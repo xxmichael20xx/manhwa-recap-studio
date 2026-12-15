@@ -122,17 +122,33 @@ for (const sceneXml of sceneBlocks) {
     }
   }
 
-  // 2. Clean dialogue quotes inside <prompt> (Gate 04), preserving whitelisted "<hud_text>" verbatim
+  // 2. Clean dialogue quotes inside <prompt> (Gate 04), preserving whitelisted "<hud_text>" and "Floating VR UI: ... zero bottom-right skill pill" verbatim
   const hudMatch = updatedScene.match(/<hud_text>([\s\S]*?)<\/hud_text>/i)
   const hudText = hudMatch ? hudMatch[1].trim() : ''
+  const hasVrOverlay = /<vr_overlay>[\s\S]*?<\/vr_overlay>/i.test(updatedScene)
   const promptMatch = updatedScene.match(/<prompt>([\s\S]*?)<\/prompt>/i)
   if (promptMatch) {
     let pText = promptMatch[1]
     if (pText.includes('"')) {
       const hudSentinel = '__HUD_TEXT_VERBATIM_MASK__'
-      const maskedText = hudText ? pText.split(`"${hudText}"`).join(hudSentinel) : pText
+      const vrSentinel = '__VR_UI_VERBATIM_MASK__'
+      let vrMatchText = ''
+      let maskedText = pText
+      if (hasVrOverlay) {
+        const vrMatch = maskedText.match(/Floating VR UI:[\s\S]*?zero bottom-right skill pill\.?/i)
+        if (vrMatch) {
+          vrMatchText = vrMatch[0]
+          maskedText = maskedText.replace(vrMatchText, vrSentinel)
+        }
+      }
+      if (hudText) {
+        maskedText = maskedText.split(`"${hudText}"`).join(hudSentinel)
+      }
       const stripped = maskedText.replace(/"([^"]*)"/g, '$1').replace(/"/g, '')
-      const cleaned = hudText ? stripped.split(hudSentinel).join(`"${hudText}"`) : stripped
+      let cleaned = hudText ? stripped.split(hudSentinel).join(`"${hudText}"`) : stripped
+      if (vrMatchText) {
+        cleaned = cleaned.split(vrSentinel).join(vrMatchText)
+      }
       if (cleaned !== pText) {
         updatedScene = updatedScene.replace(promptMatch[0], `<prompt>${cleaned}</prompt>`)
         fixCounts.quotes++

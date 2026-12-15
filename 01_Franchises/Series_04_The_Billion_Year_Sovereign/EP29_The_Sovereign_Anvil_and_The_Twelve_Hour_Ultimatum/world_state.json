@@ -1,0 +1,262 @@
+{
+  "episodeId": "EP29_The_Sovereign_Anvil_and_The_Twelve_Hour_Ultimatum",
+  "franchiseId": "Series_04_The_Billion_Year_Sovereign",
+  "generatedAt": "2026-12-10T16:12:00.584Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "daylight-white",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "lu_chen": "clean signature standard attire",
+    "mu_liuli": "24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair tied in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, calm composed expression, sleeveless fitted deep-azure high-collared martial tunic with pale seafoam-cyan trim, long flowing sheer azure water-silk forearm sleeves, pleated dark-navy split martial skirt over fitted black combat leggings, dark-blue soft-soled martial boots",
+    "zhan_kuo": "28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, fierce confident grin, faint metallic bronze-iron sheen along forearms, sleeveless dark-iron reinforced martial vest with riveted gunmetal shoulder plates, bare muscular arms wrapped in charcoal cloth wrist bindings, heavy slate-grey combat trousers tucked into iron-toed black leather boots",
+    "anvil_warden_meng_zhe": "48-year-old towering broad-shouldered East Asian male Tribunal anvil-warden, square weathered jawline, short swept-back white-silver hair, cold pale-silver eyes with crisp concentric white halo rings, austere unyielding expression, heavy layered pearl-white and dark-slate plated anvil-warden battle-coat with broad ridged brushed-silver shoulder guards etched with eight vertical Stratum notches, reinforced slate-silver gauntlet cuffs, wide silver-buckled waist belt, dark-slate combat trousers, silver-trimmed white leather combat boots, eight-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+    "tribunal_marble_sentinel": "seamless white-marble body segments veined with thin glowing silver seams",
+    "marshal_lei_gang": "clean signature standard attire",
+    "han_feng": "clean signature standard attire",
+    "grandmaster_shen": "clean signature standard attire",
+    "jiang_qingxue": "clean signature standard attire",
+    "ye_xingchen": "clean signature standard attire",
+    "wang_bao": "clean signature standard attire",
+    "chief_justice_yuan_heng": "long high-collared pure white-and-slate-silver judicial coat with crisp silver-white geometric trim and heavy slate-grey inner robes"
+  },
+  "held_props": {
+    "heavenly_dao_simulator_hud": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes.",
+      "notes": "Locked across all episode scenes: Heavenly Dao Simulator Interface."
+    },
+    "ascension_summons_token": {
+      "canonical_name": "Ascension Summons Token",
+      "container": null,
+      "visual_form": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "white_marble_ascension_stairway": {
+      "canonical_name": "White-Marble Ascension Stairway",
+      "container": null,
+      "visual_form": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "samsara_reset_pylon": {
+      "canonical_name": "Samsara Reset Pylon",
+      "container": null,
+      "visual_form": "single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "sovereign_anvil_maul": {
+      "canonical_name": "Sovereign Anvil Maul",
+      "container": null,
+      "visual_form": "single heavy two-handed brushed-silver and white-marble Tribunal war-maul, blocky octagonal white-marble hammer head banded in riveted slate-silver plates, thick fluted dark-slate steel haft wrapped in charcoal grip cord, blunt brushed-silver counterweight pommel, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "sovereign_refinement_crucible": {
+      "canonical_name": "Sovereign Refinement Crucible",
+      "container": null,
+      "visual_form": "single colossal octagonal white-marble and brushed-silver Tribunal refinement crucible vat mounted on a stepped octagonal white-marble plinth, eight vertical slate-silver compression ribs encircling the carved marble casing around an open silver-rimmed top basin, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "heavenly_dao_simulator_interface": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_008",
+      "to_scene": "IMG_012",
+      "holder_id": "anvil_warden_meng_zhe",
+      "prop_token": "@{Sovereign Anvil Maul}"
+    },
+    {
+      "from_scene": "IMG_027",
+      "to_scene": "IMG_029",
+      "holder_id": "anvil_warden_meng_zhe",
+      "prop_token": "@{Sovereign Anvil Maul}"
+    },
+    {
+      "from_scene": "IMG_040",
+      "to_scene": "IMG_042",
+      "holder_id": "anvil_warden_meng_zhe",
+      "prop_token": "@{Sovereign Anvil Maul}"
+    },
+    {
+      "from_scene": "IMG_051",
+      "to_scene": "IMG_055",
+      "holder_id": "anvil_warden_meng_zhe",
+      "prop_token": "@{Sovereign Anvil Maul}"
+    },
+    {
+      "from_scene": "IMG_074",
+      "to_scene": "IMG_075",
+      "holder_id": "anvil_warden_meng_zhe",
+      "prop_token": "@{Sovereign Anvil Maul}"
+    },
+    {
+      "from_scene": "IMG_077",
+      "to_scene": "IMG_078",
+      "holder_id": "anvil_warden_meng_zhe",
+      "prop_token": "@{Sovereign Anvil Maul}"
+    },
+    {
+      "from_scene": "IMG_080",
+      "to_scene": "IMG_090",
+      "holder_id": "anvil_warden_meng_zhe",
+      "prop_token": "@{Sovereign Anvil Maul}"
+    },
+    {
+      "from_scene": "IMG_101",
+      "to_scene": "IMG_103",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 1,
+        "to_scene": 53,
+        "state": "torn_both_cuffs_bruised_shoulder_cheek_cut",
+        "dna_append": "wearer's own ragged torn left charcoal hoodie sleeve with scuffed bruised left shoulder, scorched slashed right forearm with frayed crimson-stained right cuff, thin left cheek cut",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "mu_liuli",
+        "from_scene": 1,
+        "to_scene": 120,
+        "state": "frayed_azure_sleeve_bruised",
+        "dna_append": "frayed torn left sheer azure water-silk forearm sleeve, intact right azure sleeve, faint cheek bruise",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "zhan_kuo",
+        "from_scene": 1,
+        "to_scene": 120,
+        "state": "cracked_shoulder_plate_bruised",
+        "dna_append": "cracked dented left gunmetal shoulder plate, intact right shoulder plate, scuffed charcoal cloth wrist bindings",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "jiang_qingxue",
+        "from_scene": 19,
+        "to_scene": 69,
+        "state": "frost_cracked_trench_hem",
+        "dna_append": "frost-singed torn left hem on white designer trench coat, intact right coat lapel, pale strained expression with thin crimson trace at lip",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ye_xingchen",
+        "from_scene": 19,
+        "to_scene": 69,
+        "state": "torn_left_shoulder_bleeding_severe",
+        "dna_append": "wearer's own wide torn crimson-stained left coat shoulder, intact right shoulder",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "wang_bao",
+        "from_scene": 19,
+        "to_scene": 69,
+        "state": "dusty_scuffed_red_tee",
+        "dna_append": "dust-streaked torn left shoulder seam on plain red t-shirt, intact right sleeve, scraped forearms",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 54,
+        "to_scene": 120,
+        "state": "shredded_hoodie_hem_bleeding_ribs_cheek_cut",
+        "dna_append": "wearer's own ragged torn left charcoal hoodie sleeve with shredded left hoodie torso hem revealing dark inner fabric, scorched slashed right forearm with frayed crimson-stained right cuff, thin left cheek cut",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ye_xingchen",
+        "from_scene": 70,
+        "to_scene": 120,
+        "state": "torn_left_shoulder_bleeding_severe",
+        "dna_append": "wearer's own wide torn crimson-stained left coat shoulder, intact right shoulder",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "jiang_qingxue",
+        "from_scene": 70,
+        "to_scene": 120,
+        "state": "frost_cracked_trench_hem",
+        "dna_append": "frost-singed torn left hem on white designer trench coat, intact right coat lapel, pale strained expression with thin crimson trace at lip",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "wang_bao",
+        "from_scene": 70,
+        "to_scene": 120,
+        "state": "dusty_scuffed_red_tee",
+        "dna_append": "dust-streaked torn left shoulder seam on plain red t-shirt, intact right sleeve, scraped forearms",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "anvil_warden_meng_zhe",
+        "from_scene": 91,
+        "to_scene": 120,
+        "state": "cracked_shoulder_guard_and_halo",
+        "dna_append": "cracked split left ridged brushed-silver shoulder guard, intact right shoulder guard, flickering fractured eight-segment silver halo",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "chief_justice_yuan_heng",
+        "from_scene": 106,
+        "to_scene": 120,
+        "state": "torn_right_judicial_sleeve",
+        "dna_append": "jagged torn right white-and-slate-silver judicial coat sleeve from prior tribunal combat, intact left judicial sleeve, zero gold",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

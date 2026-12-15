@@ -1,0 +1,517 @@
+[
+  {
+    "id": "IMG_121",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "Behind Bramwell's charge, glowing cyan anchor chains tremble violently as the giant strains against restraint.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_122",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 299/299 | MP 56/92 | BOSS 580/1,850",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] Boss root snaps any second! Fifty six mana left while Bramwell closes in fast!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_123",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant pivots cleanly onto dry mossy turf, keeping both barrels ready while tracking Bramwell's heavy boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_124",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Breaking the smoking breech open mid stride, Grant completes another fast plus six reload cleanly!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_125",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Bramwell lowers his gunmetal shoulder guards and charges straight through sunlit willow mist at Grant!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_126",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Six second cooldown clear, Grant snaps barrel one up and fires Spread Shot into Bramwell's guard!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_127",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Bright blue mana pellets burst across iron crown plate, skidding Bramwell backward over slick river rocks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_128",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Refusing to yield ground, Bramwell digs his heels into mud and swings a heavy right gauntlet!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_129",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant checks him with Basic Shot at fifty one mana as both twin barrels click empty!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_130",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "At that exact heartbeat, the glowing cyan anchor chains shatter completely off the enraged boss!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_131",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "Towering above the willow basin, the Crowned Dew King compresses its massive dome, pulling brook water!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_132",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Caught mid reload with his breech hinged open, Grant plants his boots hard on mossy bank!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_133",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "The enraged boss slams downward, unleashing a colossal Tidal Dew Surge across the sunlit basin!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_134",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Crushing turquoise floodwater slams Grant mid reload for one hundred eight damage, soaking his cobalt coat!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_135",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Swept completely off his feet, drenched Grant tumbles hard across slick mossy boulders through blinding spray!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_136",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Surging past the receding spray, Bramwell coils one heavy steel gauntlet wide back to strike!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_137",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Bramwell's vanguard sweep clips Grant's drenched shoulder for thirty four damage, staggering him hard!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_138",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "That heavy gauntlet strike snaps Grant's side belt strap, hurling his potion pouch onto jagged stones!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_139",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Three Blue Mana Flasks shatter violently on brook boulders, spilling bright cerulean mana into shallow water!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_140",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 157/299 | MP 51/92 | STAGGERED | 4 FLASKS",
+    "visual_literal": "@{System Fairy Pip} in suncrest emerald wilds.",
+    "narrative_sync": "[SYSTEM] One fifty seven health, soaked, staggered, and three flasks smashed! Only four flasks left now!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_141",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Dripping water, Bramwell laughs coldly and stalks over wet pebbles toward Grant's staggered silhouette!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_142",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "Behind him, the wounded Crowned Dew King heaves upright at five eighty health, amber eyes blazing!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_143",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Kneeling on wet stone, drenched Grant glares through stinging spray with his eyes staying ice clear!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  },
+  {
+    "id": "IMG_144",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Bracing one gloved palm on damp granite, Grant times Bramwell's approaching stride down to the millisecond.",
+    "locked_state_clauses": [
+      "intact right coat sleeve, water-darkened soaked cobalt-blue coat tails and damp scuffed left sleeve from tidal surge"
+    ]
+  }
+]

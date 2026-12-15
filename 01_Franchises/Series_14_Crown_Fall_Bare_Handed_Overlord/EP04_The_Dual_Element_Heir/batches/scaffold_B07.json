@@ -1,0 +1,551 @@
+[
+  {
+    "id": "IMG_145",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Bright cyan light flashes across Cole's cracked iron ring as Spatial Inventory sweeps both severed Epic halves out of sight for ten thousand salvage essence. Stacked onto twelve thousand five hundred victory essence, his total climbs sharply to thirty-seven thousand five hundred.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_146",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Refusing to wait for safety behind Bastion walls while danger gathers nearby, Cole pours thirty thousand Crucible Essence straight into his core right on the open tracks. Blinding golden pressure explodes outward from his boots, rattling loose bolts across the steel viaduct.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_147",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 8 | HP 520/520 | MP 400/400 | CE 7500",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "The translucent System HUD Panel blazes bright gold above the smoking steel tracks, logging an A-Rank Grandmaster breakthrough at Level 8. Cole's health surges completely full to five hundred twenty, mana refills to four hundred, and seven thousand five hundred essence remains.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_148",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Fresh A-Rank Grandmaster vitality washes cleanly through Cole's forged bones, closing the bruised cuts across his cheek and refilling every scorched mana channel inside his chest. Exhaling steadily beneath the red Rift sky, he turns coldly back toward the slumped noble heir.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_149",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Tribute Manifest"
+    ],
+    "item_refs": [
+      "Ashen Tribute Manifest"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Walking up to the rusted gantry pillar where bruised Kaelen struggles to brace his shoulder against the iron beam, Cole pulls the Ashen Tribute Manifest from his scorched coat. He holds the red-stamped ledger directly in front of the beaten heir's eyes.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_150",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Tribute Manifest"
+    ],
+    "item_refs": [
+      "Ashen Tribute Manifest"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Tapping a bare finger squarely onto Bastion 3's district schedules across the manifest, Cole demands to know which Covenant leaders are feeding whole human residential wards to invading Regional Monarchs just to buy safe inner-wall trade corridors for themselves.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_151",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Tribute Manifest"
+    ],
+    "item_refs": [
+      "Ashen Tribute Manifest"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Slumped against the rusted iron pillar with dark soot smearing his pale jaw, Kaelen stares at the stamped supply columns in shaken disbelief. For the first time, the arrogant heir realizes someone sitting far above his house signed those human sacrifice lists.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_152",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Tribute Manifest"
+    ],
+    "item_refs": [
+      "Ashen Tribute Manifest"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Before Kaelen can force out a single council name, shrill red warning klaxons erupt down both towers of the rail viaduct. Crushing the Covenant's prized heir in open daylight has brought Bastion 3's deadliest enforcers roaring straight onto the bridge.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_153",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "At the northern entrance of the elevated Rift Rail Viaduct, a monstrous crimson-violet shockwave rips clean through the armored checkpoint gates. Heavy iron freight cars blow sideways off the steel deck in howling smoke, sealing the far end in flame.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_154",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Through the roaring crimson haze strides Commander Cassian Vane, Bastion 3's S-Rank Ashen Crown warlord, gripping his towering Ashen Sovereign Halberd firmly in his right hand. Armored Ashen Crown Enforcers fan tightly across both rail lanes behind his heavy dark mantle.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_155",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Commander Cassian Vane",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Tucking the tribute manifest swiftly back inside his scorched trench coat, Cole squares his shoulders down the ruined rail deck toward Vane's advancing line. The S-Rank warlord's sheer crimson killing pressure bends drifting sparks flat across the steel bridge grates.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_156",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Ashen Crown Enforcers",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Without sparing bruised Kaelen a shred of sympathy, Commander Vane angles his heavy halberd shaft toward the slumped heir beside the pillar. Two black-armored Ashen Crown Enforcers sprint forward immediately, seizing Kaelen under both arms to drag him behind their shield line.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_157",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Slamming the iron butt of his halberd onto the cracked rail ties, Vane warns Cole coldly across the smoke. Killing a weakened border Emperor made him famous, but flashing an Ashen Tribute Manifest guarantees he dies right here on this canyon bridge.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_158",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Rather than risking a noisy public duel against a newly crowned A-Rank Grandmaster in view of Bastion auditors, Vane keeps his halberd locked in his right hand and lifts his left gauntlet. A crimson brass Monarch lure snaps open between his fingers.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_159",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "Overdriving the military-grade Monarch lure at maximum output, Commander Vane fires a blinding column of pulsing violet-red signal fire straight upward through the torn crimson storm clouds hanging heavily above Bastion 3's exposed canyon rail viaduct. Every radio tower echoes that shriek.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_160",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Commander Cassian Vane",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Cole whips his eyes skyward as that screaming crimson signal punches straight into the blood-red storm clouds overhead. Vane means to erase the witness, the tribute manifest, and this whole steel bridge under a live Regional Monarch's wrath.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_161",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "High above the narrow canyon viaduct, the churning crimson Rift sky tears straight open in a blinding jagged cage of violet-blue lightning. Deafening thunder shakes every steel support cable along the bridge as a giant horned shadow plummets straight downward.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_162",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in bastion 3 rail viaduct.",
+    "narrative_sync": "The towering four-and-a-half-meter Storm-Cinder Regional Monarch slams straight down onto the southern rail trestle, gripping its massive Thunder-Cleaver Bone Glaive in its right claw. Heavy steel bridge beams snap cleanly like dry twigs beneath its burning storm-plated talons.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_163",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in bastion 3 rail viaduct.",
+    "narrative_sync": "Blinding violet-blue storm pressure explodes straight down the length of the viaduct from the landed Monarch. Buckled iron tracks screech and tear loose into the misty canyon gorge while violent electric static whips Cole's scorched trench coat hard behind him.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_164",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in bastion 3 rail viaduct.",
+    "narrative_sync": "Unfolding to its full terrifying height beneath crackling purple lightning rings, the Storm-Cinder Regional Monarch drags the notched bone edge of its towering glaive over splitting steel rails. Far stronger than any border warlord, its pressure crushes ordinary air flat.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_165",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Commander Cassian Vane",
+      "Ashen Crown Enforcers",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Ashen Sovereign Halberd"
+    ],
+    "item_refs": [
+      "Ashen Sovereign Halberd"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Commander Cassian Vane} in bastion 3 rail viaduct.",
+    "narrative_sync": "At the far northern end of the groaning span, Commander Vane levels his blazing crimson halberd straight across the sole escape lane while armored enforcers lock shields beside him. Both ends of the collapsing viaduct are slammed completely shut.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_166",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "Seen wide across the howling canyon gorge, cracked concrete pylons crumble beneath the isolated rail viaduct while violent violet lightning splits the red storm clouds overhead. A dying steel bridge hangs trapped hundreds of feet above jagged canyon stone.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_167",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in bastion 3 rail viaduct.",
+    "narrative_sync": "Fixing blinding electric eyes straight onto the lone A-Rank human standing center deck, the Storm-Cinder Regional Monarch whips its towering bone glaive wide in its right claw, building a lethal canyon-splitting storm sweep straight down the broken steel tracks.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  },
+  {
+    "id": "IMG_168",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Trapped on a collapsing steel bridge between an S-Rank warlord behind him and his first live Regional Monarch charging ahead, Cole pulls his grey hand-wrap tight over his scuffed obsidian knuckle-bands and plants both boots hard to fight.",
+    "locked_state_clauses": [
+      "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+      "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+    ]
+  }
+]

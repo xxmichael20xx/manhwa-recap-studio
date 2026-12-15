@@ -108,7 +108,7 @@ while ((hm = headerRegex.exec(scriptText)) !== null) {
 
 // 1. Detect timeline cues across scenes (respecting zone-level interior/subterranean lighting)
 const sceneIds = [...scriptClauses.keys()]
-const isLockedZoneLighting = lighting => PromptDnaCompiler.INTERIOR_OR_SUBTERRANEAN_LIGHTING.has(lighting)
+const isLockedZoneLighting = lighting => PromptDnaCompiler.INTERIOR_OR_SUBTERRANEAN_LIGHTING.has(lighting) || /^(?:interior|subterranean|obsidian_void|void|mindscape|astral)/i.test(String(lighting || ''))
 
 const firstExteriorScene = sceneIds.find(sId => {
   const zId = scriptHeaders.get(sId)?.zone

@@ -69,9 +69,14 @@ export class TtsService {
       const prosody = opts.prosody !== undefined
         ? this.normalizeProsodyOptions(opts.prosody)
         : await this.getCanonicalProsody(franchiseId)
+      const systemProsody = opts.systemProsody !== undefined
+        ? this.normalizeProsodyOptions(opts.systemProsody)
+        : await this.getCanonicalSystemProsody(franchiseId)
       const prosodyKey = this.serializeProsodyKey(prosody)
+      const sysProsodyKey = this.serializeProsodyKey(systemProsody)
       const prosodyPart = prosodyKey ? `|prosody:${prosodyKey}` : ''
-      const sysPart = systemVoice ? `|sysVoice:${systemVoice}` : ''
+      const sysProsodyPart = sysProsodyKey ? `|sysProsody:${sysProsodyKey}` : ''
+      const sysPart = systemVoice ? `|sysVoice:${systemVoice}${sysProsodyPart}` : ''
       let voiceRoutingPart = ''
       if (systemVoice) {
         const tagMatches = [...scriptText.matchAll(/(?:^|\n)\s*\[(IMG_\d+)\]\s*([\s\S]*?)(?=(?:\n\s*\[IMG_\d+\]|$))/gi)]
@@ -216,6 +221,36 @@ export class TtsService {
             rate: parsed.voiceRate ?? parsed.rate,
             pitch: parsed.voicePitch ?? parsed.pitch,
             volume: parsed.voiceVolume ?? parsed.volume
+          })
+          if (Object.keys(fromBible).length > 0) return fromBible
+        }
+      }
+    } catch (_) {}
+    return {}
+  }
+
+  static async getCanonicalSystemProsody(franchiseId) {
+    try {
+      const fJsonFile = path.join(franchisesDir, franchiseId, 'franchise.json')
+      if (fsSync.existsSync(fJsonFile)) {
+        const fj = JSON.parse(await fs.readFile(fJsonFile, 'utf8'))
+        const fromJson = this.normalizeProsodyOptions({
+          rate: fj.voice?.system_prosody?.rate ?? fj.voice?.system_rate,
+          pitch: fj.voice?.system_prosody?.pitch ?? fj.voice?.system_pitch,
+          volume: fj.voice?.system_prosody?.volume ?? fj.voice?.system_volume
+        })
+        if (Object.keys(fromJson).length > 0) return fromJson
+      }
+      const bibleFile = path.join(franchisesDir, franchiseId, '00_Series_Bible_and_Character_DNA', 'Series_Bible.md')
+      if (fsSync.existsSync(bibleFile)) {
+        const bText = await fs.readFile(bibleFile, 'utf8')
+        const m = bText.match(/<!--\s*STUDIO_BIBLE_DIRECTIVES_START\s*([\s\S]*?)\s*STUDIO_BIBLE_DIRECTIVES_END\s*-->/)
+        if (m && m[1]) {
+          const parsed = JSON.parse(m[1].trim())
+          const fromBible = this.normalizeProsodyOptions({
+            rate: parsed.systemVoiceRate,
+            pitch: parsed.systemVoicePitch,
+            volume: parsed.systemVoiceVolume
           })
           if (Object.keys(fromBible).length > 0) return fromBible
         }
@@ -374,6 +409,12 @@ export class TtsService {
       ...(options.volume !== undefined ? { volume: options.volume } : {})
     })
     const prosodyKey = this.serializeProsodyKey(prosodyOptions)
+    const canonicalSystemProsody = await this.getCanonicalSystemProsody(franchiseId)
+    const systemProsodyOptions = this.normalizeProsodyOptions({
+      ...canonicalSystemProsody,
+      ...(options.systemProsody || {})
+    })
+    const systemProsodyKey = this.serializeProsodyKey(systemProsodyOptions)
     const { force = false, batchIndex = null } = options
     const rawPause = options.scenePauseMs !== undefined
       ? options.scenePauseMs
@@ -451,7 +492,7 @@ export class TtsService {
     const results = []
     const allSubtitleEntries = []
 
-    const voiceLabel = `${voice}${prosodyKey ? ` [${prosodyKey}]` : ''}${systemVoice ? ` + System:${systemVoice}` : ''}`
+    const voiceLabel = `${voice}${prosodyKey ? ` [${prosodyKey}]` : ''}${systemVoice ? ` + System:${systemVoice}${systemProsodyKey ? ` [${systemProsodyKey}]` : ''}` : ''}`
     this.updateStatus(franchiseId, episodeId, {
       status: 'running',
       progress: 5,
@@ -467,7 +508,7 @@ export class TtsService {
           await Promise.race([
             client.setMetadata(targetVoice, OUTPUT_FORMAT.AUDIO_24KHZ_96KBITRATE_MONO_MP3, {
               wordBoundaryEnabled: true,
-              sentenceBoundaryEnabled: true
+              sentenceBoundaryEnabled: false
             }),
             new Promise((_, reject) => {
               connectTimer = setTimeout(() => {
@@ -561,7 +602,7 @@ export class TtsService {
         const baseHashPayload = voiceSegments.length === 1
           ? `${voiceSegments[0].voice}:${voiceSegments[0].text}`
           : voiceSegments.map(s => `${s.voice}:${s.text}`).join('|')
-        const hashPayload = prosodyKey ? `${baseHashPayload}|prosody:${prosodyKey}` : baseHashPayload
+        const hashPayload = `${baseHashPayload}${prosodyKey ? `|prosody:${prosodyKey}` : ''}${systemProsodyKey ? `|sysProsody:${systemProsodyKey}` : ''}`
         const sceneHash = PromptDnaCompiler.sha256(hashPayload, 32)
         const manifestEntry = ttsManifest[filename]
         if (fileExists && !force && fsSync.existsSync(metaPath)) {
@@ -606,17 +647,27 @@ export class TtsService {
           let attempts = 0
           const SCENE_TIMEOUT_MS = 60000
           const synthesizeSegmentWithVoice = async (segVoice, segText) => {
-            const client = await getOrCreateClient(segVoice)
+            // Always open a fresh WebSocket per segment — Microsoft's Edge-TTS endpoint drops reused
+            // sockets mid-stream (no turn.end received), especially on *MultilingualNeural voices.
+            const client = await createClientWithRetry(segVoice)
             let timeoutHandle = null
             const segWords = []
             try {
               const runSeg = async () => {
-                // Always send explicit SSML relative defaults (+0%/+0Hz/+0%) instead of msedge-tts numeric volume="100",
-                // which stalls Microsoft's 96kbps WebSocket endpoint on multi-sentence paragraphs.
+                // Classic Neural voices stall on msedge-tts numeric volume="100" and need "+0%",
+                // whereas *MultilingualNeural voices (e.g. AndrewMultilingualNeural) abort the stream on volume="+0%"
+                // and require omitting volume so msedge-tts sends its default numeric 100.0.
+                const isMultilingualVoice = /MultilingualNeural$/i.test(segVoice)
+                const isSystemVoiceSeg = Boolean(systemVoice && segVoice === systemVoice)
+                const activeProsody = (isSystemVoiceSeg && Object.keys(systemProsodyOptions).length > 0)
+                  ? systemProsodyOptions
+                  : prosodyOptions
                 const streamProsody = {
-                  rate: prosodyOptions.rate || '+0%',
-                  pitch: prosodyOptions.pitch || '+0Hz',
-                  volume: prosodyOptions.volume || '+0%'
+                  rate: activeProsody.rate || '+0%',
+                  pitch: activeProsody.pitch || '+0Hz',
+                  ...(activeProsody.volume
+                    ? { volume: activeProsody.volume }
+                    : (isMultilingualVoice ? {} : { volume: '+0%' }))
                 }
                 const res = await client.toStream(segText, streamProsody)
                 const chunks = []
@@ -669,21 +720,21 @@ export class TtsService {
                 runSeg(),
                 new Promise((_, reject) => {
                   timeoutHandle = setTimeout(() => {
-                    resetClient(segVoice)
+                    try { client.close() } catch (_) {}
                     reject(new Error(`Scene ${sceneIndex} (${segVoice}) synthesis timed out after ${SCENE_TIMEOUT_MS / 1000}s`))
                   }, SCENE_TIMEOUT_MS)
                 })
               ])
               clearTimeout(timeoutHandle)
               return { segBuf, segWords }
-            } catch (err) {
+            } finally {
               if (timeoutHandle) clearTimeout(timeoutHandle)
-              resetClient(segVoice)
-              throw err
+              try { client.close() } catch (_) {}
             }
           }
 
-          while (!success && attempts < 2) {
+          const MAX_SCENE_ATTEMPTS = 6
+          while (!success && attempts < MAX_SCENE_ATTEMPTS) {
             attempts++
             const tempSegPaths = []
             try {
@@ -724,6 +775,9 @@ export class TtsService {
               }
 
               newManifest[filename] = { hash: sceneHash, updatedAt: new Date().toISOString() }
+              try {
+                await fs.writeFile(manifestPath, JSON.stringify({ ...ttsManifest, ...newManifest }, null, 2), 'utf-8')
+              } catch (_) {}
               synthesizedCount++
               success = true
               const exactDurationSec = await this.getAudioDuration(filePath)
@@ -732,14 +786,14 @@ export class TtsService {
                 : Math.round((buffer.length * 8 * 1000) / 96000)
             } catch (err) {
               const is429 = /429|Too Many Requests/i.test(err.message)
-              console.warn(`Retry ${attempts}/2 for scene ${sceneIndex}: ${err.message}`)
+              console.warn(`Retry ${attempts}/${MAX_SCENE_ATTEMPTS} for scene ${sceneIndex}: ${err.message}`)
 
-              if (attempts >= 2) {
-                console.error(`[ERROR] Scene ${sceneIndex} failed after 2 attempts: ${err.message}`)
+              if (attempts >= MAX_SCENE_ATTEMPTS) {
+                console.error(`[ERROR] Scene ${sceneIndex} failed after ${MAX_SCENE_ATTEMPTS} attempts: ${err.message}`)
                 break
               }
 
-              const backoffMs = is429 ? 8000 : 2000
+              const backoffMs = is429 ? 8000 : Math.min(8000, attempts * 1500)
               const currentLogs = [...(this.getStatus(franchiseId, episodeId).log || [])]
               this.updateStatus(franchiseId, episodeId, {
                 status: 'running',
@@ -747,7 +801,7 @@ export class TtsService {
                 message: is429
                   ? `Rate limit (429) on scene ${sceneIndex}: cooling down ${backoffMs/1000}s...`
                   : `Retrying scene ${sceneIndex} in ${backoffMs/1000}s (${err.message})...`,
-                log: [...currentLogs.slice(-20), `[Retry ${attempts}/2] ${is429 ? 'Rate limit (429) cooldown' : 'Connection/timeout retry'} waiting ${backoffMs/1000}s...`]
+                log: [...currentLogs.slice(-20), `[Retry ${attempts}/${MAX_SCENE_ATTEMPTS}] ${is429 ? 'Rate limit (429) cooldown' : 'Connection/timeout retry'} waiting ${backoffMs/1000}s...`]
               })
 
               await new Promise(r => setTimeout(r, backoffMs))

@@ -6,7 +6,7 @@
  * Inspects all characters, items, props, locations, and master reference plates.
  *
  * Usage:
- *   node studio/scripts/audit-vault.js <franchiseId> [--fix] [--json]
+ *   node studio/scripts/audit-vault.js <franchiseId> [--fix] [--allow-pending-plates] [--json]
  *   npm run audit:vault <franchiseId>
  */
 
@@ -21,12 +21,13 @@ const projectRoot = path.resolve(__dirname, '../../')
 
 const args = process.argv.slice(2)
 const autoFix = args.includes('--fix')
+const allowPendingPlates = args.includes('--allow-pending-plates')
 const jsonOnly = args.includes('--json')
 const positionalArgs = args.filter(a => !a.startsWith('--'))
 const franchiseId = positionalArgs[0]
 
 if (!franchiseId) {
-  console.error('\x1b[31m[ERROR]\x1b[0m Usage: node studio/scripts/audit-vault.js <franchiseId> [--fix] [--json]')
+  console.error('\x1b[31m[ERROR]\x1b[0m Usage: node studio/scripts/audit-vault.js <franchiseId> [--fix] [--allow-pending-plates] [--json]')
   process.exit(1)
 }
 
@@ -96,6 +97,7 @@ if ((seriesNum >= 10 || fs.existsSync(rpgLedgerPath)) && typeof franchiseJson.rp
 
 const rawEntities = readJson(entitiesPath) || {}
 const entityList = Array.isArray(rawEntities) ? rawEntities : Object.entries(rawEntities).map(([id, val]) => ({ id, ...val }))
+const pendingPlateIds = new Set(entityList.filter(e => e.hasPlate === false).map(e => e.id))
 
 for (const ent of entityList) {
   const dna = (ent.dna || ent.dna_prompt_anchor || '').trim()
@@ -230,16 +232,10 @@ for (const ent of entityList) {
     })
   }
 
-  // Combat silhouette DNA validation (<= 35w, zero lower-body items, zero non-visual bio titles on Series 12+)
+  // Optional combat_silhouette_dna validation (legacy field — verbatim dna + outfits is canonical)
   if (isChar) {
     const csDna = String(ent.combat_silhouette_dna || '').trim()
-    if (seriesNum >= 10 && !csDna) {
-      issues.schemaGates.push({
-        id: ent.id,
-        name: ent.name || ent.id,
-        issue: 'Character missing "combat_silhouette_dna" (<= 35w upper-body silhouette for multi-cast/combat)'
-      })
-    } else if (csDna) {
+    if (csDna) {
       const wc = csDna.split(/\s+/).filter(Boolean).length
       if (wc > 35) {
         issues.schemaGates.push({
@@ -247,6 +243,20 @@ for (const ent of entityList) {
           name: ent.name || ent.id,
           issue: `"combat_silhouette_dna" exceeds 35 words (${wc}w)`
         })
+      }
+      // Anti-paraphrase drift gate: every hyphenated compound descriptor in combat_silhouette_dna must exist in canonical dna/outfits
+      if (seriesNum >= 12) {
+        const canonicalCorpus = `${ent.dna || ''} ${Object.values(ent.outfits || {}).join(' ')}`.toLowerCase()
+        const csCompounds = (csDna.toLowerCase().match(/\b[a-z0-9]+-[a-z0-9-]+\b/g) || [])
+          .filter(w => !/^(?:early|mid|late)-\d+s$|^\d+-year-old$/.test(w))
+        const drifted = [...new Set(csCompounds.filter(w => !canonicalCorpus.includes(w)))]
+        if (drifted.length > 0) {
+          issues.schemaGates.push({
+            id: ent.id,
+            name: ent.name || ent.id,
+            issue: `"combat_silhouette_dna" introduces paraphrased compound(s) [${drifted.join(', ')}] missing from canonical dna/outfits — use exact verbatim wording so Flow never fights its own reference plate`
+          })
+        }
       }
     }
     if (seriesNum >= 12) {
@@ -333,7 +343,7 @@ for (const c of charList) {
     }
   }
 
-  if (!plateExists) {
+  if (!plateExists && !(allowPendingPlates && pendingPlateIds.has(c.id))) {
     issues.plates.push({ id: c.id, name: c.name || c.id, plate, type: 'character' })
   }
 
@@ -356,7 +366,7 @@ for (const ent of entityList) {
     if (ent.token !== undefined) rawEntities[ent.id].token = ent.token
   }
 }
-const entitiesModified = JSON.stringify(rawEntities) !== rawEntitiesBefore
+let entitiesModified = JSON.stringify(rawEntities) !== rawEntitiesBefore
 const STRICT_FORBIDDEN_KEY_PREFIX_RE = /^(?:Character|Hero|Ally|Supporting|Antagonist):\s+/i
 const flowJson = readJson(flowPath)
 if (flowJson && flowJson.entities && typeof flowJson.entities === 'object') {
@@ -426,7 +436,7 @@ for (const it of itemsList) {
     issues.items.push({ id: it.id, name: it.name || it.id, issue: 'Missing DNA / visual_dna / anchor' })
   }
 
-  if (!plateExists) {
+  if (!plateExists && !(allowPendingPlates && pendingPlateIds.has(it.id))) {
     issues.plates.push({ id: it.id, name: it.name || it.id, plate, type: 'item/location' })
   }
 
@@ -478,9 +488,26 @@ const plateUsageMap = new Map()
 for (const ent of entityList) {
   const plateFile = ent.plate ? path.basename(ent.plate) : (ent.reference_plate ? path.basename(ent.reference_plate) : '')
   if (plateFile) {
-    const entPlateExists = fs.existsSync(path.join(vaultDir, plateFile)) || fs.existsSync(path.join(charFilesDir, plateFile))
-    if (!entPlateExists) {
+    const cvPlatePath = path.join(vaultDir, plateFile)
+    const c0PlatePath = path.join(charFilesDir, plateFile)
+    const vaultSubPath = path.join(franchiseDir, 'vault', plateFile)
+    const declaredPath = ent.plate ? path.join(franchiseDir, ent.plate) : ''
+    const existingPlatePath = [cvPlatePath, c0PlatePath, vaultSubPath, declaredPath].find(p => p && fs.existsSync(p))
+    const entPlateExists = Boolean(existingPlatePath)
+    if (!entPlateExists && !(allowPendingPlates && ent.hasPlate === false)) {
       issues.plates.push({ id: ent.id, name: ent.name || ent.id, plate: plateFile, type: ent.kind || 'entity' })
+    }
+    if (autoFix && entPlateExists) {
+      if (!Array.isArray(rawEntities) && rawEntities[ent.id] && rawEntities[ent.id].hasPlate === false) {
+        rawEntities[ent.id].hasPlate = true
+        entitiesModified = true
+      }
+      if (fs.existsSync(vaultDir) && !fs.existsSync(cvPlatePath)) {
+        fs.copyFileSync(existingPlatePath, cvPlatePath)
+      }
+      if (fs.existsSync(charFilesDir) && !fs.existsSync(c0PlatePath)) {
+        fs.copyFileSync(existingPlatePath, c0PlatePath)
+      }
     }
     const pKey = plateFile.toLowerCase()
     if (!plateUsageMap.has(pKey)) plateUsageMap.set(pKey, [])

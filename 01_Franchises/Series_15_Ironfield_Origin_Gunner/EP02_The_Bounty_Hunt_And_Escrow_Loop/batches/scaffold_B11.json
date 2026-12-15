@@ -1,0 +1,452 @@
+[
+  {
+    "id": "IMG_241",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Day Two morning breaks bright across the apartment as Grant steps beside his dive pod.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_242",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ruth Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Ruth waves warmly from the breakfast table, already booked for her first preventative clinic screening.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_243",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Grant settles smoothly inside the ergonomic pod and pulls the curved tinted visor shut overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_244",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest arrival plaza.",
+    "narrative_sync": "Bright cerulean morning light pours across Suncrest Arrival Plaza as thousands of players log in.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_245",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Cyan login sparkles gather near the marble promenade, materializing BLANK's cobalt scout coat cleanly.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_246",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ESCROW CLEARED: $420 USD | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Two hundred fifteen health, sixty-eight mana ready, and his fresh two-hour dive timer ticking cleanly.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_247",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Immediately, Grant catches tense whispers spreading among players gathered around the sunlit plaza boards.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_248",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Partner! Hold off on the city gate—the Request Board just exploded overnight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_249",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOUNTY: $250,000 USD CASH | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "Pip pops open the board—Ironcrown's cash bounty just rocketed to two hundred fifty thousand dollars!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_250",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOUNTY: $250,000 USD CASH | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Quarter-million real-world cash! Your beatdown yesterday sent Ironcrown headquarters into total panic!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_251",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOUNTY: $250,000 USD CASH | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "After respawning in town, Bramwell Cole filed a full report straight to Syndicate leadership.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_252",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOUNTY: $250,000 USD CASH | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Every wanted alert now highlights one unmistakable clue—BLANK's dual-barrel cyan mana scattergun.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_253",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Every greedy mercenary in Suncrest is scanning the streets for that twin-barrel shotgun!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_254",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant smirks—inside safe-zone marble, stowed barrels let him slip past bounty hunters completely unnoticed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_255",
+    "zone": "suncrest_gate_meadow",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest gate meadow.",
+    "narrative_sync": "Outside the white fortress gate, sunlit wildflowers sway beyond the pale-stone arched footbridge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_256",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Freshly respawned in spotless gunmetal-and-crimson vanguard plate, Bramwell Cole strides across the bridge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_257",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Stung by yesterday's ambush defeat, he marshals reinforced Ironcrown tracker squads across the meadow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_258",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Their orders are ruthless—block the main northern wilderness road leading toward Amberbrook Limestone Quarry!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_259",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "FIELD BOSS STIRRING | QUARRY ROAD WATCHED | LV 6",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Wait, second urgent alert! Trackers blocked the quarry road—and something huge just stirred!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_260",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "FIELD BOSS STIRRING | QUARRY ROAD WATCHED | LV 6",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Energy spikes are shaking Suncrest Emerald Wilds—a rare Level Ten Field Boss awakening!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_261",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest emerald wilds.",
+    "narrative_sync": "Deep inside the sunken willow basin, colossal golden ripples gather as Crowned Dew King stirs!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_262",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "FIELD BOSS STIRRING | QUARRY ROAD WATCHED | LV 6",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant's pale-amber eyes sharpen—a quarter-million bounty, a quarry blockade, and a stirring boss.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_263",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Hands empty inside safe-zone marble, Grant slips unnoticed past every hunter toward the outer ridge.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_264",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Concealed above the blocked quarry road, BLANK draws and locks his scattergun—next stop, Amberbrook Quarry!",
+    "locked_state_clauses": []
+  }
+]

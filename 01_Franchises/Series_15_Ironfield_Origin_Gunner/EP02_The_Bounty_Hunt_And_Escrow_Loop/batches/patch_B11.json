@@ -1,0 +1,170 @@
+[
+  {
+    "id": "IMG_241",
+    "lens": "35mm medium-wide warm morning interior framing",
+    "action_layer": "@{Grant Hollis (IRL)} stands upright beside the open ergonomic shell of @{Ironfield Neural Dive Pod} in the sunlit living room, shoulders squared and gaze steady as warm morning sunlight pours through the apartment window.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame poses, faces, pod geometry, and room layout. Subtle slow camera push-in only, zero orbits or pullbacks. Warm sunlit dust motes drift gently through the morning window beams as cyan status LEDs pulse softly along the pod rim."
+  },
+  {
+    "id": "IMG_242",
+    "lens": "50mm medium two-shot domestic interior framing",
+    "action_layer": "On the right at the sunlit breakfast table, @{Ruth Hollis (IRL)} raises one hand in a warm cheerful wave with a relaxed smile, while on the left @{Grant Hollis (IRL)} stands beside @{Ironfield Neural Dive Pod} facing her with an attentive nod.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame poses, faces, furniture, and pod geometry. Gentle horizontal drift only, zero orbits or pullbacks. Morning sunlight shimmers across the breakfast table with soft steam rising from ceramic mugs and subtle blinking."
+  },
+  {
+    "id": "IMG_243",
+    "lens": "85mm tight close-up overhead interior framing",
+    "action_layer": "Reclining smoothly inside the padded cradle of @{Ironfield Neural Dive Pod}, @{Grant Hollis (IRL)} grips the edge of the curved tinted visor with both hands, lowering the sleek canopy shut as soft cyan status LEDs glow along the rim.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame face, hands, and pod canopy. Subtle slow push-in only, zero orbits or pullbacks. Soft cyan indicator lights pulse rhythmically along the visor rim while subtle ambient reflections glide across the tinted glass."
+  },
+  {
+    "id": "IMG_244",
+    "lens": "24mm wide angle establishing framing",
+    "action_layer": "Bright cerulean morning sunlight pours across the gleaming white marble promenade, towering crystalline arches, glowing holographic request boards, and sunlit distant walkways of @{Suncrest Arrival Plaza}, zero humans, zero characters.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration establishing shot locked to Start Frame architecture and layout. Slow gentle forward drift only, zero orbits or pullbacks. Radiant cerulean sunbeams shimmer across white marble paving stones while holographic plaza arches glow softly in the morning air."
+  },
+  {
+    "id": "IMG_245",
+    "lens": "35mm low-angle hero entrance framing",
+    "action_layer": "Swirling cyan login sparkles coalesce across the sunlit white marble promenade around @{Grant Hollis (VR)}, who stands tall in his cobalt coat with both gloved hands relaxed at his sides and a bare leather waist belt with zero hip scabbards.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame pose, face, and cobalt coat silhouette. Subtle upward push-in only, zero orbits or pullbacks. Crisp cyan login motes rise and dissolve gently around his coat hem while morning light glints off the marble plaza."
+  },
+  {
+    "id": "IMG_246",
+    "lens": "50mm medium eye-level framing",
+    "action_layer": "Standing on the sunlit marble plaza, @{Grant Hollis (VR)} glances steadily at the floating translucent cyan @{System HUD Panel} hovering at eye level ahead of him, both gloved hands resting calmly at his sides.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame pose, face, and exact HUD text layout. Subtle slow push-in only, zero orbits or pullbacks. Soft cyan scanlines shimmer lightly across the floating panel while his hair and coat edges stir faintly in the breeze."
+  },
+  {
+    "id": "IMG_247",
+    "lens": "85mm tight three-quarter portrait framing",
+    "action_layer": "Turning his head slightly toward the distant glowing holographic notice boards across the sunlit marble square, @{Grant Hollis (VR)} narrows his pale-gold eyes with focused alertness.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration portrait locked to Start Frame face, pose, and background plaza. Minimal slow push-in only, zero orbits or pullbacks. Subtle morning breeze lifts strands of dark hair while distant holographic boards pulse softly out of focus."
+  },
+  {
+    "id": "IMG_248",
+    "lens": "50mm medium two-shot framing",
+    "action_layer": "On the right, @{System Fairy Pip} hovers urgently at shoulder height with wings fluttering and both tiny hands raised in a halting gesture toward @{Grant Hollis (VR)}, who stands on the left turning to listen.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame character poses, faces, and placement. Subtle gentle drift only, zero orbits or pullbacks. Translucent fairy wings shimmer rapidly with tiny cyan sparkles trailing lightly in the sunlit plaza air."
+  },
+  {
+    "id": "IMG_249",
+    "lens": "35mm medium-wide over-the-shoulder framing",
+    "action_layer": "Hovering on the right beside a freshly expanded glowing @{System HUD Panel} bordered in urgent warm-gold light, @{System Fairy Pip} points emphatically at the floating display while @{Grant Hollis (VR)} stands on the left studying the alert.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame poses, faces, and exact HUD panel layout. Subtle slow push-in only, zero orbits or pullbacks. Warm amber-gold border glow pulses gently around the floating display while fairy wings shimmer continuously."
+  },
+  {
+    "id": "IMG_250",
+    "lens": "50mm medium close-up two-shot framing",
+    "action_layer": "On the right, @{System Fairy Pip} gestures animatedly with wide eyes beside the glowing @{System HUD Panel}, while on the left @{Grant Hollis (VR)} keeps his posture composed and gaze locked onto the radiant holographic text.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame poses, expressions, and frozen HUD readout. Subtle micro push-in only, zero orbits or pullbacks. Gentle cyan-and-gold light flickers softly across both faces as sunlit dust motes drift behind them."
+  },
+  {
+    "id": "IMG_251",
+    "lens": "85mm tight portrait framing",
+    "action_layer": "Illuminated by the cyan-and-warm-gold glow of the floating @{System HUD Panel} in the foreground edge, @{Grant Hollis (VR)} scans the holographic syndicate bulletin with calm, calculating focus.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration portrait locked to Start Frame face, gaze, and foreground HUD edge. Slow subtle push-in only, zero orbits or pullbacks. Pale amber eyes catch faint cyan holographic reflections while strands of hair stir lightly in the plaza breeze."
+  },
+  {
+    "id": "IMG_252",
+    "lens": "50mm medium angled framing",
+    "action_layer": "Standing beside the radiant @{System HUD Panel} showing a glowing twin-barrel wireframe silhouette, @{Grant Hollis (VR)} tilts his chin slightly downward with composed focus and empty gloved hands at his sides.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame pose, face, and frozen holographic wireframe HUD. Subtle lateral drift only, zero orbits or pullbacks. Faint holographic scanlines ripple steadily across the display as cobalt coat edges sway gently."
+  },
+  {
+    "id": "IMG_253",
+    "lens": "35mm medium-wide plaza framing",
+    "action_layer": "Hovering on the right with rapid fluttering wings and clasped hands against the sunlit marble arches and glowing notice boards, @{System Fairy Pip} glances sideways while @{Grant Hollis (VR)} stands on the left in calm composure.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame character positions, faces, and plaza architecture. Subtle slow drift only, zero orbits or pullbacks. Fairy wings flutter crisply with faint glowing motes while sunlit plaza banners stir lightly in the background."
+  },
+  {
+    "id": "IMG_254",
+    "lens": "50mm medium two-shot framing",
+    "action_layer": "On the left, @{Grant Hollis (VR)} wears a slight confident smirk with both empty gloved hands tucked relaxed at his sides and a bare leather waist belt with zero hip scabbards, while @{System Fairy Pip} hovers on the right watching in surprise.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame poses, expressions, and empty hands. Gentle slow push-in only, zero orbits or pullbacks. Sunlight glints warmly across the cobalt scout coat and fluttering fairy wings in crisp morning air."
+  },
+  {
+    "id": "IMG_255",
+    "lens": "24mm wide angle establishing framing",
+    "action_layer": "Outside the towering white fortress gate, sunlit emerald wildflowers and tall meadow grass sway gently beside the pale-stone arched footbridge under a clear cerulean sky, zero humans, zero characters.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration establishing shot locked to Start Frame fortress gate, footbridge, and meadow layout. Slow gentle forward drift only, zero orbits or pullbacks. Sunlit wildflowers and tall emerald grass ripple smoothly in a warm morning breeze beneath drifting white clouds."
+  },
+  {
+    "id": "IMG_256",
+    "lens": "35mm low-angle hero framing",
+    "action_layer": "Clad in spotless gunmetal-and-crimson vanguard vanguard cuirass, @{Bramwell Cole} strides forward across the pale-stone arched footbridge with his jaw set in grim determination and gauntleted fists clenched at his sides.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame armor silhouette, pose, and stern face. Subtle low-angle push-in only, zero orbits or pullbacks. Morning sunlight glints across polished gunmetal pauldrons while crimson cape edges ripple firmly in the meadow wind."
+  },
+  {
+    "id": "IMG_257",
+    "lens": "50mm medium three-quarter framing",
+    "action_layer": "Standing on the sunlit meadow embankment beside crimson-and-gunmetal guild banners, @{Bramwell Cole} raises one gauntleted hand in a sharp commanding signal pointing toward the distant northern road.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame pose, outstretched gauntlet, and armor details. Subtle slow drift only, zero orbits or pullbacks. Crimson guild banners snap rhythmically in the morning breeze while tall meadow grass sways softly below."
+  },
+  {
+    "id": "IMG_258",
+    "lens": "85mm tight close-up portrait framing",
+    "action_layer": "Framed against the sunlit white fortress wall and northern wilderness road, @{Bramwell Cole} stares downrange with narrowed eyes, furrowed brow, and a rigid, unforgiving expression.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration portrait locked to Start Frame facial features, armor collar, and background fortress. Minimal slow push-in only, zero orbits or pullbacks. Crisp sunlight catches the steel brow line while faint windblown dust drifts across the distant road."
+  },
+  {
+    "id": "IMG_259",
+    "lens": "50mm medium two-shot framing",
+    "action_layer": "On the right, @{System Fairy Pip} darts forward beside a pulsing crimson-bordered @{System HUD Panel} with both hands gesturing urgently, while on the left @{Grant Hollis (VR)} leans slightly in with sharp focus.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame poses, faces, and frozen HUD alert text. Subtle slow push-in only, zero orbits or pullbacks. Crimson warning borders pulse steadily along the floating panel while fairy wings shimmer brightly in the morning light."
+  },
+  {
+    "id": "IMG_260",
+    "lens": "35mm medium-wide framing",
+    "action_layer": "Hovering on the right beside the expanded @{System HUD Panel} displaying a pulsing golden energy waveform over a wilderness map, @{System Fairy Pip} points wide-eyed at the spike while @{Grant Hollis (VR)} stands on the left absorbing the warning.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame poses, faces, and exact holographic map layout. Gentle slow drift only, zero orbits or pullbacks. Golden energy spikes pulse rhythmically across the holographic wilderness map while cyan sparkles drift around the hovering fairy."
+  },
+  {
+    "id": "IMG_261",
+    "lens": "24mm wide angle establishing framing",
+    "action_layer": "Deep inside the sunlit sunken willow basin of Suncrest Emerald Wilds, colossal concentric golden mana ripples radiate outward across the luminous turquoise water surface beneath swaying weeping willow fronds, zero humans, zero characters.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Strict-fidelity 8s living-illustration hero establishing shot locked to Start Frame willow basin, shoreline rocks, and water geometry. Smooth slow push-in toward the glowing basin center only, zero orbits or pullbacks. Concentric golden mana rings expand powerfully across the turquoise water as weeping willow fronds sway and shimmering golden droplets rise into sunlit mist."
+  },
+  {
+    "id": "IMG_262",
+    "lens": "85mm tight close-up framing",
+    "action_layer": "In the left foreground, @{Grant Hollis (VR)} sharpens his pale-gold gaze with a resolute half-smile reflected in the cyan glow of @{System HUD Panel}, while @{System Fairy Pip} hovers intently over his right shoulder.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration close-up locked to Start Frame faces, expressions, and foreground HUD glow. Subtle slow push-in only, zero orbits or pullbacks. Crisp cyan holographic reflections shimmer across pale-amber eyes as fairy wings beat softly behind his shoulder."
+  },
+  {
+    "id": "IMG_263",
+    "lens": "35mm wide-medium tracking framing",
+    "action_layer": "Walking smoothly along the sunlit marble promenade toward the outer fortress archways, @{Grant Hollis (VR)} keeps both empty gloved hands relaxed at his sides with his cobalt coat drifting lightly in the breeze and a bare leather waist belt with zero hip scabbards.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Strict-fidelity 8s living-illustration shot locked to Start Frame stride, empty hands, and sunlit marble archway background. Smooth gentle forward drift only, zero orbits or pullbacks. Cobalt scout coat tails billow subtly in the morning breeze as golden sunlight gleams across the marble walkway."
+  },
+  {
+    "id": "IMG_264",
+    "lens": "35mm low-angle heroic framing",
+    "action_layer": "Crouched in partial cover atop a mossy limestone ridge overlooking the sunlit northern quarry road, @{Grant Hollis (VR)} grips @{Break-Action Mana Scattergun} with both gloved hands, snapping the twin cyan-veined barrels locked into firing readiness with a bare leather waist belt and zero hip scabbards.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Strict-fidelity 8s living-illustration finale hero shot locked to Start Frame crouched pose, determined face, and locked twin-barrel scattergun geometry. Deliberate slow dramatic push-in only, zero orbits or pullbacks. Bright cyan mana currents pulse cleanly along the twin barrels with tiny crisp energy sparks at the breech while wind ripples his cobalt scout coat and wild ridge grass against the sunlit valley below, zero muzzle fire or smoke."
+  }
+]

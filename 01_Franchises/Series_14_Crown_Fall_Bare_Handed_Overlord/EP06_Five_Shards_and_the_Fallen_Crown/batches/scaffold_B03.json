@@ -1,0 +1,571 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "cut",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Time snaps violently back onto the frozen causeway with the Frost-Vein Monarch's colossal crystalline axe hovering inches above Cole's bleeding brow. Swirling molten ember trails and snapping electric-blue arcs ignite simultaneously outside both cracked ivory-bone gauntlets as dual elemental fury wakes.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_050",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Glacial-Cleaver War Axe"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Instead of stepping backward, Cole surges directly inside the descending glacial cleave with blazing molten ember trails and blue lightning orbiting both forearms. His razor focus nails the exact glowing joint-seam quivering right beneath the Frost-Vein Monarch's heavy crystalline axe head.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_051",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Clamping both molten-wreathed, lightning-charged gauntlets straight onto that glowing fault-line, Cole wrenches his hips with surgical warlord violence. With a deafening crystal detonation, the Glacial-Cleaver War Axe shatters cleanly into two tumbling halves, leaving the staggered Regional Monarch completely disarmed.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_052",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Before the disarmed Frost-Vein Monarch can recover its lurching balance, Cole drives his rear boot deep into the cracked flood-trench floor. Blazing molten ember trails and roaring electric-blue arcs compress violently outside his drawn-back right ivory-bone gauntlet, priming Sovereign Breaker Fist.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_053",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Frost-Vein Regional Monarch",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Lunging forward like a living thunderbolt, Cole drives his blazing molten-lightning Sovereign Breaker Fist straight through the Frost-Vein Monarch's cracked rime-veined chest core. A blinding shockwave of scalding steam and shattered crystal blasts clean out its back, obliterating the first Monarch twin.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_054",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Catching a palm-sized jagged triangular crimson-gold crystal fragment—his third Mythic Crown Shard—Cole absorbs one hundred forty-five thousand essence to reach two hundred fifty thousand. Channeling Frost-Vein's double elemental core bonus, he spends forty-five thousand essence, pushing all six elements to Peak Intermediate.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_055",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 3 — Outer Siege Causeway",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 210/680 | MP 110/520 | CE 205000",
+    "visual_literal": "NONE in bastion 3 outer siege causeway.",
+    "narrative_sync": "Hanging crisp above the steaming trench, the translucent System HUD Panel locks Cole's updated warlord ledger at Level 9. Health sits wounded at two hundred ten, mana scrapes one hundred ten, two hundred five thousand essence remains banked, and six elements hit Peak Intermediate.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_056",
+    "zone": "bastion_3_outer_siege_causeway",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Outer Siege Causeway",
+      "Molten-Core Siege Hammer",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 outer siege causeway.",
+    "narrative_sync": "Before Cole can draw one full breath, the Iron-Maw Regional Monarch explodes straight through the collapsed steel girder barricade behind him in burning scrap. Hoisting its colossal Molten-Core Siege Hammer overhead, it slams the causeway deck downward into a yawning fracturing pit.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_057",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Sunken Breach Crater"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 sunken breach crater.",
+    "narrative_sync": "Shattered concrete highway slabs and snapped steel rebar plunge straight down into Bastion 3's deep smoking breach crater. Sheer blasted pit walls rise toward the storm-bruised crimson sky while bright orange molten slag puddles hiss across fractured black basalt below.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_058",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Twisting cleanly midair past tumbling concrete blocks, Cole drops hard onto fractured basalt beside glowing orange slag puddles. His tattered dark trench coat whips around his knees while cracked ribs stab sharply beneath his ash-streaked henley with every hard breath.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_059",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Sunken Breach Crater",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Twenty yards across the smoking pit floor, the towering four-point-eight-meter Iron-Maw Regional Monarch slams down gripping its colossal molten siege hammer in its right claw. Crushing impact waves buckle twisted steel rebar outward as furnace vents scream along its shoulders.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_060",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Sunken Breach Crater"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in bastion 3 sunken breach crater.",
+    "narrative_sync": "High along the jagged concrete rim towering above the breach pit, black-armored Ashen Crown Enforcers haul heavy tripod floodlights into position. Blinding white beams lock straight down into the crater floor, sealing every climbable wall to cage Cole inside alive.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_061",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Straightening beneath those harsh overhead floodlights, the slag-iron juggernaut hoists its massive square-headed warhammer high above its riveted iron helm. One hundred twenty-five thousand combat power crushes the pit air heavy while glowing molten-orange cracks flare open along the hammer block.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_062",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Iron-Maw drives its colossal siege hammer straight down into the basalt bedrock between them in a thunderous overhead slam. A dense gravity-heavy shockwave ripples outward through solid stone, buckling concrete slabs upward and hurling jagged rock shrapnel straight at Cole.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_063",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Driven backward across buckled basalt slabs, Cole shields his face behind both scarred ivory gauntlets as searing gravel rakes his torn coat. Every jarring skid sends white-hot pain through his bruised ribs; his battered body cannot absorb another direct shockwave.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_064",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Giving his wounded prey zero room to breathe, Iron-Maw drags its blazing siege hammer low through smoking rubble and whips a brutal horizontal sweep across the pit. The massive iron head shears thick upright steel rebar cleanly off in roaring sparks.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_065",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Sunken Breach Crater",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Launching cleanly above the screaming iron shaft with barely inches to spare, Cole feels blistering furnace heat singe the soles of his worn boots. He kicks sharply off a leaning concrete pillar, banking sideways toward the shadowed western crater embankment.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_066",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Iron-Maw pivots on pillar-thick armored legs and slams its molten hammer straight down again, cracking the pit center into jagged glowing magma trenches. Rolling waves of displaced basalt drive battered Cole hard behind a thick slanted highway slab for cover.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_067",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Dropping tight behind that jagged basalt slab for two stolen seconds of breath, Cole presses one blood-dusted knuckle against his cracked ribs. Barely two hundred ten health and one hundred ten mana remain; Marrow-Forging alone will snap under these gravity shocks.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_068",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Refusing to die hoarding unused essence, Cole locks his razor-sharp focus onto the pulsing Cracked Iron Ring on his finger. He dumps sixty-five thousand Crucible Essence straight into his Physique channel, dropping his balance to one hundred forty thousand for survival.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_069",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Blazing pale-gold light erupts beneath Cole's tattered charcoal coat as Core-Forging slams shut through every bone and vessel. Fractured ribs knit into dense sovereign steel, expanding his vital ceilings upward while surging fresh power through both his bruised body and channels.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_070",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 3 — Sunken Breach Crater",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 490/820 | MP 340/620 | CE 140000",
+    "visual_literal": "NONE in bastion 3 sunken breach crater.",
+    "narrative_sync": "Floating sharp above the smoking basalt slab, the translucent System HUD Panel locks Core-Forging complete in pale gold. Level nine health jumps to four hundred ninety of eight hundred twenty, mana hits three hundred forty, leaving one hundred forty thousand essence.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_071",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 sunken breach crater.",
+    "narrative_sync": "One heartbeat later, Iron-Maw's roaring Molten-Core Siege Hammer crashes straight through the slanted basalt slab sheltering Cole. Tons of pulverized volcanic stone and rusted steel rebar explode outward in a blinding curtain of orange sparks and choking grey concrete dust.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_072",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Instead of scrambling backward through flying rubble, Cole plants both heavy boots firmly inside the collapsing dust cloud. He snaps both ivory-gauntleted forearms tightly across his chest, bracing his newly forged sovereign core squarely against the oncoming glancing shockwave.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  }
+]

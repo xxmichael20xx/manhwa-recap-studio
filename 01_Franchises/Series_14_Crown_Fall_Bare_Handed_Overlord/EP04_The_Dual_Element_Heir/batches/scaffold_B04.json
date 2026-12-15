@@ -1,0 +1,478 @@
+[
+  {
+    "id": "IMG_073",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "Outside Bastion Three's unbolted east gate, the shattered steel Rift Rail Viaduct spans a wide ash-choked canyon beneath the crimson Rift sky. Rusted signal gantries arch high above bent tracks and toppled steel freight cars battered by dry wasteland wind.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_074",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Grit whips across the cracked concrete bridge deck as Cole and Kaelen Drake take opposite sides of the twisted rails thirty yards apart. Out here above the canyon floor, no narrow guild pillars or crowded counters stand between them.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_075",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Iron Ledger Auditors",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron Ledger Auditors} in bastion 3 rail viaduct.",
+    "narrative_sync": "Forty feet overhead along the rusted steel signal gantries, hooded Iron Ledger auditors line the beams beside masked Ashen Crown enforcers in matte-black armored coats. Watching silently from above, they are stationed to seal the bridge if the tribute manifest tries to leave.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_076",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Glancing once toward the dark armored shapes lined along the overhead gantry girders, Cole reads the whole setup in half a breath. Even if he survives ten strokes, those masked soldiers perched above never plan to let him walk away alive.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_077",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Down on the wind-scoured railbed, Kaelen plants both armored boots and explains quietly why humanity reveres Dual-Element Heirs above ordinary masters. Great clans empty entire vaults to nurture two simultaneous elemental channels inside a single disciplined frame.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_078",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Roaring ember-orange flame erupts along the curved obsidian blade in Kaelen's right hand, scorching dry ash off the steel tracks beneath his heels. Waves of furnace heat shimmer outward across the battered concrete viaduct deck toward Cole's boots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_079",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "At the exact same moment, jagged electric-blue arcs snap loudly off Kaelen's bare left conductor cuff and gold-trimmed sleeve. Paired Fire and Lightning hum in fierce harmony, rattling loose iron rail bolts along the bridge deck.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_080",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 7 | HP 440/440 | MP 340/340 | CE 20000",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "Cole's translucent System HUD Panel flares crisp cyan, tracking Kaelen's base twenty-two thousand five hundred combat power surging past thirty-eight thousand under eighty-two percent Tempest-Pyre Mastery. Cole holds steady at Level Seven with full health, full mana, and twenty thousand essence banked.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_081",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Pointing the burning curved tip dead straight down the center rail, Kaelen warns Cole cleanly that single-element fighters always snap under paired pressure. He lifts his bare left hand beside his chest and counts out stroke one.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_082",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Answering with steady nerve instead of empty boasts, Cole catches the grey athletic wrap around his right knuckles and pulls it tight across his black obsidian fist-guard. His signature tell locks into place as cold canyon wind whips his trench coat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_083",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Raising both bare obsidian-banded fists to chin height with his knees coiled loose, Cole locks his Crucible strictly in sustainable Physical Mode. Guarding all three hundred forty mana early is the only smart way to read a true Grandmaster alive.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_084",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Across twenty yards of warped steel track, blazing orange fire and sharp blue lightning paint the bridge rails while Cole locks onto Kaelen's front knee. Silently, the Crucible primes its three-second Grandmaster scan timer as the wind holds still.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_085",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Stroke one explodes without a wasted blink as Kaelen kicks off an iron tie and blurs straight down the center railbed. Drawing his glowing curved saber low behind his right hip, he winds up a scorching horizontal flame slash.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_086",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Kaelen whips his blazing saber flat across chest level, firing a razor crescent of compressed orange flame straight across the narrow gap. Roaring heat blisters the rusted tracks and sweeps straight toward Cole's collarbone at blinding speed.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_087",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Staying strictly in Physical Mode with his mana untouched, Cole snaps his chest low beneath the whistling ribbon of orange fire. Even while ducking inches from the flames, his eyes never leave Kaelen's left shoulder snapping forward right behind the cut.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_088",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Before the fire wake even fades, Kaelen thrusts his bare left palm forward from his conductor cuff and snaps a jagged whip of blinding blue lightning downward. Stroke two chains directly off stroke one inside half a breath.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_089",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Driving hard off his left heel, Cole whips sideways across the gravel track as the blue lightning bolt blows a smoking crater into the concrete sleeper he just occupied. Sharp static tingles across his cheekbone without taking a single point of health.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_090",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 3 — Rift Rail Viaduct",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 7 | HP 440/440 | MP 340/340 | CE 20000",
+    "visual_literal": "NONE in bastion 3 rail viaduct.",
+    "narrative_sync": "Inside Cole's sightline, the translucent System HUD Panel flashes bright cyan as the three-second Grandmaster download climbs swiftly to thirty-five percent. Health sits intact at four hundred forty, while his mana pool stays completely full at three hundred forty.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_091",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Pressing straight through the rising dust, Kaelen pivots onto his front toe and drives a single blazing diagonal flame thrust straight toward Cole's chest. Superheated ember air screams inches past Cole's ribs as sparks scatter across the steel rails.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_092",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Stepping daringly inside the fiery saber's reach, Cole slaps the side of Kaelen's right wrist with his bare left palm to shove the thrust an inch wide. Pure Level Seven bone speed keeps him alive inside the storm without burning mana.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_093",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rail viaduct.",
+    "narrative_sync": "Backstepping smoothly onto a bent steel tie as Kaelen spins free, Cole reads the tiny hip shift separating each flame slash from the lightning snap. Inside his eyes, the Crucible download climbs smoothly from thirty-five percent up to sixty percent.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_094",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Iron Ledger Auditors",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Rift Rail Viaduct"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron Ledger Auditors} in bastion 3 rail viaduct.",
+    "narrative_sync": "High atop the rusted overhead signal gantry, masked Ashen Crown enforcers and hooded auditors grip the cold steel rail in stunned silence. Four Grandmaster strokes have already scorched the tracks below, yet the bare-handed scavenger still hasn't dropped a single step.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_095",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Skidding cleanly to a halt ten paces away, Kaelen narrows his cold amber eyes as he sees Cole tracking every single beat. Alternating Fire and Lightning leaves a fraction of a second between waves, and this scavenger is mapping the whole rhythm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_096",
+    "zone": "bastion_3_rail_viaduct",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Rail Viaduct",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rail viaduct.",
+    "narrative_sync": "Kaelen stops alternating right there. Sliding his bare left conductor cuff straight along the glowing curved fuller of his right-hand saber, he fuses roaring ember flame and blinding blue lightning directly onto the same steel at the exact same instant.",
+    "locked_state_clauses": []
+  }
+]

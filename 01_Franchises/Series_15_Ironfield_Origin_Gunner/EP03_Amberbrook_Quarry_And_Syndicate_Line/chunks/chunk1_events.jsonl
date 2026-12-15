@@ -1,0 +1,21 @@
+{"s":1,"e":"grant_hollis_vr","set":{"lv":6,"hp":215,"max_hp":215,"mp":68,"max_mp":68,"held_weapon":"break_action_mana_scattergun","attire_damage":"none"},"reason":"EP03 Chunk 1 entry state on sunlit ridge of Suncrest Emerald Wilds (210 Gold, 2 Blue Mana Flasks, 2 Region Teleport Scrolls)"}
+{"s":4,"e":"bramwell_cole","set":{"lv":9,"attire_damage":"none"},"reason":"Bramwell Cole commands Ironcrown northern roadblock at Level 9 after overnight party grinding"}
+{"s":13,"e":"grant_hollis_vr","set":{"mp":62},"reason":"Fires Ricochet Shot II (6 MP) off ridge boulder to spook two Pebble Turtles into Bramwell's roadblock"}
+{"s":29,"e":"grant_hollis_vr","set":{"mp":64},"reason":"Natural out-of-combat mana tick (+2 MP) upon registering Amberbrook Limestone Quarry waypoint"}
+{"s":30,"e":"grant_hollis_vr","set":{"held_weapon":"region_teleport_scroll"},"reason":"Draws Region Teleport Scroll to verify newly unlocked Amberbrook Quarry waypoint link"}
+{"s":32,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Tucks Region Teleport Scroll away and re-grips Break-Action Mana Scattergun"}
+{"s":45,"e":"grant_hollis_vr","set":{"mp":68},"reason":"Natural out-of-combat mana finishes refilling to 68/68 MP before Lv.12 Amber Golem engagement"}
+{"s":49,"e":"grant_hollis_vr","set":{"mp":61},"reason":"Fires Anchoring Shot I (7 MP, 14s CD) dealing -82 damage and rooting Lv.12 Amber Golem (338/420 HP) for 2.5s"}
+{"s":54,"e":"grant_hollis_vr","set":{"mp":57},"reason":"Fires Spread Shot II (4 MP, 6s CD) dealing -108 damage across amber chest core (230/420 HP)"}
+{"s":60,"e":"grant_hollis_vr","set":{"mp":51},"reason":"Fires Ricochet Shot II (6 MP, 10s CD) banking off quarry cliff into chest core for -144 crit (86/420 HP)"}
+{"s":65,"e":"grant_hollis_vr","set":{"mp":50},"reason":"Fires Basic Shot I (1 MP, 0s CD) dealing -92 damage to shatter Lv.12 Amber Golem (426 >= 420 HP)"}
+{"s":66,"e":"grant_hollis_vr","set":{"hp":216,"max_hp":216},"reason":"Solo PvE kill of Lv.12 Amber Golem grants +1 Vital Harvest Max HP"}
+{"s":68,"e":"grant_hollis_vr","set":{"lv":7,"hp":242,"max_hp":242,"mp":76,"max_mp":76},"reason":"Over-level kill EXP lifts Grant to Lv.7 full restore (242/242 HP incl. Vital Harvest, 76/76 MP, 210 Gold; loots Amber Core + Basic Shot Mastery Tome)"}
+{"s":74,"e":"grant_hollis_vr","set":{"lv":7,"hp":242,"max_hp":242,"mp":76,"max_mp":76},"reason":"Consumes Basic Shot Mastery Tome, permanently upgrading Basic Shot to Rank II (Lv.2, 1 MP, 0s CD)"}
+{"s":78,"e":"grant_hollis_vr","set":{"mp":69},"reason":"Fires Anchoring Shot I (7 MP, 14s CD) dealing -94 damage and rooting second Lv.12 Amber Golem (326/420 HP)"}
+{"s":80,"e":"grant_hollis_vr","set":{"mp":65},"reason":"Fires Spread Shot II (4 MP, 6s CD) dealing -116 damage to alcove Amber Golem (210/420 HP)"}
+{"s":82,"e":"grant_hollis_vr","set":{"mp":59},"reason":"Fires Ricochet Shot II (6 MP, 10s CD) banking off alcove arch for -132 damage (78/420 HP)"}
+{"s":84,"e":"grant_hollis_vr","set":{"mp":58},"reason":"Fires Basic Shot II (1 MP, 0s CD) dealing -86 damage to shatter second Lv.12 Amber Golem (428 >= 420 HP)"}
+{"s":85,"e":"grant_hollis_vr","set":{"lv":7,"hp":243,"max_hp":243,"mp":58,"max_mp":76},"reason":"Second solo PvE Amber Golem kill grants +1 Vital Harvest Max HP (243/243 HP, 58/76 MP)"}
+{"s":87,"e":"grant_hollis_vr","set":{"held_weapon":"blue_mana_flask"},"reason":"Opens guarded Quarry Supply Cache, looting 2 fresh Blue Mana Flasks (4 total) and 60 Gold in cut amber shards (270 Gold total)"}
+{"s":88,"e":"grant_hollis_vr","set":{"lv":7,"hp":243,"max_hp":243,"mp":58,"max_mp":76,"held_weapon":"break_action_mana_scattergun","attire_damage":"none"},"reason":"Packs looted flasks and re-grips Break-Action Mana Scattergun at Chunk 1 exit (LV 7, 243/243 HP, 58/76 MP, 270 Gold, 4 flasks, 2 scrolls)"}

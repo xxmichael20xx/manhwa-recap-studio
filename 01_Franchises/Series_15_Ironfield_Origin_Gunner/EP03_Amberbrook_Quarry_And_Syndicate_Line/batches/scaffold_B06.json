@@ -1,0 +1,480 @@
+[
+  {
+    "id": "IMG_121",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook limestone quarry.",
+    "narrative_sync": "Along the sunlit golden-limestone central ramp, Ironcrown scouts hammer crimson pennants into the cracked gravel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_122",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Leading the ramp crew stands Level Nine Bramwell Cole, his gunmetal-crimson plate gleaming in sunlight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_123",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Bramwell smashes a riveted steel gauntlet against a stone marker, bullying independent rookies off the ramp.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_124",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Peering down from the bright ridge, Grant watches smaller solo miners retreating from the rich spawns.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_125",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOUNTY: $250,000 USD CASH | TARGET: BLANK",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Classic launch-week bullying! They are claiming the ramp while hunting BLANK for two-fifty grand cash!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_126",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Outside town safe zones, Ironcrown's paid vanguards use raw numbers to bully rookies off quarry ledges.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_127",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant eases behind a tall limestone spur, planning to slip quietly down the opposite eastern slope.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_128",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "One faint wisp of bright cyan muzzle sparks still curls off his freshly cooled dual barrels.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_129",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Down on the central ramp, Bramwell's steel-grey eyes snap straight up to that glowing blue afterglow!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_130",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Recognition flashes hard across Bramwell's scarred brow—only one rogue gunner leaves bright cyan barrel sparks!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_131",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] He saw the barrel glow! Bramwell just waved off his crew and bolted uphill!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_132",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Sprinting up the steep sunlit side ramp, Bramwell pumps both steel-gauntleted arms to close the gap!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_133",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant breaks into a fast stride along the pale-ochre ledge, racing for the eastern trail.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_134",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Loose pale pebbles clatter over the drop as the sunlit limestone ledge narrows to three paces.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_135",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Heavy steel greaves crash onto the stone lip ahead—Bramwell bursts straight across Grant's only descent path!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_136",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Limestone dust billows around Bramwell's gunmetal-crimson armor as he cracks both riveted steel knuckle gauntlets together!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_137",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Bramwell flashes a cold ruthless grin—he finally trapped BLANK on narrow stone with nowhere to kite!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_138",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant levels his scattergun without flinching, measuring the sheer drop left and solid cliff wall right.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_139",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Bramwell jeers that he learned from their meadow loss—no solo chase across open grass this time!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_140",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 8 | HP 268/268 | MP 84/84 | BRAMWELL LV.9",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Careful, partner! Bramwell still holds a level edge, and he is not charging us straight!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_141",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Instead of lunging at Grant, Bramwell twists his armored shoulders toward the towering amber-veined cliff wall!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_142",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant's gaze darts wide—two dormant stone silhouettes sit nestled inside recessed alcoves on both shelf ends!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_143",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Bramwell laughs harshly—two hundred fifty thousand dollars cash makes quarry traps well worth bruised knuckles!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_144",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Drawing both riveted steel gauntlets wide back, Bramwell lunges straight toward the glowing amber cliff face!",
+    "locked_state_clauses": []
+  }
+]

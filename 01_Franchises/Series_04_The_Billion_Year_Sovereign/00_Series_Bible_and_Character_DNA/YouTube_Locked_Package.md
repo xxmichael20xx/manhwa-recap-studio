@@ -80,8 +80,8 @@ While arrogant campus scions and corporate oligarchs brag about 50,000 years of 
 🔥 Series: The Billion-Year Sovereign: Reality Convergence
 🎬 Episode: Episode 01: The One-Billion-Year Awakening and The Broken Blade
 ⏱️ FULL EPISODE RUNTIME & TIMELINE:
-• Full Runtime: 142.2 Minutes (2:22:09)
-• Episode Bounds: 00:00 - 2:22:09
+• Full Runtime: 166.7 Minutes (2:46:43)
+• Episode Bounds: 00:00 - 2:46:43
 
 💬 COMMUNITY QUESTION:
 If reality merged with your gaming save and you kept all your progress, would you hide your 1-billion-year power like Lu Chen, or flex it immediately on the first arrogant scion? Let me know in the comments below! 👇
@@ -125,12 +125,12 @@ While arrogant campus scions and corporate oligarchs brag about 50,000 years of 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ⏱️ CHAPTER TIMESTAMPS:
-00:00 - Episode 21: The Ascension Summons and The White Marble Tribunal (29m 04s)
-29:04 - Episode 22: The First Floor and The Candidates of Ten Thousand Worlds (29m 47s)
-58:51 - Episode 23: The Warden of the Third Stratum and The Broken Equal Footing (26m 00s)
-1:24:51 - Episode 24: Blue Star Without Its Sovereign (26m 22s)
-1:51:13 - Episode 25: The Fourth Floor and The Chief Justice (30m 56s)
-2:22:09 - Act 6 Climax & Cliffhanger
+00:00 - Episode 26: The Unbound Fifth Floor and The High Executioner (31m 29s)
+31:29 - Episode 27: The Twin Archive Wardens and The Starfall Counter Signal (31m 50s)
+1:03:19 - Episode 28: The Void Scale Cloister and The Last Stand at Qindu (34m 30s)
+1:37:49 - Episode 29: The Sovereign Anvil and The Twelve Hour Ultimatum (34m 29s)
+2:12:19 - Episode 30: The Ninth Stratum and The Overruled Samsara (34m 24s)
+2:46:43 - Act 7 Climax & Cliffhanger
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 💬 COMMUNITY QUESTION:

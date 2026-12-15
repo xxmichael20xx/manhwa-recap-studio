@@ -37,6 +37,55 @@ export class ImageService {
     return path.join(franchisesDir, franchiseId, episodeId, 'images')
   }
 
+  static getPlateVersionsPath(franchiseId, episodeId) {
+    return path.join(franchisesDir, franchiseId, episodeId, 'plate_versions.json')
+  }
+
+  static parseVersionFromFilename(filename) {
+    const m = String(filename || '').match(/_v(\d+)(?:\b|\.|_)/i)
+    return m ? Math.max(1, parseInt(m[1], 10)) : null
+  }
+
+  static formatFlowFilename(tag, version = 1) {
+    const cleanTag = String(tag || '').replace(/[[\]]/g, '').toUpperCase()
+    const v = Number(version || 1)
+    return v > 1 ? `${cleanTag}_v${v}.jpg` : `${cleanTag}.jpg`
+  }
+
+  static readPlateVersionsSync(franchiseId, episodeId) {
+    try {
+      const vp = this.getPlateVersionsPath(franchiseId, episodeId)
+      if (fsSync.existsSync(vp)) {
+        const parsed = JSON.parse(fsSync.readFileSync(vp, 'utf-8'))
+        if (parsed && typeof parsed === 'object') return parsed
+      }
+    } catch (_) {}
+    return {}
+  }
+
+  static async recordPlateVersion(franchiseId, episodeId, tag, { existedBefore = false, originalFilename = '', isVideo = false } = {}) {
+    const cleanTag = String(tag || '').replace(/[[\]]/g, '').toUpperCase()
+    const versions = this.readPlateVersionsSync(franchiseId, episodeId)
+    const prevVer = Number(versions[cleanTag] || (existedBefore ? 1 : 0))
+    if (isVideo) {
+      const activeVer = Math.max(1, prevVer)
+      return { version: activeVer, flowFilename: this.formatFlowFilename(cleanTag, activeVer) }
+    }
+    const parsedVer = this.parseVersionFromFilename(originalFilename)
+    let nextVer
+    if (parsedVer && parsedVer >= 2) {
+      nextVer = parsedVer
+    } else if (existedBefore) {
+      nextVer = Math.max(1, prevVer) + 1
+    } else {
+      nextVer = Math.max(1, prevVer)
+    }
+    versions[cleanTag] = nextVer
+    const vp = this.getPlateVersionsPath(franchiseId, episodeId)
+    await fs.writeFile(vp, JSON.stringify(versions, null, 2) + '\n', 'utf-8')
+    return { version: nextVer, flowFilename: this.formatFlowFilename(cleanTag, nextVer) }
+  }
+
   /**
    * Resolves the best matching physical media file on disk for a given scene tag,
    * preferring native action video clips (MP4, WEBM, MOV) and falling back to PNG, JPG, JPEG, WEBP.
@@ -110,6 +159,7 @@ export class ImageService {
     const imagesDir = this.getImagesDir(franchiseId, episodeId)
     const clipsDir = path.join(epPath, 'clips')
     await fs.mkdir(imagesDir, { recursive: true })
+    const plateVersions = this.readPlateVersionsSync(franchiseId, episodeId)
 
     let existingImages = []
     const imageStatsMap = new Map()
@@ -185,10 +235,14 @@ export class ImageService {
         const characterTokens = [...new Set([...prompt.matchAll(/@\{([^}]+)\}/g)].map(m => m[0]))]
         const descMatch = prompt.match(/^IMG\d+,\s*([^,\n]+)/i)
         const description = descMatch ? descMatch[1].trim() : `Scene ${num}`
+        const plateVersion = Number(plateVersions[tag] || (hasImage ? 1 : 0))
+        const flowFilename = this.formatFlowFilename(tag, Math.max(1, plateVersion))
 
         scenes.push({
           tag,
           filename,
+          version: plateVersion,
+          flowFilename,
           act: currentAct,
           description,
           prompt,
@@ -252,10 +306,14 @@ export class ImageService {
         }
 
         const characterTokens = [...new Set([...prompt.matchAll(/@\{([^}]+)\}/g)].map(m => m[0]))]
+        const plateVersion = Number(plateVersions[tag] || (hasImage ? 1 : 0))
+        const flowFilename = this.formatFlowFilename(tag, Math.max(1, plateVersion))
 
         scenes.push({
           tag,
           filename,
+          version: plateVersion,
+          flowFilename,
           act: currentAct,
           description: `${layoutOrDesc} • ${anchor}`,
           prompt,
@@ -302,10 +360,14 @@ export class ImageService {
         }
 
         const characterTokens = [...new Set([...prompt.matchAll(/@\{([^}]+)\}/g)].map(m => m[0]))]
+        const plateVersion = Number(plateVersions[tag] || (hasImage ? 1 : 0))
+        const flowFilename = this.formatFlowFilename(tag, Math.max(1, plateVersion))
 
         scenes.push({
           tag,
           filename,
+          version: plateVersion,
+          flowFilename,
           act: currentAct,
           description,
           prompt,
@@ -708,8 +770,14 @@ export class ImageService {
       const isVideo = this.isVideoFilename(`.${ext}`)
       const filename = `${targetTag}.${ext}`
       const targetPath = path.join(imagesDir, filename)
+      const existedBefore = !isVideo && ['jpg', 'jpeg', 'png', 'webp'].some(e => fsSync.existsSync(path.join(imagesDir, `${targetTag}.${e}`)))
       const data = m.file.getData()
       await fs.writeFile(targetPath, data)
+      const versionInfo = await this.recordPlateVersion(franchiseId, episodeId, targetTag, {
+        existedBefore,
+        originalFilename: m.file.name,
+        isVideo
+      })
 
       // Clean up conflicting image/video extensions across images/ and clips/ to prevent ghost shadowing
       const epClipsDir = path.join(imagesDir, '..', 'clips')
@@ -747,6 +815,8 @@ export class ImageService {
         tag: targetTag,
         sourceName: m.file.name,
         savedAs: filename,
+        version: versionInfo.version,
+        flowFilename: versionInfo.flowFilename,
         mediaType: isVideo ? 'video' : 'image',
         isVideo,
         score: m.score,
@@ -781,14 +851,15 @@ export class ImageService {
       const slug = this.cleanSlug(file.name)
       const slugTokens = slug.split(/\s+/).filter(w => w.length > 2)
 
-      // 1. Direct tag match (IMG_001, IMG001)
+      // 1. Direct tag match (IMG_001, IMG001, IMG_001_v2)
       const directMatch = file.name.match(/IMG_?0*(\d+)/i)
       if (directMatch) {
         const num = parseInt(directMatch[1], 10)
         const targetTag = `IMG_${String(num).padStart(3, '0')}`
         const matchedScene = scenes.find(s => s.tag === targetTag)
         if (matchedScene) {
-          scoredPairs.push({ file, scene: matchedScene, score: 10000, slug })
+          const vBoost = (this.parseVersionFromFilename(file.name) || 1) * 50
+          scoredPairs.push({ file, scene: matchedScene, score: 10000 + vBoost, slug })
           return
         }
       }

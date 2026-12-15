@@ -1,0 +1,20 @@
+{"s":113,"e":"cole_harker_ep02","set":{"outfit":"ep02_stage2","attire_damage":"viaduct_scorched","level":7,"hp":210,"max_hp":440,"mp":260,"max_mp":340,"ce":20000,"held_weapon":null},"reason":"Chunk 3 entry state inside Zero-Throne Crucible Sovereign Arena"}
+{"s":113,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"viaduct_scorched","level":7,"hp":210,"max_hp":440,"mp":260,"max_mp":340,"ce":20000,"held_weapon":null},"reason":"Chunk 3 entry state mirror"}
+{"s":113,"e":"kaelen_drake","set":{"held_weapon":"tempest_pyre_longsword"},"reason":"Kaelen Drake wireframe phantom and viaduct duelist wields Tempest-Pyre Longsword"}
+{"s":120,"e":"cole_harker_ep02","set":{"mp":140,"ce":10000},"reason":"COST_PAID: RESOURCE_BLEED — Prolonged Mind-Burn drains MP to 140/340 and Skill Fusion forging consumes 10,000 CE"}
+{"s":120,"e":"cole_harker","set":{"mp":140,"ce":10000},"reason":"COST_PAID: RESOURCE_BLEED — Prolonged Mind-Burn drains MP to 140/340 and Skill Fusion forging consumes 10,000 CE (protagonist ledger mirror)"}
+{"s":125,"e":"cole_harker_ep02","set":{"ce":15000},"reason":"World-First A-Rank Perfection of Tempest-Pyre awards +5,000 CE, forging Tempest-Zero Palm"}
+{"s":125,"e":"cole_harker","set":{"ce":15000},"reason":"World-First A-Rank Perfection of Tempest-Pyre awards +5,000 CE, forging Tempest-Zero Palm (protagonist ledger mirror)"}
+{"s":136,"e":"cole_harker_ep02","set":{"mp":65},"reason":"Bare-handed strike into Tempest-Pyre Longsword gold fault-line drains MP to 65/340"}
+{"s":136,"e":"cole_harker","set":{"mp":65},"reason":"Bare-handed strike into Tempest-Pyre Longsword gold fault-line drains MP to 65/340 (protagonist ledger mirror)"}
+{"s":137,"e":"tempest_pyre_longsword","set":{"lifecycle":"shattered"},"reason":"Cole shatters Kaelen Drake's Epic Tempest-Pyre Longsword cleanly in half bare-handed"}
+{"s":137,"e":"kaelen_drake","set":{"held_weapon":null,"weapon_state":"disarmed"},"reason":"Kaelen Drake disarmed after Tempest-Pyre Longsword snaps cleanly in two"}
+{"s":142,"e":"kaelen_drake","set":{"attire_damage":"duel_scuffed","status":"defeated"},"reason":"Tempest-Zero Palm blasts Kaelen Drake into rusted gantry pillar, scuffed and defeated"}
+{"s":145,"e":"cole_harker_ep02","set":{"ce":37500},"reason":"Spatial Inventory salvages severed Epic blade halves (+10,000 CE) plus A-Rank Stance-Break win (+12,500 CE) to reach 37,500 CE"}
+{"s":145,"e":"cole_harker","set":{"ce":37500},"reason":"Spatial Inventory salvages severed Epic blade halves (+10,000 CE) plus A-Rank Stance-Break win (+12,500 CE) to reach 37,500 CE (protagonist ledger mirror)"}
+{"s":147,"e":"cole_harker_ep02","set":{"level":8,"hp":520,"max_hp":520,"mp":400,"max_mp":400,"ce":7500},"reason":"Spends 30,000 CE on the viaduct for A-Rank Grandmaster breakthrough (LV 8 | HP 520/520 | MP 400/400 | CE 7500)"}
+{"s":147,"e":"cole_harker","set":{"level":8,"hp":520,"max_hp":520,"mp":400,"max_mp":400,"ce":7500},"reason":"Spends 30,000 CE on the viaduct for A-Rank Grandmaster breakthrough (protagonist ledger mirror)"}
+{"s":152,"e":"cole_harker_ep02","set":{"status":"exposed_bastion3_target"},"reason":"COST_PAID: STRATEGIC_EXPOSURE — Crushing Covenant Heir on Bastion 3 viaduct exposes Cole to S-Rank Ashen Crown interception and live Regional Monarch"}
+{"s":152,"e":"cole_harker","set":{"status":"exposed_bastion3_target"},"reason":"COST_PAID: STRATEGIC_EXPOSURE — Crushing Covenant Heir on Bastion 3 viaduct exposes Cole to S-Rank Ashen Crown interception and live Regional Monarch (protagonist ledger mirror)"}
+{"s":154,"e":"commander_cassian_vane","set":{"held_weapon":"ashen_sovereign_halberd"},"reason":"Commander Cassian Vane enters Bastion 3 Rift Rail Viaduct gripping Ashen Sovereign Halberd in right hand"}
+{"s":162,"e":"storm_cinder_monarch","set":{"held_weapon":"thunder_cleaver_bone_glaive"},"reason":"Storm-Cinder Regional Monarch crashes onto Bastion 3 viaduct gripping Thunder-Cleaver Bone Glaive in right claw"}

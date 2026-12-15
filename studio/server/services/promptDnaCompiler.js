@@ -160,8 +160,8 @@ export class PromptDnaCompiler {
   static resolveSceneLighting(sceneId = '', zone = {}, worldState = null, clause = '', zoneIdOverride = '') {
     const sceneNum = this.sceneNumberFromId(sceneId)
     const zoneId = zoneIdOverride || zone?.id || ''
-    const zoneLighting = zone?.lighting || ''
-    const isZoneLockedLighting = this.INTERIOR_OR_SUBTERRANEAN_LIGHTING.has(zoneLighting) || zoneLighting === 'dusk' || (zoneLighting && zoneLighting.startsWith('night'))
+    const zoneLighting = zone?.lighting || zone?.lighting_mode || ''
+    const isZoneLockedLighting = this.INTERIOR_OR_SUBTERRANEAN_LIGHTING.has(zoneLighting) || zoneLighting === 'dusk' || /(?:night|flashback|shattered|dungeon|storm)/i.test(zoneLighting)
 
     if (Array.isArray(worldState?.timeline?.timeline_shifts)) {
       for (const shift of worldState.timeline.timeline_shifts) {

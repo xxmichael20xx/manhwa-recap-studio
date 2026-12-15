@@ -1,0 +1,489 @@
+[
+  {
+    "id": "IMG_193",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Cap Mushroom",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant flicks the hinge open for one crisp one-point-eight second reload while the pack stalls.",
+    "locked_state_clauses": [
+      "intact right coat sleeve, faint grass stains along cobalt-blue coat hem and white-and-navy boots, scuffed left cuff"
+    ]
+  },
+  {
+    "id": "IMG_194",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Cap Mushroom",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "He fires Ricochet Shot at an angle straight into the pinned turtle's exposed flank!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, faint grass stains along cobalt-blue coat hem and white-and-navy boots, scuffed left cuff"
+    ]
+  },
+  {
+    "id": "IMG_195",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Cap Mushroom",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "The banking cyan slug tears across three targets—forty-four, fifty-one, and fifty-eight damage popping rapidly!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, faint grass stains along cobalt-blue coat hem and white-and-navy boots, scuffed left cuff"
+    ]
+  },
+  {
+    "id": "IMG_196",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Cap Mushroom",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant sprints forward after his quick reload, closing straight into point-blank range!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, faint grass stains along cobalt-blue coat hem and white-and-navy boots, scuffed left cuff"
+    ]
+  },
+  {
+    "id": "IMG_197",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Cap Mushroom",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "He triggers a blinding point-blank Spread Shot across the wounded survivors!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, faint grass stains along cobalt-blue coat hem and white-and-navy boots, scuffed left cuff"
+    ]
+  },
+  {
+    "id": "IMG_198",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Pebble Turtle",
+      "Cap Mushroom",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Cap Mushroom} in suncrest emerald wilds.",
+    "narrative_sync": "Five blazing cyan bursts dissolve the last monsters into glowing loot coins and golden experience!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, faint grass stains along cobalt-blue coat hem and white-and-navy boots, scuffed left cuff"
+    ]
+  },
+  {
+    "id": "IMG_199",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 3 | HP 145/145 | MP 50/50",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Golden level-three light heals every bruise and refreshes his coat—one-forty-five health, fifty mana!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_200",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Inside the silver chest wait eighteen Gold, a Silver Skill Mastery Tome—then he stows his scattergun.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_201",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Region Teleport Scroll"
+    ],
+    "item_refs": [
+      "Region Teleport Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Grant pulls out his Region Teleport Scroll and breaks its glowing cyan wax compass seal.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_202",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Emerald Wilds",
+      "Region Teleport Scroll"
+    ],
+    "item_refs": [
+      "Region Teleport Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest emerald wilds.",
+    "narrative_sync": "Bright cyan compass light spirals upward around him, warping him straight to unlocked Suncrest Plaza.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_203",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant materializes onto gleaming white marble in sunlit Suncrest Plaza as warp sparks fade.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_204",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 18 GOLD ($36 USD) | LV 3 | HP 145/145 | MP 50/50",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "He deposits his eighteen Gold—thirty-six real dollars—into an encrypted zero-knowledge bank account.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_205",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 18 GOLD ($36 USD) | LV 3 | HP 145/145 | MP 50/50",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "At this solo pace, funding Ruth's early preventative treatment is already well within his grasp.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_206",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest arrival plaza.",
+    "narrative_sync": "Across the sunny marble plaza, players gather around lively merchant stalls under clear skies.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_207",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Wait, partner! A massive real-world cash bounty just flooded the Suncrest Plaza Request Board!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_208",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOUNTY: $100,000 USD CASH | LV 3 | HP 145/145 | MP 50/50",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "Gold barely exists on launch hour, so Ironcrown Syndicate posted real-world cash on the board!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_209",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOUNTY: $100,000 USD CASH | LV 3 | HP 145/145 | MP 50/50",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] One hundred thousand dollars cash for any screenshot or clue unmasking the Awakening Stone owner!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_210",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant freezes beside a sunlit marble pillar, sharp amber eyes scanning the crowded bounty board.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_211",
+    "zone": "suncrest_gate_meadow",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest gate meadow.",
+    "narrative_sync": "Safe-zone rules protect Suncrest Plaza, so paid Syndicate scouts swarm outside the stone bridge instead!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_212",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Warning! Paid Ironcrown scout squads are camping every wilds trail outside the bridge right now!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_213",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Raymond Hargrave already threw one hundred thousand dollars cash out just to unmask BLANK.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_214",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOUNTY: $100,000 USD CASH | LV 3 | HP 145/145 | MP 50/50",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant stares straight at the flashing cash bounty window with icy, unwavering resolve.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_215",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "He draws his mana scattergun and snaps both twin barrels locked with a crisp click.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_216",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "A cold smile crosses BLANK's face—this time, the hunter strikes the oligarchs first!",
+    "locked_state_clauses": []
+  }
+]

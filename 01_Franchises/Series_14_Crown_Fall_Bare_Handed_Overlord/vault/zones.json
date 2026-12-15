@@ -128,5 +128,174 @@
     ],
     "vantage_rule": "Wide low-angle plaza perspective framing the exploded outer perimeter breach on one side and the sealed Iron Ledger inner floodgate wall on the opposite side.",
     "boundary_tags": "blasted outer steel wall, sealed inner floodgate, twisted smoking girders, fractured concrete craters, crimson Rift sky"
+  },
+  "zero_throne_crucible_sovereign_arena": {
+    "id": "zero_throne_crucible_sovereign_arena",
+    "name": "Zero-Throne Crucible — Sovereign Arena",
+    "canon": "Colossal pitch-black reflective obsidian amphitheater floor ringed by fractured floating basalt throne-monoliths and glowing pale-gold geometric circuit arcs suspended in a starless dark void.",
+    "scene_anchor": "colossal reflective obsidian amphitheater ringed by broken floating basalt monoliths and gold circuit arcs in a dark void",
+    "compact_anchor": "reflective obsidian amphitheater ringed by floating basalt monoliths and gold circuit arcs in dark void",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on a colossal pitch-black reflective obsidian amphitheater floor filling the bottom half of the frame, ringed by fractured floating basalt throne-monoliths and glowing pale-gold geometric circuit arcs in a starless dark void, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/zero_throne_crucible_sovereign_arena.jpg",
+    "elevation": "ground",
+    "lighting": "obsidian_void",
+    "adjacent": [
+      "zero_throne_crucible_fractured_pillar"
+    ],
+    "vantage_rule": "Eye-level wide obsidian amphitheater perspective emphasizing the mirror floor, fractured floating throne-monoliths, and glowing gold circuit arcs.",
+    "boundary_tags": "reflective obsidian floor, floating basalt throne-monoliths, pale-gold circuit arcs, starless dark void"
+  },
+  "ashen_ridge_relay_outpost": {
+    "id": "ashen_ridge_relay_outpost",
+    "name": "Ashen Ridge Relay Outpost",
+    "canon": "Ruined reinforced-concrete communications bunker carved into a scorched basalt ridge with cracked steel radar dishes, charred supply crates, and a pulsing crimson-violet cipher relay mast beneath a crimson Rift sky.",
+    "scene_anchor": "ruined concrete communications bunker on a scorched basalt ridge with cracked radar arrays and crimson-violet relay mast",
+    "compact_anchor": "ruined concrete bunker on scorched ridge with cracked radar arrays and crimson-violet relay mast",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on cracked basalt ridge ground filling the bottom half of the frame outside a ruined reinforced-concrete communications bunker, cracked steel radar dishes, charred supply crates, pulsing crimson-violet cipher relay mast overhead beneath a crimson Rift sky, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/ashen_ridge_relay_outpost.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "bastion_4_outer_breach_wasteland",
+      "bastion_3_rail_viaduct"
+    ],
+    "vantage_rule": "Eye-level ridge compound perspective framing the ruined concrete bunker doorway, cracked radar dishes, and pulsing crimson-violet relay mast.",
+    "boundary_tags": "ruined concrete bunker, scorched basalt ridge, cracked radar dishes, crimson-violet relay mast, crimson Rift sky"
+  },
+  "bastion_3_rift_exchange_hall": {
+    "id": "bastion_3_rift_exchange_hall",
+    "name": "Bastion 3 — Rift Exchange Hall",
+    "canon": "Cavernous armored industrial cross-Bastion trading floor with heavy iron core-refining counters, glowing cyan shard-weighing scales, elevated steel observation catwalks, and giant wall-mounted geometric ticker displays under harsh concrete hall floodlights.",
+    "scene_anchor": "armored industrial trading floor with iron core-refining counters, cyan shard scales, steel catwalks, and dark market boards",
+    "compact_anchor": "industrial trading floor with iron refining counters, cyan shard scales, and steel catwalks",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on the polished concrete trading floor filling the bottom half of the frame inside a cavernous armored industrial exchange hall, heavy iron core-refining counters, glowing cyan shard-weighing scales, elevated steel observation catwalks, dark geometric wall displays under harsh overhead industrial floodlights, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure interior room with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_3_rift_exchange_hall.jpg",
+    "elevation": "interior",
+    "lighting": "interior_concrete",
+    "adjacent": [
+      "bastion_3_rail_viaduct",
+      "bastion_3_ashen_vault_dock"
+    ],
+    "vantage_rule": "Eye-level wide trading floor perspective framing the iron core-refining counters, cyan shard scales, and overhead steel catwalks.",
+    "boundary_tags": "industrial trading floor, iron core-refining counters, cyan shard scales, steel catwalks, overhead floodlights"
+  },
+  "bastion_3_rail_viaduct": {
+    "id": "bastion_3_rail_viaduct",
+    "name": "Bastion 3 — Rift Rail Viaduct",
+    "canon": "Elevated shattered steel-and-concrete armored freight railway viaduct spanning an ash-choked wasteland canyon, lined with rusted overhead signal gantries and derailed steel freight cars beneath a crimson Rift sky.",
+    "scene_anchor": "elevated shattered steel freight railway bridge with rusted signal gantries and toppled railcars under a crimson Rift sky",
+    "compact_anchor": "shattered freight railway viaduct with rusted signal gantries and toppled railcars under crimson Rift sky",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on the cracked concrete railway deck filling the bottom half of the frame along an elevated shattered steel-and-concrete freight rail viaduct, rusted overhead signal gantries, toppled armored freight cars along steel rails beneath a crimson Rift sky, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_3_rail_viaduct.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "ashen_ridge_relay_outpost",
+      "bastion_3_rift_exchange_hall",
+      "cinder_basin_quarry"
+    ],
+    "vantage_rule": "Eye-level railway deck perspective running down steel tracks framed by rusted signal gantries and toppled freight cars.",
+    "boundary_tags": "cracked railway viaduct deck, steel rails, rusted signal gantries, toppled freight cars, crimson Rift sky"
+  },
+  "cinder_basin_quarry": {
+    "id": "cinder_basin_quarry",
+    "name": "Cinder-Basin Rift Quarry",
+    "canon": "Vast terraced opencast basalt mining crater choked with glowing orange magma vents, towering rusted steel excavator cranes, and jagged obsidian ore pillars beneath a bruised crimson Rift sky.",
+    "scene_anchor": "terraced opencast basalt mining crater with glowing magma vents, rusted excavator cranes, and obsidian pillars under crimson sky",
+    "compact_anchor": "terraced basalt mining crater with glowing magma vents and rusted excavator cranes under crimson sky",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on the wide fractured basalt quarry floor filling the bottom half of the frame inside a terraced opencast mining crater, glowing orange magma fissures, towering rusted steel excavator cranes, jagged black obsidian ore pillars rising along stepped cliff terraces beneath a bruised crimson Rift sky, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/cinder_basin_quarry.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "bastion_3_rail_viaduct"
+    ],
+    "vantage_rule": "Eye-level quarry floor perspective framing jagged obsidian pillars, glowing magma vents, and terraced basalt cliffs.",
+    "boundary_tags": "fractured basalt quarry floor, glowing magma vents, rusted excavator cranes, jagged obsidian ore pillars, crimson Rift sky"
+  },
+  "bastion_3_ashen_vault_dock": {
+    "id": "bastion_3_ashen_vault_dock",
+    "name": "Bastion 3 — Ashen Vault Dock",
+    "canon": "Cavernous fortified underground concrete loading terminal beneath Bastion 3's inner wall, lined with riveted steel cargo vaults, hanging iron crane chains, sealed blast doors, and harsh overhead industrial floodlights.",
+    "scene_anchor": "fortified underground concrete loading dock with armored steel cargo vaults, heavy chains, sealed blast doors, and harsh floodlights",
+    "compact_anchor": "underground concrete loading dock with steel cargo vaults, crane chains, and sealed blast doors",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on the wide scarred concrete dock floor filling the bottom half of the frame inside a cavernous underground loading terminal, riveted steel cargo vaults, hanging iron crane chains, massive sealed steel blast doors under harsh overhead industrial floodlights, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure interior room with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_3_ashen_vault_dock.jpg",
+    "elevation": "interior",
+    "lighting": "interior_concrete",
+    "adjacent": [
+      "bastion_3_rift_exchange_hall",
+      "bastion_3_rail_viaduct"
+    ],
+    "vantage_rule": "Eye-level underground dock perspective framing riveted steel cargo vaults, heavy hanging chains, and massive sealed blast doors.",
+    "boundary_tags": "scarred concrete dock floor, riveted steel cargo vaults, hanging crane chains, sealed blast doors, industrial floodlights"
+  },
+  "bastion_3_outer_siege_causeway": {
+    "id": "bastion_3_outer_siege_causeway",
+    "name": "Bastion 3 — Outer Siege Causeway",
+    "canon": "Wide cracked reinforced-concrete outer siege causeway and recessed flood-trench flanked by fractured steel dome-shield pylons, tilted blast barriers, and smoking rubble outside Bastion 3's towering outer wall beneath a crimson Rift sky.",
+    "scene_anchor": "cracked concrete outer causeway flood-trench with shattered bastion dome pylons and rusted blast barriers under a crimson Rift sky",
+    "compact_anchor": "cracked concrete outer causeway with shattered dome pylons and blast barriers under crimson Rift sky",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on the wide cracked reinforced-concrete siege causeway floor filling the bottom half of the frame, flanked by fractured steel dome-shield pylons, tilted blast barriers, and smoking rubble outside a towering armored bastion wall beneath a crimson Rift sky, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_3_outer_siege_causeway.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "bastion_3_ashen_vault_dock",
+      "bastion_3_sunken_breach_crater",
+      "bastion_3_ruined_perimeter_bridge"
+    ],
+    "vantage_rule": "Eye-level wide causeway perspective framing cracked concrete flood-trench, shattered dome-shield pylons, and crimson Rift sky.",
+    "boundary_tags": "cracked concrete causeway, recessed flood-trench, fractured dome pylons, tilted blast barriers, crimson Rift sky"
+  },
+  "bastion_3_sunken_breach_crater": {
+    "id": "bastion_3_sunken_breach_crater",
+    "name": "Bastion 3 — Sunken Breach Crater",
+    "canon": "Deep collapsed concrete-and-basalt siege crater ringed by jagged cliff-like highway slabs, twisted steel rebar, glowing molten slag puddles, and steep perimeter embankments under harsh crimson Rift sky clouds.",
+    "scene_anchor": "deep collapsed concrete-and-basalt breach crater strewn with twisted rebar, glowing slag fissures, and overhead rim floodlights",
+    "compact_anchor": "collapsed concrete-and-basalt crater with twisted rebar and glowing slag puddles under crimson sky",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on the fractured basalt-and-concrete pit floor filling the bottom half of the frame inside a deep collapsed siege crater ringed by jagged broken highway slabs, twisted steel rebar, glowing molten slag fissures, and steep concrete embankments beneath crimson Rift clouds, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_3_sunken_breach_crater.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "bastion_3_outer_siege_causeway",
+      "bastion_3_ruined_perimeter_bridge"
+    ],
+    "vantage_rule": "Eye-level sunken crater perspective looking across broken basalt slabs and twisted rebar toward steep concrete walls.",
+    "boundary_tags": "collapsed concrete crater, basalt rubble, twisted steel rebar, glowing slag fissures, crimson Rift sky"
+  },
+  "bastion_3_ruined_perimeter_bridge": {
+    "id": "bastion_3_ruined_perimeter_bridge",
+    "name": "Bastion 3 — Ruined Perimeter Bridge",
+    "canon": "Elevated scarred armored-steel perimeter command bridge spanning Bastion 3's outer bastion ramparts with fractured concrete parapets, sparking red communications pylons, and open horizon view of a tearing crimson Rift sky.",
+    "scene_anchor": "elevated scarred armored steel perimeter overpass bridge with broken command parapets and sparking relay towers under a tearing crimson sky",
+    "compact_anchor": "scarred armored steel perimeter overpass bridge with broken parapets and relay towers under crimson sky",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on the wide scarred armored-steel overpass bridge deck filling the bottom half of the frame, flanked by fractured concrete command parapets, sparking red communications pylons, and an open wasteland horizon under a tearing crimson Rift sky, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure environment with zero characters, 100% textless artwork, sharp black ink linework, gritty apocalyptic manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/bastion_3_ruined_perimeter_bridge.jpg",
+    "elevation": "ground",
+    "lighting": "crimson_rift_sky",
+    "adjacent": [
+      "bastion_3_outer_siege_causeway",
+      "bastion_3_sunken_breach_crater"
+    ],
+    "vantage_rule": "Eye-level overpass deck perspective framing fractured concrete parapets, sparking relay pylons, and tearing crimson Rift sky.",
+    "boundary_tags": "scarred armored-steel bridge deck, broken concrete parapets, sparking relay pylons, open horizon, crimson Rift sky"
+  },
+  "zero_throne_crucible_astral_colosseum": {
+    "id": "zero_throne_crucible_astral_colosseum",
+    "name": "Zero-Throne Crucible — Astral Colosseum",
+    "canon": "Colossal pitch-black reflective obsidian colosseum floor surrounded by soaring tiered basalt arches laced with pale starlight seams, floating cyan-gold astral meridian rings, and drifting luminescent dust motes in a boundless cosmic void.",
+    "scene_anchor": "colossal reflective obsidian colosseum ringed by tiered starlight-rimmed basalt arches and suspended cyan-gold astral rings in a dark void",
+    "compact_anchor": "reflective obsidian colosseum with starlight-rimmed basalt arches and suspended astral rings in dark void",
+    "environment_prompt": "horizontal 16:9 widescreen full-bleed landscape, human eye-level standing directly on a colossal pitch-black reflective obsidian colosseum floor filling the bottom half of the frame, surrounded by soaring tiered basalt arches laced with pale starlight seams, suspended cyan-gold astral meridian rings, and drifting luminescent dust motes in a boundless cosmic dark void, strictly eye-level ground perspective, zero aerial view, zero bird's-eye view, zero top-down view, pure environment with zero characters, 100% textless artwork, sharp black ink linework, high-contrast manhwa cel-shading, no speech bubbles, no text, no watermarks, no 3D CGI",
+    "plate": "vault/zero_throne_crucible_astral_colosseum.jpg",
+    "elevation": "ground",
+    "lighting": "obsidian_void",
+    "adjacent": [
+      "zero_throne_crucible_sovereign_arena"
+    ],
+    "vantage_rule": "Eye-level wide colosseum perspective framing the reflective obsidian floor, soaring starlight basalt arches, and floating astral rings.",
+    "boundary_tags": "reflective obsidian colosseum floor, tiered starlight basalt arches, floating cyan-gold astral rings, cosmic dark void"
   }
 }

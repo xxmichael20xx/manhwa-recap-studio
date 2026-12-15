@@ -1,0 +1,312 @@
+{
+  "episodeId": "EP03_Amberbrook_Quarry_And_Syndicate_Line",
+  "franchiseId": "Series_15_Ironfield_Origin_Gunner",
+  "generatedAt": "2026-12-14T19:25:25.650Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "day_sunlit",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "grant_hollis_vr": "horizontal 16:9 widescreen character sheet, full-body standing front-three-quarter view of a lean-athletic 22-year-old man with customized anonymous VR avatar features, neat silver-streaked slate-black hair, sharp pale-amber eyes, composed focused expression, tailored cobalt-blue and white digital-fantasy VR scout coat with subtle glowing cyan seam trim over a dark charcoal fitted combat shirt, sleek dark leather fingerless shooter gloves, dark tailored tactical trousers, white-and-navy laced ranger boots, clean neutral light-gray studio background, zero weapons held, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+    "system_fairy_pip": "palm-sized stylized chibi fairy with luminous translucent pale-gold filigree wings, silver-white hair with twin tiny dark ribbons, bright pale-gold eyes, lively expressive face, tiny charcoal-and-gold layered ribboned fairy dress, floating cheerfully, clean neutral light-gray studio background, sharp black ink linework, vibrant digital VRMMO manhwa cel-shading",
+    "bramwell_cole": "horizontal 16:9 widescreen character sheet, full-body standing front-three-quarter view of a broad-shouldered 29-year-old man with sharp angular jaw, slicked-back dark-ash hair with shaved temples, cold steel-grey eyes, faint diagonal eyebrow scar, wearing a dark gunmetal-and-crimson Ironcrown Syndicate scout vanguard half-plate cuirass with iron-crown pauldrons over a charcoal padded gambeson, heavy riveted steel vanguard knuckle gauntlets, dark tactical trousers, iron-capped combat boots, clean neutral light-gray studio background, unarmed gauntleted hands, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+    "pebble_turtle": "horizontal 16:9 widescreen creature concept sheet, single solitary knee-high compact quadrupedal starter turtle monster with a rounded mossy grey-granite dome carapace etched with pale sunlit cracks, four sturdy scaled sage-green legs, rounded reptilian head, and bright emerald eyes, centered on a clean neutral light-gray studio background, zero weapons, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+    "amber_golem": "horizontal 16:9 widescreen creature concept sheet, single solitary eight-foot towering bipedal sunlit golden-limestone quarry construct monster with jagged translucent glowing amber crystal clusters jutting from its massive shoulders and chest core, heavy blocky bare stone fists, and a single horizontal glowing amber eye slit, standing squarely on a clean neutral light-gray studio background, zero weapons, zero extra limbs, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading"
+  },
+  "held_props": {
+    "break_action_mana_scattergun": {
+      "canonical_name": "Break-Action Mana Scattergun",
+      "container": null,
+      "visual_form": "horizontal 16:9 widescreen product concept plate, single solitary compact break-action side-by-side dual-barrel short mana shotgun with matte blued-steel twin barrels, a luminous electric-cyan mana-crystal breech capacitor glowing between the hinge and receiver, silver filigree lockplate, and a carved dark walnut curved pistol-grip stock, floating cleanly in side-three-quarter profile on a clean neutral light-gray studio background, zero hands, zero ammo shells, zero turnaround copies, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "region_teleport_scroll": {
+      "canonical_name": "Region Teleport Scroll",
+      "container": null,
+      "visual_form": "horizontal 16:9 widescreen product concept plate, single solitary rolled cream-ivory parchment teleport scroll tied with a navy silk cord and sealed by a luminous glowing cyan wax compass-star rune emblem, centered cleanly on a neutral light-gray studio background, zero hands, zero turnaround copies, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing dark-gothic translucent charcoal-slate glass system window frame with pale-gold geometric filigree corner borders and clean unobstructed dark interior, centered on neutral dark-slate background, textless UI frame",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "blue_mana_flask": {
+      "canonical_name": "Blue Mana Flask",
+      "container": null,
+      "visual_form": "horizontal 16:9 widescreen product concept plate, single solitary compact faceted crystal glass potion flask filled with bright glowing electric-cerulean mana liquid and sealed with a snug dark-oak cork stopper, centered cleanly on a neutral light-gray studio background, zero hands, zero extra vials, zero turnaround copies, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "golden_enchant_scroll": {
+      "canonical_name": "Golden Enchant Scroll",
+      "container": null,
+      "visual_form": "horizontal 16:9 widescreen product concept plate, single solitary rolled luminous warm-gold parchment enchanting scroll tied with a crimson-and-gold silk ribbon and stamped with a glowing amber anvil-rune wax seal, centered cleanly on a neutral light-gray studio background, zero hands, zero extra scrolls, zero turnaround copies, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_001",
+      "to_scene": "IMG_002",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_006",
+      "to_scene": "IMG_008",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_010",
+      "to_scene": "IMG_013",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_017",
+      "to_scene": "IMG_018",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_020",
+      "to_scene": "IMG_024",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_026",
+      "to_scene": "IMG_029",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_031",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "region_teleport_scroll",
+      "prop_name": "Region Teleport Scroll",
+      "prop_token": "@{Region Teleport Scroll}"
+    },
+    {
+      "from_scene": "IMG_032",
+      "to_scene": "IMG_033",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_039",
+      "to_scene": "IMG_041",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_043",
+      "to_scene": "IMG_045",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_047",
+      "to_scene": "IMG_049",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_052",
+      "to_scene": "IMG_054",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_057",
+      "to_scene": "IMG_060",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_063",
+      "to_scene": "IMG_065",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_067",
+      "to_scene": "IMG_076",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_078",
+      "to_scene": "IMG_084",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_090",
+      "to_scene": "IMG_091",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_093",
+      "to_scene": "IMG_120",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_124",
+      "to_scene": "IMG_125",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_127",
+      "to_scene": "IMG_128",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_133",
+      "to_scene": "IMG_166",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_168",
+      "to_scene": "IMG_170",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "blue_mana_flask",
+      "prop_name": "Blue Mana Flask",
+      "prop_token": "@{Blue Mana Flask}"
+    },
+    {
+      "from_scene": "IMG_174",
+      "to_scene": "IMG_210",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_214",
+      "to_scene": "IMG_226",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "break_action_mana_scattergun",
+      "prop_name": "Break-Action Mana Scattergun",
+      "prop_token": "@{Break-Action Mana Scattergun}"
+    },
+    {
+      "from_scene": "IMG_228",
+      "to_scene": "IMG_229",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "region_teleport_scroll",
+      "prop_name": "Region Teleport Scroll",
+      "prop_token": "@{Region Teleport Scroll}"
+    },
+    {
+      "from_scene": "IMG_238",
+      "to_scene": "IMG_239",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "golden_enchant_scroll",
+      "prop_name": "Golden Enchant Scroll",
+      "prop_token": "@{Golden Enchant Scroll}"
+    },
+    {
+      "from_scene": "IMG_263",
+      "to_scene": "IMG_264",
+      "holder_id": "grant_hollis_vr",
+      "prop_id": "golden_enchant_scroll",
+      "prop_name": "Golden Enchant Scroll",
+      "prop_token": "@{Golden Enchant Scroll}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "grant_hollis_vr",
+        "from_scene": 162,
+        "to_scene": 176,
+        "state": "quarry_battered",
+        "dna_append": "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "grant_hollis_vr",
+        "from_scene": 177,
+        "to_scene": 202,
+        "state": "quarry_battered",
+        "dna_append": "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "bramwell_cole",
+        "from_scene": 191,
+        "to_scene": 241,
+        "state": "quarry_scuffed",
+        "dna_append": "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

@@ -250,7 +250,7 @@ function runScaffold(franchiseDir, epDir, size) {
 
     const replayedStates = PromptDnaCompiler.replayLedgerState(entities, zones, ledgerEvents, sc.num).entityStates || {}
     const hudDeclared = resolvedItems.some(p => /\b(?:hud|simulator\s+interface|system\s+hud\s+panel|status\s+panel|system\s+panel)\b/i.test(p))
-    let hudText = existingHudById.get(sc.id) || sc.hudText || ''
+    let hudText = sc.hudText || existingHudById.get(sc.id) || ''
     if (!hudText && hudDeclared) {
       const firstCastEnt = sc.castRaw.length > 0 ? findEntity(entities, sc.castRaw[0]) : null
       const actorState = (firstCastEnt && replayedStates[firstCastEnt.id]) || Object.values(replayedStates)[0] || {}
@@ -382,6 +382,15 @@ function validatePatchFile(patchFilePath) {
     const placeholderRe = /(?:^|\s)(?:!|TBD|TODO)(?=\s|$|[.,;])|\.\.\./i
     if (placeholderRe.test(lens)) errors.push(`${rawId}: Placeholder token in "lens"`)
     if (placeholderRe.test(action)) errors.push(`${rawId}: Placeholder token in "action_layer"`)
+    if (typeof entry.animation_prompt === 'string' && entry.animation_prompt.trim()) {
+      if (placeholderRe.test(entry.animation_prompt)) errors.push(`${rawId}: Placeholder token in "animation_prompt"`)
+    }
+    if (entry.animation_priority !== undefined && entry.animation_priority !== null && String(entry.animation_priority).trim() !== '') {
+      const normPrio = String(entry.animation_priority).trim().toUpperCase()
+      if (!['PRIORITY_VIDEO', 'AMBIENT'].includes(normPrio)) {
+        errors.push(`${rawId}: Invalid "animation_priority" "${entry.animation_priority}" (use PRIORITY_VIDEO or AMBIENT)`)
+      }
+    }
 
     // Check bare entity names outside @{...}
     const strippedAction = action.replace(/@\{[^}]+\}/g, ' ')
@@ -452,6 +461,14 @@ function hydrateFromScaffoldsAndPatches(franchiseDir, epDir) {
       const p = patchById.get(scf.id.toUpperCase())
       const resolvedHud = (p.hud_text || scf.hud_text || '').trim()
       const hudLine = resolvedHud ? `  <hud_text>${resolvedHud}</hud_text>\n` : ''
+      const resolvedAnimPriority = (p.animation_priority || '').trim().toUpperCase()
+      const resolvedAnimPrompt = (p.animation_prompt || '').trim()
+      const animLines = (resolvedAnimPriority ? `  <animation_priority>${resolvedAnimPriority}</animation_priority>\n` : '') +
+        (resolvedAnimPrompt ? `  <animation_prompt>${resolvedAnimPrompt}</animation_prompt>\n` : '')
+      const resolvedVrOverlay = p.vr_overlay
+        ? (typeof p.vr_overlay === 'string' ? p.vr_overlay.trim() : JSON.stringify(p.vr_overlay))
+        : ''
+      const vrOverlayLine = resolvedVrOverlay ? `  <vr_overlay>${resolvedVrOverlay}</vr_overlay>\n` : ''
       const resolvedTier = (p.tier && ['A', 'B', 'C'].includes(String(p.tier).toUpperCase())) ? String(p.tier).toUpperCase() : scf.tier
       const resolvedLayout = (franchise.format === '9:16')
         ? (resolvedTier === 'A'
@@ -459,7 +476,7 @@ function hydrateFromScaffoldsAndPatches(franchiseDir, epDir) {
           : resolvedTier === 'C'
             ? 'Tier C: Three-panel dynamic vertical manhwa action strip'
             : 'Tier B: Dual-panel manhwa webtoon split strip')
-        : scf.layout
+        : `Tier ${resolvedTier}: Single-panel full-bleed horizontal cinematic plate`
       const sceneXml = `<scene id="${scf.id}" zone="${scf.zone}" tier="${resolvedTier}" transition="${scf.transition}">\n` +
         `  <character_refs>${scf.character_refs.join(', ')}</character_refs>\n` +
         `  <item_refs>${scf.item_refs.join(', ')}</item_refs>\n` +
@@ -468,7 +485,7 @@ function hydrateFromScaffoldsAndPatches(franchiseDir, epDir) {
         `  <visual_literal>${scf.visual_literal}</visual_literal>\n` +
         `  <narrative_sync>${scf.narrative_sync}</narrative_sync>\n` +
         `  <action_layer>${p.action_layer.trim()}</action_layer>\n` +
-        `${hudLine}  <prompt>\n  </prompt>\n</scene>`
+        `${hudLine}${animLines}${vrOverlayLine}  <prompt>\n  </prompt>\n</scene>`
       return { id: scf.id, xml: sceneXml }
     })
 
@@ -492,7 +509,11 @@ function hydrateFromScaffoldsAndPatches(franchiseDir, epDir) {
   ].join('\n')
 
   fs.writeFileSync(matrixPath, `${headerMarkdown}\n${allScenes.map(s => s.xml).join('\n\n')}\n`, 'utf8')
-  console.log(`[HYDRATED] ${allScenes.length} scene(s) from ${patchFiles.length} patch file(s) -> ${matrixPath}`)
+  const prioCount = allScenes.filter(s => /<animation_priority>PRIORITY_VIDEO<\/animation_priority>/i.test(s.xml)).length
+  if (prioCount > 24) {
+    console.warn(`[WARN] PRIORITY_VIDEO count (${prioCount}) exceeds 24-clip episode credit cap (288 Flow credits @ 12/clip). Trim lower-impact scenes to AMBIENT.`)
+  }
+  console.log(`[HYDRATED] ${allScenes.length} scene(s) from ${patchFiles.length} patch file(s) (PRIORITY_VIDEO=${prioCount}) -> ${matrixPath}`)
   return allScenes.length
 }
 

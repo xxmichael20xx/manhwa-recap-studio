@@ -1,0 +1,550 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "cinder_basin_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Cinder-Basin Rift Quarry",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in cinder basin quarry.",
+    "narrative_sync": "Towering directly above bleeding Cole, the Regional Monarch lifts its jagged bone glaive high in its right claw for an execution strike. Blinding electric-blue lightning screams fiercely along the falling bone edge mere inches above Cole's battered brow.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_050",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in zero throne crucible sovereign arena.",
+    "narrative_sync": "Before the bone glaive drops another inch, the smoking quarry freezes dead and shatters into the pitch-black obsidian amphitheater of the Sovereign Arena. Endless mirrored black stone stretches wide beneath floating cyan wireframe rings, suspending real-world time completely.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_051",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "item_refs": [
+      "Runic Obsidian Knuckle-Bands"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Standing across the reflective black obsidian floor in his torn trench coat and fractured knuckle-bands, Cole catches his breath inside the silent mental arena. The survival timer hit zero at eighty percent combat data, forging an unforgiving live simulation.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_052",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Twenty paces ahead across the black amphitheater floor, glowing grids snap into a towering four-and-a-half-meter translucent hollow cyan-blue wireframe phantom of the Monarch. A matching hollow glowing cyan-blue wireframe bone glaive locks smoothly into its right wireframe claw.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_053",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Raising his battered bare fists toward the towering translucent cyan-blue wireframe giant, Cole reads the ruthless math of the Sovereign Arena right away. One lazy step against this eighty-percent phantom means dying in his own mind before finding any real counter.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_054",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Without a single warning sound, the hollow glowing cyan-blue wireframe Monarch lunges across the mirrored obsidian floor. It whips its translucent wireframe bone glaive sideways toward Cole's ribs as luminous blue lattice trails carve through the pitch-black void.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_055",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Throwing himself hard backward off his lead boot, Cole barely drags his bruised chest clear of the strike. The razor-thin glowing cyan-blue wireframe blade slices cleanly through his torn coat front, sending freezing shock flaring across his ribs.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_056",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Sharp Mind-Burn needles hammer instantly behind Cole's eyes as the hollow glowing cyan-blue wireframe Monarch resets its blade across the obsidian floor. Refusing to flinch, Cole drops his fractured bare fists low and steps straight back into the grind.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_057",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Inside the dark obsidian Sovereign Arena, frozen time holds the outside quarry dead still while bright gold rings hum under Cole's boots. Across the mirror-black stone, a towering cyan wireframe phantom of the Regional Monarch drops its massive bone glaive straight downward.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_058",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Stepping forward to test the monster's true swing speed, Cole raises both battered forearms to deflect the falling shaft. Even as a cyan wireframe, the massive bone glaive slams down far faster than expected and smashes straight through his tight guard.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_059",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Violent storm shock blasts Cole clean off both boots, hurling him skidding thirty feet across the glowing golden arena floor. Sharp blue sparks hiss across his cracked obsidian knuckle-bands as he catches himself hard on one bruised knee in torn cloth.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_060",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Storm-Cinder Regional Monarch",
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Storm-Cinder Regional Monarch} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Resetting without pausing for a single breath, the four-eyed cyan wireframe titan charges straight across the reflective obsidian floor. Its massive right claw whips the jagged bone glaive into a vicious low sweep trailing crackling bands of bright electric-blue storm arcs.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_061",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Leaping clean over the screaming polearm, Cole clears the hooked blade by inches only for the trailing lightning blast to detonate beneath his heels. Simulated thunder slams him flat against the dark obsidian floor as bout fifty ends in smoking bruises.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_062",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "One hundred brutal spars blur into two hundred as the wireframe Regional Monarch tosses Cole across the dark amphitheater over and over again. Every bruised skid across the golden rings buys him one more split-second glimpse inside the storm weapon's rhythm.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_063",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "By spar three hundred, Cole stops backing away and plants both scarred boots directly inside the titan's wide killing range. Locking his tired dark eyes onto the wireframe monster's horned shoulder, he watches the heavy bone collar twitch before every swing.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_064",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "There sits the hidden seam — one tiny millisecond gap between the heavy bone glaive's sweep and the storm lightning bursting down its blade. Sliding straight inside that narrow window, Cole drives a crisp bare palm check against the wireframe shaft.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_065",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Across four hundred relentless wireframe bouts, Emperor-class mental overload hammers straight through Cole's skull like a heavy iron spike. His vision blurs around the edges as a bright red thread of blood starts trickling steadily from his nose down his chin.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_066",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Dropping hard onto one knee across the golden rings, Cole wipes fresh blood beneath his nose with one wrapped thumb. Savage Mind-Burn tears through his channels, draining his mana reserve down to one hundred forty-five just to dissect one titan.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_067",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in zero throne crucible sovereign arena.",
+    "narrative_sync": "High across the starless dark void, massive fractured basalt monoliths wheel smoothly into tighter orbit while glowing pale-gold geometric circuit arcs burn brighter overhead. Every hovering stone throne hums with fierce pressure as the Sovereign Arena breaks the monarch's technique apart.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_068",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Rising steadily back onto both boots through the throbbing headache, Cole steps cleanly inside the wireframe titan's next downward cleave without flinching once. Catching that exact millisecond before lightning discharges, his bare left forearm deflects the descending bone shaft cleanly offline.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_069",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Pivoting cleanly beneath the towering wireframe monster's open ribs, Cole pulls his bare right fist tight beside his bruised hip. Orbiting slate-grey stone grit locks around a bright pale-gold Light flash over his cracked obsidian knuckle-bands in sharp, disciplined balance.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_070",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Storm-Cinder Regional Monarch",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "item_refs": [
+      "Thunder-Cleaver Bone Glaive"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Driving his blazing right fist straight into the wireframe titan's chest core, Cole unleashes the converted strike at point-blank range. Both the cyan phantom and its bone glaive burst into drifting blue sparks as Storm-Cleaver Art hits one hundred percent perfection.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_071",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Blinding pale-gold rings surge waist-high across the obsidian floor as World-First Monarch Perfection pours fifteen thousand Crucible Essence straight into Cole's channels. His total reserve jumps to twenty-two thousand five hundred, clearing the steep cost for a second major fusion.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_072",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Raising both bruised fists inside the spinning golden Sovereign Arena rings, Cole runs Formless Conversion across the perfected Storm-Cleaver Art. The Crucible strips away the massive polearm completely, folding its shattering shockwave directly into his bare-handed Earth-Light Break without losing power.",
+    "locked_state_clauses": [
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+      "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
+    ]
+  }
+]

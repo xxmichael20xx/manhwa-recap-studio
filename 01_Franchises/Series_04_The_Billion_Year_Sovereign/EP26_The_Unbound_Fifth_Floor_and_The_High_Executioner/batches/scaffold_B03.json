@@ -1,0 +1,503 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Humiliated by that sudden jolt inside close quarters, Qiu Zheng clamps both fists hard around his halberd and drops judicial poise. With one fierce flare of his five-segment halo, he channels Floor Five's central seal straight into the arena floor!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_050",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "Across the hall, the nine silver rings atop the octagonal pedestal spin into a sharp blur around their central floating sphere. A crushing gravity pulse blasts down across the marble lanes, pinning the air heavy around every step near the piers.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_051",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Caught under that sudden gravity drag, Lu Chen braces hard as enraged Qiu Zheng pivots sharply on one heel. Wielding his halberd in both hands, the High Executioner unleashes a raw Stratum Five backhand wind shear straight forward!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_052",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Unbound Stratum Five wind shear and crushing pedestal gravity slam together straight into Lu Chen's chest! Razor pressure tears open his left cheek cut, hurling his bruised left ribs hard into a massive white marble buttress pier behind him!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_053",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Deep spiderweb cracks burst upward through the white marble buttress pier directly behind Lu Chen's aching shoulders. Fresh blood runs from his reopened cheek cut while shattered marble chips rain onto his torn left sleeve and white sneakers.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_054",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Pinned beside the humming base of the nine-ring pedestal, Lu Chen drops onto one knee against the cracked marble pier. Still under heavy gravity pressure, he braces one scraped palm on the floor while guarding his bruised ribs from another blow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_055",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Across the two scarred cleave trenches, Qiu Zheng shifts his halberd grip and stalks deliberately toward the pinned challenger. With Floor Five's pedestal pressure holding Lu Chen down against the cracked pier, the High Executioner prepares to end the duel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_056",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Pressed close against the octagonal pedestal's base with his bruised ribs throbbing, Lu Chen ignores the sharp sting on his cheek. Steadying himself low beside the spinning rings, his sharp obsidian gaze catches an odd pale silver flicker running along the stone base.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_057",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "At arm's length from the pedestal, Lu Chen traces the pale silver circuit channels carved deep underneath the nine rotating rings. Power isn't radiating outward to fuel a reset barrier at all. Every silver current is spiralling steadily toward the top sphere.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_058",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "Up close along the octagonal stone, bright silver threads surge swiftly through all nine silver rings in tight sequence. Instead of vanishing into empty void beneath Floor Five, that concentrated current shoots straight upward through the floating sphere!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_059",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Lu Chen narrows his golden-flecked eyes as that sudden truth clicks into place beside the cracked marble pier. Energy wiped out by a planetary reset shouldn't climb upward through the tower. A higher court above is collecting every drop.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_060",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Keeping one eye on Qiu Zheng closing across the scarred floor lanes, Lu Chen reaches down with his torn-sleeved left hand. To verify what the pedestal is draining, he grabs his stowed white jade summons tablet from his pocket despite the heavy gravity.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_061",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Lu Chen pulls the double-fractured jade tablet into his left hand, holding its four glowing Stratum Four stars toward the rings. Fresh blood spots his cheek while he aims the scarred open-eye emblem straight at the pulsing silver circuit channels.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_062",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Gripping the fractured tablet carefully in his left palm so its cracks won't widen, Lu Chen sends a thin pulse outward. His Stratum Four resonance hooks straight onto the pedestal's pale silver channels, cross-scanning where Blue Star's drained power actually goes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_063",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Fine silver threads arc straight between the jade tablet in Lu Chen's left hand and the pedestal's nine spinning rings. Linked directly into the hidden Tribunal relay, the scan pulls raw upward routing records back into his sealed simulator archive!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_064",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal",
+      "Heavenly Dao Simulator Interface"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "[TRIBUTE SIPHON: 10 DAYS BLUE STAR VITALITY ROUTED ABOVE FLOOR 9]",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Instantly, his translucent simulator window snaps open beside his shoulder with a stark alert flashing across dark glass! All ten drained days of Blue Star's vitality aren't erased into nothing. They are being routed straight upward above Floor Nine!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_065",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Ascension Summons Token"
+    ],
+    "item_refs": [
+      "Ascension Summons Token"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Staring at the fading alert while holding the glowing jade tablet in his left hand, Lu Chen feels cold fury settle. Every reset timer, every Sentinel, and every locked floor was built around one ugly truth. This isn't judicial balance at all.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_066",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "As Lu Chen sweeps his gaze upward along the glowing pedestal core, bright threads of Blue Star's drained vitality surge skyward. The Tribunal isn't erasing lower worlds. It is harvesting whole planets and paying their living strength upward as tribute!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_067",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd",
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd",
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Twenty paces clear across the hall, Qiu Zheng stops dead in his tracks, cold silver eyes locking onto the jade tablet's glow. Seeing Lu Chen's scan drag the hidden tribute ledger into the open wipes every ounce of judicial calm off his face.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_068",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Qiu Zheng stamps his right combat boot down onto the marble lane, sending spiderweb fractures cracking across the floor! Unleashed Stratum Five fury shatters Floor Five's orderly stillness, whipping white mist outward from his broad silver shoulder pauldrons.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_069",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Five Hall",
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Still crouched beside the humming pedestal in front of the cracked buttress pier, Lu Chen keeps the fractured tablet raised. His bruised left ribs burn with every breath, yet his right cuff stays stained crimson while his dark gaze holds steady.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_070",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Ascension Summons Token",
+      "Silver Verdict Halberd",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "item_refs": [
+      "Ascension Summons Token",
+      "Silver Verdict Halberd",
+      "Nine-Ring Grand Seal Pedestal"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor five.",
+    "narrative_sync": "Facing the raging High Executioner across the scarred floor lanes, Lu Chen calls out the entire Tribunal scam aloud. This court doesn't judge lower worlds at all. It drains them dry to feed whatever master sits above Floor Nine!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_071",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Tribunal Executioner Qiu Zheng",
+      "Tribunal Floor Five Hall",
+      "Silver Verdict Halberd"
+    ],
+    "item_refs": [
+      "Silver Verdict Halberd"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Tribunal Executioner Qiu Zheng} in sky.tribunal floor five.",
+    "narrative_sync": "Qiu Zheng's five-segment silver halo blazes fiercely behind his shoulders as he drops every last pretence of a fair trial. Anyone who reads the Tribunal's hidden tribute siphon never leaves Floor Five breathing, no matter how strong his Dao looks.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_072",
+    "zone": "sky.tribunal_floor_five",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor Five Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor five.",
+    "narrative_sync": "Violent silver wind tears through the bright mist of Floor Five, roaring down between the towering marble buttress piers. Every silver boundary lane across the execution hall hums with crushing pressure as the lethal exchange begins!",
+    "locked_state_clauses": []
+  }
+]

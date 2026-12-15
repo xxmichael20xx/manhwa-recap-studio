@@ -1,0 +1,20 @@
+{"s":6,"e":"grant_hollis_irl","set":{"outfit":"vr_2041_past"},"reason":"2041 past-life VR battlefield flashback wearing VR vanguard armor with real face"}
+{"s":8,"e":"grant_hollis_irl","set":{"outfit":"irl_casual"},"reason":"Returns to IRL dark-grey zip hoodie for 2041 rainy alley flashback"}
+{"s":63,"e":"grant_hollis_vr","set":{"lv":1,"hp":120,"max_hp":120,"mp":40,"max_mp":40},"reason":"Grant enters Suncrest Arrival Plaza at Lv.1"}
+{"s":92,"e":"grant_hollis_vr","set":{"held_weapon":"one_and_only_awakening_stone"},"reason":"Catches One-and-Only Awakening Stone"}
+{"s":103,"e":"grant_hollis_vr","set":{"held_weapon":"none","class":"Origin Gunner","lv":1,"hp":120,"max_hp":120,"mp":40,"max_mp":40},"reason":"Awakening Stone absorbed into Origin Gunner class"}
+{"s":112,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Equips Break-Action Mana Scattergun"}
+{"s":117,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Stows scattergun at plaza stall"}
+{"s":119,"e":"grant_hollis_vr","set":{"held_weapon":"region_teleport_scroll"},"reason":"Inspects Region Teleport Scroll"}
+{"s":120,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Pockets scroll before exiting gate"}
+{"s":121,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Draws scattergun at Suncrest Gate Meadow"}
+{"s":134,"e":"grant_hollis_vr","set":{"lv":1,"hp":121,"max_hp":121,"mp":38,"max_mp":40},"reason":"First Dew Slime kill +1 Max HP via Vital Harvest"}
+{"s":141,"e":"grant_hollis_vr","set":{"lv":1,"hp":122,"max_hp":122,"mp":37,"max_mp":40},"reason":"Second Dew Slime crit one-shot +1 Max HP"}
+{"s":153,"e":"grant_hollis_vr","set":{"lv":2,"hp":134,"max_hp":134,"mp":31,"max_mp":45},"reason":"Level up to Lv.2 after Cap Mushroom cluster clear"}
+{"s":185,"e":"grant_hollis_vr","set":{"lv":2,"hp":134,"max_hp":138,"mp":2,"max_mp":45},"reason":"MP depleted to 2/45 mid-reload"}
+{"s":187,"e":"grant_hollis_vr","set":{"lv":2,"hp":92,"max_hp":138,"mp":2,"max_mp":45,"attire_damage":"meadow_scuffed"},"reason":"42-HP Pebble Turtle shell-ram bruise (COST_PAID)"}
+{"s":189,"e":"grant_hollis_vr","set":{"lv":2,"hp":92,"max_hp":138,"mp":27,"max_mp":45},"reason":"Drinks final starter Mana Flask (+25 MP)"}
+{"s":199,"e":"grant_hollis_vr","set":{"lv":3,"hp":145,"max_hp":145,"mp":50,"max_mp":50,"attire_damage":"none"},"reason":"Level up to Lv.3 full heal and refreshed coat"}
+{"s":201,"e":"grant_hollis_vr","set":{"held_weapon":"region_teleport_scroll"},"reason":"Tears Region Teleport Scroll"}
+{"s":203,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Arrives back in Suncrest Arrival Plaza"}
+{"s":215,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Clicks scattergun shut under Ironcrown bounty broadcast"}

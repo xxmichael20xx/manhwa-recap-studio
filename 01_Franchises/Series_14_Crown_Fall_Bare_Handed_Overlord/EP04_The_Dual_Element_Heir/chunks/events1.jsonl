@@ -1,0 +1,8 @@
+{"s":1,"e":"cole_harker_ep02","set":{"outfit":"ep02_stage2","attire_damage":"emperor_battered","level":6,"hp":380,"max_hp":380,"mp":280,"max_mp":280,"ce":26000,"held_weapon":null},"reason":"EP04 entry state carrying forward from EP03 IMG_192"}
+{"s":1,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"emperor_battered","level":6,"hp":380,"max_hp":380,"mp":280,"max_mp":280,"ce":26000,"held_weapon":null},"reason":"EP04 entry state mirror"}
+{"s":11,"e":"cole_harker_ep02","set":{"level":7,"hp":440,"max_hp":440,"mp":340,"max_mp":340,"ce":16000},"reason":"Zero-Throne Crucible Lv. 3 Sovereign Arena unlock (-10,000 CE + Crown Shard #1 resonance -> LV 7, HP 440/440, MP 340/340, CE 16000)"}
+{"s":11,"e":"cole_harker","set":{"level":7,"hp":440,"max_hp":440,"mp":340,"max_mp":340,"ce":16000},"reason":"Zero-Throne Crucible Lv. 3 Sovereign Arena unlock (protagonist ledger mirror)"}
+{"s":36,"e":"cole_harker_ep02","set":{"ce":20000},"reason":"Spatial Inventory crushes five Ashen Crown Enforcer mana-tempered blades (+4,000 CE -> CE 20000)"}
+{"s":36,"e":"cole_harker","set":{"ce":20000},"reason":"Spatial Inventory crushes five Ashen Crown Enforcer mana-tempered blades (protagonist ledger mirror)"}
+{"s":43,"e":"cole_harker_ep02","set":{"attire_damage":null},"reason":"DAY 526 arrival at Bastion 3 Rift Exchange Hall in clean dark charcoal trench coat"}
+{"s":43,"e":"cole_harker","set":{"attire_damage":null},"reason":"DAY 526 arrival at Bastion 3 Rift Exchange Hall in clean dark charcoal trench coat (protagonist ledger mirror)"}

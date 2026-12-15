@@ -1,0 +1,434 @@
+[
+  {
+    "id": "IMG_241",
+    "zone": "suncrest_gate_meadow",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest gate meadow.",
+    "narrative_sync": "Outside the gleaming white fortress gate, bright afternoon sun shines across the pale-stone arched footbridge!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_242",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Repaired in spotless gunmetal-and-crimson vanguard plate, furious Bramwell Cole storms right across the bridge!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_243",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Stung by his humiliating quarry retreat, Bramwell refuses to lose that hidden crystal cavern too!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_244",
+    "zone": "suncrest_gate_meadow",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest gate meadow.",
+    "narrative_sync": "Shouting sharp raid commands, he drives an Ironcrown vanguard squad sprinting over the turquoise brook!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_245",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest emerald wilds.",
+    "narrative_sync": "Fifty meters past the gate, sunlit emerald trails curve straight toward the sunken willow basin!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_246",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Heavy iron-capped boots pound the dirt path as Bramwell charges ahead of his elite raiders!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_247",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Syndicate scouts already decoded the quarry crest—only Suncrest's Level Ten Field Boss holds that key!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_248",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest emerald wilds.",
+    "narrative_sync": "Along the willow bend, shallow turquoise brook water violently surges beneath swirling golden sapphire ripples!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_249",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Reaching the mossy basin rim, Bramwell clenches his riveted steel gauntlets with ruthless triumph!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_250",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Minutes from locking boss aggro, Ironcrown's raid squad races to claim the World-First key drop!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_251",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Back inside Suncrest Arrival Plaza, a resonant golden server chime echoes across the bright sky!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_252",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "FIELD BOSS SPAWNED: LV.10 CROWNED DEW KING | 1,850 HP | LV 9",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Global boss alert, partner! Level Ten Crowned Dew King just spawned in Emerald Wilds!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_253",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "FIELD BOSS SPAWNED: LV.10 CROWNED DEW KING | 1,850 HP | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant stops cold—one thousand eight hundred fifty health, guarding the exact Crystal Cavern Key-Seal!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_254",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "FIELD BOSS SPAWNED: LV.10 CROWNED DEW KING | 1,850 HP | LV 9",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Worse news! Plaza whispers say Bramwell Cole's Ironcrown raid squad already crossed the stone bridge!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_255",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Two ruthless clocks collide right now—Ironcrown knows about the cavern AND the meadow boss key!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_256",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] If Bramwell locks boss aggro first, they take the key and hijack our quarry dungeon!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_257",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "FIELD BOSS SPAWNED: LV.10 CROWNED DEW KING | 1,850 HP | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant's pale-amber eyes sharpen with steady resolve—Ironcrown's vanguard needs minutes to chew through that boss!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_258",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Keeping his weapon strictly stowed in town, Grant strides fast through sunlit white stone colonnades!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_259",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Wait—you are hitting the smithy while an Ironcrown raid races straight for our boss?!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_260",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant smirks—a plus-zero gun tickles a field boss, while a plus-six gun steals everything!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_261",
+    "zone": "suncrest_forge_hall",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Forge Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest forge hall.",
+    "narrative_sync": "Ahead, open white-stone and bronze arches unveil Suncrest Forge Hall, humming with cyan mana-anvil hearths!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_262",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Striding cleanly across bright sunlit flagstones, Grant steps directly toward a glowing steel enchanting anvil!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_263",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest forge hall.",
+    "narrative_sync": "[SYSTEM] Six Golden Enchant Scrolls ready, mana flasks packed—time to forge a true boss killer!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_264",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Holding one glowing Golden Enchant Scroll high, BLANK prepares to push his scattergun straight to plus-six!",
+    "locked_state_clauses": []
+  }
+]

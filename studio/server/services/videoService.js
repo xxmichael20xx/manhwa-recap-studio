@@ -12,6 +12,7 @@ import { MotionEngine } from './motionEngine.js'
 import { ReleaseLogService } from './releaseLogService.js'
 import { SfxDirector } from './sfxDirector.js'
 import { MotionDirector } from './motionDirector.js'
+import { VrOverlayRenderer } from './vrOverlayRenderer.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -673,59 +674,193 @@ export class VideoService {
   /**
    * Normalize a native action video clip (`IMG_XXX.mp4|webm|mov`) to exact Studio 1920x1080 24fps yuv420p H.264
    * silent beat duration so it concatenates losslessly alongside Skia Ken Burns still clips.
+   * NEVER loops (-stream_loop -1 banned): plays 1x cleanly (with subtle 0.85x slow-mo when slightly shorter),
+   * and if the beat is longer than the clip, seamlessly transitions from the exact final frame into gentle Ken Burns drift.
    */
-  static async renderActionVideoClip(videoPath, framesCount, outputPath) {
+  static async renderActionVideoClip(videoPath, framesCount, outputPath, motionIndex = 0, engine = 'gpu', transitionOpts = {}) {
     const fps = 24
     const durationSec = Math.max(1.0, framesCount / 30)
     const srcDur = await this.probeMediaDurationSec(videoPath)
 
-    const shouldLoop = srcDur > 0 && srcDur < durationSec * 0.6
-    const shouldTempoFit = !shouldLoop && srcDur > 0 && srcDur < durationSec * 1.25
-    const ptsFactor = shouldTempoFit ? (durationSec / srcDur) : 1.0
-
-    const filters = [
-      'scale=1920:1080:force_original_aspect_ratio=increase',
-      'crop=1920:1080',
-      'setsar=1'
-    ]
-    if (shouldTempoFit && Math.abs(ptsFactor - 1.0) > 0.01) {
-      filters.push(`setpts=${ptsFactor.toFixed(5)}*PTS`)
-    }
-    filters.push(`fps=${fps}`, 'format=yuv420p')
-
-    const ffArgs = ['-y']
-    if (shouldLoop) {
-      ffArgs.push('-stream_loop', '-1')
-    }
-    ffArgs.push(
-      '-i', videoPath,
-      '-an',
-      '-vf', filters.join(','),
-      '-t', durationSec.toFixed(3),
-      '-c:v', 'libx264',
-      '-profile:v', 'high',
-      '-level', '4.1',
-      '-preset', 'veryfast',
-      '-crf', '19',
-      '-r', String(fps),
-      '-fps_mode', 'cfr',
-      '-video_track_timescale', '12288',
-      '-pix_fmt', 'yuv420p',
-      '-movflags', '+faststart',
-      outputPath
-    )
-
-    await new Promise((resolve, reject) => {
+    const runFfmpeg = (ffArgs, label) => new Promise((resolve, reject) => {
       const proc = spawn('ffmpeg', ffArgs)
       let stderr = ''
       proc.stderr.on('data', d => { stderr += d.toString() })
       proc.on('close', (code) => {
-        if (code === 0) resolve(outputPath)
-        else reject(new Error(`Action video clip normalize failed (${code}) for ${path.basename(videoPath)}: ${stderr.slice(-400)}`))
+        if (code === 0) resolve()
+        else reject(new Error(`${label} failed (${code}) for ${path.basename(videoPath)}: ${stderr.slice(-400)}`))
       })
       proc.on('error', reject)
     })
-    return outputPath
+
+    const applySmoothBridge = async (rawClipPath, finalOutPath) => {
+      const prevImg = transitionOpts?.prevImagePath && fsSync.existsSync(transitionOpts.prevImagePath) ? transitionOpts.prevImagePath : null
+      const nextImg = transitionOpts?.nextImagePath && fsSync.existsSync(transitionOpts.nextImagePath) ? transitionOpts.nextImagePath : null
+      if ((!prevImg && !nextImg) || durationSec < 1.2) {
+        if (rawClipPath !== finalOutPath) await fs.rename(rawClipPath, finalOutPath)
+        return finalOutPath
+      }
+      const fadeDur = 0.22
+      const fadeOutStart = Math.max(0.4, Number((durationSec - fadeDur).toFixed(3)))
+      const args = ['-y', '-i', rawClipPath]
+      const filterParts = []
+      let curLabel = '[0:v]'
+      let nextIdx = 1
+
+      if (prevImg) {
+        args.push('-loop', '1', '-t', (fadeDur + 0.08).toFixed(3), '-i', prevImg)
+        filterParts.push(
+          `[${nextIdx}:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1,fps=${fps},format=rgba,fade=t=out:st=0:d=${fadeDur}:alpha=1[previn]`,
+          `${curLabel}[previn]overlay=0:0:eof_action=pass:enable='lte(t,${fadeDur})'[v_in]`
+        )
+        curLabel = '[v_in]'
+        nextIdx++
+      }
+      if (nextImg) {
+        args.push('-loop', '1', '-t', (fadeDur + 0.08).toFixed(3), '-i', nextImg)
+        filterParts.push(
+          `[${nextIdx}:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1,fps=${fps},format=rgba,fade=t=in:st=0:d=${fadeDur}:alpha=1,setpts=PTS+(${fadeOutStart})/TB[nextout]`,
+          `${curLabel}[nextout]overlay=0:0:eof_action=pass:enable='gte(t,${fadeOutStart})'[v_out]`
+        )
+        curLabel = '[v_out]'
+        nextIdx++
+      }
+
+      filterParts.push(`${curLabel}format=yuv420p[vfinal]`)
+      args.push(
+        '-filter_complex', filterParts.join(';'),
+        '-map', '[vfinal]',
+        '-an',
+        '-t', durationSec.toFixed(3),
+        '-c:v', 'libx264',
+        '-profile:v', 'high',
+        '-level', '4.1',
+        '-preset', 'veryfast',
+        '-crf', '19',
+        '-r', String(fps),
+        '-fps_mode', 'cfr',
+        '-video_track_timescale', '12288',
+        '-pix_fmt', 'yuv420p',
+        '-movflags', '+faststart',
+        finalOutPath
+      )
+      await runFfmpeg(args, 'Action video smooth static-animated bridge')
+      if (rawClipPath !== finalOutPath) await fs.unlink(rawClipPath).catch(() => {})
+      return finalOutPath
+    }
+
+    const hasBridge = Boolean(
+      (transitionOpts?.prevImagePath && fsSync.existsSync(transitionOpts.prevImagePath)) ||
+      (transitionOpts?.nextImagePath && fsSync.existsSync(transitionOpts.nextImagePath))
+    )
+    const rawTargetPath = hasBridge ? `${outputPath}.raw_${Date.now()}_${Math.floor(Math.random() * 10000)}.mp4` : outputPath
+
+    // Case 1: Clip covers beat (or fits within 1.35x gentle cinema slow-mo) -> single 1x pass, zero loop
+    const needsHoldTail = srcDur > 0 && durationSec > srcDur * 1.35 + 0.25
+    if (!needsHoldTail) {
+      const shouldTempoFit = srcDur > 0 && srcDur < durationSec
+      const ptsFactor = shouldTempoFit ? (durationSec / srcDur) : 1.0
+      const filters = [
+        'scale=1920:1080:force_original_aspect_ratio=increase',
+        'crop=1920:1080',
+        'setsar=1'
+      ]
+      if (shouldTempoFit && Math.abs(ptsFactor - 1.0) > 0.01) {
+        filters.push(`setpts=${ptsFactor.toFixed(5)}*PTS`)
+      }
+      filters.push(`fps=${fps}`, 'format=yuv420p')
+
+      await runFfmpeg([
+        '-y',
+        '-i', videoPath,
+        '-an',
+        '-vf', filters.join(','),
+        '-t', durationSec.toFixed(3),
+        '-c:v', 'libx264',
+        '-profile:v', 'high',
+        '-level', '4.1',
+        '-preset', 'veryfast',
+        '-crf', '19',
+        '-r', String(fps),
+        '-fps_mode', 'cfr',
+        '-video_track_timescale', '12288',
+        '-pix_fmt', 'yuv420p',
+        '-movflags', '+faststart',
+        rawTargetPath
+      ], 'Action video 1x normalize')
+      return hasBridge ? await applySmoothBridge(rawTargetPath, outputPath) : outputPath
+    }
+
+    // Case 2: Beat exceeds clip length -> play 1x at gentle 0.85x slow-mo (~1.18x duration),
+    // then extract exact final frame and render seamless Ken Burns drift for remaining seconds (zero looping!)
+    const slowFactor = 1.18
+    const playDurSec = Math.min(durationSec - 0.5, Number((srcDur * slowFactor).toFixed(3)))
+    const holdDurSec = Math.max(0.5, Number((durationSec - playDurSec).toFixed(3)))
+    const holdFrames30 = Math.max(15, Math.round(holdDurSec * 30))
+
+    const tmpPrefix = `${outputPath}.tmp_${Date.now()}_${Math.floor(Math.random() * 10000)}`
+    const part1Path = `${tmpPrefix}_p1.mp4`
+    const lastFramePng = `${tmpPrefix}_last.png`
+    const part2Path = `${tmpPrefix}_p2.mp4`
+    const concatTxt = `${tmpPrefix}_concat.txt`
+
+    try {
+      const part1Filters = [
+        'scale=1920:1080:force_original_aspect_ratio=increase',
+        'crop=1920:1080',
+        'setsar=1',
+        `setpts=${slowFactor.toFixed(5)}*PTS`,
+        `fps=${fps}`,
+        'format=yuv420p'
+      ]
+      await runFfmpeg([
+        '-y',
+        '-i', videoPath,
+        '-an',
+        '-vf', part1Filters.join(','),
+        '-t', playDurSec.toFixed(3),
+        '-c:v', 'libx264',
+        '-profile:v', 'high',
+        '-level', '4.1',
+        '-preset', 'veryfast',
+        '-crf', '19',
+        '-r', String(fps),
+        '-fps_mode', 'cfr',
+        '-video_track_timescale', '12288',
+        '-pix_fmt', 'yuv420p',
+        part1Path
+      ], 'Action video part1 1x play')
+
+      // Extract exact final frame of part1 so part2 picks up seamlessly with zero jump cut
+      await runFfmpeg([
+        '-y',
+        '-sseof', '-0.08',
+        '-i', part1Path,
+        '-update', '1',
+        '-frames:v', '1',
+        lastFramePng
+      ], 'Action video final-frame extract')
+
+      await this.renderFullBleedKenBurnsClip(lastFramePng, false, holdFrames30, motionIndex, part2Path, engine)
+
+      const escPath = p => p.replace(/\\/g, '/').replace(/'/g, "'\\''")
+      await fs.writeFile(concatTxt, `file '${escPath(part1Path)}'\nfile '${escPath(part2Path)}'\n`, 'utf-8')
+
+      await runFfmpeg([
+        '-y',
+        '-f', 'concat',
+        '-safe', '0',
+        '-i', concatTxt,
+        '-c', 'copy',
+        '-t', durationSec.toFixed(3),
+        '-movflags', '+faststart',
+        rawTargetPath
+      ], 'Action video 1x + Ken Burns concat')
+
+      return hasBridge ? await applySmoothBridge(rawTargetPath, outputPath) : outputPath
+    } finally {
+      await Promise.all([part1Path, lastFramePng, part2Path, concatTxt].map(p => fs.unlink(p).catch(() => {})))
+    }
   }
 
   static async getVideoFiles(franchiseId, episodeId) {
@@ -786,8 +921,8 @@ export class VideoService {
       bgmTrack = '01_Catacombs_SubBass_Drone.mp3', 
       bgmVolume = -22,
       enableSfx = true,
-      sfxVolume = -3,
-      sfxCooldownSec = 20,
+      sfxVolume = 0,
+      sfxCooldownSec = 12,
       enableImpactMotion = true,
       motionCooldownSec = 15,
       batchIndex = null,
@@ -935,6 +1070,25 @@ export class VideoService {
       ? (await fs.readdir(clipsDir)).filter(f => /\.(mp4|webm|mov)$/i.test(f))
       : []
 
+    // Load optional programmatic <vr_overlay> HUD/damage specs from 02_Prompt_Matrix.md
+    // Skip Skia compositing when franchise.vr_overlay_mode === 'flow_baked' (VR UI already rendered natively by Google Flow)
+    let vrOverlayMap = new Map()
+    let isFlowBakedVrOverlay = false
+    try {
+      const fJsonPath = path.join(franchisesDir, franchiseId, 'franchise.json')
+      if (fsSync.existsSync(fJsonPath)) {
+        const fj = JSON.parse(await fs.readFile(fJsonPath, 'utf-8'))
+        isFlowBakedVrOverlay = fj?.vr_overlay_mode === 'flow_baked'
+      }
+    } catch (_) {}
+    const matrixPathForOverlay = path.join(epPath, '02_Prompt_Matrix.md')
+    if (!isFlowBakedVrOverlay && fsSync.existsSync(matrixPathForOverlay)) {
+      try {
+        const matrixRaw = await fs.readFile(matrixPathForOverlay, 'utf-8')
+        vrOverlayMap = VrOverlayRenderer.parseOverlaysFromMatrix(matrixRaw)
+      } catch (_) {}
+    }
+
     // 3. Render Ken Burns clips (or normalize native IMG_XXX.mp4 action video clips) in managed concurrency
     const clipFiles = []
     const concurrency = 2
@@ -990,14 +1144,33 @@ export class VideoService {
 
         // Check Smart Clip Cache for GPU engine / Action Video clips
         const fxEntry = isActionVideo ? null : (motionPlan?.byTag?.get(beat.tag) || null)
+        const vrOverlay = vrOverlayMap.get(String(beat.tag || '').toUpperCase()) || null
+        const vrOverlayHash = vrOverlay ? VrOverlayRenderer.hashOverlay(vrOverlay) : ''
+        const ovSuffix = vrOverlayHash ? `_vrov_${vrOverlayHash}` : ''
         const usePanelScroll = Boolean(!isActionVideo && enableImpactMotion && isVertical)
         const fxSuffix = (fxEntry && fxEntry.effectType && fxEntry.effectType !== 'none')
           ? `_fx_${fxEntry.effectType}${fxEntry.effectType === 'impact_flash' ? `_${fxEntry.flashColor || 'white'}` : ''}`
           : ''
         const psSuffix = usePanelScroll ? '_ps' : ''
+
+        // Resolve adjacent static plates for smooth Static -> Animated -> Static transitions
+        let transitionOpts = {}
+        if (isActionVideo) {
+          const prevBeat = beatIndex > 0 ? targetBeats[beatIndex - 1] : null
+          const nextBeat = beatIndex + 1 < targetBeats.length ? targetBeats[beatIndex + 1] : null
+          if (prevBeat) {
+            const pm = VideoService.findSceneMedia(prevBeat.tag, globalBeatIdx - 1, imagesDir, existingImageFiles, clipsDir, existingClipFiles, existingImagesVideoFiles)
+            if (pm.mediaType === 'image' && fsSync.existsSync(pm.mediaPath)) transitionOpts.prevImagePath = pm.mediaPath
+          }
+          if (nextBeat) {
+            const nm = VideoService.findSceneMedia(nextBeat.tag, globalBeatIdx + 1, imagesDir, existingImageFiles, clipsDir, existingClipFiles, existingImagesVideoFiles)
+            if (nm.mediaType === 'image' && fsSync.existsSync(nm.mediaPath)) transitionOpts.nextImagePath = nm.mediaPath
+          }
+        }
+        const bridgeFlag = (transitionOpts.prevImagePath ? 'p' : '') + (transitionOpts.nextImagePath ? 'n' : '')
         const cacheKey = isActionVideo
-          ? `${beat.tag}_f${beat.frames}_actionvid_v1.mp4`
-          : `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}${psSuffix}_sp20.mp4`
+          ? `${beat.tag}_f${beat.frames}_actionvid_v3_smooth${bridgeFlag ? `_${bridgeFlag}` : ''}${ovSuffix}.mp4`
+          : `${beat.tag}_f${beat.frames}_m${kenBurns ? globalBeatIdx : 0}${fxSuffix}${psSuffix}${ovSuffix}_sp20.mp4`
         const cachedClipPath = path.join(clipCacheDir, cacheKey)
         let isCachedValid = false
 
@@ -1023,7 +1196,10 @@ export class VideoService {
         if (!isCachedValid) {
           if (isActionVideo) {
             try {
-              await VideoService.renderActionVideoClip(imagePath, beat.frames, clipPath)
+              await VideoService.renderActionVideoClip(imagePath, beat.frames, clipPath, kenBurns ? globalBeatIdx : 0, engine, transitionOpts)
+              if (vrOverlay) {
+                await VrOverlayRenderer.applyOverlayToClip(clipPath, clipPath, vrOverlay, Math.max(1.0, beat.frames / 30), 24)
+              }
               if (engine !== 'old_cpu') {
                 await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
               }
@@ -1034,6 +1210,9 @@ export class VideoService {
             // Render pristine Full-Bleed Pan & Scan Ken Burns clip with target encoder
             try {
               await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, kenBurns ? globalBeatIdx : 0, clipPath, engine, { ...(fxEntry || {}), panelScroll: usePanelScroll })
+              if (vrOverlay) {
+                await VrOverlayRenderer.applyOverlayToClip(clipPath, clipPath, vrOverlay, Math.max(1.0, beat.frames / 30), 24)
+              }
               if (engine !== 'old_cpu') {
                 await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
               }
@@ -1041,6 +1220,9 @@ export class VideoService {
               console.warn(`[VideoService] Clip render error for ${beat.tag}, retrying:`, renderErr.message)
               try {
                 await VideoService.renderFullBleedKenBurnsClip(imagePath, isVertical, beat.frames, 0, clipPath, engine, { ...(fxEntry || {}), panelScroll: usePanelScroll })
+                if (vrOverlay) {
+                  await VrOverlayRenderer.applyOverlayToClip(clipPath, clipPath, vrOverlay, Math.max(1.0, beat.frames / 30), 24)
+                }
                 if (engine !== 'old_cpu') {
                   await fs.copyFile(clipPath, cachedClipPath).catch(() => {})
                 }
@@ -1118,7 +1300,12 @@ export class VideoService {
 
         if (media.mediaType === 'video') {
           await VideoService.renderActionVideoClip(media.mediaPath, beat.frames, reClipPath)
-          const healCacheKey = `${beat.tag}_f${beat.frames}_actionvid_v1.mp4`
+          const healOverlay = vrOverlayMap.get(String(beat.tag || '').toUpperCase()) || null
+          if (healOverlay) {
+            await VrOverlayRenderer.applyOverlayToClip(reClipPath, reClipPath, healOverlay, Math.max(1.0, beat.frames / 30), 24)
+          }
+          const healOvSuffix = healOverlay ? `_vrov_${VrOverlayRenderer.hashOverlay(healOverlay)}` : ''
+          const healCacheKey = `${beat.tag}_f${beat.frames}_actionvid_v3_smooth${healOvSuffix}.mp4`
           await fs.copyFile(reClipPath, path.join(clipCacheDir, healCacheKey)).catch(() => {})
         } else {
           let imagePath = media.mediaPath

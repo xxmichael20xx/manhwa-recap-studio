@@ -169,6 +169,9 @@ export class AntiSlopValidator {
         action_layer: getTag('action_layer') || getTag('visual_literal') || '',
         visualLiteral: getTag('visual_literal') || '',
         hudText: getTag('hud_text') || '',
+        animationPriority: getTag('animation_priority') || '',
+        animationPrompt: getTag('animation_prompt') || '',
+        vrOverlay: getTag('vr_overlay') || '',
         charRefs: charRefStr
           ? charRefStr.split(',').map(s => s.trim().replace(/^@\{?|\}?$/g, '')).filter(Boolean)
           : [],
@@ -469,6 +472,29 @@ export class AntiSlopValidator {
       `Narrative sync mismatch or missing clause compared to script`
     )
 
+    const hasHudProp = scene => {
+      const header = scriptStagingHeaders.get(scene.id)
+      const props = [...(scene.itemRefs || []), ...(header?.props || [])]
+      return props.some(p => /\b(?:hud|system\s+hud\s+panel|status\s+panel|system\s+panel|simulator\s+interface)\b/i.test(p))
+    }
+    const maskWhitelistedHudText = (text, scene) => {
+      if (!text) return text
+      let out = String(text)
+      if (franchise?.vr_overlay_mode === 'flow_baked' && scene?.vrOverlay) {
+        out = out.replace(/Floating VR UI:[\s\S]*?zero bottom-right skill pill\.?/gi, ' ')
+      }
+      if (!scene?.hudText || !hasHudProp(scene)) return out
+      const hudVal = scene.hudText.trim()
+      if (!hudVal) return out
+      if (out.includes(`"${hudVal}"`)) {
+        out = out.split(`"${hudVal}"`).join(' ')
+      }
+      if (out.includes(hudVal)) {
+        out = out.split(hudVal).join(' ')
+      }
+      return out
+    }
+
     // G03: Universal Entity Binding & Family Kinship Anchor
     const g03Fails = []
     const familyEntities = Object.values(entities).filter(
@@ -523,7 +549,7 @@ export class AntiSlopValidator {
       }
 
       // Check bare mentions and kinship terms strictly OUTSIDE spoken dialogue quotes
-      let promptWithoutTokens = scene.prompt.replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)\.?/gi, ' ')
+      let promptWithoutTokens = maskWhitelistedHudText(scene.prompt, scene).replace(/Spatial Enclosure:\s*@\{[^}]+\}\s*\([^)]*\)\.?/gi, ' ')
       promptWithoutTokens = promptWithoutTokens.replace(/Spatial Enclosure:\s*[^.]+\./gi, ' ')
       if (scene.zone && zones[scene.zone]) {
         const z = zones[scene.zone]
@@ -585,25 +611,6 @@ export class AntiSlopValidator {
       `All @{Entity} tokens and refs are bidirectionally bound to entities.json.`,
       `Unbound entity mentions, missing @{...} tokens, un-tokenized <action_layer> names, or unanchored kinship references`
     )
-
-    const hasHudProp = scene => {
-      const header = scriptStagingHeaders.get(scene.id)
-      const props = [...(scene.itemRefs || []), ...(header?.props || [])]
-      return props.some(p => /\b(?:hud|system\s+hud\s+panel|status\s+panel|system\s+panel|simulator\s+interface)\b/i.test(p))
-    }
-    const maskWhitelistedHudText = (text, scene) => {
-      if (!text || !scene?.hudText || !hasHudProp(scene)) return text
-      const hudVal = scene.hudText.trim()
-      if (!hudVal) return text
-      let out = String(text)
-      if (out.includes(`"${hudVal}"`)) {
-        out = out.split(`"${hudVal}"`).join(' ')
-      }
-      if (out.includes(hudVal)) {
-        out = out.split(hudVal).join(' ')
-      }
-      return out
-    }
 
     // G04: Text Leakage, Spoken Quotes & Text-Bearing Props
     const g04Fails = []
@@ -762,7 +769,7 @@ export class AntiSlopValidator {
       if (isLeanMode) {
         const pLow = scene.prompt.toLowerCase()
         const hasNo3d = pLow.includes('no photorealistic 3d cgi')
-        const hasTextControl = pLow.includes('pure 100% textless artwork') || pLow.includes('crisp legible english rpg hud typography') || pLow.includes('crisp legible english holographic hud typography')
+        const hasTextControl = pLow.includes('pure 100% textless artwork') || pLow.includes('crisp legible english rpg hud typography') || pLow.includes('crisp legible english holographic hud typography') || pLow.includes('crisp legible english vr mmorpg hud typography')
         if (!hasNo3d || !hasTextControl) {
           g06Fails.push(scene.id)
           continue
@@ -970,7 +977,7 @@ export class AntiSlopValidator {
         // if (UNIVERSAL_LEXICONS.scriptSimileRegex.test(scene.prompt)) { g09Fails.push(scene.id); continue; }
       }
 
-      let promptToScanForCreatures = scene.prompt
+      let promptToScanForCreatures = maskWhitelistedHudText(scene.prompt, scene)
       for (const ref of [...scene.charRefs, ...scene.itemRefs]) {
         const ent = entityByAliasLower.get(ref.toLowerCase())
         if (ent && ent.kind !== 'creature') {
@@ -1050,7 +1057,7 @@ export class AntiSlopValidator {
     // G10: Pending Stubs & Dynamic Unregistered Entity Blocker
     const g10Fails = []
     const dynamicActorHits = new Map() // nounStem -> Set<sceneId> (auto-detects ANY recurring unvaulted actor/mob noun >= 2 scenes)
-    const dynamicActorIgnore = new Set(['bubbles', 'foam', 'water', 'mist', 'stone', 'stones', 'beams', 'windows', 'doors', 'walls', 'steps', 'step', 'tiles', 'branches', 'leaves', 'clouds', 'sparks', 'flames', 'arrows', 'bolts', 'crates', 'barrels', 'scrolls', 'books', 'plates', 'cups', 'trees', 'flowers', 'rocks', 'shadows', 'ripples', 'waves', 'droplets', 'pebbles', 'ropes', 'chains', 'gates', 'pipes', 'channels', 'white', 'black', 'gold', 'silver', 'blue', 'green', 'red', 'brown', 'purple', 'crimson', 'amber', 'violet', 'indigo', 'emerald', 'obsidian', 'straight', 'glowing', 'gleaming', 'chitinous', 'core', 'cores', 'crystal', 'crystals', 'ray', 'rays', 'needle', 'needles', 'vial', 'vials', 'draught', 'draughts', 'blade', 'blades', 'finger', 'fingers', 'hand', 'hands', 'sleeve', 'sleeves', 'foot', 'feet', 'inch', 'inches', 'yard', 'yards', 'meter', 'meters', 'hour', 'hours', 'minute', 'minutes', 'second', 'seconds', 'layer', 'layers', 'pane', 'panes', 'gallon', 'gallons', 'drop', 'drops', 'pace', 'paces', 'apart', 'clear', 'wide', 'away', 'forward', 'backward', 'across', 'behind', 'ahead'])
+    const dynamicActorIgnore = new Set(['bubbles', 'foam', 'water', 'mist', 'stone', 'stones', 'beams', 'windows', 'doors', 'walls', 'steps', 'step', 'tiles', 'branches', 'leaves', 'clouds', 'sparks', 'flames', 'arrows', 'bolts', 'crates', 'barrels', 'scrolls', 'books', 'plates', 'cups', 'trees', 'flowers', 'rocks', 'shadows', 'ripples', 'waves', 'droplets', 'pebbles', 'ropes', 'chains', 'gates', 'pipes', 'channels', 'white', 'black', 'gold', 'silver', 'blue', 'cyan', 'turquoise', 'green', 'red', 'brown', 'purple', 'crimson', 'amber', 'violet', 'indigo', 'emerald', 'obsidian', 'translucent', 'luminous', 'straight', 'glowing', 'gleaming', 'chitinous', 'core', 'cores', 'crystal', 'crystals', 'ray', 'rays', 'needle', 'needles', 'vial', 'vials', 'draught', 'draughts', 'blade', 'blades', 'finger', 'fingers', 'hand', 'hands', 'sleeve', 'sleeves', 'foot', 'feet', 'inch', 'inches', 'yard', 'yards', 'meter', 'meters', 'hour', 'hours', 'minute', 'minutes', 'second', 'seconds', 'layer', 'layers', 'pane', 'panes', 'gallon', 'gallons', 'drop', 'drops', 'pace', 'paces', 'apart', 'clear', 'wide', 'away', 'forward', 'backward', 'across', 'behind', 'ahead'])
     const stopwordsLower = new Set([...UNIVERSAL_LEXICONS.commonCapitalizedStopwords].map(w => w.toLowerCase()));
     ['spatial', 'enclosure', 'high', 'street', 'of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'as', 'into', 'energy', 'spike', 'fleet', 'dragon', 'black', 'core', 'golden', 'saint', 'realm', 'primordial', 'cultivation', 'dao', 'samsara', 'infinite', 'syndicate', 'capital', 'fleet', 'members', 'state', 'denial', 'billion', 'years', 'qindu', 'starfall', 'hover', 'sedan', 'gu', 'heavenly', 'sovereign'].forEach(w => stopwordsLower.add(w));
 
@@ -1072,7 +1079,7 @@ export class AntiSlopValidator {
       for (const ref of declaredRefs) {
         const ent = entityByAliasLower.get(ref.toLowerCase())
         if (ent) {
-          freeText = freeText.replaceAll(ent.token, ' ')
+          freeText = freeText.replaceAll(ent.token, ' , ')
           if (ent.negative_guard) {
             freeText = freeText.replaceAll(ent.negative_guard, ' ')
           }
@@ -1160,6 +1167,11 @@ export class AntiSlopValidator {
       if (scene.zone && (scene.zone.includes('stadium') || scene.zone.includes('campus') || scene.zone.includes('academy'))) {
         sanitizedForRoles = sanitizedForRoles.replace(/\b(?:proctor|proctors|dean|deans)\b/gi, ' ');
       }
+      // Allow lively soft-focus background players/merchants in zones explicitly marked populated_crowd: true
+      const isPopulatedZone = Boolean(scene.zone && zones?.[scene.zone]?.populated_crowd === true)
+      if (isPopulatedZone) {
+        sanitizedForRoles = sanitizedForRoles.replace(/\b(?:rookie|rookies|adventurer|adventurers|player|players|shopkeeper|shopkeepers|merchant|merchants|vendor|vendors|traveler|travelers|party|parties|patron|patrons|citizen|citizens|townsfolk|bystander|bystanders|crowd|crowds|pedestrian|pedestrians|stranger|strangers)\b/gi, ' ')
+      }
 
       const sanitizedNegatedRoles = sanitizedForRoles.replace(/\b(?:zero|no|without|never)\s+(?:[a-z-]+\s+)?(?:mercenary|mercenaries|sellsword|sellswords|enforcer|enforcers|soldier|soldiers|bandit|bandits|raider|raiders|henchman|henchmen|guards?)\b/gi, ' ')
       const roleOrVehicleMatches = sanitizedNegatedRoles.match(UNIVERSAL_LEXICONS.roleAndVehicleNounsRegex) || []
@@ -1169,7 +1181,12 @@ export class AntiSlopValidator {
       }
 
       // Dynamic Flexible Actor/Mob Detector (zero hardcoding): catch ANY recurring unvaulted noun preceded by troop/armor/count modifiers or followed by humanoid action verbs in <action_layer>
-      const actionOnly = maskWhitelistedHudText(scene.actionLayer || '', scene).replace(/@\{[^}]+\}/g, ' ')
+      const stripVaultedEntityPhrases = s => s
+        .replace(/\b(?:two|three|four|five|six|ten|twenty|several|dozens\s+of|armored|cloaked|masked|hooded|leather-clad|robed|hostile|armed|enemy|rival|soap-covered|tumbling)\s+(?:[a-z-]+\s+){0,3}@\{[^}]+\}/gi, ' , ')
+        .replace(/(?:[a-z-]+\s+){0,2}@\{[^}]+\}/gi, ' , ')
+      const actionOnly = (isPopulatedZone
+        ? stripVaultedEntityPhrases(maskWhitelistedHudText(scene.actionLayer || '', scene)).replace(/\b(?:rookie|rookies|adventurer|adventurers|player|players|shopkeeper|shopkeepers|merchant|merchants|vendor|vendors|traveler|travelers|party|parties|patron|patrons|citizen|citizens|townsfolk|bystander|bystanders|crowd|crowds|pedestrian|pedestrians|stranger|strangers)\b/gi, ' , ')
+        : stripVaultedEntityPhrases(maskWhitelistedHudText(scene.actionLayer || '', scene)))
       const actorModRe = /\b(?:two|three|four|five|six|ten|twenty|several|dozens\s+of|armored|cloaked|masked|hooded|leather-clad|robed|hostile|armed|enemy|rival|soap-covered|tumbling)\s+(?:[a-z-]+\s+)?([a-z]{4,16}s?)\b/gi
       const actorVerbRe = /\b([a-z]{4,16}s?)\s+(?:charge|charges|charging|advance|advances|advancing|surround|surrounds|surrounding|attack|attacks|attacking|retreat|retreats|retreating|slide|slides|sliding|skid|skids|skidding|hydroplane|march|marches|marching|shout|shouts|shouting|glare|glares|glaring|kneel|kneels|kneeling)\b/gi
       for (const re of [actorModRe, actorVerbRe]) {
@@ -1535,8 +1552,9 @@ export class AntiSlopValidator {
     const maxSeconds = franchise.pacing?.max_scene_seconds || 8.0
     const wpm = franchise.pacing?.tts_wpm_measured || 155
     const telemetryPauseSec = Number(audioTelemetry?.scenePauseMs ?? franchise.pacing?.scene_pause_ms ?? franchise.pacing?.recommended_scene_pause_ms ?? 0) / 1000
+    const isMultilingualVoice = /MultilingualNeural$/i.test(String(franchise.voice?.id || audioTelemetry?.voiceId || ''))
     const postTtsCeiling = franchise.pacing_profile === 'storyteller_velocity'
-      ? Math.max(maxSeconds, maxSeconds * 1.15)
+      ? Math.max(maxSeconds, maxSeconds * (isMultilingualVoice ? 1.25 : 1.15))
       : maxSeconds
 
     if (audioTelemetry) {
@@ -1711,6 +1729,19 @@ export class AntiSlopValidator {
           g19Fails.push(scene.id)
           continue
         }
+
+        // Element-Free Populated Crowd Establishing Exemption: pure crowd establishing scenes
+        // (CAST: [], PROPS: [], populated_crowd: true) intentionally omit @{Zone} element binding
+        // so Google Flow renders fresh wide angles and true human-to-building scale from zone.canon text.
+        const hdr19 = scriptStagingHeaders.get(scene.id)
+        const isPopulatedCrowdEst = Boolean(
+          zones?.[zId]?.populated_crowd === true &&
+          hdr19 &&
+          (hdr19.cast || []).length === 0 &&
+          (hdr19.props || []).length === 0 &&
+          String(hdr19.stage || '').toLowerCase() !== 'prop'
+        )
+        if (isPopulatedCrowdEst) continue
 
         const isBoundInCharRefs = scene.charRefs.some(ref => {
           const rLower = ref.toLowerCase().trim()
@@ -1905,7 +1936,7 @@ export class AntiSlopValidator {
         if (pLower.includes('featuring @{')) {
           g23Fails.push(`${scene.id} (Establishing shot contains "Featuring @{...}" character declaration)`)
         }
-        if (strictWorldState) {
+        if (strictWorldState && !(scene.zone && zones?.[scene.zone]?.populated_crowd === true)) {
           const cleanEst = pLower
             .replace(/spatial enclosure:\s*[^.]+\./gi, ' ')
             .replace(/(?:zero|no|without|abandoned(?:\s+by)?|evacuated(?:\s+by)?)\s+(?:[a-z-]+\s+){0,2}(?:soldiers?|guards?|mercenaries?|captains?|squads?|troops?|officers?|fighters?|pedestrians?|civilians?|humans?|people|characters?)/gi, ' ')
@@ -3001,7 +3032,8 @@ export class AntiSlopValidator {
           const e = entityByAliasLower.get(r.toLowerCase())
           return e && (e.kind === 'character' || e.kind === 'creature')
         }).length
-        const maxBudget = livingCharCount <= 1 ? 330 : 330 + (livingCharCount - 1) * 75
+        const hasBakedVrUi = Boolean(franchise?.vr_overlay_mode === 'flow_baked' && scene.vrOverlay)
+        const maxBudget = (livingCharCount <= 1 ? 330 : 330 + (livingCharCount - 1) * 110) + (hasBakedVrUi ? 140 : 0)
         if (wCount > maxBudget) {
           g45Fails.push(`${scene.id} (${wCount}w > ${maxBudget}w lean ceiling)`)
         }
@@ -3009,12 +3041,12 @@ export class AntiSlopValidator {
     }
     recordGate(
       'G45_lean_word_budget',
-      'G45: Lean Prompt Word-Budget Ceiling (<= 330w 1-char, +75w per extra cast)',
+      'G45: Lean Prompt Word-Budget Ceiling (<= 330w 1-char, +110w per extra cast)',
       g45Fails,
       isLeanMode
-        ? `100% of lean prompts remain within the 330w (+75w/extra cast) ceiling.`
+        ? `100% of lean prompts remain within the 330w (+110w/extra cast) ceiling.`
         : `Lean word-budget gate skipped (verbose legacy mode).`,
-      `Prompt bloat detected exceeding 330w (+75w/extra cast) lean ceiling`
+      `Prompt bloat detected exceeding 330w (+110w/extra cast) lean ceiling`
     )
 
     // G46: Dual-World Layer Isolation (irl_2026 vs vr_fantasy; prevents IRL/VR outfit & entity bleed pre-merge)

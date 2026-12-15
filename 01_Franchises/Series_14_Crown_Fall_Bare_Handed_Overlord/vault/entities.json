@@ -26,14 +26,20 @@
       "attire_damage": {
         "bloodied_trench": "intact right sleeve, crimson-stained torn left trench coat sleeve and bruised knuckles",
         "grazed_trench": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
-        "emperor_battered": "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+        "emperor_battered": "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards",
+        "viaduct_scorched": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "monarch_battered": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+        "siege_battered": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+        "king_battered": "charred torn trench coat lapels, scorched hem, blood-smudged ash-grey henley, split lip, bruised left cheekbone, and battle-scarred cracked ivory-bone fingerless forearm gauntlets"
       }
     },
     "description": "28-year-old F-Rank outer-wall scavenger in Bastion 4 who bonds with the Zero-Throne Crucible and fights strictly bare-handed.",
     "plate": "character_vault/01_Protagonist_Cole_Harker.jpg",
     "episodes": [
       "EP01_The_Broken_Crystal",
-      "EP02_The_Weapon_Trap"
+      "EP02_The_Weapon_Trap",
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
     ]
   },
   "cole_harker_ep02": {
@@ -48,7 +54,7 @@
       "Obsidian-Banded Cole"
     ],
     "dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, calm grounded expression",
-    "combat_silhouette_dna": "lean-muscular 28-year-old man, short messy black hair, left cheekbone scar, dark charcoal trench coat, grey wraps with matte-black cyan-runed knuckle-guards",
+    "combat_silhouette_dna": "lean-muscular man, short messy black hair, left cheekbone scar, dark charcoal canvas scavenger trench coat, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes",
     "dna_prompt_anchor": "@{Obsidian-Banded Cole}, lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists",
     "visual_dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, grey athletic hand-wraps on both forearms topped with identical matte-black obsidian knuckle-guard plates etched with faint cyan hairline runes on both fists, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
     "default_outfit": "ep02_stage2",
@@ -59,14 +65,18 @@
     "state_lexicon": {
       "attire_damage": {
         "grazed_trench": "wearer's own left sleeve intact, shallow scorched tear across wearer's own right trench coat shoulder and scuffed obsidian fist-guards",
-        "emperor_battered": "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+        "emperor_battered": "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards",
+        "viaduct_scorched": "singed trench coat hem, scorched coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed obsidian fist-guards",
+        "monarch_battered": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred obsidian fist-guards"
       }
     },
     "description": "Episode 2+ wardrobe variant of Cole Harker wearing Mina Cho's identical matte-black Runic Obsidian Knuckle-Bands on both fists.",
     "plate": "character_vault/16_Protagonist_Cole_Harker_Knuckle_Bands.jpg",
     "episodes": [
       "EP02_The_Weapon_Trap",
-      "EP03_First_Throne_Down"
+      "EP03_First_Throne_Down",
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
     ]
   },
   "bram_keller": {
@@ -695,6 +705,639 @@
     "plate": "vault/bastion_4_breached_wall_plaza.jpg",
     "episodes": [
       "EP03_First_Throne_Down"
+    ]
+  },
+  "sovereign_gauntleted_cole": {
+    "id": "sovereign_gauntleted_cole",
+    "name": "Sovereign-Gauntleted Cole",
+    "token": "@{Sovereign-Gauntleted Cole}",
+    "flowName": "Sovereign-Gauntleted Cole",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 28,
+    "aliases": [
+      "Sovereign-Gauntleted Cole"
+    ],
+    "dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, calm grounded expression",
+    "combat_silhouette_dna": "lean-muscular 28-year-old man, short messy black hair, left cheekbone scar, dark charcoal trench coat, sleek pale-bone and matte-obsidian open-finger forearm gauntlets with cyan-gold rune channels",
+    "dna_prompt_anchor": "@{Sovereign-Gauntleted Cole}, lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek ivory-bone and matte-obsidian fingerless forearm gauntlets etched with glowing cyan-gold rune channels leaving fingers bare for grip",
+    "visual_dna": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek ivory-bone and matte-obsidian fingerless forearm gauntlets etched with glowing cyan-gold rune channels leaving fingers bare for grip, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "arc3_stage3",
+    "outfits": {
+      "arc3_stage3": "dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek pale-bone and matte-obsidian open-finger forearm gauntlets etched with glowing cyan-gold rune channels leaving fingers bare for grip"
+    },
+    "default_state": {},
+    "state_lexicon": {
+      "attire_damage": {
+        "monarch_battered": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards",
+        "siege_battered": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards",
+        "king_battered": "charred torn trench coat lapels, scorched hem, crimson-smudged ash-grey henley, split lip, bruised left cheekbone, and battle-scarred fissured pale-plated open-finger forearm guards"
+      }
+    },
+    "description": "Episode 5+ wardrobe upgrade of Cole Harker wearing Mina Cho's Sovereign-Bone Fingerless Gauntlets forged from Storm-Cinder Regional Monarch bone plates.",
+    "plate": "character_vault/22_Protagonist_Cole_Harker_Sovereign_Gauntlets.jpg",
+    "episodes": [
+      "EP05_The_Ashen_Market",
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "kaelen_drake": {
+    "id": "kaelen_drake",
+    "name": "Kaelen Drake",
+    "token": "@{Kaelen Drake}",
+    "flowName": "Kaelen Drake",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 26,
+    "aliases": [
+      "Kaelen",
+      "Kaelen Drake",
+      "Drake"
+    ],
+    "dna": "mid-20s lean aristocratic athletic man, swept-back crimson-streaked black hair, cold amber eyes, sharp angular features, haughty poised expression",
+    "combat_silhouette_dna": "mid-20s man, swept-back crimson-streaked black hair, tailored white-and-crimson high-collared Nine-Blade Covenant dueling longcoat with gold filigree cuffs over fitted black combat armor",
+    "dna_prompt_anchor": "@{Kaelen Drake}, mid-20s Nine-Blade Covenant dual-element clan heir, lean aristocratic athletic build, swept-back crimson-streaked black hair, cold amber eyes, sharp angular features, tailored white-and-crimson high-collared Nine-Blade Covenant dueling longcoat with gold filigree cuffs over fitted black combat armor, dark fitted combat trousers, polished armored boots",
+    "visual_dna": "mid-20s Nine-Blade Covenant dual-element clan heir, lean aristocratic athletic build, swept-back crimson-streaked black hair, cold amber eyes, sharp angular features, tailored white-and-crimson high-collared Nine-Blade Covenant dueling longcoat with gold filigree cuffs over fitted black combat armor, dark fitted combat trousers, polished armored boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "tailored white-and-crimson high-collared Nine-Blade Covenant dueling longcoat with gold filigree cuffs over fitted black combat armor, dark fitted combat trousers, polished armored boots"
+    },
+    "default_state": {},
+    "state_lexicon": {
+      "attire_damage": {
+        "duel_scuffed": "singed white coat hem, scorched gold lapel trim, soot-smudged armor chestplate, and split lip"
+      }
+    },
+    "description": "A-Rank Grandmaster (22,500 CP) Nine-Blade Covenant Dual-Element Heir wielding Fire and Lightning through his Tempest-Pyre Longsword.",
+    "plate": "character_vault/23_Antagonist_Kaelen_Drake.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir"
+    ]
+  },
+  "broker_marcus_reed": {
+    "id": "broker_marcus_reed",
+    "name": "Broker Marcus Reed",
+    "token": "@{Broker Marcus Reed}",
+    "flowName": "Broker Marcus Reed",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 52,
+    "aliases": [
+      "Marcus Reed",
+      "Broker Reed",
+      "Broker Marcus Reed"
+    ],
+    "dna": "early-50s sharp-faced lean upright man, receding slicked-back silver-streaked dark hair, wire-rimmed half-moon spectacles, shrewd narrow grey eyes",
+    "combat_silhouette_dna": "early-50s man, silver-streaked hair, wire-rimmed half-moon spectacles, immaculate dark charcoal-and-brass Iron Ledger broker coat with gold lapel chain",
+    "dna_prompt_anchor": "@{Broker Marcus Reed}, early-50s sharp-faced Iron Ledger senior exchange broker, lean upright build, receding slicked-back silver-streaked dark hair, wire-rimmed half-moon spectacles, shrewd narrow grey eyes, immaculate dark charcoal-and-brass Iron Ledger broker coat with heavy gold lapel chain over crisp dark waistcoat, tailored charcoal trousers, polished dark leather shoes",
+    "visual_dna": "early-50s sharp-faced Iron Ledger senior exchange broker, lean upright build, receding slicked-back silver-streaked dark hair, wire-rimmed half-moon spectacles, shrewd narrow grey eyes, immaculate dark charcoal-and-brass Iron Ledger broker coat with heavy gold lapel chain over crisp dark waistcoat, tailored charcoal trousers, polished dark leather shoes, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "immaculate dark charcoal-and-brass Iron Ledger broker coat with heavy gold lapel chain over crisp dark waistcoat, tailored charcoal trousers, polished dark leather shoes"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Senior Iron Ledger Exchange Broker operating Bastion 3's Rift Exchange Hall whose 40%-loss refining monopoly Cole shatters.",
+    "plate": "character_vault/24_Supporting_Broker_Marcus_Reed.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir"
+    ]
+  },
+  "commander_cassian_vane": {
+    "id": "commander_cassian_vane",
+    "name": "Commander Cassian Vane",
+    "token": "@{Commander Cassian Vane}",
+    "flowName": "Commander Cassian Vane",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 42,
+    "aliases": [
+      "Cassian Vane",
+      "Commander Vane",
+      "Commander Cassian Vane"
+    ],
+    "dna": "early-40s tall imposing athletic man, slicked-back platinum-grey hair, pale angular face, faint violet burn scar across right temple, cold piercing eyes",
+    "combat_silhouette_dna": "early-40s tall man, slicked-back platinum-grey hair, right temple violet burn scar, long matte-black armored Ashen Crown warlord greatcoat with crimson-gold lapel clasps and silver-ribbed pauldrons",
+    "dna_prompt_anchor": "@{Commander Cassian Vane}, early-40s ruthless Ashen Crown sector warlord, tall imposing athletic build, slicked-back platinum-grey hair, pale angular face, faint violet burn scar across right temple, cold piercing eyes, long matte-black armored Ashen Crown warlord greatcoat with crimson-gold collar clasps and heavy silver-ribbed steel shoulder pauldrons, black steel gauntlets, dark armored trousers, heavy war boots",
+    "visual_dna": "early-40s ruthless Ashen Crown sector warlord, tall imposing athletic build, slicked-back platinum-grey hair, pale angular face, faint violet burn scar across right temple, cold piercing eyes, long matte-black armored Ashen Crown warlord greatcoat with crimson-gold collar clasps and heavy silver-ribbed steel shoulder pauldrons, black steel gauntlets, dark armored trousers, heavy war boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "long matte-black armored Ashen Crown warlord greatcoat with crimson-gold lapel clasps and heavy silver-ribbed steel shoulder pauldrons, black steel gauntlets, dark armored trousers, heavy war boots"
+    },
+    "default_state": {},
+    "state_lexicon": {
+      "attire_damage": {
+        "warlord_battered": "fractured silver-ribbed pauldrons, scorched matte-black greatcoat hem, torn lapels, and bruised temple"
+      }
+    },
+    "description": "S-Rank Warlord (54,000 CP) running the Ashen Crown tribute pipeline between Bastion 3 and the Regional Monarchs.",
+    "plate": "character_vault/25_Antagonist_Commander_Cassian_Vane.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "ashen_crown_enforcers": {
+    "id": "ashen_crown_enforcers",
+    "name": "Ashen Crown Enforcers",
+    "token": "@{Ashen Crown Enforcers}",
+    "flowName": "Ashen Crown Enforcers",
+    "kind": "character",
+    "isAnimate": true,
+    "aliases": [
+      "Ashen Crown Enforcers",
+      "Enforcers"
+    ],
+    "dna": "small squad of masked men in identical matte-black armored hooded greatcoats, crimson-slit tactical face masks, and dark iron-plated chest rigs",
+    "combat_silhouette_dna": "disciplined Ashen Crown soldiers in identical matte-black armored hooded greatcoats, crimson-slit tactical face masks, dark iron chest rigs",
+    "dna_prompt_anchor": "@{Ashen Crown Enforcers}, small squad of disciplined Ashen Crown mercenary soldiers in identical matte-black armored hooded greatcoats, crimson-slit tactical face masks, and dark iron-plated chest rigs",
+    "visual_dna": "small squad of disciplined Ashen Crown mercenary soldiers in identical matte-black armored hooded greatcoats, crimson-slit tactical face masks, and dark iron-plated chest rigs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "matte-black armored hooded greatcoats, crimson-slit tactical face masks, dark iron-plated chest rigs"
+    },
+    "default_state": {},
+    "state_lexicon": {},
+    "description": "Uniformed Ashen Crown relay guards and vault convoy mercenaries stationed across the Bastion 3 corridor.",
+    "plate": "character_vault/26_Mob_Ashen_Crown_Enforcers.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "storm_cinder_monarch": {
+    "id": "storm_cinder_monarch",
+    "name": "Storm-Cinder Regional Monarch",
+    "token": "@{Storm-Cinder Regional Monarch}",
+    "flowName": "Storm-Cinder Regional Monarch",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Storm-Cinder Regional Monarch",
+      "Storm-Cinder Monarch",
+      "Regional Monarch"
+    ],
+    "dna": "towering 4.5-meter bipedal storm-forged obsidian-and-ivory bone Rift warlord titan, sweeping serrated ivory-white bone crest crowning a horned armored skull with four glowing violet-blue eyes, jagged bone-ribbed volcanic carapace crackling with electric-blue storm arcs and furnace-amber chest vents, tattered dark storm-grey mantle, two massive clawed arms, two heavy digitigrade bone-plated legs",
+    "combat_silhouette_dna": "towering 4.5-meter bipedal ivory-bone and obsidian Rift titan, serrated bone crest, four violet-blue eyes, bone-ribbed volcanic carapace with electric-blue storm arcs, tattered storm-grey mantle, two clawed arms",
+    "dna_prompt_anchor": "@{Storm-Cinder Regional Monarch}, towering 4.5-meter bipedal storm-forged obsidian-and-ivory bone Rift warlord titan, sweeping serrated ivory-white bone crest crowning a horned armored skull with four glowing violet-blue eyes, jagged bone-ribbed volcanic carapace crackling with electric-blue storm arcs and furnace-amber chest vents, tattered dark storm-grey mantle, two massive clawed arms, two heavy digitigrade bone-plated legs",
+    "visual_dna": "towering 4.5-meter bipedal storm-forged obsidian-and-ivory bone Rift warlord titan, sweeping serrated ivory-white bone crest crowning a horned armored skull with four glowing violet-blue eyes, jagged bone-ribbed volcanic carapace crackling with electric-blue storm arcs and furnace-amber chest vents, tattered dark storm-grey mantle, two massive clawed arms, two heavy digitigrade bone-plated legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "negative_guard": "zero human anatomy, zero extra limbs, zero dual weapons, zero wings, zero tails",
+    "description": "Phase 2 Regional Monarch (95,000 CP) whose ivory-bone carapace supplies the plates for Cole's Sovereign-Bone Fingerless Gauntlets.",
+    "plate": "character_vault/27_Creature_Storm_Cinder_Regional_Monarch.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "tempest_pyre_longsword": {
+    "id": "tempest_pyre_longsword",
+    "name": "Tempest-Pyre Longsword",
+    "token": "@{Tempest-Pyre Longsword}",
+    "flowName": "Tempest-Pyre Longsword",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "kaelen_drake",
+    "aliases": [
+      "Tempest-Pyre Longsword",
+      "dual-element saber",
+      "Covenant saber"
+    ],
+    "dna": "single solitary ornate curved dark-obsidian and gold Covenant dueling saber with twin parallel glowing ember-orange and electric-blue elemental fuller channels along the single blade and an intricate brass handguard hilt",
+    "dna_prompt_anchor": "@{Tempest-Pyre Longsword}, single solitary ornate curved dark-obsidian and gold Covenant dueling saber with twin parallel glowing ember-orange and electric-blue elemental fuller channels along the single blade and an intricate brass handguard hilt, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary ornate curved dark-obsidian and gold Covenant dueling saber with twin parallel glowing ember-orange and electric-blue elemental fuller channels along the single blade and an intricate brass handguard hilt, clean neutral light-gray studio background, textless artwork",
+    "description": "Kaelen Drake's Epic A-Rank dual-element Covenant saber channeling Fire and Lightning.",
+    "plate": "character_vault/28_Item_Tempest_Pyre_Longsword.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir"
+    ]
+  },
+  "ashen_sovereign_halberd": {
+    "id": "ashen_sovereign_halberd",
+    "name": "Ashen Sovereign Halberd",
+    "token": "@{Ashen Sovereign Halberd}",
+    "flowName": "Ashen Sovereign Halberd",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "commander_cassian_vane",
+    "aliases": [
+      "Ashen Sovereign Halberd",
+      "war halberd",
+      "Ashen halberd"
+    ],
+    "dna": "single solitary long dark-steel war halberd with a sweeping crescent axe head, tapered iron spear tip, and a fissured crimson-violet crystal core socketed below the collar on a matte-black iron shaft",
+    "dna_prompt_anchor": "@{Ashen Sovereign Halberd}, single solitary long dark-steel war halberd with a sweeping crescent axe head, tapered iron spear tip, and a fissured crimson-violet crystal core socketed below the collar on a matte-black iron shaft, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary long dark-steel war halberd with a sweeping crescent axe head, tapered iron spear tip, and a fissured crimson-violet crystal core socketed below the collar on a matte-black iron shaft, clean neutral light-gray studio background, textless artwork",
+    "description": "Commander Cassian Vane's Epic S-Rank Ashen Crown war halberd.",
+    "plate": "character_vault/29_Item_Ashen_Sovereign_Halberd.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "thunder_cleaver_bone_glaive": {
+    "id": "thunder_cleaver_bone_glaive",
+    "name": "Thunder-Cleaver Bone Glaive",
+    "token": "@{Thunder-Cleaver Bone Glaive}",
+    "flowName": "Thunder-Cleaver Bone Glaive",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "storm_cinder_monarch",
+    "aliases": [
+      "Thunder-Cleaver Bone Glaive",
+      "bone glaive",
+      "storm glaive"
+    ],
+    "dna": "single solitary colossal jagged ivory-bone and dark-obsidian war glaive with crackling electric-blue storm runes along its broad hooked blade and heavy bone-spined shaft",
+    "dna_prompt_anchor": "@{Thunder-Cleaver Bone Glaive}, single solitary colossal jagged ivory-bone and dark-obsidian war glaive with crackling electric-blue storm runes along its broad hooked blade and heavy bone-spined shaft, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary colossal jagged ivory-bone and dark-obsidian war glaive with crackling electric-blue storm runes along its broad hooked blade and heavy bone-spined shaft, clean neutral light-gray studio background, textless artwork",
+    "description": "The Storm-Cinder Regional Monarch's massive bone-and-obsidian storm glaive wielded single-handedly in its right claw.",
+    "plate": "character_vault/30_Item_Thunder_Cleaver_Bone_Glaive.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "sovereign_bone_fingerless_gauntlets": {
+    "id": "sovereign_bone_fingerless_gauntlets",
+    "name": "Sovereign-Bone Fingerless Gauntlets",
+    "token": "@{Sovereign-Bone Fingerless Gauntlets}",
+    "flowName": "Sovereign-Bone Fingerless Gauntlets",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "sovereign_gauntleted_cole",
+    "aliases": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "sovereign gauntlets",
+      "ivory-bone gauntlets"
+    ],
+    "dna": "single solitary sleek fingerless forearm gauntlet and knuckle-guard crafted from layered ivory Monarch bone and matte-black obsidian etched with glowing cyan-gold rune seams, leaving fingers open and bare",
+    "scene_anchor": "matched symmetrical pair of sleek open-finger pale-bone and matte-obsidian forearm gauntlets etched with glowing cyan-gold rune seams worn on BOTH left and right forearms, leaving all ten fingers open",
+    "dna_prompt_anchor": "@{Sovereign-Bone Fingerless Gauntlets}, single solitary sleek fingerless forearm gauntlet and knuckle-guard crafted from layered ivory Monarch bone and matte-black obsidian etched with glowing cyan-gold rune seams, leaving fingers open and bare, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary sleek fingerless forearm gauntlet and knuckle-guard crafted from layered ivory Monarch bone and matte-black obsidian etched with glowing cyan-gold rune seams, leaving fingers open and bare, clean neutral light-gray studio background, textless artwork",
+    "description": "Epic-to-Legendary ivory-bone and obsidian fingerless forearm vambraces forged by Mina Cho from Storm-Cinder Regional Monarch bone plates.",
+    "plate": "character_vault/31_Item_Sovereign_Bone_Fingerless_Gauntlets.jpg",
+    "episodes": [
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "ashen_tribute_manifest": {
+    "id": "ashen_tribute_manifest",
+    "name": "Ashen Tribute Manifest",
+    "token": "@{Ashen Tribute Manifest}",
+    "flowName": "Ashen Tribute Manifest",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "cole_harker_ep02",
+    "aliases": [
+      "Ashen Tribute Manifest",
+      "tribute manifest",
+      "encrypted slate"
+    ],
+    "dna": "single solitary battered matte-black armored hexagonal metal data-slate stamped with an inverted seven-point crimson crown emblem and a glowing red-amber encrypted lattice screen",
+    "dna_prompt_anchor": "@{Ashen Tribute Manifest}, single solitary battered matte-black armored hexagonal metal data-slate stamped with an inverted seven-point crimson crown emblem and a glowing red-amber encrypted lattice screen, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary battered matte-black armored hexagonal metal data-slate stamped with an inverted seven-point crimson crown emblem and a glowing red-amber encrypted lattice screen, clean neutral light-gray studio background, textless artwork",
+    "description": "Encrypted Ashen Crown convoy ledger recovered from the Ashen Ridge Relay Outpost detailing Bastion 3 tribute shipments.",
+    "plate": "character_vault/32_Item_Ashen_Tribute_Manifest.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "zero_throne_crucible_sovereign_arena": {
+    "id": "zero_throne_crucible_sovereign_arena",
+    "name": "Zero-Throne Crucible — Sovereign Arena",
+    "token": "@{Zero-Throne Crucible — Sovereign Arena}",
+    "flowName": "Zero-Throne Crucible — Sovereign Arena",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "colossal reflective obsidian amphitheater ringed by broken floating basalt monoliths and gold circuit arcs in a dark void",
+    "dna": "colossal pitch-black reflective obsidian amphitheater floor ringed by fractured floating basalt throne-monoliths and glowing pale-gold geometric circuit arcs suspended in a starless dark void",
+    "dna_prompt_anchor": "@{Zero-Throne Crucible — Sovereign Arena}, colossal pitch-black reflective obsidian amphitheater floor ringed by fractured floating basalt throne-monoliths and glowing pale-gold geometric circuit arcs suspended in a starless dark void, textless artwork",
+    "visual_dna": "colossal pitch-black reflective obsidian amphitheater floor ringed by fractured floating basalt throne-monoliths and glowing pale-gold geometric circuit arcs suspended in a starless dark void, textless artwork",
+    "description": "Upgraded Lv. 3 Zero-Throne Crucible Mindscape unlocking Skill Fusion, 50 Inventory slots, and 100% Pure Shard Auto-Refine.",
+    "plate": "vault/zero_throne_crucible_sovereign_arena.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "ashen_ridge_relay_outpost": {
+    "id": "ashen_ridge_relay_outpost",
+    "name": "Ashen Ridge Relay Outpost",
+    "token": "@{Ashen Ridge Relay Outpost}",
+    "flowName": "Ashen Ridge Relay Outpost",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "ruined concrete communications bunker on a scorched basalt ridge with cracked radar arrays and crimson-violet relay mast",
+    "dna": "ruined reinforced-concrete communications bunker carved into a scorched basalt ridge with cracked steel radar dishes, charred supply crates, and a pulsing crimson-violet cipher relay mast beneath a crimson Rift sky",
+    "dna_prompt_anchor": "@{Ashen Ridge Relay Outpost}, ruined reinforced-concrete communications bunker carved into a scorched basalt ridge with cracked steel radar dishes, charred supply crates, and a pulsing crimson-violet cipher relay mast beneath a crimson Rift sky, textless artwork",
+    "visual_dna": "ruined reinforced-concrete communications bunker carved into a scorched basalt ridge with cracked steel radar dishes, charred supply crates, and a pulsing crimson-violet cipher relay mast beneath a crimson Rift sky, textless artwork",
+    "description": "Hidden Ashen Crown communications bunker between Bastion 4 and Bastion 3 where Cole intercepts the traitor relay squad.",
+    "plate": "vault/ashen_ridge_relay_outpost.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir"
+    ]
+  },
+  "bastion_3_rift_exchange_hall": {
+    "id": "bastion_3_rift_exchange_hall",
+    "name": "Bastion 3 — Rift Exchange Hall",
+    "token": "@{Bastion 3 — Rift Exchange Hall}",
+    "flowName": "Bastion 3 — Rift Exchange Hall",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "armored industrial trading floor with iron core-refining counters, cyan shard scales, steel catwalks, and dark market boards",
+    "dna": "cavernous armored industrial cross-Bastion trading floor with heavy iron core-refining counters, glowing cyan shard-weighing scales, elevated steel observation catwalks, and giant wall-mounted geometric ticker displays under harsh concrete hall floodlights",
+    "dna_prompt_anchor": "@{Bastion 3 — Rift Exchange Hall}, cavernous armored industrial cross-Bastion trading floor with heavy iron core-refining counters, glowing cyan shard-weighing scales, elevated steel observation catwalks, and giant wall-mounted geometric ticker displays under harsh concrete hall floodlights, textless artwork",
+    "visual_dna": "cavernous armored industrial cross-Bastion trading floor with heavy iron core-refining counters, glowing cyan shard-weighing scales, elevated steel observation catwalks, and giant wall-mounted geometric ticker displays under harsh concrete hall floodlights, textless artwork",
+    "description": "Bastion 3's Iron Ledger core-refining trading floor where Cole crashes the 40%-loss Mana Shard refining monopoly.",
+    "plate": "vault/bastion_3_rift_exchange_hall.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir"
+    ]
+  },
+  "bastion_3_rail_viaduct": {
+    "id": "bastion_3_rail_viaduct",
+    "name": "Bastion 3 — Rift Rail Viaduct",
+    "token": "@{Bastion 3 — Rift Rail Viaduct}",
+    "flowName": "Bastion 3 — Rift Rail Viaduct",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "elevated shattered steel freight railway bridge with rusted signal gantries and toppled railcars under a crimson Rift sky",
+    "dna": "elevated shattered steel-and-concrete armored freight railway viaduct spanning an ash-choked wasteland canyon, lined with rusted overhead signal gantries and derailed steel freight cars beneath a crimson Rift sky",
+    "dna_prompt_anchor": "@{Bastion 3 — Rift Rail Viaduct}, elevated shattered steel-and-concrete armored freight railway viaduct spanning an ash-choked wasteland canyon, lined with rusted overhead signal gantries and derailed steel freight cars beneath a crimson Rift sky, textless artwork",
+    "visual_dna": "elevated shattered steel-and-concrete armored freight railway viaduct spanning an ash-choked wasteland canyon, lined with rusted overhead signal gantries and derailed steel freight cars beneath a crimson Rift sky, textless artwork",
+    "description": "Elevated armored freight viaduct outside Bastion 3 where Cole duels Dual-Element Heir Kaelen Drake.",
+    "plate": "vault/bastion_3_rail_viaduct.jpg",
+    "episodes": [
+      "EP04_The_Dual_Element_Heir",
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "cinder_basin_quarry": {
+    "id": "cinder_basin_quarry",
+    "name": "Cinder-Basin Rift Quarry",
+    "token": "@{Cinder-Basin Rift Quarry}",
+    "flowName": "Cinder-Basin Rift Quarry",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "terraced opencast basalt mining crater with glowing magma vents, rusted excavator cranes, and obsidian pillars under crimson sky",
+    "dna": "vast terraced opencast basalt mining crater choked with glowing orange magma vents, towering rusted steel excavator cranes, and jagged obsidian ore pillars beneath a bruised crimson Rift sky",
+    "dna_prompt_anchor": "@{Cinder-Basin Rift Quarry}, vast terraced opencast basalt mining crater choked with glowing orange magma vents, towering rusted steel excavator cranes, and jagged obsidian ore pillars beneath a bruised crimson Rift sky, textless artwork",
+    "visual_dna": "vast terraced opencast basalt mining crater choked with glowing orange magma vents, towering rusted steel excavator cranes, and jagged obsidian ore pillars beneath a bruised crimson Rift sky, textless artwork",
+    "description": "Terraced volcanic basalt quarry where Cole hunts and crushes the Storm-Cinder Regional Monarch bare-handed.",
+    "plate": "vault/cinder_basin_quarry.jpg",
+    "episodes": [
+      "EP05_The_Ashen_Market"
+    ]
+  },
+  "bastion_3_ashen_vault_dock": {
+    "id": "bastion_3_ashen_vault_dock",
+    "name": "Bastion 3 — Ashen Vault Dock",
+    "token": "@{Bastion 3 — Ashen Vault Dock}",
+    "flowName": "Bastion 3 — Ashen Vault Dock",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "fortified underground concrete loading dock with armored steel cargo vaults, heavy chains, sealed blast doors, and harsh floodlights",
+    "dna": "cavernous fortified underground concrete loading terminal beneath Bastion 3's inner wall, lined with riveted steel cargo vaults, hanging iron crane chains, sealed blast doors, and harsh overhead industrial floodlights",
+    "dna_prompt_anchor": "@{Bastion 3 — Ashen Vault Dock}, cavernous fortified underground concrete loading terminal beneath Bastion 3's inner wall, lined with riveted steel cargo vaults, hanging iron crane chains, sealed blast doors, and harsh overhead industrial floodlights, textless artwork",
+    "visual_dna": "cavernous fortified underground concrete loading terminal beneath Bastion 3's inner wall, lined with riveted steel cargo vaults, hanging iron crane chains, sealed blast doors, and harsh overhead industrial floodlights, textless artwork",
+    "description": "Underground Bastion 3 smuggling dock where Commander Cassian Vane stages illegal Ashen Crown tribute shipments.",
+    "plate": "vault/bastion_3_ashen_vault_dock.jpg",
+    "episodes": [
+      "EP05_The_Ashen_Market",
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "high_regent_malrik_thorne": {
+    "id": "high_regent_malrik_thorne",
+    "name": "High Regent Malrik Thorne",
+    "token": "@{High Regent Malrik Thorne}",
+    "flowName": "High Regent Malrik Thorne",
+    "kind": "character",
+    "isAnimate": true,
+    "age": 51,
+    "aliases": [
+      "Malrik Thorne",
+      "High Regent Thorne",
+      "Regent Thorne",
+      "High Regent Malrik Thorne"
+    ],
+    "dna": "early-50s tall broad iron-framed man, long slicked-back charcoal-white hair, stern scarred cheekbones, cold crimson-flecked grey eyes, austere ruthless expression",
+    "combat_silhouette_dna": "early-50s tall broad man, long slicked-back charcoal-white hair, heavy charcoal-and-crimson Ashen Crown regent war-mantle over segmented dark obsidian-steel battle cuirass and greaves with seven-point crimson crown pauldrons",
+    "dna_prompt_anchor": "@{High Regent Malrik Thorne}, early-50s commanding austere Ashen Crown King-tier patron, tall broad iron-framed build, long slicked-back charcoal-white hair, stern scarred cheekbones, cold crimson-flecked grey eyes, heavy charcoal-and-crimson Ashen Crown regent war-mantle over segmented dark obsidian-steel battle cuirass and greaves with seven-point crimson crown shoulder pauldrons, armored obsidian gauntlets, dark reinforced war trousers, heavy armored boots",
+    "visual_dna": "early-50s commanding austere Ashen Crown King-tier patron, tall broad iron-framed build, long slicked-back charcoal-white hair, stern scarred cheekbones, cold crimson-flecked grey eyes, heavy charcoal-and-crimson Ashen Crown regent war-mantle over segmented dark obsidian-steel battle cuirass and greaves with seven-point crimson crown shoulder pauldrons, armored obsidian gauntlets, dark reinforced war trousers, heavy armored boots, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "default_outfit": "default",
+    "outfits": {
+      "default": "heavy charcoal-and-crimson Ashen Crown regent war-mantle over segmented dark obsidian-steel battle cuirass and greaves with seven-point crimson crown shoulder pauldrons, armored obsidian gauntlets, dark reinforced war trousers, heavy armored boots"
+    },
+    "default_state": {},
+    "state_lexicon": {
+      "attire_damage": {
+        "regent_shattered": "shattered seven-point crimson shoulder pauldrons, caved obsidian-steel breastplate, torn charcoal-and-crimson regent war-mantle, and bruised crimson-smudged cheekbone"
+      }
+    },
+    "description": "Ashen Crown King-tier (Calamity, 185,000 CP) secret human patron orchestrating the Bastion 3 purge and wielding a tribute Crown Shard socketed in his greatsword.",
+    "plate": "character_vault/33_Antagonist_High_Regent_Malrik_Thorne.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "frost_vein_monarch": {
+    "id": "frost_vein_monarch",
+    "name": "Frost-Vein Regional Monarch",
+    "token": "@{Frost-Vein Regional Monarch}",
+    "flowName": "Frost-Vein Regional Monarch",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Frost-Vein Regional Monarch",
+      "Frost-Vein Monarch",
+      "Frost-Vein"
+    ],
+    "dna": "towering 4.5-meter bipedal glacial-obsidian and pale-ice Rift warlord titan, sweeping jagged translucent cyan-ice antler crest crowning an armored frost-bitten skull with glowing pale-cyan eyes, cracked slate-black carapace laced with freezing blue rime veins, tattered frost-stiffened dark war mantle, two massive clawed arms, two heavy digitigrade armored legs",
+    "combat_silhouette_dna": "towering 4.5-meter bipedal glacial-obsidian Rift titan, jagged cyan-ice antler crest, pale-cyan eyes, slate-black carapace veined with freezing blue rime, tattered dark mantle, two clawed arms",
+    "dna_prompt_anchor": "@{Frost-Vein Regional Monarch}, towering 4.5-meter bipedal glacial-obsidian and pale-ice Rift warlord titan, sweeping jagged translucent cyan-ice antler crest crowning an armored frost-bitten skull with glowing pale-cyan eyes, cracked slate-black carapace laced with freezing blue rime veins, tattered frost-stiffened dark war mantle, two massive clawed arms, two heavy digitigrade armored legs",
+    "visual_dna": "towering 4.5-meter bipedal glacial-obsidian and pale-ice Rift warlord titan, sweeping jagged translucent cyan-ice antler crest crowning an armored frost-bitten skull with glowing pale-cyan eyes, cracked slate-black carapace laced with freezing blue rime veins, tattered frost-stiffened dark war mantle, two massive clawed arms, two heavy digitigrade armored legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "negative_guard": "zero human anatomy, zero extra limbs, zero dual weapons, zero wings, zero tails",
+    "description": "Phase 2 Twin Regional Monarch (112,000 CP) leading the glacial assault on Bastion 3's Outer Siege Causeway.",
+    "plate": "character_vault/34_Creature_Frost_Vein_Regional_Monarch.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "iron_maw_monarch": {
+    "id": "iron_maw_monarch",
+    "name": "Iron-Maw Regional Monarch",
+    "token": "@{Iron-Maw Regional Monarch}",
+    "flowName": "Iron-Maw Regional Monarch",
+    "kind": "creature",
+    "isAnimate": true,
+    "aliases": [
+      "Iron-Maw Regional Monarch",
+      "Iron-Maw Monarch",
+      "Iron-Maw"
+    ],
+    "dna": "towering 4.8-meter bipedal slag-iron and volcanic-basalt Rift juggernaut titan, broad flat riveted iron jaw-helm skull with furnace-red visor slits, thick jagged obsidian-iron torso plates venting molten orange steam, heavy chain-draped iron shoulder guards, two massive armored clawed arms, two pillar-thick digitigrade iron-plated legs",
+    "combat_silhouette_dna": "towering 4.8-meter bipedal slag-iron Rift juggernaut titan, broad riveted iron jaw-helm with furnace-red slits, thick obsidian-iron torso plates venting molten steam, two massive clawed arms",
+    "dna_prompt_anchor": "@{Iron-Maw Regional Monarch}, towering 4.8-meter bipedal slag-iron and volcanic-basalt Rift juggernaut titan, broad flat riveted iron jaw-helm skull with furnace-red visor slits, thick jagged obsidian-iron torso plates venting molten orange steam, heavy chain-draped iron shoulder guards, two massive armored clawed arms, two pillar-thick digitigrade iron-plated legs",
+    "visual_dna": "towering 4.8-meter bipedal slag-iron and volcanic-basalt Rift juggernaut titan, broad flat riveted iron jaw-helm skull with furnace-red visor slits, thick jagged obsidian-iron torso plates venting molten orange steam, heavy chain-draped iron shoulder guards, two massive armored clawed arms, two pillar-thick digitigrade iron-plated legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "negative_guard": "zero human anatomy, zero extra limbs, zero dual weapons, zero wings, zero tails",
+    "description": "Phase 2 Twin Regional Monarch (125,000 CP) slag-iron juggernaut that shatters Bastion 3's causeway into a sunken crater.",
+    "plate": "character_vault/35_Creature_Iron_Maw_Regional_Monarch.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "ashen_dominion_greatsword": {
+    "id": "ashen_dominion_greatsword",
+    "name": "Ashen Dominion Greatsword",
+    "token": "@{Ashen Dominion Greatsword}",
+    "flowName": "Ashen Dominion Greatsword",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "high_regent_malrik_thorne",
+    "aliases": [
+      "Ashen Dominion Greatsword",
+      "dominion greatsword",
+      "regent greatsword"
+    ],
+    "dna": "single solitary colossal dark-obsidian steel King-tier greatsword with a broad jagged single-pointed blade laced with glowing ash-crimson rune channels and a heavy seven-point dark iron crossguard housing a palm-sized glowing crimson-gold triangular crystal shard in its center socket",
+    "dna_prompt_anchor": "@{Ashen Dominion Greatsword}, single solitary colossal dark-obsidian steel King-tier greatsword with a broad jagged single-pointed blade laced with glowing ash-crimson rune channels and a heavy seven-point dark iron crossguard housing a palm-sized glowing crimson-gold triangular crystal shard in its center socket, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary colossal dark-obsidian steel King-tier greatsword with a broad jagged single-pointed blade laced with glowing ash-crimson rune channels and a heavy seven-point dark iron crossguard housing a palm-sized glowing crimson-gold triangular crystal shard in its center socket, clean neutral light-gray studio background, textless artwork",
+    "description": "High Regent Malrik Thorne's Legendary King-tier greatsword powered by a tribute Mythic Crown Shard socketed inside its seven-point crossguard.",
+    "plate": "character_vault/36_Item_Ashen_Dominion_Greatsword.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "glacial_cleaver_war_axe": {
+    "id": "glacial_cleaver_war_axe",
+    "name": "Glacial-Cleaver War Axe",
+    "token": "@{Glacial-Cleaver War Axe}",
+    "flowName": "Glacial-Cleaver War Axe",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "frost_vein_monarch",
+    "aliases": [
+      "Glacial-Cleaver War Axe",
+      "glacial war axe",
+      "frost war axe"
+    ],
+    "dna": "single solitary massive jagged translucent cyan-ice and dark slate-obsidian battle axe with a sweeping frost-serrated crescent head and frost-veined obsidian haft",
+    "dna_prompt_anchor": "@{Glacial-Cleaver War Axe}, single solitary massive jagged translucent cyan-ice and dark slate-obsidian battle axe with a sweeping frost-serrated crescent head and frost-veined obsidian haft, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary massive jagged translucent cyan-ice and dark slate-obsidian battle axe with a sweeping frost-serrated crescent head and frost-veined obsidian haft, clean neutral light-gray studio background, textless artwork",
+    "description": "The Frost-Vein Regional Monarch's colossal glacial war axe wielded single-handedly in its right claw.",
+    "plate": "character_vault/37_Item_Glacial_Cleaver_War_Axe.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "molten_core_siege_hammer": {
+    "id": "molten_core_siege_hammer",
+    "name": "Molten-Core Siege Hammer",
+    "token": "@{Molten-Core Siege Hammer}",
+    "flowName": "Molten-Core Siege Hammer",
+    "kind": "item",
+    "isAnimate": false,
+    "placement": "handheld",
+    "owner": "iron_maw_monarch",
+    "aliases": [
+      "Molten-Core Siege Hammer",
+      "siege hammer",
+      "molten hammer"
+    ],
+    "dna": "single solitary colossal square-headed slag-iron and volcanic-basalt warhammer vented with glowing molten-orange furnace cracks across its heavy striking block on a thick riveted black iron shaft",
+    "dna_prompt_anchor": "@{Molten-Core Siege Hammer}, single solitary colossal square-headed slag-iron and volcanic-basalt warhammer vented with glowing molten-orange furnace cracks across its heavy striking block on a thick riveted black iron shaft, clean neutral light-gray studio background, textless artwork",
+    "visual_dna": "single solitary colossal square-headed slag-iron and volcanic-basalt warhammer vented with glowing molten-orange furnace cracks across its heavy striking block on a thick riveted black iron shaft, clean neutral light-gray studio background, textless artwork",
+    "description": "The Iron-Maw Regional Monarch's gravity-heavy molten slag siege warhammer wielded single-handedly in its right claw.",
+    "plate": "character_vault/38_Item_Molten_Core_Siege_Hammer.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "bastion_3_outer_siege_causeway": {
+    "id": "bastion_3_outer_siege_causeway",
+    "name": "Bastion 3 — Outer Siege Causeway",
+    "token": "@{Bastion 3 — Outer Siege Causeway}",
+    "flowName": "Bastion 3 — Outer Siege Causeway",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "cracked concrete outer causeway flood-trench with shattered bastion dome pylons and rusted blast barriers under a crimson Rift sky",
+    "dna": "wide cracked reinforced-concrete outer siege causeway and recessed flood-trench flanked by fractured steel dome-shield pylons, tilted blast barriers, and smoking rubble outside Bastion 3's towering outer wall beneath a crimson Rift sky",
+    "dna_prompt_anchor": "@{Bastion 3 — Outer Siege Causeway}, wide cracked reinforced-concrete outer siege causeway and recessed flood-trench flanked by fractured steel dome-shield pylons, tilted blast barriers, and smoking rubble outside Bastion 3's towering outer wall beneath a crimson Rift sky, textless artwork",
+    "visual_dna": "wide cracked reinforced-concrete outer siege causeway and recessed flood-trench flanked by fractured steel dome-shield pylons, tilted blast barriers, and smoking rubble outside Bastion 3's towering outer wall beneath a crimson Rift sky, textless artwork",
+    "description": "Outer defensive causeway and concrete flood-trench outside Bastion 3 where Cole intercepts the Frost-Vein Regional Monarch.",
+    "plate": "vault/bastion_3_outer_siege_causeway.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "bastion_3_sunken_breach_crater": {
+    "id": "bastion_3_sunken_breach_crater",
+    "name": "Bastion 3 — Sunken Breach Crater",
+    "token": "@{Bastion 3 — Sunken Breach Crater}",
+    "flowName": "Bastion 3 — Sunken Breach Crater",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "deep collapsed concrete-and-basalt breach crater strewn with twisted rebar, glowing slag fissures, and overhead rim floodlights",
+    "dna": "deep collapsed concrete-and-basalt siege crater ringed by jagged cliff-like highway slabs, twisted steel rebar, glowing molten slag puddles, and steep perimeter embankments under harsh crimson Rift sky clouds",
+    "dna_prompt_anchor": "@{Bastion 3 — Sunken Breach Crater}, deep collapsed concrete-and-basalt siege crater ringed by jagged cliff-like highway slabs, twisted steel rebar, glowing molten slag puddles, and steep perimeter embankments under harsh crimson Rift sky clouds, textless artwork",
+    "visual_dna": "deep collapsed concrete-and-basalt siege crater ringed by jagged cliff-like highway slabs, twisted steel rebar, glowing molten slag puddles, and steep perimeter embankments under harsh crimson Rift sky clouds, textless artwork",
+    "description": "Collapsed subterranean breach pit beneath Bastion 3's causeway where Cole achieves Core-Forging and destroys the Iron-Maw Regional Monarch.",
+    "plate": "vault/bastion_3_sunken_breach_crater.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "bastion_3_ruined_perimeter_bridge": {
+    "id": "bastion_3_ruined_perimeter_bridge",
+    "name": "Bastion 3 — Ruined Perimeter Bridge",
+    "token": "@{Bastion 3 — Ruined Perimeter Bridge}",
+    "flowName": "Bastion 3 — Ruined Perimeter Bridge",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "elevated scarred armored steel perimeter overpass bridge with broken command parapets and sparking relay towers under a tearing crimson sky",
+    "dna": "elevated scarred armored-steel perimeter command bridge spanning Bastion 3's outer bastion ramparts with fractured concrete parapets, sparking red communications pylons, and open horizon view of a tearing crimson Rift sky",
+    "dna_prompt_anchor": "@{Bastion 3 — Ruined Perimeter Bridge}, elevated scarred armored-steel perimeter command bridge spanning Bastion 3's outer bastion ramparts with fractured concrete parapets, sparking red communications pylons, and open horizon view of a tearing crimson Rift sky, textless artwork",
+    "visual_dna": "elevated scarred armored-steel perimeter command bridge spanning Bastion 3's outer bastion ramparts with fractured concrete parapets, sparking red communications pylons, and open horizon view of a tearing crimson Rift sky, textless artwork",
+    "description": "High armored perimeter command overpass where Cole battles High Regent Malrik Thorne and witnesses the Day 360 Phase 3 Barrier Drop.",
+    "plate": "vault/bastion_3_ruined_perimeter_bridge.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
+    ]
+  },
+  "zero_throne_crucible_astral_colosseum": {
+    "id": "zero_throne_crucible_astral_colosseum",
+    "name": "Zero-Throne Crucible — Astral Colosseum",
+    "token": "@{Zero-Throne Crucible — Astral Colosseum}",
+    "flowName": "Zero-Throne Crucible — Astral Colosseum",
+    "kind": "location",
+    "isAnimate": false,
+    "placement": "stationary",
+    "scene_anchor": "colossal reflective obsidian colosseum ringed by tiered starlight-rimmed basalt arches and suspended cyan-gold astral rings in a dark void",
+    "dna": "colossal pitch-black reflective obsidian colosseum floor surrounded by soaring tiered basalt arches laced with pale starlight seams, floating cyan-gold astral meridian rings, and drifting luminescent dust motes in a boundless cosmic void",
+    "dna_prompt_anchor": "@{Zero-Throne Crucible — Astral Colosseum}, colossal pitch-black reflective obsidian colosseum floor surrounded by soaring tiered basalt arches laced with pale starlight seams, floating cyan-gold astral meridian rings, and drifting luminescent dust motes in a boundless cosmic void, textless artwork",
+    "visual_dna": "colossal pitch-black reflective obsidian colosseum floor surrounded by soaring tiered basalt arches laced with pale starlight seams, floating cyan-gold astral meridian rings, and drifting luminescent dust motes in a boundless cosmic void, textless artwork",
+    "description": "Upgraded Lv. 4 Zero-Throne Crucible Mindscape unlocked with 5 Crown Shards, enabling Phantom Echo double-impact afterimages and 15-30s Emperor downloads.",
+    "plate": "vault/zero_throne_crucible_astral_colosseum.jpg",
+    "episodes": [
+      "EP06_Five_Shards_and_the_Fallen_Crown"
     ]
   }
 }

@@ -1,0 +1,537 @@
+[
+  {
+    "id": "IMG_145",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Drained right after Solar Quake, the giant shudders heavily at one thousand twenty health across flagstones!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_146",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Its heavy golden chest armor plates hiss wide apart to draw a two-second solar recharge breath!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_147",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOSS HP: 1,020/5,400 | SOLAR RECHARGE: 2.0S WINDOW!",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Blazing cyan-and-gold furnace fire shines completely exposed inside its chest for two priceless critical seconds!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_148",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Two-second solar recharge opening! Furnace wide open—and three intact crystal spires frame that boss!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_149",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Measuring the exact geometric bounce across three towering cyan spires, Grant drops his sights downward fast!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_150",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Anchoring Shot hums back online—Grant braces his scorched shoulder and sights straight onto its crystal ankle!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_151",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "One smooth breath—Grant shifts his weight forward to pin the boss wide open right here!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_152",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant fires barrel one Anchoring Shot Rank Two, slamming gem-charged cyan chains into its crystal ankle!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_153",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ANCHORING SHOT II! -210 | BOSS HP: 810/5,400 | MP 105/128",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Two hundred ten resonant damage locks the colossus dead at eight ten with chest wide open!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_154",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Ricochet blinks ready right on cue—Grant swings barrel two sharply sideways away from the giant!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_155",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "He aims straight at the first tall intact cyan crystal spire glowing beside the left wall!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_156",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "One spire, two spires, three spires—every angled crystal face lines up straight toward the furnace!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_157",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant fires Ricochet Shot Rank Two, banking a blazing bolt across all three intact cyan spires!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_158",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "3-SPIRE CRITICAL HIT! -540 | BOSS HP: 270/5,400 | MP 99/128",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Forty-five percent triple-bounce plus gem power detonates inside the core for five hundred forty critical damage!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_159",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Deep molten cracks rip across its golden torso at two seventy health while glowing shards scatter!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_160",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BOSS HP: 270/5,400 | BARRELS: 0/2 | MP 99/128",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Five forty triple-bounce critical! Only two seventy health left—reload fast before those plates close!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_161",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Breaking free from fading chains, the fractured giant strains violently to drag its chest plates shut!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_162",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Charging underneath its looming shadow, Grant snaps his glowing breech shut—both barrels fresh again!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_163",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Spread Shot lights up right on time as scorched Grant slides straight into point-blank range!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_164",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Rising fast from his slide, he rams both gem-charged barrels upward straight at the narrowing seam!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_165",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant fires barrel one Spread Shot Rank Three point blank straight across the shattering furnace core!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_166",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SPREAD SHOT III! -210 | BOSS HP: 60/5,400 | MP 95/128",
+    "visual_literal": "@{Sunforge Colossus} in amberbrook crystal cavern.",
+    "narrative_sync": "Two hundred ten resonant damage tears its furnace wide apart—leaving the giant hanging at sixty health!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_167",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Standing steady at seventy-four health, Grant sights barrel two dead center into the blazing core crack!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  },
+  {
+    "id": "IMG_168",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Sunforge Colossus",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "CRITICAL HIT! -290 | BOSS HP: 0/5,400 — DEFEATED! | MP 94/128",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Point-blank Basic Shot punches straight through for two ninety critical—zero health, one hundred percent solo kill!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, singed and torn left shoulder seam and scorched dust across cobalt-blue scout coat hem"
+    ]
+  }
+]

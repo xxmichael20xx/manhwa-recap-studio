@@ -1,0 +1,263 @@
+{
+  "episodeId": "EP27_The_Twin_Archive_Wardens_and_The_Starfall_Counter_Signal",
+  "franchiseId": "Series_04_The_Billion_Year_Sovereign",
+  "generatedAt": "2026-12-10T07:00:11.037Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "daylight-white",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "lu_chen": "clean signature standard attire",
+    "mu_liuli": "24-year-old sleek poised female cultivator from the Azure Tide World, slender agile build, waist-length deep-indigo hair tied in a high half-up ponytail with a thin silver water-crest pin, sharp cerulean eyes, calm composed expression, sleeveless fitted deep-azure high-collared martial tunic with pale seafoam-cyan trim, long flowing sheer azure water-silk forearm sleeves, pleated dark-navy split martial skirt over fitted black combat leggings, dark-blue soft-soled martial boots",
+    "zhan_kuo": "28-year-old towering broad-shouldered male body-refining cultivator from the Iron Bone World, heavy muscular frame, short spiky charcoal-black hair, thick brow ridge, amber-gold eyes, fierce confident grin, faint metallic bronze-iron sheen along forearms, sleeveless dark-iron reinforced martial vest with riveted gunmetal shoulder plates, bare muscular arms wrapped in charcoal cloth wrist bindings, heavy slate-grey combat trousers tucked into iron-toed black leather boots",
+    "ye_xingchen": "clean signature standard attire",
+    "marshal_lei_gang": "clean signature standard attire",
+    "wang_bao": "clean signature standard attire",
+    "jiang_qingxue": "clean signature standard attire",
+    "han_feng": "clean signature standard attire",
+    "grandmaster_shen": "clean signature standard attire",
+    "archive_warden_bai_jing": "34-year-old tall austere East Asian male archive warden, lean upright build, sharp narrow cheekbones, short side-parted snow-silver hair, cold pale-silver eyes with crisp concentric white halo rings, composed emotionless expression, tailored pearl-white high-collared Tribunal archive long-coat with crisp brushed-silver vertical seam piping, structured dark-slate asymmetric shoulder capelet over left shoulder, wide brushed-silver wrist cuffs, slim slate-silver waist belt, charcoal-slate tailored trousers, silver-trimmed white leather boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns",
+    "archive_warden_bai_lian": "32-year-old tall poised East Asian female archive warden, slender upright build, sharp angular brows, waist-length straight snow-silver hair gathered into a low brushed-silver clasp tail, cold pale-silver eyes with crisp concentric white halo rings, aloof unreadable expression, fitted pearl-white and slate-silver split-hem Tribunal archive coat over a dark-slate high-collared sleeveless inner tunic, symmetrical narrow brushed-silver shoulder tabs, long fitted white sleeves with brushed-silver forearm guards, dark-slate fitted martial trousers, silver-trimmed white soft-soled boots, six-segmented semi-circular brushed-silver halo arc floating behind shoulders, zero gold, zero crowns"
+  },
+  "held_props": {
+    "heavenly_dao_simulator_hud": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "Translucent dark obsidian-glass holographic cultivation system window floating freely in mid-air with glowing celestial gold concentric compass rings, golden lattice borders, starlight nebula particles, microscopic golden geometric runes.",
+      "notes": "Locked across all episode scenes: Heavenly Dao Simulator Interface."
+    },
+    "starfall_telemetry_relay_core": {
+      "canonical_name": "Starfall Telemetry Relay Core",
+      "container": null,
+      "visual_form": "tall octagonal matte obsidian-black titanium telemetry monolith plinth with recessed panel bevels and brushed brass base conduits, crowned by circular spoked brass mount and three concentric brushed-gold gimbal rings suspending a faceted glowing violet starlight crystal prism inside pale-cyan concentric holographic geometric radar circuit arcs",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ascension_summons_token": {
+      "canonical_name": "Ascension Summons Token",
+      "container": null,
+      "visual_form": "single slim vertical rectangular white-jade tablet token in a bevelled brushed-silver frame, carved open-eye emblem at its top centre, glowing pale-silver starlight inlay lines running down its face, short silver cord loop at its base",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "white_marble_ascension_stairway": {
+      "canonical_name": "White-Marble Ascension Stairway",
+      "container": null,
+      "visual_form": "endless floating white-marble stairway of broad seamless rectangular steps edged with thin brushed-silver trim, rising in one straight diagonal line from ground level up into pure white sky light, each step hovering separately on open air",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "samsara_reset_pylon": {
+      "canonical_name": "Samsara Reset Pylon",
+      "container": null,
+      "visual_form": "single slender 8-metre hexagonal white-marble monolith pylon, smooth faceted white stone shaft inlaid with vertical silver-white circuit lines, three thin floating silver-white resonance rings orbiting its upper spire, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "archive_resonance_mirror": {
+      "canonical_name": "Archive Resonance Mirror",
+      "container": null,
+      "visual_form": "single octagonal handheld brushed-silver and polished white-mirror tribunal focus plate, bevelled slate-silver frame etched with fine geometric constellation notches, smooth silver-white reflective crystal face, short wrapped dark-slate rear grip bar, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "silver_containment_column": {
+      "canonical_name": "Silver Containment Column",
+      "container": null,
+      "visual_form": "single tall cylindrical translucent pale-silver glass and white-marble Tribunal stasis containment pillar, octagonal white-marble base and cap linked by three thin horizontal brushed-silver locking rings around a clear hollow glass chamber, isolated on clean neutral studio background",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "heavenly_dao_simulator_interface": {
+      "canonical_name": "Heavenly Dao Simulator Interface",
+      "container": null,
+      "visual_form": "canonical prop artifact",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_003",
+      "to_scene": "IMG_004",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    },
+    {
+      "from_scene": "IMG_026",
+      "to_scene": "IMG_027",
+      "holder_id": "archive_warden_bai_lian",
+      "prop_token": "@{Archive Resonance Mirror}"
+    },
+    {
+      "from_scene": "IMG_030",
+      "to_scene": "IMG_031",
+      "holder_id": "archive_warden_bai_lian",
+      "prop_token": "@{Archive Resonance Mirror}"
+    },
+    {
+      "from_scene": "IMG_037",
+      "to_scene": "IMG_038",
+      "holder_id": "archive_warden_bai_lian",
+      "prop_token": "@{Archive Resonance Mirror}"
+    },
+    {
+      "from_scene": "IMG_044",
+      "to_scene": "IMG_046",
+      "holder_id": "archive_warden_bai_jing",
+      "prop_token": "@{Archive Resonance Mirror}"
+    },
+    {
+      "from_scene": "IMG_076",
+      "to_scene": "IMG_077",
+      "holder_id": "archive_warden_bai_jing",
+      "prop_token": "@{Archive Resonance Mirror}"
+    },
+    {
+      "from_scene": "IMG_081",
+      "to_scene": "IMG_083",
+      "holder_id": "archive_warden_bai_lian",
+      "prop_token": "@{Archive Resonance Mirror}"
+    },
+    {
+      "from_scene": "IMG_084",
+      "to_scene": "IMG_086",
+      "holder_id": "archive_warden_bai_jing",
+      "prop_token": "@{Archive Resonance Mirror}"
+    },
+    {
+      "from_scene": "IMG_089",
+      "to_scene": "IMG_091",
+      "holder_id": "archive_warden_bai_lian",
+      "prop_token": "@{Archive Resonance Mirror}"
+    },
+    {
+      "from_scene": "IMG_093",
+      "to_scene": "IMG_096",
+      "holder_id": "archive_warden_bai_lian",
+      "prop_token": "@{Archive Resonance Mirror}"
+    },
+    {
+      "from_scene": "IMG_104",
+      "to_scene": "IMG_106",
+      "holder_id": "lu_chen",
+      "prop_token": "@{Ascension Summons Token}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 50,
+        "to_scene": 91,
+        "state": "widened_torn_left_sleeve_slashed_right_forearm_crimson_cuff_cheek_cut",
+        "dna_append": "wearer's own widened torn left charcoal hoodie sleeve, slashed crimson-streaked right forearm, intact right sleeve with crimson-stained right cuff, thin left cheek cut",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ye_xingchen",
+        "from_scene": 67,
+        "to_scene": 120,
+        "state": "torn_left_shoulder_bleeding_severe",
+        "dna_append": "wearer's own wide torn crimson-stained left coat shoulder, intact right shoulder",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "archive_warden_bai_jing",
+        "from_scene": 87,
+        "to_scene": 120,
+        "state": "cracked_capelet_and_halo",
+        "dna_append": "scorched torn dark-slate left shoulder capelet, intact pearl-white right sleeve, flickering cracked six-segment silver halo",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "lu_chen",
+        "from_scene": 92,
+        "to_scene": 120,
+        "state": "scorched_right_forearm_torn_left_sleeve_cheek_cut",
+        "dna_append": "wearer's own widened torn left charcoal hoodie sleeve, scorched slashed right forearm, crimson-stained right cuff, thin left cheek cut",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "archive_warden_bai_lian",
+        "from_scene": 97,
+        "to_scene": 120,
+        "state": "scorched_right_sleeve_and_halo",
+        "dna_append": "scorched torn pearl-white right sleeve cuff, intact left sleeve, flickering cracked six-segment silver halo",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "archive_resonance_mirror",
+        "from_scene": 97,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "splintered octagonal slate-silver frame emptied into scattered silver glass shards",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "silver_containment_column",
+        "from_scene": 100,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "splintered silver glass shards strewn around the empty octagonal white-marble containment base",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "starfall_telemetry_relay_core",
+        "from_scene": 111,
+        "to_scene": 120,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

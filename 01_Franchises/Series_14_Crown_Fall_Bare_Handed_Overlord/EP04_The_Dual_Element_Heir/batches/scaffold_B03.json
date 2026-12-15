@@ -1,0 +1,478 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Broker Marcus Reed",
+      "Bastion 3 — Rift Exchange Hall",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Without wasting a word, Cole passes his cracked iron ring over the heavy steel counter and opens his storage bay. A loud cascade of raw B-Rank and C-Rank Rift cores thuds solidly onto the iron desk, rattling the broker's brass scale weights.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_050",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Broker Marcus Reed",
+      "Obsidian-Banded Cole",
+      "Iron Ledger Auditors",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Broker Marcus Reed} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Marcus Reed's shrewd grey eyes brighten instantly at the sheer pile of high-grade Rift cores stacked across his desk, while two visored Iron Ledger Auditors drift closer behind him. Skimming a haul this heavy fills an entire weekly tribute quota alone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_051",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Broker Marcus Reed",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Broker Marcus Reed} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Straightening his heavy gold lapel chain with practiced smugness, Marcus Reed quotes Bastion 3's standard Iron Ledger refining fee without blinking. Forty percent burns away as unavoidable guild smelting loss, he says flatly, leaving sixty percent payout in clean Mana Shards.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_052",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Broker Marcus Reed",
+      "Bastion 3 — Rift Exchange Hall",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Resting one hand lightly along the iron counter, Cole replies evenly that he prefers keeping every ounce of his own hunt intact. Before Reed can bark a mocking dismissal, Cole taps his cracked iron ring and pulls every raw core back inside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_053",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Beneath the harsh overhead floodlights, a razor-thin cyan ring flashes cleanly around Cole's weathered iron band as Crucible Level Three engages. Inside his Spatial Inventory, Hundred-Percent Pure Shard Auto-Refine strips away every trace of stone slag in one silent heartbeat.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_054",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Broker Marcus Reed",
+      "Bastion 3 — Rift Exchange Hall",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Holding his right palm straight above the glowing cyan appraisal scales, Cole releases the refined pile back out onto the steel pan. A blinding mountain of flawless, one-hundred-percent pure Mana Shards cascades downward in a ringing flood that buries the scale tray.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_055",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Rust-Wall Scavengers",
+      "Iron Ledger Auditors",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Rust-Wall Scavengers} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Across the noisy trading floor, nearby scavengers and visored Iron Ledger Auditors freeze completely still as the appraisal meter flashes solid peak blue. Refining raw Rift cores at one hundred percent purity without a guild furnace is supposed to be impossible.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_056",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Broker Marcus Reed",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Broker Marcus Reed} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Behind the overflowing cyan scales, Marcus Reed stands frozen stiff with his jaw slack and his brass pen hovering motionless above the open ledger. Looking calmly across the gleaming mountain of shards, Cole asks what Bastion 3 pays for zero-loss purity.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_057",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Rust-Wall Scavengers",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Rust-Wall Scavengers} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Shoving straight up to the iron counter behind Cole, furious outer-wall scavengers hoist their own unrefined monster cores overhead. They demand to know why Iron Ledger furnaces burn forty percent of every yield when pure crystal extraction clearly exists.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_058",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Iron Ledger Auditors",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron Ledger Auditors} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Across the hall, Iron Ledger auditors stride sharply toward the armored vault doors as Bastion Three's shard price tickers plunge in bright red columns across the dark wall boards. Every independent hunter on the floor cancels their pending guild refining tickets at once.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_059",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Broker Marcus Reed",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Broker Marcus Reed} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Watching Bastion Three's monopoly crumble before his spectacles in under sixty seconds, Marcus Reed grabs the brass ledger seal and snaps a lockdown code toward his clerks. He cannot pay Cole out without admitting every hunter in the hall was robbed for months.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_060",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Broker Marcus Reed",
+      "Bastion 3 — Rift Exchange Hall",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Resting his right hand flat on the iron counter with his cracked iron ring catching the floodlights, Cole states his price with quiet calm. He followed every trade rule on the board, and now he wants full market payout in credits.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_061",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Broker Marcus Reed",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Broker Marcus Reed} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Sweating beneath his stiff collar, Marcus Reed slams the heavy steel cover straight over the payout tray and refuses to pay a single credit. Calling the flawless crystals unlicensed contraband, he keeps his narrow eyes on Cole while slipping one hand below the desk.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_062",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Broker Marcus Reed",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Broker Marcus Reed} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Hidden beneath the iron counter lip, Reed jams his thumb hard onto a silent brass alarm switch wired straight to the upper vault tier. High above the crowded floor, heavy blast locks click into place along the steel gallery rafters.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_063",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 rift exchange hall.",
+    "narrative_sync": "Cold amber lock-down strobes sweep across the cavernous concrete trading hall, freezing the glowing wall tickers mid-scroll while armored shutters seal the main exits. Every shout dies at once as sharp, measured footsteps echo high above on the steel catwalk.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_064",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Kaelen Drake",
+      "Bastion 3 — Rift Exchange Hall",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Up on the elevated steel catwalk overlooking the iron counters, Kaelen Drake steps to the railing with his ornate curved saber gripped steady in his right hand. Cold amber eyes study the lone bare-handed hunter standing below without a flicker of haste.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_065",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Vaulting smoothly off the high steel railing, Kaelen Drake lands cleanly on the concrete floor ten paces in front of Cole without kicking up dust. Heavy Grandmaster pressure rolls off his white-and-crimson coat, locking in at twenty-two thousand five hundred combat power.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_066",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Rust-Wall Scavengers",
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Exchange Hall",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Rust-Wall Scavengers} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Scavengers scramble backward from the central aisle as hushed voices name the Nine-Blade Covenant's prized Dual-Element Heir. Born with both Fire and Lightning channels, Kaelen Drake ranks among the rarest A-Rank Grandmasters walking inside the inner bastions.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_067",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Kaelen doesn't posture or sneer like some pampered noble; he measures Cole with crisp, calculating focus. Speaking loud enough for the hall to hear, he names Cole as the bare-handed hunter who broke Earth's first Lesser Emperor outside Bastion Four.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_068",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Stepping one pace closer beneath the harsh floodlights, Kaelen drops the polite front and names the real prize. He knows Cole raided the ridge relay outpost and took the encrypted tribute manifest tying Bastion Three's skimmed shards to secret Ashen Crown patrons.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_069",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Bastion 3 — Rift Exchange Hall",
+      "Ashen Tribute Manifest",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Ashen Tribute Manifest",
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Cole draws the battered black data-slate halfway out of his trench coat so its glowing crimson crown seal catches the hall lights. Keeping both fists loose, he asks quietly whether Nine-Blade Covenant honor now covers dirty Ashen Crown debts.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_070",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Kaelen's amber gaze turns razor cold as he claims he is here to restore Covenant honor, not wreck Iron Ledger vaults. Unleashing dual Fire and Lightning inside this iron hall would turn stacked shard lockers into a blazing shrapnel tomb.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_071",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Kaelen Drake",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Kaelen Drake} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Gesturing cleanly toward the heavy east freight gate leading onto the open rail bridge outside the city wall, Kaelen sets clean terms. Meet him on the bridge, survive ten full strokes, and Reed pays full credit value without another word.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_072",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Kaelen Drake",
+      "Broker Marcus Reed",
+      "Bastion 3 — Rift Exchange Hall",
+      "Tempest-Pyre Longsword"
+    ],
+    "item_refs": [
+      "Tempest-Pyre Longsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Behind the iron desk, Marcus Reed clutches his gold lapel chain while Cole tucks the encrypted manifest safely back inside his coat. Looking straight into the Grandmaster's amber eyes, Cole agrees to ten strokes—provided the whole hall gets to watch.",
+    "locked_state_clauses": []
+  }
+]

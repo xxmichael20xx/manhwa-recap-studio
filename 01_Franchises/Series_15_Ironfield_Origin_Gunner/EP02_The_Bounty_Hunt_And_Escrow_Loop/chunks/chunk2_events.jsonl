@@ -1,0 +1,31 @@
+{"s":91,"e":"grant_hollis_vr","set":{"mp":38},"reason":"Fires Rank II Ricochet Shot (6 MP) across brook clearing"}
+{"s":94,"e":"grant_hollis_vr","set":{"lv":4,"hp":169,"max_hp":169,"mp":38,"max_mp":56},"reason":"Three PvE brook kills grant +3 Vital Harvest Max HP"}
+{"s":96,"e":"grant_hollis_vr","set":{"mp":44},"reason":"Passive mana regen during brief post-clear reload"}
+{"s":99,"e":"grant_hollis_vr","set":{"mp":40},"reason":"Fires Rank II Spread Shot (4 MP) into mushroom-turtle pack"}
+{"s":102,"e":"grant_hollis_vr","set":{"mp":34},"reason":"Fires Rank II Ricochet Shot (6 MP) into staggered cluster"}
+{"s":103,"e":"grant_hollis_vr","set":{"hp":171,"max_hp":171},"reason":"Two PvE Cap Mushroom kills grant +2 Vital Harvest Max HP"}
+{"s":106,"e":"grant_hollis_vr","set":{"mp":30},"reason":"Fires Rank II Spread Shot (4 MP) into flanking Pebble Turtles"}
+{"s":107,"e":"grant_hollis_vr","set":{"hp":172,"max_hp":172,"mp":29},"reason":"Basic Shot (1 MP) clears lead Pebble Turtle (+1 Vital Harvest)"}
+{"s":108,"e":"grant_hollis_vr","set":{"hp":174,"max_hp":174,"mp":23},"reason":"Ricochet Shot II (6 MP) clears last turtle and mushroom (+2 Vital Harvest)"}
+{"s":109,"e":"grant_hollis_vr","set":{"lv":5,"hp":185,"max_hp":185,"mp":62,"max_mp":62},"reason":"Level up to Lv.5 full HP/MP refill with 88 Gold"}
+{"s":126,"e":"grant_hollis_vr","set":{"mp":61},"reason":"Basic Shot (1 MP) hits Bramwell Cole vanguard armor for -38"}
+{"s":129,"e":"grant_hollis_vr","set":{"mp":57},"reason":"Spread Shot II (4 MP) hits Bramwell Cole forearms"}
+{"s":132,"e":"grant_hollis_vr","set":{"mp":51},"reason":"Ricochet Shot II (6 MP) banks off stone into Bramwell flank"}
+{"s":134,"e":"grant_hollis_vr","set":{"mp":44},"reason":"Anchoring Shot I (7 MP) checks Bramwell charge"}
+{"s":139,"e":"grant_hollis_vr","set":{"mp":40},"reason":"Spread Shot II (4 MP) stalls three provoked Pebble Turtles"}
+{"s":141,"e":"grant_hollis_vr","set":{"mp":34},"reason":"Ricochet Shot II (6 MP) sweeps across three granite shells"}
+{"s":143,"e":"grant_hollis_vr","set":{"mp":27},"reason":"Anchoring Shot I (7 MP) pins closest rushing turtle"}
+{"s":144,"e":"grant_hollis_vr","set":{"mp":21},"reason":"Ricochet Shot II (6 MP) threads pincer gap"}
+{"s":146,"e":"grant_hollis_vr","set":{"mp":14},"reason":"Anchoring Shot I (7 MP) attempts to halt Bramwell rush"}
+{"s":147,"e":"grant_hollis_vr","set":{"mp":8},"reason":"Ricochet Shot II (6 MP) drops Grant to 8/62 MP before reload"}
+{"s":150,"e":"grant_hollis_vr","set":{"lv":5,"hp":127,"max_hp":185,"mp":8,"max_mp":62,"attire_damage":"scout_bruised"},"reason":"Bramwell Cole catches Grant mid-reload with steel-gauntlet rib slam (-58 HP, torn left cuff - COST_PAID)"}
+{"s":153,"e":"grant_hollis_vr","set":{"lv":5,"hp":98,"max_hp":185,"mp":8,"max_mp":62,"attire_damage":"scout_bruised"},"reason":"Enraged Pebble Turtle rams Grant's boot (-29 HP, dropping to 98/185 HP)"}
+{"s":156,"e":"grant_hollis_vr","set":{"held_weapon":"blue_mana_flask"},"reason":"Slings scattergun and draws first Blue Mana Flask"}
+{"s":157,"e":"grant_hollis_vr","set":{"lv":5,"hp":98,"max_hp":185,"mp":33,"max_mp":62},"reason":"Burns first Blue Mana Flask (+25 MP, 3 flasks left)"}
+{"s":159,"e":"grant_hollis_vr","set":{"lv":5,"hp":98,"max_hp":185,"mp":58,"max_mp":62},"reason":"Burns second Blue Mana Flask back-to-back (+25 MP, 2 flasks left)"}
+{"s":160,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Re-equips Break-Action Mana Scattergun before boulder vault"}
+{"s":164,"e":"grant_hollis_vr","set":{"mp":51},"reason":"Fires Anchoring Shot I (7 MP) rooting Bramwell Cole for 2.5s"}
+{"s":170,"e":"grant_hollis_vr","set":{"mp":45},"reason":"Fires Ricochet Shot II (6 MP) double-bouncing off two turtle shells (-118 crit)"}
+{"s":172,"e":"grant_hollis_vr","set":{"mp":41},"reason":"Point-blank Spread Shot II (4 MP) defeats Bramwell Cole (zero PvP Vital Harvest)"}
+{"s":174,"e":"grant_hollis_vr","set":{"hp":101,"max_hp":188,"mp":37},"reason":"Spread Shot II (4 MP) finishes three battered Pebble Turtles (+3 PvE Vital Harvest)"}
+{"s":175,"e":"grant_hollis_vr","set":{"lv":6,"hp":215,"max_hp":215,"mp":68,"max_mp":68,"attire_damage":"none"},"reason":"Level up to Lv.6 full heal clears scout_bruised and refreshes coat, 210 Gold total"}

@@ -1,0 +1,586 @@
+{
+  "episodeId": "EP06_Five_Shards_and_the_Fallen_Crown",
+  "franchiseId": "Series_14_Crown_Fall_Bare_Handed_Overlord",
+  "generatedAt": "2026-12-12T05:14:07.527Z",
+  "timeline": {
+    "enforced": true,
+    "respect_zone_lighting": true,
+    "default_lighting": "crimson_rift_sky",
+    "timeline_shifts": []
+  },
+  "wardrobe_locks": {
+    "sovereign_gauntleted_cole": "lean-muscular 28-year-old manhwa protagonist, short messy black hair, sharp tired dark eyes, light stubble, subtle weathered scar along left cheekbone, dark charcoal canvas scavenger trench coat with sleeves rolled to mid-forearm over a fitted dark ash-grey henley, rugged utility trousers, heavy worn boots, sleek ivory-bone and matte-obsidian fingerless forearm gauntlets etched with glowing cyan-gold rune channels leaving fingers bare for grip, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "iron_ledger_auditors": "dark slate-grey hooded coats with opaque black visors",
+    "commander_cassian_vane": "long matte-black armored Ashen Crown warlord greatcoat with crimson-gold lapel clasps and heavy silver-ribbed steel shoulder pauldrons, black steel gauntlets, dark armored trousers, heavy war boots",
+    "frost_vein_monarch": "towering 4.5-meter bipedal glacial-obsidian and pale-ice Rift warlord titan, sweeping jagged translucent cyan-ice antler crest crowning an armored frost-bitten skull with glowing pale-cyan eyes, cracked slate-black carapace laced with freezing blue rime veins, tattered frost-stiffened dark war mantle, two massive clawed arms, two heavy digitigrade armored legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "iron_maw_monarch": "towering 4.8-meter bipedal slag-iron and volcanic-basalt Rift juggernaut titan, broad flat riveted iron jaw-helm skull with furnace-red visor slits, thick jagged obsidian-iron torso plates venting molten orange steam, heavy chain-draped iron shoulder guards, two massive armored clawed arms, two pillar-thick digitigrade iron-plated legs, clean neutral light-gray studio background, sharp black ink linework, gritty apocalyptic manhwa cel-shading",
+    "high_regent_malrik_thorne": "heavy charcoal-and-crimson Ashen Crown regent war-mantle over segmented dark obsidian-steel battle cuirass and greaves with seven-point crimson crown shoulder pauldrons, armored obsidian gauntlets, dark reinforced war trousers, heavy armored boots",
+    "ashen_crown_enforcers": "matte-black armored hooded greatcoats, crimson-slit tactical face masks, dark iron-plated chest rigs",
+    "mina_cho": "heavy oil-stained dark leather smithing apron over a rolled-sleeve charcoal work shirt, dark utility trousers, sturdy work boots"
+  },
+  "held_props": {
+    "cracked_iron_ring": {
+      "canonical_name": "Cracked Iron Ring",
+      "container": null,
+      "visual_form": "single solitary weathered dark-iron finger ring with a hairline crack and faint cyan mana seam along the band, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "system_hud_panel": {
+      "canonical_name": "System HUD Panel",
+      "container": null,
+      "visual_form": "flat front-facing translucent obsidian-black holographic system window frame with glowing cyan and pale-gold geometric corner borders and clean dark glass interior, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "mythic_crown_shard": {
+      "canonical_name": "Mythic Crown Shard",
+      "container": null,
+      "visual_form": "single solitary palm-sized jagged crimson-and-gold crystalline crown fragment with a dark obsidian core and hairline radiant pale-gold energy veins, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "sovereign_bone_fingerless_gauntlets": {
+      "canonical_name": "Sovereign-Bone Fingerless Gauntlets",
+      "container": null,
+      "visual_form": "single solitary sleek fingerless forearm gauntlet and knuckle-guard crafted from layered ivory Monarch bone and matte-black obsidian etched with glowing cyan-gold rune seams, leaving fingers open and bare, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashen_tribute_manifest": {
+      "canonical_name": "Ashen Tribute Manifest",
+      "container": null,
+      "visual_form": "single solitary battered matte-black armored hexagonal metal data-slate stamped with an inverted seven-point crimson crown emblem and a glowing red-amber encrypted lattice screen, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "ashen_dominion_greatsword": {
+      "canonical_name": "Ashen Dominion Greatsword",
+      "container": null,
+      "visual_form": "single solitary colossal dark-obsidian steel King-tier greatsword with a broad jagged single-pointed blade laced with glowing ash-crimson rune channels and a heavy seven-point dark iron crossguard housing a palm-sized glowing crimson-gold triangular crystal shard in its center socket, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "glacial_cleaver_war_axe": {
+      "canonical_name": "Glacial-Cleaver War Axe",
+      "container": null,
+      "visual_form": "single solitary massive jagged translucent cyan-ice and dark slate-obsidian battle axe with a sweeping frost-serrated crescent head and frost-veined obsidian haft, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    },
+    "molten_core_siege_hammer": {
+      "canonical_name": "Molten-Core Siege Hammer",
+      "container": null,
+      "visual_form": "single solitary colossal square-headed slag-iron and volcanic-basalt warhammer vented with glowing molten-orange furnace cracks across its heavy striking block on a thick riveted black iron shaft, clean neutral light-gray studio background, textless artwork",
+      "notes": "Locked across all episode scenes. Do not substitute with vials or bottles unless explicitly scripted."
+    }
+  },
+  "prop_continuity_windows": [
+    {
+      "from_scene": "IMG_004",
+      "to_scene": "IMG_006",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_009",
+      "to_scene": "IMG_010",
+      "holder_id": "frost_vein_monarch",
+      "prop_id": "glacial_cleaver_war_axe",
+      "prop_name": "Glacial-Cleaver War Axe",
+      "prop_token": "@{Glacial-Cleaver War Axe}"
+    },
+    {
+      "from_scene": "IMG_011",
+      "to_scene": "IMG_012",
+      "holder_id": "iron_maw_monarch",
+      "prop_id": "molten_core_siege_hammer",
+      "prop_name": "Molten-Core Siege Hammer",
+      "prop_token": "@{Molten-Core Siege Hammer}"
+    },
+    {
+      "from_scene": "IMG_013",
+      "to_scene": "IMG_014",
+      "holder_id": "high_regent_malrik_thorne",
+      "prop_id": "ashen_dominion_greatsword",
+      "prop_name": "Ashen Dominion Greatsword",
+      "prop_token": "@{Ashen Dominion Greatsword}"
+    },
+    {
+      "from_scene": "IMG_016",
+      "to_scene": "IMG_017",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_018",
+      "to_scene": "IMG_026",
+      "holder_id": "frost_vein_monarch",
+      "prop_id": "glacial_cleaver_war_axe",
+      "prop_name": "Glacial-Cleaver War Axe",
+      "prop_token": "@{Glacial-Cleaver War Axe}"
+    },
+    {
+      "from_scene": "IMG_019",
+      "to_scene": "IMG_026",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_028",
+      "to_scene": "IMG_031",
+      "holder_id": "frost_vein_monarch",
+      "prop_id": "glacial_cleaver_war_axe",
+      "prop_name": "Glacial-Cleaver War Axe",
+      "prop_token": "@{Glacial-Cleaver War Axe}"
+    },
+    {
+      "from_scene": "IMG_033",
+      "to_scene": "IMG_037",
+      "holder_id": "frost_vein_monarch",
+      "prop_id": "glacial_cleaver_war_axe",
+      "prop_name": "Glacial-Cleaver War Axe",
+      "prop_token": "@{Glacial-Cleaver War Axe}"
+    },
+    {
+      "from_scene": "IMG_028",
+      "to_scene": "IMG_038",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_040",
+      "to_scene": "IMG_044",
+      "holder_id": "frost_vein_monarch",
+      "prop_id": "glacial_cleaver_war_axe",
+      "prop_name": "Glacial-Cleaver War Axe",
+      "prop_token": "@{Glacial-Cleaver War Axe}"
+    },
+    {
+      "from_scene": "IMG_046",
+      "to_scene": "IMG_047",
+      "holder_id": "frost_vein_monarch",
+      "prop_id": "glacial_cleaver_war_axe",
+      "prop_name": "Glacial-Cleaver War Axe",
+      "prop_token": "@{Glacial-Cleaver War Axe}"
+    },
+    {
+      "from_scene": "IMG_049",
+      "to_scene": "IMG_050",
+      "holder_id": "frost_vein_monarch",
+      "prop_id": "glacial_cleaver_war_axe",
+      "prop_name": "Glacial-Cleaver War Axe",
+      "prop_token": "@{Glacial-Cleaver War Axe}"
+    },
+    {
+      "from_scene": "IMG_040",
+      "to_scene": "IMG_054",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_061",
+      "to_scene": "IMG_066",
+      "holder_id": "iron_maw_monarch",
+      "prop_id": "molten_core_siege_hammer",
+      "prop_name": "Molten-Core Siege Hammer",
+      "prop_token": "@{Molten-Core Siege Hammer}"
+    },
+    {
+      "from_scene": "IMG_067",
+      "to_scene": "IMG_068",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "cracked_iron_ring",
+      "prop_name": "Cracked Iron Ring",
+      "prop_token": "@{Cracked Iron Ring}"
+    },
+    {
+      "from_scene": "IMG_071",
+      "to_scene": "IMG_073",
+      "holder_id": "iron_maw_monarch",
+      "prop_id": "molten_core_siege_hammer",
+      "prop_name": "Molten-Core Siege Hammer",
+      "prop_token": "@{Molten-Core Siege Hammer}"
+    },
+    {
+      "from_scene": "IMG_072",
+      "to_scene": "IMG_073",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_077",
+      "to_scene": "IMG_082",
+      "holder_id": "iron_maw_monarch",
+      "prop_id": "molten_core_siege_hammer",
+      "prop_name": "Molten-Core Siege Hammer",
+      "prop_token": "@{Molten-Core Siege Hammer}"
+    },
+    {
+      "from_scene": "IMG_082",
+      "to_scene": "IMG_083",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_087",
+      "to_scene": "IMG_090",
+      "holder_id": "iron_maw_monarch",
+      "prop_id": "molten_core_siege_hammer",
+      "prop_name": "Molten-Core Siege Hammer",
+      "prop_token": "@{Molten-Core Siege Hammer}"
+    },
+    {
+      "from_scene": "IMG_092",
+      "to_scene": "IMG_093",
+      "holder_id": "iron_maw_monarch",
+      "prop_id": "molten_core_siege_hammer",
+      "prop_name": "Molten-Core Siege Hammer",
+      "prop_token": "@{Molten-Core Siege Hammer}"
+    },
+    {
+      "from_scene": "IMG_089",
+      "to_scene": "IMG_096",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_097",
+      "to_scene": "IMG_098",
+      "holder_id": "iron_maw_monarch",
+      "prop_id": "molten_core_siege_hammer",
+      "prop_name": "Molten-Core Siege Hammer",
+      "prop_token": "@{Molten-Core Siege Hammer}"
+    },
+    {
+      "from_scene": "IMG_098",
+      "to_scene": "IMG_103",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_103",
+      "to_scene": "IMG_104",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "mythic_crown_shard",
+      "prop_name": "Mythic Crown Shard",
+      "prop_token": "@{Mythic Crown Shard}"
+    },
+    {
+      "from_scene": "IMG_112",
+      "to_scene": "IMG_113",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_110",
+      "to_scene": "IMG_115",
+      "holder_id": "high_regent_malrik_thorne",
+      "prop_id": "ashen_dominion_greatsword",
+      "prop_name": "Ashen Dominion Greatsword",
+      "prop_token": "@{Ashen Dominion Greatsword}"
+    },
+    {
+      "from_scene": "IMG_120",
+      "to_scene": "IMG_121",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_123",
+      "to_scene": "IMG_124",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_124",
+      "to_scene": "IMG_133",
+      "holder_id": "high_regent_malrik_thorne",
+      "prop_id": "ashen_dominion_greatsword",
+      "prop_name": "Ashen Dominion Greatsword",
+      "prop_token": "@{Ashen Dominion Greatsword}"
+    },
+    {
+      "from_scene": "IMG_127",
+      "to_scene": "IMG_133",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_135",
+      "to_scene": "IMG_140",
+      "holder_id": "high_regent_malrik_thorne",
+      "prop_id": "ashen_dominion_greatsword",
+      "prop_name": "Ashen Dominion Greatsword",
+      "prop_token": "@{Ashen Dominion Greatsword}"
+    },
+    {
+      "from_scene": "IMG_144",
+      "to_scene": "IMG_147",
+      "holder_id": "high_regent_malrik_thorne",
+      "prop_id": "ashen_dominion_greatsword",
+      "prop_name": "Ashen Dominion Greatsword",
+      "prop_token": "@{Ashen Dominion Greatsword}"
+    },
+    {
+      "from_scene": "IMG_136",
+      "to_scene": "IMG_150",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_152",
+      "to_scene": "IMG_154",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_158",
+      "to_scene": "IMG_160",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    },
+    {
+      "from_scene": "IMG_167",
+      "to_scene": "IMG_168",
+      "holder_id": "sovereign_gauntleted_cole",
+      "prop_id": "sovereign_bone_fingerless_gauntlets",
+      "prop_name": "Sovereign-Bone Fingerless Gauntlets",
+      "prop_token": "@{Sovereign-Bone Fingerless Gauntlets}"
+    }
+  ],
+  "timeline_overrides": {
+    "character_conditions": [
+      {
+        "entity_id": "sovereign_gauntleted_cole",
+        "from_scene": 1,
+        "to_scene": 30,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and scuffed pale-plated open-finger forearm guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 1,
+        "to_scene": 30,
+        "state": "monarch_battered",
+        "dna_append": "singed trench coat hem, torn coat lapels, ash-streaked dark ash-grey henley, bruised left cheekbone, and battle-scarred knuckle-guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "sovereign_gauntleted_cole",
+        "from_scene": 31,
+        "to_scene": 56,
+        "state": "siege_battered",
+        "dna_append": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 31,
+        "to_scene": 56,
+        "state": "siege_battered",
+        "dna_append": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "sovereign_gauntleted_cole",
+        "from_scene": 57,
+        "to_scene": 81,
+        "state": "siege_battered",
+        "dna_append": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 57,
+        "to_scene": 81,
+        "state": "siege_battered",
+        "dna_append": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "sovereign_gauntleted_cole",
+        "from_scene": 82,
+        "to_scene": 112,
+        "state": "siege_battered",
+        "dna_append": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 82,
+        "to_scene": 112,
+        "state": "siege_battered",
+        "dna_append": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "sovereign_gauntleted_cole",
+        "from_scene": 113,
+        "to_scene": 129,
+        "state": "siege_battered",
+        "dna_append": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 113,
+        "to_scene": 129,
+        "state": "siege_battered",
+        "dna_append": "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "sovereign_gauntleted_cole",
+        "from_scene": 130,
+        "to_scene": 159,
+        "state": "king_battered",
+        "dna_append": "charred torn trench coat lapels, scorched hem, crimson-smudged ash-grey henley, split lip, bruised left cheekbone, and battle-scarred fissured pale-plated open-finger forearm guards",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "cole_harker",
+        "from_scene": 130,
+        "to_scene": 159,
+        "state": "king_battered",
+        "dna_append": "charred torn trench coat lapels, scorched hem, blood-smudged ash-grey henley, split lip, bruised left cheekbone, and battle-scarred cracked ivory-bone fingerless forearm gauntlets",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "high_regent_malrik_thorne",
+        "from_scene": 151,
+        "to_scene": 168,
+        "state": "regent_shattered",
+        "dna_append": "shattered seven-point crimson shoulder pauldrons, caved obsidian-steel breastplate, torn charcoal-and-crimson regent war-mantle, and bruised crimson-smudged cheekbone",
+        "strip_patterns": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "posture_locks": [],
+    "creature_anatomy": [],
+    "prop_states": [
+      {
+        "entity_id": "glacial_cleaver_war_axe",
+        "from_scene": 51,
+        "to_scene": 168,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "molten_core_siege_hammer",
+        "from_scene": 99,
+        "to_scene": 168,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      },
+      {
+        "entity_id": "ashen_dominion_greatsword",
+        "from_scene": 148,
+        "to_scene": 168,
+        "state": "damaged_or_destroyed",
+        "forbid_holding": true,
+        "strip_patterns": [
+          "flawless",
+          "intact",
+          "pristine",
+          "radiant"
+        ],
+        "dna_append": "cracked damaged shaft and fractured surface completely devoid of glow, lying broken on the ground, zero sparks",
+        "forbidden_terms": [
+          "pristine",
+          "flawless"
+        ]
+      }
+    ],
+    "zone_surfaces": [],
+    "object_states": []
+  },
+  "zone_invariants": {},
+  "zone_lifecycles": {}
+}

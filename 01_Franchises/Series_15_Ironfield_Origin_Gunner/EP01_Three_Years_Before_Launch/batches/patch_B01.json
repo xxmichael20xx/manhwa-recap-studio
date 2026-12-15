@@ -1,0 +1,170 @@
+[
+  {
+    "id": "IMG_001",
+    "lens": "35mm medium close-up single-character framing, slight low angle",
+    "action_layer": "@{Grant Hollis (IRL)} sits bolted upright on the rumpled grey-blue duvet of his single bed with chest heaving, parted lips, and wide startled hazel-grey eyes, both trembling open hands raised in front of his torso while warm morning daylight streams across his tousled hair through open bedroom curtains.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Slow 8-second push-in as his chest rises in a sharp inhale, trembling fingers flex in bright morning rays, and window curtains drift gently in the breeze."
+  },
+  {
+    "id": "IMG_002",
+    "lens": "85mm tight close-up single-character framing, eye level",
+    "action_layer": "@{Grant Hollis (IRL)} presses both spread palms flat over the smooth intact dark-grey zip hoodie across his chest, chin tilted downward with furrowed brows and wide steady hazel-grey eyes framed by warm morning window light.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Subtle 8-second micro-zoom on his hands pressing firmly against his intact hoodie fabric while dust motes drift slowly across warm angled morning sunlight."
+  },
+  {
+    "id": "IMG_003",
+    "lens": "28mm wide single-character action framing, dynamic side angle",
+    "action_layer": "@{Grant Hollis (IRL)} leans forward off the edge of the rumpled single bed with one scuffed sneaker planted on the sunlit wooden floor, right arm fully extended gripping a sleek black smartphone from the wooden bedside stand while his left palm braces against the mattress edge.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Crisp 8-second lateral drift as his fingers tighten around the smartphone edge, bedsheet folds settle gently, and bright morning light gleams across wooden floorboards."
+  },
+  {
+    "id": "IMG_004",
+    "lens": "50mm over-the-shoulder close-up single-character framing",
+    "action_layer": "@{Grant Hollis (IRL)} stands rigid beside the wooden study desk gripping the glowing black smartphone in both hands near chest height, jaw clenched tight and shoulders squared toward the wall calendar bathed in clear morning daylight.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Gentle 8-second focus shift from the softly glowing phone screen to his tense profile and clenched jaw as sunlit dust particles float beside the wall calendar."
+  },
+  {
+    "id": "IMG_005",
+    "lens": "24mm wide angle establishing framing",
+    "action_layer": "Sweeping panoramic view across the cracked dark-slate 2041 VR battlefield beneath glitching crimson sky fractures and towering ruined guild columns as natural-tall-adult-scale hostile players in dark iron-trimmed cloaks surge forward across glowing red-fractured flagstones lit by drifting digital embers.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Tense 8-second sweeping drone glide over cracked dark flagstones as crimson holographic sky-fractures crackle overhead and glowing digital embers drift upward."
+  },
+  {
+    "id": "IMG_006",
+    "lens": "35mm dynamic low-angle impact flashback framing",
+    "action_layer": "@{Grant Hollis (IRL)} drops onto one knee grounded directly on floor across cracked dark-slate arena flagstones wearing his battle-worn dark charcoal VR vanguard coat with steel shoulder guards and armored forearm bracers, zero cotton hoodie, zero sneakers, zero elevated seating, zero chairs, zero armchairs, shielding his brow with raised armored bracers as violent crimson energy shockwaves shatter translucent turquoise pixel shards off his steel pauldrons in the 2041 VR battlefield.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Dramatic 8-second impact shake as bright crimson energy ripples burst across cracked flagstones and glowing turquoise pixel fragments scatter upward."
+  },
+  {
+    "id": "IMG_007",
+    "lens": "85mm tight close-up flashback portrait framing",
+    "action_layer": "@{Grant Hollis (IRL)} stares fiercely forward wearing the high collar and scratched matte steel shoulder guards of his dark charcoal 2041 VR vanguard coat, zero cotton hoodie, through swirling crimson-and-cyan dissolving digital light fragments with clenched jaw and narrowed hazel-grey eyes as fractured 2041 arena columns fade into smoky twilight behind him.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Intense 8-second push-in toward his narrowed eyes as glowing red-and-blue digital dissolution particles drift sharply across his face."
+  },
+  {
+    "id": "IMG_008",
+    "lens": "35mm medium rainy night street framing",
+    "action_layer": "Standing soaked beneath cold flickering amber streetlights in the dark rain-drenched 2041 backstreet alley, @{Grant Hollis (IRL)} grips crumpled rain-wet white paper notices tightly in both trembling hands with bowed head and glistening wet dark hair.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Somber 8-second slow track as heavy diagonal rain streaks past flickering amber streetlights and dark puddles ripple around his wet sneakers."
+  },
+  {
+    "id": "IMG_009",
+    "lens": "28mm wide dramatic rainy night two-shot framing",
+    "action_layer": "Across the dark rain-slicked 2041 metropolitan backstreet illuminated by blinding cold headlights from off-frame right, @{Frank Hollis (IRL)} steps squarely forward on the left extending one protective arm across @{Hannah Hollis (IRL)} standing braced behind him on the right in pouring diagonal night rain.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Tense 8-second subtle push-in as harsh white headlight glare slices through pouring diagonal rain across dark glistening asphalt puddles."
+  },
+  {
+    "id": "IMG_010",
+    "lens": "50mm tight high-angle rainy night framing",
+    "action_layer": "@{Grant Hollis (IRL)} stands motionless soaked to the bone in the dark rain-drenched 2041 alley gazing numbly downward toward glistening rainwater puddles reflecting cold amber neon light across wet dark asphalt.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Quiet 8-second slow downward tilt as pouring rain ripples cold amber neon reflections across dark wet pavement around his boots."
+  },
+  {
+    "id": "IMG_011",
+    "lens": "50mm medium two-shot framing, eye level",
+    "action_layer": "@{Grant Hollis (IRL)} stands hunched forward on the left beside the chrome bedrail gripping its metal bar with pale knuckles and downcast hazel-grey eyes, facing @{Ruth Hollis (IRL)} resting pale and still on the right in the white hospital bed beneath soft clinical monitor light.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Quiet 8-second push-in as cool teal monitor light pulses softly across the hospital bedding and rain streaks slide steadily down the background windowpane."
+  },
+  {
+    "id": "IMG_012",
+    "lens": "50mm tight two-shot framing, slight high angle",
+    "action_layer": "In the rain-dimmed clinical hospital room, @{Grant Hollis (IRL)} leans close on the left clasping the pale fragile hand of @{Ruth Hollis (IRL)} between both of his palms while she rests visibly under her light-grey blanket in the white hospital bed beside rain-streaked glass.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Emotional 8-second slow push-in as his fingers tighten gently over her hand, heavy rain rivulets stream down the glass window, and the bedside monitor pulses softly."
+  },
+  {
+    "id": "IMG_013",
+    "lens": "85mm close two-shot framing, soft eye level",
+    "action_layer": "@{Ruth Hollis (IRL)} rests peacefully against the white hospital pillow on the right with a faint gentle smile and half-closed hazel eyes beneath her light-grey blanket, while @{Grant Hollis (IRL)} bows close on the left holding her hand beside the dimmed pale vital-sign monitor.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Slow 8-second quiet zoom toward her gentle resting face as pale monitor glow dims softly and rain beads trickle down the background glass."
+  },
+  {
+    "id": "IMG_014",
+    "lens": "35mm high-angle perspective looking down",
+    "action_layer": "@{Grant Hollis (IRL)} kneels motionless on the left grounded directly on floor beside the white hospital bed with forehead bowed low over tightly clasped knuckles, zero elevated seating, zero chairs, zero armchairs, while @{Ruth Hollis (IRL)} rests still beneath her light-grey blanket on the right under dim rain-streaked clinical light.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Solemn 8-second slow downward drift over his kneeling silhouette on the clinical floor as rain shadows ripple faintly across the white hospital sheet."
+  },
+  {
+    "id": "IMG_015",
+    "lens": "28mm low-angle tense rainy night framing",
+    "action_layer": "Deep inside the narrow rain-drenched 2041 alley, @{Grant Hollis (IRL)} presses his back squarely against a damp concrete brick wall with soaked shoulders drawn tight, tense open palms flattened against wet brick beside his ribs, and fierce narrowed eyes staring out into pouring night rain under harsh streetlight glare.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Tense 8-second slow creep upward as heavy rain pours down soaked brick walls and cold streetlight shadows close across the alley."
+  },
+  {
+    "id": "IMG_016",
+    "lens": "35mm tilted low-angle rainy impact framing",
+    "action_layer": "@{Grant Hollis (IRL)} staggers sharply backward across splashing rainwater puddles in the dark 2041 alley with gritted jaw and rain-soaked dark-grey hoodie whipping outward as harsh white flashes cut through pouring diagonal night rain.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Abrupt 8-second Dutch-angle camera jolt as rainwater sprays off wet asphalt puddles under pouring night rain and stark streetlight flicker."
+  },
+  {
+    "id": "IMG_017",
+    "lens": "35mm high-angle perspective looking down",
+    "action_layer": "@{Grant Hollis (IRL)} lies collapsed grounded directly on floor across dark rain-slicked 2041 alley asphalt puddles clutching his soaked dark-grey hoodie tightly over his chest with squeezed eyes and trembling left hand pressed to wet pavement, zero elevated seating, zero chairs, zero armchairs, as warm white morning light begins blooming along the upper frame edge.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Dramatic 8-second overhead hover over the rain-soaked asphalt as cold raindrops ripple puddles and radiant white morning light gradually blooms across the frame."
+  },
+  {
+    "id": "IMG_018",
+    "lens": "50mm medium close-up single-character framing, warm eye level",
+    "action_layer": "@{Grant Hollis (IRL)} stands upright near the open curtains tilting his face upward into warm golden morning sunlight, exhaling steadily with relaxed open palms at his sides and clear focused hazel-grey eyes.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Warm 8-second gentle pull-back as golden morning rays wash across his face, curtains billow lightly, and bright sunlit motes float through the air."
+  },
+  {
+    "id": "IMG_019",
+    "lens": "35mm medium over-the-shoulder single-character framing",
+    "action_layer": "@{Grant Hollis (IRL)} turns squarely toward the closed pale wooden door with his right hand poised near the brushed steel doorknob, head angled intently toward the hallway while bright morning sunlight glows behind his shoulders.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Subtle 8-second forward glide toward his outstretched hand hovering beside the wooden doorknob as warm morning light gleams along the doorframe."
+  },
+  {
+    "id": "IMG_020",
+    "lens": "28mm wide multi-character ensemble framing",
+    "action_layer": "Standing on the far left gripping the open wooden doorway, @{Grant Hollis (IRL)} pauses motionless gazing across the golden sunlit wooden breakfast table where @{Frank Hollis (IRL)} stands center-left holding a ceramic coffee pot, @{Ruth Hollis (IRL)} sits center-right smiling warmly at the table, and @{Hannah Hollis (IRL)} leans on the far right in bright morning daylight.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Sweeping 8-second gentle wide reveal across the golden sunlit living room as steam curls softly from the breakfast table and sheer curtains sway."
+  },
+  {
+    "id": "IMG_021",
+    "lens": "85mm tight close-up single-character framing, warm backlight",
+    "action_layer": "@{Grant Hollis (IRL)} stands motionless inside the living-room threshold with parted lips, glistening hazel-grey eyes widened slightly, and right fingers still resting on the wooden doorframe under golden morning rays illuminating his tousled hair.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Tender 8-second slow push-in toward his sunlit eyes glistening warmly as bright golden morning light shimmers softly across the doorway."
+  },
+  {
+    "id": "IMG_022",
+    "lens": "28mm wide multi-character ensemble framing",
+    "action_layer": "Around the sunlit wooden breakfast table, @{Frank Hollis (IRL)} leans forward on the far left pouring steaming dark coffee into a ceramic mug, @{Ruth Hollis (IRL)} sits in the center smiling gently with both hands folded around a warm cup, and @{Hannah Hollis (IRL)} sits on the far right grinning brightly toward them in golden morning light.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Warm 8-second subtle lateral pan across the sunlit breakfast table as hot coffee steams upward and cheerful morning light glows across their smiling faces."
+  },
+  {
+    "id": "IMG_023",
+    "lens": "85mm intimate close-up single-character framing, eye level",
+    "action_layer": "@{Grant Hollis (IRL)} squeezes his hazel-grey eyes half-shut with bright glistening tears pooling along his lower lashes, lifting the cuff of his dark-grey zip hoodie wrist near his cheek beneath soft golden living-room daylight.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Intimate 8-second micro-zoom as warm sunlight catches the sheen of tears along his lashes and he draws a quiet steady breath."
+  },
+  {
+    "id": "IMG_024",
+    "lens": "28mm wide multi-character ensemble framing",
+    "action_layer": "Inside the bright sunlit living room, @{Grant Hollis (IRL)} stands on the far left near the doorway rubbing his eyes, @{Frank Hollis (IRL)} sits center-left holding his ceramic coffee mug with a warm relaxed smile, @{Ruth Hollis (IRL)} sits center-right smiling fondly at the table, and @{Hannah Hollis (IRL)} leans forward on the far right lifting a silver breakfast fork with a playful bright grin.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Lively 8-second gentle drift across the warm breakfast room as her raised fork tilts playfully, coffee steam rises, and morning daylight fills the curtains."
+  }
+]

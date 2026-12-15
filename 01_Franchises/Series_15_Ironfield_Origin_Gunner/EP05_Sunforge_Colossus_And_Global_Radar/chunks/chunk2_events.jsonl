@@ -1,0 +1,37 @@
+{"s":89,"e":"grant_hollis_vr","set":{"lv":13,"hp":435,"max_hp":435,"mp":110,"max_mp":128,"held_weapon":"break_action_mana_scattergun","attire_damage":"none"},"reason":"EP05 Chunk 2 entry state inside sealed amberbrook_crystal_cavern (820 Gold, +6 scattergun barrels empty, 3 Blue Mana Flasks, Suncrest Resonance Gem in pouch, 2 Region Teleport Scrolls)"}
+{"s":89,"e":"sunforge_colossus","set":{"lv":22,"hp":2160,"max_hp":5400},"reason":"Sunforge Colossus hits 2,160/5,400 HP (40% Phase 2 Solar Overdrive; enrage halves CC root to 1.5s)"}
+{"s":90,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Explicit 1.45s breech reload behind cyan crystal spire (2/2 barrels fresh)"}
+{"s":92,"e":"grant_hollis_vr","set":{"mp":106},"reason":"Barrel 1 (6s CD clear): Fires Spread Shot III (4 MP -> 106/128 MP) into exposed furnace before chest plates seal"}
+{"s":93,"e":"sunforge_colossus","set":{"hp":1800,"max_hp":5400},"reason":"Spread Shot III +6 Resonant volley deals -360 damage (1,800/5,400 HP)"}
+{"s":95,"e":"grant_hollis_vr","set":{"mp":105},"reason":"Barrel 2: Fires Basic Shot II (1 MP -> 105/128 MP) through closing chest armor gap (barrels empty)"}
+{"s":96,"e":"sunforge_colossus","set":{"hp":1580,"max_hp":5400},"reason":"Basic Shot II deals -220 damage (1,580/5,400 HP) right as golden chest armor plates lock shut"}
+{"s":99,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Explicit 1.45s breech reload while strafing across flagstones (2/2 barrels fresh)"}
+{"s":101,"e":"grant_hollis_vr","set":{"mp":98},"reason":"Barrel 1 (14s CD clear): Fires Anchoring Shot II (7 MP -> 98/128 MP) into armored lower shin"}
+{"s":102,"e":"sunforge_colossus","set":{"hp":1440,"max_hp":5400},"reason":"Anchoring Shot II chips armored shin for -140 damage (1,440/5,400 HP; Phase 2 enrage reduces root to 1.5s)"}
+{"s":104,"e":"grant_hollis_vr","set":{"mp":92},"reason":"Barrel 2 (10s CD clear): Fires Ricochet Shot II (6 MP -> 92/128 MP) off cyan crystal spire toward shoulder crystal (barrels empty)"}
+{"s":105,"e":"sunforge_colossus","set":{"hp":1280,"max_hp":5400},"reason":"Ricochet Shot II clips armored shoulder crystal for -160 damage (1,280/5,400 HP)"}
+{"s":109,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Explicit 1.45s breech reload mid-stride (2/2 barrels fresh)"}
+{"s":112,"e":"grant_hollis_vr","set":{"mp":88},"reason":"Barrel 1 (6s CD clear): Fires Spread Shot III (4 MP -> 88/128 MP) upward at charging crystal forearms"}
+{"s":113,"e":"sunforge_colossus","set":{"hp":1130,"max_hp":5400},"reason":"Armored Spread Shot III deals -150 damage (1,130/5,400 HP)"}
+{"s":115,"e":"grant_hollis_vr","set":{"mp":87},"reason":"Barrel 2: Fires Basic Shot II (1 MP -> 87/128 MP) at boss wrist (both barrels empty right as Solar Quake detonates)"}
+{"s":116,"e":"sunforge_colossus","set":{"hp":1020,"max_hp":5400},"reason":"Armored Basic Shot II chips -110 damage (1,020/5,400 HP)"}
+{"s":123,"e":"grant_hollis_vr","set":{"hp":195,"max_hp":435,"mp":87,"max_mp":128,"attire_damage":"cavern_scorched"},"reason":"Solar Quake mid-reload impact 1 deals -240 HP (195/435 HP) and tears left shoulder seam (cavern_scorched)"}
+{"s":126,"e":"grant_hollis_vr","set":{"hp":74,"max_hp":435,"mp":87,"max_mp":128,"attire_damage":"cavern_scorched"},"reason":"COST_PAID impact 2: Falling jagged crystal slab slams torn left shoulder for -121 HP (74/435 HP critical red), crushes pouch shattering 2 Blue Mana Flasks (1 left), and overheats +6 scattergun cooling crystal to 12% durability"}
+{"s":131,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Slings overheated 12% durability +6 Break-Action Mana Scattergun across back strap behind crystal cover"}
+{"s":133,"e":"grant_hollis_vr","set":{"held_weapon":"blue_mana_flask"},"reason":"Draws final intact 3rd Blue Mana Flask from inner belt pouch"}
+{"s":134,"e":"grant_hollis_vr","set":{"mp":112},"reason":"Drinks final Blue Mana Flask (+25 MP: 87 -> 112/128 MP, 0 flasks remaining; zero healing potions, stays 74/435 HP)"}
+{"s":135,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Drops empty glass flask onto scorched stone and rolls clear of falling rubble"}
+{"s":137,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Re-equips overheated +6 Break-Action Mana Scattergun behind intact cyan spire cover"}
+{"s":140,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Slots EP04 Suncrest Resonance Gem into empty breech rune socket, stabilizing 12% durability capacitor and supercharging Resonant damage"}
+{"s":143,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Explicit 1.45s breech reload complete (2/2 gem-charged barrels fresh, 74/435 HP, 112/128 MP, cavern_scorched)"}
+{"s":152,"e":"grant_hollis_vr","set":{"mp":105},"reason":"Barrel 1 (14s CD clear, DECISIVE_STRIKE): Fires gem-charged Anchoring Shot II (7 MP -> 105/128 MP) into crystal ankle during 2s solar recharge window"}
+{"s":153,"e":"sunforge_colossus","set":{"hp":810,"max_hp":5400},"reason":"Gem-boosted Anchoring Shot II deals -210 damage (810/5,400 HP) and chains colossus with furnace core locked wide open"}
+{"s":157,"e":"grant_hollis_vr","set":{"mp":99},"reason":"Barrel 2 (10s CD clear, DECISIVE_STRIKE): Fires Ricochet Shot II (6 MP -> 99/128 MP) banking off 3 intact cyan cavern crystal spires (+45% triple-bounce bonus; barrels empty)"}
+{"s":158,"e":"sunforge_colossus","set":{"hp":270,"max_hp":5400},"reason":"3-spire +45% gem-boosted Ricochet Shot II strikes exposed furnace core for CRITICAL HIT -540 damage (270/5,400 HP)"}
+{"s":162,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Blazing explicit 1.45s breech reload while sprinting under boss shadow (2/2 gem-charged barrels fresh)"}
+{"s":165,"e":"grant_hollis_vr","set":{"mp":95},"reason":"Barrel 1 (6s CD clear, DECISIVE_STRIKE): Point-blank gem-charged Spread Shot III (4 MP -> 95/128 MP) across closing furnace seam"}
+{"s":166,"e":"sunforge_colossus","set":{"hp":60,"max_hp":5400},"reason":"Point-blank Spread Shot III tears -210 across fractured furnace core (60/5,400 HP)"}
+{"s":168,"e":"grant_hollis_vr","set":{"mp":94},"reason":"Barrel 2 (DECISIVE_STRIKE): Point-blank Basic Shot II (1 MP -> 94/128 MP) punches straight through core for CRITICAL HIT -290 (barrels empty)"}
+{"s":168,"e":"sunforge_colossus","set":{"hp":0,"max_hp":5400},"reason":"Sunforge Colossus Lv.22 drops to 0/5,400 HP — 100.0% World-First solo defeat!"}
+{"s":171,"e":"grant_hollis_vr","set":{"lv":16,"hp":560,"max_hp":560,"mp":155,"max_mp":155,"held_weapon":"break_action_mana_scattergun","attire_damage":"none"},"reason":"Hidden Boss Vital Harvest (+50 Max HP) + triple level-up Lv.13->Lv.16 (+75 Max HP = 560/560 HP, 155/155 MP) full heal clears cavern_scorched -> none; Global Banner live; cavern exit unsealed"}
+{"s":176,"e":"grant_hollis_vr","set":{"lv":16,"hp":560,"max_hp":560,"mp":155,"max_mp":155,"held_weapon":"break_action_mana_scattergun","attire_damage":"none"},"reason":"EP05 Chunk 2 exit state inside unsealed amberbrook_crystal_cavern (820 Gold, Gem-Socketed +6 scattergun at 12% durability barrels empty, 0 Blue Mana Flasks, 2 Region Teleport Scrolls, World-First treasure cache awaits IMG_177)"}

@@ -1,0 +1,462 @@
+[
+  {
+    "id": "IMG_049",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Realising the trap a split second too late, Lu Chen wrenches his shoulders round in mid-stride. He throws his right forearm up across his ribs as the razor-sharp silver convergence shear screams straight down the narrow corridor toward his chest.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_050",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Lu Chen's spine slams violently against a tall marble monolith under the reflected mirror shear, cracking stone behind his bruised ribs. His raised right forearm bleeds freely across his crimson cuff as his torn left sleeve frays wider in silver sparks.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_051",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Sliding down the spiderwebbed marble pillar onto one knee, Lu Chen presses his left hand hard over his throbbing ribs. Fresh crimson drips steadily from his slashed right forearm onto white stone while dust drifts down from the cracked monolith.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_052",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Mu Liuli",
+      "Zhan Kuo",
+      "Tribunal Floor Six Archive",
+      "Silver Containment Column"
+    ],
+    "item_refs": [
+      "Silver Containment Column"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Mu Liuli} in sky.tribunal floor six.",
+    "narrative_sync": "Across the hall, Mu Liuli hangs completely unconscious inside the freezing glass of her towering silver containment pillar. Inside the adjacent sealed column, Zhan Kuo floats motionless behind silver mist, both rivals drained silently while Lu Chen fights alone.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_053",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Advancing down the marble corridor in unhurried twin lockstep, Bai Jing and Bai Lian hold their gleaming mirrors level across their chests. Fresh silver light pours along the floor lanes behind them as the archive tightens its cold grip.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_054",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Looking down with icy disdain, Bai Jing mocks Lu Chen's desperate defiance as pointless noise. He declares that Earth's entire lower-world ledger is already stamped and queued for upward auction past Floor Nine the moment eighty-eight days run out.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_055",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Lian} in sky.tribunal floor six.",
+    "narrative_sync": "Bai Lian chimes in smoothly, tilting her mirror upward as bright silver light beams snap shut across the high ceiling. Within one heartbeat, overlapping reflection planes fold inward around Lu Chen, sealing him inside a shrinking crystalline prism cage.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_056",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor six.",
+    "narrative_sync": "Throughout the vast Floor Six archive hall, dozens of towering marble mirror monoliths grind inward along etched silver floor tracks. Every remaining escape lane vanishes behind blinding walls of reflective stone humming with relentless fifth-stratum judicial pressure.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_057",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Pushing himself steadily upright off the cracked marble pillar, Lu Chen ignores the hot crimson running down his slashed right forearm. His cold gaze locks past the wardens straight onto the central tribute siphon humming downward through the stone floor.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_058",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Raising both silver mirrors in flawless unison, Bai Jing and Bai Lian draw blinding twin arcs of reflected starlight across the prism cage. One more converging silver shear is already charging to shatter Lu Chen's stance for good.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_059",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "prop",
+    "character_refs": [
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in starfall.penthouse daylight.",
+    "narrative_sync": "Far below the clouds inside Starfall Tower's sunlit penthouse, blinding purple starlight crackles violently along thick copper cables bolted to the floor. At the room's centre, the towering relay core hums louder, its crystal rings spinning past safe limits.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_060",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ye Xingchen",
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in starfall.penthouse daylight.",
+    "narrative_sync": "Planting both palms directly onto the relay core's vibrating steel housing, Ye Xingchen leans forward with clenched jaws. Dark crimson already stains the torn left shoulder of his coat, yet his eyes burn with four hundred and eighty million years of resolve.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_061",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in starfall.penthouse daylight.",
+    "narrative_sync": "Beside the penthouse control console, Marshal Lei Gang slams the last heavy copper breaker down with a metallic crack. Barking orders into his crackling Defence Council radio headset, he routes every regional ground array straight into Starfall Tower's core.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_062",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ye Xingchen",
+      "Marshal Lei Gang",
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in starfall.penthouse daylight.",
+    "narrative_sync": "Sparks shower across the control desk as Lei Gang shouts that Earth's ground relays are already redlining near meltdown. Ye Xingchen refuses to pull his hands back, ordering the marshal to keep every single circuit locked open for ten more seconds.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_063",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ye Xingchen",
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in starfall.penthouse daylight.",
+    "narrative_sync": "Drawing one ragged breath, Ye Xingchen drives four hundred and eighty million years of deep purple cosmic starlight straight through his injured left shoulder. Blinding violet fire floods down both arms into the screaming steel casing beneath his palms.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_064",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in starfall.penthouse daylight.",
+    "narrative_sync": "Violent violet arcs erupt around the relay core's spinning crystal rings, melting thick copper shielding into spitting orange sparks. Floor-to-ceiling penthouse windows rattle furiously against the sudden shockwave as the steel frame glows white-hot along every seam.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_065",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Starfall Penthouse Suite Daylight"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in starfall.penthouse daylight.",
+    "narrative_sync": "Bracing one boot against the shaking console frame, Lei Gang wrenches the targeting dial dead centre onto the orbital siphon's downward channel. Sweat streaks his jaw as every warning lamp across the Defence Council control board flashes crimson.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_066",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ye Xingchen",
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in starfall.penthouse daylight.",
+    "narrative_sync": "Gritting his teeth against the searing heat, Ye Xingchen shoves every final ounce of his purple cosmic starlight straight into the overloaded core. He twists the surging flow upside down, priming an inverted Starfall counter-signal aimed straight at the sky.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_067",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Ye Xingchen",
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Ye Xingchen} in starfall.penthouse daylight.",
+    "narrative_sync": "Ye Xingchen's left shoulder wound tears wide open in a bright spray of crimson as the cracked relay core glows dangerously red-hot. In that blinding instant, a colossal inverted purple counter-signal blasts straight through the penthouse roof toward orbit.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_068",
+    "zone": "starfall.penthouse_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Marshal Lei Gang",
+      "Ye Xingchen",
+      "Starfall Penthouse Suite Daylight",
+      "Starfall Telemetry Relay Core"
+    ],
+    "item_refs": [
+      "Starfall Telemetry Relay Core"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Marshal Lei Gang} in starfall.penthouse daylight.",
+    "narrative_sync": "Lunging forward through choking grey smoke, Lei Gang catches Ye Xingchen's staggering arm before the wounded sovereign can hit the scorched floor. Behind them, Starfall Tower's cracked relay core hisses violently, glowing red-hot on the brink of total burnout.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_069",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Outside above Jiangnan's sunlit transit plaza, that ferocious purple-violet beam tears straight upward from Starfall Tower's shattered spire. Cutting cleanly across the bright blue afternoon sky, the inverted Starfall counter-signal climbs toward the heavens like a lance of violet thunder.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_070",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in jiangnan.transit plaza daylight.",
+    "narrative_sync": "High above the plaza, the inverted purple pulse slams dead centre into the secondary Samsara Reset Pylon's descending silver orbital tether. Violent violet shockwaves explode outward along the bright sky beam, making the towering silver column shudder from end to end.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_071",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Down beside the plaza's steel barricades, Jiang Qingxue throws one hand over her eyes against the blinding violet glare washing across the pavement. Beside her, Wang Bao watches the massive silver orbital beam tremble violently against the sunlit clouds overhead.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_072",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Wang Bao",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Wang Bao} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Gripping the cold steel guardrail with both hands, Wang Bao lets out a fierce, relieved grin toward the trembling sky. Earth's inverted Starfall pulse has latched straight onto the tribunal's own tribute tether, racing upward past the clouds toward Floor Six.",
+    "locked_state_clauses": []
+  }
+]

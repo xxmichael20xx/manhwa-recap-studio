@@ -1,0 +1,478 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "jiangnan.transit_plaza_daylight",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Jiang Qingxue",
+      "Wang Bao",
+      "Commander Han Feng",
+      "Grandmaster Shen",
+      "Jiangnan Transit Plaza Morning",
+      "Samsara Reset Pylon"
+    ],
+    "item_refs": [
+      "Samsara Reset Pylon"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Jiang Qingxue} in jiangnan.transit plaza daylight.",
+    "narrative_sync": "Without warning, twin circular marble apertures split open in the sunlit stone directly beside the secondary pylon. Both rings pulse with cold silver light matching the Tribunal's upper archive, signalling that Floor Six is already reaching straight down toward the plaza below.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_026",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "High above in Floor Six, two silver-clad figures step out from behind the raised circular archive dais in unison. Archive Warden Bai Jing and Archive Warden Bai Lian halt side by side, each gripping a heavy silver mirror etched with runes.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_027",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Lu Chen",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Bai Jing looks down the mirrored corridor at Lu Chen with icy detachment, his Stratum Six aura settling over the marble. He states coldly that any Stratum Five challenger who broke Floor Five's trial forfeits a single examiner.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_028",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archive Warden Bai Lian",
+      "Archive Warden Bai Jing",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Lian} in sky.tribunal floor six.",
+    "narrative_sync": "Beside him, Bai Lian raises her silver mirror level with her brother's shoulder, her gaze sharp and clinical. She declares Double-Examiner Convergence active, locking both Stratum Six wardens into a joint trial meant to wipe Lu Chen's ledger permanently.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_029",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Lu Chen sinks into a tight defensive crouch as twin waves of Stratum Six pressure slam across the hall. Every mirror wall along the corridor flares silver at once, sealing the entire lane into a closed cage with zero blind spots.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_030",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Neither warden wastes a second on boasts. Bai Jing tilts his silver mirror sharply across his chest while Bai Lian angles hers left. Blinding arcs of compressed starlight gather across both glass faces in exact synchronised rhythm.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_031",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Twin beams of razor-thin silver light erupt from both mirrors at the exact same heartbeat. The intersecting rays lance down the polished marble corridor like white-hot shears, aimed straight at Lu Chen's chest and kneecaps to cut off his stance instantly.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_032",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Lu Chen throws himself sideways into a low shoulder roll across the slick stone floor. The upper silver beam whistles inches past his torn charcoal sleeve, carving a deep smoking trench through the marble tiles right where his ribs had been.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_033",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "The rebounding silver beam rips beneath his heels, shattering white marble into jagged splinters. Frozen mid-vault in open air above the exploding tiles, Lu Chen stays clear of the razor-bright light slicing through the space he just left.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_034",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archive Warden Bai Lian",
+      "Archive Warden Bai Jing",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Lian} in sky.tribunal floor six.",
+    "narrative_sync": "Up on the dais, neither warden has moved half a pace. Bai Lian pivots her silver mirror to catch her brother's rebounding light off the glass. She condenses the reflected beam into a searing white-silver core aimed straight at Lu Chen's landing.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_035",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Archive Warden Bai Lian",
+      "Lu Chen",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Lian} in sky.tribunal floor six.",
+    "narrative_sync": "A thickened spear of amplified silver light blasts from Bai Lian's mirror. It screams across the hall faster than any Stratum Five fighter should ever read. The flash paints the entire archive stark white as it closes on Lu Chen mid-air.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_036",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Caught mid-leap off balance, Lu Chen twists his chest clear of the lethal core just as the searing edge grazes his already torn left sleeve. Grey smoke curls off the charred charcoal fabric while his bruised ribs throb sharply.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_037",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Seeing him survive the follow-up, Bai Jing glides left while Bai Lian steps right along the curved dais rim. Both wardens tilt their silver mirrors inward at matching angles, turning the tall glass walls of the hall into a closing funnel.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_038",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier C: Three-panel dynamic vertical manhwa action strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Both wardens unleash synchronised sweeping beams directly into the flanking mirror walls. Instantly, dozens of overlapping reflections ignite down the length of the marble lane. They slam inward from left and right as two blazing corridors of solid silver fire.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_039",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Lu Chen skids hard across the cracked marble, white stone dust kicking up around his boots between the closing walls of light. Searing silver fire hums inches from both shoulders, sealing off every lateral escape route in one brutal stroke.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_040",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Archive Warden Bai Jing",
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Pinned between two converging silver mirror corridors, thin blood drying on his cheek above his charred torn left sleeve, Lu Chen glares down the aisle. Ahead on the dais, Bai Jing and Bai Lian stand intact behind glowing mirrors.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_041",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Lu Chen",
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Pinned between two converging silver mirror corridors on Floor Six, Lu Chen steadies his breathing across his bruised left ribs. Cold white mist curls past his torn left sleeve as he tracks the alternating flash rhythm of both twin wardens.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_042",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Moving silently across the polished white marble floor, Bai Jing glides diagonally left to seal off the outer lane. He tilts his silver mirror forward, angling a razor-bright curtain of reflected starlight straight across Lu Chen's chosen retreat path.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_043",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Lian} in sky.tribunal floor six.",
+    "narrative_sync": "Across the opposite marble monolith, Bai Lian steps smoothly into lockstep with her brother without breaking eye contact. Raising her matching silver mirror to shoulder height, she links her reflection plane directly into his, snapping a tight silver wedge shut.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Archive Warden Bai Jing",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Spotting a tiny half-beat pause as Bai Jing resets his grip, Lu Chen explodes straight forward into the shrinking gap. Both sneakers bite hard against cold marble as he ducks inside the elder warden's guard to break their mirror link.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Lu Chen",
+      "Archive Warden Bai Jing",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Lu Chen} in sky.tribunal floor six.",
+    "narrative_sync": "Inside close striking range, Lu Chen twists his torso and drives a full fifth-stratum palm strike directly toward Bai Jing's ribs. Compressed white shockwaves tear across the marble lane as his scraped right knuckles punch through the cold archive mist.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Archive Warden Bai Jing",
+      "Lu Chen",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Jing} in sky.tribunal floor six.",
+    "narrative_sync": "Bai Jing does not give up a single inch of ground. Snapping his silver mirror flat across his chest, Bai Jing catches Lu Chen's entire fifth-stratum palm force inside the glass. The polished surface drinks the blinding shockwave without him sliding back.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Tribunal Floor Six Archive"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed hero plate",
+    "hud_text": "",
+    "visual_literal": "NONE in sky.tribunal floor six.",
+    "narrative_sync": "Instantly, Lu Chen's own golden-white palm force flashes sideways through the linked marble monoliths like trapped lightning. Every tall silver mirror lining the corridor ignites in rapid sequence, funnelling that stolen fifth-stratum surge straight toward Bai Lian's waiting stance.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "sky.tribunal_floor_six",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Archive Warden Bai Lian",
+      "Tribunal Floor Six Archive",
+      "Archive Resonance Mirror"
+    ],
+    "item_refs": [
+      "Archive Resonance Mirror"
+    ],
+    "layout": "Tier B: Dual-panel manhwa webtoon split strip",
+    "hud_text": "",
+    "visual_literal": "@{Archive Warden Bai Lian} in sky.tribunal floor six.",
+    "narrative_sync": "Pivoting smoothly on one heel, Bai Lian angles her silver mirror forty-five degrees across Lu Chen's unprotected flank. With one effortless flick of her wrist, she bounces his own compressed fifth-stratum strike straight back toward his already bruised left side.",
+    "locked_state_clauses": []
+  }
+]

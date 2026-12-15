@@ -9,5 +9,79 @@
     "mp": 40,
     "max_mp": 40,
     "ce": 0
+  },
+  "episodes": {
+    "EP03_First_Throne_Down": {
+      "start_state": {
+        "level": 4,
+        "hp": 160,
+        "max_hp": 260,
+        "mp": 35,
+        "max_mp": 160,
+        "ce": 8500
+      },
+      "end_state": {
+        "level": 6,
+        "hp": 380,
+        "max_hp": 380,
+        "mp": 280,
+        "max_mp": 280,
+        "ce": 26000
+      }
+    },
+    "EP04_The_Dual_Element_Heir": {
+      "start_state": {
+        "level": 6,
+        "hp": 380,
+        "max_hp": 380,
+        "mp": 280,
+        "max_mp": 280,
+        "ce": 26000
+      },
+      "end_state": {
+        "level": 8,
+        "hp": 520,
+        "max_hp": 520,
+        "mp": 400,
+        "max_mp": 400,
+        "ce": 7500
+      }
+    },
+    "EP05_The_Ashen_Market": {
+      "start_state": {
+        "level": 8,
+        "hp": 520,
+        "max_hp": 520,
+        "mp": 400,
+        "max_mp": 400,
+        "ce": 7500
+      },
+      "end_state": {
+        "level": 9,
+        "hp": 460,
+        "max_hp": 680,
+        "mp": 290,
+        "max_mp": 520,
+        "ce": 90000
+      }
+    },
+    "EP06_Five_Shards_and_the_Fallen_Crown": {
+      "start_state": {
+        "level": 9,
+        "hp": 460,
+        "max_hp": 680,
+        "mp": 290,
+        "max_mp": 520,
+        "ce": 90000
+      },
+      "end_state": {
+        "level": 10,
+        "hp": 1050,
+        "max_hp": 1050,
+        "mp": 820,
+        "max_mp": 820,
+        "ce": 135000
+      }
+    }
   }
 }

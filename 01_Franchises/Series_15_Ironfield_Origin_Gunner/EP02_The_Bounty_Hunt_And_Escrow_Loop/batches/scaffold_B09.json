@@ -1,0 +1,467 @@
+[
+  {
+    "id": "IMG_193",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 210 GOLD ($420 USD) | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "At two real dollars per Gold coin, one afternoon already earned genuine clinic money.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_194",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 210 GOLD ($420 USD) | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Still, cashing out directly to his personal bank would hand Ironcrown his home address.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_195",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 210 GOLD ($420 USD) | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant remembers that exact fatal mistake other solo gamers made back in his ruined future.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_196",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 210 GOLD ($420 USD) | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Opening IRONFIELD Zero-Knowledge Clearing! Encrypted escrow routing keeps your real identity completely sealed!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_197",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 210 GOLD ($420 USD) | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant taps the encrypted escrow protocol, converting two hundred ten Gold into anonymous clearing vouchers.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_198",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 210 GOLD ($420 USD) | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Not a single trace links the handle BLANK to Grant Hollis or his family apartment.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_199",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 210 GOLD ($420 USD) | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Zero paper trail! Even corporate auditors only see a blind preventative clinic escrow code!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_200",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 210 GOLD ($420 USD) | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "He routes all four hundred twenty dollars straight toward Ruth's early preventative clinic account.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_201",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "BANK: 210 GOLD ($420 USD) | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "A crisp green confirmation seal flashes—her initial diagnostic workup is now completely paid off.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_202",
+    "zone": "suncrest_gate_meadow",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Gate Meadow"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest gate meadow.",
+    "narrative_sync": "Outside the white fortress gate, freshly respawned scouts scramble as angry boots thunder back toward town!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_203",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest arrival plaza.",
+    "narrative_sync": "Freshly respawned and fuming, Bramwell Cole storms right past the Request Board cursing BLANK's name!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_204",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest arrival plaza.",
+    "narrative_sync": "He passes three paces from Grant without blinking—totally blind to the guy who beat him!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_205",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest arrival plaza.",
+    "narrative_sync": "Barking into his guild link, Bramwell demands headquarters double the cash bounty and block Amberbrook!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_206",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Haha! You just paid your mom's clinic bill with his own boots right under his nose!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_207",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "DIVE TIMER: 5 MIN REMAINING | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Perfect timing too—your two-hour neural dive limit just hit its five-minute logout warning!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_208",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "DIVE TIMER: 5 MIN REMAINING | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "IRONFIELD forces every player out after two real-world hours—meaning Bramwell's hunters lose daylight fast!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_209",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Watching Bramwell storm blindly toward the gates, Grant slips cleanly into a sunlit logout alcove.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_210",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "DIVE TIMER: 5 MIN REMAINING | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{System Fairy Pip} in suncrest arrival plaza.",
+    "narrative_sync": "[SYSTEM] Zero bounty claim, zero paper trail, and fresh quarry intel handed to us for free!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_211",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ESCROW CLEARED: $420 USD | LV 6 | HP 215/215 | MP 68/68",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Grant taps the glowing logout seal—tomorrow morning he breaks straight into Amberbrook Limestone Quarry.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_212",
+    "zone": "suncrest_arrival_plaza",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Arrival Plaza"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest arrival plaza.",
+    "narrative_sync": "Pale-gold data motes swirl around his cobalt scout coat as BLANK vanishes cleanly from town.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_213",
+    "zone": "hollis_family_apartment",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in hollis family apartment.",
+    "narrative_sync": "Back in reality, late-afternoon sunlight warms the Hollis apartment as the dive pod hums quiet.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_214",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "The curved tinted visor lifts smoothly, and Grant steps out wearing his worn grey hoodie.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_215",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ruth Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Across the oak living room, Ruth smiles warmly while pouring steaming herbal tea at home.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_216",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Frank Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Seeing Frank, Hannah, and Ruth alive together hits Grant harder than any Ironcrown ambush ever could.",
+    "locked_state_clauses": []
+  }
+]

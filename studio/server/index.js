@@ -841,11 +841,18 @@ const saveUploadedImage = async (imagesDir, tag, base64Data, franchiseId, episod
 
   const filename = `${cleanTag}.${ext}`
   const targetPath = path.join(imagesDir, filename)
+  const existedBefore = !isVideo && ['jpg', 'jpeg', 'png', 'webp'].some(e => fs.existsSync(path.join(imagesDir, `${cleanTag}.${e}`)))
   const cleanBase64 = base64Data.includes(';base64,')
     ? base64Data.split(';base64,')[1]
     : base64Data.replace(/^data:[^;]+;base64,/, '')
   const buffer = Buffer.from(cleanBase64, 'base64')
   await fs.promises.writeFile(targetPath, buffer)
+
+  const versionInfo = await ImageService.recordPlateVersion(franchiseId, episodeId, cleanTag, {
+    existedBefore,
+    originalFilename,
+    isVideo
+  })
 
   // Remove conflicting alternate image/video extensions across images/ and clips/ to prevent shadowing
   const epClipsDir = path.join(imagesDir, '..', 'clips')
@@ -876,7 +883,15 @@ const saveUploadedImage = async (imagesDir, tag, base64Data, franchiseId, episod
     }
   }
 
-  return { filename, url: filename, mediaType: isVideo ? 'video' : 'image', isVideo, qa: qaReport }
+  return {
+    filename,
+    url: filename,
+    mediaType: isVideo ? 'video' : 'image',
+    isVideo,
+    version: versionInfo.version,
+    flowFilename: versionInfo.flowFilename,
+    qa: qaReport
+  }
 }
 
 // Manual Scene Media Upload / Dropzone (Image or Action Video Base64)
@@ -890,11 +905,13 @@ app.post('/api/episodes/:franchiseId/:episodeId/images/upload', async (req, res)
 
     const imagesDir = ImageService.getImagesDir(franchiseId, episodeId)
     await fs.promises.mkdir(imagesDir, { recursive: true })
-    const { filename, mediaType, isVideo, qa } = await saveUploadedImage(imagesDir, tag, base64Data, franchiseId, episodeId, originalFilename || '')
+    const { filename, mediaType, isVideo, version, flowFilename, qa } = await saveUploadedImage(imagesDir, tag, base64Data, franchiseId, episodeId, originalFilename || '')
 
     res.json({
       success: true,
       filename,
+      version,
+      flowFilename,
       mediaType,
       isVideo,
       url: `/api/episodes/${franchiseId}/${episodeId}/images/${filename}`,
@@ -920,8 +937,8 @@ app.post('/api/episodes/:franchiseId/:episodeId/images/batch-upload', async (req
     const uploaded = []
     for (const item of items) {
       if (!item.tag || !item.base64Data) continue
-      const { filename, mediaType, isVideo, qa } = await saveUploadedImage(imagesDir, item.tag, item.base64Data, franchiseId, episodeId, item.filename || '')
-      uploaded.push({ tag: item.tag.toUpperCase(), filename, mediaType, isVideo, qa })
+      const { filename, mediaType, isVideo, version, flowFilename, qa } = await saveUploadedImage(imagesDir, item.tag, item.base64Data, franchiseId, episodeId, item.filename || '')
+      uploaded.push({ tag: item.tag.toUpperCase(), filename, version, flowFilename, mediaType, isVideo, qa })
     }
 
     res.json({

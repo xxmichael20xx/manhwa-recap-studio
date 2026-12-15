@@ -110,8 +110,10 @@ for (const sId of sceneIds) {
     })
 
     // Check if zone exists in zones.json
+    const primaryStem = detectedEnclosure.key.split('_')[0]
     const exactZoneMatch = Object.keys(zones).some(zKey =>
       zKey.toLowerCase().includes(detectedEnclosure.key) ||
+      (primaryStem.length >= 5 && zKey.toLowerCase().includes(primaryStem)) ||
       (zones[zKey]?.name && zones[zKey].name.toLowerCase().includes(detectedEnclosure.label.toLowerCase()))
     )
 

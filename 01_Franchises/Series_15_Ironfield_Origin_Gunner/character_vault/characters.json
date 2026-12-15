@@ -1,0 +1,303 @@
+{
+  "franchise": "Series_15_Ironfield_Origin_Gunner",
+  "characters": [
+    {
+      "id": "grant_hollis_irl",
+      "name": "Grant Hollis (IRL)",
+      "token": "@{Grant Hollis (IRL)}",
+      "flowName": "Grant Hollis (IRL)",
+      "kind": "character",
+      "role": "Character",
+      "world_layer": "irl_2026",
+      "dna": "lean-athletic 22-year-old man, tousled dark-brown hair, sharp resolute hazel-grey eyes, determined expression",
+      "dna_prompt_anchor": "@{Grant Hollis (IRL)}, lean-athletic 22-year-old man, tousled dark-brown hair, sharp resolute hazel-grey eyes, determined expression, dark-grey zip hoodie over a worn charcoal crew-neck tee, dark jeans, scuffed sneakers",
+      "visual_dna": "lean-athletic 22-year-old man, tousled dark-brown hair, sharp resolute hazel-grey eyes, determined expression, dark-grey zip hoodie over a worn charcoal crew-neck tee, dark jeans, scuffed sneakers, clean neutral light-gray studio background, sharp black ink linework, modern 2033-2036 manhwa cel-shading",
+      "description": "Grant Hollis in the real world (regressed 3 years back to May 2033 before IRONFIELD launches to save his family and reach Global Top Rank 1).",
+      "reference_plate": "01_Protagonist_Grant_Hollis_IRL.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP05"
+      ],
+      "age": 22,
+      "tier": 1
+    },
+    {
+      "id": "grant_hollis_vr",
+      "name": "Grant Hollis (VR)",
+      "token": "@{Grant Hollis (VR)}",
+      "flowName": "Grant Hollis (VR)",
+      "kind": "character",
+      "role": "Character",
+      "world_layer": "vr_fantasy",
+      "dna": "lean-athletic 22-year-old man with customized anonymous VR avatar features, neat silver-streaked slate-black hair, sharp pale-amber eyes, composed focused expression",
+      "dna_prompt_anchor": "@{Grant Hollis (VR)}, lean-athletic 22-year-old man with customized anonymous VR avatar features, neat silver-streaked slate-black hair, sharp pale-amber eyes, composed focused expression, tailored cobalt-blue and white digital-fantasy VR scout coat with subtle glowing cyan seam trim over a dark charcoal fitted combat shirt, sleek dark leather fingerless shooter gloves, dark tailored tactical trousers, white-and-navy laced ranger boots",
+      "visual_dna": "horizontal 16:9 widescreen character sheet, full-body standing front-three-quarter view of a lean-athletic 22-year-old man with customized anonymous VR avatar features, neat silver-streaked slate-black hair, sharp pale-amber eyes, composed focused expression, tailored cobalt-blue and white digital-fantasy VR scout coat with subtle glowing cyan seam trim over a dark charcoal fitted combat shirt, sleek dark leather fingerless shooter gloves, dark tailored tactical trousers, white-and-navy laced ranger boots, clean neutral light-gray studio background, zero weapons held, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "description": "Grant Hollis's altered-face IRONFIELD avatar (IGN: BLANK, male gender locked, face customized to stay hidden from Ironcrown Syndicate), awakening the 1-of-1 Origin Gunner class.",
+      "reference_plate": "02_Protagonist_Grant_Hollis_VR.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05"
+      ],
+      "age": 22,
+      "tier": 1
+    },
+    {
+      "id": "ruth_hollis_irl",
+      "name": "Ruth Hollis (IRL)",
+      "token": "@{Ruth Hollis (IRL)}",
+      "flowName": "Ruth Hollis (IRL)",
+      "kind": "character",
+      "role": "Character",
+      "world_layer": "irl_2026",
+      "dna": "warm-featured 49-year-old woman, shoulder-length silver-streaked dark hair, tired kind hazel eyes, gentle warm expression",
+      "dna_prompt_anchor": "@{Ruth Hollis (IRL)}, warm-featured 49-year-old woman, shoulder-length silver-streaked dark hair, tired kind hazel eyes, gentle warm expression, pale blue hospital gown beneath a neatly folded light-grey clinical blanket",
+      "visual_dna": "warm-featured 49-year-old woman, shoulder-length silver-streaked dark hair, tired kind hazel eyes, gentle pale expression, pale blue hospital gown beneath a neatly folded light-grey clinical blanket, clean neutral light-gray studio background, sharp black ink linework, modern 2036 manhwa cel-shading",
+      "description": "Grant's mother; died in ICU in his past life, now alive in 2033 with early-stage symptoms Grant vows to cure completely.",
+      "reference_plate": "04_Family_Ruth_Hollis_IRL.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP05"
+      ],
+      "age": 49,
+      "tier": 2
+    },
+    {
+      "id": "hannah_hollis_irl",
+      "name": "Hannah Hollis (IRL)",
+      "token": "@{Hannah Hollis (IRL)}",
+      "flowName": "Hannah Hollis (IRL)",
+      "kind": "character",
+      "role": "Character",
+      "world_layer": "irl_2026",
+      "dna": "slender 25-year-old woman, dark-brown hair tied in a neat low bun, sharp protective hazel eyes, warm resolute expression",
+      "dna_prompt_anchor": "@{Hannah Hollis (IRL)}, slender 25-year-old woman, dark-brown hair tied in a neat low bun, sharp protective hazel eyes, warm resolute expression, muted olive-green knit cardigan over navy hospital scrubs, practical dark sneakers",
+      "visual_dna": "slender 25-year-old woman, dark-brown hair tied in a neat low bun, sharp protective hazel eyes, tired resolute expression, muted olive-green knit cardigan over navy hospital scrubs, practical dark sneakers, clean neutral light-gray studio background, sharp black ink linework, modern 2036 manhwa cel-shading",
+      "description": "Grant's fiercely protective older sister (killed by Ironcrown Syndicate in his past life; alive and working as a nurse in the regressed 2033-2036 timeline).",
+      "reference_plate": "05_Family_Hannah_Hollis_IRL.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP05"
+      ],
+      "age": 25,
+      "tier": 2
+    },
+    {
+      "id": "frank_hollis_irl",
+      "name": "Frank Hollis (IRL)",
+      "token": "@{Frank Hollis (IRL)}",
+      "flowName": "Frank Hollis (IRL)",
+      "kind": "character",
+      "role": "Character",
+      "world_layer": "irl_2026",
+      "dna": "broad-shouldered 52-year-old man, short salt-and-pepper hair, trimmed grey stubble, calm steady eyes, weathered craftsman hands",
+      "dna_prompt_anchor": "@{Frank Hollis (IRL)}, broad-shouldered 52-year-old man, short salt-and-pepper hair, trimmed grey stubble, calm steady eyes, weathered craftsman hands, worn dark-navy canvas work jacket over a muted charcoal flannel shirt, sturdy dark work trousers, scuffed brown leather work boots",
+      "visual_dna": "broad-shouldered 52-year-old man, short salt-and-pepper hair, trimmed grey stubble, calm steady eyes, weathered craftsman hands, worn dark-navy canvas work jacket over a muted charcoal flannel shirt, sturdy dark work trousers, scuffed brown leather work boots, clean neutral light-gray studio background, sharp black ink linework, modern 2036 manhwa cel-shading",
+      "description": "Grant's steady 52-year-old father (killed by Ironcrown Syndicate in his past life; alive and healthy in the regressed timeline).",
+      "reference_plate": "06_Family_Frank_Hollis_IRL.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP05"
+      ],
+      "age": 52,
+      "tier": 2
+    },
+    {
+      "id": "mikaela_reyes_irl",
+      "name": "Mikaela Reyes (IRL)",
+      "token": "@{Mikaela Reyes (IRL)}",
+      "flowName": "Mikaela Reyes (IRL)",
+      "kind": "character",
+      "role": "Character",
+      "world_layer": "irl_2026",
+      "dna": "athletic 22-year-old woman, shoulder-length chestnut-brown hair tied in a high ponytail, fierce amber-brown eyes, lively spirited expression",
+      "dna_prompt_anchor": "@{Mikaela Reyes (IRL)}, athletic 22-year-old woman, shoulder-length chestnut-brown hair tied in a high ponytail, fierce amber-brown eyes, lively spirited expression, cropped burgundy bomber jacket over a fitted charcoal ribbed top, dark denim jeans, laced black ankle boots",
+      "visual_dna": "athletic 22-year-old woman, shoulder-length chestnut-brown hair tied in a high ponytail, fierce amber-brown eyes, lively spirited expression, cropped burgundy bomber jacket over a fitted charcoal ribbed top, dark denim jeans, laced black ankle boots, clean neutral light-gray studio background, sharp black ink linework, modern 2036 manhwa cel-shading",
+      "description": "Grant's loyal childhood friend in the real world.",
+      "reference_plate": "18_Ally_Mikaela_Reyes_IRL.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02"
+      ],
+      "age": 22,
+      "tier": 2
+    },
+    {
+      "id": "system_fairy_pip",
+      "name": "System Fairy Pip",
+      "token": "@{System Fairy Pip}",
+      "flowName": "System Fairy Pip",
+      "kind": "character",
+      "role": "Character",
+      "world_layer": "vr_fantasy",
+      "dna": "palm-sized stylized chibi fairy with luminous translucent pale-gold filigree wings, silver-white hair with twin tiny dark ribbons, bright pale-gold eyes, lively expressive face",
+      "dna_prompt_anchor": "@{System Fairy Pip}, palm-sized stylized chibi fairy with luminous translucent pale-gold filigree wings, silver-white hair with twin tiny dark ribbons, bright pale-gold eyes, lively expressive face, tiny charcoal-and-gold layered ribboned fairy dress",
+      "visual_dna": "palm-sized stylized chibi fairy with luminous translucent pale-gold filigree wings, silver-white hair with twin tiny dark ribbons, bright pale-gold eyes, lively expressive face, tiny charcoal-and-gold layered ribboned fairy dress, floating cheerfully, clean neutral light-gray studio background, sharp black ink linework, vibrant digital VRMMO manhwa cel-shading",
+      "description": "IRONFIELD's chibi high-pitched AI System Fairy mascot (en-US-AnaNeural, +18% pitch, +8% rate) guiding players across holographic HUD windows and global broadcasts.",
+      "reference_plate": "09_Mascot_System_Fairy_Pip.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02",
+        "EP03",
+        "EP04",
+        "EP05"
+      ],
+      "age": 99,
+      "tier": 2
+    },
+    {
+      "id": "dew_slime",
+      "name": "Dew Slime",
+      "token": "@{Dew Slime}",
+      "flowName": "Dew Slime",
+      "kind": "creature",
+      "role": "Creature",
+      "world_layer": "vr_fantasy",
+      "dna": "knee-high bright translucent sky-blue gelatinous droplet slime monster with shimmering turquoise aqua core, glossy dewdrops on its rounded dome, and two mischievous round dark-navy eyes",
+      "dna_prompt_anchor": "@{Dew Slime}, knee-high bright translucent sky-blue gelatinous droplet slime monster with shimmering turquoise aqua core, glossy dewdrops on its rounded dome, and two mischievous round dark-navy eyes",
+      "visual_dna": "horizontal 16:9 widescreen creature concept sheet, single solitary knee-high bright translucent sky-blue gelatinous droplet slime monster with shimmering turquoise aqua core, glossy dewdrops on its rounded dome, and two mischievous round dark-navy eyes, bouncing cleanly on a neutral light-gray studio background, zero weapons, zero extra limbs, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "description": "Lv.1 beginner meadow monster (45 HP) bouncing across sunlit Suncrest Gate Meadow near the stone footbridge.",
+      "reference_plate": "10_Creature_Dew_Slime.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02"
+      ],
+      "tier": 2
+    },
+    {
+      "id": "cap_mushroom",
+      "name": "Cap Mushroom",
+      "token": "@{Cap Mushroom}",
+      "flowName": "Cap Mushroom",
+      "kind": "creature",
+      "role": "Creature",
+      "world_layer": "vr_fantasy",
+      "dna": "knee-high stout bouncy fantasy walking mushroom monster with a wide bright crimson dome cap speckled with cream white spots, plump cream stalk body, tiny determined dark eyes, and two stubby root-feet",
+      "dna_prompt_anchor": "@{Cap Mushroom}, knee-high stout bouncy fantasy walking mushroom monster with a wide bright crimson dome cap speckled with cream white spots, plump cream stalk body, tiny determined dark eyes, and two stubby root-feet",
+      "visual_dna": "horizontal 16:9 widescreen creature concept sheet, single solitary knee-high stout bouncy fantasy walking mushroom monster with a wide bright crimson dome cap speckled with cream white spots, plump cream stalk body, tiny determined dark eyes, and two stubby root-feet, centered on a clean neutral light-gray studio background, zero weapons, zero extra limbs, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "description": "Lv.2 beginner meadow monster (72 HP) roaming Suncrest Gate Meadow in small clusters ideal for Spread Shot clears.",
+      "reference_plate": "11_Creature_Cap_Mushroom.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02"
+      ],
+      "tier": 2
+    },
+    {
+      "id": "pebble_turtle",
+      "name": "Pebble Turtle",
+      "token": "@{Pebble Turtle}",
+      "flowName": "Pebble Turtle",
+      "kind": "creature",
+      "role": "Creature",
+      "world_layer": "vr_fantasy",
+      "dna": "knee-high compact quadrupedal starter turtle monster with a rounded mossy grey-granite dome carapace etched with pale sunlit cracks, four sturdy scaled sage-green legs, rounded reptilian head, and bright emerald eyes",
+      "dna_prompt_anchor": "@{Pebble Turtle}, knee-high compact quadrupedal starter turtle monster with a rounded mossy grey-granite dome carapace etched with pale sunlit cracks, four sturdy scaled sage-green legs, rounded reptilian head, and bright emerald eyes",
+      "visual_dna": "horizontal 16:9 widescreen creature concept sheet, single solitary knee-high compact quadrupedal starter turtle monster with a rounded mossy grey-granite dome carapace etched with pale sunlit cracks, four sturdy scaled sage-green legs, rounded reptilian head, and bright emerald eyes, centered on a clean neutral light-gray studio background, zero weapons, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "description": "Lv.3 armored beginner meadow monster (110 HP) along the Suncrest Gate Meadow brook whose stone shell highlights Origin Gunner's Resonant Mana damage.",
+      "reference_plate": "17_Creature_Pebble_Turtle.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP01",
+        "EP02"
+      ],
+      "tier": 2
+    },
+    {
+      "id": "bramwell_cole",
+      "name": "Bramwell Cole",
+      "token": "@{Bramwell Cole}",
+      "flowName": "Bramwell Cole",
+      "kind": "character",
+      "role": "Antagonist",
+      "world_layer": "vr_fantasy",
+      "dna": "broad-shouldered 29-year-old man with sharp angular jaw, slicked-back dark-ash hair with shaved temples, cold steel-grey eyes, faint diagonal eyebrow scar, calculating scowl",
+      "dna_prompt_anchor": "@{Bramwell Cole}, broad-shouldered 29-year-old man with sharp angular jaw, slicked-back dark-ash hair with shaved temples, cold steel-grey eyes, faint diagonal eyebrow scar, dark gunmetal-and-crimson Ironcrown Syndicate scout vanguard half-plate cuirass with iron-crown pauldrons over a charcoal padded gambeson, heavy riveted steel vanguard knuckle gauntlets, dark tactical trousers, iron-capped combat boots",
+      "visual_dna": "horizontal 16:9 widescreen character sheet, full-body standing front-three-quarter view of a broad-shouldered 29-year-old man with sharp angular jaw, slicked-back dark-ash hair with shaved temples, cold steel-grey eyes, faint diagonal eyebrow scar, wearing a dark gunmetal-and-crimson Ironcrown Syndicate scout vanguard half-plate cuirass with iron-crown pauldrons over a charcoal padded gambeson, heavy riveted steel vanguard knuckle gauntlets, dark tactical trousers, iron-capped combat boots, clean neutral light-gray studio background, unarmed gauntleted hands, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "description": "Ironcrown Syndicate Field Scout Captain hunting BLANK for Raymond Hargrave's Launch-Week USD cash bounty across EP02-EP04.",
+      "reference_plate": "19_Antagonist_Bramwell_Cole.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP02",
+        "EP03",
+        "EP04"
+      ],
+      "age": 29,
+      "tier": 2
+    },
+    {
+      "id": "amber_golem",
+      "name": "Amber Golem",
+      "token": "@{Amber Golem}",
+      "flowName": "Amber Golem",
+      "kind": "creature",
+      "role": "Creature",
+      "world_layer": "vr_fantasy",
+      "dna": "eight-foot towering bipedal sunlit golden-limestone quarry construct monster with jagged translucent glowing amber crystal clusters jutting from its massive shoulders and chest core, heavy blocky bare stone fists, and a single horizontal glowing amber eye slit",
+      "dna_prompt_anchor": "@{Amber Golem}, eight-foot towering bipedal sunlit golden-limestone quarry construct monster with jagged translucent glowing amber crystal clusters jutting from its massive shoulders and chest core, heavy blocky bare stone fists, and a single horizontal glowing amber eye slit",
+      "visual_dna": "horizontal 16:9 widescreen creature concept sheet, single solitary eight-foot towering bipedal sunlit golden-limestone quarry construct monster with jagged translucent glowing amber crystal clusters jutting from its massive shoulders and chest core, heavy blocky bare stone fists, and a single horizontal glowing amber eye slit, standing squarely on a clean neutral light-gray studio background, zero weapons, zero extra limbs, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "description": "Lv.12 armored limestone-and-amber quarry construct (420 HP) patrolling Amberbrook Limestone Quarry terraces.",
+      "reference_plate": "20_Creature_Amber_Golem.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP03",
+        "EP04",
+        "EP05"
+      ],
+      "tier": 2
+    },
+    {
+      "id": "crowned_dew_king",
+      "name": "Crowned Dew King",
+      "token": "@{Crowned Dew King}",
+      "flowName": "Crowned Dew King",
+      "kind": "creature",
+      "role": "Boss",
+      "world_layer": "vr_fantasy",
+      "dna": "colossal nine-foot towering translucent sapphire-cyan sovereign slime field boss with a gleaming multi-pronged golden crystallized dewdrop crown hovering atop its glossy dome, a radiant turquoise vortex core pulsing inside its gelatinous body, swirling water ripples around its wide base, and two fierce glowing bright-amber eyes",
+      "dna_prompt_anchor": "@{Crowned Dew King}, colossal nine-foot towering translucent sapphire-cyan sovereign slime field boss with a gleaming multi-pronged golden crystallized dewdrop crown hovering atop its glossy dome, a radiant turquoise vortex core pulsing inside its gelatinous body, swirling water ripples around its wide base, and two fierce glowing bright-amber eyes",
+      "visual_dna": "horizontal 16:9 widescreen boss creature concept sheet, single solitary colossal nine-foot towering translucent sapphire-cyan sovereign slime field boss with a gleaming multi-pronged golden crystallized dewdrop crown resting atop its glossy dome, a radiant turquoise vortex core pulsing inside its gelatinous body, swirling translucent water ripples around its wide base, and two fierce glowing bright-amber eyes, centered on a clean neutral light-gray studio background, zero arms, zero legs, zero weapons, 100% textless artwork, sharp black ink linework, vibrant sunlit digital VRMMO manhwa cel-shading",
+      "description": "Lv.10 Field Mini-Boss (1,850 HP) spawning in Suncrest Emerald Wilds sunken willow basin; cleared solo by Grant in EP04.",
+      "reference_plate": "21_Boss_Crowned_Dew_King.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP04"
+      ],
+      "tier": 2
+    },
+    {
+      "id": "sunforge_colossus",
+      "name": "Sunforge Colossus",
+      "token": "@{Sunforge Colossus}",
+      "flowName": "Sunforge Colossus",
+      "kind": "creature",
+      "role": "Boss",
+      "world_layer": "vr_fantasy",
+      "dna": "monumental sixteen-foot armored bipedal golden-limestone and radiant sun-amber crystal colossus guardian with a blazing cyan-and-gold solar furnace core embedded in its broad chest, massive faceted crystal-armored forearms and bare stone fists, golden runic crest shoulders, and piercing white-gold visor eyes",
+      "dna_prompt_anchor": "@{Sunforge Colossus}, monumental sixteen-foot armored bipedal golden-limestone and radiant sun-amber crystal colossus guardian with a blazing cyan-and-gold solar furnace core embedded in its broad chest, massive faceted crystal-armored forearms and bare stone fists, golden runic crest shoulders, and piercing white-gold visor eyes",
+      "visual_dna": "horizontal 16:9 widescreen boss creature concept sheet, single solitary monumental sixteen-foot armored bipedal golden-limestone and radiant sun-amber crystal colossus guardian with a blazing cyan-and-gold solar furnace core embedded in its broad chest, massive faceted crystal-armored forearms and bare stone fists, golden runic crest shoulders, and piercing white-gold visor eyes, centered on a clean neutral light-gray studio background, zero swords, zero handheld weapons, zero extra limbs, 100% textless artwork, sharp black ink linework, vibrant digital VRMMO manhwa cel-shading",
+      "description": "Lv.22 Hidden Quarry Boss (5,400 HP) inside Amberbrook Crystal Cavern — Act 1 Climax world-first solo clear in EP05.",
+      "reference_plate": "22_Boss_Sunforge_Colossus.jpg",
+      "hasPlate": true,
+      "episodes": [
+        "EP05"
+      ],
+      "tier": 1
+    }
+  ]
+}

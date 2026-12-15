@@ -1,0 +1,444 @@
+[
+  {
+    "id": "IMG_217",
+    "zone": "hollis_family_apartment",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in hollis family apartment.",
+    "narrative_sync": "Golden morning light fills the warm Hollis apartment as the sleek dive pod visor hisses open.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_218",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Grant steps out in his dark-grey hoodie, blinking against real sunlight after seven brutal launch days.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_219",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Frank Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ruth Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Around the oak dining table sit Ruth in her soft pale-blue sweater beside Hannah and Frank.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_220",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ruth Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Ruth pours Grant a warm mug of tea, smiling gently while telling him not to overwork.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_221",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Frank Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frank Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Frank sets his coffee down, quietly asking whether they still need another bridge loan for tomorrow.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_222",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Instead of answering directly, Grant nods calmly toward the glowing clinic portal on Hannah's tablet.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_223",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Hannah Hollis (IRL)",
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Hannah Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Frowning softly after her hospital shift, Hannah taps refresh on the glowing clinic billing screen.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_224",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Hannah Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Hannah Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "The status bar flickers once—then flashes emerald green across every single specialist line item!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_225",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Hannah Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Frank Hollis (IRL)",
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Hannah Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Hannah's breath catches—the entire $24,100 preventative surgery and recovery package just cleared in full!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_226",
+    "zone": "st_jude_general_icu",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "St. Jude General ICU"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in st jude general icu.",
+    "narrative_sync": "For one fleeting heartbeat, Grant remembers rain-streaked glass and a cold empty 2041 hospital room.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_227",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Hannah Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Hannah Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Hannah reads the confirmation aloud—Ruth's early preventative surgery slot is officially locked for tomorrow morning!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_228",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Hannah Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Hannah Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Quiet tears of pure relief shimmer in Hannah's hazel eyes as three years of dread vanish.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_229",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ruth Hollis (IRL)",
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ruth Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Standing from the dining table, Ruth wraps Grant in a fierce warm embrace filled with gratitude.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_230",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Frank Hollis (IRL)",
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frank Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Frank steps beside them and grips Grant's shoulder firmly, pride shining across his weathered craftsman face.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_231",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Hannah Hollis (IRL)",
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Hannah Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Checking the payment ledger closely, Hannah notices zero personal bank details attached to the transfer.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_232",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Frank Hollis (IRL)",
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frank Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Lowering his voice at the table, Frank asks quietly whether Grant's virtual trading keeps them safe.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_233",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Frank Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Grant explains calmly that encrypted zero-knowledge clearing shields their home address from every rival guild.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_234",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Frank Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Still, he asks Frank to upgrade the front lock and keep Hannah's commute routes private.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_235",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Frank Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Frank Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Sensing Grant's quiet seriousness, Frank nods once—promising nobody catches the Hollis family off guard again.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_236",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Ruth Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "With Ruth's surgery locked for tomorrow morning, Grant promises to drive her straight there himself.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_237",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Still, Grant's hazel-grey eyes harden as he remembers who ruined this family in his first life.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_238",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hannah Hollis (IRL)",
+      "Hollis Family Apartment"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Saving Ruth was phase one; breaking Ironcrown Syndicate forever and claiming Rank One comes next!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_239",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "Recharged and completely unshakeable, Grant walks back across the sunlit oak floor to his dive pod.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_240",
+    "zone": "hollis_family_apartment",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (IRL)",
+      "Hollis Family Apartment",
+      "Ironfield Neural Dive Pod"
+    ],
+    "item_refs": [
+      "Ironfield Neural Dive Pod"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (IRL)} in hollis family apartment.",
+    "narrative_sync": "He reclines inside the sleek charcoal capsule as the tinted visor seals shut—back into IRONFIELD!",
+    "locked_state_clauses": []
+  }
+]

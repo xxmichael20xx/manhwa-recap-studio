@@ -1,0 +1,468 @@
+[
+  {
+    "id": "IMG_169",
+    "lens": "35mm medium-wide sunlit tracking framing",
+    "action_layer": "Single freeze-frame moment along the sunlit emerald slope of open sunlit emerald wilderness, @{Grant Hollis (VR)} striding briskly left-to-right across tall golden-tipped wildflowers, holding @{Break-Action Mana Scattergun} in right gloved hand with empty open left hand angled forward for balance, crisp alert gaze scanning the distant willow bend, clean waist belt with zero hip scabbards and zero brass shells, vibrant morning daylight under clear cerulean sky.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Smooth lateral tracking glide across sunlit wildflowers as Grant strides forward, cobalt coat tails rippling in morning breeze with drifting pollen motes.",
+    "vr_overlay": null
+  },
+  {
+    "id": "IMG_170",
+    "lens": "50mm medium eye-level framing",
+    "action_layer": "Single freeze-frame interaction near the sunlit meadow willow bend, @{Grant Hollis (VR)} pausing on the left facing right while holding @{Break-Action Mana Scattergun} in right gloved hand with empty open left hand lowered at his side, tiny luminous @{System Fairy Pip} hovering eagerly at upper center-right with outstretched palms gesturing toward a gleaming silver-trimmed field chest nestled beneath drooping willow branches on the far right, bright sunlit grass and turquoise brook gleaming beyond.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Gentle camera push-in as Pip bobs excitedly with fluttering golden wings, willow fronds swaying and sunlight sparkling off the silver field chest.",
+    "vr_overlay": null
+  },
+  {
+    "id": "IMG_171",
+    "lens": "35mm wide-angle establishing combat framing",
+    "action_layer": "Single freeze-frame standoff on sunlit emerald grass beside the willow bend, @{Grant Hollis (VR)} braced in combat stance on the left foreground facing right while gripping @{Break-Action Mana Scattergun} with both gloved hands angled low-ready, confronting a single stout hostile @{Cap Mushroom} positioned on the right foreground blocking the sunlit patch in front of the gleaming silver field chest, zero hip scabbards, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Subtle low push-in across sunlit meadow grass as the crimson-capped monster hops defensively in place while Grant settles into a firm stance.",
+    "vr_overlay": {
+      "target": {
+        "name": "Cap Mushroom",
+        "lv": 2,
+        "hp_before": 72,
+        "hp_after": 72,
+        "max_hp": 72,
+        "x": 0.74,
+        "y": 0.22,
+        "hit_at": 0.26
+      },
+      "skill_pill": "TARGET LOCKED | SILVER CHEST GUARD"
+    }
+  },
+  {
+    "id": "IMG_172",
+    "lens": "50mm tight over-the-shoulder aim framing",
+    "action_layer": "Single freeze-frame sighting moment across sunlit meadow grass, @{Grant Hollis (VR)} positioned on the left foreground facing right in a poised half-profile while gripping @{Break-Action Mana Scattergun} with both gloved hands raised to shoulder height, luminous electric-cyan mana sight gleaming along the twin blued-steel barrels aligned directly toward the charging @{Cap Mushroom} across open grass on the right, silver chest gleaming beneath the willow behind, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Tight steady zoom along the twin blued-steel barrels as the cyan mana sight pulses brightly and wildflowers sway beneath the advancing monster.",
+    "vr_overlay": {
+      "target": {
+        "name": "Cap Mushroom",
+        "lv": 2,
+        "hp_before": 72,
+        "hp_after": 72,
+        "max_hp": 72,
+        "x": 0.74,
+        "y": 0.22,
+        "hit_at": 0.26
+      },
+      "skill_pill": "AIM LOCK | BASIC SHOT READY"
+    }
+  },
+  {
+    "id": "IMG_173",
+    "lens": "35mm low-angle dynamic action framing",
+    "action_layer": "Single freeze-frame discharge instant in bright morning sunlight, @{Grant Hollis (VR)} planted on the left foreground facing right while gripping @{Break-Action Mana Scattergun} with both gloved hands braced tightly against recoil as a concentrated lance of electric-cyan mana fire erupts from the twin muzzles across open grass toward the oncoming @{Cap Mushroom} on the right, cut grass blades kicked upward by the shockwave, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Crisp recoil snap with electric-cyan muzzle flare expanding forward across sunlit emerald grass while coat hems whip backward from the blast.",
+    "vr_overlay": {
+      "target": {
+        "name": "Cap Mushroom",
+        "lv": 2,
+        "hp_before": 72,
+        "hp_after": 72,
+        "max_hp": 72,
+        "x": 0.74,
+        "y": 0.22,
+        "hit_at": 0.26
+      },
+      "skill_pill": "BASIC SHOT | -1 MP | RELOAD 1.8s"
+    }
+  },
+  {
+    "id": "IMG_174",
+    "lens": "35mm dynamic low-angle impact framing",
+    "action_layer": "Single freeze-frame impact burst across sunlit emerald meadow grass, @{Grant Hollis (VR)} holding his grounded firing stance on the left foreground facing right while gripping @{Break-Action Mana Scattergun} with both gloved hands as a blinding cyan mana starburst detonates square against the crimson spotted dome of the @{Cap Mushroom} on the right, hurling the stunned mark backward with flying turf and golden impact sparks, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Sharp impact camera jolt as radiant cyan mana sparks burst across the crimson cap, skidding the stunned monster backward over crushed wildflowers.",
+    "vr_overlay": {
+      "target": {
+        "name": "Cap Mushroom",
+        "lv": 2,
+        "hp_before": 72,
+        "hp_after": 24,
+        "max_hp": 72,
+        "x": 0.72,
+        "y": 0.22,
+        "hit_at": 0.26
+      },
+      "hits": [
+        {
+          "value": "-48",
+          "crit": true,
+          "x": 0.72,
+          "y": 0.44,
+          "at": 0.26
+        }
+      ],
+      "skill_pill": "BASIC SHOT | -1 MP | CRIT HIT"
+    }
+  },
+  {
+    "id": "IMG_175",
+    "lens": "24mm dynamic low-angle wide action framing",
+    "action_layer": "Single freeze-frame finishing blast in bright sunlit meadow clearing, @{Grant Hollis (VR)} standing steady on the left foreground facing right while gripping @{Break-Action Mana Scattergun} with both gloved hands trailing crisp wisps of cyan mana vapor from the twin muzzles as the defeated @{Cap Mushroom} on the right shatters into ascending luminous turquoise and gold pixel-light embers, leaving the gleaming silver field chest unguarded beneath the willow on the far right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Smooth slow pan right as sparkling turquoise pixel embers drift skyward from the dissolved monster, revealing the sunlit silver chest glowing beneath willow fronds.",
+    "vr_overlay": {
+      "target": {
+        "name": "Cap Mushroom",
+        "lv": 2,
+        "hp_before": 24,
+        "hp_after": 0,
+        "max_hp": 72,
+        "x": 0.72,
+        "y": 0.22,
+        "hit_at": 0.24
+      },
+      "hits": [
+        {
+          "value": "-24",
+          "crit": false,
+          "x": 0.72,
+          "y": 0.44,
+          "at": 0.24
+        }
+      ],
+      "skill_pill": "BASIC SHOT | -1 MP | TARGET DEFEATED"
+    }
+  },
+  {
+    "id": "IMG_176",
+    "lens": "28mm wide low-angle dynamic action framing",
+    "action_layer": "Single freeze-frame ambush eruption across sunlit wildflowers beside the willow bend, @{Grant Hollis (VR)} planted sharp on the far left foreground facing right while gripping @{Break-Action Mana Scattergun} with both gloved hands raised in defensive combat stance as two armored @{Pebble Turtle} burst from tall grass at center-right and three aggressive @{Cap Mushroom} vault out from the wildflowers on the far right beside the silver chest, flying petals and kicked clods of soil in bright daylight, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Slow subtle tense push-in keeping every character strictly in their exact Start Frame positions. Grant holds his grounded defensive stance on the left gripping his scattergun steadily with coat and hair swaying in the sunlit breeze, while the two Pebble Turtles on the ground step slightly forward and the three Cap Mushrooms stay grounded in the wildflowers rustling forward beside the silver chest. Strictly preserve the exact AMBUSH TRIGGERED banner and all five monster nameplates unchanged; zero teleporting, zero flying mushrooms, zero character swapping sides, zero gunfire or beams.",
+    "vr_overlay": {
+      "targets": [
+        {
+          "name": "Pebble Turtle",
+          "lv": 3,
+          "hp_before": 110,
+          "hp_after": 110,
+          "max_hp": 110,
+          "x": 0.6,
+          "y": 0.2,
+          "hit_at": 0.26
+        },
+        {
+          "name": "Cap Mushroom",
+          "lv": 2,
+          "hp_before": 72,
+          "hp_after": 72,
+          "max_hp": 72,
+          "x": 0.82,
+          "y": 0.3,
+          "hit_at": 0.26
+        }
+      ],
+      "banner": "AMBUSH TRIGGERED! 5 HOSTILES DETECTED",
+      "skill_pill": "COMBAT ALERT | 2x TURTLE + 3x MUSHROOM"
+    }
+  },
+  {
+    "id": "IMG_177",
+    "lens": "28mm wide low-angle dynamic action framing",
+    "action_layer": "Tactical encirclement across sunlit open sunlit emerald wilderness: @{Grant Hollis (VR)} stands angled on the far left facing right gripping @{Break-Action Mana Scattergun} with both gloved hands while two armored @{Pebble Turtle} fan across center-right emerald grass and three lunging @{Cap Mushroom} spread along the far right blocking the dirt wilderness trail leading back toward distant rolling hills, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Slow high-angle arc across the sunlit meadow showing five hostile monsters fanning wide across emerald grass to seal off the distant stone footbridge.",
+    "vr_overlay": {
+      "targets": [
+        {
+          "name": "Pebble Turtle",
+          "lv": 3,
+          "hp_before": 110,
+          "hp_after": 110,
+          "max_hp": 110,
+          "x": 0.58,
+          "y": 0.2,
+          "hit_at": 0.26
+        },
+        {
+          "name": "Cap Mushroom",
+          "lv": 2,
+          "hp_before": 72,
+          "hp_after": 72,
+          "max_hp": 72,
+          "x": 0.8,
+          "y": 0.28,
+          "hit_at": 0.26
+        }
+      ],
+      "skill_pill": "RETREAT BLOCKED | 5 HOSTILES ACTIVE"
+    }
+  },
+  {
+    "id": "IMG_178",
+    "lens": "35mm medium low-angle dynamic action framing",
+    "action_layer": "Single freeze-frame wide-cone mana discharge across sunlit emerald grass, @{Grant Hollis (VR)} planted in a wide low firing stance on the far left facing right while gripping @{Break-Action Mana Scattergun} with both gloved hands leveled at chest height as a broad fan of blazing electric-cyan mana pellets blasts outward across open space toward two advancing @{Pebble Turtle} at center-right and three rushing @{Cap Mushroom} on the far right, bright muzzle flash illuminating his cobalt coat sleeves, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Dynamic camera kickback as a wide cone of electric-cyan mana pellets rockets across the sunlit grass toward the surging monster front line.",
+    "vr_overlay": {
+      "targets": [
+        {
+          "name": "Pebble Turtle",
+          "lv": 3,
+          "hp_before": 110,
+          "hp_after": 110,
+          "max_hp": 110,
+          "x": 0.62,
+          "y": 0.2,
+          "hit_at": 0.26
+        },
+        {
+          "name": "Cap Mushroom",
+          "lv": 2,
+          "hp_before": 72,
+          "hp_after": 72,
+          "max_hp": 72,
+          "x": 0.82,
+          "y": 0.3,
+          "hit_at": 0.26
+        }
+      ],
+      "skill_pill": "SPREAD SHOT | CONE MANA BLAST"
+    }
+  },
+  {
+    "id": "IMG_179",
+    "lens": "28mm wide low-angle dynamic action framing",
+    "action_layer": "Single freeze-frame multi-mark impact wave across sunlit wildflowers, @{Grant Hollis (VR)} anchored on the far left facing right while gripping @{Break-Action Mana Scattergun} with both gloved hands through lingering cyan recoil trails as crackling turquoise mana shockwaves slam simultaneously into the mossy granite shells of two @{Pebble Turtle} at center and stagger three @{Cap Mushroom} across the far right with flying grass blades and bright sparks, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Punchy micro-shake across the wide battleground as bright cyan shockwaves ripple across armored shells and crimson caps, jolting the front pack backward.",
+    "vr_overlay": {
+      "targets": [
+        {
+          "name": "Pebble Turtle",
+          "lv": 3,
+          "hp_before": 110,
+          "hp_after": 76,
+          "max_hp": 110,
+          "x": 0.56,
+          "y": 0.2,
+          "hit_at": 0.24
+        },
+        {
+          "name": "Cap Mushroom",
+          "lv": 2,
+          "hp_before": 72,
+          "hp_after": 38,
+          "max_hp": 72,
+          "x": 0.8,
+          "y": 0.26,
+          "hit_at": 0.28
+        }
+      ],
+      "hits": [
+        {
+          "value": "-34",
+          "crit": false,
+          "x": 0.54,
+          "y": 0.44,
+          "at": 0.24
+        },
+        {
+          "value": "-34",
+          "crit": false,
+          "x": 0.72,
+          "y": 0.4,
+          "at": 0.28
+        },
+        {
+          "value": "-34",
+          "crit": false,
+          "x": 0.84,
+          "y": 0.48,
+          "at": 0.32
+        }
+      ],
+      "skill_pill": "SPREAD SHOT | 3x HIT | -34 DMG"
+    }
+  },
+  {
+    "id": "IMG_180",
+    "lens": "35mm medium-wide dynamic pivot framing",
+    "action_layer": "Combat reload pivot on dew-slick sunlit meadow grass: @{Grant Hollis (VR)} slides swiftly sideways on the far left facing right gripping @{Break-Action Mana Scattergun} with both gloved hands hinged open venting pale cyan vapor while two scuffed @{Pebble Turtle} lumber at center-right and three regrouping @{Cap Mushroom} advance across the far right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Swift sideways tracking glide as Grant pivots across sunlit grass with open venting barrels while the pursuing pack surges forward across center-right.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":76,\"hp_after\":76,\"max_hp\":110,\"x\":0.56,\"y\":0.22},{\"name\":\"Cap Mushroom\",\"lv\":2,\"hp_before\":38,\"hp_after\":38,\"max_hp\":72,\"x\":0.8,\"y\":0.24}]}"
+  },
+  {
+    "id": "IMG_181",
+    "lens": "50mm dynamic action recoil framing",
+    "action_layer": "Single freeze-frame snap-shot release in bright morning sunlight, @{Grant Hollis (VR)} rooted on the far left facing right with sharp focused gaze while gripping @{Break-Action Mana Scattergun} with both gloved hands locked shut and canted horizontally, firing a razor-bright braided electric-cyan energy bolt streaking diagonally across open emerald grass past two @{Pebble Turtle} advancing at center straight toward a flanking @{Cap Mushroom} bounding along the far right edge, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Fast whip-pan right tracking a blazing braided cyan energy bolt slicing cleanly past two armored shells straight toward the flanking crimson monster.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":76,\"hp_after\":76,\"max_hp\":110,\"x\":0.54,\"y\":0.22},{\"name\":\"Cap Mushroom\",\"lv\":2,\"hp_before\":38,\"hp_after\":38,\"max_hp\":72,\"x\":0.82,\"y\":0.22}]}"
+  },
+  {
+    "id": "IMG_182",
+    "lens": "24mm wide dynamic chain-rebound framing",
+    "action_layer": "Chain-rebound detonation across sunlit open sunlit emerald wilderness: @{Grant Hollis (VR)} stands braced on the far left facing right gripping @{Break-Action Mana Scattergun} with both gloved hands as a crackling electric-cyan arc shatters one flanking @{Cap Mushroom} on the far right into rising light sparks while rebounding cleanly across two armored @{Pebble Turtle} at center-right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Crisp flash-impact jolt as the far-right monster shatters into glowing embers and a jagged cyan energy arc rebounds sharply across two stone shells.",
+    "vr_overlay": {
+      "targets": [
+        {
+          "name": "Cap Mushroom",
+          "lv": 2,
+          "hp_before": 38,
+          "hp_after": 0,
+          "max_hp": 72,
+          "x": 0.8,
+          "y": 0.22,
+          "hit_at": 0.22
+        },
+        {
+          "name": "Pebble Turtle",
+          "lv": 3,
+          "hp_before": 76,
+          "hp_after": 58,
+          "max_hp": 110,
+          "x": 0.56,
+          "y": 0.24,
+          "hit_at": 0.36
+        }
+      ],
+      "hits": [
+        {
+          "value": "-52",
+          "crit": true,
+          "x": 0.8,
+          "y": 0.44,
+          "at": 0.22
+        },
+        {
+          "value": "-18",
+          "crit": false,
+          "x": 0.56,
+          "y": 0.48,
+          "at": 0.36
+        }
+      ],
+      "skill_pill": "RICOCHET SHOT | FLANK KO | BOUNCE HIT"
+    }
+  },
+  {
+    "id": "IMG_183",
+    "lens": "35mm low-angle dynamic action framing",
+    "action_layer": "Close-quarters defensive shot on sunlit meadow grass: @{Grant Hollis (VR)} leans back on his heels on the far left facing right gripping @{Break-Action Mana Scattergun} with both gloved hands firing a bright cyan blast straight into a lunging @{Cap Mushroom} on the far right while two armored @{Pebble Turtle} advance across center-right wildflowers, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Tight kinetic push-in as Grant snaps off a hip-level cyan blast, shoving the lunging red-capped monster backward while two armored turtles close in.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":58,\"hp_after\":58,\"max_hp\":110,\"x\":0.56,\"y\":0.26},{\"name\":\"Cap Mushroom\",\"lv\":2,\"hp_before\":72,\"hp_after\":42,\"max_hp\":72,\"x\":0.8,\"y\":0.2,\"hit_at\":0.25}],\"hits\":[{\"value\":\"-30\",\"crit\":false,\"x\":0.76,\"y\":0.42,\"at\":0.25}]}"
+  },
+  {
+    "id": "IMG_184",
+    "lens": "28mm wide high-tension encirclement framing",
+    "action_layer": "Closing pressure across sunlit emerald grass: @{Grant Hollis (VR)} backpedals sharply on the far left facing right gripping @{Break-Action Mana Scattergun} with both gloved hands as its dim breech capacitor cycles slowly while two furious @{Pebble Turtle} charge at center-right and two remaining @{Cap Mushroom} bound forward across the far right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Urgent slightly elevated camera sweep as four relentless meadow monsters tighten their semicircle across bright grass while Grant backpedals with cycling barrels.",
+    "vr_overlay": {
+      "targets": [
+        {
+          "name": "Pebble Turtle",
+          "lv": 3,
+          "hp_before": 110,
+          "hp_after": 110,
+          "max_hp": 110,
+          "x": 0.58,
+          "y": 0.2,
+          "hit_at": 0.26
+        },
+        {
+          "name": "Cap Mushroom",
+          "lv": 2,
+          "hp_before": 42,
+          "hp_after": 42,
+          "max_hp": 72,
+          "x": 0.8,
+          "y": 0.28,
+          "hit_at": 0.26
+        }
+      ],
+      "skill_pill": "CAPACITOR CYCLING | 4 HOSTILES CLOSING"
+    }
+  },
+  {
+    "id": "IMG_185",
+    "lens": "50mm medium-close crisis HUD framing",
+    "action_layer": "Mid-reload crisis in sunlit open sunlit emerald wilderness: @{Grant Hollis (VR)} stands caught off-balance on the far left facing right gripping open-hinged @{Break-Action Mana Scattergun} with both gloved hands beside glowing red-tinted @{System HUD Panel} while two armored @{Pebble Turtle} barrel forward at center-right and two @{Cap Mushroom} close across the far right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Tense slow zoom as the floating HUD panel flashes warning red beside Grant's open barrels while the lead granite turtle hunkers to charge.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":110,\"hp_after\":110,\"max_hp\":110,\"x\":0.56,\"y\":0.22},{\"name\":\"Cap Mushroom\",\"lv\":2,\"hp_before\":42,\"hp_after\":42,\"max_hp\":72,\"x\":0.82,\"y\":0.24}]}"
+  },
+  {
+    "id": "IMG_186",
+    "lens": "35mm ground-level low-angle dynamic action framing",
+    "action_layer": "Single freeze-frame incoming ramming lunge across sunlit meadow turf, @{Grant Hollis (VR)} planting his left boot defensively on the left foreground facing right while gripping @{Break-Action Mana Scattergun} with both gloved hands still hinged open at waist height, as the lead @{Pebble Turtle} rockets low across the emerald grass from the right with head tucked and mossy granite carapace aimed straight at his forward shin, kicked soil and crushed wildflowers spraying upward, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Fast low-angle rush camera surging from right to left as the granite-shelled turtle rockets across torn turf straight toward Grant's forward shin.",
+    "vr_overlay": {
+      "target": {
+        "name": "Pebble Turtle",
+        "lv": 3,
+        "hp_before": 110,
+        "hp_after": 110,
+        "max_hp": 110,
+        "x": 0.72,
+        "y": 0.22,
+        "hit_at": 0.26
+      },
+      "skill_pill": "MP LOW: 2/45 | INCOMING SHELL RAM"
+    }
+  },
+  {
+    "id": "IMG_187",
+    "lens": "35mm tight low-angle impact action framing",
+    "action_layer": "Single freeze-frame bone-rattling collision on sunlit emerald meadow grass, @{Grant Hollis (VR)} jolting sharply upward and backward on the left foreground facing right with gritted jaw and wincing pale-amber eyes, faint grass stains along cobalt-blue coat hem and white-and-navy boots, scuffed left cuff, gripping @{Break-Action Mana Scattergun} with both gloved hands angled outward for balance as the mossy granite dome of the lead @{Pebble Turtle} slams squarely against his forward shin from the right in a shock-ring of white dust, torn blades of grass, and crimson-orange hit-sparks, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Brief sharp impact camera jolt followed by slow-motion micro-vibration locked strictly to the exact Start Frame collision pose. Grant remains upright in his staggered recoil stance firmly gripping his Break-Action Mana Scattergun in both hands as his coat whips back, dust puffs and tiny impact sparks scatter outward from the Pebble Turtle's mossy shell striking his shin, and meadow grass bends in the shockwave. Strictly preserve Grant's gun in both hands, his grounded upright recoil pose, and the exact static BLANK and Pebble Turtle nameplates and -42 text; zero weapon disappearing, zero jumping into the air, zero falling flat on the ground, zero new text or UI changes.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"BLANK\",\"lv\":2,\"hp_before\":134,\"hp_after\":92,\"max_hp\":138,\"x\":0.24,\"y\":0.16,\"hit_at\":0.22},{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":110,\"hp_after\":110,\"max_hp\":110,\"x\":0.76,\"y\":0.22}],\"hits\":[{\"value\":\"-42\",\"crit\":false,\"x\":0.42,\"y\":0.48,\"at\":0.22}]}"
+  },
+  {
+    "id": "IMG_188",
+    "lens": "28mm wide dynamic defensive skid framing",
+    "action_layer": "Evasive skid across sunlit wildflowers with faint grass stains along cobalt-blue coat hem, scuffed left cuff: @{Grant Hollis (VR)} slides backward on the far left facing right holding @{Break-Action Mana Scattergun} in right gloved hand while his left gloved hand draws a glowing blue glass flask beside floating @{System HUD Panel}, as two armored @{Pebble Turtle} press across center-right and two @{Cap Mushroom} advance from the far right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Rapid backward tracking slide as Grant's boots carve twin grooves through sunlit grass while his left hand snatches the glowing blue glass flask.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":110,\"hp_after\":110,\"max_hp\":110,\"x\":0.56,\"y\":0.22},{\"name\":\"Cap Mushroom\",\"lv\":2,\"hp_before\":42,\"hp_after\":42,\"max_hp\":72,\"x\":0.82,\"y\":0.24}]}"
+  },
+  {
+    "id": "IMG_189",
+    "lens": "50mm dynamic medium-close potion surge framing",
+    "action_layer": "Potion surge in sunlit open sunlit emerald wilderness with faint grass stains along cobalt-blue coat hem, scuffed left cuff: @{Grant Hollis (VR)} stands sideways on the far left facing right holding @{Break-Action Mana Scattergun} in right gloved hand while lifting an uncorked glowing blue glass flask to his lips with his left gloved hand beside radiant @{System HUD Panel}, as two charging @{Pebble Turtle} close at center-right and two @{Cap Mushroom} approach on the far right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Radiant sapphire mana ribbons spiral swiftly upward around Grant as he drinks the flask while the floating HUD gleams brightly against oncoming monsters.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":110,\"hp_after\":110,\"max_hp\":110,\"x\":0.56,\"y\":0.22},{\"name\":\"Cap Mushroom\",\"lv\":2,\"hp_before\":42,\"hp_after\":42,\"max_hp\":72,\"x\":0.82,\"y\":0.24}],\"hits\":[{\"value\":\"+25 MP\",\"crit\":false,\"x\":0.28,\"y\":0.34,\"at\":0.28}]}"
+  },
+  {
+    "id": "IMG_190",
+    "lens": "28mm wide tight-foreground dynamic action framing",
+    "action_layer": "Single freeze-frame weapon lock-shut across sunlit emerald grass, @{Grant Hollis (VR)} leaning aggressively forward on the far left facing right with steely pale-amber eyes, faint grass stains along cobalt-blue coat hem and white-and-navy boots, scuffed left cuff, gripping @{Break-Action Mana Scattergun} with both gloved hands locked solidly shut as fresh electric-cyan lightning floods the breech capacitor in a dazzling turquoise flare, facing the rushing lead @{Pebble Turtle} at center-right and two advancing @{Cap Mushroom} on the far right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Crisp forward snap-zoom as electric-cyan arcs surge intensely through the locked breech capacitor while Grant sets his boots firmly against the charging pack.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":110,\"hp_after\":110,\"max_hp\":110,\"x\":0.58,\"y\":0.24},{\"name\":\"Cap Mushroom\",\"lv\":2,\"hp_before\":42,\"hp_after\":42,\"max_hp\":72,\"x\":0.82,\"y\":0.22}]}"
+  },
+  {
+    "id": "IMG_191",
+    "lens": "35mm low-angle dynamic counter-strike framing",
+    "action_layer": "Counter-strike discharge in sunlit meadow air with faint grass stains along cobalt-blue coat hem, scuffed left cuff: @{Grant Hollis (VR)} leans into a sharp forward lunge on the far left facing right gripping @{Break-Action Mana Scattergun} with both gloved hands unleashing a dense crackling electric-cyan tether-slug straight across open grass toward the lead @{Pebble Turtle} at center-right while two flanking @{Cap Mushroom} hover on the far right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "AMBIENT",
+    "animation_prompt": "Kinetic forward surge tracking a blazing cyan runic beam trailing glowing spectral chain-links straight from Grant's twin barrels toward the charging turtle.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":110,\"hp_after\":110,\"max_hp\":110,\"x\":0.6,\"y\":0.22},{\"name\":\"Cap Mushroom\",\"lv\":2,\"hp_before\":42,\"hp_after\":42,\"max_hp\":72,\"x\":0.84,\"y\":0.24}]}"
+  },
+  {
+    "id": "IMG_192",
+    "lens": "24mm wide dynamic tether detonation framing",
+    "action_layer": "Decisive tether detonation across sunlit open sunlit emerald wilderness with faint grass stains along cobalt-blue coat hem, scuffed left cuff: @{Grant Hollis (VR)} holds steady follow-through on the far left facing right gripping @{Break-Action Mana Scattergun} with both gloved hands as heavy glowing electric-cyan runic chains erupt around the cracked mossy-granite carapace of the lead @{Pebble Turtle} bolting it solid to emerald turf at center-right while two startled @{Cap Mushroom} skid back on the far right, zero brass shells, opposing combat confrontation across open space, zero side-by-side companion pose, zero tame pet posture.",
+    "animation_priority": "PRIORITY_VIDEO",
+    "animation_prompt": "Subtle crisp camera shake locked to the exact Start Frame composition. Grant holds his firm follow-through stance on the left with a tiny fading cyan muzzle spark and delicate thin wisp of pale-blue mana smoke drifting from the barrels, while the bright cyan tether chains wrapped around the Pebble Turtle tighten and glint with small sparks against kicking blades of grass as the two Cap Mushrooms behind it flinch slightly. Strictly preserve the exact existing static nameplates; zero manga speedlines, zero giant CRITICAL HIT flash, zero duplicate top-right HUD bars, zero laser beam, zero extra damage numbers.",
+    "vr_overlay": "{\"targets\":[{\"name\":\"Pebble Turtle\",\"lv\":3,\"hp_before\":110,\"hp_after\":50,\"max_hp\":110,\"x\":0.6,\"y\":0.2,\"hit_at\":0.24},{\"name\":\"Cap Mushroom\",\"lv\":2,\"hp_before\":42,\"hp_after\":42,\"max_hp\":72,\"x\":0.84,\"y\":0.24}],\"hits\":[{\"value\":\"-60\",\"crit\":true,\"x\":0.68,\"y\":0.42,\"at\":0.24}]}"
+  }
+]

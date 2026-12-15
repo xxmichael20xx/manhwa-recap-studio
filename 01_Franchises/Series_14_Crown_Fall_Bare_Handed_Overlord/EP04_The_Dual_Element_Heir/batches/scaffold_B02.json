@@ -1,0 +1,478 @@
+[
+  {
+    "id": "IMG_025",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Rising cleanly inside the left attacker's swing, Cole snaps a sharp palm check against the mercenary's sword wrist with a pop of blue static. Numbness shoots up the guard's arm immediately, sending his glowing blade spinning helplessly across the dirt.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_026",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Pivoting hard off his back foot, Cole rams his right obsidian knuckle-band squarely into the second flanker's armored sternum. Compressed wind bursts off his fist, lifting the mercenary clean off his boots and slamming him flat against the concrete bunker.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_027",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in ashen ridge relay outpost.",
+    "narrative_sync": "Watching three squadmates drop inside five seconds, the console operator rushes forward behind a heavy downward chop while his partner lunges low at Cole's shins. Both mercenaries dump full mana into their blades to force a clean kill shot.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_028",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Stepping directly inside the low slash before its edge accelerates, Cole jams his left forearm tight against the crouched attacker's wrist and pins it down. His Level Seven Marrow-Forged bone holds solid like cast iron without giving half an inch.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_029",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Flaring sharp electric-blue arcs around his exposed obsidian knuckle-bands, Cole drives a tight right uppercut straight into the console guard's breastplate. Blinding sparks erupt across the dented iron rig as the strike blows him straight off balance.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_030",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "With the console guard already sprawled unconscious in splintered crates behind him, Cole closes fast on the last retreating sentry racing for the bunker switch. Dropping low across the gravel, he hooks a sharp sweeping heel behind both ankles.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_031",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Dropping onto one knee beside the tripped sentry, Cole snaps a controlled open-palm strike against the side of his mask that knocks him cleanly out. In under thirty seconds, every Ashen Crown Enforcer on the ridge lies motionless across the gravel.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_032",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Letting out a steady breath into the dusty wind, Cole shakes faint electric sparks off his bruised knuckles and turns toward the humming cipher mast. Violet pulses still flash rapidly upward from its bolted steel junction box toward the clouds.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_033",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Planting both boots solidly beside the steel tower with jagged earthen shock-aura orbiting his knuckle-bands, Cole drives a full-force palm strike straight through the mast's armored junction box. Thick iron bolts shear apart in a shower of violet sparks as the column buckles.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_034",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ashen ridge relay outpost.",
+    "narrative_sync": "The snapped steel cipher mast slams hard across the scorched basalt ridge in a hiss of dying violet smoke, killing the Bastion 4 signal flat. Only dry red wasteland wind whistles past the ruined radar dishes and silent concrete bunker.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_035",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Moving quickly across the yard before patrol drones sweep the ridge, Cole kneels beside the five dropped mana-tempered enforcer blades. Without gripping a single hilt, he sweeps his cracked iron ring over the steel and pulls every sword into storage.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_036",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Inside his expanded Spatial Inventory, the Zero-Throne Crucible crushes all five mana-tempered blades straight into weightless dust in one quiet pulse. Four thousand fresh Crucible Essence rushes back into his channels, lifting his reserve cleanly up to twenty thousand.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_037",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Ashen Ridge Relay Outpost",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 7 | HP 440/440 | MP 340/340 | CE 20000",
+    "visual_literal": "NONE in ashen ridge relay outpost.",
+    "narrative_sync": "The translucent System HUD Panel flashes bright cyan, confirming Level Seven physique, four hundred forty health, three hundred forty mana, and twenty thousand Crucible Essence banked. Every ambush the Ashen Crown sends out only feeds his growth faster.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_038",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Stepping through the smoking concrete doorway, Cole spots the bunker's armored relay console flashing red as an automatic purge routine starts counting down. Before the drive wipes its own logs clean, he reaches straight into the sparking metal slot.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_039",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost",
+      "Ashen Tribute Manifest"
+    ],
+    "item_refs": [
+      "Ashen Tribute Manifest"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Pulling the battered hexagonal metal data-slate free from the melting dock, Cole tilts the Ashen Tribute Manifest toward the doorway light. An inverted seven-point crimson crown emblem sits stamped coldly across the dark armored casing beside a glowing amber lattice.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_040",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost",
+      "Ashen Tribute Manifest"
+    ],
+    "item_refs": [
+      "Ashen Tribute Manifest"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Feeding a thin thread of cyan mana through the damaged relay pins, Cole cracks the basic field lock and scrolls down the active convoy ledger. Every delivery route traces straight north into Bastion 3's fortified Iron Ledger Rift Exchange Hall.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_041",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost",
+      "Ashen Tribute Manifest"
+    ],
+    "item_refs": [
+      "Ashen Tribute Manifest"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Cole's dark eyes harden as he reads the weekly tribute quotas carved directly out of outer-wall hunters. Bastion 3's exchange brokers have been skimming forty percent of every raw Rift core to fund secret Ashen Crown tributes for a Regional Monarch.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_042",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost",
+      "Cracked Iron Ring",
+      "Ashen Tribute Manifest"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "Ashen Tribute Manifest"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Stowing the encrypted manifest safely inside his iron ring, Cole steps out onto the ridge looking north along the broken highway toward Bastion 3. If guild brokers are feeding a Regional Monarch using scavengers' blood, he is walking straight to their counter.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_043",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 rift exchange hall.",
+    "narrative_sync": "Fourteen days later, on Day 526, only two thousand five hundred twelve Emperors remain alive as Regional Monarchs devour Lesser Emperors across Earth. Inside Bastion 3's cavernous Rift Exchange Hall, harsh concrete floodlights glare down over iron refining counters and cyan scales.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_044",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Crossing the polished concrete trading floor after hiking the wasteland corridor, Cole steps through the heavy entry gates in a clean dark charcoal trench coat. Swapping out his scorched Bastion 4 coat keeps guild spotters from recognizing his silhouette on sight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_045",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Rust-Wall Scavengers",
+      "Iron Ledger Auditors",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Rust-Wall Scavengers} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Along the heavy iron counters, tired outer-wall scavengers haul dusty sacks of raw Rift cores up to visored Iron Ledger Auditors. Overhead ticker boards flash brutal refining cuts while armed guild guards watch every scale from elevated steel catwalks above.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_046",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Broker Marcus Reed",
+      "Rust-Wall Scavengers",
+      "Iron Ledger Auditors",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Broker Marcus Reed} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Behind the central appraisal desk, senior broker Marcus Reed taps his brass ledger impatiently and tells a bruised scavenger to accept sixty percent or leave empty-handed. Forty percent of every raw monster core disappears straight into the guild's monopoly refining fee.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_047",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Rust-Wall Scavengers",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Watching the frustrated scavenger shuffle away holding barely half the Mana Shards his hunt earned, Cole steps calmly into the open lane before the main iron counter. Every brutal number listed inside the Ashen Tribute Manifest plays out openly right here.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_048",
+    "zone": "bastion_3_rift_exchange_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Broker Marcus Reed",
+      "Obsidian-Banded Cole",
+      "Bastion 3 — Rift Exchange Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Broker Marcus Reed} in bastion 3 rift exchange hall.",
+    "narrative_sync": "Marcus Reed glances over his narrow spectacles at the quiet man in the plain dark coat and wrapped obsidian knuckle-bands. Judging Cole as just another desperate outer-wall drifter needing quick coins, Reed waves dismissively toward the scarred iron intake tray.",
+    "locked_state_clauses": []
+  }
+]

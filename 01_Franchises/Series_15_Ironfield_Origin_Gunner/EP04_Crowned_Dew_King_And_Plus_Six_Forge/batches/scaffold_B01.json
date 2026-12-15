@@ -1,0 +1,492 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Inside sunlit Suncrest Forge Hall, BLANK grips his first warm-gold enchanting scroll tight.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_002",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest forge hall.",
+    "narrative_sync": "[SYSTEM] Careful, partner! Syndicate eyes sweep these open hearths looking for unique weapons!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_003",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "PRIVATE BOOTH: -4 GOLD | LIQUID: 30 GOLD | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Smart call—Grant pays four liquid Gold to rent an enclosed private mana-anvil booth.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_004",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Heavy white-stone alcove shutters slide shut, sealing away every curious forge watcher outside.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_005",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Safe behind closed stone walls, Grant finally draws his blued-steel Break-Action Mana Scattergun.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_006",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest forge hall.",
+    "narrative_sync": "[SYSTEM] Thirty liquid Gold left, six Golden Enchant Scrolls lined up—zero safe-zone break risk!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_007",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Bramwell Cole",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Meanwhile in Emerald Wilds, furious Bramwell Cole drives his Ironcrown raid toward willow water.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_008",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Back inside the quiet booth, Grant cracks the first glowing anvil wax seal!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_009",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ENHANCE SUCCESS: SCATTERGUN +1 | SAFE TIER | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Warm golden runes sear into blued steel—guaranteed safe upgrade, hitting plus-one cleanly!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_010",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest forge hall.",
+    "narrative_sync": "[SYSTEM] Plus-one locked! Tear the second and third scrolls fast before Bramwell steals aggro!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_011",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ENHANCE SUCCESS: SCATTERGUN +2 | SAFE TIER | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Scroll two bursts into golden sparks over the cyan anvil, surging straight to plus-two!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_012",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ENHANCE SUCCESS: SCATTERGUN +3 | SAFE TIER | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Seconds later scroll three flashes bright gold—plus-three locked in with crisp metallic chimes!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_013",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Grant never blinks—IRONFIELD guarantees one hundred percent success all the way through plus-six.",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_014",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ENHANCE SUCCESS: SCATTERGUN +4 | SAFE TIER | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Scroll four wraps twin barrels in luminous golden bands, pushing Resonant Mana to plus-four!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_015",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in suncrest emerald wilds.",
+    "narrative_sync": "Miles east, a towering turquoise geyser blasts above the willow canopy—the boss battle begins!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_016",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Golden Enchant Scroll"
+    ],
+    "item_refs": [
+      "Golden Enchant Scroll"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Inside the booth, Grant snaps his fifth golden seal without wasting half a second!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_017",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ENHANCE SUCCESS: SCATTERGUN +5 | SAFE TIER | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Blazing light rings around the silver lockplate as plus-five hums with fierce power!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_018",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "ENHANCE SUCCESS: SCATTERGUN +6 | MAX SAFE | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Scroll six erupts in radiant gold—Break-Action Mana Scattergun hits peak safe plus-six!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_019",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in suncrest forge hall.",
+    "narrative_sync": "[SYSTEM] Six for six! Stopping cleanly before risky plus-seven—wait, what is that quarry crystal?",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_020",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Grant presses a spare quarry Amber Core straight into the glowing mana-anvil imbuing slot!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_021",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SCATTERGUN +6 IMBUED | RELOAD: 1.45S | LV 9",
+    "visual_literal": "@{Grant Hollis (VR)} in suncrest forge hall.",
+    "narrative_sync": "Warm amber crystal dissolves into the breech capacitor, boosting Mana Damage and Reload Speed!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_022",
+    "zone": "suncrest_forge_hall",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Suncrest Forge Hall",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "SCATTERGUN +6 IMBUED | RELOAD: 1.45S | LV 9",
+    "visual_literal": "@{System Fairy Pip} in suncrest forge hall.",
+    "narrative_sync": "[SYSTEM] Breech reload just dropped from one-point-eight seconds down to one-point-four-five! Insane upgrade!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_023",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "B",
+    "transition": "cut",
+    "stage": "entrance",
+    "character_refs": [
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Crowned Dew King} in suncrest emerald wilds.",
+    "narrative_sync": "Out in sunlit Emerald Wilds, colossal sapphire geysers explode beneath the Crowned Dew King!",
+    "locked_state_clauses": []
+  },
+  {
+    "id": "IMG_024",
+    "zone": "suncrest_emerald_wilds",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Bramwell Cole",
+      "Crowned Dew King",
+      "Suncrest Emerald Wilds"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in suncrest emerald wilds.",
+    "narrative_sync": "Bramwell Cole's Ironcrown raid already clashes around the sunken willow basin, shouting frantic orders!",
+    "locked_state_clauses": []
+  }
+]

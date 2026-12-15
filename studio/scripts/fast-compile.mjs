@@ -280,8 +280,8 @@ const parseCliArgs = (argv) => {
     bgmTrack: '01_Catacombs_SubBass_Drone.mp3',
     bgmVolume: -22,
     enableSfx: true,
-    sfxVolume: -3,
-    sfxCooldownSec: 20,
+    sfxVolume: 0,
+    sfxCooldownSec: 12,
     explicitSfxCooldown: false,
     enableImpactMotion: true,
     motionCooldownSec: 15,
@@ -1369,7 +1369,7 @@ if (isMainThread) {
         isStorytellerVelocity = fj.pacing_profile === 'storyteller_velocity'
       }
     } catch (_) {}
-    const effectiveSfxCooldown = opts.explicitSfxCooldown ? opts.sfxCooldownSec : (isStorytellerVelocity ? 30 : opts.sfxCooldownSec)
+    const effectiveSfxCooldown = opts.explicitSfxCooldown ? opts.sfxCooldownSec : opts.sfxCooldownSec
     const effectiveMotionCooldown = opts.explicitMotionCooldown ? opts.motionCooldownSec : (isStorytellerVelocity ? 25 : opts.motionCooldownSec)
 
     const sfxPlan = opts.enableSfx

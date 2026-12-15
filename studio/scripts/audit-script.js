@@ -613,6 +613,52 @@ if (strictWorldState) {
   })
 }
 
+// Deterministic Series_Bible.md STUDIO_BIBLE_DIRECTIVES.canon_bans check (narration + HUD_TEXT)
+const biblePath = path.join(franchiseDir, '00_Series_Bible_and_Character_DNA', 'Series_Bible.md')
+if (fs.existsSync(biblePath)) {
+  try {
+    const bibleText = fs.readFileSync(biblePath, 'utf-8')
+    const dirMatch = bibleText.match(/<!--\s*STUDIO_BIBLE_DIRECTIVES_START\s*([\s\S]*?)\s*STUDIO_BIBLE_DIRECTIVES_END\s*-->/)
+    const directives = dirMatch ? JSON.parse(dirMatch[1].trim()) : null
+    const canonBans = Array.isArray(directives?.canon_bans) ? directives.canon_bans : []
+    if (canonBans.length > 0) {
+      const epNumMatch = episodeId.match(/EP(\d+)/i)
+      const epNum = epNumMatch ? parseInt(epNumMatch[1], 10) : null
+      const ruleMatchesEp = (spec) => {
+        if (!spec || spec === '*') return true
+        if (Array.isArray(spec)) return spec.some(ruleMatchesEp)
+        const range = String(spec).match(/^EP(\d+)\s*-\s*EP(\d+)$/i)
+        if (range && epNum !== null) return epNum >= parseInt(range[1], 10) && epNum <= parseInt(range[2], 10)
+        const single = String(spec).match(/^EP(\d+)$/i)
+        if (single && epNum !== null) return epNum === parseInt(single[1], 10)
+        return String(spec).toLowerCase() === episodeId.toLowerCase()
+      }
+      const activeBans = canonBans.filter(b => b && b.pattern && ruleMatchesEp(b.episodes))
+      if (activeBans.length > 0) {
+        const rawBlocks = scriptText.split(/(?=\[IMG_\d+\])/)
+        for (const block of rawBlocks) {
+          const idM = block.match(/^\[(IMG_\d+)\]/)
+          if (!idM) continue
+          const scId = idM[1].toUpperCase()
+          const zM = block.match(/ZONE:\s*([^\s|]+)/i)
+          const zId = zM ? zM[1].trim() : ''
+          const hudLines = [...block.matchAll(/<!--\s*HUD_TEXT:\s*([\s\S]*?)-->/gi)].map(h => h[1].trim()).join(' ')
+          const spoken = block.replace(/<!--[\s\S]*?-->/g, ' ').replace(/^\[IMG_\d+\]\s*/i, '').trim()
+          const haystack = `${spoken} ${hudLines}`.trim()
+          for (const ban of activeBans) {
+            const excl = Array.isArray(ban.exclude_zones) ? ban.exclude_zones : []
+            if (excl.includes(zId)) continue
+            if (new RegExp(ban.pattern, 'i').test(haystack)) {
+              const msg = ban.message || `Bible canon_ban matched /${ban.pattern}/i`
+              issues.continuityLeaks.push({ id: scId, zone: zId, message: `[BIBLE CANON LOCK] ${msg}` })
+            }
+          }
+        }
+      }
+    }
+  } catch (_) {}
+}
+
 // 4. Auto-Heal Headers if requested
 if (isHeal) {
   console.log(`\x1b[33m[HEAL]\x1b[0m Inferring and injecting V2.1 Staging Headers (with Sticky Prop Carry-Forward) for ${clauses.length} scenes...`)
@@ -1027,12 +1073,14 @@ const sentenceWordCap = isStorytellerVelocity ? 22 : 26
   }
   if (isStorytellerVelocity && spokenClauses.length >= 24) {
     const epAvgW = wordCount / spokenClauses.length
-    if (epAvgW > 30 || epAvgW < 22) {
+    const bandLow = Math.max(8, (Number(velocityTargetRange[0]) || 11) - 2)
+    const bandHigh = (Number(velocityTargetRange[1]) || 16) + 4
+    if (epAvgW > bandHigh || epAvgW < bandLow) {
       issues.pacingWarnings.push({
         startScene: spokenClauses[0].id,
         currentScene: spokenClauses[spokenClauses.length - 1].id,
         count: Math.round(epAvgW * 10) / 10,
-        note: `Episode avg ${epAvgW.toFixed(1)}w/scene drifts outside storyteller_velocity band (22-30w; target ${velocityTargetRange[0]}-${velocityTargetRange[1]}w)`
+        note: `Episode avg ${epAvgW.toFixed(1)}w/scene drifts outside storyteller_velocity band (${bandLow}-${bandHigh}w; target ${velocityTargetRange[0]}-${velocityTargetRange[1]}w)`
       })
     }
     let expRun = 0

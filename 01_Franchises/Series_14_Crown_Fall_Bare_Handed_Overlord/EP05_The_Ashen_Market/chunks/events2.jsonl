@@ -1,0 +1,23 @@
+{"s":57,"e":"cole_harker_ep02","set":{"outfit":"ep02_stage2","attire_damage":"monarch_battered","level":8,"hp":235,"max_hp":520,"mp":290,"max_mp":400,"ce":7500,"held_weapon":null},"reason":"Chunk 2 entry state inside Zero-Throne Crucible Sovereign Arena sparring wireframe Storm-Cinder Regional Monarch"}
+{"s":57,"e":"cole_harker","set":{"outfit":"ep02_stage2","attire_damage":"monarch_battered","level":8,"hp":235,"max_hp":520,"mp":290,"max_mp":400,"ce":7500,"held_weapon":null},"reason":"Chunk 2 entry state mirror"}
+{"s":57,"e":"storm_cinder_monarch","set":{"held_weapon":"thunder_cleaver_bone_glaive"},"reason":"Storm-Cinder Regional Monarch wireframe phantom and quarry combatant wields Thunder-Cleaver Bone Glaive in right claw"}
+{"s":66,"e":"cole_harker_ep02","set":{"mp":145},"reason":"COST_PAID: RESOURCE_BLEED — Emperor-class Mind-Burn drains MP down to 145/400 as blood trickles from Cole's nose across four hundred wireframe spars"}
+{"s":66,"e":"cole_harker","set":{"mp":145},"reason":"COST_PAID: RESOURCE_BLEED — Emperor-class Mind-Burn drains MP down to 145/400 (protagonist ledger mirror)"}
+{"s":71,"e":"cole_harker_ep02","set":{"ce":22500},"reason":"World-First Monarch Perfection of Storm-Cleaver Art awards +15,000 CE to reach 22,500 CE"}
+{"s":71,"e":"cole_harker","set":{"ce":22500},"reason":"World-First Monarch Perfection of Storm-Cleaver Art awards +15,000 CE (protagonist ledger mirror)"}
+{"s":73,"e":"cole_harker_ep02","set":{"ce":12500},"reason":"Spending 10,000 CE inside Sovereign Arena forges second Skill Fusion Sovereign Breaker Fist (CE -> 12,500)"}
+{"s":73,"e":"cole_harker","set":{"ce":12500},"reason":"Spending 10,000 CE inside Sovereign Arena forges Sovereign Breaker Fist (protagonist ledger mirror)"}
+{"s":86,"e":"cole_harker_ep02","set":{"mp":45},"reason":"Bare-handed Light and Earth strike into Thunder-Cleaver Bone Glaive Weak-Point spine drains MP to 45/400"}
+{"s":86,"e":"cole_harker","set":{"mp":45},"reason":"Bare-handed Light and Earth strike into bone glaive Weak-Point drains MP to 45/400 (protagonist ledger mirror)"}
+{"s":88,"e":"thunder_cleaver_bone_glaive","set":{"lifecycle":"shattered"},"reason":"Cole shatters the Storm-Cinder Regional Monarch's Thunder-Cleaver Bone Glaive cleanly into two tumbling halves bare-handed"}
+{"s":88,"e":"storm_cinder_monarch","set":{"held_weapon":null,"weapon_state":"disarmed"},"reason":"Storm-Cinder Regional Monarch disarmed after Thunder-Cleaver Bone Glaive shatters in two"}
+{"s":93,"e":"storm_cinder_monarch","set":{"status":"defeated"},"reason":"Sovereign Breaker Fist blasts straight through Storm-Cinder Regional Monarch's furnace-amber chest core, defeating the titan"}
+{"s":96,"e":"cole_harker_ep02","set":{"ce":132500},"reason":"Weakened Regional Monarch kill plus Stance-Break awards +120,000 CE to reach 132,500 CE alongside 2nd Mythic Crown Shard"}
+{"s":96,"e":"cole_harker","set":{"ce":132500},"reason":"Weakened Regional Monarch kill plus Stance-Break awards +120,000 CE (protagonist ledger mirror)"}
+{"s":99,"e":"cole_harker_ep02","set":{"level":9,"hp":680,"max_hp":680,"mp":520,"max_mp":520,"ce":32500},"reason":"Spends 100,000 CE on quarry floor for S-Rank Warlord breakthrough (LV 9 | HP 680/680 | MP 520/520 | CE 32500)"}
+{"s":99,"e":"cole_harker","set":{"level":9,"hp":680,"max_hp":680,"mp":520,"max_mp":520,"ce":32500},"reason":"Spends 100,000 CE on quarry floor for S-Rank Warlord breakthrough (protagonist ledger mirror)"}
+{"s":101,"e":"cole_harker_ep02","set":{"attire_damage":null},"reason":"DAY 468 arrival at Mina Cho's Back-Alley Workshop wearing a fresh untorn dark charcoal trench coat"}
+{"s":101,"e":"cole_harker","set":{"attire_damage":null},"reason":"DAY 468 arrival at Mina Cho's Back-Alley Workshop in fresh untorn trench coat (protagonist ledger mirror)"}
+{"s":110,"e":"sovereign_gauntleted_cole","set":{"outfit":"arc3_stage3","attire_damage":null,"level":9,"hp":680,"max_hp":680,"mp":520,"max_mp":520,"ce":32500,"held_weapon":null},"reason":"Cole equips Mina Cho's Epic-to-Legendary Sovereign-Bone Fingerless Gauntlets (TECH_STAGE: arc3_stage3)"}
+{"s":110,"e":"cole_harker","set":{"outfit":"arc3_stage3","attire_damage":null,"level":9,"hp":680,"max_hp":680,"mp":520,"max_mp":520,"ce":32500,"held_weapon":null},"reason":"Cole equips Sovereign-Bone Fingerless Gauntlets (protagonist ledger mirror)"}
+{"s":110,"e":"cole_harker_ep02","set":{"attire_damage":null,"level":9,"hp":680,"max_hp":680,"mp":520,"max_mp":520,"ce":32500,"held_weapon":null},"reason":"Cole equips Sovereign-Bone Fingerless Gauntlets (ep02 ledger mirror)"}

@@ -1,0 +1,563 @@
+[
+  {
+    "id": "IMG_193",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant breaks his scattergun hinge open, cycling another crisp one-point-eight-second mana breech reload cleanly!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_194",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Locking the barrels shut, he spots a fallen amber slab angled straight between both golems!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_195",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Spending six mana down to fifty-nine, Grant banks Rank Two Ricochet Shot off the slab!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_196",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "Boosted fifteen percent by the bounce, one hundred fifty-two critical damage shatters the ninety-five-health lead!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_197",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "Rebounding straight across dust, one hundred seventy-five critical damage blows through the second core cleanly!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_198",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amber Golem",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Amber Golem} in amberbrook limestone quarry.",
+    "narrative_sync": "Both four-hundred-twenty-health Amber Golems burst into golden sparks, granting two permanent Vital Harvest health!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_199",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant snaps through one final one-point-eight-second breech reload while scuffed Bramwell stumbles backward alone!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_200",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "One sharp Rank Two Basic Shot burns one mana, slamming right across Bramwell's cracked cuirass!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_201",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Knocked straight into flashing red health, combat-tagged Bramwell panics—no warp scroll can save him!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_202",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Bramwell Cole",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Bramwell Cole} in amberbrook limestone quarry.",
+    "narrative_sync": "Vaulting frantically down the scree toward his lower scouts, Bramwell glimpses the broken cliff behind!",
+    "locked_state_clauses": [
+      "intact right coat sleeve, pale limestone dust and jagged tear along left coat hem and scuffed ranger boots",
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_203",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 295/295 | MP 92/92 | 355 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "A radiant golden pillar erupts around Grant as his Origin Gunner surges cleanly to Level Nine!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_204",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 295/295 | MP 92/92 | 355 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Level-up restoration heals every bruise and mends his torn cobalt hem—full two hundred ninety-five health!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_205",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 295/295 | MP 92/92 | 355 GOLD",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Level Nine already! Ninety-two mana full, zero bruises, and Bramwell ran for his life!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_206",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant kneels over the shattered limestone rubble, sweeping glowing Amber Cores and forge shards inside.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_207",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 295/295 | MP 92/92 | 460 GOLD",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] One hundred five fresh Gold worth of cores! Cumulative earnings just hit four hundred sixty!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_208",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun",
+      "System HUD Panel"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 295/295 | MP 92/92 | 460 GOLD",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Nine hundred twenty real dollars earned in three launch days—and Bramwell fled totally empty-handed!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_209",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Rising smoothly, Grant feels a cool electric-cyan breeze drifting out of the collapsed cliff wall.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_210",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook limestone quarry.",
+    "narrative_sync": "[SYSTEM] Hey, partner! Look behind that fallen rock pile—something massive is glowing inside the cliff!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_211",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Limestone Quarry"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook limestone quarry.",
+    "narrative_sync": "Where tons of golden limestone collapsed, a towering ancient runic stone arch stands completely exposed!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_212",
+    "zone": "amberbrook_limestone_quarry",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Limestone Quarry",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook limestone quarry.",
+    "narrative_sync": "Grant climbs across loose quarry stones, pale-amber eyes locking onto the luminous sealed threshold ahead.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_213",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Amberbrook Crystal Cavern"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in amberbrook crystal cavern.",
+    "narrative_sync": "Beyond the shimmering barrier lies a breathtaking subterranean sanctuary—the hidden Amberbrook Crystal Cavern!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_214",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Peering past the outer runic seal, they see glowing cyan-and-amber crystal spires flanking bronze braziers.",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_215",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "System Fairy Pip",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{System Fairy Pip} in amberbrook crystal cavern.",
+    "narrative_sync": "[SYSTEM] Whoa! Your rockslide blast just uncovered a secret subterranean boss sanctuary beneath the quarry!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  },
+  {
+    "id": "IMG_216",
+    "zone": "amberbrook_crystal_cavern",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Grant Hollis (VR)",
+      "Amberbrook Crystal Cavern",
+      "Break-Action Mana Scattergun"
+    ],
+    "item_refs": [
+      "Break-Action Mana Scattergun"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Grant Hollis (VR)} in amberbrook crystal cavern.",
+    "narrative_sync": "Grant recognizes this ancient flagstone arena from 2041—a towering high-level quarry boss sleeps inside!",
+    "locked_state_clauses": [
+      "intact right pauldron, cracked crimson trim and limestone scuffs across left iron-crown shoulder guard and gauntlets"
+    ]
+  }
+]

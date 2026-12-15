@@ -1,0 +1,19 @@
+{"s":113,"e":"sovereign_gauntleted_cole","set":{"outfit":"arc3_stage3","attire_damage":null,"level":9,"hp":680,"max_hp":680,"mp":520,"max_mp":520,"ce":32500,"held_weapon":null},"reason":"Chunk 3 entry state inside Mina Cho's workshop wearing newly forged Sovereign-Bone Fingerless Gauntlets"}
+{"s":113,"e":"cole_harker_ep02","set":{"outfit":"arc3_stage3","attire_damage":null,"level":9,"hp":680,"max_hp":680,"mp":520,"max_mp":520,"ce":32500,"held_weapon":null},"reason":"Chunk 3 entry state mirror"}
+{"s":113,"e":"cole_harker","set":{"outfit":"arc3_stage3","attire_damage":null,"level":9,"hp":680,"max_hp":680,"mp":520,"max_mp":520,"ce":32500,"held_weapon":null},"reason":"Chunk 3 entry state mirror"}
+{"s":119,"e":"commander_cassian_vane","set":{"outfit":"default","held_weapon":"ashen_sovereign_halberd"},"reason":"Commander Cassian Vane oversees midnight tribute loading in Bastion 3 Ashen Vault Dock gripping Ashen Sovereign Halberd"}
+{"s":139,"e":"sovereign_gauntleted_cole","set":{"hp":460,"mp":380,"attire_damage":"monarch_battered"},"reason":"COST_PAID: PHYSICAL_SETBACK — Vane's crimson-violet halberd shockwave slashes Cole's coat lapels and slams him against a riveted steel cargo vault, dropping HP to 460/680 and MP to 380/520"}
+{"s":139,"e":"cole_harker_ep02","set":{"hp":460,"mp":380,"attire_damage":"monarch_battered"},"reason":"Mirror monarch_battered attire_damage, HP 460/680, MP 380/520"}
+{"s":139,"e":"cole_harker","set":{"hp":460,"mp":380,"attire_damage":"monarch_battered"},"reason":"Mirror monarch_battered attire_damage, HP 460/680, MP 380/520"}
+{"s":144,"e":"sovereign_gauntleted_cole","set":{"mp":290},"reason":"Activating Sovereign-Bone Fingerless Gauntlets in Light + Wind Magical Mode drains MP to 290/520 at half stamina cost"}
+{"s":144,"e":"cole_harker_ep02","set":{"mp":290},"reason":"Mirror MP 290/520 after Light + Wind Magical Mode activation"}
+{"s":144,"e":"cole_harker","set":{"mp":290},"reason":"Mirror MP 290/520 after Light + Wind Magical Mode activation"}
+{"s":147,"e":"ashen_sovereign_halberd","set":{"lifecycle":"shattered"},"reason":"Cole clamps bare ivory-gauntleted hands onto the matte-black shaft and snaps Ashen Sovereign Halberd cleanly into two halves"}
+{"s":147,"e":"commander_cassian_vane","set":{"held_weapon":null,"weapon_state":"disarmed"},"reason":"Commander Cassian Vane disarmed after Ashen Sovereign Halberd snaps cleanly in half"}
+{"s":151,"e":"commander_cassian_vane","set":{"attire_damage":"warlord_battered","status":"defeated"},"reason":"Radiant bare-fist uppercut shatters Vane's silver-ribbed chestplate and blasts him defeated into the concrete dock wall"}
+{"s":153,"e":"sovereign_gauntleted_cole","set":{"ce":90000},"reason":"Spatial Inventory crushes severed Epic halberd (+20,000 CE) plus S-Rank Warlord Stance-Break (+37,500 CE) -> 90,000 CE"}
+{"s":153,"e":"cole_harker_ep02","set":{"ce":90000},"reason":"Mirror CE 90000 after halberd salvage and S-Rank Stance-Break"}
+{"s":153,"e":"cole_harker","set":{"ce":90000},"reason":"Mirror CE 90000 after halberd salvage and S-Rank Stance-Break"}
+{"s":157,"e":"sovereign_gauntleted_cole","set":{"status":"exposed_ashen_king_target"},"reason":"COST_PAID: STRATEGIC_EXPOSURE — Exposing Cassian Vane inside Bastion 3 triggers an Ashen Crown King-tier purge signal and pulls twin Regional Monarchs toward Bastion 3's outer wall"}
+{"s":157,"e":"cole_harker_ep02","set":{"status":"exposed_ashen_king_target"},"reason":"Mirror exposed_ashen_king_target status"}
+{"s":157,"e":"cole_harker","set":{"status":"exposed_ashen_king_target"},"reason":"Mirror exposed_ashen_king_target status"}

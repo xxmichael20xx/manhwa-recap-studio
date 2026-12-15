@@ -1,0 +1,57 @@
+{"s":1,"e":"grant_hollis_vr","set":{"lv":3,"hp":145,"max_hp":145,"mp":50,"max_mp":50,"held_weapon":"break_action_mana_scattergun","attire_damage":"none"},"reason":"EP02 entry state from EP01 cliffhanger in Suncrest Arrival Plaza"}
+{"s":2,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Stows Break-Action Mana Scattergun in sunlit Suncrest Plaza crowd"}
+{"s":15,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Inspects +0 scattergun breech capacitor in Suncrest Forge Hall"}
+{"s":17,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Stows scattergun before returning to Suncrest Arrival Plaza"}
+{"s":19,"e":"grant_hollis_vr","set":{"held_weapon":"blue_mana_flask"},"reason":"Buys 4 Blue Mana Flasks (+25 MP each, 4 Gold spent)"}
+{"s":21,"e":"grant_hollis_vr","set":{"held_weapon":"region_teleport_scroll"},"reason":"Buys 3 Region Teleport Scrolls (2 Gold each = 6 Gold spent, 8 Gold left)"}
+{"s":23,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Packs flasks and teleport scrolls away before walking to gate meadow"}
+{"s":49,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Draws Break-Action Mana Scattergun deep in Suncrest Emerald Wilds"}
+{"s":52,"e":"grant_hollis_vr","set":{"lv":3,"hp":145,"max_hp":145,"mp":46,"max_mp":50},"reason":"Casts Spread Shot Rank II (4 MP) on first wilds cluster"}
+{"s":55,"e":"grant_hollis_vr","set":{"lv":3,"hp":149,"max_hp":149,"mp":40,"max_mp":50},"reason":"Casts Ricochet Shot (6 MP) clearing 4 mobs (+4 Max HP via Vital Harvest)"}
+{"s":59,"e":"grant_hollis_vr","set":{"lv":3,"hp":149,"max_hp":149,"mp":36,"max_mp":50},"reason":"Casts Spread Shot Rank II (4 MP) on second wilds pack"}
+{"s":62,"e":"grant_hollis_vr","set":{"lv":3,"hp":149,"max_hp":149,"mp":30,"max_mp":50},"reason":"Casts Ricochet Shot (6 MP) into wounded Cap Mushroom trio"}
+{"s":63,"e":"grant_hollis_vr","set":{"lv":3,"hp":154,"max_hp":154,"mp":30,"max_mp":50},"reason":"Clears 5-mob pack (+5 Max HP via Vital Harvest)"}
+{"s":65,"e":"grant_hollis_vr","set":{"lv":4,"hp":166,"max_hp":166,"mp":56,"max_mp":56},"reason":"Level up to Lv.4 full restore (166/166 HP, 56/56 MP)"}
+{"s":75,"e":"grant_hollis_vr","set":{"lv":4,"hp":166,"max_hp":166,"mp":49,"max_mp":56},"reason":"Casts Anchoring Shot (7 MP) pinning lead Lv.3 Pebble Turtle"}
+{"s":77,"e":"grant_hollis_vr","set":{"lv":4,"hp":166,"max_hp":166,"mp":45,"max_mp":56},"reason":"Casts Spread Shot II (4 MP) softening flanking Lv.3 Pebble Turtles"}
+{"s":79,"e":"grant_hollis_vr","set":{"lv":4,"hp":166,"max_hp":166,"mp":39,"max_mp":56},"reason":"Casts Ricochet Shot (6 MP) clearing brookside Pebble Turtle trio"}
+{"s":82,"e":"grant_hollis_vr","set":{"lv":4,"hp":169,"max_hp":169,"mp":39,"max_mp":56},"reason":"Three brookside Pebble Turtle kills add +3 Vital Harvest Max HP (169/169)"}
+{"s":85,"e":"grant_hollis_vr","set":{"lv":4,"hp":169,"max_hp":169,"mp":44,"max_mp":56},"reason":"Natural mana tick to 44/56 while looting 24 Gold (32 Gold total) and Ricochet Mastery Scroll"}
+{"s":90,"e":"grant_hollis_vr","set":{"mp":40},"reason":"Opens with Spread Shot II (4 MP) softening Cap Mushroom and Pebble Turtle"}
+{"s":91,"e":"grant_hollis_vr","set":{"mp":34},"reason":"Fires Rank II Ricochet Shot (6 MP) across brook clearing"}
+{"s":94,"e":"grant_hollis_vr","set":{"lv":4,"hp":172,"max_hp":172,"mp":34,"max_mp":56},"reason":"Three PvE brook kills grant +3 Vital Harvest Max HP (172/172)"}
+{"s":96,"e":"grant_hollis_vr","set":{"mp":44},"reason":"Passive mana regen during brief post-clear reload"}
+{"s":99,"e":"grant_hollis_vr","set":{"mp":40},"reason":"Fires Rank II Spread Shot (4 MP) into mushroom-turtle pack"}
+{"s":102,"e":"grant_hollis_vr","set":{"mp":34},"reason":"Fires Rank II Ricochet Shot (6 MP) into staggered cluster"}
+{"s":103,"e":"grant_hollis_vr","set":{"hp":174,"max_hp":174},"reason":"Two PvE Cap Mushroom kills grant +2 Vital Harvest Max HP"}
+{"s":106,"e":"grant_hollis_vr","set":{"mp":30},"reason":"Fires Rank II Spread Shot (4 MP) into flanking Pebble Turtles"}
+{"s":107,"e":"grant_hollis_vr","set":{"hp":175,"max_hp":175,"mp":29},"reason":"Basic Shot (1 MP) clears lead Pebble Turtle (+1 Vital Harvest)"}
+{"s":108,"e":"grant_hollis_vr","set":{"hp":177,"max_hp":177,"mp":23},"reason":"Ricochet Shot II (6 MP) clears last turtle and mushroom (+2 Vital Harvest)"}
+{"s":109,"e":"grant_hollis_vr","set":{"lv":5,"hp":185,"max_hp":185,"mp":62,"max_mp":62},"reason":"Level up to Lv.5 full HP/MP refill with 88 Gold"}
+{"s":126,"e":"grant_hollis_vr","set":{"mp":61},"reason":"Basic Shot (1 MP) hits Bramwell Cole vanguard armor for -38"}
+{"s":129,"e":"grant_hollis_vr","set":{"mp":57},"reason":"Spread Shot II (4 MP) hits Bramwell Cole forearms"}
+{"s":132,"e":"grant_hollis_vr","set":{"mp":51},"reason":"Ricochet Shot II (6 MP) banks off stone into Bramwell flank"}
+{"s":134,"e":"grant_hollis_vr","set":{"mp":44},"reason":"Anchoring Shot I (7 MP) checks Bramwell charge"}
+{"s":139,"e":"grant_hollis_vr","set":{"mp":40},"reason":"Spread Shot II (4 MP) stalls three provoked Pebble Turtles"}
+{"s":142,"e":"grant_hollis_vr","set":{"mp":39},"reason":"Basic Shot (1 MP) checks Bramwell Cole front rush"}
+{"s":144,"e":"grant_hollis_vr","set":{"mp":35},"reason":"Spread Shot II (4 MP, 6s CD clear) sweeps across Bramwell and turtles"}
+{"s":146,"e":"grant_hollis_vr","set":{"mp":29},"reason":"Ricochet Shot II (6 MP, 10s CD clear) banks off turtle toward Bramwell"}
+{"s":147,"e":"grant_hollis_vr","set":{"mp":28},"reason":"Basic Shot (1 MP) empties breech at 28/62 MP before reload"}
+{"s":150,"e":"grant_hollis_vr","set":{"lv":5,"hp":127,"max_hp":185,"mp":28,"max_mp":62,"attire_damage":"scout_bruised"},"reason":"Bramwell Cole catches Grant mid-reload with steel-gauntlet rib slam (-58 HP, torn left cuff, shatters 1 Blue Mana Flask - COST_PAID)"}
+{"s":153,"e":"grant_hollis_vr","set":{"lv":5,"hp":98,"max_hp":185,"mp":28,"max_mp":62,"attire_damage":"scout_bruised"},"reason":"Enraged Pebble Turtle rams Grant's boot (-29 HP, dropping to 98/185 HP)"}
+{"s":156,"e":"grant_hollis_vr","set":{"held_weapon":"blue_mana_flask"},"reason":"Slings scattergun and draws intact Blue Mana Flask"}
+{"s":157,"e":"grant_hollis_vr","set":{"lv":5,"hp":98,"max_hp":185,"mp":53,"max_mp":62},"reason":"Burns Blue Mana Flask (+25 MP -> 53/62 MP, 2 flasks remaining)"}
+{"s":160,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Re-equips Break-Action Mana Scattergun before boulder vault"}
+{"s":164,"e":"grant_hollis_vr","set":{"mp":46},"reason":"Fires Anchoring Shot I (7 MP, 14s CD clear) rooting Bramwell Cole for 2.5s"}
+{"s":170,"e":"grant_hollis_vr","set":{"mp":40},"reason":"Fires Ricochet Shot II (6 MP, 10s CD clear) double-bouncing off two turtle shells (-118 crit)"}
+{"s":172,"e":"grant_hollis_vr","set":{"mp":36},"reason":"Point-blank Spread Shot II (4 MP, 6s CD clear) defeats Bramwell Cole (zero PvP Vital Harvest)"}
+{"s":174,"e":"grant_hollis_vr","set":{"hp":101,"max_hp":188,"mp":33},"reason":"Three Basic Shots (3 MP) finish three battered Pebble Turtles (+3 PvE Vital Harvest)"}
+{"s":175,"e":"grant_hollis_vr","set":{"lv":6,"hp":215,"max_hp":215,"mp":68,"max_mp":68,"attire_damage":"none"},"reason":"Level up to Lv.6 full heal clears scout_bruised and refreshes coat, 110 Gold + Bramwell vanguard drops"}
+{"s":177,"e":"grant_hollis_vr","set":{"lv":6,"hp":215,"max_hp":215,"mp":68,"max_mp":68,"attire_damage":"none","held_weapon":"break_action_mana_scattergun"},"reason":"Chunk 3 entry state in Suncrest Emerald Wilds after Bramwell respawns to town"}
+{"s":178,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Grant stows Break-Action Mana Scattergun after victory"}
+{"s":179,"e":"grant_hollis_vr","set":{"held_weapon":"region_teleport_scroll"},"reason":"Grant draws Region Teleport Scroll to warp back to unlocked Suncrest Arrival Plaza"}
+{"s":181,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Region Teleport Scroll consumed upon arriving in Suncrest Arrival Plaza"}
+{"s":215,"e":"ruth_hollis_irl","set":{"outfit":"home_casual"},"reason":"Ruth Hollis is alive at home wearing her soft pale-blue knit sweater"}
+{"s":245,"e":"grant_hollis_vr","set":{"lv":6,"hp":215,"max_hp":215,"mp":68,"max_mp":68,"attire_damage":"none","held_weapon":"none"},"reason":"Day 2 morning dive re-entry into Suncrest Arrival Plaza at full Lv.6 stats"}
+{"s":256,"e":"bramwell_cole","set":{"attire_damage":"none"},"reason":"Bramwell Cole freshly respawned in spotless vanguard plate outside Suncrest Gate Meadow"}
+{"s":264,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Concealed along sunlit wilds ridge above blocked quarry road, Grant draws Break-Action Mana Scattergun for EP03 hook"}

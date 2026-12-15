@@ -1,0 +1,563 @@
+[
+  {
+    "id": "IMG_097",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Iron-Maw Regional Monarch",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Iron-Maw Regional Monarch} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Directly overhead, the real Iron-Maw Regional Monarch brings its blazing Molten-Core Siege Hammer roaring down in a lethal vertical crush. Superheated orange furnace cracks flare wide open across the massive iron hammer head inches above Cole's steady bare-handed stance.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_098",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Molten-Core Siege Hammer"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Molten-Core Siege Hammer"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Swaying one crisp step inside the descending swing, Cole whips his right palm upward and blasts a razor-compressed cobalt water-jet straight across those glowing furnace cracks. Scalding white steam shrieks outward as brutal thermal shock turns molten slag iron glass-brittle instantly.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_099",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Before the staggered juggernaut can pull back, Cole drives his left palm wrapped in orbiting slate-grey stone grit straight into the quenched neck. With a deafening crack, the Molten-Core Siege Hammer shatters cleanly into two tumbling iron halves, disarming Iron-Maw completely.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_100",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Watching its prized warhammer drop away in two blackened halves, the disarmed Monarch staggers wide open through rolling steam. Cole darts straight inside its heavy clawed guard, drawing his scarred right fist low beside his hip with blazing pale-gold focus.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_101",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Anchoring both heavy boots deep into fractured basalt, Cole drives a fused Sovereign Breaker Fist straight through the quenched furnace chest core of the Iron-Maw Regional Monarch. Blinding golden flash and heavy slate-grey earthen shockwaves erupt clean through its riveted iron ribs.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_102",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Iron-Maw Regional Monarch",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "The bare-handed blast blows straight out the titan's armored spine in a violent storm of shattered obsidian-iron plates and dying orange embers. All four-point-eight meters of the slain Iron-Maw Regional Monarch collapse lifelessly across the smoking basalt crater floor.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_103",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Rising out of the ruined iron chest cavity through drifting cinder smoke, a palm-sized jagged triangular crimson-gold crystal fragment spins slowly upward. Stepping cleanly over cracked slag plates, Cole catches the fourth Mythic Crown Shard firmly inside his scarred right hand.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_104",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Holding the palm-sized jagged crimson-gold crystal shard steady between his bruised fingertips, Cole watches four of five mythic resonance marks ignite deep inside its core. Only a single final fragment now stands between him and unlocking the system's next sealed tier.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_105",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Sunken Breach Crater"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 sunken breach crater.",
+    "narrative_sync": "High above Bastion 3's smoking breach crater and shattered outer walls, blazing crimson-gold script splits the storm clouds in a planet-wide broadcast. Two thousand one hundred eighty-six emperors remain alive after Cole Harker slays twin Regional Monarchs inside Bastion 3 sector.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_106",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Brilliant pale-gold energy ripples outward across the scorched crater floor from the Monarch kill and stance-break bounty. One hundred fifty-five thousand Crucible Essence pours straight into Cole's ledger, vaulting his war chest sharply upward to three hundred ten thousand.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_107",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Bastion 3 — Sunken Breach Crater",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 9 | HP 310/820 | MP 95/620 | CE 310000",
+    "visual_literal": "NONE in bastion 3 sunken breach crater.",
+    "narrative_sync": "Hovering bright gold over the cooling basalt crater, the translucent System HUD Panel displays Cole's battered ledger. Level nine health sits wounded at three hundred ten of eight hundred twenty, mana scrapes ninety-five, while essence towers at three hundred ten thousand.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_108",
+    "zone": "bastion_3_sunken_breach_crater",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Sunken Breach Crater",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 sunken breach crater.",
+    "narrative_sync": "Roaring cheers erupt briefly across Bastion 3's distant inner wall radios before snapping stone-dead all at once. A freezing King-tier killing pressure crashes down from straight overhead, crushing loose ash flat against the basalt pit as Cole whips his gaze upward.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_109",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 3 — Ruined Perimeter Bridge"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Spanning directly overhead above the smoking breach pit rises Bastion 3's scarred armored steel perimeter bridge. Shattered concrete parapets and sparking red communications pylons frame the wind-whipped central span beneath heavy storm clouds tearing open across the crimson Rift sky.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_110",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "High Regent Malrik Thorne",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Ruined Perimeter Bridge",
+      "Ashen Dominion Greatsword"
+    ],
+    "item_refs": [
+      "Ashen Dominion Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{High Regent Malrik Thorne} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Stepping cleanly onto the open perimeter bridge flanked by black-armored Ashen Crown Enforcers, High Regent Malrik Thorne projects one hundred eighty-five thousand King-tier power. His charcoal-and-crimson regent mantle billows as his right hand draws the colossal Ashen Dominion Greatsword free.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_111",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "High Regent Malrik Thorne",
+      "Bastion 3 — Ruined Perimeter Bridge",
+      "Ashen Dominion Greatsword"
+    ],
+    "item_refs": [
+      "Ashen Dominion Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{High Regent Malrik Thorne} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Lowering the ash-crimson greatsword beside his dark seven-point crown armor, High Regent Thorne looks coldly across the scarred steel span. He never needed either Regional Monarch to survive this siege; both giant titans were only sent to bleed Cole completely dry.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_112",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "High Regent Malrik Thorne",
+      "Bastion 3 — Ruined Perimeter Bridge",
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Ashen Dominion Greatsword"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets",
+      "Ashen Dominion Greatsword"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Vaulting onto the opposite end of the ruined perimeter bridge, battered Cole freezes as his eyes lock onto the heavy seven-point crossguard of Thorne's greatsword. Socketed right inside its steel center burns a fifth palm-sized jagged triangular crimson-gold Mythic Crown Shard!",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_113",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "High Regent Malrik Thorne",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ruined Perimeter Bridge",
+      "Ashen Dominion Greatsword",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Ashen Dominion Greatsword",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{High Regent Malrik Thorne} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Across the scarred steel overpass, High Regent Malrik Thorne rests his massive blackened greatsword tip against cracked concrete. Crushing King-tier pressure rolls steadily off the armored patron while dark battle smoke drifts behind Cole from Bastion 3's ruined perimeter towers.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_114",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "High Regent Malrik Thorne",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ruined Perimeter Bridge",
+      "Ashen Dominion Greatsword"
+    ],
+    "item_refs": [
+      "Ashen Dominion Greatsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{High Regent Malrik Thorne} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Thorne lifts his blackened blade horizontally across his segmented obsidian breastplate, flaunting the palm-sized jagged triangular crimson-gold crystal fragment locked tight inside the seven-point crossguard. His cold voice lays bare the Ashen Crown's ruthless bargain with the invading Emperors.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_115",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "High Regent Malrik Thorne",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ruined Perimeter Bridge",
+      "Ashen Dominion Greatsword"
+    ],
+    "item_refs": [
+      "Ashen Dominion Greatsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{High Regent Malrik Thorne} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Feeding lower districts and outer slums to Regional Monarchs bought humanity's high councils guaranteed immunity seats and tribute Crown Shards. Studying Cole's battered charcoal trench coat with cold disgust, Thorne dismisses one exhausted Warlord as an easy rounding error.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_116",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "High Regent Malrik Thorne",
+      "Bastion 3 — Ruined Perimeter Bridge",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Standing firm on cracked asphalt with low mana humming tightly through his scarred ivory gauntlets, Cole locks straight onto that glowing fifth Mythic Crown Shard. Four shards already sit banked inside his iron ring, and the final piece waits right ahead.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_117",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "High Regent Malrik Thorne",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Ruined Perimeter Bridge",
+      "Ashen Dominion Greatsword"
+    ],
+    "item_refs": [
+      "Ashen Dominion Greatsword"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{High Regent Malrik Thorne} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Raising one heavy armored gauntlet toward the broken bridge gantry, Thorne orders his flanking Ashen Crown Enforcers to seal the entire overpass. Black-armored guards fan swiftly along the twisted steel railings while a red cipher jamming pylon whines awake behind them.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_118",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ruined Perimeter Bridge"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Two armored enforcers slam glowing ignition keys straight into the red cipher jamming pylon bolted hard to the bridge steel girder. Harsh scarlet signal rings snap across the deck, scrambling Bastion 3 radios while locking live scan lenses onto Cole.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_119",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Sovereign-Gauntleted Cole",
+      "Bastion 3 — Ruined Perimeter Bridge"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Three Ashen Crown Enforcers sprint hard across shattered concrete slabs to pin Cole down before Thorne even leaves the upper ramp. They charge forward in a tight black-armored wedge, trying to shove him straight back toward the jagged bridge drop.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  },
+  {
+    "id": "IMG_120",
+    "zone": "bastion_3_ruined_perimeter_bridge",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Sovereign-Gauntleted Cole",
+      "Ashen Crown Enforcers",
+      "Bastion 3 — Ruined Perimeter Bridge",
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "item_refs": [
+      "Sovereign-Bone Fingerless Gauntlets"
+    ],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Sovereign-Gauntleted Cole} in bastion 3 ruined perimeter bridge.",
+    "narrative_sync": "Cole refuses to waste a single drop of Mindscape focus on weak guards. Ducking sharply beneath the lead enforcer's heavy swing, he drives an open bare palm straight under the guard's armored chin using pure raw physical Warlord strength.",
+    "locked_state_clauses": [
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-cracked ivory-bone fingerless forearm gauntlets",
+      "frost-rimed singed trench coat hem, torn coat lapels, ash-and-rime streaked dark ash-grey henley, bruised left cheekbone, and hairline-fissured pale-plated open-finger forearm guards"
+    ]
+  }
+]

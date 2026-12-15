@@ -1,0 +1,17 @@
+{"s":1,"e":"grant_hollis_vr","set":{"lv":3,"hp":145,"max_hp":145,"mp":50,"max_mp":50,"held_weapon":"break_action_mana_scattergun","attire_damage":"none"},"reason":"EP02 entry state from EP01 cliffhanger in Suncrest Arrival Plaza"}
+{"s":2,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Stows Break-Action Mana Scattergun in sunlit Suncrest Plaza crowd"}
+{"s":15,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Inspects +0 scattergun breech capacitor in Suncrest Forge Hall"}
+{"s":17,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Stows scattergun before returning to Suncrest Arrival Plaza"}
+{"s":19,"e":"grant_hollis_vr","set":{"held_weapon":"blue_mana_flask"},"reason":"Buys 4 Blue Mana Flasks (+25 MP each, 4 Gold spent)"}
+{"s":21,"e":"grant_hollis_vr","set":{"held_weapon":"region_teleport_scroll"},"reason":"Buys 3 Region Teleport Scrolls (2 Gold each = 6 Gold spent, 8 Gold left)"}
+{"s":23,"e":"grant_hollis_vr","set":{"held_weapon":"none"},"reason":"Packs flasks and teleport scrolls away before walking to gate meadow"}
+{"s":49,"e":"grant_hollis_vr","set":{"held_weapon":"break_action_mana_scattergun"},"reason":"Draws Break-Action Mana Scattergun deep in Suncrest Emerald Wilds"}
+{"s":52,"e":"grant_hollis_vr","set":{"lv":3,"hp":145,"max_hp":145,"mp":46,"max_mp":50},"reason":"Casts Spread Shot Rank II (4 MP) on first wilds cluster"}
+{"s":55,"e":"grant_hollis_vr","set":{"lv":3,"hp":149,"max_hp":149,"mp":40,"max_mp":50},"reason":"Casts Ricochet Shot (6 MP) clearing 4 mobs (+4 Max HP via Vital Harvest)"}
+{"s":59,"e":"grant_hollis_vr","set":{"lv":3,"hp":149,"max_hp":149,"mp":36,"max_mp":50},"reason":"Casts Spread Shot Rank II (4 MP) on second wilds pack"}
+{"s":62,"e":"grant_hollis_vr","set":{"lv":3,"hp":149,"max_hp":149,"mp":30,"max_mp":50},"reason":"Casts Ricochet Shot (6 MP) into wounded Cap Mushroom trio"}
+{"s":63,"e":"grant_hollis_vr","set":{"lv":3,"hp":154,"max_hp":154,"mp":30,"max_mp":50},"reason":"Clears 5-mob pack (+5 Max HP via Vital Harvest)"}
+{"s":65,"e":"grant_hollis_vr","set":{"lv":4,"hp":166,"max_hp":166,"mp":56,"max_mp":56},"reason":"Level up to Lv.4 full restore (166/166 HP, 56/56 MP)"}
+{"s":75,"e":"grant_hollis_vr","set":{"lv":4,"hp":166,"max_hp":166,"mp":49,"max_mp":56},"reason":"Casts Anchoring Shot (7 MP) pinning lead Lv.3 Pebble Turtle"}
+{"s":79,"e":"grant_hollis_vr","set":{"lv":4,"hp":166,"max_hp":166,"mp":43,"max_mp":56},"reason":"Casts Ricochet Shot (6 MP) clearing brookside Pebble Turtle trio"}
+{"s":85,"e":"grant_hollis_vr","set":{"lv":4,"hp":166,"max_hp":166,"mp":44,"max_mp":56},"reason":"Natural mana tick to 44/56 while looting 24 Gold (32 Gold total) and Ricochet Mastery Scroll"}

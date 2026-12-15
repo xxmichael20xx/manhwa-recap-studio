@@ -1,0 +1,489 @@
+[
+  {
+    "id": "IMG_001",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "establishing",
+    "character_refs": [
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in bastion 4 outer breach wasteland.",
+    "narrative_sync": "On Day 540, Phase Two Barrier Drop shatters Earth's sky seals and unseals three hundred Regional Monarchs across every continent. Crimson storm fronts bend toward Bastion 4's blasted perimeter while a fading violet Ashen Crown flare dissolves above the distant basalt ridge.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_002",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Standing alone on the cracked wasteland highway in his scorched trench coat, Cole feels crushing storm pressure rattling loose gravel beneath his boots. Waiting near Bastion 4 means getting pinned down by the first Regional Monarch tracking Warden Hale's hidden signal.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_003",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Cracked Iron Ring",
+      "Ashen Crown Breach Beacon"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "Ashen Crown Breach Beacon"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Drawing the scorched Ashen Crown beacon out of his iron ring, Cole matches its faint red pulse against the violet trail fading north over the ridge. Warden Hale's unseen handlers are still relaying Bastion 4's exact breach coordinates into enemy hands.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_004",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Stowing the traitor beacon back away, Cole pulls the palm-sized crimson and gold Mythic Crown Shard from storage. Twenty-six thousand Crucible Essence sits banked inside his channels, and his newly forged marrow can finally withstand the next major Crucible evolution.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_005",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Ducking low behind a toppled concrete highway slab out of open view, Cole presses the glowing shard straight against his cracked iron ring. Cold golden resonance snaps through his bruised fingers, locking onto his mind like a drawn circuit wire.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_006",
+    "zone": "bastion_4_outer_breach_wasteland",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Bastion 4 — Outer Breach Wasteland",
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring",
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in bastion 4 outer breach wasteland.",
+    "narrative_sync": "Shutting his tired dark eyes against the howling red wind, Cole pours ten thousand Crucible Essence straight into the shard's pulse. Every rumble along the wasteland highway snaps dead silent in a single heartbeat as his consciousness drops inside the Crucible.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_007",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "C",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in zero throne crucible sovereign arena.",
+    "narrative_sync": "Deep within the pitch-black obsidian mindscape, the old fractured pillar shatters upward in a silent storm of blinding gold fire. Massive slabs of dark basalt wheel outward across the starless void, locking into a sweeping ring of suspended floating throne-monoliths.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_008",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Mythic Crown Shard"
+    ],
+    "item_refs": [
+      "Mythic Crown Shard"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Cole drops cleanly onto a colossal mirror-black obsidian amphitheater floor while glowing pale-gold geometric arcs seal shut overhead. Bright resonance pours from the Mythic Crown Shard in his palm and sinks straight down through the reflective stone beneath his boots.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_009",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Expanding golden ripples race outward across the vast amphitheater, completing the upgrade into Zero-Throne Crucible Level Three, the Sovereign Arena. Every hovering basalt monolith hums with crisp pressure designed to dissect King-tier martial arts down to their barest structural flaws.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_010",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Clean power surges through Cole's bones and channels as the absorbed Crown Shard resonance pushes his physique straight up to Level Seven. His scorched coat still hangs torn along his right shoulder, yet every muscle inside feels denser and steady.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_011",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "A",
+    "transition": "adjacent",
+    "stage": "prop",
+    "character_refs": [
+      "Zero-Throne Crucible — Sovereign Arena",
+      "System HUD Panel"
+    ],
+    "item_refs": [
+      "System HUD Panel"
+    ],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "LV 7 | HP 440/440 | MP 340/340 | CE 16000",
+    "visual_literal": "NONE in zero throne crucible sovereign arena.",
+    "narrative_sync": "The translucent System HUD Panel blazes bright gold, locking Level Seven with four hundred forty health, three hundred forty mana, and sixteen thousand Crucible Essence remaining. Four brand-new Sovereign Arena functions unlock cleanly across the dark holographic glass at once.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_012",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Reading the bright gold readout, Cole tests his newly unlocked Skill Fusion channel by rolling both fists open. Warm ember sparks and sharp blue electric arcs braid smoothly together across his obsidian knuckle-bands without clashing or stalling between separate elements.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_013",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena",
+      "Cracked Iron Ring"
+    ],
+    "item_refs": [
+      "Cracked Iron Ring"
+    ],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Checking his cracked iron ring next, Cole confirms fifty fresh Spatial Inventory slots alongside King-tier copying and Hundred-Percent Pure Shard Auto-Refine. While Bastion guilds burn nearly half of every hunter's raw Rift cores in clumsy furnaces, he wastes nothing anymore.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_014",
+    "zone": "zero_throne_crucible_sovereign_arena",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Zero-Throne Crucible — Sovereign Arena"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in zero throne crucible sovereign arena.",
+    "narrative_sync": "Lowering both fists beside his torn coat, Cole lets the bright circuit arcs settle into a steady hum across the obsidian arena. With sixteen thousand Crucible Essence left and Skill Fusion live, he snaps back out to hunt that traitor relay.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_015",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "A",
+    "transition": "cut",
+    "stage": "establishing",
+    "character_refs": [
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier A: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "NONE in ashen ridge relay outpost.",
+    "narrative_sync": "Miles north along the scorched basalt ridge, a ruined concrete communications bunker juts from jagged volcanic stone beneath the crimson Rift sky. Cracked steel radar dishes lean beside charred supply crates while a tall crimson-violet cipher mast pulses overhead.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_016",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Tracing the fading violet signal trail directly onto the ridge, Cole drops silently behind a broken concrete ledge above the bunker yard. Every rhythmic flash from that pulsing steel mast beams Bastion 4's survival signals straight toward Bastion 3.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_017",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "entrance",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in ashen ridge relay outpost.",
+    "narrative_sync": "Outside the bunker's blast doorway, five masked Ashen Crown Enforcers in dark armored greatcoats and crimson-slit face masks guard the humming relay mast. Heavy mana-tempered blades rest along their waists while one soldier taps live coordinates into an armored console.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_018",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "B",
+    "transition": "adjacent",
+    "stage": "interaction",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier B: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in ashen ridge relay outpost.",
+    "narrative_sync": "Crouched behind a cracked radar stanchion, Cole hears the console guard confirm their uplink is forwarding Bastion 4's Emperor kill report to Bastion 3 handlers. With Regional Monarchs newly awake outside, the mercenaries clearly expect zero trouble on this ridge.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_019",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "solo",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Catching his loose grey hand-wrap between his teeth, Cole pulls the cloth snug across his runic obsidian knuckle-bands and stops holding back. Five hired killers are feeding Bastion 4's coordinates to monsters, and every single one stands inside punching range.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_020",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Launching off the basalt ridge in a silent burst, Cole crosses twenty yards of broken gravel before the outer sentry even finishes turning. Earth-anchored footwork keeps both boots planted hard on loose ash with zero wasted skid or sound.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_021",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Cole drives a sharp left straight squarely into the outer sentry's iron chest rig before his hand clears his sword hilt. The heavy metallic thud echoes off the bunker wall as the stunned enforcer skids backward into stacked supply crates.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_022",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in ashen ridge relay outpost.",
+    "narrative_sync": "Barking urgent warnings through muffled helmet grilles, the remaining four Ashen Crown Enforcers draw their mana-tempered blades and fan across the bunker yard. Sharp crimson aura flares along their steel edges as they lock onto the lone unarmed intruder.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_023",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Ashen Crown Enforcers",
+      "Obsidian-Banded Cole",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Ashen Crown Enforcers} in ashen ridge relay outpost.",
+    "narrative_sync": "Two flanking enforcers rush forward together from opposite sides, swinging tight horizontal slashes aimed straight for Cole's ribs and exposed collarbone. Sparks hiss off their charged steel blades as both soldiers move in practiced mercenary formation to trap him.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  },
+  {
+    "id": "IMG_024",
+    "zone": "ashen_ridge_relay_outpost",
+    "tier": "C",
+    "transition": "adjacent",
+    "stage": "combat",
+    "character_refs": [
+      "Obsidian-Banded Cole",
+      "Ashen Crown Enforcers",
+      "Ashen Ridge Relay Outpost"
+    ],
+    "item_refs": [],
+    "layout": "Tier C: Single-panel full-bleed horizontal cinematic plate",
+    "hud_text": "",
+    "visual_literal": "@{Obsidian-Banded Cole} in ashen ridge relay outpost.",
+    "narrative_sync": "Dropping straight beneath the crossing steel blades, Cole sinks both heels into the cracked basalt and coils his bruised shoulders low. Crisp golden Weak-Point lines flare along both mercenaries' extended sword wrists and overcommitted lead knees in plain view.",
+    "locked_state_clauses": [
+      "wearer's own left sleeve intact, jagged scorched tear across wearer's own right trench coat shoulder, singed coat hem, bruised cheekbone, and ash-dusted obsidian fist-guards"
+    ]
+  }
+]
