@@ -17,10 +17,34 @@
     "vertical format"
   ],
   "voice": {
-    "id": "en-GB-RyanNeural"
+    "id": "en-US-AndrewMultilingualNeural",
+    "rate": "-4%",
+    "systemVoiceId": "en-GB-SoniaNeural",
+    "system_prosody": {
+      "rate": "+5%",
+      "pitch": "+2Hz"
+    }
   },
+  "pacing_profile": "storyteller_velocity",
   "pacing": {
-    "max_scene_seconds": 20,
+    "target_words_per_scene": [
+      18,
+      26
+    ],
+    "max_words_per_scene": 30,
+    "target_scene_seconds": 8.5,
+    "max_scene_seconds": 12,
+    "scene_pause_ms": 350,
+    "episodes_per_act": [
+      5,
+      6
+    ],
+    "scenes_per_episode": [
+      144,
+      168,
+      192
+    ],
+    "min_act_minutes": 120,
     "tts_wpm_measured": 155
   },
   "tier_distribution": {

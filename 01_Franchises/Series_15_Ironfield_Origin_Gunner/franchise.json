@@ -8,7 +8,8 @@
   "rpg_mechanics": true,
   "dual_world": true,
   "hybrid_action_video": true,
-  "max_i2v_per_episode": 6,
+  "max_i2v_per_episode": 12,
+  "max_i2v_act_bookend": 24,
   "vr_combat_overlay": true,
   "vr_overlay_mode": "flow_baked",
   "forbidden_aspect_tokens": [
@@ -22,12 +23,12 @@
     "vertical format"
   ],
   "voice": {
-    "id": "en-US-AndrewNeural",
+    "id": "en-US-AndrewMultilingualNeural",
     "rate": "-4%",
     "systemVoiceId": "en-GB-MaisieNeural",
     "systemMascot": "System Fairy Pip",
     "system_prosody": {
-      "pitch": "+0Hz",
+      "pitch": "+8Hz",
       "rate": "+2%"
     }
   },
@@ -38,7 +39,7 @@
       16
     ],
     "max_words_per_scene": 18,
-    "target_scene_seconds": 6.0,
+    "target_scene_seconds": 6,
     "max_scene_seconds": 8.5,
     "scene_pause_ms": 350,
     "episodes_per_act": [

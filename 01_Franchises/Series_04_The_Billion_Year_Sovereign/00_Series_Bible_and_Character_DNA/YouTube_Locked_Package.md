@@ -54,8 +54,8 @@ All background OST soundscapes and atmospheric scores are licensed royalty-free 
 - Nephrite Dao Shatter Climax (High-Impact Transient Percussion)
 - Heavenly Dao Primordial Swell (Epic Ambient Synth)
 
-⚖️ DISCLAIMER:
-This video is an original narrative adaptation and production. All scripts, lore mechanics, visual designs, voiceovers, and motion assemblies were created with original creative transformation under fair use principles.
+⚖️ ORIGINAL PRODUCTION NOTICE:
+This video is a 100% original animated fiction production created by Recap Runic. All storylines, scripts, character designs, custom 2D artwork, motion editing, and ambient soundscapes are originally authored and assembled in-house—not a recap or reuse of any existing comic or webtoon.
 
 #manhwarecap #webtoon #cultivation #animerecap #manhwa #overpoweredmc #urbanxianxia #levelingsystem #recap
 ```
@@ -80,8 +80,8 @@ While arrogant campus scions and corporate oligarchs brag about 50,000 years of 
 🔥 Series: The Billion-Year Sovereign: Reality Convergence
 🎬 Episode: Episode 01: The One-Billion-Year Awakening and The Broken Blade
 ⏱️ FULL EPISODE RUNTIME & TIMELINE:
-• Full Runtime: 166.7 Minutes (2:46:43)
-• Episode Bounds: 00:00 - 2:46:43
+• Full Runtime: 152.3 Minutes (2:32:17)
+• Episode Bounds: 00:00 - 2:32:17
 
 💬 COMMUNITY QUESTION:
 If reality merged with your gaming save and you kept all your progress, would you hide your 1-billion-year power like Lu Chen, or flex it immediately on the first arrogant scion? Let me know in the comments below! 👇
@@ -96,8 +96,8 @@ All background OST soundscapes and atmospheric scores are licensed royalty-free 
 - Nephrite Dao Shatter Climax (High-Impact Transient Percussion)
 - Heavenly Dao Primordial Swell (Epic Ambient Synth)
 
-⚖️ DISCLAIMER:
-This video is an original narrative adaptation and production. All scripts, lore mechanics, visual designs, voiceovers, and motion assemblies were created with original creative transformation under fair use principles.
+⚖️ ORIGINAL PRODUCTION NOTICE:
+This video is a 100% original animated fiction production created by Recap Runic. All storylines, scripts, character designs, custom 2D artwork, motion editing, and ambient soundscapes are originally authored and assembled in-house—not a recap or reuse of any existing comic or webtoon.
 
 #manhwarecap #webtoon #cultivation #animerecap #manhwa #overpoweredmc #urbanxianxia #levelingsystem #recap
 ```
@@ -125,12 +125,12 @@ While arrogant campus scions and corporate oligarchs brag about 50,000 years of 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ⏱️ CHAPTER TIMESTAMPS:
-00:00 - Episode 26: The Unbound Fifth Floor and The High Executioner (31m 29s)
-31:29 - Episode 27: The Twin Archive Wardens and The Starfall Counter Signal (31m 50s)
-1:03:19 - Episode 28: The Void Scale Cloister and The Last Stand at Qindu (34m 30s)
-1:37:49 - Episode 29: The Sovereign Anvil and The Twelve Hour Ultimatum (34m 29s)
-2:12:19 - Episode 30: The Ninth Stratum and The Overruled Samsara (34m 24s)
-2:46:43 - Act 7 Climax & Cliffhanger
+00:00 - Episode 31: The Origin Threshold and The First Redaction (30m 59s)
+30:59 - Episode 32: The Revision Arena and The First Incubator (31m 08s)
+1:02:07 - Episode 33: The Second Redaction and The Origin Author (30m 20s)
+1:32:27 - Episode 34: The Master Draft and The Stolen Codex (29m 11s)
+2:01:39 - Episode 35: The Origin Author and The Unwritten Sky (30m 38s)
+2:32:17 - Act 8 Climax & Cliffhanger
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 💬 COMMUNITY QUESTION:
@@ -146,8 +146,8 @@ All background OST soundscapes and atmospheric scores are licensed royalty-free 
 - Nephrite Dao Shatter Climax (High-Impact Transient Percussion)
 - Heavenly Dao Primordial Swell (Epic Ambient Synth)
 
-⚖️ DISCLAIMER:
-This video is an original narrative adaptation and production. All scripts, lore mechanics, visual designs, voiceovers, and motion assemblies were created with original creative transformation under fair use principles.
+⚖️ ORIGINAL PRODUCTION NOTICE:
+This video is a 100% original animated fiction production created by Recap Runic. All storylines, scripts, character designs, custom 2D artwork, motion editing, and ambient soundscapes are originally authored and assembled in-house—not a recap or reuse of any existing comic or webtoon.
 
 #manhwarecap #webtoon #cultivation #animerecap #manhwa #overpoweredmc #urbanxianxia #levelingsystem #recap
 ```
@@ -194,8 +194,8 @@ All background OST soundscapes and atmospheric scores are licensed royalty-free 
 - Nephrite Dao Shatter Climax (High-Impact Transient Percussion)
 - Heavenly Dao Primordial Swell (Epic Ambient Synth)
 
-⚖️ DISCLAIMER:
-This video is an original narrative adaptation and production. All scripts, lore mechanics, visual designs, voiceovers, and motion assemblies were created with original creative transformation under fair use principles.
+⚖️ ORIGINAL PRODUCTION NOTICE:
+This video is a 100% original animated fiction production created by Recap Runic. All storylines, scripts, character designs, custom 2D artwork, motion editing, and ambient soundscapes are originally authored and assembled in-house—not a recap or reuse of any existing comic or webtoon.
 
 #manhwarecap #webtoon #cultivation #animerecap #manhwa #overpoweredmc #urbanxianxia #levelingsystem #recap
 ```

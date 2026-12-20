@@ -73,8 +73,8 @@ All background OST soundscapes are licensed royalty-free:
 - Astral Judgment Betrayal (Dark Choir & Minor Cello Cadence)
 - Soul-Eater Arsenal Impact (Crisp Steel Clash & Percussive Brass)
 
-⚖️ DISCLAIMER:
-This video is an original narrative adaptation and production. All scripts, lore mechanics, visual designs, voiceovers, and motion assemblies were created with original creative transformation under fair use principles.
+⚖️ ORIGINAL PRODUCTION NOTICE:
+This video is a 100% original animated fiction production created by Recap Runic. All storylines, scripts, character designs, custom 2D artwork, motion editing, and ambient soundscapes are originally authored and assembled in-house—not a recap or reuse of any existing comic or webtoon.
 
 #manhwarecap #webtoon #regression #swordandmagic #animerecap #manhwa #darkfantasy #spellsword #curseblade #recap
 ```

@@ -77,8 +77,8 @@ All background OST soundscapes are licensed royalty-free:
 - Relentless Resonance Escalation (Syncopated Percussion & High-Tempo Synth Strings)
 - Sub-Basement Gate 04 Solo Grind (Low Cello Pulse & Ambient Cavern Drone)
 
-⚖️ DISCLAIMER:
-This video is an original narrative adaptation and production. All scripts, lore mechanics, visual designs, voiceovers, and motion assemblies were created with original creative transformation under fair use principles.
+⚖️ ORIGINAL PRODUCTION NOTICE:
+This video is a 100% original animated fiction production created by Recap Runic. All storylines, scripts, character designs, custom 2D artwork, motion editing, and ambient soundscapes are originally authored and assembled in-house—not a recap or reuse of any existing comic or webtoon.
 
 #manhwarecap #webtoon #magicschool #overpoweredmc #animerecap #manhwa #academy #dungeons #fantasy #recap
 ```

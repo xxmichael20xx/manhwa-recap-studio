@@ -72,8 +72,8 @@ All background OST soundscapes are licensed royalty-free:
 - Celestial Altar Betrayal (Low Choir & Minor String Cadence)
 - Mana Thread Severing Climax (High-Impact Crisp Sword Transient)
 
-⚖️ DISCLAIMER:
-This video is an original narrative adaptation and production. All scripts, lore mechanics, visual designs, voiceovers, and motion assemblies were created with original creative transformation under fair use principles.
+⚖️ ORIGINAL PRODUCTION NOTICE:
+This video is a 100% original animated fiction production created by Recap Runic. All storylines, scripts, character designs, custom 2D artwork, motion editing, and ambient soundscapes are originally authored and assembled in-house—not a recap or reuse of any existing comic or webtoon.
 
 #manhwarecap #webtoon #swordsman #reincarnation #animerecap #manhwa #overpoweredmc #spellsword #magic #recap
 ```

@@ -60,8 +60,8 @@ All background OST soundscapes and atmospheric scores are licensed royalty-free 
 - Nephrite Dao Shatter Climax (High-Impact Transient Percussion)
 - Heavenly Dao Primordial Swell (Epic Ambient Synth)
 
-⚖️ DISCLAIMER:
-This video is an original narrative adaptation and production. All scripts, lore mechanics, visual designs, voiceovers, and motion assemblies were created with original creative transformation under fair use principles.
+⚖️ ORIGINAL PRODUCTION NOTICE:
+This video is a 100% original animated fiction production created by Recap Runic. All storylines, scripts, character designs, custom 2D artwork, motion editing, and ambient soundscapes are originally authored and assembled in-house—not a recap or reuse of any existing comic or webtoon.
 
 #manhwarecap #webtoon #cultivation #animerecap #manhwa #overpoweredmc #urbanxianxia #levelingsystem #recap
 ```
